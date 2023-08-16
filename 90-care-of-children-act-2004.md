@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 16 August 2023
 
 **Assent:** 21 November 2004
 
@@ -101,12 +101,14 @@ The principles relating to a child's welfare and best interests are that—
 - (c) a child's care, development, and upbringing should be facilitated by ongoing consultation and co-operation between his or her parents, guardians, and any other person having a role in his or her care under a parenting or guardianship order:
 - (d) a child should have continuity in his or her care, development, and upbringing:
 - (e) a child should continue to have a relationship with both of his or her parents, and that a child's relationship with his or her family group, whānau, hapū, or iwi should be preserved and strengthened:
-- (f) a child's identity (including, without limitation, his or her culture, language, and religious denomination and practice) should be preserved and strengthened.
+- (f) a child's identity (including, without limitation, his or her culture, language, and religious denomination and practice) should be preserved and strengthened:
+- (g) a child must be given reasonable opportunities to participate in any decision affecting them.
 
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 5(a): amended, on 1 July 2019, by [section 14](../2018/47-family-violence-amendments-act-2018.md#LMS113462) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 5(g): inserted, on 16 August 2023, by [section 4](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384291) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
 
 </details>
 
@@ -124,6 +126,11 @@ The principles relating to a child's welfare and best interests are that—
 - (b) 1 or both of the following kinds of orders made under [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018 is or are, or at any time has or have been, in force against 1 or more parties to the application:
   - (i) a temporary protection order:
   - (ii) a final protection order.
+
+(1A) In taking into account the principle in [section 5(a)](#DLM317241), the court must have regard to—
+
+- (a) the purpose of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), under which an order specified in subsection (1)(b) was made; and
+- (b) the principles set out in [section 4](../2018/46-family-violence-act-2018.md#LMS112851) of that Act guiding the achievement of that purpose.
 
 (2) In taking into account the principle in [section 5(a)](#DLM317241), the court must have regard in particular to the following matters:
 
@@ -144,12 +151,15 @@ The principles relating to a child's welfare and best interests are that—
 <details><summary>Amendment history</summary>
 
 - Section 5A: replaced, on 1 July 2019, by [section 15](../2018/47-family-violence-amendments-act-2018.md#LMS113465) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 5A(1A): inserted, on 16 August 2023, by [section 5](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384292) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
 
 </details>
 
 <a id="DLM317242"></a>
 
 #### 6 Child’s views
+
+(1AAA) The purpose of this section is to implement in New Zealand Article 12 of the United Nations Convention on the Rights of the Child.
 
 (1) This subsection applies to proceedings involving—
 
@@ -164,18 +174,39 @@ The principles relating to a child's welfare and best interests are that—
 
 1968 No 63 s 23(1), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 6(1AAA): inserted, on 16 August 2023, by [section 6](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384293) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
+
+</details>
+
 <a id="DLM317243"></a>
 
 #### 7 Appointment of lawyer to represent child in proceedings
 
-A court may appoint, or direct the Registrar of the court to appoint, a lawyer to represent a child who is the subject of, or who is a party to, proceedings (other than criminal proceedings) under this Act if the court—
+(1) A court may appoint, or direct the Registrar of the court to appoint, a lawyer to represent a child who is the subject of, or who is a party to, proceedings (other than criminal proceedings) under this Act if the court—
 
 - (a) has concerns for the safety or well-being of the child; and
 - (b) considers an appointment necessary.
 
+(2) When appointing a lawyer to represent a child, the court or Registrar must, so far as is reasonably practicable, appoint a lawyer who is, by reason of their personality, cultural background, training, and experience, suitably qualified to represent the child.
+
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 7(2): inserted, on 16 August 2023, by [section 7](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384294) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
+
+</details>
+
+<a id="LMS880894"></a>
+
+#### 7AA Lawyer appointed to represent child must explain proceedings to child
+
+A lawyer appointed under [section 7](#DLM317243) to represent a child must, if it is reasonably practicable to do so having regard to the age and maturity of the child, explain the nature of the proceedings to the child in a manner that the child is most likely to understand.
+
+<details><summary>Amendment history</summary>
+
+- Section 7AA: inserted, on 16 August 2023, by [section 8](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384296) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
 
 </details>
 
@@ -193,18 +224,22 @@ A court may appoint, or direct the Registrar of the court to appoint, a lawyer t
 
 <a id="DLM6027325"></a>
 
-#### 7B Duties of lawyer when giving advice
+#### 7B Duties of lawyers
 
-A lawyer providing legal advice to a person about arrangements for the guardianship or care of a child, or both, must ensure that the person is aware of—
+(1) A lawyer providing legal advice to a person about arrangements for the guardianship or care of a child, or both, must ensure that the person is aware of—
 
 - (a) the need for the child's welfare and best interests to be the first and paramount consideration when settling arrangements; and
 - (b) the mechanisms for assisting resolution of family disputes; and
 - (c) the steps for commencing a proceeding under this Act and subsequently pursuing the proceeding through the court process to obtain a resolution; and
 - (d) the types of directions and orders that the court may make if a proceeding is commenced.
 
+(2) Before commencing a proceeding under this Act, a lawyer must take any steps that, in the opinion of the lawyer, assist in enabling the issues in dispute to be resolved as safely, fairly, inexpensively, simply, and speedily as is consistent with justice.
+
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 7B heading: replaced, on 16 August 2023, by [section 9(1)](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384297) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
+- Section 7B(2): inserted, on 16 August 2023, by [section 9(2)](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384297) of the Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33).
 
 </details>
 
@@ -5114,6 +5149,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Statutes Amendment Act 2022 (2022 No 75): [Part 7](../2022/75-statutes-amendment-act-2022.md#LMS600070)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
+
+Family Court (Supporting Children in Court) Legislation Act 2021 (2021 No 33): [Part 1](../2021/33-family-court-supporting-children-in-court-legislation-act-2021.md#LMS384298)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
