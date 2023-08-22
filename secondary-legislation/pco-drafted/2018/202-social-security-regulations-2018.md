@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 22 August 2023
 
 Patsy Reddy, Governor-General
 
@@ -5873,7 +5873,14 @@ SR 2007/229 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (c) [subpart 3](#LMS96936) ([regulations 274 to 281](#LMS96925)) deals with information sharing:
 - (d) [subpart 4](#LMS96965) ([regulations 282 to 293](#LMS96951)) deals with the SuperGold Card:
 - (e) [subpart 5](#LMS96967) ([regulation 294](#LMS96966)) deals with income exemptions:
+- (ea) [subpart 5A](#LMS891672) ([regulations 294A](#LMS891728) and [294B](#LMS891736)) specifies additional general provisions child support payments:
 - (f) [subpart 6](#LMS96969) ([regulation 295](#LMS96968)) deals with revocations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 263(ea): inserted, on 22 August 2023, by [regulation 4](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875156) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
 
 <a id="LMS96908"></a>
 
@@ -6518,6 +6525,115 @@ A person’s income, for the purposes of the Act, and under [clause 9](../../../
 
 1964 No 136 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (f)(xvii)
 
+<a id="LMS891672"></a>
+
+### Subpart 5A Additional general provisions child support payments
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 22 August 2023, by [regulation 5](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875168) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
+
+### Purpose and effect
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 August 2023, by [regulation 5](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875168) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
+
+<a id="LMS891728"></a>
+
+#### 294A Additional general provisions child support payments
+
+(1) This subpart specifies kinds of child support payments.
+
+(2) They are specified for the purposes of paragraph (j) of the definition of general provisions child support payment in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act.
+
+(3) The effect of this subpart specifying them for those purposes is that they are additional general provisions child support payments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 294A: inserted, on 22 August 2023, by [regulation 5](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875168) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
+
+### Kinds of child support payment specified by subpart
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 August 2023, by [regulation 5](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875168) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
+
+<a id="LMS891736"></a>
+
+#### 294B Child support payment to relevant non-matched beneficiary
+
+**Kind of child support payment specified**
+
+(1) This regulation specifies the kind of child support payment that is a child support payment to a relevant non-matched beneficiary.
+
+**Meaning of child support payment to a relevant non-matched beneficiary**
+
+(2) In this regulation, a **child support payment to a relevant non-matched beneficiary**, for a person, means a payment that is—
+
+- (a) money received by the person that is child support; and
+- (b) disclosed to MSD under a specified approved information sharing agreement (as that term is defined in [Schedule 2](#LMS96977) of the Act); and
+- (c) made to a person who is a relevant non-matched beneficiary when MSD finishes processing the disclosed information associated with the payment.
+
+**Meaning of relevant non-matched beneficiary**
+
+(3) In this regulation, a **relevant non-matched beneficiary** means a person who—
+
+- (a) is entitled to receive a benefit, or any other assistance under the Act, that is not matched assistance; and
+- (b) is not receiving matched assistance.
+
+**Meanings of other defined terms**
+
+(4) In this regulation,—
+
+**matched assistance** means any benefit, or other assistance under the Act, that is—
+
+**Main benefits**
+
+- (a) jobseeker support; or
+- (b) sole parent support; or
+- (c) a supported living payment on the ground of restricted work capacity or total blindness, under [section 34](../../../act/public/2018/32-social-security-act-2018.md#DLM6783175) of the Act; or
+- (d) a supported living payment on the ground of caring for another person, under [section 40](../../../act/public/2018/32-social-security-act-2018.md#DLM6783188) of the Act; or
+- (e) a youth payment; or
+- (f) a young parent payment; or
+- (g) an emergency benefit; or
+
+**Other benefits**
+
+- (h) an accommodation supplement under [subpart 10](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) of Part 2 of the Act; or
+- (i) childcare assistance under [subpart 12](../../../act/public/2018/32-social-security-act-2018.md#DLM6783263) of Part 2 of the Act; or
+- (j) a disability allowance under [subpart 14](../../../act/public/2018/32-social-security-act-2018.md#DLM6783277) of Part 2 of the Act; or
+- (k) temporary additional support under [subpart 16](../../../act/public/2018/32-social-security-act-2018.md#DLM6783288) of Part 2 of the Act; or
+- (l) New Zealand superannuation (generally abolished rate for person with non-qualifying spouse or partner) under [clause 7](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424472) of Schedule 1AA, and clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1, of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (m) a veteran’s pension under both of the following provisions of the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
+  - (i) [section 164](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537734) (entitlement to veteran’s pension under [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) by reason of infirmity); and
+  - (ii) [clause 23](../../../act/public/2014/56-veterans-support-act-2014.md#LMS423300) of Schedule 1 (generally abolished rate for veterans with non-qualifying spouse or partner); or
+
+**Other assistance under Act**
+
+- (n) a community costs payment under the Community Costs Programme (saved by [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Act as if it were approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act); or
+- (o) employment transition assistance under the Employment Transition Programme (saved by [clause 21](../../../act/public/2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Act as if it were approved and established under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act); or
+- (p) a special benefit under [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Act (which saves a special benefit under the [Social Security (Working for Families) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md))
+
+**processing**, for information disclosed to MSD under a specified approved information sharing agreement and associated with a child support payment, means MSD determining on the basis of the information, and whether or not an automated electronic system is used under [subpart 5A](../../../act/public/2018/32-social-security-act-2018.md#LMS867399) of Part 6 of the Act, whether the payment is or affects any person’s assets, income, or other means of any kind (however described), for the purposes of, or for any purpose related to,—
+
+- (a) a benefit; or
+- (b) any other assistance under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 294B: inserted, on 22 August 2023, by [regulation 5](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875168) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
+
+</details>
+
 <a id="LMS96969"></a>
 
 ### Subpart 6 Revocations
@@ -6876,11 +6992,12 @@ The amendments apply, after the commencement, only to—
 
 <a id="LMS866688"></a>
 
-## Part 9 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023
+## Part 9 Provisions relating to Child Support (Pass On) Acts Amendment Act 2023 and Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 9: inserted, on 1 July 2023, by [section 57(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825454) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 1 Part 9 heading: amended, on 22 August 2023, by [regulation 6(1)](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875170) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
 
 </details>
 
@@ -6890,7 +7007,7 @@ The amendments apply, after the commencement, only to—
 
 (1) In this clause,—
 
-**amendments** means the amendments made to these regulations by [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825482) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023
+**amendments** means the amendments made to these regulations by [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825482) of Part 2 of the Child Support (Pass On) Acts Amendment Act 2023, and the amendments made to these regulations by the [Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875150)
 
 **formula assessment** has the meaning in [section 2(1)](../../../act/public/1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991.
 
@@ -6903,6 +7020,7 @@ The amendments apply, after the commencement, only to—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 15: inserted, on 1 July 2023, by [section 57(a)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825454) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 1 clause 15(1) **amendments**: amended, on 22 August 2023, by [regulation 6(2)](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875170) of the Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023 (SL 2023/188).
 
 </details>
 
@@ -8530,6 +8648,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Additional General Provisions Child Support Payments) Amendment Regulations 2023](../2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md#LMS875150) (SL 2023/188)
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 2 [subpart 2](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825482)
 
