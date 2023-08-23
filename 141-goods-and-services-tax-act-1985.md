@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 3 December 1985
 
@@ -7852,12 +7852,13 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 - (a) made by a water services entity to a local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)); and
 - (b) made under the Three Waters Reforms Programme—Support package (announced in July 2021); and
-- (c) made under that package’s “better off” component or under that package’s “no worse off” component; and
+- (c) made under that package’s “no worse off” component; and
 - (d) arising from a funding proposal made or finalised before, on, or after the commencement of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 78I: inserted, on 15 December 2022, by [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 78I(2)(c): replaced, on 23 August 2023, by [section 33](../2023/44-water-services-entities-amendment-act-2023.md#LMS855412) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -9112,6 +9113,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): [section 33](../2023/44-water-services-entities-amendment-act-2023.md#LMS855412)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 3](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749881)
 
