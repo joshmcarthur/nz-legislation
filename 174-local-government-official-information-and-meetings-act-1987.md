@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 17 July 1987
 
@@ -1784,6 +1784,8 @@ Regional Co-ordinating Committees established under section 22 of the Noxious Pl
 
 ### Part 2 Particular local authorities
 
+Councils of wānanga established under [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020
+
 Game Animal Council
 
 National Animal Ethics Advisory Committee
@@ -1798,6 +1800,7 @@ The New Zealand Fish and Game Council
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, on 23 August 2023, by [section 45](../2023/45-education-and-training-amendment-act-2023.md#LMS823980) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Schedule 2 Part 2: amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 2 Part 2: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 Part 2: amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
@@ -2123,6 +2126,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2023 (2023 No 45): [section 45](../2023/45-education-and-training-amendment-act-2023.md#LMS823980)
 
 Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41): [Part 2](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS748489)
 
