@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 1 November 2007
 
@@ -113477,6 +113477,7 @@ In this Act, unless the context requires otherwise,—
   - (vii) Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
   - (viii) other than for the purposes of [section CW 39(4)](#DLM1513263) (Local authorities), Auckland Regional Holdings as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004:
   - (ix) the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002:
+  - (ixa) the Funding Agency as defined in [section 173B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 while it is a subsidiary of 1 or more water services entities (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act):
   - (x) the Auckland Council Independent Maori Statutory Board established by [section 81](../2009/32-local-government-auckland-council-act-2009.md#DLM3338663) of the Local Government (Auckland Council) Act 2009
 
 **logbook term** is defined in [section DE 8](#DLM1513871) (Logbook term)
@@ -116020,7 +116021,7 @@ In this Act, unless the context requires otherwise,—
 
 **tertiary education institution** means an institution that is—
 
-- (a) established or continued under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020 and has not been disestablished under that Act; and
+- (a) established or continued under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 or [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020 and has not been disestablished under that Act; and
 - (b) not carried on for the private pecuniary profit of any individual
 
 **tertiary education subsidiary** is defined in [section CW 55BA(2)](#DLM1777033) (Tertiary education institutions and subsidiaries) for the purposes of that section
@@ -117108,6 +117109,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **loan** paragraph (c): repealed, on 1 April 2014, by [section 127(18)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
+- Section YA 1 **local authority** paragraph (b)(ixa): inserted, on 23 August 2023, by [section 35](../2023/44-water-services-entities-amendment-act-2023.md#LMS855416) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **look-through company**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(24)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through company** paragraph (eb): replaced, on 29 March 2018 (with effect on 1 April 2017), by [section 243(45)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -117744,7 +117746,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **telecommunications service**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(211)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **temporary building** paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(9)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **tertiary education institution**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **tertiary education institution** paragraph (a): replaced, on 1 August 2020, by section 668 of the Education and Training Act 2020 (2020 No 38).
+- Section YA 1 **tertiary education institution** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section YA 1 **tertiary education institution** paragraph (a): amended, on 23 August 2023, by [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section YA 1 **tertiary education subsidiary**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tertiary institution**: repealed, on 1 October 2009, by [section 20(7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -117807,7 +117810,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section YA 1 **Venture Investment Fund**: amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section YA 1 **veteran’s pension**: replaced (with effect on 20 April 2020), on 30 April 2020, by [section 15(15)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **veteran’s pension equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(16)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -140695,6 +140698,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977)
+
+Water Services Entities Amendment Act 2023 (2023 No 44): [section 35](../2023/44-water-services-entities-amendment-act-2023.md#LMS855416)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845908) (SL 2023/134)
 
