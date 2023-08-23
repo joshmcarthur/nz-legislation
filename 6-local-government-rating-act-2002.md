@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 23 August 2023
 
 **Assent:** 30 March 2002
 
@@ -4171,6 +4171,122 @@ Any action or process undertaken before the commencement of [section 48](../2021
 
 </details>
 
+<a id="LMS890532"></a>
+
+## Part 2 Provisions relating to Water Services Entities Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 23 August 2023, by [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS890524"></a>
+
+#### 4 Rates for water services
+
+**Application**
+
+(1) This clause applies if—
+
+- (a) a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) in a financial year; and
+- (b) the territorial authority is, under [section 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022, to provide water services in its district for any part of that financial year.
+
+**Rates**
+
+(2) The territorial authority must assess, set, and collect rates, and recover unpaid rates (subject to any remission, postponement, or writing off of rates), for water services to be provided by the territorial authority in that district for all of that financial year.
+
+**Related provision**
+
+(3) *See also* [clause 38](84-local-government-act-2002.md#LMS884344) of Schedule 1AA of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 23 August 2023, by [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS890529"></a>
+
+#### 5 Section 21 modified (Certain rates must not exceed 30% of total rates revenue)
+
+**Local authorities to which clause applies**
+
+(1) This clause applies to a local authority that—
+
+- (a) will provide water services after 1 July 2024; and
+- (b) will cease to provide water services before or on 1 July 2026.
+
+(2) This clause does not apply to a local authority that is—
+
+- (a) a local authority whose district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) of 1 July 2024; or
+- (b) the Chatham Islands Council.
+
+**Modification**
+
+(3) The local authority may, after the commencement of this clause and despite [section 21(1)](#DLM132235), seek rates revenue in the 2024/25, 2025/26, or 2026/27 financial year from section 21(2) rates that exceeds 30% of the total revenue from all rates sought by the local authority for that year.
+
+(4) However, a local authority may rely on subclause (3) in a financial year only if the proportion of its rates income from [section 21(2)](#DLM132235) rates in that financial year does not exceed the proportion of its rates income from section 21(2) rates in the last year in which it provided water services.
+
+(5) For the purposes of subclause (4), the proportion of the local authority’s rates income from [section 21(2)](#DLM132235) rates in that financial year must be calculated as if—
+
+- (a) the local authority were seeking in that financial year the same proportion of [section 21(3)](#DLM132235) rates as it sought in the last year in which it provided water services; and
+- (b) the local authority’s rates income from all rates in that financial year included the same proportion of [section 21(3)](#DLM132235) rates as it sought in the last year in which it provided water services.
+
+**Example**
+
+**Example**
+
+The effect of the limit in subclause (4) is illustrated in the following example.
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Equation item (Rates)** |  | **Section** | **Last year** | **Financial year** | **Proportion** |
+| A = | Uniform annual general charges (excluding water supply or sewage disposal rates) | [21(2)(a)](#DLM132235) | 1,000 | 1,000 | 10.10% |
+| B = | Uniform targeted rates (excluding water supply or sewage disposal rates) | [21(2)(b)](#DLM132235) | 1,950 | 1,950 | 19.60% |
+| C = | Uniform targeted rates for water supply or sewage disposal | [21(3)](#DLM132235) | 2,000 | \[2,000\] | \[20.10\]% |
+| D = | All other rates |  | 5,000 | 5,000 | 50.25% |
+| E = | Total rates | [21(1)](#DLM132235) | 9,950 | 7,950 | 100.00% |
+| **Percentage of total revenue from all rates** |  |  |  |  |  |
+| (A + B) / E \<= 30% |  |  | 29.6% | 37.1% |  |
+
+**Definitions**
+
+(6) In this clause,—
+
+**section 21(2) rates** means the rates described in [section 21(2)](#DLM132235), other than section 21(3) rates
+
+**section 21(3) rates** means targeted rates that are set solely for water supply or sewage disposal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 23 August 2023, by [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+### Chatham Islands Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS890531"></a>
+
+#### 6 Chatham Islands Council not subject to specified clauses
+
+The following clauses of this schedule do not apply to the Chatham Islands Council:
+
+- (a) [clause 4](#LMS890524) (rates for water services):
+- (b) [clause 5](#LMS890529) ([section 21](#DLM132235) modified (certain rates must not exceed 30% of total rates revenue)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 23 August 2023, by [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
 <a id="DLM133512"></a>
 
 ## Schedule 1 Categories of non-rateable land
@@ -5683,6 +5799,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
