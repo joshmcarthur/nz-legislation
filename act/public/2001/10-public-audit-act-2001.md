@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 23 August 2023
 
 **Assent:** 6 April 2001
 
@@ -1029,7 +1029,9 @@ Sinking Fund Commissioners whose establishment is preserved by [section 21(1)(h)
 
 State enterprises as listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986.
 
-Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964.
+Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964
+
+Wānanga that are not Crown entities.
 
 <details><summary>Amendment history</summary>
 
@@ -1054,6 +1056,7 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 - Schedule 1 Organisations: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Schedule 1 Recognised bodies: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Security and intelligence departments: repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Schedule 1 Wānanga that are not Crown entities: inserted, on 23 August 2023, by [section 49](../2023/45-education-and-training-amendment-act-2023.md#LMS855753) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -2006,6 +2009,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2023 (2023 No 45): [section 49](../2023/45-education-and-training-amendment-act-2023.md#LMS855753)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
