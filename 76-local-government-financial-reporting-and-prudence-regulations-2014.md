@@ -10,7 +10,9 @@ gazetted: "2014-03-20"
 
 # Local Government (Financial Reporting and Prudence) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2014-03-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 17th day of March 2014
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 259(1)(da) to (dd)](../../../act/public/2002/84-local-government-act-2002.md#DLM174083) of the Local Government Act 2002, His Excellency the Governor-General makes the following regulations, acting—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Internal Affairs.
+
+Pursuant to [section 259(1)(da) to (dd)](../../../act/public/2002/84-local-government-act-2002.md#DLM174083) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Local Government made, in relation to [section 259(1)(dc)](../../../act/public/2002/84-local-government-act-2002.md#DLM174083) of that Act, after complying with the requirement specified in section 259(4) of that Act.
@@ -407,6 +415,16 @@ The application, savings, and transitional provisions set out in [Schedule 1](#D
 
 [r 26](#DLM5994340)
 
+<a id="LMS884263"></a>
+
+## Part 1 Provisions relating to these regulations as made
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 23 August 2023, by [section 41(1)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
 <a id="DLM5994342"></a>
 
 #### 1 Application of Part 1
@@ -460,6 +478,78 @@ Subject to [clause 2](#DLM5994343), [Part 1](#DLM5994307)—
 (2) Subclause (3) applies to a disclosure statement in an annual report.
 
 (3) Despite [regulation 12(b)](#DLM5994316), a local authority is not required to disclose the performance for a benchmark for any year preceding the year that began on 1 July 2013 if it is not reasonably practicable for the local authority to gather the data necessary to disclose the performance for the benchmark.
+
+<a id="LMS884269"></a>
+
+## Part 2 Provisions relating to Water Services Entities Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884265"></a>
+
+#### 4 Information about core assets to be disclosed in financial statements in annual report
+
+(1) This clause applies to the disclosures of information required by [regulation 6(3)](#DLM5994309) in respect of the assets referred to in regulation 6(2)(a) to (c).
+
+(2) Those disclosures must be included in a local authority’s annual report if the local authority continues to own the assets concerned for the full financial year covered by that report.
+
+(3) Those disclosures need not be included in a local authority’s annual report for the financial year in which the assets concerned are transferred to a water services entity if those assets are transferred at any time other than on the last day of that financial year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884266"></a>
+
+#### 5 Funding impact statements
+
+(1) This clause applies to a local authority affected by the transfer of water services to a water services entity.
+
+(2) The local authority is not required to disclose the costs and revenues associated with that transfer in a funding impact statement prepared under these regulations (*see* [regulation 7(1) to (5)](#DLM5994310)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884267"></a>
+
+#### 6 Balanced budget benchmark
+
+For the purposes of [regulation 19](#DLM5994324), revenue and operating expenses exclude any amount (for example, any amount of revenue) relating to the transfer—
+
+- (a) of assets, liabilities, or other matters; and
+- (b) from a local authority to a water services entity; and
+- (c) for the purposes of establishing a water services entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884268"></a>
+
+#### 7 Chatham Islands Council not subject to specified clauses
+
+The following clauses of this schedule do not apply to the Chatham Islands Council:
+
+- (a) [clause 4](#LMS884265) (information about core assets to be disclosed in financial statements in annual report):
+- (b) [clause 5](#LMS884266) (funding impact statements):
+- (c) [clause 6](#LMS884267) (balanced budget benchmark).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
 
 <a id="DLM5994345"></a>
 
@@ -817,6 +907,14 @@ The council is required to include this statement in its annual plan in accordan
 
 (2) The council meets the balanced budget benchmark if its revenue equals or is greater than its operating expenses.
 
+(3) However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 note 3(3): inserted, on 23 August 2023, by [section 42](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855464) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
 <a id="DLM5941595"></a>
 
 #### 4 **Essential services benchmark**
@@ -906,6 +1004,8 @@ The council meets this benchmark if its revenue equals or is greater than its op
 
 ![Graph of Balanced budget benchmark](76-local-government-financial-reporting-and-prudence-regulations-2014/localschsch3g4v1.jpg)
 
+However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
+
 <a id="DLM5941581"></a>
 
 ###### **Essential services benchmark**
@@ -951,6 +1051,12 @@ The council meets the operations control benchmark if its actual net cash flow f
 ###### Additional information or comment
 
 \[*Insert any additional information or comment on the disclosure statement here.*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 23 August 2023, by [section 43](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855465) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
 
 <a id="DLM5941598"></a>
 
@@ -1019,6 +1125,8 @@ The council meets the balanced budget benchmark if its planned revenue equals or
 
 ![Graph of Balanced budget benchmark](76-local-government-financial-reporting-and-prudence-regulations-2014/localschsch6g4v2.jpg)
 
+However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
+
 <a id="DLM5941604"></a>
 
 ###### **Essential services benchmark**
@@ -1045,46 +1153,34 @@ Because Statistics New Zealand projects the council's population will grow \[*as
 
 \[*Insert any additional information or comment on the disclosure statement here.*\]
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 23 August 2023, by [section 44](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855466) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5730429"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 May 2014, require each local authority to disclose certain information in its annual plan, long-term plan, and annual report. *[Schedule 1](#DLM5994341)* contains detailed provisions relating to the application of these regulations to plans and reports for the current financial year and subsequent years.
-
-### Part 1—Financial reporting
-
-*[Part 1](#DLM5994307)* prescribes matters that must be specified in the financial statements of local authorities and forms for funding impact statements required by [Schedule 10](../../../act/public/2002/84-local-government-act-2002.md#DLM3418900) of the Local Government Act 2002. *Part 1* also includes directions for the preparation of funding impact statements. *Part 1* replaces the [Local Government (Financial Reporting) Regulations 2011](#DLM5730400) and largely replicates the existing reporting requirements in those regulations. Changes to the existing reporting requirements include—
-
-- the local authority’s statement of comprehensive income must disclose the amount of income from all rates. Previously, the requirement was for the statement to disclose the income from rates other than a targeted rate for water supply:
-- the notes to the local authority’s financial statements must specify the amount of income from targeted rates for metered water supply:
-- the local authority's funding impact statement must identify a new category of capital funding being other funding received by the local authority that the local authority is required to apply to capital purposes.
-
-### Part 2—Financial prudence
-
-*[Part 2](#DLM5994312)* of the regulations requires local authorities to include a disclosure statement in every annual report, annual plan, and long-term plan which discloses the local authority’s actual or planned performance in relation to certain benchmarks.
-
-For a year, a local authority achieves—
-
-- the rates affordability benchmark if its actual or planned rates income and rates increases for the year do not exceed the local authority’s quantified limits on rates and rates increases:
-- the debt affordability benchmark if its actual or planned borrowing for the year does not exceed the local authority’s quantified limits on borrowing:
-- the balanced budget benchmark if its revenue (excluding development contributions, financial contributions, vested assets, gains on derivative financial instruments, and revaluations of property, plant, or equipment) exceeds its operating expenses (excluding losses on derivative financial instruments and revaluations of property, plant, or equipment):
-- the essential services benchmark if its capital expenditure on network services equals or is greater than depreciation on network services:
-- the debt servicing benchmark if its borrowing costs equal or are less than 10% (or 15% in the case of high-growth local authorities) of its revenue (excluding development contributions, financial contributions, vested assets, gains on derivative financial instruments, and revaluations of property, plant, or equipment):
-- the debt control benchmark if its actual net debt at the end of the year is less than or equal to the net debt planned for the end of the year in its long-term plan:
-- the operations control benchmark if its actual net cash flow from operations for the year equals or is greater than its planned net cash flow from operations.
-
-*[Schedules 4 to 6](#DLM5941587)* specify the format of the disclosure statement required in an annual plan, an annual report, and a long-term plan respectively. A disclosure statement in—
-
-- an annual plan must disclose the local authority’s planned performance for the first 5 benchmarks listed above, in the same format as the table in *[Schedule 4](#DLM5941587)*, for the year of the annual plan:
-- an annual report must disclose the local authority’s actual performance for all 7 benchmarks, in the same format as the bar graphs in *[Schedule 5](#DLM5941575)*, for the year of the annual report and each of the 4 years preceding the year of the annual report:
-- a long term plan must disclose the local authority’s planned performance for the first 5 benchmarks, in the same format as the bar graphs in *[Schedule 6](#DLM5941598)*.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 March 2014.
 
-These regulations are administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Local Government (Financial Reporting and Prudence) Regulations 2014 that incorporates the amendments made to the regulations so that they show the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 6](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855467)
