@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 24 December 2002
 
@@ -11701,22 +11701,31 @@ In this Part,—
 - (b) an individual bylaw in a set of bylaws; and
 - (c) a provision within an individual bylaw
 
-**establishment date** has the meaning in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022
-
 **transition period** means the period—
 
-- (a) starting on the day after the date of Royal assent of the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md); and
-- (b) ending at the close of the day before the establishment date
+- (a) starting on 15 December 2022; and
+- (b) ending on 1 July 2026
 
 **water services bylaw** means a bylaw that relates to all or any of the following:
 
 - (a) water supply (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022):
 - (b) wastewater:
-- (c) stormwater.
+- (c) stormwater
+
+**water services infrastructure** has the same meaning as in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022
+
+**water services reform** means—
+
+- (a) the establishment of water services entities to deliver water services in accordance with the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md); and
+- (b) the transfer of interests in, and the ownership of, infrastructure assets from local government organisations to the water services entities.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 24: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Schedule 1AA clause 24 **establishment date**: repealed, on 23 August 2023, by [section 37(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1AA clause 24 **transition period**: replaced, on 23 August 2023, by [section 37(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1AA clause 24 **water services infrastructure**: inserted, on 23 August 2023, by [section 37(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1AA clause 24 **water services reform**: inserted, on 23 August 2023, by [section 37(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -11744,15 +11753,17 @@ In this Part,—
 
 (3) The review is required only if the bylaw is not revoked in the transition period.
 
-(4) The review, if required, is required no later than the second anniversary of the establishment date.
+(4) The review, if required, is required no later than 1 July 2028.
 
-(5) For the purposes of [section 160A](#DLM173416), the last date on which the bylaw should have been reviewed under [section 158](#DLM173410) or [159](#DLM173412) must be taken to be the second anniversary of the establishment date.
+(5) For the purposes of [section 160A](#DLM173416), the last date on which the bylaw should have been reviewed under [section 158](#DLM173410) or [159](#DLM173412) must be taken to be 1 July 2028.
 
 (6) Subclauses (2) to (5) apply despite [sections 158](#DLM173410), [159](#DLM173412), and [160A](#DLM173416).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 25: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Schedule 1AA clause 25(4): amended, on 23 August 2023, by [section 37(3)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1AA clause 25(5): amended, on 23 August 2023, by [section 37(3)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -11760,30 +11771,30 @@ In this Part,—
 
 #### 26 Duty to identify before 1 January 2024 specified water services bylaws
 
-Each local authority must, before 1 January 2024,—
-
-- (a) create a list of every water services bylaw that is—
-  - (i) made by that local authority; and
-  - (ii) in force immediately before 1 January 2024; and
-- (b) publish the list on an Internet site maintained by or on behalf of the local authority.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 26: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Schedule 1AA clause 26: repealed, on 23 August 2023, by [section 37(4)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
-### Long-term planning
+*\[Repealed\]*
+
+### Long-term planning if water services entity’s establishment date is 1 July 2024
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Heading: replaced, on 23 August 2023, by [section 37(5)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
 <a id="LMS808793"></a>
 
-#### 27 Long-term planning to exclude water services during establishment period
+#### 27 Long-term planning to exclude water services during establishment period if, and only to extent that, territorial authority’s district is in service area of water services entity with establishment date of 1 July 2024
+
+(1AA) This clause applies—
+
+- (a) only if a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) of 1 July 2024; and
+- (b) only to the extent that the content mentioned in subclause (2) relates to water services in that entity’s service area.
 
 (1) This clause applies to the following long-term planning for plans that take effect in any period on or after 1 July 2024:
 
@@ -11792,7 +11803,7 @@ Each local authority must, before 1 January 2024,—
 - (c) a financial strategy (under [section 101A](#DLM3414327)):
 - (d) an infrastructure strategy (under [section 101B](#DLM6236897)).
 
-(2) That long-term planning must, during the establishment period, exclude any content (for example, any proposals or associated information) relating to water services.
+(2) That long-term planning must, during the establishment period (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022) of the water services entity specified in subclause (1AA), exclude any content (for example, any proposals or associated information) relating to water services.
 
 (3) Examples of content relating to water services include content relating to all or any of the following that is, or are, related to water services:
 
@@ -11809,9 +11820,348 @@ Each local authority must, before 1 January 2024,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 27: inserted, on 15 December 2022, by [section 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Schedule 1AA clause 27 heading: amended, on 23 August 2023, by [section 37(6)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1AA clause 27(1AA): inserted, on 23 August 2023, by [section 37(7)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Schedule 1AA clause 27(1): amended, on 21 March 2023, by [section 14(1)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 - Schedule 1AA clause 27(1)(a): amended, on 21 March 2023, by [section 14(2)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
 - Schedule 1AA clause 27(1)(b): replaced, on 21 March 2023, by [section 14(3)](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822471) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Schedule 1AA clause 27(2): amended, on 23 August 2023, by [section 37(8)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+### Planning or reporting documents if water services entity’s establishment date is 1 October 2024 to 1 July 2026
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884332"></a>
+
+#### 28 Content relating to water services in planning or reporting documents if, and only to extent that, territorial authority’s district is in service area of water services entity with establishment date of 1 October 2024 to 1 July 2026
+
+**Application**
+
+(1) [Clauses 29 to 37](#LMS884333) apply—
+
+- (a) only if a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) on or after 1 October 2024 and before or on 1 July 2026; and
+- (b) only to the extent that the water services content of the documents mentioned in subclause (2) relates to water services in that entity’s service area.
+
+**Modified planning or reporting obligations**
+
+(2) [Clauses 29 to 37](#LMS884333) specify the territorial authority’s modified obligations under [Part 6](#DLM172315) of this Act to prepare, consult on, adopt, amend, or replace planning or reporting documents relating to water services for the 2024/25 and 2025/26 financial years.
+
+(3) Those obligations are modified because the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) requires territorial authority responsibilities relating to water services to be transferred to water services entities during those financial years.
+
+**Local government organisations’ responsibility for providing water services**
+
+(4) Before the entity’s establishment date, a local government organisation provides water services in its district (to the extent that it is part of the entity’s service area) under the law in force immediately before 1 July 2024 (*see* [section 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022).
+
+(5) On and after that date, a local government organisation ceases to provide water services in its district (to the extent that it is part of the entity’s service area).
+
+(6) In preparing a long-term plan or annual plan in accordance with [clauses 29 to 37](#LMS884333), a local authority must plan to at least maintain the levels of service for water services that were planned to be provided by that local authority in the 2023/24 financial year.
+
+(7) [Clauses 29 to 37](#LMS884333) apply, without limitation, even if—
+
+- (a) different parts of a territorial authority’s district are included in the service areas of different water services entities; and
+- (b) those water services entities have different establishment dates.
+
+**Meaning of water services**
+
+(8) In this clause and [clauses 29 to 37](#LMS884333), **water services** includes, without limitation, the following activities:
+
+- (a) water supply:
+- (b) sewerage and the treatment and disposal of sewage:
+- (c) stormwater drainage.
+
+(9) Under [clause 2(2)(a) to (c)](#DLM3419211) of Schedule 10 (long-term plans, annual plans, and annual reports), each of those activities is a group of activities in Schedule 10.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884333"></a>
+
+#### 29 Decision making and consultation
+
+(1) This clause applies to conduct by or on behalf of a local authority if that conduct is—
+
+- (a) required under the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md); or
+- (b) required to give effect to the water services reform.
+
+(2) The conduct is not subject to [sections 76 to 82](#DLM172319) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 29: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884334"></a>
+
+#### 30 Significance and engagement policy
+
+(1) This clause applies to a significance and engagement policy—
+
+- (a) under [section 76AA](#DLM6236805); and
+- (b) adopted by a local authority.
+
+(2) The local authority may amend the policy, to the extent the local authority considers necessary or desirable as a consequence of the water services reform, without having to consult under [section 76AA(5)](#DLM6236805).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 30: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884336"></a>
+
+#### 31 Long-term plan to take effect for all or any of 2024/2034, and related documents
+
+(1) A long-term plan (under [section 93](#DLM172344) and [Part 1](#DLM3419209) of Schedule 10) to take effect for all or any of the 2024/2034 financial years (a **specified long-term plan**), and associated material or documentation (including a consultation document), must explain to communities the following matters:
+
+- (a) water services are to be transferred from the local authority to a water services entity during the 2024/25 and 2025/26 financial years:
+- (b) the implications of, and any significant risks associated with, the transfer (including financial implications and risks):
+- (c) how the council is planning to deal with the implications of, and any significant risks associated with, the transfer (including financial implications and risks).
+
+(2) In particular, [section 93(7)(b)](#DLM172344) and [clause 17(c)(ii)](#DLM3419226) of Schedule 10 do not require a local authority to estimate the potential effects on the financial estimates provided of any uncertainty relating to the water services reform.
+
+(3) A consultation document that is prepared under [sections 93A to 93C](#DLM6236838) in relation to a specified long-term plan must include a statement to the effect that—
+
+- (a) the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) requires the transfer of water services to a water services entity; and
+- (b) that transfer is therefore not a matter for consultation by the local authority.
+
+(4) If the transfer of water services from a local authority to a water services entity occurs on or after 1 October 2024 and before or on 1 July 2026, requirements under [sections 93(5)](#DLM172344), [93D](#DLM6236841), and [94(2)](#DLM172346) relating to amendments to a specified long-term plan do not apply to matters related to that transfer.
+
+(5) In particular, a local authority may (despite [sections 76 to 82A](#DLM172319)) amend its specified long-term plan without consultation in relation to matters related to that transfer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 31: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884337"></a>
+
+#### 32 Requirements under clauses of Part 1 of Schedule 10
+
+(1) The information specified in the following clauses of [Part 1](#DLM3419209) of Schedule 10 must cover, with respect to water services, only the first 2 financial years of a long-term plan (under [section 93](#DLM172344) and Part 1 of Schedule 10) to take effect for all or any of the 2024/34 financial years:
+
+- (a) [clause 3](#DLM3419212) (capital expenditure for groups of activities):
+- (b) [clause 4](#DLM3419213) (statement of intended levels of service provision), except that no information with respect to water services is required under clause 4(a) of Schedule 10:
+- (c) [clause 5](#DLM3419214) (funding impact statement for groups of activities):
+- (d) [clause 12](#DLM3419221) (forecast financial statements):
+- (e) [clause 15](#DLM3419224) (funding impact statements).
+
+(2) However, subclause (1) requires that information for the 2025/26 financial year only if a local authority will be providing water services for all or any of that year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 32: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884338"></a>
+
+#### 33 Annual plan
+
+(1) An annual plan (under [section 95](#DLM172347)) must include information about water services for the 2024/25 or 2025/26 financial year even if during that year a local authority may or does cease to provide water services in its district (to the extent that it is part of the entity’s service area).
+
+(2) However, subclause (1) does not apply to the 2025/26 financial year if a local authority’s responsibilities for water services will be or are transferred to a water services entity before that year starts.
+
+(3) [Section 95(2)](#DLM172347) does not apply to a local authority if the only significant or material differences relate to a change in the timing of the implementation of water services reform, or the application of the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md), from the time frames anticipated in a long-term plan (under [section 93](#DLM172344) and [Part 1](#DLM3419209) of Schedule 10) to take effect for all or any of the 2024/34 financial years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 33: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884339"></a>
+
+#### 34 Certain decisions to be taken only if provided for in long-term plan
+
+(1) This clause applies to conduct by or on behalf of a local authority that is required—
+
+- (a) under the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md); or
+- (b) to give effect to the water services reform.
+
+(2) The conduct is not subject to any requirements in [section 97](#DLM172350).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 34: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884340"></a>
+
+#### 35 Annual report
+
+(1) An annual report (under [section 98](#DLM172354)) must include information about water services for the 2024/25 or 2025/26 financial year even if during that year a local authority may or does cease to provide water services in its district (to the extent that it is part of the entity’s service area).
+
+(2) However, a local authority must include in the annual report the information required by [clauses 23](#DLM3419234), [24](#DLM3419235), [25](#DLM3419236), and [26](#DLM3419237) of Schedule 10 only—
+
+- (a) from the start of a financial year mentioned in subclause (1); and
+- (b) until the local authority ceases to provide water services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 35: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884341"></a>
+
+#### 36 Balanced budget requirement
+
+(1) This clause applies to a loss—
+
+- (a) of a local authority; and
+- (b) arising from the transfer of assets and liabilities from the local authority to a water services entity.
+
+(2) The loss must be disregarded in determining whether the local authority complies with [section 100(1)](#DLM172357).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 36: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884342"></a>
+
+#### 37 Infrastructure strategy
+
+(1) This clause applies to a local authority’s infrastructure strategy (under [section 101B](#DLM6236897)) prepared and adopted as part of a long-term plan (under [section 93](#DLM172344) and [Part 1](#DLM3419209) of Schedule 10) of the local authority to take effect for all or any of the 2024/34 financial years.
+
+(2) The local authority is not required to include information about water services in the infrastructure strategy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 37: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+### Budget, and unapplied rates revenue, for water services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884344"></a>
+
+#### 38 Budget, and unapplied rates revenue, for water services
+
+**Application**
+
+(1) This clause applies if—
+
+- (a) a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) in a financial year; and
+- (b) the territorial authority is, under [section 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022, to provide water services in its district for any part of that financial year.
+
+**Annual plan budget and funding impact statement**
+
+(2) The territorial authority must provide in its annual plan budget and funding impact statement for water services to be provided by the territorial authority in that district for all of that financial year.
+
+**Transfer of unapplied rates revenue**
+
+(3) As soon as is reasonably practicable after the establishment date, the territorial authority must transfer to the water services entity any unapplied rates revenue that has been collected for the financial year and in accordance with [clause 4](6-local-government-rating-act-2002.md#LMS890524) of Schedule 1AA of the Local Government (Rating) Act 2002.
+
+**Wellington Regional Council**
+
+(4) This clause—
+
+- (a) applies to Wellington Regional Council as if it were a territorial authority; and
+- (b) requires that council to transfer to the Wellington Water Services Entity any unapplied charges paid to that council by constituent local authorities for the financial year for water supplied to those authorities under the [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016).
+
+**Related provision**
+
+(5) *See also* [clause 4](6-local-government-rating-act-2002.md#LMS890524) of Schedule 1AA of the Local Government (Rating) Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 38: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884351"></a>
+
+#### 39 Development contributions and financial contributions relating to water services infrastructure
+
+**Application**
+
+(1) This clause applies if—
+
+- (a) a territorial authority’s district is wholly or partly in the service area of a water services entity with an establishment date (under [section 6A(4) or (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022) in a financial year; and
+- (b) the territorial authority is, under [section 6A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022, to provide water services in its district for any part of that financial year.
+
+**Development contributions and financial contributions**
+
+(2) The territorial authority may, until that establishment date,—
+
+- (a) include, in a development contributions policy of the territorial authority (for example, in a schedule of that policy), requirements relating to development contributions or financial contributions and water services infrastructure:
+- (b) identify, in a development contributions policy, capital expenditure for the purposes of calculating development contributions or financial contributions in respect of, or in respect of groups of, water services infrastructure assets—
+  - (i) not provided for in the authority’s long-term plan; and
+  - (ii) expected to be constructed by that entity on or after that establishment date:
+- (c) require, under a development contributions policy (for example, under a schedule of that policy), development contributions or financial contributions for the water services infrastructure the territorial authority has been planning to provide:
+- (d) require development contributions or financial contributions for capital expenditure relating to water services infrastructure that may or will be incurred in future (even if, and to the extent that, that capital expenditure will be incurred after that establishment date):
+- (e) include, in a schedule (of assets for which development contributions will be used) required under [section 201A](#DLM6240701), water services infrastructure assets to be constructed by that entity wholly or partly on or after that establishment date.
+
+**Reviewing development contributions policies**
+
+(3) [Section 106(6)](#DLM172364) does not apply to the parts of a development contributions policy of the territorial authority that relate to water services infrastructure.
+
+**Effect on other provisions of this Act about development contributions or financial contributions**
+
+(4) Other provisions of this Act about development contributions or financial contributions must be read as modified as necessary to give effect to this clause.
+
+**Definitions**
+
+(5) In this clause,—
+
+**development contributions** has, as provided in the definition of that term in [section 5(1)](#DLM170881) of this Act, the meaning set out in [section 197(2)](#DLM173499) of this Act
+
+**development contributions policy**, for a territorial authority, means a policy—
+
+- (a) on development contributions or financial contributions; and
+- (b) adopted by the territorial authority under [section 102](#DLM172359) of this Act
+
+**financial contributions** has the meaning given to it by [section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 39: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+### Chatham Islands Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+
+</details>
+
+<a id="LMS884353"></a>
+
+#### 40 Chatham Islands Council not subject to specified clauses
+
+None of the following clauses of this schedule apply to the Chatham Islands Council:
+
+- (a) [clause 25](#LMS808790) (review under [section 158](#DLM173410) or [159](#DLM173412) of water services bylaws may be deferred during transition period):
+- (b) [clause 27](#LMS808793) (long-term planning to exclude water services during establishment period if, and only to extent that, territorial authority’s district is in service area of water services entity with establishment date of 1 July 2024):
+- (c) [clauses 28 to 37](#LMS884332) (content relating to water services in planning or reporting if, and only to extent that, territorial authority’s district is in service area of water services entity with establishment date of 1 October 2024 to 1 July 2026):
+- (d) [clause 38](#LMS884344) (budget, and unapplied rates revenue, for water services):
+- (e) [clause 39](#LMS884351) (development contributions and financial contributions relating to water services infrastructure).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 40: inserted, on 23 August 2023, by [section 37(9)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855445) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -22198,6 +22548,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 4](../2023/44-water-services-entities-amendment-act-2023.md#LMS855446)
 
 Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): Part 3 [subpart 1](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825683)
 
