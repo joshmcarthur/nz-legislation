@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 20 December 1994
 
@@ -7371,7 +7371,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - (j) a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 - (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 38B(2)](../2007/97-income-tax-act-2007.md#LMS179105), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 - (kb) a board that is constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
-- (kc) a tertiary education institution that is established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
+- (kc) a tertiary education institution that is established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 or [Part 4A](../2020/38-education-and-training-act-2020.md#LMS891809) of the Education and Training Act 2020 and is not carried on for the private pecuniary profit of any individual:
 - (kd) a tertiary education subsidiary that derives exempt income under [section CW 55BA](../2007/97-income-tax-act-2007.md#DLM1777033) of the Income Tax Act 2007:
 - (l) a person to whom [section DV 8](../2007/97-income-tax-act-2007.md#DLM1514157) of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
@@ -7400,6 +7400,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)(kb): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)(kc): amended, on 23 August 2023, by [section 51](../2023/45-education-and-training-amendment-act-2023.md#LMS823986) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 32E(2)(kc): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 32E(2)(kd): inserted (with effect on 1 July 2008), on 29 March 2018, by [section 293(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(3): amended, on 2 June 2016, by [section 103](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516151) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -30041,6 +30042,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education and Training Amendment Act 2023 (2023 No 45): [section 51](../2023/45-education-and-training-amendment-act-2023.md#LMS823986)
 
 Business Payment Practices Act 2023 (2023 No 40): [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md)
 
