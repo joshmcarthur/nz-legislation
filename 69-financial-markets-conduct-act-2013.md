@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2023-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 13 September 2013
 
@@ -532,7 +532,7 @@ This Act has the following additional purposes:
 
 **listing rules** means the rules for a financial product market that deal with the matters set out in [section 328(3)(a) to (e)](#DLM4091482)
 
-**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 (and *see also* [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3620722) of the Local Government Borrowing Act 2011)
+**local authority** has the meaning set out in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002 (and *see also* [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3620722) of the Local Government Borrowing Act 2011 and [section 173E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022)
 
 **managed investment product** has the meaning set out in [section 8(3)](#DLM4090911)
 
@@ -918,6 +918,7 @@ This Act has the following additional purposes:
 - Section 6(1) **licensed insurer** paragraph (b): amended, on 27 October 2022, by [section 5(3)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **licensed insurer** paragraph (c): inserted, on 27 October 2022, by [section 5(4)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479664) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **local authority**: amended, on 23 August 2023, by [section 31](../2023/44-water-services-entities-amendment-act-2023.md#LMS855409) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 6(1) **market service** paragraph (ea): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (eb): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
@@ -19573,6 +19574,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): [section 31](../2023/44-water-services-entities-amendment-act-2023.md#LMS855409)
 
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [sections 21](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953), [22](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077), [23](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262954)
 
