@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 31 July 2020
 
@@ -152,7 +152,7 @@ The purpose of this Act is to establish and regulate an education system that—
   - (viii) Māori education organisations:
   - (ix) Pacific education organisations:
   - (x) proprietors of State integrated schools; and
-- (c) national bodies that have a particular role in respect of the character of designated character schools.
+- (c) national bodies that have a particular role in respect of the character of designated character schools and Kura Kaupapa Māori.
 
 (7) Minor changes to a statement issued under this section—
 
@@ -165,10 +165,11 @@ The purpose of this Act is to establish and regulate an education system that—
 
 (10) Except as provided in subsection (3)(a), the objectives set out in subsection (4) do not limit or affect the way in which any person is required to exercise a power or perform a function under [Part 2](#LMS171362) or [3](#LMS171878).
 
-1989 No 80 s 1A
+1989 No 80 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 5(6)(c): amended, on 23 August 2023, by [section 18](../2023/45-education-and-training-amendment-act-2023.md#LMS823931) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 5(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -253,7 +254,7 @@ The purpose of this Act is to establish and regulate an education system that—
   - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
   - (iii) achieving equitable outcomes for Māori students; and
 - (e) [subpart 6](#LMS171718) of Part 3, which provides for the establishment and operation of Kura Kaupapa Māori, Te Aho Matua, and te kaitiaki o Te Aho Matua; and
-- (f) [subpart 3](#LMS202419) of Part 4, which provides for the establishment and operation of wānanga; and
+- (f) [subpart 3](#LMS202419) of Part 4 and [Part 4A](#LMS891809), which provide for the establishment and operation of wānanga; and
 - (g) clause 4(b) and (d) of [Schedule 13](#LMS253892), which provides that Te Pūkenga—New Zealand Institute of Skills and Technology must operate in a way that allows it to develop meaningful partnerships with Māori employers and communities and to reflect Māori-Crown partnerships to ensure that its governance, management, and operations give effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and to respond to the needs of, and improve outcomes for, Māori learners, whānau, hapū, and iwi.
 
 (2) Other provisions related to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in the context of the regulation of the education system include—
@@ -265,13 +266,14 @@ The purpose of this Act is to establish and regulate an education system that—
 - (e) [section 315(f)](#LMS253355), which provides that one of the functions of Te Pūkenga—New Zealand Institute of Skills and Technology is to improve outcomes for Māori learners and Māori communities in collaboration with Māori and iwi partners and interested persons or bodies; and
 - (f) [section 402](#LMS172350), which provides that TEC comprises members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 after consultation with the Minister for Māori Development; and
 - (g) [section 476(4)(b)(v)](#LMS172255), which provides that when considering whether to appoint a person as a member of the Teaching Council, the Minister must have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
-- (ga) [section 535B](#LMS731147), which provides for how a code administrator must exercise and perform its functions, powers, and duties in relation to Te Tiriti o Waitangi; and
-- (gb) [section 536A(1)](#LMS731220), which provides for how a DRS operator must exercise and perform its functions, powers, and duties in relation to Te Tiriti o Waitangi; and
+- (ga) [section 535B](#LMS731147), which provides for how a code administrator must exercise and perform its functions, powers, and duties in relation to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); and
+- (gb) [section 536A(1)](#LMS731220), which provides for how a DRS operator must exercise and perform its functions, powers, and duties in relation to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); and
 - (h) [section 597(2)(d)](#LMS242159), which provides that a good employer in the education service is an employer who operates an employment policy containing provisions requiring recognition of the aims and aspirations of Māori, the employment requirements of Māori, and the need for greater involvement of Māori in the education service.
 
 <details><summary>Amendment history</summary>
 
 - Section 9(1)(c): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 9(1)(f): amended, on 23 August 2023, by [section 4](../2023/45-education-and-training-amendment-act-2023.md#LMS823876) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 9(1)(g): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 9(2)(b): amended, on 1 August 2022, by [section 5(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS607981) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 9(2)(e): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
@@ -343,7 +345,23 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **capstone assessment**, in relation to a student or trainee enrolled in a programme that leads to a qualification, means a final assessment that requires the student or trainee to demonstrate their overall achievement of knowledge, skills, and attributes set out in the graduate profile for the qualification
 
-**chief executive of Oranga Tamariki** means the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989
+**category A wānanga** means a wānanga that—
+
+- (a) is established under [section 398E(1)](#LMS891774) or reconstituted under [clause 90(1)](#LMS892149) of Schedule 1; and
+- (b) is a Crown entity
+
+**category B wānanga** means a wānanga that—
+
+- (a) is established under [section 398I(1)](#LMS891780) or converted under [clause 94(2)](#LMS892155) of Schedule 1; and
+- (b) is not a Crown entity
+
+**category C wānanga** means a wānanga that—
+
+- (a) was established under [section 268](#LMS202213); and
+- (b) has not been reconstituted under [clause 90(1)](#LMS892149) of Schedule 1 or converted under [clause 94(2)](#LMS892155) of Schedule 1; and
+- (c) is a Crown entity
+
+**chief executive of Oranga Tamariki** means the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **Chief Referee** means the person appointed as Chief Referee under [section 219(1)](#LMS289496)
 
@@ -395,7 +413,7 @@ The purpose of this Act is to establish and regulate an education system that—
 **domestic student** means an individual who is—
 
 - (a) a New Zealand citizen; or
-- (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
+- (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (2); or
 - (c) a person of a class or description of persons required by the Minister, by notice, to be treated as if they are not international students (*see* subsection (11))
 
 **domestic tertiary student** means an individual—
@@ -562,6 +580,8 @@ The purpose of this Act is to establish and regulate an education system that—
 **intermediate school** means a school that offers education to students in years 7 and 8 only
 
 **international student** means an individual who is not a domestic student
+
+**Kura Kaupapa Māori** means a school designated in accordance with [section 201](#LMS177837)
 
 **land** has the same meaning as in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)
 
@@ -863,6 +883,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary** means a Crown entity subsidiary of Te Pūkenga—New Zealand Institute of Skills and Technology
 
+**Te Tauihu o Ngā Wānanga** means the body incorporated as Te Tauihu o Ngā Wānanga Incorporated, or its successor, to represent the collective interests of wānanga established under this Act
+
 **teacher** includes—
 
 - (a) a registered teacher; and
@@ -937,7 +959,10 @@ The purpose of this Act is to establish and regulate an education system that—
   - (ii) the distance between the school and the place where public transport must finally be left (or first be taken); and
   - (iii) every intermediate distance between one element of public transport and another
 
-**wānanga** means an institution established as a wānanga under [section 268(1)](#LMS202213)
+**wānanga** means an institution established as a wānanga,—
+
+- (a) before the commencement of [Part 4A](#LMS891809), under [section 268](#LMS202213):
+- (b) after the commencement of [Part 4A](#LMS891809), under that Part
 
 **work-based training** means systematic training and assessment (including apprenticeship training) in the skills characteristic of, or likely to be valuable to, persons engaged in an industry (or 2 or more industries) that is provided to persons engaged in that industry (or those industries)—
 
@@ -946,7 +971,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **workforce development council** means a workforce development council established under [section 363](#LMS253764).
 
-(2) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (a)(ii) of the definition of domestic tertiary student in subsection (1).
+(2) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student or paragraph (a)(ii) of the definition of domestic tertiary student in subsection (1).
 
 (3) Regulations under subsection (2) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
@@ -957,6 +982,8 @@ The purpose of this Act is to establish and regulate an education system that—
 - (a) usually lives in a household that includes the student’s father and mother; or
 - (b) usually spends approximately equal time in 2 or more households; or
 - (c) does not usually live in a household.
+
+(4A) For the purposes of [Part 4A](#LMS891809) and [Part 5](#LMS892178) of Schedule 1, **iwi or Māori** includes an organisation, an entity, or a body authorised to act on behalf of the iwi or Māori constituency concerned.
 
 (5) For the purposes of [subpart 2](#LMS172343) of Part 5 (apart from [section 456](#LMS172307)), the definition of institution in subsection (1) includes any government training establishment, registered establishment, relevant school, workforce development council, or other body, except that—
 
@@ -975,7 +1002,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (a) any estate or interest in any land, including all rights of occupation of land or buildings:
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights in them:
 - (c) all livestock, products from livestock, and crops:
-- (d) all financial products within the meaning of the Financial Markets Conduct Act 2013:
+- (d) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, planning rights, water rights, and clean air licences, and all applications for and objections against applications for those rights:
 - (f) all patents, trade marks, designs, copyright, and other intellectual property rights whether enforceable by Act or rule of law:
 - (g) goodwill, and any business undertaking:
@@ -1105,6 +1132,9 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **approved training scheme**: repealed, on 1 August 2022, by [section 6(3)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **award** paragraph (a): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **award** paragraph (b): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **category A wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 10(1) **category B wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 10(1) **category C wānanga**: inserted, on 23 August 2023, by [section 5(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **code**: amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **code administrator**: amended, on 1 August 2022, by [section 6(4)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **consensual methods**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1112,6 +1142,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **council** paragraph (b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **Directory of Assessment Standards**: repealed, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Directory of Assessment and Skill Standards**: inserted, on 1 August 2022, by [section 6(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **domestic student** paragraph (b): amended, on 23 August 2023, by [section 19(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **domestic student** paragraph (c): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **domestic tertiary student** paragraph (a)(iii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **DRS operator**: amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1120,6 +1151,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **excluded early childhood service**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **free kindergarten association**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **institution** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **Kura Kaupapa Māori**: inserted, on 23 August 2023, by [section 19(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **listed skill standard**: amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **micro-credential**: inserted, on 1 August 2022, by [section 6(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Minister**: amended, on 1 August 2022, by [section 6(6)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1139,11 +1171,15 @@ The purpose of this Act is to establish and regulate an education system that—
 - Section 10(1) **teaching position** paragraph (c): amended, on 1 August 2022, by [section 6(10)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **Te Tauihu o Ngā Wānanga**: inserted, on 23 August 2023, by [section 19(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(1) **tertiary education organisation** paragraph (c)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **training package**: repealed, on 1 August 2022, by [section 6(11)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(1) **training scheme**: repealed, on 1 August 2022, by [section 6(12)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(1) **wānanga**: replaced, on 23 August 2023, by [section 5(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS861961) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 10(2): amended, on 23 August 2023, by [section 19(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(3A): inserted, on 1 August 2022, by [section 6(13)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 10(4A): inserted, on 23 August 2023, by [section 19(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823941) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 10(5): replaced, on 1 August 2022, by [section 6(14)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(10)(c): amended, on 1 August 2022, by [section 6(15)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 10(10A): inserted, on 1 August 2022, by [section 6(16)](../2022/38-education-and-training-amendment-act-2022.md#LMS608006) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -1487,7 +1523,7 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 (1) This section applies if [section 64](../2019/58-legislation-act-2019.md#DLM7298339) of the Legislation Act 2019 is relied on to incorporate material by reference in criteria prescribed under [section 636(2)(b)](#LMS171321) or [637(2)(b)](#LMS171328) of this Act.
 
-(2) Despite [section 65](../2019/58-legislation-act-2019.md#DLM7298340) of the Legislation Act 2019, clause 1 of [Schedule 2](../2019/58-legislation-act-2019.md#DLM7298598) of that Act (which is about consultation) does not apply in relation to the incorporation of that material.
+(2) Despite [section 65](../2019/58-legislation-act-2019.md#DLM7298340) of the Legislation Act 2019, [clause 1](../2019/58-legislation-act-2019.md#DLM7298599) of Schedule 2 of that Act (which is about consultation) does not apply in relation to the incorporation of that material.
 
 <details><summary>Amendment history</summary>
 
@@ -1636,7 +1672,7 @@ The parent of a child has a right to enter the premises of a licensed early chil
 
 A person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a right of entry conferred by [section 27](#LMS171342).
 
-1989 No 80 s 319H
+1989 No 80 [s 319H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS171359"></a>
 
@@ -1931,7 +1967,7 @@ While an exemption certificate granted under [section 38](#LMS176208) or [39](#L
 
 (5) A certificate granted under subsection (1)(c) may not specify an expiry day more than 7 school days after the day on which it is granted.
 
-(6) When a certificate granted under subsection (1)  expires, the Secretary may issue another in its place.
+(6) When a certificate granted under subsection (1) expires, the Secretary may issue another in its place.
 
 (7) The Secretary may cancel a certificate issued under subsection (1).
 
@@ -1953,7 +1989,7 @@ While an exemption certificate granted under [section 38](#LMS176208) or [39](#L
 
 #### 46 Secretary may require enrolment of certain children at distance school
 
-(1) The Secretary may, by notice in writing, require the parent of a student who holds an exemption certificate issued under section 44 or who has been directed under [section 82(1)](#LMS177665) to enrol the student at a distance school to—
+(1) The Secretary may, by notice in writing, require the parent of a student who holds an exemption certificate issued under [section 44](#LMS176213) or who has been directed under [section 82(1)](#LMS177665) to enrol the student at a distance school to—
 
 - (a) enrol the student at a distance school specified in the notice; and
 - (b) ensure that the student does the work of the course in which the student is enrolled.
@@ -1993,9 +2029,9 @@ While an exemption certificate granted under [section 38](#LMS176208) or [39](#L
   - (ii) notify the parent concerned in writing of the result of the request and the reasons for it:
 - (c) a parent who is dissatisfied with the result of the reconsideration may, by a request in writing to the Secretary, require the result to be sent to an arbitrator.
 
-(5) A direction takes effect immediately, and section 37(2) applies accordingly, if—
+(5) A direction takes effect immediately, and [section 37(2)](#LMS171368) applies accordingly, if—
 
-- (a) a request has been made under subsection (4)(c) in respect of the result of the reconsideration by the Secretary of a direction under section 37(1); and
+- (a) a request has been made under subsection (4)(c) in respect of the result of the reconsideration by the Secretary of a direction under [section 37(1)](#LMS171368); and
 - (b) 1 month after the Secretary notified the parent concerned of the name of a person who is to represent the Secretary in the appointment of an arbitrator, the Secretary's representative and a nominee of the parent have not appointed an arbitrator.
 
 (6) If a parent makes a request under subsection (4)(c), the following provisions apply:
@@ -2016,7 +2052,7 @@ While an exemption certificate granted under [section 38](#LMS176208) or [39](#L
 - (j) on receiving written submissions from the parent or 21 days after notifying the parent (whichever comes first), the arbitrator must tell the parent and the Secretary when and where the arbitrator is to hear the matter:
 - (k) the parent (or a nominee), a representative of the parent, the Secretary (or a nominee), and a representative of the Secretary may take part in the hearing and may require the student concerned to be present:
 - (l) except as provided in this subsection, the arbitrator is to decide how the hearing is to proceed:
-- (m) if, at the hearing, the parent of the student concerned produces evidence about the student that was not available to the Secretary when the Secretary reconsidered the relevant direction or refusal to come to an agreement under section 37(1),—
+- (m) if, at the hearing, the parent of the student concerned produces evidence about the student that was not available to the Secretary when the Secretary reconsidered the relevant direction or refusal to come to an agreement under [section 37(1)](#LMS171368),—
   - (i) the arbitrator may not consider that evidence and must refer the case back to the Secretary:
   - (ii) the Secretary must reconsider the decision that was the subject of the arbitration, and subsection (4) applies to the Secretary's decision under this subparagraph with any necessary modifications:
 - (n) subject to paragraph (m), after the hearing, the arbitrator must confirm the Secretary's decision or direct the Secretary to make a different decision:
@@ -2284,7 +2320,7 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 
 #### 63 Cohort entry policy
 
-(1) A State school may adopt or revoke a cohort entry policy after complying with the requirements of section 65.
+(1) A State school may adopt or revoke a cohort entry policy after complying with the requirements of [section 65](#LMS204520).
 
 (2) A cohort entry policy must—
 
@@ -2391,7 +2427,7 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 (3) A person may not be enrolled at a distance school unless—
 
 - (a) the school’s board is satisfied that the person's enrolment meets the criteria fixed under subsection (1) (if any); or
-- (b) the person is entitled under section 33 to free education at a State school and the Secretary has directed the distance school’s board to enrol the person.
+- (b) the person is entitled under [section 33](#LMS171365) to free education at a State school and the Secretary has directed the distance school’s board to enrol the person.
 
 (4) The Secretary may not give a direction under subsection (3)(b) unless satisfied that the only State school that the person can conveniently attend is a distance school.
 
@@ -2402,7 +2438,7 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 (7) The board of a distance school must cancel the enrolment if it is satisfied that—
 
 - (a) a person's enrolment at a distance school does not meet the criteria fixed under subsection (1) (if any); and
-- (b) a direction under subsection (3)(b)  has not been made in respect of the person relating to the school.
+- (b) a direction under subsection (3)(b) has not been made in respect of the person relating to the school.
 
 (8) The board of a distance school may delegate the task of being satisfied that enrolments meet or do not meet the criteria fixed under subsection (1) (if any) to the principal.
 
@@ -2762,7 +2798,7 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 
 (1) The board of a State school from which a student has ever been excluded or expelled may refuse to enrol the student at the school (unless, in the case of an exclusion, the Secretary has lifted the exclusion under [section 82(1)(a)](#LMS177665)).
 
-(2) Subject to [section 82(1)(b)](#LMS177665), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under [section 81 or 83](#LMS177664)) from another State school.
+(2) Subject to [section 82(1)(b)](#LMS177665), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under [section 81](#LMS177664) or [83](#LMS176233)) from another State school.
 
 (3) The Secretary may, in the case of a student who has turned 16 years, direct the board of another State school (other than a State integrated school) to enrol a student at the school if—
 
@@ -2983,6 +3019,18 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 (2) This section overrides [sections 92](#LMS176239) and [93](#LMS177671).
 
 1989 No 80 [s 350A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<a id="LMS894687"></a>
+
+#### 94A Appointment of chief executive of Te Aho o Te Kura Pounamu
+
+The chief executive of Te Aho o Te Kura Pounamu is appointed for a term of not more than 5 years, but may be reappointed for 1 or more terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 23 August 2023, by [section 20](../2023/45-education-and-training-amendment-act-2023.md#LMS823943) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS177673"></a>
 
@@ -3242,7 +3290,7 @@ The board of a State school and the managers of a private school must obtain Pol
 - (a) returned to the student; or
 - (b) passed to another person or agency, as appropriate.
 
-(8) A teacher or an authorised staff member who exercises a power under this section must comply with any rules made under section 113.
+(8) A teacher or an authorised staff member who exercises a power under this section must comply with any rules made under [section 113](#LMS177699).
 
 1989 No 80 [s 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -3303,7 +3351,7 @@ The board of a State school and the managers of a private school must obtain Pol
 
 (2) Nothing in [section 106](#LMS176259) or [107](#LMS177686) permits a teacher or an authorised staff member to have a dog with them for the purpose of exercising a power under that section.
 
-(3) The powers set out in [sections 106](#LMS176259) and [107](#LMS177686) may not be exercised in relation to 2 or more students together unless the teacher or authorised staff member has reasonable grounds to believe that each student has an item specified in [section 106(1)](#LMS176259) or a harmful item on or about their person, or in any bag or other container under their control.
+(3) The powers set out in [sections 106](#LMS176259) and [107](#LMS177686) may not be exercised in relation to 2 or more students together unless the teacher or authorised staff member has reasonable grounds to believe that each student has an item specified in section 106(1) or a harmful item on or about their person, or in any bag or other container under their control.
 
 (4) Subsection (1) does not limit or affect [section 81](#LMS177664) or [83](#LMS176233), or [sections 41](../1961/43-crimes-act-1961.md#DLM328259), [48](../1961/43-crimes-act-1961.md#DLM328268), and [59](../1961/43-crimes-act-1961.md#DLM328291) of the Crimes Act 1961.
 
@@ -3395,13 +3443,19 @@ The board of a State school and the managers of a private school must obtain Pol
 
 #### 115 When State schools must be open
 
-State schools must be open and closed for instruction in accordance with [Schedule 21](#LMS176167) and any regulations made under this Act.
+State schools must be open and closed for instruction in accordance with regulations made under [section 638](#LMS171547).
+
+<details><summary>Amendment history</summary>
+
+- Section 115: amended, on 23 August 2023, by [section 21](../2023/45-education-and-training-amendment-act-2023.md#LMS823944) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS171541"></a>
 
 #### 116 Communities of learning for State schools
 
-The Minister may approve, and the Secretary may enter into an agreement with, a community of learning in accordance with Schedule 5.
+The Minister may approve, and the Secretary may enter into an agreement with, a community of learning in accordance with [Schedule 5](#LMS176168).
 
 1989 No 80 [s 71C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -3578,7 +3632,7 @@ Other provisions relating to boards are set out in the following schedules:
 - (a) is accordingly a legal entity separate from its members, office holders, employees, and the Crown; and
 - (b) continues in existence until it is dissolved in accordance with this Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 2
+1989 No 80 Schedule 6 [cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS177726"></a>
 
@@ -3590,7 +3644,7 @@ Other provisions relating to boards are set out in the following schedules:
 
 (3) Under [section 130](#LMS171553), the school’s principal is the board's chief executive in relation to the school's control and management.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 4
+1989 No 80 Schedule 6 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS284391"></a>
 
@@ -3600,7 +3654,7 @@ Other provisions relating to boards are set out in the following schedules:
 
 (2) Before making a bylaw, the board must consult its staff, its students (to the extent that the board considers appropriate), and the school community regarding the proposed bylaw.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 18
+1989 No 80 Schedule 6 [cl 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS274508"></a>
 
@@ -3630,7 +3684,7 @@ Other provisions relating to boards are set out in the following schedules:
 - (d) if the school is a member of a community of learning that has a community of learning agreement under [clause 2](#LMS177719) of Schedule 5, comply with its obligations under the agreement; and
 - (e) comply with all of its other obligations under this or any other Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 5
+1989 No 80 Schedule 6 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS177728"></a>
 
@@ -3638,7 +3692,7 @@ Other provisions relating to boards are set out in the following schedules:
 
 A board may, in accordance with this Act, appoint, suspend, and dismiss school staff.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 6
+1989 No 80 Schedule 6 [cl 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3679,7 +3733,7 @@ A board may, in accordance with this Act, appoint, suspend, and dismiss school s
 
 (2) Subsection (1) is subject to this Act, any other enactment, and the general law of New Zealand.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 13
+1989 No 80 Schedule 6 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS177732"></a>
 
@@ -3693,7 +3747,7 @@ A board may, in accordance with this Act, appoint, suspend, and dismiss school s
 
 (4) A board may do an act under this section only for the purpose of performing its functions.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 14
+1989 No 80 Schedule 6 [cl 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS177735"></a>
 
@@ -3701,7 +3755,7 @@ A board may, in accordance with this Act, appoint, suspend, and dismiss school s
 
 A board must take all reasonable steps to ensure that the policies and practices for its school reflect New Zealand’s cultural diversity.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 16
+1989 No 80 Schedule 6 [cl 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS262217"></a>
 
@@ -3729,7 +3783,7 @@ A board must take all reasonable steps to ensure that the policies and practices
 
 (4) The annual financial statements must be in the form (if any) determined by the Secretary after consultation with the Auditor-General.
 
-(5) The annual financial statements must be accompanied by a statement of responsibility that complies with section 155 of the Crown Entities Act 2004 but that is signed by the chair of the board and the principal instead of 2 members.
+(5) The annual financial statements must be accompanied by a statement of responsibility that complies with [section 155](../2004/115-crown-entities-act-2004.md#DLM330557) of the Crown Entities Act 2004 but that is signed by the chair of the board and the principal instead of 2 members.
 
 (6) The requirements of this section and [section 135](#LMS177764) as to annual financial statements also apply to a Crown entity subsidiary of a board as if the subsidiary were a board and with all necessary modifications.
 
@@ -3799,7 +3853,7 @@ A board must ensure that its annual report is available to the public on an Inte
 
 (6) The annually updated sections of a 2022 school charter must be updated no later than a date fixed by the Secretary.
 
-2017 No 20 s 158
+2017 No 20 [s 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 <a id="LMS262280"></a>
 
@@ -3956,7 +4010,7 @@ A board must ensure that its strategic plan and annual implementation plan are a
 
 (2) Subsection (1) does not limit any discretion of a court to grant relief in respect of a minor or technical breach.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 20
+1989 No 80 Schedule 6 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS325619"></a>
 
@@ -3981,7 +4035,7 @@ A board must ensure that its strategic plan and annual implementation plan are a
   - (ii) the purchase, leasing, or sale of, or other dealings with, property; or
   - (iii) the employment, or engagement of the services, of a person.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 21
+1989 No 80 Schedule 6 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS325620"></a>
 
@@ -3989,7 +4043,7 @@ A board must ensure that its strategic plan and annual implementation plan are a
 
 It is irrelevant to the validity of an act that the act is not, or may not be, in the best interests of a board.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 22
+1989 No 80 Schedule 6 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS325621"></a>
 
@@ -4007,7 +4061,7 @@ It is irrelevant to the validity of an act that the act is not, or may not be, i
 
 (3) Nothing in this section affects a person’s right to apply, in accordance with the law, for judicial review.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 23
+1989 No 80 Schedule 6 [cl 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS325622"></a>
 
@@ -4020,7 +4074,7 @@ It is irrelevant to the validity of an act that the act is not, or may not be, i
 
 (2) However, subsection (1) applies only if the act or omission was (as far as the board member’s involvement is concerned) in good faith in the performance or intended performance of the functions of the board.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 24
+1989 No 80 Schedule 6 [cl 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 ### Financial and property matters and application of Crown Entities Act 2004
 
@@ -4030,7 +4084,7 @@ It is irrelevant to the validity of an act that the act is not, or may not be, i
 
 A board must perform its functions and exercise its powers in a way that is financially responsible.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 25
+1989 No 80 Schedule 6 [cl 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289485"></a>
 
@@ -4046,7 +4100,7 @@ A board must perform its functions and exercise its powers in a way that is fina
 
 (5) If the board does not comply with a direction, it may be dismissed under [section 171(1)(i)](#LMS171555).
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cls 26, 27
+1989 No 80 Schedule 6 [cls 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289486"></a>
 
@@ -4060,11 +4114,11 @@ A board must perform its functions and exercise its powers in a way that is fina
   - (i) a debt security denominated in New Zealand dollars that is issued by a registered bank, or by any other entity, that satisfies a credit-rating test that is specified in regulations made under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004 or a notice in the *Gazette* published by the Minister of Finance; or
   - (ii) a public security; or
 - (b) otherwise than as provided in—
-  - (i) any regulations made under Part 4 of that Act; or
+  - (i) any regulations made under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of that Act; or
   - (ii) any approval given jointly by the Minister of Education and the Minister of Finance; or
   - (iii) this Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 28
+1989 No 80 Schedule 6 [cl 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289487"></a>
 
@@ -4074,11 +4128,11 @@ A board must perform its functions and exercise its powers in a way that is fina
 
 (2) Under [sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [162](../2004/115-crown-entities-act-2004.md#DLM330567) of that Act, a board may not borrow from any person, or amend the terms of any borrowing, otherwise than as provided in—
 
-- (a) any regulations made under Part 4 of that Act; or
+- (a) any regulations made under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of that Act; or
 - (b) any approval given jointly by the Minister of Education and the Minister of Finance; or
 - (c) this Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 29
+1989 No 80 Schedule 6 [cl 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289488"></a>
 
@@ -4086,7 +4140,7 @@ A board must perform its functions and exercise its powers in a way that is fina
 
 A board may not delegate any power to borrow money that it may have under [section 160](../2004/115-crown-entities-act-2004.md#DLM330565) or [162](../2004/115-crown-entities-act-2004.md#DLM330567) of the Crown Entities Act 2004.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 30
+1989 No 80 Schedule 6 [cl 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289489"></a>
 
@@ -4094,13 +4148,13 @@ A board may not delegate any power to borrow money that it may have under [secti
 
 (1) [Sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [163](../2004/115-crown-entities-act-2004.md#DLM330568) of the Crown Entities Act 2004 apply.
 
-(2) Under [sections 160](../2004/115-crown-entities-act-2004.md#DLM330565)and [163](../2004/115-crown-entities-act-2004.md#DLM330568) of that Act, a board may not, with or without security, give a guarantee to, or indemnify, another person otherwise than as provided in—
+(2) Under [sections 160](../2004/115-crown-entities-act-2004.md#DLM330565) and [163](../2004/115-crown-entities-act-2004.md#DLM330568) of that Act, a board may not, with or without security, give a guarantee to, or indemnify, another person otherwise than as provided in—
 
-- (a) any regulations made under Part 4 of that Act; or
+- (a) any regulations made under [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of that Act; or
 - (b) any approval given jointly by the Minister of Education and the Minister of Finance; or
 - (c) this Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 31
+1989 No 80 Schedule 6 [cl 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289490"></a>
 
@@ -4114,7 +4168,7 @@ A board may not delegate any power to borrow money that it may have under [secti
 - (b) any approval given jointly by the Minister of Education and the Minister of Finance; or
 - (c) this Act.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 32
+1989 No 80 Schedule 6 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289491"></a>
 
@@ -4132,15 +4186,15 @@ A board may not delegate any power to borrow money that it may have under [secti
 
 (6) If the school for which a gift was given closes, the Minister must direct that the gift should apply to another school.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 33
+1989 No 80 Schedule 6 [cl 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS289492"></a>
 
 #### 160 Real property
 
-Except as provided in section 159, a board may not acquire an interest in land, or any licence to occupy any land or premises, without the consent of the Minister.
+Except as provided in [section 159](#LMS289491), a board may not acquire an interest in land, or any licence to occupy any land or premises, without the consent of the Minister.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 34
+1989 No 80 Schedule 6 [cl 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS325634"></a>
 
@@ -4154,7 +4208,7 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 (2) Terms and conditions under subsection (1)—
 
 - (a) may apply to any land and buildings occupied by a board (regardless of who owns the property); but
-- (b) to the extent that it applies to the board of a State integrated school, is subject to Schedule 6 and to the integration agreement for the time being in force between the Minister and the proprietor of the school.
+- (b) to the extent that it applies to the board of a State integrated school, is subject to [Schedule 6](#LMS176174) and to the integration agreement for the time being in force between the Minister and the proprietor of the school.
 
 (3) Terms and conditions under subsection (1) may include standards of maintenance, standards of capital works, and minimum safety and health requirements.
 
@@ -4174,7 +4228,7 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 - (b) the terms and conditions were part of the lease; and
 - (c) the Crown had empowered the Secretary to exercise the Crown’s powers concerning the lease.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 35
+1989 No 80 Schedule 6 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -4219,7 +4273,7 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 (5) In relation to a State integrated school, this section applies subject to [Schedule 6](#LMS176174) and to any integration agreement in force between the Minister and the proprietor of the school.
 
-1989 No 80 [Schedule 6](#LMS176174) cl 36
+1989 No 80 Schedule 6 [cl 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -4264,7 +4318,7 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 (7) In this section, **agreement** means an agreement, other than a lease or a licence to occupy under [section 162](#LMS325635), between a board and any other person for the use of land, buildings, or facilities occupied by the board.
 
-1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 37
+1989 No 80 Schedule 6 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -4384,7 +4438,7 @@ A board, by resolution, may specify additional standards of conduct for its memb
 
 (1) Every board member must comply with any code issued under [section 166](#LMS267651).
 
-(2) However, if a conflict between a standard in a code issued under [section 166](#LMS267651) (or in a code augmented under [section 167](#LMS267703)) and a standard in a code issued under [section 485](#LMS172220) arises, the standard in the code issued under [section 485](#LMS172220) prevails.
+(2) However, if a conflict between a standard in a code issued under [section 166](#LMS267651) (or in a code augmented under [section 167](#LMS267703)) and a standard in a code issued under [section 485](#LMS172220) arises, the standard in the code issued under section 485 prevails.
 
 <a id="LMS267704"></a>
 
@@ -4804,10 +4858,18 @@ This subpart concerns—
   - (iv) composite school:
 - (b) the following types of State schools:
   - (i) ordinary State school:
-  - (ii) designated character school, including Kura Kaupapa Māori:
+  - (ii) designated character school:
+  - (iia) Kura Kaupapa Māori:
   - (iii) State integrated school:
   - (iv) specialist school:
   - (v) distance school.
+
+<details><summary>Amendment history</summary>
+
+- Section 189(b)(ii): replaced, on 23 August 2023, by [section 22](../2023/45-education-and-training-amendment-act-2023.md#LMS823945) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 189(b)(iia): inserted, on 23 August 2023, by [section 22](../2023/45-education-and-training-amendment-act-2023.md#LMS823945) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS171678"></a>
 
@@ -4940,7 +5002,7 @@ This subpart concerns—
 
 (5) A distance school may deliver education through any medium, including digital technology.
 
-(6) The school that was, immediately before the commencement of the Education Amendment Act 1989, a correspondence school is to be treated as having been—
+(6) The school that was, immediately before the commencement of the [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md), a correspondence school is to be treated as having been—
 
 - (a) established under [section 190](#LMS171678) as a composite school; and
 - (b) designated under subsection (1) as a distance school.
@@ -5050,11 +5112,48 @@ This subpart concerns—
 
 #### 201 Kura Kaupapa Māori
 
-(1) When establishing a State school as a designated character school under [sections 204](#LMS278599) and [205](#LMS278600), the Minister may also designate that designated character school as a Kura Kaupapa Māori.
+(1) When establishing a State school, the Minister may, by notice in the *Gazette*, designate the school as a Kura Kaupapa Māori.
 
-(2) The Minister may establish a school as a Kura Kaupapa Māori in accordance with this section only.
+(2) The Minister may, in the Minister’s absolute discretion, refuse to establish a school as Kura Kaupapa Māori.
 
-1989 No 80 [ss 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [155C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+(3) The Minister may not establish a school under this section unless satisfied that—
+
+- (a) te reo Māori is to be the main language of instruction at the school:
+- (b) the school is to operate in accordance with Te Aho Matua:
+- (c) it is desirable for students whose parents want them to do so to get such an education:
+- (d) students at the school are to receive an education of a kind that differs significantly from the education they would receive at an ordinary State school.
+
+(4) A Kura Kaupapa Māori may have other special characteristics that give it a particular character (its **special characteristics**).
+
+(5) The Minister may not establish a State school as a Kura Kaupapa Māori unless the Minister has first consulted te kaitiaki o Te Aho Matua on the ability of the school to operate in accordance with Te Aho Matua.
+
+(6) A notice under subsection (1) must—
+
+- (a) specify the name of the school, which must at all times begin with the words “Te Kura Kaupapa Māori o”; and
+- (b) state that the school will operate in accordance with Te Aho Matua; and
+- (c) summarise any special characteristics of the school; and
+- (d) specify the constitution of the board of the school.
+
+(7) After consultation with the board, the Minister may from time to time, by notice in the *Gazette*, amend the name of the school (but not so as to omit the words “Te Kura Kaupapa Māori o”), its special characteristics, or the constitution of the board.
+
+(8) The board of a school established under this section must ensure that—
+
+- (a) te reo Māori is the principal language of instruction at the school; and
+- (b) the school operates in accordance with Te Aho Matua.
+
+(9) The board may refuse to enrol any person whose parents do not accept that the school operates in accordance with Te Aho Matua.
+
+(10) The Secretary must, by written notice to a Kura Kaupapa Māori, fix a maximum roll of the school, and the board must ensure that the number of students enrolled at the school is not more than the maximum roll.
+
+(11) Except as provided in this section, [clause 16](#LMS177660) of Schedule 20, and any regulations made under this Act regarding enrolment schemes for Kura Kaupapa Māori, this Act applies to every Kura Kaupapa Māori as if it were not a Kura Kaupapa Māori.
+
+1989 No 80 [s 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201: replaced, on 23 August 2023, by [section 23](../2023/45-education-and-training-amendment-act-2023.md#LMS823948) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS177838"></a>
 
@@ -5077,11 +5176,17 @@ This subpart concerns—
 
 #### 203 Protection of term Kura Kaupapa Māori
 
-(1) A registered school may not use the term Kura Kaupapa Māori in its name unless the school is established under [section 204](#LMS278599).
+(1) A registered school may not use the term Kura Kaupapa Māori in its name unless the school is established under [section 201](#LMS177837).
 
 (2) Subsection (1) does not apply to a registered school that, immediately before the commencement of this section, is not established under [section 201](#LMS177837) but uses the term Kura Kaupapa Māori in its name.
 
 1989 No 80 [s 155F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 203(1): amended, on 23 August 2023, by [section 24](../2023/45-education-and-training-amendment-act-2023.md#LMS823949) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS278599"></a>
 
@@ -5093,69 +5198,59 @@ This subpart concerns—
 
 (3) The Minister may not establish a school as a designated character school unless satisfied that, if the school is established,—
 
-- (a) for a school that is also to be designated as a Kura Kaupapa Māori under [section 201](#LMS177837),—
-  - (i) te reo Māori is to be the main language of instruction at the school; and
-  - (ii) the school is to operate in accordance with Te Aho Matua:
-- (b) for any other type of designated character school, the school is to have a character that is in some specific way or ways different from the character of ordinary State schools (its **different character**):
-- (c) for any designated character school, it is desirable for students whose parents want them to do so to get such an education:
-- (d) for any designated character school, students at the school are to receive an education of a kind that differs significantly from the education they would get at an ordinary State school.
+- (a) the school is to have a character that is in some specific way or ways different from the character of ordinary State schools (its **different character**):
+- (b) it is desirable for students whose parents want them to do so to get such an education:
+- (c) students at the school are to receive an education of a kind that differs significantly from the education they would receive at an ordinary State school.
 
-(4) The Minister may not also designate a designated character school as a Kura Kaupapa Māori unless the Minister has first consulted te kaitiaki o Te Aho Matua on the ability of the school to operate in accordance with Te Aho Matua.
+(4) The board of a designated character school must ensure that—
 
-(5) The board of a designated character school must ensure,—
+- (a) the aims, purposes, and objectives of the school’s different character are set out in the school’s strategic plan; and
+- (b) the school operates consistently with its different character.
 
-- (a) for a Kura Kaupapa Māori, that—
-  - (i) te reo Māori is the principal language of instruction at the school; and
-  - (ii) the school operates in accordance with Te Aho Matua:
-- (b) for any other type of designated character school, that—
-  - (i) the aims, purposes, and objectives of the school’s different character are set out in the school’s strategic plan; and
-  - (ii) the school operates consistently with its different character.
+(5) A board of a designated character school may refuse to enrol students whose parents do not accept that the school operates consistently with its different character.
 
-(6) A designated character school that is a Kura Kaupapa Māori may have other special characteristics that give it a particular character (its **special characteristics**).
+(6) The Secretary must, by written notice to a designated character school, fix a maximum roll of the school, and the board must ensure that the number of students enrolled at the school is not more than the maximum roll.
 
-(7) The Secretary must, by written notice to a designated character school, fix a maximum roll of the school, and the board must ensure that the number of students enrolled at the school is not more than the maximum roll.
-
-(8) A board of a designated character school may refuse to enrol students whose parents do not accept,—
-
-- (a) for a Kura Kaupapa Māori, that the school operates in accordance with Te Aho Matua:
-- (b) for any other type of designated character school, that the school operates consistently with its different character.
-
-(9) Except as provided in this section, [clause 16](#LMS177660) of Schedule 20, and any regulations made under this Act regarding enrolment schemes for designated character schools, this Act applies to every designated character school as if it were not a designated character school.
+(7) Except as provided in this section, [clause 16](#LMS177660) of Schedule 20, and any regulations made under this Act regarding enrolment schemes for designated character schools, this Act applies to every designated character school as if it were not a designated character school.
 
 1989 No 80 [s 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 204: replaced, on 23 August 2023, by [section 25](../2023/45-education-and-training-amendment-act-2023.md#LMS823953) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS278600"></a>
 
 #### 205 Process for establishing designated character schools
 
-(1) The Minister may, by notice in the *Gazette* when establishing a State school, designate the school as a designated character school and (if applicable) also designate a school as a Kura Kaupapa Māori.
+(1) The Minister may, by notice in the *Gazette*, when establishing a State school, designate the school as a designated character school.
 
-(2) Before doing so, the Minister must be satisfied of the matters in [section 204(3)](#LMS278599) and have undertaken consultation under [section 204(4)](#LMS278599).
+(2) Before doing so, the Minister must be satisfied of the matters in [section 204(3)](#LMS278599).
 
-(3) The notice establishing a designated character school must,—
+(3) The notice establishing a designated character school must—
 
-- (a) for a Kura Kaupapa Māori,—
-  - (i) specify the name of the school, which must at all times begin with the words “Te Kura Kaupapa Māori o”; and
-  - (ii) state that the school will operate in accordance with Te Aho Matua; and
-  - (iii) summarise any other special characteristics of the school:
-- (b) for any other type of designated character school, describe the different character of the school (as defined in [section 204(3)(b)](#LMS278599)):
-- (c) for any designated character school, state the constitution of the school’s board.
+- (a) describe the different character of the school (as defined in [section 204(3)(a)](#LMS278599)):
+- (b) state the constitution of the school’s board.
 
-(4) The notice establishing a designated character school that is not a Kura Kaupapa Māori may also name a body that has a special affiliation with the school or has responsibility for the different character of the school.
+(4) The notice establishing a designated character school may also name a body that has a special affiliation with the school or has responsibility for the different character of the school.
 
 (5) The Minister may, after consultation with the board of a designated character school, by notice in the *Gazette*,—
 
-- (a) for a Kura Kaupapa Māori,—
-  - (i) amend the name of the school (but not so as to omit the words “Te Kura Kaupapa Māori o”):
-  - (ii) amend the summary of special characteristics of the school:
-- (b) for any other type of designated character school,—
-  - (i) amend the description of the different character of the school:
-  - (ii) name a body that has a special affiliation with the school or has responsibility for the different character of the school:
-- (c) for any designated character school, amend the statement of the constitution of the board.
+- (a) amend the description of the different character of the school:
+- (b) name a body that has a special affiliation with the school or has responsibility for the different character of the school:
+- (c) amend the statement of the constitution of the board.
 
-(6) The Minister must consult any body named under subsection (4) or (5)(b)(ii) before amending the description of the school’s different character.
+(6) The Minister must consult any body named under subsection (4) or (5)(b) before amending the description of the school’s different character.
 
 1989 No 80 [s 156AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 205: replaced, on 23 August 2023, by [section 25](../2023/45-education-and-training-amendment-act-2023.md#LMS823953) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS176302"></a>
 
@@ -5226,7 +5321,7 @@ This subpart concerns—
 - (b) suggest amendments to it; or
 - (c) direct that it should not proceed.
 
-(5) If the Solicitor-General directs that it should not proceed, the matter may be dealt with under the Charitable Trusts Act 1957.
+(5) If the Solicitor-General directs that it should not proceed, the matter may be dealt with under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795).
 
 (6) If, within 90 days of being notified of a scheme, the Solicitor-General does not suggest amendments to it or direct that it should not proceed, the Solicitor-General is to be treated as having approved the scheme.
 
@@ -5260,10 +5355,10 @@ This subpart concerns—
 - (b) declaring a school to be a single-sex school or a co-educational school under [section 191(1)](#LMS176296):
 - (c) determining under [section 194(1)](#LMS177831) that a primary school is to be or cease to be a contributing school:
 - (d) limiting the education given at a composite school under [section 195](#LMS177832):
-- (e) changing the classification of a school under section 198(1):
+- (e) changing the classification of a school under [section 198(1)](#LMS177834):
 - (f) closing a school under [section 199](#LMS177835):
 - (g) redesignating, or removing a designation from, a school under [section 200](#LMS177836):
-- (h) merging a school or schools with another under section 206.
+- (h) merging a school or schools with another under [section 206](#LMS176302).
 
 (3) Subsection (2)(f) and (h) does not apply if the relevant boards have already been consulted on a closure or merger option as part of a review of the provision of schooling in a particular area.
 
@@ -5414,7 +5509,7 @@ In this subpart, **serious dispute** means a dispute between a student and the b
 - (b) in the case of a student aged under 16 years, the student and a parent, guardian, or full-time caregiver of the student:
 - (c) in the case of a student aged under 16 years and who is in care—
   - (i) the student and a guardian of the student; or
-  - (ii) the student and the chief executive, person, body, or organisation referred to in section 7(4) of the Oranga Tamariki Act 1989 (or their nominated representative) who has the custody or care of the student.
+  - (ii) the student and the chief executive, person, body, or organisation referred to in [section 7(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Oranga Tamariki Act 1989 (or their nominated representative) who has the custody or care of the student.
 
 (2) However, an application may be made only if, before making the application, the applicant has given the board an opportunity to resolve the dispute by agreement and—
 
@@ -6008,7 +6103,7 @@ An institution must ensure that prospective students receive, before enrolment i
 
 - (a) all fees associated with their programmes; and
 - (b) the class or lecture materials, books, special clothing, safety equipment, tools, and other items that are or may be required by the institution to be bought or provided by students enrolled in each programme of study or training; and
-- (c) any fee fixed under section 256(1)(b) that must be paid to the institution for the provision of student services.
+- (c) any fee fixed under [section 256(1)(b)](#LMS202221) that must be paid to the institution for the provision of student services.
 
 1989 No 80 [s 228A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -6082,7 +6177,7 @@ A person may not exert undue influence on any student or prospective student wit
 
 #### 263 Complaints regarding undue influence
 
-(1) A student or prospective student who believes on reasonable grounds that a person has exerted undue influence in breach of section 262 may lodge a complaint with the relevant institution’s council.
+(1) A student or prospective student who believes on reasonable grounds that a person has exerted undue influence in breach of [section 262](#LMS202279) may lodge a complaint with the relevant institution’s council.
 
 (2) A complaint must be in writing and specify the grounds on which the person believes that undue influence has been exerted.
 
@@ -6154,9 +6249,15 @@ A person may not exert undue influence on any student or prospective student wit
 
 #### 266 Object
 
-The object of the provisions of this Act relating to institutions is to give them as much independence and freedom to make academic, operational, and management decisions as is consistent with the nature of the services they provide, the efficient use of national resources, the national interest, and the demands of accountability.
+The object of the provisions of this Act relating to institutions, including those established under [Part 4A](#LMS891809), is to give them as much independence and freedom to make academic, operational, and management decisions as is consistent with the nature of the services they provide, the efficient use of national resources, the national interest, and the demands of accountability.
 
 1989 No 80 [s 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 266: amended, on 23 August 2023, by [section 6](../2023/45-education-and-training-amendment-act-2023.md#LMS823877) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS202276"></a>
 
@@ -6209,12 +6310,12 @@ The object of the provisions of this Act relating to institutions is to give the
     - (D) they are a repository of knowledge and expertise:
     - (E) they accept a role as critic and conscience of society; and
   - (ii) that—
-    - (A) a university is characterised by a wide diversity of teaching and research, especially at a higher level, that maintains, advances, disseminates, and assists the application of knowledge, develops intellectual independence, and promotes community learning:
-    - (B) a wānanga is characterised by teaching and research that maintains, advances, and disseminates knowledge and develops intellectual independence, and assists the application of knowledge regarding ahuatanga Māori (Māori tradition) according to tikanga Māori (Māori custom).
+    - (A) a university is characterised by a wide diversity of teaching and research, especially at a higher level, that maintains, advances, disseminates, and assists the application of knowledge, develops intellectual independence, and promotes community learning.
+    - (B) *\[Repealed\]*
 
-(2A) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) In the case of a wānanga, the Minister may, on the recommendation of its council, change the name of the wānanga by notice published in the *Gazette*.
+(3) *\[Repealed\]*
 
 (4) In the case of a university, its name may be changed if the procedure set out in subsections (5) to (7) is followed.
 
@@ -6238,7 +6339,10 @@ The object of the provisions of this Act relating to institutions is to give the
 
 <details><summary>Amendment history</summary>
 
-- Section 268(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 268(2)(d)(ii)(B): repealed, on 23 August 2023, by [section 7(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823878) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 268(3): inserted, as section 268(2A), on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 268(3) subsection number: replaced, on 23 August 2023, by [section 7(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823878) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 268(3): repealed, on 23 August 2023, by [section 7(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823878) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -6309,21 +6413,42 @@ An Order in Council establishing an institution must make provision for determin
 
 #### 271 Institutions to be governed by councils
 
+**Te Pūkenga—New Zealand Institute of Skills and Technology**
+
 (1) The governing body of Te Pūkenga—New Zealand Institute of Skills and Technology is its council, the members of which are appointed under [section 320](#LMS253373).
 
-(2) The governing body of every other institution is its council constituted in accordance with this Part.
+**Wānanga**
 
-(3) A reference in any enactment to the council or other governing body of an institution referred to in subsection (2) must be construed as a reference to the council of the institution.
+(2) The governing body of a wānanga that is a Crown entity is its council constituted in accordance with—
 
-(4) Subject to [section 283(2)](#LMS202325), all acts or things done in the name of, or on behalf of, an institution with the authority of, or of a delegate of, the council or the chief executive are to be treated as being done by the institution.
+- (a) this Part; or
+- (b) the order establishing the wānanga under [Part 4A](#LMS891809); or
+- (c) the order made under [clause 90(1)](#LMS892149) of Schedule 1 reconstituting the council of the wānanga.
 
-(5) [Schedule 11](#LMS261210) provides for the constitution, appointment and operation of councils of institutions, and related matters.
+(3) The governing body of a wānanga that is not a Crown entity is its council constituted in accordance with—
 
-1989 No 80 [s 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (a) the order establishing the wānanga under [Part 4A](#LMS891809); or
+- (b) the order made under [clause 94(2)](#LMS892155) of Schedule 1 converting a wānanga that is a Crown entity to a wānanga that is not a Crown entity.
+
+**Other institutions**
+
+(4) The governing body of every other institution is its council constituted in accordance with this Part.
+
+**References to, and actions of, councils**
+
+(5) A reference in any enactment to the council or other governing body of an institution referred to in subsections (2) to (4) must be construed as a reference to the council of the institution.
+
+(6) Subject to [section 283(2)](#LMS202325), all acts or things done in the name of, or on behalf of, an institution with the authority of, or of a delegate of, the council or the chief executive are to be treated as being done by the institution.
+
+**Further provisions relating to councils**
+
+(7) [Part 4A](#LMS891809) provides for the constitution, appointment, and operation of councils of certain wānanga, and for related matters.
+
+(8) [Schedule 11](#LMS261210) provides for the constitution, appointment, and operation of councils of Te Pūkenga—New Zealand Institute of Skills and Technology and other institutions, and for related matters.
 
 <details><summary>Amendment history</summary>
 
-- Section 271(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 271: replaced, on 23 August 2023, by [section 8](../2023/45-education-and-training-amendment-act-2023.md#LMS823880) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -6331,7 +6456,7 @@ An Order in Council establishing an institution must make provision for determin
 
 #### 272 Incorporation
 
-(1) Each university or wānanga established under [section 268](#LMS202213), and Te Pūkenga—New Zealand Institute of Skills and Technology as continued by [section 314](#LMS253318), is a body corporate with perpetual succession and is capable of—
+(1) Each university or wānanga established under [section 268](#LMS202213), Te Pūkenga—New Zealand Institute of Skills and Technology as continued by [section 314](#LMS253318), and each wānanga established under [Part 4A](#LMS891809), is a body corporate with perpetual succession and is capable of—
 
 - (a) holding real and personal property; and
 - (b) suing and being sued; and
@@ -6343,7 +6468,7 @@ An Order in Council establishing an institution must make provision for determin
 
 <details><summary>Amendment history</summary>
 
-- Section 272(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 272(1): amended, on 23 August 2023, by [section 9](../2023/45-education-and-training-amendment-act-2023.md#LMS823881) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -6443,7 +6568,7 @@ An Order in Council establishing an institution must make provision for determin
 
 - (a) has been removed as a council member of an institution of any kind; or
 - (b) is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
-- (c) is a person in respect of whom a personal order has been made under the Protection of Personal and Property Rights Act 1988 that reflects adversely on their —
+- (c) is a person in respect of whom a personal order has been made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) that reflects adversely on their —
   - (i) competence to manage their own affairs in relation to their property; or
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare; or
 - (d) is a bankrupt—
@@ -6612,7 +6737,7 @@ The functions of an institution’s council are—
 - (b) in the case of an institution that incorporates another institution or other institutions under [section 270(4)](#LMS202215), functions characteristic of institutions of the class to which the incorporating institution belongs and functions characteristic of institutions of the class or classes to which the incorporated institution or institutions belong; or
 - (c) functions of a kind that, in the opinion of the institution’s council,—
   - (i) may conveniently, and without disadvantage to the performance of those characteristic functions, be performed in association with those functions; and
-  - (ii) are appropriate for institutions of the class to which the institution belongs or, in the case of an institution that incorporates another institution or other institutions under section 270(4), are appropriate for institutions of the classes represented in the institution.
+  - (ii) are appropriate for institutions of the class to which the institution belongs or, in the case of an institution that incorporates another institution or other institutions under [section 270(4)](#LMS202215), are appropriate for institutions of the classes represented in the institution.
 
 (3) Subsection (1)(b) to (e) does not limit subsection (1)(a).
 
@@ -6727,7 +6852,7 @@ The functions of an institution’s council are—
 
 (3) The person to whom any functions or powers are delegated under this section may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred on that person directly by this Act (subject to any general or special directions given or conditions imposed by the council).
 
-(4) A delegation to a committee under subsection (1)(b)  must be treated as a delegation to the persons constituting the committee.
+(4) A delegation to a committee under subsection (1)(b) must be treated as a delegation to the persons constituting the committee.
 
 (5) This section applies to the academic committee of an institution (established under [clause 18(2)](#LMS202321) of Schedule 11) as if—
 
@@ -7015,7 +7140,7 @@ A commissioner appointed under [section 290](#LMS202333) is not personally liabl
 
 #### 297 Bank accounts
 
-(1) An institution’s council may establish, maintain, and operate bank accounts in the name of the institution at any registered bank or any registered building society with which a Crown entity may establish, maintain, or operate a bank account under section [158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004.
+(1) An institution’s council may establish, maintain, and operate bank accounts in the name of the institution at any registered bank or any registered building society with which a Crown entity may establish, maintain, or operate a bank account under [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) of the Crown Entities Act 2004.
 
 (2) As soon as practicable after receiving any money, the council must pay it into one of the institution’s bank accounts.
 
@@ -7159,11 +7284,11 @@ The money of an institution may be applied only—
 - (a) applies, with all necessary modifications, to institutions and, accordingly, every institution must invest in the same manner as the Treasury invests money under that section; but
 - (b) does not apply in respect of any investment made by an institution in the financial products of a related entity.
 
-(5) An instruction issued by the Minister of Finance under section 80A of the Public Finance Act 1989 does not apply to an institution.
+(5) An instruction issued by the Minister of Finance under [section 80A](../1989/44-public-finance-act-1989.md#DLM163153) of the Public Finance Act 1989 does not apply to an institution.
 
 (6) The financial year of an institution is an academic year.
 
-(7) The council members of an institution are the board for the purposes of the Crown Entities Act 2004.
+(7) The council members of an institution are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 1989 No 80 [s 203](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -7191,7 +7316,8 @@ The money of an institution may be applied only—
 - (e) an account of the extent to which the council has developed programmes to attract students from groups in the community that are—
   - (i) under-represented in the institution’s student body; or
   - (ii) disadvantaged in terms of their ability to attend the institution; and
-- (f) in the case of an institution that has a plan, a statement of service performance for that financial year reporting on the performance of the institution as compared with the proposed outcomes described in that plan.
+- (f) in the case of an institution that has a plan, a statement of service performance for that financial year reporting on the performance of the institution as compared with the proposed outcomes described in that plan; and
+- (g) in the case of an institution that is a university or a wānanga, a statement of the number of employees or former employees of the university or wānanga who, in their capacity as employees, received remuneration of $100,000 or more (including compensation or other benefits) in the year to which the report relates and the number of those employees or former employees in each bracket of remuneration in $10,000 increments.
 
 (5) [Section 156](../2004/115-crown-entities-act-2004.md#DLM330558) of the Crown Entities Act 2004 applies to institutions and, for that purpose, is to be read as referring to a statement of service performance under subsection (4)(f).
 
@@ -7201,9 +7327,18 @@ The money of an institution may be applied only—
 
 (8) The first report by an institution's council must extend to operations during the part of the academic year before the council became the governing body of the institution.
 
-(9) In this section, **parent Crown entity** has the same meaning as in section 8 of the Crown Entities Act 2004.
+(9) In this section, **parent Crown entity** has the same meaning as in [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004.
+
+(10) For the purposes of subsection (4)(g), **employees** includes the chief executive appointed by the council of the university or wānanga.
 
 1989 No 80 [s 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 306(4)(g): inserted, on 23 August 2023, by [section 26(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823954) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 306(10): inserted, on 23 August 2023, by [section 26(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823954) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS202354"></a>
 
@@ -7506,7 +7641,7 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 
 (2) A person is not eligible for appointment under subsection (1) if—
 
-- (a) the person is subject to a property order under the Protection of Personal and Property Rights Act 1988; or
+- (a) the person is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (b) a personal order has been made under that Act in respect of the person that reflects adversely on their—
   - (i) competence to manage their own affairs in relation to their property; or
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare; or
@@ -7621,12 +7756,15 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 - (a) the day on which the member’s appointment takes effect; and
 - (b) the term for which the member is appointed.
 
+(3) If a member’s term of office expires before their successor is appointed, the member continues in office until their successor’s appointment takes effect.
+
 1989 No 80 [s 222J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 323(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 323(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 323(3): inserted, on 23 August 2023, by [section 27](../2023/45-education-and-training-amendment-act-2023.md#LMS823955) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -8331,9 +8469,9 @@ A private training establishment must be registered before it can provide an app
 - (b) whether the person was a governing member of a registered establishment that was closed, sold due to insolvency, or taken over; and
 - (c) whether the person has been convicted of any offence involving fraud, violence, or dishonesty, or any offence against this Act or [section 352](../2009/51-immigration-act-2009.md#DLM1441160) of the Immigration Act 2009; and
 - (d) whether the person is a defendant in proceedings in respect of an offence described in paragraph (c); and
-- (e) whether the person was adjudicated bankrupt under the Insolvency Act 2006; and
+- (e) whether the person was adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); and
 - (f) whether the person has been prohibited from being a director or promoter of, or being concerned or taking part in the management of,—
-  - (i) a company under the Companies Act 1993; or
+  - (i) a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
   - (ii) any other body corporate; and
 - (g) whether the person has failed to disclose any material conflict of interest as required under [section 344(2)(c)(i)](#LMS202425); and
 - (h) any other matter that NZQA considers relevant.
@@ -8425,7 +8563,7 @@ Every registered establishment must pay NZQA an annual registration fee of an am
 
 #### 351 Effect of cancellation
 
-(1) Cancellation of registration under [section 350](#LMS202434) or [459(6)(a)](#LMS172315) takes effect on the date specified by NZQA in the notice given under [section 350(4)](#LMS202434) (the **cancellation date**).
+(1) Cancellation of registration under [section 350](#LMS202434) or [459(6)(a)](#LMS172315) takes effect on the date specified by NZQA in the notice given under section 350(4) (the **cancellation date**).
 
 (2) If the registration of a registered establishment is cancelled under [section 350](#LMS202434) or [459(6)(a)](#LMS172315), the following apply from the cancellation date:
 
@@ -8739,7 +8877,7 @@ Training agreements and apprenticeship training agreements are part of the emplo
   - (iv) state the additional functions (if any) conferred on the workforce development council by the Minister in accordance with [section 366(1)(l)](#LMS267770); and
 - (b) may—
   - (i) outline the means by which the 1 or more specified industries covered by the workforce development council may engage with the council in relation to the performance or exercise of its functions, duties, or powers; and
-  - (ii) prescribe matters relating to the workforce development council’s use of its assets, including any assets allocated to the council from a transitional ITO under clause 57 of Schedule 1 or to any other industry body; and
+  - (ii) prescribe matters relating to the workforce development council’s use of its assets, including any assets allocated to the council from a transitional ITO under [clause 57](#LMS275872) of Schedule 1 or to any other industry body; and
   - (iii) impose conditions on the performance or exercise of the workforce development council’s functions, duties, or powers; and
   - (iv) provide for any other matters that are necessary or desirable to clarify the governance arrangements of the workforce development council.
 
@@ -9135,7 +9273,7 @@ In exercising or performing, in relation to a matter concerning an apprentice, a
 
 #### 381 Purpose of levy
 
-The purpose of [sections 382 to 385](#LMS253774) and [Schedules 16](#LMS280935) and 17 is to enable the imposition of a training levy on the members of an industry, payable to a workforce development council, if a ballot of those members shows sufficient support for the imposition of the levy.
+The purpose of [sections 382 to 385](#LMS253774) and [Schedules 16](#LMS280935) and [17](#LMS253987) is to enable the imposition of a training levy on the members of an industry, payable to a workforce development council, if a ballot of those members shows sufficient support for the imposition of the levy.
 
 1989 No 80 [s 500](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
 
@@ -9490,6 +9628,869 @@ A private training establishment that contravenes [section 343](#LMS202422) comm
 
 1989 No 80 [s 292B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS891809"></a>
+
+## Part 4A Wānanga
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891769"></a>
+
+#### 398A Outline of Part 4A
+
+(1) This Part, which concerns wānanga, is divided into 4 subparts.
+
+(2) [Subpart 1](#LMS891773) deals with various preliminary matters.
+
+(3) [Subpart 2](#LMS891778) concerns the administration of category A wānanga.
+
+(4) [Subpart 3](#LMS891797) concerns the administration of category B wānanga.
+
+(5) [Subpart 5](#LMS891808) concerns the disestablishment of wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Section 398A: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891770"></a>
+
+#### 398B Purpose of Part 4A
+
+The purpose of this Part is to provide for the establishment, modification, and administration of wānanga in a manner that gives effect to the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) and supports Māori-Crown relationships and, in particular, that—
+
+- (a) better reflects the unique characteristics, functions, and purposes of wānanga in the tertiary education system for delivering the best possible education outcomes for ākonga; and
+- (b) recognises the interests of iwi or Māori in ensuring the effective governance and administration of wānanga; and
+- (c) enables direct accountability to iwi or Māori for the performance of wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Section 398B: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891773"></a>
+
+### Subpart 1 Preliminary matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891771"></a>
+
+#### 398C Application
+
+(1) This Part applies to a wānanga that—
+
+- (a) is established on or after the date on which this Part commences; or
+- (b) existed immediately before the date on which this Part commences, and on or after that date—
+  - (i) reconstitutes its governance or administration to become a category A wānanga; or
+  - (ii) converts to a category B wānanga.
+
+**Provisions that do not apply to category A wānanga and category B wānanga**
+
+(2) On or after commencement of this Part,—
+
+- (a) the following provisions of this Act do not apply to a category A wānanga or category B wānanga:
+  - (i) [section 268](#LMS202213) (establishment of institutions):
+  - (ii) [section 269](#LMS202214) (constitutions of institutions):
+  - (iii) [section 270](#LMS202215) (disestablishment of institutions):
+  - (iv) [section 573](#LMS172551) (effect of the disestablishment of institutions):
+- (b) the following provisions of this Act do not apply to councils of category A wānanga or category B wānanga:
+  - (i) [section 275](#LMS267891) (constitution to provide for membership of councils):
+  - (ii) [section 276](#LMS267892) (membership of councils):
+  - (iii) [section 277](#LMS267893) (disqualifications):
+  - (iv) [section 278](#LMS267894) (appointment criteria):
+  - (v) [section 279](#LMS267895) (statutes relating to appointments):
+
+**Provisions that do not apply to category A wānanga**
+
+- (c) the following provisions in [Schedule 11](#LMS261210) of this Act do not apply to a category A wānanga:
+  - (i) [clause 1](#LMS267889) (constitutions of councils of new institutions):
+  - (ii) [clause 2](#LMS267890) (amendment of constitution):
+  - (iii) [clause 3](#LMS267897) (limit on number of occasions on which members may be appointed):
+  - (iv) [clause 6](#LMS267900) (term of office):
+  - (v) [clause 9](#LMS267903) (casual vacancies):
+  - (vi) [clause 12](#LMS267907) (removal of members):
+  - (vii) [clause 13](#LMS267908) (process for removal):
+  - (viii) [clause 15](#LMS267910) (chairpersons and deputy chairpersons):
+  - (ix) [clause 16](#LMS267911) (meetings of councils):
+  - (x) [clause 18](#LMS202321) (determination of policy):
+
+**Provisions that do not apply to category B wānanga**
+
+- (d) the following provisions of this Act do not apply to a category B wānanga:
+  - (i) [section 273](#LMS202287) (common seals):
+  - (ii) [section 274](#LMS202288) (methods of contracting):
+  - (iii) [section 280](#LMS202319) (functions of councils):
+  - (iv) [section 281](#LMS202320) (duties of councils):
+  - (v) [section 282(4) to (7)](#LMS202324) (powers of institutions):
+  - (vi) [section 287](#LMS202329) (criteria for risk assessment of institutions (other than Te Pūkenga—New Zealand Institute of Skills and Technology)):
+  - (vii) [section 288](#LMS202331) (institutions to provide information to TEC if required):
+  - (viii) [section 289](#LMS202332) (ministerial appointment of Crown observers for institutions):
+  - (ix) [sections 290 to 293](#LMS202333) (ministerial dissolution of councils and appointments and processes to appoint commissioners):
+  - (x) [section 294](#LMS202338) (duties of chief executives):
+  - (xi) [section 295](#LMS202339) (delegation of functions and powers of chief executives):
+  - (xii) [section 296](#LMS258700) (further provisions applying to delegation):
+  - (xiii) [section 297](#LMS202342) (bank accounts):
+  - (xiv) [section 298](#LMS202343) (accounts to be kept):
+  - (xv) [section 300](#LMS202345) (gifts):
+  - (xvi) [section 305](#LMS202350) (institutions are Crown entities):
+  - (xvii) [section 306](#LMS202352) (annual reports):
+  - (xviii) [section 307](#LMS202354) (requirements to prepare statements or reports):
+  - (xix) [section 308](#LMS202355) (availability of annual reports for inspection):
+  - (xx) [section 597](#LMS242159) (good employer principles):
+  - (xxi) [section 602](#LMS267851) (duty to act independently):
+  - (xxii) [section 603](#LMS267852) (appointments on merit):
+  - (xxiii) [section 604](#LMS267853) (notification of vacancies):
+  - (xxiv) [section 608](#LMS242160) (chief executives of institutions):
+  - (xxv) [section 609](#LMS267858) (appointment of chief executives):
+  - (xxvi) [section 610](#LMS267859) (reappointment of chief executives):
+  - (xxvii) [section 611](#LMS267860) (conditions of employment of chief executives):
+  - (xxviii) [section 612](#LMS267861) (removal from office):
+  - (xxix) [Schedule 11](#LMS261210) (council procedures).
+
+**Provisions that apply to category A wānanga, category B wānanga, and category C wānanga**
+
+(3) Despite anything in subsection (1), the following sections of this Part apply to category A wānanga, category B wānanga, and category C wānanga:
+
+- (a) [section 398B](#LMS891770) (purpose of [Part 4A](#LMS891809)):
+- (b) [section 398D](#LMS891772) (what wānanga are (characteristics)):
+- (c) [section 398Y](#LMS891800) (disestablishing wānanga):
+- (d) [section 398Z](#LMS891801) (effect of disestablishing wānanga):
+- (e) [section 398ZA](#LMS891802) (disestablished wānanga and their councils cease to exist):
+- (f) [section 398ZB](#LMS891803) (entitlements of certain persons for certain awards):
+- (g) [section 398ZC](#LMS891804) (vesting of property of disestablished wānanga):
+- (h) [section 398ZD](#LMS891805) (treatment of certain contracts, instruments, and proceedings):
+- (i) [section 398ZE](#LMS891806) (continuation of disestablished wānanga for certain purposes):
+- (j) [section 398ZF](#LMS891807) (restriction on subsequent distribution of surplus assets).
+
+**Relationship of this Part with other provisions**
+
+(4) If a provision in this Part conflicts with a provision in [subpart 3](#LMS202419) of Part 4 or [Schedule 11](#LMS261210), the provision in this Part prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 398C: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891772"></a>
+
+#### 398D What wānanga are (characteristics)
+
+Wānanga are institutions that—
+
+- (a) Māori, primarily iwi, have been instrumental in establishing; and
+- (b) are concerned with a wide diversity of teaching and intellectual endeavour (including research) that is—
+  - (i) closely interdependent; and
+  - (ii) associated with higher learning; and
+- (c) are kaitiaki of mātauranga Māori, te reo Māori, and tikanga Māori within the tertiary education sector; and
+- (d) have a role in the promotion and maintenance of social, spiritual, cultural, political, and economic well-being in the community; and
+- (e) follow practices that are consistent with mātauranga Māori and tikanga Māori at all levels of governance and operations; and
+- (f) accept a role as a critic and conscience of society from a mātauranga Māori, te reo Māori, and tikanga Māori perspective; and
+- (g) position themselves within the networks of indigenous tertiary institutions across the world and contribute to the setting of international indigenous standards of teaching and intellectual endeavour, including research.
+
+<details><summary>Amendment history</summary>
+
+- Section 398D: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891778"></a>
+
+### Subpart 2 Administration of category A wānanga
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891774"></a>
+
+#### 398E Establishment of category A wānanga
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, establish a category A wānanga.
+
+(2) Before making a recommendation to establish a wānanga under subsection (1), the Minister must—
+
+- (a) seek advice from NZQA on education quality assurance matters and consider any advice given; and
+- (b) seek advice from Te Tauihu o Ngā Wānanga on whether the proposed wānanga would have the characteristics of a wānanga, and take that advice into account; and
+- (c) consult iwi or Māori who are instrumental in its establishment, and take their views into account; and
+- (d) consult other persons or bodies that the Minister thinks fit; and
+- (e) be satisfied that any additional functions and purposes of the proposed wānanga and of its council specified under subsection (3)(f) are consistent with the characteristics of a wānanga; and
+- (f) be satisfied that the establishment of the proposed wānanga is in the interests of the tertiary education system and the nation as a whole.
+
+(3) An order made under subsection (1) must do all of the following:
+
+- (a) revoke and replace a previous order, if any, establishing the wānanga; and
+- (b) state the name of the wānanga; and
+- (c) provide for determining the people who are to constitute the wānanga; and
+- (d) set out the governance arrangements for the council of the wānanga, including the constitution of the council and arrangements for the appointment, suspension, and removal of members; and
+- (e) set out the procedures for conducting meetings of the council; and
+- (f) specify any functions and purposes of the wānanga and its council that are in addition to any functions and purposes of an institution or its council set out in this Act; and
+- (g) specify the manner in which policies of the wānanga are to be determined; and
+- (h) provide for the establishment and membership of an academic committee to advise the council on matters relating to courses of study or training, awards, and other academic matters; and
+- (i) provide for any other matters that are necessary or desirable—
+  - (i) for the good governance of the wānanga; or
+  - (ii) to clarify the arrangements for the administration of the wānanga.
+
+(4) An order made under subsection (1) may do 1 or both of the following:
+
+- (a) set out by way of preamble the historical background to the establishment of the wānanga and any Crown acknowledgments:
+- (b) impose conditions on the performance or exercise of the powers of the wānanga.
+
+(5) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 398E: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891775"></a>
+
+#### 398F Appointment of council members
+
+When appointing members to the council of a category A wānanga, the council, or any other person or body making the appointments, must appoint people who (in the opinion of the council, person, or body making the appointment)—
+
+- (a) have relevant knowledge, skills, or experience; and
+- (b) are likely to be able to fulfil their individual duties to the council; and
+- (c) together with the other members of the council, are capable of undertaking its responsibilities, duties, and functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 398F: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891776"></a>
+
+#### 398G Certain people ineligible to be appointed
+
+A person is not eligible for appointment to the council of a category A wānanga if—
+
+- (a) the person is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (b) a personal order has been made under that Act in respect of the person that reflects adversely on their—
+  - (i) competence to manage their own affairs in relation to their property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare; or
+- (c) the person has been adjudicated bankrupt and has not obtained an order of discharge, or their order of discharge has been suspended for a term that has not yet expired or is subject to any conditions that have not yet been fulfilled; or
+- (d) the person has been removed from office as a member of the council of any institution.
+
+<details><summary>Amendment history</summary>
+
+- Section 398G: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891777"></a>
+
+#### 398H Statutes relating to appointment
+
+(1) The council of a category A wānanga may make statutes relating to the appointment of members under its constitution.
+
+(2) The statutes may—
+
+- (a) provide for direct appointment by the council of a member chosen by the council; or
+- (b) require the council to appoint a member—
+  - (i) of a stated description; or
+  - (ii) holding a stated office; or
+  - (iii) nominated by a stated person or body or by a person or body of a stated description; or
+  - (iv) elected by people of a stated description.
+
+(3) To the extent that the statutes require the council to appoint—
+
+- (a) a member elected by people of a stated description, they must also provide for the processes by which elections must be held and their results must be determined:
+- (b) a member nominated by a stated person or body or a body of a stated description, they must also provide for the process by which nominations may be called for and must be considered.
+
+(4) For an appointment under a statute providing for any of the matters set out in subsection (2)(b), [section 398F](#LMS891775) is complied with if, when making the statute concerned, the council is satisfied that compliance with the statute is likely to result in the appointment of a person who—
+
+- (a) has relevant knowledge, skills, or experience; and
+- (b) is likely to be able to fulfil the person’s individual duties to the council; and
+- (c) together with the other members of the council, is capable of undertaking its responsibilities, functions, and duties.
+
+(5) This section does not limit [section 284](#LMS202326).
+
+<details><summary>Amendment history</summary>
+
+- Section 398H: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891797"></a>
+
+### Subpart 3 Administration of category B wānanga
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891780"></a>
+
+#### 398I Establishment of category B wānanga
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, establish a category B wānanga.
+
+(2) Before making a recommendation to establish a wānanga under subsection (1), the Minister must do all of the following:
+
+- (a) seek advice from NZQA on education quality assurance matters and consider any advice given; and
+- (b) seek advice from Te Tauihu o Ngā Wānanga on whether the proposed wānanga would have the characteristics of a wānanga and take that advice into account; and
+- (c) consult iwi or Māori instrumental in its establishment; and
+- (d) consult other persons or bodies that the Minister thinks fit; and
+- (e) be satisfied that—
+  - (i) the functions and purposes of the proposed wānanga and its council are consistent with the characteristics of a wānanga; and
+  - (ii) the accountability arrangements set out in subsection (3)(g) and (h) are sufficient for the effective governance and administration of the wānanga; and
+- (f) be satisfied that the person or body identified under subsection (3)(g) as the iwi or Māori to whom the wānanga is accountable—
+  - (i) accepts responsibility for ensuring that the wānanga and its council are accountable; and
+  - (ii) has access to the skills and resources reasonably necessary to ensure that the wānanga and its council are accountable; and
+- (g) be satisfied that the establishment of the proposed wānanga is in the interests of the tertiary education system and the nation as a whole.
+
+(3) An order made under subsection (1) must do all of the following:
+
+- (a) state the name of the wānanga; and
+- (b) specify the people who are to constitute the wānanga; and
+- (c) set out the governance arrangements for the council of the wānanga, including the constitution of the council and arrangements for the appointment, suspension, and removal of members; and
+- (d) specify the functions, duties, and purposes of the wānanga and its council; and
+- (e) set out the procedures for conducting the meetings of the council; and
+- (f) specify the collective and individual duties of the members of the council and the manner in which members will be accountable for the performance of their duties; and
+- (g) specify the iwi or Māori to whom the wānanga is accountable for the effective governance and administration of the wānanga, and the things for which the wānanga is accountable (for example, the progress made towards achieving the purposes of the wānanga, the financial management of the wānanga, and the educational performance of the wānanga); and
+- (h) set out what the wānanga must do to ensure adequate accountability for the effective governance and administration of the wānanga, including—
+  - (i) requirements for the efficient and prudent financial management of the wānanga; and
+  - (ii) requirements for financial reporting and reporting on other matters, including (without limitation) requiring wānanga to prepare, in accordance with generally accepted accounting practice (within the meaning of [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013),—
+    - (A) a statement of service performance; and
+    - (B) annual financial statements; and
+  - (iii) the means by which risk to the operation and long-term viability of the wānanga is to be managed, including the range or type of interventions available to address those risks; and
+  - (iv) requirements for setting the long-term strategic direction and objectives of the wānanga in respect of the performance of its functions; and
+- (i) provide for the appointment of a chief executive, including—
+  - (i) the functions and duties of the chief executive; and
+  - (ii) the delegation of any functions or duties of the chief executive; and
+- (j) set out the requirements relating to the appointment of employees of the wānanga; and
+- (k) set out the things that the wānanga must do to ensure the fair and proper treatment of employees in all aspects of their employment; and
+- (l) require the wānanga to publish an annual report on an Internet site maintained by or on behalf of the wānanga; and
+- (m) require the annual report of the wānanga to include (without limitation) a statement of—
+  - (i) the number of employees or former employees of the wānanga who, in their capacity as employees, received remuneration of $100,000 or more (including compensation or other benefits) in the year to which the report relates; and
+  - (ii) the number of those employees or former employees in each bracket of remuneration in $10,000 increments.
+
+(4) An order made under subsection (1) may do all or any of the following:
+
+- (a) set out, by way of a preamble, the historical background to the establishment of the wānanga and any acknowledgements by the Crown:
+- (b) specify the means by which the council of the wānanga is to engage with the people who constitute the wānanga, and the iwi or Māori to whom the wānanga is accountable for its effective governance and administration:
+- (c) impose conditions on the performance or exercise of the functions, duties, or powers of the wānanga and its council:
+- (d) specify the manner in which policies of the wānanga are to be determined:
+- (e) provide for the establishment and membership of an academic committee to advise the council on matters relating to courses of study or training, awards, and other academic matters:
+- (f) provide for any other matters that are necessary or desirable—
+  - (i) for the good governance of the wānanga; or
+  - (ii) to clarify the arrangements for the administration of the wānanga.
+
+(5) For the purposes of subsection (3)(m), **employees** includes the chief executive appointed by the council of the wānanga.
+
+(6) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 398I: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891781"></a>
+
+#### 398J Appointment and nomination of council members
+
+When appointing or nominating members of the council of a category B wānanga, the council or any other person or body making the appointments or nominations must appoint or nominate people who (in the opinion of the council or other person or body making the appointment)—
+
+- (a) have relevant knowledge, skills, or experience; and
+- (b) are likely to be able to fulfil their individual duties to the council; and
+- (c) together with the other members of the council, are capable of undertaking its responsibilities, duties, and functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 398J: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891782"></a>
+
+#### 398K Certain people ineligible to be appointed
+
+A person is not eligible for appointment to the council of a category B wānanga if—
+
+- (a) the person is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (b) a personal order has been made under that Act in respect of the person that reflects adversely on their—
+  - (i) competence to manage their own affairs in relation to their property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare; or
+- (c) the person has been adjudicated bankrupt and has not obtained an order of discharge, or whose order of discharge has been suspended for a term that has not yet expired or is subject to any conditions that have not yet been fulfilled; or
+- (d) the person has been removed from office as a member of the council of any institution.
+
+<details><summary>Amendment history</summary>
+
+- Section 398K: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891783"></a>
+
+#### 398L Membership of more than 1 council
+
+A person who is a council member of a category B wānanga may be appointed as a council member of another institution (whether or not they are institutions of the same kind).
+
+<details><summary>Amendment history</summary>
+
+- Section 398L: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891784"></a>
+
+#### 398M Statutes relating to appointment
+
+(1) The council of a category B wānanga may make statutes relating to the appointment of members under its constitution.
+
+(2) The statutes may—
+
+- (a) provide for direct appointment by the council of a member chosen by the council; or
+- (b) require the council to appoint a member—
+  - (i) of a stated description; or
+  - (ii) holding a stated office; or
+  - (iii) nominated by a stated person or by a body or person of a stated description; or
+  - (iv) elected by people of a stated description.
+
+(3) To the extent that the statutes require the council to appoint—
+
+- (a) a member elected by people of a stated description, they must also provide for the processes by which elections must be held and their results must be determined:
+- (b) a member nominated by a stated person or body or a body of a stated description, they must also provide for the process by which nominations may be called for and must be considered.
+
+(4) For an appointment under a statute providing for any of the matters set out in subsection (2)(b), [section 398J](#LMS891781) is complied with if, when making the statute concerned, the council is satisfied that compliance with the statute is likely to result in the appointment of a person who—
+
+- (a) has relevant knowledge, skills, or experience; and
+- (b) is likely to be able to fulfil the person’s individual duties to the council; and
+- (c) together with the other members of the council, is capable of undertaking its responsibilities, functions, and duties.
+
+(5) This section does not limit [section 284](#LMS202326).
+
+<details><summary>Amendment history</summary>
+
+- Section 398M: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891785"></a>
+
+#### 398N Acts and proceedings not invalidated by certain defects
+
+No act or proceeding of the council, or any council committee, of a category B wānanga is invalidated by—
+
+- (a) a defect in the appointment of a council member or of the committee; or
+- (b) a defect in the nomination of a council member or committee for appointment as a council member; or
+- (c) a defect in the election of a council member or committee for appointment as a council member; or
+- (d) a disqualification of a council member or committee member; or
+- (e) a vacancy in the membership of the council or committee; or
+- (f) a defect in the convening of any meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 398N: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891786"></a>
+
+#### 398O Amendments to constitutions
+
+If the council of a category B wānanga recommends to the Minister that the constitution of the council be amended in a manner that complies with the requirements of the Order in Council establishing the wānanga, the Minister must amend the constitution in accordance with the recommendation by notice published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 398O: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891787"></a>
+
+#### 398P Application of Local Authorities (Members’ Interests) Act 1968
+
+The council of a category B wānanga is not a local authority for the purposes of the [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002).
+
+<details><summary>Amendment history</summary>
+
+- Section 398P: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891788"></a>
+
+#### 398Q Application of Public Records Act 2005
+
+An institution that is a category B wānanga is a public office for the purposes of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+
+2022 No 30 [s 28](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575511)
+
+<details><summary>Amendment history</summary>
+
+- Section 398Q: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891789"></a>
+
+#### 398R Application of Public Audit Act 2001
+
+(1) An institution that is a category B wānanga is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+(2) The wānanga must forward to the Auditor-General,—
+
+- (a) within 3 months after the end of each financial year,—
+  - (i) the annual financial statements of the wānanga; and
+  - (ii) the statement of service performance of the wānanga; and
+  - (iii) any other information that the Auditor-General has agreed, or is required, to audit; and
+- (b) the annual report of the wānanga in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (3)(b).
+
+(3) The Auditor-General must—
+
+- (a) audit the statements and information referred to in subsection (2)(a); and
+- (b) provide an audit report to the wānanga within 4 months after the end of each financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 398R: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891790"></a>
+
+#### 398S Office holders and employees are officials
+
+(1) This section applies to office holders and employees of a category B wānanga or a subsidiary that it owns solely or together with 1 or more other institutions or Crown entities.
+
+(2) Individuals working for the wānanga or its subsidiary as contractors or secondees and performing or exercising a function, duty, or power of the wānanga are to be treated as if they are employees.
+
+(3) This section also applies to a person who was formerly an employee or office holder in respect of any acts or omissions or decisions made while that person was an employee or office holder of the wānanga or its subsidiary.
+
+(4) A person to whom this section applies is an official for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
+
+(5) This section does not limit the meaning of official in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961.
+
+2004 No 115 [s 135](../2004/115-crown-entities-act-2004.md#DLM330503)
+
+<details><summary>Amendment history</summary>
+
+- Section 398S: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891792"></a>
+
+#### 398T Disclosure of interest
+
+(1) A council member of a category B wānanga, or a council committee member, who has an interest in a matter being considered or about to be considered by the council or the committee must, as soon as possible after the relevant facts have come to the member’s knowledge, disclose the nature of the interest at a meeting of the council or the committee.
+
+(2) A disclosure under subsection (1) must be recorded in the minutes of the meeting of the council or committee, and the member may not, unless the council decides otherwise,—
+
+- (a) be present during any deliberation of the council or the committee with respect to that matter; or
+- (b) take part in any decision of the council or the committee with respect to that matter.
+
+(3) For the purposes of this section, a person **has an interest in a matter** if, and only if, the matter relates to the conditions of service of the person as the chief executive or a member of the staff of the wānanga concerned or the person has any other direct or indirect pecuniary interest in the matter.
+
+1989 No 80 [s 175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 398T: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891794"></a>
+
+#### 398U Fees and allowances
+
+(1) A member of the council of a category B wānanga (other than the chief executive) may be paid fees at the rates, not exceeding the maximum rates fixed by the Minister in accordance with the fees framework, that the council determines.
+
+(2) A council member is entitled, in accordance with the fees framework, to be reimbursed, out of the funds of the wānanga, for actual and reasonable travelling and other expenses incurred in carrying out the member’s office as a member.
+
+(3) In this section, **fees framework** means the framework determined by the Government for the classification and remuneration of statutory and other bodies in which the Crown has an interest, including statutory entities and their subsidiaries and institutions.
+
+<details><summary>Amendment history</summary>
+
+- Section 398U: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891795"></a>
+
+#### 398V Personal liability of council members
+
+A council member of a category B wānanga is not personally liable for any act done or omitted by the council member or by the council—
+
+- (a) in good faith; and
+- (b) in the performance or intended performance of the functions of the wānanga or of the council.
+
+<details><summary>Amendment history</summary>
+
+- Section 398V: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891796"></a>
+
+#### 398W Trust property
+
+Despite anything to the contrary in this Act or any other enactment, any real or personal property held upon trust by a category B wānanga must be dealt with in accordance with the powers and duties of the wānanga as trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 398W: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891799"></a>
+
+### Subpart 4 Conversion to category B wānanga
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891798"></a>
+
+#### 398X Conversion of category A wānanga or category C wānanga to category B wānanga
+
+A category A wānanga or category C wānanga may be converted to a category B wānanga in accordance with [clauses 94 to 108](#LMS892155) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 398X: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891808"></a>
+
+### Subpart 5 Disestablishment of wānanga
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891800"></a>
+
+#### 398Y Disestablishing wānanga
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) disestablish a wānanga and provide for the distribution of its assets and liabilities:
+- (b) disestablish a wānanga and incorporate the disestablished wānanga into another wānanga or other institution, whether the wānanga or other institution is an existing wānanga or other institution or a new wānanga or other institution that is established for the purpose:
+- (c) provide for the distribution of the assets and liabilities of a wānanga that is to be disestablished.
+
+(2) Before making a recommendation, the Minister must—
+
+- (a) give to the council of the wānanga, and any other institution that the Minister considers is likely to be directly affected, written notice—
+  - (i) setting out the action that the Minister is considering whether to take and the reasons for that action; and
+  - (ii) inviting the council and institutions to make a written submission to the Minister in relation to the matter; and
+- (b) consult iwi or Māori instrumental in the establishment of the wānanga and take those views into account; and
+- (c) consult any other person or body that the Minister thinks fit; and
+- (d) publish, in the *Gazette*, the notices that the Minister thinks fit inviting members of the public to make written submissions in relation to the matter; and
+- (e) consider any submissions made within a reasonable period in response to the notices.
+
+(3) The Minister may not recommend the disestablishment of a category A wānanga or category C wānanga, or its disestablishment and incorporation into another wānanga or other institution, unless the Minister is satisfied—
+
+- (a) on reasonable grounds that there is good reason to do so; and
+- (b) that disestablishing the wānanga, or disestablishing the wānanga and incorporating the disestablished wānanga into another wānanga or other institution, is in the interests of the tertiary education system and the nation as a whole.
+
+(4) The Minister may not recommend the disestablishment of a category B wānanga, or its disestablishment and incorporation in another wānanga or other institution, unless—
+
+- (a) the iwi or Māori instrumental in the establishment of the wānanga has determined that there is good reason to do so; and
+- (b) the Minister is satisfied that disestablishing the wānanga, or disestablishing the wānanga and incorporating the disestablished wānanga in another wānanga or other institution, is in the interests of the tertiary education system and the nation as a whole; and
+- (c) the iwi, hapū, or Māori organisation that is primarily accountable for the wānanga is instrumental in the Minister’s disestablishment decision.
+
+(5) The Minister must specify in the recommendation the reasons for the proposed disestablishment of a wānanga or proposed disestablishment of a wānanga and its incorporation into another wānanga or other institution.
+
+(6) An order made under this section must,—
+
+- (a) in respect of the disestablishment of any wānanga, be consistent with the provisions of this Act regarding the distribution of assets and liabilities, including (without limitation) [sections 398ZC](#LMS891804) (vesting of property of disestablished wānanga) and [575A](#LMS894538) (taxes and duties where assets and liabilities of disestablished institution vested in iwi or Māori):
+- (b) in respect of the disestablishment of a category B wānanga,—
+  - (i) require the wānanga to provide a final report to the Minister; and
+  - (ii) specify the required content of the final report and the date or dates by which the contents of the report must be provided.
+
+(7) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 398Y: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891801"></a>
+
+#### 398Z Effect of disestablishing wānanga
+
+[Sections 398ZA to 398ZF](#LMS891802) apply if a wānanga is disestablished.
+
+<details><summary>Amendment history</summary>
+
+- Section 398Z: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891802"></a>
+
+#### 398ZA Disestablished wānanga and their councils cease to exist
+
+The disestablished wānanga and its council cease to exist.
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZA: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891803"></a>
+
+#### 398ZB Entitlements of certain persons for certain awards
+
+(1) A person who would, but for the disestablishment of the wānanga, have been entitled to be granted an award of the wānanga is entitled to be granted an equivalent award at—
+
+- (a) the institution into which the wānanga is incorporated; or
+- (b) any other institution that the Secretary directs.
+
+(2) A person who has partially completed a programme at the disestablished wānanga leading to an award is entitled—
+
+- (a) to enrol in a similar programme at—
+  - (i) the institution into which the wānanga is incorporated; or
+  - (ii) any other institution that the Secretary directs; and
+- (b) to be granted the status, and the credit for work performed at the disestablished wānanga, as the council of the institution referred to in paragraph (a)(i) or (ii), after consulting NZQA, thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZB: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891804"></a>
+
+#### 398ZC Vesting of property of disestablished wānanga
+
+(1) If the disestablished wānanga is, immediately upon its disestablishment, incorporated into another institution,—
+
+- (a) all real and personal property that, immediately before the disestablishment, was vested in the disestablished wānanga (including property held on trust) is vested in the other institution subject to all charges, encumbrances, estates, and interests, and any enactment, affecting that property; and
+- (b) the other institution becomes liable to pay and discharge all the debts, liabilities, and obligations of the disestablished institution that existed immediately before its disestablishment.
+
+(2) The following provisions apply to a category A wānanga or category C wānanga:
+
+- (a) if the disestablished wānanga is not immediately upon its disestablishment incorporated into another institution, all real and personal property that, immediately before the disestablishment, was vested in the council of the disestablished wānanga (including property held on trust) is vested in the Crown, subject to all charges, encumbrances, estates, or interests, and any enactment, affecting that property:
+- (b) despite paragraph (a), the Minister may, by written notice, direct that any of the following specified real or personal property of the wānanga is vested in the iwi or Māori concerned subject to all charges, encumbrances, estates, or interests, and any enactment, affecting that property:
+  - (i) property that is derived from the settlement of a claim under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) in relation to the wānanga:
+  - (ii) property that is gifted to the wānanga by iwi or Māori instrumental in the establishment of the wānanga:
+- (c) before issuing a direction under paragraph (b), the Minister must consult the iwi or Māori concerned and any other person or body the Minister thinks fit:
+- (d) the Minister is liable to pay and discharge all the debts, liabilities, and obligations of the council of the disestablished wānanga that existed immediately before its disestablishment other than in relation to any property vested in iwi or Māori under paragraph (b).
+
+(3) If any real or personal property that was held by a disestablished wānanga on trust vests in the Crown under subsection (2)(a), the Minister may appoint another institution or body to be the trustee of that property.
+
+(4) In the case of a category B wānanga, if the disestablished wānanga is not, immediately upon its disestablishment, incorporated into another institution,—
+
+- (a) all real and personal property that, immediately before the disestablishment, was vested in the council of the disestablished wānanga (including property held on trust) is vested in the iwi or Māori to whom the wānanga is accountable, subject to all charges, encumbrances, estates, or interests, and any enactment, affecting that property; and
+- (b) the iwi or Māori concerned become liable to pay and discharge all the debts, liabilities, and obligations of the council of the disestablished wānanga that existed immediately before its disestablishment.
+
+(5) If any real or personal property that was held by a disestablished wānanga on trust vests in an iwi or Māori under subsection (4)(a), the iwi or Māori concerned may appoint another institution or body to be the trustee of that property.
+
+(6) If any land vests in an institution, or in the Minister or iwi or Māori under this section, the Registrar-General of Land, on the deposit with the Registrar-General of the plans and documents that the Registrar-General may require, must make the entries in the register and generally do all the other things necessary to give full effect to this section.
+
+(7) If property is vested in iwi or Māori under this section, the iwi or Māori concerned are responsible for any obligations under [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 in relation to the vested land (as if they were a local authority).
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZC: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891805"></a>
+
+#### 398ZD Treatment of certain contracts, instruments, and proceedings
+
+Any contract or other instrument (other than a contract of, or instrument relating to, employment) subsisting, or any proceeding pending, immediately before the disestablishment of a wānanga to which the wānanga was a party has effect after the disestablishment as if—
+
+- (a) the institution into which the disestablished wānanga is incorporated or the Minister or iwi or Māori concerned is substituted for the disestablished wānanga as a party to the contract, other instrument, or proceeding; and
+- (b) any reference in the contract or other instrument, or in a pleading, affidavit, or other document in the proceeding, to the disestablished wānanga in its capacity as a party to the contract, other instrument, or proceeding is (except in relation to matters that occurred before the disestablishment) a reference to the wānanga in which the disestablished wānanga is incorporated or the Minister or iwi or Māori concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZD: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891806"></a>
+
+#### 398ZE Continuation of disestablished wānanga for certain purposes
+
+(1) Despite [section 398ZA,](#LMS891802) the council of a disestablished wānanga that was a Crown entity continues in existence for the purpose of complying, or facilitating compliance, with [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) of the Crown Entities Act 2004 and [section 306](#LMS202352) of this Act in relation to any academic year of the wānanga and,—
+
+- (a) if the wānanga is incorporated into another institution, the council of the other institution; or
+- (b) otherwise, the Secretary—
+
+must give to the council of the disestablished wānanga any assistance that the council requires for the purpose of complying with its obligations under those provisions and is responsible for paying any expenses incurred by the council (including remuneration and expenses of members of the council or governing body) in so complying.
+
+(2) Despite [section 398ZA](#LMS891802), the council of a disestablished wānanga that was a category B wānanga continues in existence for the purpose of complying, or facilitating compliance, with an order made under [section 398Y](#LMS891800).
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZE: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS891807"></a>
+
+#### 398ZF Restriction on subsequent distribution of surplus assets
+
+If a wānanga is disestablished, any surplus assets vested in the iwi or Māori concerned under [section 398ZC](#LMS891804) may only be used for a public or charitable purpose to advance Māori tertiary education.
+
+<details><summary>Amendment history</summary>
+
+- Section 398ZF: inserted, on 23 August 2023, by [section 10](../2023/45-education-and-training-amendment-act-2023.md#LMS823921) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
 <a id="LMS172492"></a>
 
 ## Part 5 Performance, funding, and support
@@ -9593,7 +10594,7 @@ A private training establishment that contravenes [section 343](#LMS202422) comm
 
 #### 403 Chief executive
 
-(1) TEC must appoint a chief executive in accordance with section 117 of the Crown Entities Act 2004.
+(1) TEC must appoint a chief executive in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
 
 (2) The chief executive may not be a member of TEC.
 
@@ -9619,12 +10620,27 @@ The chief executive of TEC must—
 
 #### 405 Chief executive must monitor and report on institutions
 
-The chief executive of TEC—
+(1) The chief executive of TEC—
 
 - (a) must, on an ongoing basis, monitor institutions that receive funding in order to assess whether the operation or long-term viability of any of those institutions is at risk; and
 - (b) may report to the Minister on the outcome of that monitoring.
 
+(2) In the case of an institution that is a wānanga that is not a Crown entity, the chief executive of TEC—
+
+- (a) may, along with the council of the wānanga, establish a framework for monitoring risk to the operation and long-term viability of the wānanga, having regard to the purpose set out in [section 398B](#LMS891770) and, in particular, the accountability of the wānanga to iwi or Māori; and
+- (b) must undertake any monitoring activity in relation to the wānanga in accordance with the framework; and
+- (c) may report on the outcome of risk monitoring in relation to the wānanga to the Minister and to the iwi or Māori to whom the wānanga is accountable for the operation and long-term viability of the wānanga.
+
+(3) Nothing in subsection (2) limits or affects the duty of the chief executive to monitor institutions at risk under this section.
+
 1989 No 80 [s 159KBA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 405(2): inserted, on 23 August 2023, by [section 11](../2023/45-education-and-training-amendment-act-2023.md#LMS823922) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 405(3): inserted, on 23 August 2023, by [section 11](../2023/45-education-and-training-amendment-act-2023.md#LMS823922) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS338131"></a>
 
@@ -9838,7 +10854,7 @@ The chief executive of TEC—
 
 (2) However, TEC may not charge a commercial rate for any other goods and services that it provides unless the Minister approves.
 
-(3) TEC may charge an organisation a fee relating to the cost of TEC investigating whether the organisation has breached or is breaching a condition subject to which the organisation was given funding approval under [section 425](#LMS172387) or funding under section 428 if TEC finds that the organisation has breached or is breaching the condition.
+(3) TEC may charge an organisation a fee relating to the cost of TEC investigating whether the organisation has breached or is breaching a condition subject to which the organisation was given funding approval under [section 425](#LMS172387) or funding under [section 428](#LMS172409) if TEC finds that the organisation has breached or is breaching the condition.
 
 (4) However, TEC may charge a fee under subsection (3) only if it has notified the affected organisation of the proposed investigation and the date on which the investigation is to start.
 
@@ -9853,7 +10869,7 @@ The chief executive of TEC—
 
 #### 418 Application of Commerce Act 1986
 
-Despite section 6 of the Commerce Act 1986, nothing in that Act applies to TEC except to the extent that it engages in supplying goods and services for which it charges.
+Despite [section 6](../1986/5-commerce-act-1986.md#DLM87960) of the Commerce Act 1986, nothing in that Act applies to TEC except to the extent that it engages in supplying goods and services for which it charges.
 
 1989 No 80 [s 159K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -10019,7 +11035,8 @@ TEC must—
 - (a) how an organisation contributes to the Government’s current and medium-term priorities described in the tertiary education strategy; and
 - (b) the tertiary education programmes and activities of an organisation in relation to which funding is sought under [section 425](#LMS172387); and
 - (c) the performance indicators used in measuring whether the specified outcomes relating to those tertiary education programmes and activities are being or have been achieved; and
-- (d) the extent and nature of an organisation’s consultation over its proposed plan.
+- (d) the extent and nature of an organisation’s consultation over its proposed plan; and
+- (e) how, in the case of a wānanga, the activities of the wānanga (other than those activities that contribute towards the Government’s priorities set out in the tertiary education strategy) support the functions and purposes of the wānanga.
 
 (3) When prescribing matters under subsection (1), TEC may include standard criteria, as well as different criteria applying to different organisations, types of organisation, or groups of organisations.
 
@@ -10031,6 +11048,12 @@ TEC must—
 (5) TEC must give public notice of a significant amendment made under subsection (4)(b).
 
 1989 No 80 [s 159Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 424(2)(e): inserted, on 23 August 2023, by [section 12](../2023/45-education-and-training-amendment-act-2023.md#LMS823923) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS172387"></a>
 
@@ -10062,7 +11085,7 @@ TEC must—
 
 #### 426 Conditions on receiving funding
 
-(1) It is a condition of an organisation receiving funding under section 425 that the organisation supply to TEC or the Ministry, as required by TEC or the Ministry, and in a form specified by TEC or the Ministry, any financial, statistical, or other information that TEC or the Ministry requires the organisation to supply.
+(1) It is a condition of an organisation receiving funding under [section 425](#LMS172387) that the organisation supply to TEC or the Ministry, as required by TEC or the Ministry, and in a form specified by TEC or the Ministry, any financial, statistical, or other information that TEC or the Ministry requires the organisation to supply.
 
 (2) TEC may give funding approval subject to conditions, but only if the conditions are—
 
@@ -11237,7 +12260,7 @@ A member of NZQA may be paid any allowances in respect of child care that NZQA d
   - (i) funded by money appropriated by Parliament; or
   - (ii) regulated by or under statute.
 
-(2) [Sections 466 to 469](#LMS172334) apply in relation to education services provided to persons who are exempted from the requirements of [section 35](#LMS204312); and, for the purposes of this subsection and [sections 466 to 469](#LMS172334), **education service** is to be construed in that context, and the meaning it has in the definition of applicable service in [section 10(1)](#LMS171311) does not apply.
+(2) [Sections 466 to 469](#LMS172334) apply in relation to education services provided to persons who are exempted from the requirements of [section 35](#LMS204312); and, for the purposes of this subsection and sections 466 to 469, **education service** is to be construed in that context, and the meaning it has in the definition of applicable service in [section 10(1)](#LMS171311) does not apply.
 
 1989 No 80 [s 324](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -11411,7 +12434,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 - (b) suing and being sued; and
 - (c) otherwise doing and suffering all that bodies corporate may lawfully do and suffer.
 
-(3) Schedule 19 sets out provisions regarding the Teaching Council.
+(3) [Schedule 19](#LMS261221) sets out provisions regarding the Teaching Council.
 
 1989 No 80 [s 379](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -11442,7 +12465,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 - (a) must appoint one of the members appointed or elected under this section as chairperson; and
 - (b) may appoint one of the members appointed or elected under this section as a deputy chairperson.
 
-(4) The elected members of the Teaching Council must be nominated and elected in accordance with rules made under section 486.
+(4) The elected members of the Teaching Council must be nominated and elected in accordance with rules made under [section 486](#LMS172221).
 
 (5) However,—
 
@@ -11478,7 +12501,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
   - (iv) financial skills:
   - (v) understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 1
+1989 No 80 Schedule 21 [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172256"></a>
 
@@ -11488,7 +12511,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 - (a) a person who is an undischarged bankrupt:
 - (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment other than this Act:
-- (c) a person who is subject to a property order under the Protection of Personal and Property Rights Act 1988:
+- (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (d) a person in respect of whom a personal order has been made under that Act that reflects adversely on the person’s—
   - (i) competence to manage their own affairs in relation to their property; or
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare:
@@ -11502,7 +12525,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
 
 (2) Subsection (1)(g)(ii) and (iv) does not apply to teacher educators.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 2
+1989 No 80 Schedule 21 [cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS324557"></a>
 
@@ -11653,7 +12676,7 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 #### 482 Issue of statement of Government policy relating to Teaching Council’s functions
 
-(1) The Minister may, at any time, issue a statement of Government policy relating to 1 or more of the Teaching Council’s functions specified in section 479(1).
+(1) The Minister may, at any time, issue a statement of Government policy relating to 1 or more of the Teaching Council’s functions specified in [section 479(1)](#LMS172214).
 
 (2) Before issuing a statement of Government policy, the Minister must consult the Teaching Council.
 
@@ -12000,7 +13023,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 #### 498 Interim suspension until matter about or involving possible serious misconduct concluded
 
-(1) At any time between when the Complaints Assessment Committee receives a complaint or receives or becomes aware of a report that is about or involves a teacher’s possible serious misconduct and when the matter is concluded (as defined in section 499(6)), the Complaints Assessment Committee may apply to the chairperson of the Disciplinary Tribunal for an interim suspension of the teacher’s practising certificate or authority.
+(1) At any time between when the Complaints Assessment Committee receives a complaint or receives or becomes aware of a report that is about or involves a teacher’s possible serious misconduct and when the matter is concluded (as defined in [section 499(6)](#LMS172238)), the Complaints Assessment Committee may apply to the chairperson of the Disciplinary Tribunal for an interim suspension of the teacher’s practising certificate or authority.
 
 (2) On an application under subsection (1) for an interim suspension, the chairperson of the Disciplinary Tribunal may, having regard primarily to the safety of the children in the school or early childhood education and care service and to the reputation of the teaching profession, either with or without a hearing, suspend the teacher’s practising certificate or authority.
 
@@ -12010,7 +13033,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 #### 499 Duration of interim suspension
 
-(1) The duration of an interim suspension under section 498 is initially until the earliest of the following occurs:
+(1) The duration of an interim suspension under [section 498](#LMS172237) is initially until the earliest of the following occurs:
 
 - (a) the expiry of a period specified by the chairperson of the Disciplinary Tribunal at the time the interim suspension commences:
 - (b) the expiry of a period specified by the chairperson of the Disciplinary Tribunal after the interim suspension commences:
@@ -12034,7 +13057,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 (6) For the purposes of this section and [section 498(1)](#LMS172237) and [clauses 8(4)](#LMS171852) and [21(4)](#LMS171872) of Schedule 3, a matter is **concluded** when the later of the following occurs in relation to the complaint or report:
 
 - (a) the Complaints Assessment Committee has carried out whatever action it decides to take under [section 497(2)](#LMS172236):
-- (b) the Disciplinary Tribunal has carried out whatever action it decides to take under section 500(1), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under [section 497(4) or (5)](#LMS172236).
+- (b) the Disciplinary Tribunal has carried out whatever action it decides to take under [section 500(1)](#LMS172239), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under [section 497(4) or (5)](#LMS172236).
 
 1989 No 80 [s 403](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -12100,7 +13123,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 - (a) receive evidence on oath (and for that purpose an officer or employee of the Teaching Council may administer an oath); and
 - (b) permit a person appearing as a witness before it to give evidence by written statement and verify that statement by oath.
 
-(2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of section 109 of the Crimes Act 1961 (which relates to punishment for perjury).
+(2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of [section 109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to punishment for perjury).
 
 (3) Except as provided in subsections (4) to (6), every hearing of the Disciplinary Tribunal must be held in public.
 
@@ -12160,7 +13183,7 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 (3) An appeal under this section must be made within 28 days after receipt of written notice of the decision, or any longer period that the court allows.
 
-(4) [Clause 5(2) to (6)](#LMS171849) of Schedule 3 applies to an appeal under this section as if it were an appeal under [clause 5(1)](#LMS171849) of Schedule 3.
+(4) [Clause 5(2) to (6)](#LMS171849) of Schedule 3 applies to an appeal under this section as if it were an appeal under clause 5(1) of Schedule 3.
 
 1989 No 80 [s 409](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -12268,7 +13291,7 @@ Following any investigation by the Teaching Council under [section 506](#LMS1722
 
 (2) An appeal must be made within 28 days after receipt of written notice of the decision, or any longer period that the court allows.
 
-(3) [Clause 5(2) to (6)](#LMS171849) of Schedule 3 applies to an appeal under this section as if it were an appeal under [clause 5(1)](#LMS171849) of Schedule 3.
+(3) [Clause 5(2) to (6)](#LMS171849) of Schedule 3 applies to an appeal under this section as if it were an appeal under clause 5(1) of Schedule 3.
 
 1989 No 80 [s 412A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -12750,7 +13773,7 @@ out of the general revenue of the council (not being funds provided under [secti
 - (b) either—
   - (i) the micro-credential is an approved micro-credential and the establishment is accredited to provide the micro-credential; or
   - (ii) the micro-credential is of less than 3 months' duration and is exempted under [section 528](#LMS289517); and
-- (c) if standards from the Directory of Assessment and Skill Standards are included in the training scheme, the establishment has a consent to assess against those standards.
+- (c) if standards from the Directory of Assessment and Skill Standards are included in the approved micro-credential, the establishment has a consent to assess against those standards.
 
 (3) For the purposes of this section and [section 528](#LMS289517), a programme or micro-credential is of **less than 3 months’ duration** if the period starting on the day on which the programme or scheme starts and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days on which the programme or micro-credential is, or is proposed to be, provided during that period.
 
@@ -12762,6 +13785,7 @@ out of the general revenue of the council (not being funds provided under [secti
 - Section 527(2): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 527(2)(b)(i): replaced, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 527(2)(b)(ii): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 527(2)(c): amended, on 23 August 2023, by [section 28](../2023/45-education-and-training-amendment-act-2023.md#LMS823956) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 527(2)(c): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 527(3): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 
@@ -12774,7 +13798,7 @@ out of the general revenue of the council (not being funds provided under [secti
 (1) NZQA may—
 
 - (a) exempt programmes for the purposes of [section 525(1)(b)](#LMS273042) or [527(1)(b)(ii)](#LMS289516); or
-- (b) exempt micro-credentials for the purposes of [section 527(2)(b)(ii)](#LMS289516).
+- (b) exempt micro-credentials for the purposes of [section 525(2)(b)](#LMS273042) or [527(2)(b)(ii)](#LMS289516).
 
 (2) An exemption under subsection (1)—
 
@@ -12801,6 +13825,7 @@ out of the general revenue of the council (not being funds provided under [secti
 
 - Section 528(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 528(1)(a): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 528(1)(b): amended, on 23 August 2023, by [section 29](../2023/45-education-and-training-amendment-act-2023.md#LMS823957) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 528(1)(b): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
 - Section 528(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 528(2)(a): amended, on 1 August 2022, by [section 73](../2022/38-education-and-training-amendment-act-2022.md#LMS608105) of the Education and Training Amendment Act 2022 (2022 No 38).
@@ -13049,7 +14074,7 @@ A provider must enrol a person as an international student if the person is not 
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
-(8) A code must be made and administered in accordance with regulations made under section 648.
+(8) A code must be made and administered in accordance with regulations made under [section 648](#LMS348617).
 
 (9) A code under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -13191,23 +14216,13 @@ A provider must enrol a person as an international student if the person is not 
 
 (6) A code administrator may, with the Minister’s prior written approval and subject to any conditions that the code administrator or the Minister thinks fit, delegate any or all of the functions, duties, and powers specified in this section to another person or agency (having regard to their knowledge, skills, or experience).
 
-(7) A notice made under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+(7) *\[Repealed\]*
 
 1989 No 80 [s 238H(1)–(4), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 535A: inserted, on 1 August 2022, by [section 55](../2022/38-education-and-training-amendment-act-2022.md#LMS608072) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Section 535A(7): repealed, on 23 August 2023, by [section 30](../2023/45-education-and-training-amendment-act-2023.md#LMS823958) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -13217,7 +14232,7 @@ A provider must enrol a person as an international student if the person is not 
 
 A code administrator must—
 
-- (a) exercise and perform all of its functions, powers, and duties in a manner that honours Te Tiriti o Waitangi and supports Māori-Crown relationships; and
+- (a) exercise and perform all of its functions, powers, and duties in a manner that honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) and supports Māori-Crown relationships; and
 - (b) report annually to the Minister on the exercise and performance of its functions, powers, and duties, including the extent to which providers and signatory providers are giving effect to their obligations under the codes, and publish the report on an Internet site maintained by or on behalf of the code administrator; and
 - (c) provide information to the Minister, at the request and in the form specified by the Minister, relating to—
   - (i) the performance of its duties and functions; and
@@ -13343,11 +14358,11 @@ A code administrator must—
 
 #### 536A How DRS operator must perform role
 
-(1) A DRS operator must perform and exercise its functions, powers, and duties in a manner that contributes to an education system that honours Te Tiriti o Waitangi and supports Māori-Crown relationships by—
+(1) A DRS operator must perform and exercise its functions, powers, and duties in a manner that contributes to an education system that honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) and supports Māori-Crown relationships by—
 
 - (a) resolving disputes in a way that—
   - (i) has regard to tikanga Māori; and
-  - (ii) is consistent with the principles of Te Tiriti o Waitangi; and
+  - (ii) is consistent with the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); and
 - (b) responding to the concerns and interests of Māori in the administration and operation of the scheme.
 
 (2) A DRS operator must perform and exercise its functions, duties, and powers—
@@ -13536,7 +14551,7 @@ In resolving any dispute, a DRS operator—
   - (v) support (financial or otherwise) of other bodies engaged in the development, promotion, or quality assurance of the export education sector:
 - (b) the making of payments as set out in subsections (2) and (3):
 - (c) the administration and audit of the code in respect of international students:
-- (d) the funding of the cost of the operation of the DRS established by section 536 that is attributable to international students:
+- (d) the funding of the cost of the operation of the DRS established by [section 536](#LMS267818) that is attributable to international students:
 - (e) the general administration of the levy and associated purposes.
 
 (2) Subsection (3) applies if—
@@ -13559,11 +14574,19 @@ In resolving any dispute, a DRS operator—
 
 (4) Levy funds must be kept in a separate bank account that is used only for the purposes of the levy.
 
-(5) As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice, and the Minister must present a copy of the report to the House of Representatives.
+(5) The amount of levy payable by a provider under regulations made under [section 641](#LMS279148) is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
 
-(6) The amount of levy payable by a provider under regulations made under this section is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
+(5) *\[Repealed\]*
 
 1989 No 80 [s 238R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 540(5) (former subsection number (6)): renumbered, on 23 August 2023, by [section 31(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823959) of the Education and Training Amendment Act 2023 (2020 No 45).
+- Section 540(5) (former subsection number (6)): amended, on 23 August 2023, by [section 31(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823959) of the Education and Training Amendment Act 2023 (2020 No 45).
+- Section 540(5): repealed, on 23 August 2023, by [section 31(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823959) of the Education and Training Amendment Act 2023 (2020 No 45).
+
+</details>
 
 ### Employees of student accommodation
 
@@ -13760,6 +14783,23 @@ A person who intentionally contravenes [section 455(1)](#LMS260409) commits an o
 
 </details>
 
+<a id="LMS895620"></a>
+
+#### 548A Data accessed by Ministry under Data and Statistics Act 2022
+
+(1) Despite [section 54(1)(c)](../2022/39-data-and-statistics-act-2022.md#LMS421632) of the Data and Statistics Act 2022, the Ministry may publish or otherwise disclose, at the level of an early childhood service, data relating to the socio-economic status of children attending early childhood services and their families accessed under [Part 5](../2022/39-data-and-statistics-act-2022.md#LMS418630) of that Act in a form that may identify an individual or an organisation if—
+
+- (a) the publication or other disclosure is for the purpose of assisting the Ministry to develop or use tools relating to the provision of funding to early childhood services under this Act; and
+- (b) the data does not include personal information, as defined in [section 7(1)](31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020, unless the service provider of the early childhood service, who is an individual, has consented to the publication or disclosure of information regarding the service they operate.
+
+(2) In subsection (1), **organisation** has the same meaning as in [section 6](../2022/39-data-and-statistics-act-2022.md#LMS418588) of the Data and Statistics Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 548A: inserted, on 23 August 2023, by [section 32](../2023/45-education-and-training-amendment-act-2023.md#LMS823962) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
 <a id="LMS267826"></a>
 
 #### 549 Loans to licensed early childhood services
@@ -13890,7 +14930,7 @@ The Minister may, on any terms and conditions the Minister thinks fit, lend to t
 
 #### 555 Grants for distance schools
 
-Despite section 550,—
+Despite [section 550](#LMS172512),—
 
 - (a) the board of a distance school must in each financial year be paid, out of money appropriated by Parliament for the purpose, a single grant of an amount that the Minister determines:
 - (b) any part of a grant may be used for the payment of teacher salaries:
@@ -13922,7 +14962,7 @@ Despite section 550,—
 - (a) the Secretary may, by written notice, require the educational body to provide the Secretary with any financial report, or statistical or other information, relating to the educational body, within a time specified in the notice and in writing; and
 - (b) the educational body must take all reasonable steps to comply with the notice.
 
-(8) The Minister may, for the purposes of this section and section 557, recognise a body that provides any educational or developmental service or facility, including a tertiary education organisation, as an educational body.
+(8) The Minister may, for the purposes of this section and [section 557](#LMS172556), recognise a body that provides any educational or developmental service or facility, including a tertiary education organisation, as an educational body.
 
 1989 No 80 [s 321](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -14097,7 +15137,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 #### 564 Transfer of land
 
-(1) Crown land and any lands of the Crown other than lands registered under the Land Transfer Act 2017 that are to be transferred to an institution must—
+(1) Crown land and any lands of the Crown other than lands registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that are to be transferred to an institution must—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 - (b) be approved by the Governor-General in Council and vest in the institution in accordance with, and on a date specified in, an Order in Council made for the purposes of this section.
@@ -14128,7 +15168,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 (1) The Registrar-General of Land must, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
 
-- (a) register an institution as the owner, replacing the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered under the Land Transfer Act 2017 and that is transferred to the institution under [section 563](#LMS172541) of this Act; and
+- (a) register an institution as the owner, replacing the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and that is transferred to the institution under [section 563](#LMS172541) of this Act; and
 - (b) make the entries in the register and generally do all the things required to give effect to this section.
 
 (2) The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register owing to a lease or licence that has expired or has been determined.
@@ -14314,8 +15354,8 @@ must give to the council of the disestablished institution any assistance that t
 
 (1) For the purposes of the Acts specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge,—
 
-- (a) a disestablished institution referred to in [section 573(5)](#LMS172551) and the other institution referred to in that section must be treated as being the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the other institution under that section; and
-- (b) in respect of the liability under 1 or more of those enactments for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the other institution, all transactions entered into by, and acts of, the disestablished institution before the vesting under [section 573(5)](#LMS172551) must be treated as having been entered into by, or to be those of, the other institution and to have been entered into or performed by the other institution at the time when they were entered into or performed by the disestablished institution.
+- (a) a disestablished institution referred to in [section 398ZC(1)](#LMS891804) or [573(5)](#LMS172551) and the other institution referred to in those provisions must be treated as being the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the other institution under that section; and
+- (b) in respect of the liability under 1 or more of those enactments for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the other institution, all transactions entered into by, and acts of, the disestablished institution before the vesting under [section 398ZC(1)](#LMS891804) or [573(5)](#LMS172551) must be treated as having been entered into by, or to be those of, the other institution and to have been entered into or performed by the other institution at the time when they were entered into or performed by the disestablished institution.
 
 (2) For the purposes of determining a matter referred to in subsection (3), shares held by a disestablished institution in any company (whether directly or through any 1 or more interposed companies) immediately before the vesting under [section 573(6)](#LMS172551) must be treated as having been acquired by the Minister at the time when they were acquired by the disestablished institution.
 
@@ -14325,11 +15365,19 @@ must give to the council of the disestablished institution any assistance that t
 - (b) any taxpayer is included in a group of companies or a wholly-owned group for the purposes of [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007:
 - (c) any debit arises to be recorded in a taxpayer's imputation credit account under [section OB 41](../2007/97-income-tax-act-2007.md#DLM1518791) of the Income Tax Act 2007.
 
-(4) The vesting of all the real and personal property of a disestablished institution in another institution under [section 573(5)](#LMS172551) may not be treated as a supply of any goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or as a disposition of property for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+(4) The vesting of all the real and personal property of a disestablished institution in another institution under [section 398ZC(1)](#LMS891804) or [573(5)](#LMS172551) may not be treated as a supply of any goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or as a disposition of property for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 (5) Nothing in subsection (2) or (4) limits the generality of subsection (1).
 
 1989 No 80 [s 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 574(1)(a): amended, on 23 August 2023, by [section 13(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823924) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 574(1)(b): amended, on 23 August 2023, by [section 13(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823924) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 574(4): amended, on 23 August 2023, by [section 13(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823924) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS172553"></a>
 
@@ -14337,10 +15385,10 @@ must give to the council of the disestablished institution any assistance that t
 
 (1) For the purposes of the Acts specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge,—
 
-- (a) a disestablished institution referred to in [section 573(6)](#LMS172551) and the Minister must be treated as being the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the Minister under that section; and
-- (b) in respect of the liability under 1 or more of those enactments for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the Minister, all transactions entered into by, and acts of, the disestablished institution before the vesting under [section 573(6)](#LMS172551) must be treated as having been entered into by, or to be those of, the Minister and to have been entered into or performed by the Minister at the time when they were entered into or performed by the disestablished institution.
+- (a) a disestablished institution referred to in [section 398ZC(2)](#LMS891804) or [573(6)](#LMS172551) and the Minister must be treated as being the same person with effect on and from the date on which the real and personal property of the disestablished institution vests in the Minister under that section; and
+- (b) in respect of the liability under 1 or more of those enactments for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished institution so vests in the Minister, all transactions entered into by, and acts of, the disestablished institution before the vesting under [section 398ZC(2)](#LMS891804) or [573(6)](#LMS172551) must be treated as having been entered into by, or to be those of, the Minister and to have been entered into or performed by the Minister at the time when they were entered into or performed by the disestablished institution.
 
-(2) For the purposes of determining a matter referred to in subsection (3), shares held by a disestablished institution in any company (whether directly or through any 1 or more interposed companies) immediately before the vesting under [section 573(6)](#LMS172551) must be treated as having been acquired by the Minister at the time when they were acquired by the disestablished institution.
+(2) For the purposes of determining a matter referred to in subsection (3), shares held by a disestablished institution in any company (whether directly or through any 1 or more interposed companies) immediately before the vesting under [section 398ZC(2)](#LMS891804) or [573(6)](#LMS172551) must be treated as having been acquired by the Minister at the time when they were acquired by the disestablished institution.
 
 (3) The matters are whether—
 
@@ -14348,11 +15396,49 @@ must give to the council of the disestablished institution any assistance that t
 - (b) any taxpayer is included in a group of companies or a wholly-owned group for the purposes of [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007:
 - (c) any debit arises to be recorded in a taxpayer's imputation credit account under [section OB 41](../2007/97-income-tax-act-2007.md#DLM1518791) of the Income Tax Act 2007.
 
-(4) The vesting of all the real and personal property of a disestablished institution in the Minister under [section 573(6)](#LMS172551) may not be treated as a supply of any goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or as a disposition of property for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+(4) The vesting of all the real and personal property of a disestablished institution in the Minister under [section 398ZC(2)](#LMS891804) or [573(6)](#LMS172551) may not be treated as a supply of any goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or as a disposition of property for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 (5) Nothing in subsection (2) or (4) limits the generality of subsection (1).
 
 1989 No 80 [s 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 575(1)(a): amended, on 23 August 2023, by [section 14](../2023/45-education-and-training-amendment-act-2023.md#LMS823925)of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 575(1)(b): amended, on 23 August 2023, by [section 14](../2023/45-education-and-training-amendment-act-2023.md#LMS823925)of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 575(2): amended, on 23 August 2023, by [section 14](../2023/45-education-and-training-amendment-act-2023.md#LMS823925)of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 575(4): amended, on 23 August 2023, by [section 14](../2023/45-education-and-training-amendment-act-2023.md#LMS823925)of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS894538"></a>
+
+#### 575A Taxes and duties where assets and liabilities of disestablished institution vested in iwi or Māori
+
+(1) For the purposes of the Acts specified in [Schedule 1](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994, and of any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge,—
+
+- (a) a disestablished wānanga referred to in [section 398ZC(4)](#LMS891804) and the iwi or Māori concerned must be treated as being the same person with effect on and from the date on which the real and personal property of the disestablished wānanga vests in the iwi or Māori under that section; and
+- (b) in respect of the liability under 1 or more of those enactments for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the disestablished wānanga vests in the iwi or Māori concerned, all transactions entered into by, and acts of, the disestablished wānanga before the vesting under [section 398ZC(4)](#LMS891804) must be treated as having been entered into by, or to be those of, the iwi or Māori concerned and to have been entered into or performed by those iwi or Māori at the time when they were entered into or performed by the disestablished wānanga.
+
+(2) For the purposes of determining a matter referred to in subsection (3), shares held by a disestablished wānanga in any company (whether directly or through any 1 or more interposed companies) immediately before the vesting under [section 398ZC(4)](#LMS891804) must be treated as having been acquired by the iwi or Māori concerned at the time when they were acquired by the disestablished wānanga.
+
+(3) The matters are whether—
+
+- (a) any taxpayer satisfies the requirements of [section IA 5(2)](../2007/97-income-tax-act-2007.md#DLM1517695) of the Income Tax Act 2007:
+- (b) any taxpayer is included in a group of companies or a wholly-owned group for the purposes of [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007:
+- (c) any debit arises to be recorded in a taxpayer’s imputation credit account under [section OB 41](../2007/97-income-tax-act-2007.md#DLM1518791) of the Income Tax Act 2007.
+
+(4) The vesting of all the real and personal property of a disestablished wānanga in the iwi or Māori concerned under [section 398ZC(4)](#LMS891804) may not be treated as a supply of any goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), or as a disposition of property for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
+
+(5) Nothing in subsection (2) or (4) limits subsection (1).
+
+1989 No 80 [s 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 575A: inserted, on 23 August 2023, by [section 15](../2023/45-education-and-training-amendment-act-2023.md#LMS823927) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 ### School risk management schemes
 
@@ -14808,17 +15894,13 @@ Despite [section 586](#LMS267832),—
 
 #### 594 Senior positions at institutions
 
-(1) The conditions of employment of every person appointed to a senior position at an institution who is not bound by any collective agreement must be determined in each case by agreement between the employer and the person to be appointed, but the employer must consult the Public Service Commissioner before finalising the conditions of employment.
-
-(2) For the purposes of subsection (1), **senior position** means the position or positions immediately below, in seniority, the position of the chief executive of the institution, and any other positions that the council of the institution may designate as being senior positions within the institution.
-
-1988 No 20 [s 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 594(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 594: repealed, on 23 August 2023, by [section 33](../2023/45-education-and-training-amendment-act-2023.md#LMS823963) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS267844"></a>
 
@@ -15086,13 +16168,16 @@ A council may reappoint its existing chief executive for a further term without 
 
 (2) A chief executive is eligible for reappointment.
 
-(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive must be determined in each case by agreement between the council of the institution and the chief executive, but the council must obtain the written agreement of the Public Service Commissioner to the conditions of employment before finalising the conditions of employment with the chief executive or amending any or all of the conditions once they have been finalised.
+(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment for a chief executive must be determined in each case by agreement between the council of the institution and the chief executive, but,—
+
+- (a) in the case of a wānanga that is a Crown entity, the council must consult the Public Service Commissioner on the conditions of employment before finalising them with the chief executive or amending any or all of the conditions once they have been finalised:
+- (b) in the case of any other institution, the council must obtain the written agreement of the Public Service Commissioner to the conditions of employment before finalising them with the chief executive or amending any or all of the conditions once they have been finalised.
 
 1988 No 20 [s 77ID](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 611(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 611(3): replaced, on 23 August 2023, by [section 16](../2023/45-education-and-training-amendment-act-2023.md#LMS823928) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -15186,11 +16271,17 @@ The council, for just cause or excuse, may remove the chief executive from offic
   - (v) support staff in schools:
   - (vi) Māori education organisations:
   - (vii) proprietors of State integrated schools:
-- (c) national bodies with a particular role in respect of the character of designated character schools.
+- (c) national bodies with a particular role in respect of the character of designated character schools and Kura Kaupapa Māori.
 
 (3) The Minister may delegate the Minister’s function under subsection (1) to any person or persons that the Minister thinks fit.
 
 (4) In making an appointment to the position of principal, a board must apply any criteria issued under subsection (1) and may also apply any specific additional criteria developed by it under [section 618](#LMS272556).
+
+<details><summary>Amendment history</summary>
+
+- Section 617(2)(c): amended, on 23 August 2023, by [section 34](../2023/45-education-and-training-amendment-act-2023.md#LMS823964) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS272556"></a>
 
@@ -15802,12 +16893,21 @@ The right of parents who have children in early childhood centres to enter the p
 - (b) give powers to, or impose duties on, boards or principals (or both):
 - (c) prescribe processes and procedures in respect of boards:
 - (d) provide for the development of enrolment schemes:
-- (e) provide for when schools must be open and closed for instruction:
+- (e) provide for when schools must or may be open and closed for instruction, including (without limitation) by—
+  - (i) specifying term dates and the number of half-days on which schools must be open and providing for exceptions in particular cases:
+  - (ii) allowing boards to vary the time at which any 1 or more half-days take place subject to any specified preconditions or requirements:
+  - (iii) allowing boards to run multiple timetable arrangements unconditionally or subject to any specified preconditions or requirements:
+  - (iv) authorising the Minister, by notice, to determine the matters set out in subparagraphs (i) to (iii), and authorising the Minister to delegate the power to determine those matters to the Secretary in relation to any individual school:
 - (f) provide for the circumstances in which the Secretary may direct that a student be enrolled at a school.
 
 (3) Regulations made under this section prescribing a course of study may not restrict the method by or manner in which any subject forming part of the course is to be taught, except to the extent necessary to ensure that the teaching of the subject is consistent with the general aims of the course.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations authorise the Minister to determine matters referred to in subsection (2)(e)—
+
+- (a) an instrument that determines those matters is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
 
 1989 No 80 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -15815,17 +16915,29 @@ The right of parents who have children in early childhood centres to enter the p
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this section, except for subsection (5)(a)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 638(2): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 638(2)(d): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 638(2)(e): replaced, on 23 August 2023, by [section 35(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823965) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Section 638(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 638(5): inserted, on 23 August 2023, by [section 35(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823965) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -16495,15 +17607,22 @@ Nothing in [sections 653 to 657](#LMS357075) limits the academic freedom of—
 
 #### 659 Power of boards to close schools
 
-(1) Despite anything in [Schedule 21](#LMS176167), a board may close a school it administers because of an epidemic, a flood, a fire, or any other emergency.
+(1) Despite anything in regulations made under [section 638(2)(e)](#LMS171547), a board may close a school it administers because of an epidemic, a flood, a fire, or any other emergency.
 
-(2) The Secretary may, by written notice to the board, reduce the number of half-days for which a school would otherwise be required by [clause 1](#LMS176266) of Schedule 21 to be open for instruction if satisfied that its closure for instruction was necessary because of an epidemic, flood, fire, or other emergency.
+(2) The Secretary may, by written notice to the board, reduce the number of half-days for which a school would otherwise be required by regulations made under [section 638(2)(e)](#LMS171547) to be open for instruction if satisfied that its closure for instruction was necessary because of an epidemic, flood, fire, or other emergency.
 
 (3) The Secretary may direct a board to reopen a school if the Secretary, after consulting the board and any other parties that the Secretary considers relevant, is satisfied that the closure is no longer justified.
 
 (4) A board may not close a school if the Secretary has issued a direction under [section 654](#LMS357076) in respect of the school.
 
 1989 No 80 [s 65E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 659(1): amended, on 23 August 2023, by [section 36(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823966) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Section 659(2): amended, on 23 August 2023, by [section 36(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823966) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS258116"></a>
 
@@ -16615,17 +17734,17 @@ A person who breaches an order that a Student Allowance Appeal Authority makes u
 (3) On 1 December 2020,—
 
 - (a) in [section 89(1)(f)](#LMS176236), replace “1993” with “2020”:
-- (b) in [Schedule 3](#LMS261224), clause 9(2), replace “1993” with “2020”:
-- (c) in [Schedule 3](#LMS261224), clause 9(3), replace “1993” with “2020”.
+- (b) in Schedule 3, [clause 9(2)](#LMS171859), replace “1993” with “2020”:
+- (c) in Schedule 3, [clause 9(3)](#LMS171859), replace “1993” with “2020”.
 
-(4) On 1 December 2020, in [Schedule 3](#LMS261224), after clause 9(3), insert:
+(4) On 1 December 2020, in Schedule 3, after [clause 9(3)](#LMS171859), insert:
 
 > (4) On or after 1 December 2020, no information may be supplied under this clause except under—
 >
 > - (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by clause 11 of Schedule 1 of the Privacy Act 2020; or
 > - (b) an approved information sharing agreement entered into under subpart 1 of Part 7 of the Privacy Act 2020.
 
-(5) On 1 December 2020, in [Schedule 9](#LMS276109), clause 7, insert as subclause (2):
+(5) On 1 December 2020, in Schedule 9, [clause 7](#LMS171851), insert as subclause (2):
 
 > (2) On or after 1 December 2020, no information may be supplied under this clause except under—
 >
@@ -16634,13 +17753,13 @@ A person who breaches an order that a Student Allowance Appeal Authority makes u
 
 (6) On 1 December 2020,—
 
-- (a) in [Schedule 9](#LMS276109), clause 8(2), replace “may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically” with “may, by notice in writing or electronically,”:
-- (b) in [Schedule 9](#LMS276109), clause 8(7), after “chief executive”, insert “under the Privacy Act 2020”:
-- (c) in [Schedule 9](#LMS276109), clause 8(8),—
+- (a) in Schedule 9, [clause 8(2)](#LMS276106), replace “may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically” with “may, by notice in writing or electronically,”:
+- (b) in Schedule 9, [clause 8(7)](#LMS276106), after “chief executive”, insert “under the Privacy Act 2020”:
+- (c) in Schedule 9, [clause 8(8)](#LMS276106),—
   - (i) replace “Section 104 of the Privacy Act 1993” with “Section 182 of the Privacy Act 2020”; and
   - (ii) replace “section 104(2)(a), (d), or (e) of the Privacy Act 1993” with “section 182(2)(a), (d), or (e) of the Privacy Act 2020”.
 
-(7) On 1 December 2020, in [Schedule 9](#LMS276109), after clause 8(8), insert:
+(7) On 1 December 2020, in Schedule 9, after [clause 8(8)](#LMS276106), insert:
 
 > (9) On or after 1 December 2020, no information may be supplied under this clause except under—
 >
@@ -16649,13 +17768,13 @@ A person who breaches an order that a Student Allowance Appeal Authority makes u
 
 (8) On 1 December 2020,—
 
-- (a) in [Schedule 9](#LMS276109), clause 9(2), replace “may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically” with “may, by notice in writing or electronically,”:
-- (b) in [Schedule 9](#LMS276109), clause 9(7), after “chief executive”, insert “under the Privacy Act 2020”:
-- (c) in [Schedule 9](#LMS276109), clause 9(8),—
+- (a) in Schedule 9, [clause 9(2)](#LMS276108), replace “may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically” with “may, by notice in writing or electronically,”:
+- (b) in Schedule 9, [clause 9(7)](#LMS276108), after “chief executive”, insert “under the Privacy Act 2020”:
+- (c) in Schedule 9, [clause 9(8)](#LMS276108),—
   - (i) replace “Section 104 of the Privacy Act 1993” with “Section 182 of the Privacy Act 2020”; and
   - (ii) replace “section 104(2)(a), (d), or (e) of the Privacy Act 1993” with “section 182(2)(a), (d), or (e) of the Privacy Act 2020”.
 
-(9) On 1 December 2020, in [Schedule 9](#LMS276109), after clause 9(8), insert:
+(9) On 1 December 2020, in Schedule 9, after [clause 9(8)](#LMS276108), insert:
 
 > (9) On or after 1 December 2020, no information may be supplied under this clause except under—
 >
@@ -16855,7 +17974,7 @@ In this schedule, unless the context otherwise requires,—
 
 #### 5 Title of legislative instrument changed
 
-(1) In the [Education (School Trustee Elections) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md), replace regulation 1 with:
+(1) In the Education (School Trustee Elections) Regulations 2000, replace [regulation 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) with:
 
 > #### 1 Title
 >
@@ -16893,7 +18012,7 @@ In this schedule, unless the context otherwise requires,—
 
 (6) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 73; 2018 No 4 [Schedule 1](../2018/4-customs-and-excise-act-2018.md#DLM7039958) cl 37; 2018 No 32 [cl 68](../2018/32-social-security-act-2018.md#DLM6784374)
+1989 No 80 Schedule 1 [cl 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 2018 No 4 Schedule 1 [cl 37](../2018/4-customs-and-excise-act-2018.md#DLM7039979); 2018 No 32 [cl 68](../2018/32-social-security-act-2018.md#DLM6784374)
 
 2023-01-01
 
@@ -17228,7 +18347,7 @@ In this subpart, unless the context otherwise requires,—
 | Western Institute of Technology at Taranaki | Western Institute of Technology at Taranaki Limited |
 | Whitireia Community Polytechnic | Whitireia Community Polytechnic Limited |
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 29
+1989 No 80 Schedule 1 [cl 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17265,7 +18384,7 @@ In this subpart, unless the context otherwise requires,—
 
 (5) An order under subclause (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 30
+1989 No 80 Schedule 1 [cl 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -17294,7 +18413,7 @@ In this subpart, unless the context otherwise requires,—
 
 Te Pūkenga—New Zealand Institute of Skills and Technology’s council may, by resolution, at any time before the date specified in [clause 21(1)](#LMS302275) or by Order in Council under clause 21(2), dissolve a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary and transfer some or all of the rights, assets, and liabilities of that subsidiary to Te Pūkenga—New Zealand Institute of Skills and Technology or another Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary (whether established under [clause 20(1)](#LMS275820) or formed by Te Pūkenga—New Zealand Institute of Skills and Technology under [section 340](#LMS275737)).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 31
+1989 No 80 Schedule 1 [cl 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17319,7 +18438,7 @@ Te Pūkenga—New Zealand Institute of Skills and Technology’s council may, by
 
 (2) In appointing directors under subclause (1), Te Pūkenga—New Zealand Institute of Skills and Technology must ensure that at least half of the initial directors reside in the region in which the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary mainly operates.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 32
+1989 No 80 Schedule 1 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17335,7 +18454,7 @@ Te Pūkenga—New Zealand Institute of Skills and Technology’s council may, by
 
 The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training (or both) apply, with any necessary modifications, to each corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary during the period that the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary exists in accordance with [clause 21](#LMS302275) or [22](#LMS302276).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 33
+1989 No 80 Schedule 1 [cl 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17366,7 +18485,7 @@ The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealan
 - (c) [subpart 2](#LMS172343) of Part 5:
 - (d) [clauses 1](#LMS176626), [5](#LMS177915), and [6](#LMS177916) of Schedule 8.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 34
+1989 No 80 Schedule 1 [cl 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17389,7 +18508,7 @@ The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealan
 
 (2) Neither the Crown nor any existing polytechnic council is liable to make a payment to, or otherwise compensate, a person referred to in subclause (1) in respect of the loss of office.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 35
+1989 No 80 Schedule 1 [cl 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275829"></a>
 
@@ -17404,7 +18523,7 @@ The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealan
 
 (3) In this clause, **assets**, **liabilities**, and **rights** have the same meanings as in [section 10(6)](#LMS171311).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 36
+1989 No 80 Schedule 1 [cl 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17419,7 +18538,7 @@ The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealan
 
 For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must be treated as the same person as the existing polytechnic.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 37
+1989 No 80 Schedule 1 [cl 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17447,7 +18566,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 - (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
 - (b) any employment protection provision in any relevant employment agreement.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 38
+1989 No 80 Schedule 1 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17472,7 +18591,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is the controlling authority.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 39
+1989 No 80 Schedule 1 [cl 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17493,7 +18612,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (3) A student who would, but for the conversion of the existing polytechnic into its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, have been entitled to be granted an award of the existing polytechnic is entitled to be granted a like award of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 40
+1989 No 80 Schedule 1 [cl 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17513,7 +18632,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (2) On and after 1 April 2020, any reference to the existing polytechnic in a condition imposed on the visa must be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 41
+1989 No 80 Schedule 1 [cl 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17540,7 +18659,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (3) On and after 1 January 2023, the approval of a programme under [section 439](#LMS172280) and the consent to award a degree or a postgraduate qualification under [section 454](#LMS172305) must be treated as if they were granted to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 42
+1989 No 80 Schedule 1 [cl 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17565,7 +18684,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 - (a) the Commission must treat the funding as if it were payable to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary until the close of 31 December 2020, unless that funding is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18 or the subsidiary is earlier dissolved in accordance with [clause 22](#LMS172404); and
 - (b) for the purposes of paragraph (a), every reference to the existing polytechnic in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 43
+1989 No 80 Schedule 1 [cl 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17580,7 +18699,7 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 On and after 1 April 2020, every reference to an existing polytechnic in any enactment (other than this Act) or document must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 44
+1989 No 80 Schedule 1 [cl 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17603,7 +18722,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 - (a) means civil and criminal proceedings; and
 - (b) includes any enforcement or compliance action by TEC or NZQA.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 45
+1989 No 80 Schedule 1 [cl 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17625,7 +18744,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (4) The Minister must present a copy of the final report to the House of Representatives as soon as practicable after receiving it.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 46
+1989 No 80 Schedule 1 [cl 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17650,7 +18769,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (2) An appointment is valid if the action or process substantially complies with this Act.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 47
+1989 No 80 Schedule 1 [cl 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17667,7 +18786,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (2) No action of Te Pūkenga—New Zealand Institute of Skills and Technology’s council is invalid merely because any member referred to in subclause (1) has not been appointed to Te Pūkenga—New Zealand Institute of Skills and Technology’s council on 1 April 2020.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 49
+1989 No 80 Schedule 1 [cl 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17685,7 +18804,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (2) The requirement in subclause (1) ceases to apply on the close of 31 December 2024.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 50
+1989 No 80 Schedule 1 [cl 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17698,7 +18817,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 #### 41 Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is tertiary education organisation, provider, and institution
 
-(1) This clause applies to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed by Te Pūkenga—New Zealand Institute of Skills and Technology on or after 1 April 2020 under section 340 that provides education or training, or both.
+(1) This clause applies to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed by Te Pūkenga—New Zealand Institute of Skills and Technology on or after 1 April 2020 under [section 340](#LMS275737) that provides education or training, or both.
 
 (2) The Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must be treated as—
 
@@ -17718,7 +18837,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 - (c) [subpart 2](#LMS172343) of Part 5:
 - (d) [clauses 1](#LMS176626), [5](#LMS177915), and [6](#LMS177916) of Schedule 8.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 51
+1989 No 80 Schedule 1 [cl 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17757,9 +18876,9 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 **workforce development council** means a workforce development council established under [section 363](#LMS253764).
 
-(2) In clauses 44 to 58, unless the context otherwise requires, **provider**, **specified industries**, **trainee**, and **work-based training** have the same meanings as in [section 10(1)](#LMS171311).
+(2) In [clauses 44 to 58](#LMS275856), unless the context otherwise requires, **provider**, **specified industries**, **trainee**, and **work-based training** have the same meanings as in [section 10(1)](#LMS171311).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 52
+1989 No 80 Schedule 1 [cl 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17774,7 +18893,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 [Clauses 44 to 58](#LMS275856) apply during the transition period.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 53
+1989 No 80 Schedule 1 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275856"></a>
 
@@ -17798,7 +18917,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (2) A notice under subclause (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 54
+1989 No 80 Schedule 1 [cl 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -17823,7 +18942,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (1) A transitional ITO recognised under [clause 44(1)(a)](#LMS275856)—
 
-- (a) is recognised for the 1 or more specified industries for which it was recognised under Part 2 of the 1992 Act immediately before 1 April 2020; and
+- (a) is recognised for the 1 or more specified industries for which it was recognised under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act immediately before 1 April 2020; and
 - (b) must carry out the 1 or more activities described in subclause (3) in relation to the specified industries for which it was previously recognised under the 1992 Act.
 
 (2) A transitional ITO recognised under [clause 44(1)(b)](#LMS275856)—
@@ -17837,7 +18956,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 - (b) developing and maintaining arrangements for the delivery of work-based training that enable trainees to achieve the relevant skill standards; and
 - (c) the apprenticeship training activities described in [section 376(2)](#LMS253770).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 55
+1989 No 80 Schedule 1 [cl 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17860,7 +18979,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (3) However, no condition may be imposed under subclause (1) that requires the assets of a transitional ITO to be allocated to a workforce development council under [clause 57](#LMS275872).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 56
+1989 No 80 Schedule 1 [cl 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275859"></a>
 
@@ -17873,7 +18992,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (2) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 57
+1989 No 80 Schedule 1 [cl 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -17930,7 +19049,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (6) For the purposes of subclause (5), **main commencement date** has the meaning given in [clause 2](../2019/58-legislation-act-2019.md#DLM7298528) of Schedule 1 of the Legislation Act 2019.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 58
+1989 No 80 Schedule 1 [cl 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -17967,7 +19086,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 #### 49 Existing approvals and consents granted to former ITO
 
-(1) This clause applies to the following matters granted to a former ITO by NZQA under Part 20 of the 1989 Act before 1 April 2020 and in effect immediately before that date:
+(1) This clause applies to the following matters granted to a former ITO by NZQA under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act before 1 April 2020 and in effect immediately before that date:
 
 - (a) an approval of a programme under [section 439](#LMS172280):
 - (b) an approval to provide a micro-credential under [section 445](#LMS172290):
@@ -17978,7 +19097,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 - (a) an approval or a consent (including any conditions imposed on the approval or consent) must be treated as if it were granted to the former ITO’s corresponding transitional ITO; and
 - (b) unless the context otherwise requires, every reference in the approval or consent must be read as a reference to the corresponding transitional ITO.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 59
+1989 No 80 Schedule 1 [cl 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -17993,7 +19112,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 A transitional ITO is to be treated as a tertiary education organisation within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to tertiary education organisations apply to it accordingly.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 60
+1989 No 80 Schedule 1 [cl 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275863"></a>
 
@@ -18001,10 +19120,10 @@ A transitional ITO is to be treated as a tertiary education organisation within 
 
 A transitional ITO is to be treated as an approved standard-setting body for the purposes of [section 438](#LMS172278) in relation to the specified industries for which it is recognised under [clauses 44 to 58](#LMS176213) until—
 
-- (a) a notice is given under clause 47 that removes the activity described in [clause 45(3)(a)](#LMS176214) for a specified industry covered by the transitional ITO; or
+- (a) a notice is given under [clause 47](#LMS275859) that removes the activity described in [clause 45(3)(a)](#LMS176214) for a specified industry covered by the transitional ITO; or
 - (b) the recognition of the transitional ITO is cancelled under [clause 55](#LMS275866) or lapses under [clause 56](#LMS275867).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 61
+1989 No 80 Schedule 1 [cl 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275864"></a>
 
@@ -18013,7 +19132,7 @@ A transitional ITO is to be treated as an approved standard-setting body for the
 (1) As soon as practicable after 1 April 2020, every transitional ITO must—
 
 - (a) develop a transition plan for approval by TEC that provides for the transfer of—
-  - (i) responsibility for the activity described in [clause 45(3)(a)](#LMS275857) (or any part of that activity), or the activity described in [clause 45(3)(b)](#LMS275857) to the extent that it relates to developing or maintaining qualifications, to any 1 or more workforce development councils:
+  - (i) responsibility for the activity described in [clause 45(3)(a)](#LMS275857) (or any part of that activity), or the activity described in clause 45(3)(b) to the extent that it relates to developing or maintaining qualifications, to any 1 or more workforce development councils:
   - (ii) responsibility for the activities described in [clause 45(3)(b) and (c)](#LMS275857) (or any part of those activities) to any 1 or more providers specified by TEC:
   - (iii) responsibility for any of the activities described in [clause 45(3)](#LMS275857) (or any part of those activities) to another transitional ITO:
   - (iv) the assets of the transitional ITO to any 1 or more providers, workforce development councils, or other transitional ITO; and
@@ -18027,17 +19146,17 @@ A transitional ITO is to be treated as an approved standard-setting body for the
 
 (3) If a transitional ITO fails or refuses to comply with subclause (1), TEC may develop the transition plan for the transitional ITO and the transitional ITO must implement and maintain that plan.
 
-1989 No 80 Schedule 1 cl 62
+1989 No 80 Schedule 1 [cl 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS302308"></a>
 
 #### 53 TEC must issue guidance on transition plans
 
-(1) TEC must issue guidance to transitional ITOs on what must be contained in a transition plan required by clause 52(1).
+(1) TEC must issue guidance to transitional ITOs on what must be contained in a transition plan required by [clause 52(1)](#LMS275864).
 
 (2) TEC must consult transitional ITOs when developing guidance under subclause (1).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 63
+1989 No 80 Schedule 1 [cl 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275865"></a>
 
@@ -18045,7 +19164,7 @@ A transitional ITO is to be treated as an approved standard-setting body for the
 
 Despite [section 420(1)](#LMS353053), the Minister may direct that funding be provided to a provider to support work-based training on behalf of employers if the Minister believes it is reasonably necessary for facilitating or ensuring the successful transfer of responsibility for the activities referred to in [clause 45(3)(b) and (c)](#LMS275857) of this schedule.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 64
+1989 No 80 Schedule 1 [cl 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275866"></a>
 
@@ -18082,7 +19201,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 (6) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 65
+1989 No 80 Schedule 1 [cl 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **Example**
 
@@ -18113,7 +19232,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 (4) No notice is required to be given to a transitional ITO for a withdrawal under subclause (3).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 66
+1989 No 80 Schedule 1 [cl 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275872"></a>
 
@@ -18129,7 +19248,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 - (b) for a transitional ITO that is an incorporated society, the transitional ITO’s rules:
 - (c) for a transitional ITO that is a charitable trust, the transitional ITO’s trust deed.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 67
+1989 No 80 Schedule 1 [cl 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS302310"></a>
 
@@ -18160,7 +19279,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 (7) In this clause, **transitional ITO** has the same meaning as in [clause 42](#LMS275854).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 68
+1989 No 80 Schedule 1 [cl 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -18202,7 +19321,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 - (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
 - (b) any employee protection provision in any relevant employment agreement.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 69
+1989 No 80 Schedule 1 [cl 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS315094"></a>
 
@@ -18218,7 +19337,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 **specified period** means the period beginning on 1 April 2020 and ending with the close of 31 December 2022.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 70
+1989 No 80 Schedule 1 [cl 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
@@ -18234,7 +19353,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 (2) On and after 1 April 2020, the training contract must be treated as if it were a training agreement for the purposes of [section 362](#LMS253763).
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 71
+1989 No 80 Schedule 1 [cl 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS302407"></a>
 
@@ -18242,7 +19361,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 Despite the repeal of the 1989 Act, a reference to an industry training organisation in any enactment or document, as it read immediately before 1 April 2020, must, on and after that date, be read as a reference to a transitional ITO for the period that transitional ITOs remain in existence under this Act.
 
-1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 72
+1989 No 80 Schedule 1 [cl 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS275909"></a>
 
@@ -18323,7 +19442,7 @@ Employment in the service of NZQA is Government service within the meaning of th
 - (a) applies to signatory providers that enrol international students; and
 - (b) applies despite [subpart 7](#LMS267266) of Part 5 of this Act.
 
-(2) Subpart 7 of Part 5 applies to any code in respect of international students issued under [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as it read immediately before the commencement of this clause, as if the code were made under [subpart 7](#LMS267266) of Part 5 of this Act.
+(2) [Subpart 7](#LMS267266) of Part 5 applies to any code in respect of international students issued under [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as it read immediately before the commencement of this clause, as if the code were made under subpart 7 of Part 5 of this Act.
 
 (3) Despite subclause (2), [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as it read immediately before the commencement of this clause, continues to apply for the purposes of completing any proceedings commenced before the commencement of this clause.
 
@@ -18649,7 +19768,7 @@ NZQA may publish the following under [section 459A](#LMS730576):
 - (a) relates to circumstances, or an issue or event, that arose or occurred on or after 1 January 2022; and
 - (b) is lodged on or after the commencement date.
 
-(2) In subclause (1), **relevant dispute** means a dispute between a domestic tertiary student (or a former or prospective domestic tertiary student) and a provider to which the DRS applies under[section 536(2)(a)](#LMS267818) (as inserted by the Amendment Act).
+(2) In subclause (1), **relevant dispute** means a dispute between a domestic tertiary student (or a former or prospective domestic tertiary student) and a provider to which the DRS applies under [section 536(2)(a)](#LMS267818) (as inserted by the Amendment Act).
 
 <details><summary>Amendment history</summary>
 
@@ -18663,7 +19782,7 @@ NZQA may publish the following under [section 459A](#LMS730576):
 
 [Sections 536 to 538](#LMS267818) (as amended by the Amendment Act) apply to the dispute if—
 
-- (a) it is a dispute to which the DRS applies under [section 536(2)(b)](#LMS267818) (as inserted by the Amendment Act); and
+- (a) it is a dispute to which the DRS applies under section 536(2)(b) (as inserted by the Amendment Act); and
 - (b) it relates to circumstances, or an issue or event, that arose or occurred on or after the commencement date.
 
 <details><summary>Amendment history</summary>
@@ -18754,6 +19873,569 @@ NZQA may publish the following under [section 459A](#LMS730576):
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 88: inserted, on 1 August 2022, by [section 67(4)(a)](../2022/38-education-and-training-amendment-act-2022.md#LMS608096) of the Education and Training Amendment Act 2022 (2022 No 38).
+
+</details>
+
+<a id="LMS892178"></a>
+
+## Part 5 Provisions relating to Education and Training Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892175"></a>
+
+### Subpart 1 Provisions for Part 4A (wānanga)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5 subpart 1: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892147"></a>
+
+#### 89 Wānanga
+
+(1) Wānanga established under [section 268](#LMS202213)—
+
+- (a) are Crown entities for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 and their councils are boards for the purposes of that Act; and
+- (b) are to be treated as if they were established as Crown entities under [section 398E](#LMS891774).
+
+(2) A wānanga that is reconstituted under [clause 90(1)](#LMS892149) is to be treated as if it were established under [section 398E](#LMS891774) as a category A wānanga.
+
+(3) A wānanga that is converted under [clause 94(2)](#LMS892155) is to be treated as if it were established under [section 398I](#LMS891780) as a category B wānanga.
+
+(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)—
+
+- (a) applies to those wānanga except to the extent that this Act expressly provides otherwise; and
+- (b) ceases to apply to those wānanga that are—
+  - (i) converted to category B wānanga under [clause 94(2)](#LMS892155):
+  - (ii) established as category B wānanga under [section 398I](#LMS891780).
+
+(5) The Governor-General may, by Order in Council made on the recommendation of the Minister given after receiving a recommendation from Te Tauihu o Ngā Wānanga, amend this Act or any other enactment by—
+
+- (a) omitting from it the term “category A wānanga” and substituting some other term:
+- (b) omitting from it the term “category B wānanga” and substituting some other term:
+- (c) omitting from it the term “category C wānanga” and substituting some other term.
+
+(6) To avoid doubt, a wānanga does not cease to be an institution merely because a term used to refer to it is changed under subsection (5).
+
+(7) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 89: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+### Reconstitution of wānanga council
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892149"></a>
+
+#### 90 Wānanga council may be reconstituted
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, reconstitute the council of a wānanga established under [section 268](#LMS202213).
+
+(2) Before making a recommendation to reconstitute the council of a wānanga under subclause (1), the Minister must—
+
+- (a) consult the council of the wānanga being considered for reconstitution; and
+- (b) consult iwi or Māori instrumental in the establishment of the wānanga; and
+- (c) consult any other persons or bodies that the Minister thinks fit; and
+- (d) be satisfied that any additional functions and purposes of the wānanga that are specified under subclause (4)(a) are consistent with the characteristics of a wānanga set out in [section 398D](#LMS891772).
+
+(3) An order made under subclause (1) must—
+
+- (a) revoke and replace any previous order determining the constitution of the council of the wānanga; and
+- (b) state the name of the wānanga as reconstituted; and
+- (c) make provision for determining the people who are to constitute the wānanga; and
+- (d) set out the governance arrangements for the council of the wānanga, including the constitution of the council and the arrangements for the appointment, suspension, and removal of its members; and
+- (e) set out the arrangements for conducting meetings of the council; and
+- (f) specify the manner in which the policies of the wānanga are to be determined; and
+- (g) provide for the establishment and membership of an academic committee to advise the council on matters relating to courses of study or training, awards, and other academic matters; and
+- (h) provide for any other matters that are necessary or desirable—
+  - (i) for good governance of the wānanga:
+  - (ii) to clarify the arrangements for the administration of the wānanga; and
+- (i) specify how the council is to engage with the Public Service Commissioner on the conditions of employment of the chief executive.
+
+(4) An order made under subclause (1) may—
+
+- (a) specify any functions and purposes of the wānanga and the council that are in addition to any functions and purposes of an institution or its council set out in this Act:
+- (b) impose conditions on the performance or exercise of the powers of the wānanga.
+
+(5) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 90: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892150"></a>
+
+#### 91 Initial membership of council of reconstituted wānanga
+
+(1) Before the date of reconstitution of the council of a wānanga, each person or body responsible for appointing or electing members to the reconstituted wānanga council may appoint or elect the number of members of the reconstituted wānanga council required by its constitution to be appointed or elected by that person or body.
+
+(2) The appointment or election of a member to a reconstituted wānanga council under subclause (1) takes effect on the later of—
+
+- (a) the date on which the appointment or election occurs; and
+- (b) the date of reconstitution.
+
+(3) If on the date of reconstitution a vacancy in the council of the wānanga as reconstituted exists, the person or body responsible for appointing or electing a person to that vacancy—
+
+- (a) may, by written notice to any person who was a member of the council immediately before that day, authorise that person to act as a member of the council until the vacancy is filled; and
+- (b) must appoint or elect a person to the vacancy within 3 months after the date of reconstitution.
+
+(4) The person or body responsible for appointing or electing a person to the vacancy must give a copy of every notice under subclause (3)(a) to the council of the wānanga as reconstituted.
+
+(5) A person authorised under subclause (3)(a) must for all purposes be treated as a member of the council concerned until the vacancy concerned is filled.
+
+(6) A council may, before the date of reconstitution, make the statutes under [section 398H](#LMS891777) for the purpose of making appointments or conducting elections of members to the council of the wānanga as reconstituted.
+
+2009 No 70 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 91: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892151"></a>
+
+#### 92 Members of existing council go out of office
+
+(1) On the date of reconstitution of the council of a wānanga,—
+
+- (a) all members of the council of the wānanga immediately before that date go out of office; and
+- (b) all the people appointed or elected as members of the council before that date under [clause 91](#LMS892150) take up office.
+
+(2) Neither the Crown, the wānanga, nor the council of the wānanga is liable to make a payment to, or otherwise compensate, a person in respect of the person’s going out of office as a member of the council under this clause.
+
+2009 No 70 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 92: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892152"></a>
+
+#### 93 Reconstituted wānanga and council is same institution and council
+
+On and after the date of reconstitution of the council of a wānanga,—
+
+- (a) the wānanga is the same institution and Crown entity that existed immediately before that date; and
+- (b) the council of the wānanga as reconstituted—
+  - (i) is the same body as the council of the wānanga concerned that existed immediately before that date; and
+  - (ii) has the same rights, duties, and obligations it then had under this Act together with any rights, duties, and obligations conferred in the order reconstituting the wānanga.
+
+2009 No 70 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 93: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+### Conversion of wānanga
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892155"></a>
+
+#### 94 Category A wānanga or category C wānanga may convert to category B wānanga
+
+(1) This clause applies to an institution that is—
+
+- (a) a category A wānanga; or
+- (b) a category C wānanga.
+
+(2) If this clause applies, the Governor-General may, by Order in Council made on the recommendation of the Minister, convert the institution to a category B wānanga.
+
+(3) Before making a recommendation to convert an institution to a category B wānanga, the Minister must—
+
+- (a) consult the council of the wānanga being considered for conversion; and
+- (b) consult iwi or Māori instrumental in the establishment of the institution; and
+- (c) consult other persons or bodies that the Minister thinks fit; and
+- (d) be satisfied that the functions and purposes of the wānanga that are specified under subclause (4)(e) are consistent with the characteristics of a wānanga set out in [section 398D](#LMS891772); and
+- (e) be satisfied that the accountability arrangements set out in subclause (4)(h) and (i) are sufficient for the effective governance and administration of the wānanga; and
+- (f) be satisfied that iwi or Māori specified under subclause (4)(h) as the iwi or Māori to whom the wānanga is accountable—
+  - (i) accept responsibility for ensuring accountability of the wānanga and its council; and
+  - (ii) have access to the skills and resources reasonably necessary to ensure accountability of the wānanga and its council.
+
+(4) An order made under subclause (2) must—
+
+- (a) revoke and replace any order establishing the wānanga; and
+- (b) state the name of the wānanga; and
+- (c) provide for determining the people who are to constitute the wānanga; and
+- (d) set out the governance arrangements for the council of the wānanga, including the constitution of the council and the arrangements for the appointment, suspension, and removal of members; and
+- (e) specify the functions, duties, and purposes of the wānanga and its council; and
+- (f) set out the procedures for conducting the meetings of the council; and
+- (g) specify the collective and individual duties of the members of the council and the manner in which members will be accountable for the performance of their duties; and
+- (h) specify the iwi or Māori to whom the wānanga is accountable for the effective governance and administration of the wānanga, and the things for which the wānanga is accountable (for example, the progress made towards achieving the purposes of the wānanga); and
+- (i) set out what the wānanga must do to ensure adequate accountability for the effective governance and administration of the wānanga, including—
+  - (i) requirements for the efficient and prudent financial management of the wānanga; and
+  - (ii) requirements for financial reporting and reporting on other matters, including (without limitation) requiring wānanga to prepare, in accordance with generally accepted accounting practice (within the meaning of [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013),—
+    - (A) a statement of service performance; and
+    - (B) annual financial statements; and
+  - (iii) the means by which risk to the operation and long-term viability of the wānanga will be managed, including the range or type of interventions available to address risk; and
+  - (iv) requirements for planning the long-term strategic direction and objectives of the wānanga in the performance of its functions; and
+- (j) provide for the appointment of a chief executive, including—
+  - (i) the functions and duties of the chief executive; and
+  - (ii) the delegation of any functions or duties of the chief executive; and
+- (k) set out any requirements relating to the appointment of employees of the wānanga; and
+- (l) set out the things that the wānanga must do to ensure the fair and proper treatment of employees in all aspects of their employment; and
+- (m) require the wānanga to publish an annual report on an Internet site maintained by or on behalf of the wānanga; and
+- (n) require the annual report of the wānanga to include (without limitation) a statement of—
+  - (i) the number of employees or former employees of the wānanga who, in their capacity as employees, received remuneration of $100,000 or more (including compensation or other benefits) in the year to which the report relates; and
+  - (ii) the number of those employees or former employees in each bracket of remuneration in $10,000 increments.
+
+(5) An order made under subclause (2) may—
+
+- (a) set out, by way of preamble, the contextual background for the conversion of the institution to a category B wānanga, including any acknowledgements by the Crown:
+- (b) specify the means by which the council of the wānanga is to engage with the people who constitute the wānanga, and the iwi or Māori that the wānanga is accountable to for its effective governance and administration:
+- (c) impose conditions on the performance or exercise of the functions, duties, or powers of the wānanga or its council:
+- (d) specify limits on the number of times that people may be appointed to the council:
+- (e) specify the term of office of members of the council:
+- (f) specify the manner in which policies of the wānanga are to be determined:
+- (g) provide for the establishment and membership of an academic committee to advise the council on matters relating to courses of study or training, awards, and other academic matters:
+- (h) provide for any other matters that are necessary or desirable to—
+  - (i) provide for good governance of the wānanga; or
+  - (ii) clarify the arrangements for the administration of the wānanga.
+
+(6) For the purposes of subclause (4)(n), **employees** includes the chief executive appointed by the council of the wānanga.
+
+(7) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 94: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892156"></a>
+
+#### 95 Members of council cease to hold office on close of day before date of conversion
+
+(1) If an order is made under [clause 94(2)](#LMS892155), every member of the council of the relevant wānanga that is holding office immediately before the date of conversion ceases to hold office on the close of the day before that date.
+
+(2) Neither the Crown, the wānanga, nor the council of the wānanga is liable to make a payment to, or otherwise compensate, a person referred to in subclause (1) in respect of the loss of office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 95: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892160"></a>
+
+#### 96 Rights, assets, and liabilities of converted wānanga
+
+(1) This clause applies to all rights, assets, and liabilities that belong to a wānanga immediately before its date of conversion.
+
+(2) On and after the date of conversion,—
+
+- (a) the rights, assets, and liabilities of the wānanga that was a category A wānanga or category C wānanga vest in the category B wānanga; and
+- (b) unless the context otherwise requires, every reference to the wānanga that was a category A wānanga or category C wānanga in any enactment (other than this Act), instrument, agreement, deed, lease, application, notice, or other document before that date must be read as a reference to the category B wānanga.
+
+(3) In this clause, **assets**, **liabilities**, and **rights** have the same meanings as in [section 10(6)](#LMS171311).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 96: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892161"></a>
+
+#### 97 Same person for purposes of Inland Revenue Acts
+
+For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), a wānanga that is a category B wānanga must, on and from the date of conversion, be treated as the same person as the wānanga it replaces.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 97: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892162"></a>
+
+#### 98 Employees of converted wānanga
+
+(1) On and after the date of conversion, every employee of the wānanga that was a category A wānanga or category C wānanga becomes an employee of the category B wānanga on the same terms and conditions that applied to the person immediately before they became an employee of the category B wānanga.
+
+(2) For the purposes of every enactment, law, determination, contract, and agreement relating to the employment of that employee,—
+
+- (a) the employee’s employment agreement is to be treated as unbroken; and
+- (b) the employee’s period of service with the wānanga that was a category A wānanga or category C wānanga, and every other period of service of the employee that is recognised by that wānanga as continuous service, is to be treated as a period of service with the category B wānanga.
+
+(3) To avoid doubt, the employment by a category B wānanga of an employee to whom this clause applies does not constitute new employment for the purposes of any service-related benefits, whether legislative or otherwise.
+
+(4) An employee to whom this clause applies is not entitled to receive any payment or benefit from the wānanga that was a category A wānanga or category C wānanga or the category B wānanga on the grounds that—
+
+- (a) the person’s position in the wānanga that was a category A wānanga or category C wānanga has ceased to exist; or
+- (b) the person has ceased to be an employee of that wānanga because of the transfer to the category B wānanga.
+
+(5) This clause overrides—
+
+- (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
+- (b) any employment protection provision in any relevant employment agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 98: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892163"></a>
+
+#### 99 Superannuation schemes
+
+(1) This clause applies to a person who, immediately before becoming an employee of a category B wānanga, was—
+
+- (a) an employee of a category A wānanga or category C wānanga; and
+- (b) a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
+
+(2) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the person is to be treated as being employed in the Government service as long as the person continues to be an employee of the category B wānanga.
+
+(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of the category B wānanga were Government service.
+
+(4) Subclause (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the category B wānanga is the controlling authority.
+
+(6) On and after the date of conversion, every reference to the wānanga that was a category A wānanga or category C wānanga as the employer in relation to any superannuation scheme must, unless the context otherwise requires, be read as a reference to the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 99: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892164"></a>
+
+#### 100 Students of converted wānanga
+
+(1) This clause applies to every student enrolled at a wānanga that was a category A wānanga or category C wānanga immediately before its date of conversion to a category B wānanga.
+
+(2) On and after the date of conversion, the student must be treated as having been enrolled at the category B wānanga.
+
+(3) A student who would, but for the conversion, have been entitled to be granted an award of the wānanga that was a category A wānanga or category C wānanga is entitled to be granted a like award of the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 100: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892165"></a>
+
+#### 101 Visas granted under Immigration Act 2009
+
+(1) This clause applies to a visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) in respect of—
+
+- (a) a student, for the purposes of enrolment at a wānanga that was a category A wānanga or category C wānanga; or
+- (b) a staff member of a wānanga that was a category A wānanga or category C wānanga.
+
+(2) On and after the date of conversion, any reference to the wānanga that was a category A wānanga or category C wānanga in a condition imposed on the visa must be read as a reference to the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 101: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892166"></a>
+
+#### 102 Existing NZQA approvals, accreditations, and consents
+
+(1) This clause applies to the following that were granted to a wānanga that was a category A wānanga or category C wānanga by NZQA under this Act and in effect immediately before its date of conversion to a category B wānanga:
+
+- (a) an approval of a programme under [section 439](#LMS172280):
+- (b) an accreditation to provide all or part of a programme under [section 441](#LMS172284):
+- (c) an approval to provide a micro-credential under [section 445](#LMS172290):
+- (d) a consent to assess against the standards listed in the Directory of Assessment and Skill Standards under [section 449](#LMS172296):
+- (e) a consent to award a degree or a postgraduate qualification under [section 454](#LMS172305).
+
+(2) On and after the date of conversion,—
+
+- (a) the approval, accreditation, or consent (including any conditions imposed on an approval, an accreditation, or a consent) must be treated as if it were granted to the category B wānanga; and
+- (b) unless the context otherwise requires, every reference to the wānanga that was a category A wānanga or category C wānanga in the approval, accreditation, or consent must be read as a reference to the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 102: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892167"></a>
+
+#### 103 Existing funding paid by TEC under funding mechanism
+
+(1) This clause applies to funding (including any conditions imposed on the funding) payable by TEC to a wānanga—
+
+- (a) in accordance with an approval granted under [section 425(2)](#LMS172387); or
+- (b) other than via a plan under [section 428](#LMS172409).
+
+(2) On and after the date of conversion,—
+
+- (a) TEC must treat the funding for a wānanga that was a category A wānanga or category C wānanga as if it were payable to the category B wānanga unless that funding is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18; and
+- (b) for the purposes of paragraph (a), every reference to the wānanga that was a category A wānanga or category C wānanga in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 103: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892168"></a>
+
+#### 104 Other references to converted wānanga that were category A wānanga or category C wānanga
+
+On and after the date of conversion, every reference to a wānanga that was a category A wānanga or category C wānanga in any enactment (other than this Act) or document must, unless the context otherwise requires, be read as a reference to the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 104: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892170"></a>
+
+#### 105 Existing proceedings and other matters
+
+(1) On and after the date of conversion,—
+
+- (a) any proceedings by or against the wānanga that was a category A wānanga or category C wānanga may be continued or enforced by or against the category B wānanga without amendment to the proceedings; and
+- (b) a matter or thing that would, but for this clause, have been completed by the wānanga that was a category A wānanga or category C wānanga may be completed by the category B wānanga; and
+- (c) anything done, omitted to be done, or to be done, by or in relation to the wānanga that was a category A wānanga or category C wānanga is to be treated as having been done, omitted to be done, or to be done by or in relation to the category B wānanga.
+
+(2) In this clause, **proceedings**—
+
+- (a) means civil and criminal proceedings; and
+- (b) includes any enforcement or compliance action by TEC or NZQA.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 105: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892172"></a>
+
+#### 106 Converted wānanga must provide final report to Minister
+
+(1) Despite [section 45J](../1989/44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989,—
+
+- (a) a wānanga that is a category B wānanga and that is converted from a wānanga that was a category A wānanga or category C wānanga must provide a final report to the Minister in relation to the wānanga that was a category A wānanga or category C wānanga in accordance with [section 45J(1)](../1989/44-public-finance-act-1989.md#DLM162713) of that Act; and
+- (b) the Minister may specify the contents of the final report and the date or dates by which the contents of the report must be provided.
+
+(2) [Section 45L](../1989/44-public-finance-act-1989.md#DLM162717) of the Public Finance Act 1989 does not apply to a wānanga that was a category A wānanga or category C wānanga and that is converted into a category B wānanga under [clause 94(2)](#LMS892155).
+
+(3) The Minister must present a copy of the final report to the House of Representatives as soon as practicable after receiving it.
+
+(4) In this clause, **Minister** means the Minister responsible for the time being for administering this Part of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 106: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892173"></a>
+
+#### 107 Validation of pre-commencement actions and processes for appointments to councils of converted wānanga
+
+(1) This clause applies to any action or process undertaken by a wānanga that was a category A wānanga or category C wānanga before the date of conversion when appointing members to the council of the category B wānanga.
+
+(2) An appointment is valid if the action or process substantially complies with this Act and the provisions of the relevant Order in Council establishing the category B wānanga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 107: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892174"></a>
+
+#### 108 Membership of councils of category B wānanga reduced
+
+(1) The number of members of the council of a category B wānanga is reduced until the date on which each member referred to in the membership provisions of the relevant Order in Council is appointed to the council.
+
+(2) No action of the council of a category B wānanga is invalid just because any member referred to in subclause (1) has not been appointed to that council on the date of conversion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 108: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892177"></a>
+
+### Subpart 2 Provision relating to election of board members who are parent representatives
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5 subpart 2: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
+
+<a id="LMS892176"></a>
+
+#### 109 Timing of mid-term elections of board members who are parent representatives
+
+(1) This clause applies to a board that has decided under [clause 4](#LMS177808) of Schedule 23 to adopt a staggered election cycle in relation to the election of board members who are parent representatives.
+
+(2) Despite [clause 4(3)](#LMS177808) of Schedule 23, the board must hold the next mid-term election of those board members that falls due after the commencement of this clause in November 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 109: inserted, on 23 August 2023, by [section 37(a)](../2023/45-education-and-training-amendment-act-2023.md#LMS823967) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -18883,7 +20565,7 @@ The Teaching Council must register an applicant under [clause 1](#LMS171845) if 
 - (d) meets the criteria for teacher registration established under [section 479(1)(e)](#LMS172214); and
 - (e) either—
   - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; or
-  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720)of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
 
 1989 No 80 [s 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -18979,7 +20661,7 @@ The Teaching Council must deregister a person if—
 
 (4) In the case where the register is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in [section 499(6)](#LMS172238)).
 
-1989 No 80 s 359
+1989 No 80 [s 359](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS171859"></a>
 
@@ -19191,7 +20873,7 @@ Any person may apply to the Teaching Council for a limited authority to teach.
 - (a) is of good character and fit to hold a limited authority to teach; and
 - (b) either—
   - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; or
-  - (ii) has been granted an exemption under section 35 of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
 
 1989 No 80 [s 366](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -19244,7 +20926,7 @@ Any person may apply to the Teaching Council for a limited authority to teach.
 
 (1) Any person who is dissatisfied with all or any part of a decision of the Teaching Council under [clause 18](#LMS171869) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teaching Council or any longer period the court (on application made before or after the end of the period) allows, appeal against the decision to the District Court.
 
-(2) Clause 5(2) to (6) applies to every appeal under subclause (1) of this clause as if it were an appeal under clause 5(1).
+(2) [Clause 5(2) to (6)](#LMS171849) applies to every appeal under subclause (1) of this clause as if it were an appeal under clause 5(1).
 
 1989 No 80 [s 369](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -19349,14 +21031,20 @@ If the management of an early childhood service that is not an early childhood e
   - (i) a registered teacher who holds a current practising certificate; or
   - (ii) a holder of a limited authority to teach.
 
-(2) The Police vet must be obtained before a person’s employment or engagement at the early childhood service begins.
+(2) The service provider must—
+
+- (a) obtain the Police vet required by subclause (1) before the person begins work at the early childhood service; and
+- (b) consider the information contained in the Police vet to assess whether the person would pose a risk to the safety of children if the person were to carry out work at the service.
+
+(3) In carrying out an assessment under subclause (2)(b), the service provider must take into account any guidelines on risk assessments issued by the Ministry.
 
 1989 No 80 [s 319D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 1(1)(c): replaced, on 1 August 2022, by [section 70(1)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Schedule 4 clause 1(2): inserted, on 1 August 2022, by [section 70(2)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 4 clause 1(2): replaced, on 23 August 2023, by [section 38(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 4 clause 1(3): inserted, on 23 August 2023, by [section 38(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -19366,7 +21054,12 @@ If the management of an early childhood service that is not an early childhood e
 
 (1) The service provider of a licensed early childhood service must obtain a Police vet of every contractor, or employee of a contractor, who has, or is likely to have, unsupervised access to children at the service during normal opening hours.
 
-(1A) The Police vet must be obtained before a contractor, or an employee of a contractor, has, or is likely to have, unsupervised access to children at the service during normal opening hours.
+(1A) The service provider must—
+
+- (a) obtain the Police vet required by subclause (1) before the contractor, or employee of a contractor, has, or is likely to have, unsupervised access to children at the service; and
+- (b) consider the information contained in the Police vet to assess whether the contractor, or employee of a contractor, would pose a risk to the safety of children if they had unsupervised access to children at the service.
+
+(1B) In carrying out an assessment under subclause (1A)(b), the service provider must take into account any guidelines on risk assessments issued by the Ministry.
 
 (2) In this clause, **contractor** means a person who works at a licensed early childhood service under a contract for services.
 
@@ -19374,7 +21067,8 @@ If the management of an early childhood service that is not an early childhood e
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 2(1A): inserted, on 1 August 2022, by [section 70(3)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 4 clause 2(1A): replaced, on 23 August 2023, by [section 38(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 4 clause 2(1B): inserted, on 23 August 2023, by [section 38(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -19420,14 +21114,25 @@ The service provider of a licensed early childhood service that applies for a Po
 
 #### 6 When Police vet under clause 5 must be obtained
 
-(1) A Police vet required under [clause 5](#LMS171353) must be obtained,—
+(1) The service provider must—
 
-- (a) in the case of a home that is to be used as a licensed home-based education and care service, before the home is used as a licensed home-based education and care service; and
-- (b) in the case of a home that is being used as a licensed home-based education and care service, before the adult begins to live in the home.
+- (a) obtain the Police vet required by [clause 5](#LMS171353),—
+  - (i) in the case of a home to be used as a licensed home-based education and care service, before the home is used as a licensed home-based education and care service:
+  - (ii) in the case of a home that is being used as a licensed home-based education and care service, before the adult begins to live in the home; and
+- (b) consider the information contained in the Police vet to assess whether the person would pose a risk to the safety of children to whom the service is provided.
+
+(1A) In carrying out an assessment under subclause (1)(b), the service provider must take into account any guidelines on risk assessments issued by the Ministry.
 
 (2) The Police vet must be obtained even if the person is unlikely to be present when the licensed home-based education and care service is provided.
 
 1989 No 80 [s 319FC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6(1): replaced, on 23 August 2023, by [section 38(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 4 clause 6(1A): inserted, on 23 August 2023, by [section 38(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS171355"></a>
 
@@ -19477,14 +21182,20 @@ The service provider of a licensed home-based education and care service that ap
   - (i) a registered teacher who holds a current practising certificate; or
   - (ii) a holder of a limited authority to teach.
 
-(2) The Police vet must be obtained before a person’s employment or engagement at the school begins.
+(2) The board or managers must—
+
+- (a) obtain the Police vet required by subclause (1) before the person begins work at the school; and
+- (b) consider the information contained in the Police vet to assess whether the person would pose a risk to the safety of children if the person were to carry out work at the school.
+
+(3) In carrying out an assessment under subclause (2)(b), the board or managers must take into account any guidelines on risk assessments issued by the Ministry.
 
 1989 No 80 [s 78C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 9(1)(c): replaced, on 1 August 2022, by [section 70(5)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Schedule 4 clause 9(2): inserted, on 1 August 2022, by [section 70(6)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 4 clause 9(2): replaced, on 23 August 2023, by [section 38(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 4 clause 9(3): inserted, on 23 August 2023, by [section 38(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -19494,7 +21205,12 @@ The service provider of a licensed home-based education and care service that ap
 
 (1) The board of a State school and the managers of a private school must obtain a Police vet of every contractor, or employee of a contractor, who has, or is likely to have, unsupervised access to students at the school during normal school hours.
 
-(1A) A Police vet must be obtained before a contractor, or an employee of a contractor, has, or is likely to have, unsupervised access to students at the school during normal school hours.
+(1A) The board or managers must—
+
+- (a) obtain the Police vet required by subclause (1) before the contractor, or employee of a contractor, has, or is likely to have, unsupervised access to children at the school; and
+- (b) consider the information contained in the Police vet to assess whether the contractor, or employee of a contractor, would pose a risk to the safety of children if they had unsupervised access to children at the school.
+
+(1B) In carrying out an assessment under subclause (1A)(b), the board or managers must take into account any guidelines on risk assessments issued by the Ministry.
 
 (2) In this clause, **contractor** means a person who works at a school under a contract for services.
 
@@ -19502,7 +21218,8 @@ The service provider of a licensed home-based education and care service that ap
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 10(1A): inserted, on 1 August 2022, by [section 70(7)](../2022/38-education-and-training-amendment-act-2022.md#LMS608099) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 4 clause 10(1A): replaced, on 23 August 2023, by [section 38(5)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 4 clause 10(1B): inserted, on 23 August 2023, by [section 38(5)](../2023/45-education-and-training-amendment-act-2023.md#LMS823968) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
@@ -19746,7 +21463,7 @@ If a person who proposes to establish a school with the intention that it become
 - (c) describing the education with a special character for which the school is or was originally established:
 - (d) prescribing the religious or philosophical instruction and observances that are to form part of the school programme after integration:
 - (e) providing for the determination of the maximum number of students who may be enrolled at the school:
-- (f) permitting limitation of the number of children not given preference of enrolment under clause 26 who are required to be enrolled if places are available:
+- (f) permitting limitation of the number of children not given preference of enrolment under [clause 26](#LMS267864) who are required to be enrolled if places are available:
 - (g) any other particular matter that is relevant to the education with a special character for which the school was originally established:
 - (h) any other matter that is not contrary to this schedule.
 
@@ -19985,7 +21702,7 @@ When an integration agreement is cancelled under [clause 12](#LMS177864) or [13]
 
 #### 22 Restriction on cancellation of integration agreement or closure of State integrated schools
 
-No integration agreement may be cancelled in accordance with [clause 11](#LMS177863), and (despite anything in [section 199](#LMS177835)) no State integrated school may be closed under clause 16, solely on the ground that adequate capacity for the students exists in an adjacent State school.
+No integration agreement may be cancelled in accordance with [clause 11](#LMS177863), and (despite anything in [section 199](#LMS177835)) no State integrated school may be closed under [clause 16](#LMS177870), solely on the ground that adequate capacity for the students exists in an adjacent State school.
 
 1989 No 80 [s 438](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -20468,7 +22185,7 @@ Any obligation or other commitment entered into by the managers of a private sch
 - (a) express provisions in this schedule prevail in respect of State integrated schools; but
 - (b) this schedule must be interpreted in a way that is consistent with the provisions of this Act or any other enactments concerned whenever this construction is appropriate and reasonable.
 
-(2) Subject to [clauses 1](#LMS177852) and [2](#LMS177855), if any matter concerning State integrated schools is not dealt with by express provision in this schedule, the appropriate provisions of this Act, the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), and any regulations made under any of those provisions or under any enactment repealed by this Act or the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157) apply.
+(2) Subject to [clauses 1](#LMS177852) and [2](#LMS177855), if any matter concerning State integrated schools is not dealt with by express provision in this schedule, the appropriate provisions of this Act, the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), and any regulations made under any of those provisions or under any enactment repealed by this Act or the Public Service Act 2020 apply.
 
 1989 No 80 [s 475](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -20503,7 +22220,7 @@ Any obligation or other commitment entered into by the managers of a private sch
 
 (4) The Secretary may request a further review, in addition to the review under [clause 9(2)](#LMS189487), of a school that has its provisional registration renewed under subclause (3).
 
-(5) The Secretary must fully register a school as a private school of the description or descriptions concerned if the Secretary is satisfied, having considered any report under [clause 9(4)](#LMS189487) in relation to a review under [clause 9(2) or (3)](#LMS189487), that a provisionally registered school meets the criteria for registration as a private school.
+(5) The Secretary must fully register a school as a private school of the description or descriptions concerned if the Secretary is satisfied, having considered any report under [clause 9(4)](#LMS189487) in relation to a review under clause 9(2) or (3), that a provisionally registered school meets the criteria for registration as a private school.
 
 1989 No 80 [s 35A(2)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -20616,18 +22333,18 @@ The managers of a private school that is about to cease to operate as a school m
 
 #### 9 Review of private schools
 
-(1) As soon as practicable after provisionally registering an existing school or a proposed school under clause 1(2), the Secretary must inform the Chief Review Officer of the provisional registration.
+(1) As soon as practicable after provisionally registering an existing school or a proposed school under [clause 1(2)](#LMS276043), the Secretary must inform the Chief Review Officer of the provisional registration.
 
 (2) The Chief Review Officer must ensure that a review officer reviews a school that is provisionally registered under [clause 1(2)](#LMS276043)—
 
 - (a) between 6 and 12 months after the provisional registration of the school; or
 - (b) earlier, by agreement with its managers.
 
-(3) The Chief Review Officer must ensure that a review officer conducts a further review of a school that has had its provisional registration renewed under [clause 1(3)](#LMS276043), if the further review is requested by the Secretary under [clause 1(4)](#LMS276043).
+(3) The Chief Review Officer must ensure that a review officer conducts a further review of a school that has had its provisional registration renewed under [clause 1(3)](#LMS276043), if the further review is requested by the Secretary under clause 1(4).
 
 (4) The Chief Review Officer must ensure that a review officer who conducts a review under subclause (2) or (3) prepares a written report in relation to the review and gives copies of it to the Secretary and the school's manager.
 
-(5) The Chief Review Officer must ensure that a school, while registered under clause 1(5), is reviewed in accordance with [subpart 3](#LMS263911) of Part 5.
+(5) The Chief Review Officer must ensure that a school, while registered under [clause 1(5)](#LMS276043), is reviewed in accordance with [subpart 3](#LMS263911) of Part 5.
 
 (6) The Chief Review Officer must also ensure that the review officer who conducts a review under subclause (5)—
 
@@ -20730,7 +22447,7 @@ Suspension under [clause 10(2)(d)](#LMS189489) continues until the Secretary—
 - (a) show fully and fairly all the managers' financial transactions, assets, liabilities, and funds; and
 - (b) be available for inspection at all reasonable times by any employee of the Ministry approved by the Secretary for the purpose.
 
-(3) The managers of a private school to which a grant under clause 13 has been made subject to conditions must ensure that all necessary records are kept—
+(3) The managers of a private school to which a grant under [clause 13](#LMS189494) has been made subject to conditions must ensure that all necessary records are kept—
 
 - (a) in respect of the year in which the grant was made and the year after; and
 - (b) in a manner approved by the Minister.
@@ -20756,7 +22473,7 @@ Suspension under [clause 10(2)(d)](#LMS189489) continues until the Secretary—
 As soon as practicable after the end of each financial year during which a school's managers are required by [clause 14](#LMS189495) to keep records, they must—
 
 - (a) have prepared an income and expenditure account that shows all financial transactions for the year for which records are required to be kept; and
-- (b) have the account audited by a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013); and
+- (b) have the account audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013); and
 - (c) give the Secretary copies of the account and the audit report on it.
 
 1989 No 80 [s 35P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
@@ -20952,7 +22669,7 @@ The provider group or lead provider co-ordinating a participating student’s se
 
 (2) A provider group or lead provider may withdraw its approval for a student's participation in a secondary–tertiary programme after consulting the student.
 
-1989 No 80 s 31K
+1989 No 80 [s 31K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172198"></a>
 
@@ -21473,15 +23190,21 @@ The following information must be published on an Internet site maintained by or
 
 ## Schedule 11 Councils
 
-[ss 271(5)](#LMS253566), [285(5)](#LMS202356)
+[ss 271(8)](#LMS253566), [285(5)](#LMS202356)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 heading: amended, on 23 August 2023, by [section 17(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823929) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS267889"></a>
 
 #### 1 Constitutions of councils of new institutions
 
-(1) The Minister must appoint a committee consisting of 3 persons (an **establishment committee**) for the purpose of advising the Minister regarding the constitution for the council of a body that is, or is to be, established under [section 268(1)](#LMS202213).
+(1) The Minister must appoint a committee consisting of 3 persons (an **establishment committee**) for the purpose of advising the Minister regarding the constitution for the council of a body that is, or is to be, established under [section 268(1)](#LMS202213) or under [section 398E](#LMS891774).
 
-(2) The establishment committee must recommend to the Minister a constitution for the council that is, in the committee’s opinion, appropriate for the institution and complies with the requirements of [section 276](#LMS267892).
+(2) The establishment committee must recommend to the Minister a constitution for the council that is, in the committee’s opinion, appropriate for the institution and complies with the requirements of [section 276](#LMS267892) or under [section 398E](#LMS891774).
 
 (3) When the establishment committee has recommended a constitution for the council in accordance with subclause (2), the Minister must, by notice published in the *Gazette*, determine the constitution of the council in accordance with the recommendation.
 
@@ -21491,6 +23214,8 @@ The following information must be published on an Internet site maintained by or
 
 <details><summary>Amendment history</summary>
 
+- Schedule 11 clause 1(1): amended, on 23 August 2023, by [section 17(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823929) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 11 clause 1(2): amended, on 23 August 2023, by [section 17(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823929) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Schedule 11 clause 1(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
@@ -21499,7 +23224,7 @@ The following information must be published on an Internet site maintained by or
 
 #### 2 Amendment of constitution
 
-(1) If, after the constitution of a council has been determined, the council recommends to the Minister that the constitution be amended in a manner that complies with the requirements of [section 276](#LMS267892), the Minister must, by notice published in the *Gazette*, amend the constitution in accordance with the recommendation.
+(1) If, after the constitution of a council has been determined, the council recommends to the Minister that the constitution be amended in a manner that complies with the requirements of [section 276](#LMS267892) or the requirements of an Order in Council made under [section 398E](#LMS891774) in relation to the constitution of the council of a wānanga, the Minister must, by notice published in the *Gazette*, amend the constitution in accordance with the recommendation.
 
 (2) Subclause (1) does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320](#LMS253373) provides).
 
@@ -21507,6 +23232,7 @@ The following information must be published on an Internet site maintained by or
 
 <details><summary>Amendment history</summary>
 
+- Schedule 11 clause 2(1): amended, on 23 August 2023, by [section 17(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823929) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Schedule 11 clause 2(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
@@ -21716,6 +23442,8 @@ A person who is a council member of an institution may be appointed as a council
 
 (2) A council member who does not comply with their individual duties may be removed from office under [clause 12](#LMS267907).
 
+(2A) Despite anything in subclause (2), a council member of a wānanga who does not comply with their individual duties may be removed from office under the provisions for removal of members set out in an Order in Council for the reconstitution or establishment of the wānanga.
+
 (3) An institution's council may bring an action against a council member for breach of any individual duty.
 
 (4) Except as provided in subclauses (2) and (3), a council member is not liable for a breach of an individual duty.
@@ -21733,6 +23461,7 @@ A person who is a council member of an institution may be appointed as a council
 
 <details><summary>Amendment history</summary>
 
+- Schedule 11 clause 11(2A): inserted, on 23 August 2023, by [section 17(5)](../2023/45-education-and-training-amendment-act-2023.md#LMS823929) of the Education and Training Amendment Act 2023 (2023 No 45).
 - Schedule 11 clause 11(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
@@ -21973,7 +23702,7 @@ Despite anything to the contrary in this Act or any other enactment relating to 
 
 (8) Subject to this clause, the Vice-Chancellors Committee may determine its own procedures.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 1
+1989 No 80 Schedule 14 [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267872"></a>
 
@@ -21981,7 +23710,7 @@ Despite anything to the contrary in this Act or any other enactment relating to 
 
 The councils of the universities are responsible for providing a secretary and other staff to assist the Vice-Chancellors Committee in the performance of its functions and for paying the remuneration and allowances of those staff and meeting any other costs and expenses of the Committee.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 2
+1989 No 80 Schedule 14 [cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267873"></a>
 
@@ -22004,7 +23733,7 @@ The councils of the universities are responsible for providing a secretary and o
 
 (7) The affixing of the Vice-Chancellors Committee's common seal on a document is conclusive proof of the authority of the people who affixed it to do so.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 3
+1989 No 80 Schedule 14 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267874"></a>
 
@@ -22015,7 +23744,7 @@ A member, or member of the staff, of the Vice-Chancellors Committee is not perso
 - (a) in good faith; and
 - (b) in performance or intended performance of the Committee's functions.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 4
+1989 No 80 Schedule 14 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267875"></a>
 
@@ -22031,7 +23760,7 @@ A member, or member of the staff, of the Vice-Chancellors Committee is not perso
 
 (5) Subject to this clause, a subcommittee may determine its own procedures.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 5
+1989 No 80 Schedule 14 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267876"></a>
 
@@ -22051,7 +23780,7 @@ A member, or member of the staff, of the Vice-Chancellors Committee is not perso
 
 (5) A delegation continues in force until revoked.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 6
+1989 No 80 Schedule 14 [cl 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267877"></a>
 
@@ -22059,7 +23788,7 @@ A member, or member of the staff, of the Vice-Chancellors Committee is not perso
 
 The Vice-Chancellors Committee may borrow money only for the purposes of any trust of which the Committee is a board member of the trust.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 7
+1989 No 80 Schedule 14 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267878"></a>
 
@@ -22071,7 +23800,7 @@ The Vice-Chancellors Committee may borrow money only for the purposes of any tru
 
 (3) The Vice-Chancellors Committee must properly authorise every withdrawal and payment of money from any of its bank accounts.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 8
+1989 No 80 Schedule 14 [cl 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267879"></a>
 
@@ -22079,7 +23808,7 @@ The Vice-Chancellors Committee may borrow money only for the purposes of any tru
 
 Subject to any other enactment, the Vice-Chancellors Committee may invest any of its money in any manner in which the Treasury may invest public money under [section 65I(1) and (2)](../1989/44-public-finance-act-1989.md#DLM162921) of the Public Finance Act 1989.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 9
+1989 No 80 Schedule 14 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS267880"></a>
 
@@ -22091,7 +23820,7 @@ Subject to any other enactment, the Vice-Chancellors Committee may invest any of
 
 (3) The Minister must present a copy of the report to the House of Representatives in accordance with [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
 
-1989 No 80 [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 10
+1989 No 80 Schedule 14 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS253892"></a>
 
@@ -22500,7 +24229,7 @@ The following provisions of this Act apply, with all necessary modifications, to
 - (f) [section 306](#LMS202352) (annual report):
 - (g) [section 308](#LMS202355) (annual report to be available for inspection):
 - (h) [section 569](#LMS172547) (resumption of land on recommendations of Waitangi Tribunal):
-- (i) [section 570](#LMS172548) (resumption of land to be acquired under Public Works Act 1981):
+- (i) [section 570](#LMS172548) (resumption of land to be acquired under [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)):
 - (j) [section 571](#LMS172549) (resumption of wāhi tapu).
 
 The following provisions of this Act do not apply to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training, or both:
@@ -22530,7 +24259,7 @@ The following provisions of this Act do not apply to an Te Pūkenga—New Zealan
 
 A levy order must specify the matters set out in [Schedule 17](#LMS253987).
 
-1989 No 80 s 503; 1992 No 55 s 28
+1989 No 80 [s 503](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
 
 <a id="LMS289524"></a>
 
@@ -22650,7 +24379,7 @@ A ballot paper must state—
 - (b) the date by which ballot papers must be returned; and
 - (c) full information on the nature of the levy power being sought, including all the matters listed in [Schedule 17](#LMS253987).
 
-1989 No 80 s 513; 1992 No 55 s 36
+1989 No 80 [s 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
 
 <a id="LMS289535"></a>
 
@@ -22804,7 +24533,7 @@ A person who receives commercially sensitive information for the purposes of car
 
 #### 22 Disputes about coverage
 
-(1) If a returning officer refers a dispute to TEC under clause 8, TEC must determine the matter.
+(1) If a returning officer refers a dispute to TEC under [clause 8](#LMS289532), TEC must determine the matter.
 
 (2) The workforce development council that is proposing to impose a levy or, if a levy order has been made, that is responsible for administering the levy must pay the reasonable costs of TEC for determining the dispute.
 
@@ -23132,7 +24861,7 @@ TEC may permit more than 1 organisation to prepare and submit a combined propose
 - (b) any financial reports, or statistical or other information, required by TEC; and
 - (c) any information necessary to demonstrate compliance with any condition attached to the funding.
 
-(3) A report required under subclause (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
+(3) A report required under subclause (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (4) TEC may exempt any organisation, group of organisations, or types of organisation from complying with 1 or more of the requirements set out in subclauses (2) and (3).
 
@@ -23606,7 +25335,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (8) A member of the Teaching Council is not entitled to any compensation or other payment or benefit relating to the member ceasing, for any reason, to hold office as a member.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 3
+1989 No 80 Schedule 21 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172259"></a>
 
@@ -23624,7 +25353,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 - (b) is removed from office; or
 - (c) becomes disqualified from being a member.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 4
+1989 No 80 Schedule 21 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172260"></a>
 
@@ -23650,7 +25379,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (4) A person appointed or elected to fill an extraordinary vacancy holds office only for the remainder of the vacating member’s term.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 4A
+1989 No 80 Schedule 21 [cl 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172261"></a>
 
@@ -23675,7 +25404,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (7) The notice of removal must state the date on which the removal takes effect.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 5
+1989 No 80 Schedule 21 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS272870"></a>
 
@@ -23702,7 +25431,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (8) The notice of removal must state the date on which the removal takes effect.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 5
+1989 No 80 Schedule 21 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172262"></a>
 
@@ -23716,7 +25445,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (4) Except as otherwise provided under this or another Act, the members may regulate their own procedure.
 
-1989 No 80 Schedule 21 cl 6
+1989 No 80 Schedule 21 [cl 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172263"></a>
 
@@ -23728,7 +25457,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (3) The Teaching Council must ensure that it operates in a financially responsible manner and, for this purpose, that it prudently manages its assets and liabilities.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 7
+1989 No 80 Schedule 21 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172264"></a>
 
@@ -23752,7 +25481,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 - (b) as required or permitted by law; or
 - (c) when the member is first authorised to do so by the Teaching Council and the disclosure, use, or act in question does not, or is unlikely to, prejudice the Teaching Council.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 8
+1989 No 80 Schedule 21 [cl 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172265"></a>
 
@@ -23763,7 +25492,7 @@ A member of the Teaching Council is not personally liable for any act done or om
 - (a) in good faith; and
 - (b) in performance or intended performance of the functions of the Teaching Council.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 9
+1989 No 80 Schedule 21 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS172267"></a>
 
@@ -23794,7 +25523,7 @@ A member of the Teaching Council is not personally liable for any act done or om
 - (a) the Teaching Council’s performance of its functions or exercise of its powers; or
 - (b) an arrangement, agreement, or contract made or entered into, or proposed to be made or entered into, by the Teaching Council.
 
-1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 10
+1989 No 80 Schedule 21 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 ### Police vetting
 
@@ -24066,7 +25795,7 @@ An enrolment scheme for a State school—
 (3) The board must give written notice to every applicant whose application is declined of—
 
 - (a) the reason why the application has been declined; and
-- (b) the Secretary's powers under clause 14.
+- (b) the Secretary's powers under [clause 14](#LMS177658).
 
 (4) The board must give written notice to every applicant whose name was included in a ballot of the outcome of the ballot as it relates to the applicant.
 
@@ -24162,11 +25891,11 @@ The Secretary must, at least once every 3 years after the date on which an enrol
   - (i) subclause (2) applies as if paragraph (a) read “a general description of the enrolment scheme”; and
   - (ii) subclause (3) applies as if paragraphs (a) to (c) were replaced with the words “the likely number of places available and the significant pre-enrolment dates and procedures that apply”; and
   - (iii) subclause (4)(b) does not apply; and
-- (d) in the case of a Kura Kaupapa Māori, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with section 204; and
-- (e) in the case of a designated character school, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with its school charter or section 204; and
+- (d) in the case of a Kura Kaupapa Māori, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with [section 204](#LMS278599); and
+- (e) in the case of a designated character school, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with its school charter or [section 204](#LMS278599); and
 - (f) in the case of a State integrated school, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with the school’s integration agreement or [Schedule 6](#LMS176174).
 
-(2) Clauses 1 to 15 do not apply to any State school of a type specified by the Secretary by notice.
+(2) [Clauses 1 to 15](#LMS176228) do not apply to any State school of a type specified by the Secretary by notice.
 
 (3) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -24344,7 +26073,7 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 #### 3 Boards of newly established schools
 
-(1) Despite clause 1, the board members of the board of a newly established State school are,—
+(1) Despite [clause 1](#LMS177788), the board members of the board of a newly established State school are,—
 
 - (a) at the option of the Minister,—
   - (i) 5 people appointed by the Minister; or
@@ -24500,7 +26229,7 @@ The powers of a board are not affected by—
 
 (2) If any of the boards established by a notice under subclause (1) is a combined board, the notice must specify the schools or special institutions it is to administer.
 
-(3) Subject to subclause (4) and clause 11, this Act applies to a board established by a notice under subclause (1) as if—
+(3) Subject to subclause (4) and [clause 11](#LMS177799), this Act applies to a board established by a notice under subclause (1) as if—
 
 - (a) the board had been in existence immediately before the day on which the notice was published; and
 - (b) every board member had resigned on that day.
@@ -24516,7 +26245,7 @@ The powers of a board are not affected by—
 
 #### 11 Splitting boards that were combined at establishment
 
-(1) A Minister who, under [clause 10(1)](#LMS177798), is splitting a board that was combined under [clause 8](#LMS177796) at establishment for 2 or more schools may designate 1 of the boards established under [clause 10(1)](#LMS177798) as being identical to the board that was established under [clause 8](#LMS177796), except that it need not be a combined board.
+(1) A Minister who, under [clause 10(1)](#LMS177798), is splitting a board that was combined under [clause 8](#LMS177796) at establishment for 2 or more schools may designate 1 of the boards established under clause 10(1) as being identical to the board that was established under clause 8, except that it need not be a combined board.
 
 (2) A board that is designated under subclause (1) is to be treated, for the purposes of [clause 3](#LMS177790), as if it were the board of a newly established school.
 
@@ -24550,7 +26279,7 @@ The powers of a board are not affected by—
 
   must devise and send to the Solicitor-General a scheme to modify the trust.
 
-(3) If, on the day a notice under [clause 10(1)](#LMS177798) is published, any trust (being a trust established by an enactment, instrument, or will, that requires or requests the board members to consult, notify, or act only with the approval or concurrence of a combined board of the schools or special institutions to which a notice under [clause 10(1)](#LMS177798) relates) exists, the following provisions apply:
+(3) If, on the day a notice under [clause 10(1)](#LMS177798) is published, any trust (being a trust established by an enactment, instrument, or will, that requires or requests the board members to consult, notify, or act only with the approval or concurrence of a combined board of the schools or special institutions to which a notice under clause 10(1) relates) exists, the following provisions apply:
 
 - (a) the board members may apply to Public Trust for directions as to which boards established by the notice should act (jointly or severally) in place of the combined board and, if an application is received, Public Trust must devise and send to the Solicitor-General draft directions to the board members; and
 - (b) the board members may not take any action for which consultation, notification, approval, or concurrence is required or requested except in accordance with—
@@ -24641,15 +26370,31 @@ In an election for parent representatives on a combined board,—
 (1) For the purposes of subclause (2), it is desirable, as far as is reasonably practicable,—
 
 - (a) that every board should reflect—
-  - (i) the ethnic and socio-economic diversity of the student body of the school or special institution; and
-  - (ii) the fact that approximately half the population of New Zealand is male and half female; and
-  - (iii) the character of the school or schools, or special institution, it administers; and
-  - (iv) the character of the community (whether geographical or otherwise) served by the school or schools, or special institution, it administers; and
+  - (i) the ethnic diversity of the student body and the community of the school or special institution; and
+  - (ii) the socio-economic diversity of the student body and the community of the school or special institution; and
+  - (iii) the genders, sexualities, and sexes of the student body and the community of the school or special institution; and
+  - (iv) the diversity of disabled students at the school and the school’s or special institution’s disability community; and
+  - (v) the character of the school, or special institution, it administers; and
+  - (vi) the character of the community of the school or special institution (whether geographical or otherwise) that the school or special institution serves; and
 - (b) that every board should have available from within its membership expertise and experience in management.
 
 (2) A board or person, when co-opting or appointing board members, must have regard to subclause (1).
 
+(3) For the purposes of subclause (1)(a)(i) to (iii) and (vi), **community of the school or special institution**—
+
+- (a) means—
+  - (i) the parents, families, and whānau of the students of the school or special institution; and
+  - (ii) the Māori community associated with the school or special institution; and
+- (b) includes any other person, or group of persons, whom the board considers is part of its community.
+
 1989 No 80 [s 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23 clause 1(1)(a): replaced, on 23 August 2023, by [section 39(1)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 23 clause 1(3): inserted, on 23 August 2023, by [section 39(2)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS177804"></a>
 
@@ -24784,7 +26529,7 @@ Nothing in this Act requires or permits a board or a special institution to hold
 - (a) the newly appointed board member may not take office until the day on which elected board members take office under subclause (1); and
 - (b) if, on that day, the person or body concerned is no longer entitled to appoint a successor to the board member holding office when the newly appointed board member was appointed, the newly appointed board member's appointment is treated as void.
 
-(6) A board member elected under [clause 3(2)](#LMS177806) goes out of office 7 days after the day on which a further election under [clause 3(2)](#LMS177806) is held at the school or schools concerned.
+(6) A board member elected under [clause 3(2)](#LMS177806) goes out of office 7 days after the day on which a further election under clause 3(2) is held at the school or schools concerned.
 
 (7) All elected board members (other than a board member elected under [clause 3(2)](#LMS177806)) holding office at the close of the day before the day on which board members take office under subclause (1) go out of office.
 
@@ -24940,9 +26685,9 @@ Before a person is elected, co-opted, or appointed as a board member, the person
 
 #### 13 Filling casual vacancies of elected board members
 
-(1) A casual vacancy for an elected board member must be filled by the election of a board member, in the same manner as that in which the vacating board member was elected, for the remainder of the vacating board member's term.
+(1) Subject to subclauses (3) to (9), a casual vacancy for an elected board member must be filled by the election of a board member, in the same manner as that in which the vacating board member was elected, for the remainder of the vacating board member's term.
 
-(2) If no nominations are received for the election of a board member by students, or no board member is elected at the election, the vacancy may not be filled until the next election required to be held by [clause 3(2)](#LMS177806) or [section 184](#LMS177779).
+(2) *\[Repealed\]*
 
 (3) Where a casual vacancy for an elected board member occurs during any period of 6 months commencing on 1 October in a year before an election year, a board may, not later than 28 days after it occurs, resolve not to fill it, and if it does so, the vacancy may not be filled.
 
@@ -24967,6 +26712,13 @@ Before a person is elected, co-opted, or appointed as a board member, the person
 (10) This Act applies to a board member selected under this clause to fill a casual vacancy of an elected board member as if the person had been elected, and every reference to an elected board member (except in subclause (6)) includes a reference to a board member so selected.
 
 1989 No 80 [s 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23 clause 13(1): amended, on 23 August 2023, by [section 39(6)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 23 clause 13(2): repealed, on 23 August 2023, by [section 39(7)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS177848"></a>
 
@@ -27842,6 +29594,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education and Training Amendment Act 2023](../2023/45-education-and-training-amendment-act-2023.md#LMS823860) (2023 No 45)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
