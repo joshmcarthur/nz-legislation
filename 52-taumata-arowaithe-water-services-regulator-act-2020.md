@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Taumata Arowai–the Water Services Regulator Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2022-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2022
+**Version as at:** 23 August 2023
 
 **Assent:** 6 August 2020
 
@@ -119,7 +119,7 @@ In this Act, unless the context otherwise requires,—
 **Te Mana o te Wai**—
 
 - (a) has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* [sections 5](#LMS294377), [10](#LMS294383), [17](#LMS294393), and [18](#LMS294395) of this Act):
-- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991)
+- (b) applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **urban area**—
 
@@ -141,7 +141,12 @@ In this Act, unless the context otherwise requires,—
   - (ii) a department listed in [Part 1](40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
   - (iii) the New Zealand Defence Force; and
 - (b) any person who operates a wastewater network, or any aspect of a wastewater network, for, or on behalf of, an organisation specified in paragraph (a); and
-- (c) an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under [section 200](../2021/36-water-services-act-2021.md#LMS374944) of the Water Services Act 2021.
+- (c) an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under [section 200](../2021/36-water-services-act-2021.md#LMS374944) of the Water Services Act 2021
+
+**water**—
+
+- (a) has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
+- (b) includes water in any form while in any pipe, tank, or cistern.
 
 <details><summary>Amendment history</summary>
 
@@ -153,8 +158,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **stormwater network**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **stormwater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **Te Mana o te Wai**: replaced, on 15 December 2022, by [section 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 4 **Te Mana o te Wai** paragraph (b): amended, on 23 August 2023, by [section 46(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 4 **wastewater network**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **wastewater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **water**: inserted, on 23 August 2023, by [section 46(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -583,6 +590,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): [section 46](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550)
 
 Water Services Entities Act 2022 (2022 No 77): [section 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
