@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 23 August 2023
 
 **Assent:** 4 October 2021
 
@@ -264,12 +264,18 @@ In this Act, unless the context otherwise requires,—
 - (b) any person who operates a wastewater network, or any aspect of a wastewater network, for, or on behalf of, an organisation specified in paragraph (a); and
 - (c) an organisation or individual involved in the operation of a wastewater network if the organisation or individual is authorised or included on a register in accordance with regulations made under [section 200](#LMS374944)
 
+**water**—
+
+- (a) has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
+- (b) includes water in any form while in any pipe, tank, or cistern
+
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
 
 <details><summary>Amendment history</summary>
 
 - Section 5 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **water**: inserted, on 23 August 2023, by [section 48](../2023/44-water-services-entities-amendment-act-2023.md#LMS871556) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -422,7 +428,7 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 (1) In this Act, **Te Mana o te Wai**—
 
 - (a) has the meaning set out in the National Policy Statement for Freshwater Management (as that term is defined in [section 5](#LMS374656) of this Act); and
-- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991).
+- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 5](#LMS374656) of this Act).
 
 **Effect**
 
@@ -431,6 +437,7 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 15 December 2022, by [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 14(1)(b): amended, on 23 August 2023, by [section 49](../2023/44-water-services-entities-amendment-act-2023.md#LMS873944) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
 
@@ -3906,12 +3913,12 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (b) request, and have regard to, advice from Taumata Arowai on the proposed levy; and
 - (c) consult the persons listed in subsection (1) who will be affected by the levy.
 
-(2A) Before making a recommendation under subsection (1) during the establishment period (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022), the Minister must also consult the following as if they were levy payers:
+(2A) Before making a recommendation under subsection (1) during the period starting on 1 July 2024 and ending on 1 July 2026, the Minister must also consult the following as if they were levy payers:
 
 - (a) water services entities established under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act:
 - (b) their territorial authority owners (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act).
 
-(2B) Subsection (2A) and this subsection are repealed on the establishment date (as defined in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022).
+(2B) Subsection (2A) and this subsection are repealed on 1 July 2026.
 
 (3) Regulations made under this section must—
 
@@ -3934,6 +3941,12 @@ If a court finds a person guilty of an offence against this Act, the court may i
 
 2015 No 70 [s 215](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544173)
 
+2026-07-01
+
+[Water Services Act 2021](#LMS374529)
+
+Subsections (2A) & (2B) repealed on 1 July 2026 by subs. (2B)
+
 **Example**
 
 |  |  |  |
@@ -3947,7 +3960,9 @@ If a court finds a person guilty of an offence against this Act, the court may i
 <details><summary>Amendment history</summary>
 
 - Section 201(2A): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 201(2A): amended, on 23 August 2023, by [section 50(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855469) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 201(2B): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
+- Section 201(2B): amended, on 23 August 2023, by [section 50(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855469) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 201(5): replaced, on 15 December 2022, by [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
 
 </details>
@@ -4868,6 +4883,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 8](../2023/44-water-services-entities-amendment-act-2023.md#LMS855470)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
