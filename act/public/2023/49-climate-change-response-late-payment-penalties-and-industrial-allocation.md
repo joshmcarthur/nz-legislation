@@ -9,7 +9,7 @@ assent: "2023-08-24"
 
 # Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/49/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/49/en/2023-08-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 August 2023
 
@@ -165,7 +165,7 @@ After [section 134](../2002/40-climate-change-response-act-2002.md#DLM1662703), 
 > - (e) sets out the following in relation to the EPA’s decision under subsection (6):
 >   - (i) the particulars of the decision:
 >   - (ii) any grounds and information on which the decision was based:
->   - (iii) the advice that the person may seek a review of the decision under section 144:
+>   - (iii) the advice that the person may seek a review of the decision under section 144; and
 > - (f) if a penalty is payable,—
 >   - (i) specifies the amount of the penalty that the person must pay under this section; and
 >   - (ii) advises that the person may request to enter into a deferred payment arrangement under section 135A; and
@@ -446,7 +446,7 @@ After [section 161E](../2002/40-climate-change-response-act-2002.md#DLM2643555),
 >
 > (4) Subsection (3) is subject to section 84AA(2).
 >
-> (5) The Minister must issue a notice under section 161D for the purpose described in section 161D(3)(a) in the second relevant financial year for an activity for which regulations were made under section 161A on the basis of data obtained in accordance with section 161F(1).
+> (5) The Minister must issue a notice under section 161D for the purpose described in section 161D(3)(a) in the second relevant financial year for an activity for which regulations were made under section 161A on the basis of data obtained in accordance with subsection (2).
 >
 > (6) The notice must require the information described in section 161D(1)(e) in respect of the first financial year of operation.
 >
@@ -454,7 +454,7 @@ After [section 161E](../2002/40-climate-change-response-act-2002.md#DLM2643555),
 >
 > **first relevant financial year**, in relation to an activity, means the first full financial year that commences after—
 >
-> - (a) regulations have been made under section 161A on the basis of data obtained in accordance with section 161F(1)—
+> - (a) regulations have been made under section 161A on the basis of data obtained in accordance with subsection (2)—
 >   - (i) prescribing a new activity as an eligible industrial activity; or
 >   - (ii) including a new product or setting a different allocative baseline in relation to an eligible industrial activity; and
 > - (b) a person has applied for industrial allocation under section 86 in relation to the new activity, the new product, or that different allocative baseline
