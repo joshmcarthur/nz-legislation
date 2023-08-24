@@ -9,17 +9,17 @@ assent: "1971-11-11"
 
 # Auckland Improvement Trust Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 August 2023
 
 **Assent:** 12 November 1971
 
 **Commencement:** 12 November 1971
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to consolidate and amend the Auckland Improvement (Albert Barrack Reserves) Act 1872 and its amendments
 
@@ -162,7 +162,7 @@ This Act may be cited as the Auckland Improvement Trust Act 1971.
 
 (1C) The fee simple of the Albert Park subsoil may not be alienated by the Council.
 
-(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
+(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (2) The land secondly described in [Schedule 1](#DLM69321), being part of the land vested in the Council by the Auckland Improvement Commissioners' Transfer of Powers Act 1879 and being land duly leased in various parcels under leases which terminate on various dates between the years 1974 and 1977, shall become part of Albert Park as from the expiration of each such lease, and the land comprised in the lease shall thereupon become subject to the provisions of subsection (1) as if it were part of the land firstly described in [Schedule 1](#DLM69321).
 
@@ -215,6 +215,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 - Section 4(1B): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 4(1C): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 4(1D): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
+- Section 4(1D): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4(1D): amended, on 31 March 2005, by [section 414](../../public/2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 4(2): amended, on 8 July 1986, by [section 2(2)](../1986/3-auckland-improvement-trust-amendment-act-1986.md#DLM77386) of the Auckland Improvement Trust Amendment Act 1986 (1986 No 3 (L)).
 - Section 4(3): amended, on 8 July 1986, by [section 2(2)](../1986/3-auckland-improvement-trust-amendment-act-1986.md#DLM77386) of the Auckland Improvement Trust Amendment Act 1986 (1986 No 3 (L)).
@@ -302,7 +303,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 
 (1C) The fee simple of the Alten Road Reserve subsoil may not be alienated by the Council.
 
-(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
+(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (2) For the avoidance of doubt it is hereby declared that Alten Road Reserve is a public reserve within the meaning of the Reserves and Domains Act 1953.
 
@@ -316,6 +317,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 - Section 5(1B): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 5(1C): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 5(1D): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
+- Section 5(1D): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1D): amended, on 31 March 2005, by [section 414](../../public/2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -549,21 +551,25 @@ Twelfthly, that part of the land secondly described in this schedule that is als
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Auckland Improvement Trust Act 1971 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Auckland Improvement Trust Act 1971 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
