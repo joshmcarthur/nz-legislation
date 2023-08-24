@@ -9,17 +9,17 @@ assent: "2016-05-09"
 
 # Wellington Town Belt Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 24 August 2023
 
 **Assent:** 9 May 2016
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <a id="DLM6482847"></a>
 
@@ -560,7 +560,7 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 - (b) comply with subsections (2) to (4) in relation to any land that vests under [section 21](#DLM6482894) in the Council as part of the Wellington Town Belt; and
 - (c) do anything that is necessary to give effect to [section 27](#DLM6484701), including to create records of title and record anything in, and remove anything from, the record.
 
-(7) [Section 11](../../public/1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to any matter required for the purpose of, or incidental to, this section.
+(7) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to any matter required for the purpose of, or incidental to, this section.
 
 <details><summary>Amendment history</summary>
 
@@ -573,6 +573,7 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 - Section 28(4)(a): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 28(4)(b): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 28(5): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -907,20 +908,24 @@ William **SEAL** Fitzherbert
 | 0.1353 ha | Lot 2 DP 55960 | Computer Register WN25B/57 |
 | 0.1862 ha | Sections 1224 and 1225 Town of Wellington | Computer Register WNC2/1321 |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wellington Town Belt Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Wellington Town Belt Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
