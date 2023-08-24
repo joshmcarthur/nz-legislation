@@ -10,7 +10,9 @@ gazetted: "2008-07-31"
 
 # Marine Reserve (Taputeranga) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/226/en/2008-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/226-marine-reserve-taputeranga-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/226/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 28th day of July 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 4(1)](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398107) of the Marine Reserves Act 1971, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Conservation.
+
+Pursuant to [section 4(1)](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398107) of the [Marine Reserves Act 1971](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397837), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -48,10 +56,17 @@ The area described in [Schedule 1](#DLM1329716) is declared to be a marine reser
 
 (1) [Clause 3](#DLM1329706) is subject to the condition that where, at the commencement of this order, a contaminant is being discharged within or into the marine reserve, the discharge of the contaminant may continue subject to—
 
-- (a) the provisions of the Resource Management Act 1991; and
+- (a) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) compliance with all other legal requirements relating to the discharge of the contaminant.
 
-(2) In this clause, **contaminant** and **discharge** have the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(2) In this clause, **contaminant** and **discharge** have the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 4(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1329710"></a>
 
@@ -59,8 +74,14 @@ The area described in [Schedule 1](#DLM1329716) is declared to be a marine reser
 
 [Clause 3](#DLM1329706) is subject to the condition that where, at the commencement of this order, a structure (or part of a structure) exists in the marine reserve, the structure may remain and be maintained subject to—
 
-- (a) the provisions of the Resource Management Act 1991; and
+- (a) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) compliance with all other legal requirements relating to the structure.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1329711"></a>
 
@@ -73,8 +94,14 @@ The area described in [Schedule 1](#DLM1329716) is declared to be a marine reser
 
 (2) [Clause 3](#DLM1329706) is subject to the condition that a swing mooring may remain and be maintained subject to—
 
-- (a) the provisions of the Resource Management Act 1991; and
+- (a) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) compliance with all other legal requirements relating to the swing mooring.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(2)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1329712"></a>
 
@@ -140,20 +167,26 @@ The geographical co-ordinates are expressed in terms of WGS84 datum.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1329719"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after its notification in the *Gazette*, constitutes the Taputeranga Marine Reserve, which is located on the southern coast of Wellington.
-
-*Clauses 4 to 8* contain conditions relating to existing discharges, existing structures, existing and future swing moorings, removal and disposal of beach cast seaweed and debris following storms, and the temporary holding of rock lobsters in cages. A copy of the description and maps showing the location of existing discharges and structures is available from the head office of the Department of Conservation in Wellington and the Poneke area office of the Department of Conservation in Wellington. A copy of the map indicating the Island Bay rock lobster holding pots area and the geographical co-ordinates referred to in *Schedule 2* is available from the Department of Conservation's Internet site (www.doc.govt.nz) and from the head office of the Department of Conservation in Wellington and the Poneke area office of the Department of Conservation in Wellington.
-
-The unloading of fish (that have been caught outside the marine reserve) from a boat to another boat, or from a boat onto the shore, is not affected by the establishment of the marine reserve.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 July 2008.
 
-This order is administered by the Department of Conservation.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Marine Reserve (Taputeranga) Order 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
