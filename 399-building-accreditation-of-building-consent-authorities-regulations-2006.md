@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 24 August 2023
 
 Anand Satyanand, Governor-General
 
@@ -216,7 +216,7 @@ A building consent authority must record—
 
 - (a) [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
 - (b) [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058):
-- (c) [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264):
+- (c) [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (d) [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
 
 **crime involving dishonesty** has the same meaning as in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
@@ -226,6 +226,7 @@ A building consent authority must record—
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 July 2017, by [regulation 9](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049184) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 6A(3) **building control offence** paragraph (c): replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -672,6 +673,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
