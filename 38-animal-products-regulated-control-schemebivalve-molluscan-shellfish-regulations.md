@@ -10,9 +10,9 @@ gazetted: "2006-03-09"
 
 # Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/38/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 Silvia Cartwright, Governor-General
 
@@ -744,7 +744,7 @@ An animal product officer must grant a relay permit to a person applying for it 
 (1) The list of growing areas must contain the following particulars in relation to each area:
 
 - (a) the name and number assigned by an animal product officer to the growing area:
-- (b) the associated current identification of each permit or registration under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), or any other relevant Act.
+- (b) the associated current identification of each permit or registration under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or any other relevant Act.
 
 (2) The list of transport operators, sorting shed operators, and BMS depot operators must contain the following particulars in relation to each of them:
 
@@ -752,6 +752,12 @@ An animal product officer must grant a relay permit to a person applying for it 
 - (b) the premises or place or area of operations (including the name or unique identifier of any vessels and vehicles used in the relevant operations) of the operator where transporting, sorting, or holding of BMS is carried out:
 - (c) the date on which the person was listed:
 - (d) such other particulars as may be prescribed in specifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM369670"></a>
 
@@ -920,6 +926,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 17](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533731)
 
