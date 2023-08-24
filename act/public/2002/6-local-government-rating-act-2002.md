@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 30 March 2002
 
@@ -4727,15 +4727,15 @@ The use to which the land is put.
 
 #### 2
 
-The activities that are permitted, controlled, or discretionary for the area in which the land is situated, and the rules to which the land is subject under an operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+The activities that are permitted, anticipated, discretionary, or prohibited for the area in which the land is situated under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the rules to which the land is subject under an operative plan under that Act.
 
 <a id="DLM1758647"></a>
 
 #### 3
 
-The activities that are proposed to be permitted, controlled, or discretionary activities, and the proposed rules for the area in which the land is situated under a proposed district plan or proposed regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but only if—
+The activities that are proposed to be permitted, anticipated, discretionary, or prohibited activities under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the proposed rules for the area in which the land is situated under a proposed plan under that Act, but only if—
 
-- (a) no submissions in opposition have been made under [clause 6](../1991/69-resource-management-act-1991.md#DLM241221) of Schedule 1 of that Act on those proposed activities or rules, and the time for making submissions has expired; or
+- (a) no submissions in opposition have been made under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 2 of Schedule 6 of that Act on those proposed activities or rules, and the time for making submissions has expired; or
 - (b) all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
 
 <a id="DLM1758648"></a>
@@ -4773,6 +4773,13 @@ The capital value of the land.
 #### 9
 
 The land value of the land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 2: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 item 3: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM133537"></a>
 
@@ -5799,6 +5806,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [section 39](../2023/44-water-services-entities-amendment-act-2023.md#LMS855455)
 
