@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 20 March 2006
 
@@ -2857,7 +2857,7 @@ It is the duty of every practitioner and of every related person or entity and o
 
 </details>
 
-### Barristers and Queen's Counsel
+### Barristers and King’s Counsel
 
 <details><summary>Amendment history</summary>
 
@@ -2889,17 +2889,17 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 #### 118A Eligibility for appointment
 
-(1) A person who holds a current practising certificate authorising him or her to practise as a barrister and not as a barrister and solicitor is eligible for appointment, under the Royal prerogative, as a Queen's Counsel if he or she (whether or not he or she is a statutory officer)—
+(1) A person who holds a current practising certificate authorising him or her to practise as a barrister and not as a barrister and solicitor is eligible for appointment, under the Royal prerogative, as a King’s Counsel if he or she (whether or not he or she is a statutory officer)—
 
 - (a) practises, and in the course of his or her practice provides regulated services, alone (that is, not in partnership with any other lawyer); and
 - (b) is not actively involved in the provision by an incorporated law firm (other than one in which he or she is the only voting shareholder) of regulated services; and
 - (c) is not an employee (other than an employee of an incorporated law firm in which he or she is the only voting shareholder) who, in the course of his or her employment, provides regulated services.
 
-(2) Nothing in this section, [section 118B](#DLM4925002), or [section 119](#DLM366153) limits or affects appointments, under the Royal prerogative (as preserved by [section 119C(1) and (2)](#DLM4925007)), to the office of Queen’s Counsel of a person who, when appointed to that office, is all or any of the following:
+(2) Nothing in this section, [section 118B](#DLM4925002), or [section 119](#DLM366153) limits or affects appointments, under the Royal prerogative (as preserved by [section 119C(1) and (2)](#DLM4925007)), to the office of King’s Counsel of a person who, when appointed to that office, is all or any of the following:
 
 - (a) a person who is not in the category in subsection (1):
 - (b) a person who is appointed otherwise than in accordance with regulations under [section 119(1)(a) and (b)](#DLM366153), guidelines of the kind specified in section 119(2)(b), or both:
-- (c) a person who does not possess all or any of the qualifications and experience that guidelines of the kind specified in [section 119(2)(a)](#DLM366153) indicate should be possessed by candidates for appointment as Queen's Counsel.
+- (c) a person who does not possess all or any of the qualifications and experience that guidelines of the kind specified in [section 119(2)(a)](#DLM366153) indicate should be possessed by candidates for appointment as King’s Counsel.
 
 <details><summary>Amendment history</summary>
 
@@ -2911,7 +2911,7 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 #### 118B Restrictions on practice of specified category of lawyers who hold rank
 
-(1) A person who holds the rank of Queen's Counsel, and who when appointed to that rank was in the category in [section 118A(1)](#DLM4925001),—
+(1) A person who holds the rank of King’s Counsel, and who when appointed to that rank was in the category in [section 118A(1)](#DLM4925001),—
 
 - (a) must not practise, or in the course of his or her practice provide regulated services, as a barrister and solicitor, or in partnership with any other lawyer; and
 - (b) must not be actively involved in the provision by an incorporated law firm (other than one in which he or she is the only voting shareholder) of regulated services; and
@@ -2920,7 +2920,7 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 (2) Subsection (1) is subject to [sections 118C(5)](#DLM4925003) and [118D(4)](#DLM4925004), but overrides other provisions of this Act.
 
-(3) A person who is subject to, and who contravenes, subsection (1) must be treated as having surrendered at the time of the contravention the rank of Queen's Counsel.
+(3) A person who is subject to, and who contravenes, subsection (1) must be treated as having surrendered at the time of the contravention the rank of King’s Counsel.
 
 <details><summary>Amendment history</summary>
 
@@ -2937,7 +2937,7 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 (2) If, after 31 July 2008 and under [section 118(5)](#DLM366152) (as repealed by [section 6](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765214) of the Lawyers and Conveyancers Amendment Act 2012), the person used, in relation to himself or herself, the words Senior Counsel and the abbreviation SC, then after 2 December 2012 he or she—
 
 - (a) may continue to use, in relation to himself or herself, those words and that abbreviation; or
-- (b) may use instead, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+- (b) may use instead, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 (3) The precedence to which the person is entitled is not affected by [sections 118 to 119C](#DLM366152) (as substituted by [section 6](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765214) of the Lawyers and Conveyancers Amendment Act 2012).
 
@@ -2970,7 +2970,7 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 (2) After 2 December 2012, the person—
 
 - (a) may continue to use, in relation to himself or herself, the words Senior Counsel and the abbreviation SC; or
-- (b) may instead use, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+- (b) may instead use, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 (3) The precedence to which the person is entitled is not affected by [sections 118 to 119C](#DLM366152) (as substituted by [section 6](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765214) of the Lawyers and Conveyancers Amendment Act 2012).
 
@@ -2986,7 +2986,7 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 - (a) [sections 119A](#DLM4925005) and [119B](#DLM4925006) (as so substituted):
 - (b) any regulations made under [section 119(1)(c) and (e) to (g)](#DLM366153) (as so substituted).
 
-(6) Subsections (3), (4), and (5) apply to the person whether or not after 2 December 2012 and under subsection (2) he or she uses, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
+(6) Subsections (3), (4), and (5) apply to the person whether or not after 2 December 2012 and under subsection (2) he or she uses, in relation to himself or herself, the words King’s Counsel and the abbreviation KC.
 
 <details><summary>Amendment history</summary>
 
@@ -2996,21 +2996,21 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 <a id="DLM366153"></a>
 
-#### 119 Regulations relating to Queen's Counsel
+#### 119 Regulations relating to King’s Counsel
 
 (1) The Governor-General may, by Order in Council, make regulations (not inconsistent with this Act) prescribing—
 
-- (a) the process by which candidates may be recommended to the Governor-General for appointment, by letters patent, under the Royal prerogative as Queen's Counsel:
-- (b) the fees to be paid by candidates for appointment as Queen's Counsel:
-- (c) the privileges and duties of Queen's Counsel:
-- (d) the conditions on or subject to which candidates may be appointed as Queen's Counsel:
-- (e) the conditions on or subject to which Queen's Counsel may practise their profession:
-- (f) the precedence that Queen's Counsel are to have in the courts of New Zealand:
-- (g) such other matters as may be necessary in relation to Queen's Counsel.
+- (a) the process by which candidates may be recommended to the Governor-General for appointment, by letters patent, under the Royal prerogative as King’s Counsel:
+- (b) the fees to be paid by candidates for appointment as King’s Counsel:
+- (c) the privileges and duties of King’s Counsel:
+- (d) the conditions on or subject to which candidates may be appointed as King’s Counsel:
+- (e) the conditions on or subject to which King’s Counsel may practise their profession:
+- (f) the precedence that King’s Counsel are to have in the courts of New Zealand:
+- (g) such other matters as may be necessary in relation to King’s Counsel.
 
 (2) Regulations made under subsection (1) may authorise the Chief Justice and the Attorney-General to issue guidelines (not inconsistent with this Act or any regulations of that kind) in relation to both—
 
-- (a) the qualifications and experience that should be possessed by candidates for appointment as Queen's Counsel; and
+- (a) the qualifications and experience that should be possessed by candidates for appointment as King’s Counsel; and
 - (b) the process by which such candidates may be recommended for appointment.
 
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -3036,12 +3036,12 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 #### 119A Other ways of ceasing to hold rank
 
-(1) A person who holds the rank of Queen's Counsel ceases to hold that rank if—
+(1) A person who holds the rank of King’s Counsel ceases to hold that rank if—
 
 - (a) he or she is suspended from practice as a barrister or as a solicitor or as both (even if the suspension is only until a charge against the person has been heard and disposed of by the Disciplinary Tribunal); or
 - (b) his or her name is struck off the roll.
 
-(2) Nothing in [sections 118 to 119C](#DLM366152) (as substituted by [section 6](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765214) of the Lawyers and Conveyancers Amendment Act 2012) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a Queen's Counsel for New Zealand.
+(2) Nothing in [sections 118 to 119C](#DLM366152) (as substituted by [section 6](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765214) of the Lawyers and Conveyancers Amendment Act 2012) abrogates the power of the Crown to revoke, under the Royal prerogative, the appointment of any person who was appointed as a King’s Counsel for New Zealand.
 
 <details><summary>Amendment history</summary>
 
@@ -3073,9 +3073,9 @@ The office or rank that before 1 August 2008 was known in New Zealand as Queen's
 
 #### 119C Royal prerogative power to appoint unaffected
 
-(1) [Sections 118A](#DLM4925001) and [118B](#DLM4925002) do not derogate from the power to appoint under the Royal prerogative to the office of Queen's Counsel a person who, when so appointed, was not in the category in section 118A(1) (and by way of explanation who, after being so appointed, is not subject to section 118B, which imposes practice restrictions).
+(1) [Sections 118A](#DLM4925001) and [118B](#DLM4925002) do not derogate from the power to appoint under the Royal prerogative to the office of King’s Counsel a person who, when so appointed, was not in the category in section 118A(1) (and by way of explanation who, after being so appointed, is not subject to section 118B, which imposes practice restrictions).
 
-(2) The powers conferred by [section 119](#DLM366153) do not derogate from the power to appoint, under the Royal prerogative, people to the office of Queen's Counsel.
+(2) The powers conferred by [section 119](#DLM366153) do not derogate from the power to appoint, under the Royal prerogative, people to the office of King’s Counsel.
 
 <details><summary>Amendment history</summary>
 
@@ -7130,7 +7130,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 **conveyance** means—
 
 - (a) a deed or agreement in writing—
-  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
+  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
   - (ii) for the granting, in relation to any land or buildings, of a lease, tenancy, or licence to occupy, or for the sale and purchase or transfer or assignment of any such lease, tenancy, or licence:
   - (iii) for the sale and purchase of a business (including its shares and securities) and for any leases, licences, or rights connected with the business:
   - (iv) for the sale and purchase or lease of chattels, either separately or as part of an agreement to which subparagraph (i) or subparagraph (ii) or subparagraph (iii) applies:
@@ -7148,6 +7148,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 - Section 322(5)(d)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 322(6) **conveyance** paragraph (a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 322(6) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -9706,6 +9707,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
