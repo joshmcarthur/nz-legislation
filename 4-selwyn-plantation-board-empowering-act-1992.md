@@ -9,9 +9,9 @@ assent: "1992-10-01"
 
 # Selwyn Plantation Board Empowering Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/local/1992/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1992/4-selwyn-plantation-board-empowering-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/local/1992/4/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 1 October 1992
 
@@ -110,9 +110,15 @@ shall have any application or effect in respect of any agreement or transfer ent
 
 (7) Notwithstanding any provisions contained in the Act, the Board shall have the power to lease to the company any of the Board's land on such terms and conditions as the Board considers fit and appropriate pending the transfer of the Board's land to the company.
 
-(8) The provisions of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) shall not apply to the survey of any land or any amalgamation or subdivision of any title or parcel of land owned by or vested in the Board or described in [Schedule 1](#DLM80698) or to any transfer or lease of any such land to the company in accordance with the provisions of this Act.
+(8) The provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) shall not apply to the survey of any land or any amalgamation or subdivision of any title or parcel of land owned by or vested in the Board or described in [Schedule 1](#DLM80698) or to any transfer or lease of any such land to the company in accordance with the provisions of this Act.
 
 (9) The provisions of the Land Settlement Promotion and Land Acquisition Act 1952 shall not apply to any transfer of an interest in land from the Board to the company, and no person shall require any such authority to be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM80675"></a>
 
@@ -532,6 +538,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
