@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 29 May 2001
 
@@ -123,7 +123,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 (1) In this Act, unless the context otherwise requires,—
 
-**allotment** has the meaning given by [section 218(2)](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+**allotment** has the meaning given by [section 575](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **candidate**—
 
@@ -277,6 +277,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **allotment**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) **allotment**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1) **anonymous**: repealed, on 29 June 2013, by [section 4(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **candidate**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -6351,6 +6352,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62): [Part 2](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704217)
 
