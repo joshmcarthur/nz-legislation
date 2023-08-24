@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Racing Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/28-racing-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/28-racing-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/28-racing-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/28/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 30 June 2020
 
@@ -829,9 +829,9 @@ If the Minister considers there is inadequate justification under [section 28(3)
 
 (11) A record of title must be created under subsection (9) as soon as is reasonably practicable after the transfer date.
 
-**Application of Resource Management Act 1991**
+**Application of Natural and Built Environment Act 2023**
 
-(12) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
+(12) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to—
 
 - (a) the vesting of a surplus venue under this subpart; or
 - (b) any matter incidental to, or required for the purpose of, the vesting.
@@ -847,6 +847,13 @@ If the Minister considers there is inadequate justification under [section 28(3)
 - (c) places the racing club or any other person in breach of an enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of property or the disclosure of information; or
 - (d) releases a surety wholly or in part from any obligation; or
 - (e) invalidates or discharges any contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(12) heading: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(12): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS323902"></a>
 
@@ -3952,6 +3959,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
