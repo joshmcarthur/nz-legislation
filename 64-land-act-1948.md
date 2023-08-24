@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2022-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 2 December 1948
 
@@ -51,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 - (c) land which has become the property of the Crown under section 91 of the Public Trust Office Act 1957 or [section 108](../2001/100-public-trust-act-2001.md#DLM124033) of the Public Trust Act 2001;
 - (d) land which has become the property of the Crown as *bona vacantia*, or land which has become the property of the Crown under [section 324](../1993/105-companies-act-1993.md#DLM322850) of the Companies Act 1993;
 - (e) land purchased for general settlement by the Maori Land Board under the Maori Affairs Act 1953; and
-- (f) land (other than a road) which has become the property of the Crown under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991,—
+- (f) land (other than a road) which has become the property of the Crown under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
 
 but does not include any Maori land or any land held by Her Majesty in trust under any other Act or any land held, taken, purchased, acquired, or set apart by Her Majesty under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
 
@@ -127,7 +127,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 **Crown land** paragraph (d): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **Crown land** paragraph (e): amended, on 1 April 1975, pursuant to section 11(2) of the Maori Affairs Amendment Act 1974 (1974 No 73).
 - Section 2 **Crown land** paragraph (e): amended, on 1 April 1954, pursuant to section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
-- Section 2 **Crown land** paragraph (f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 2 **Crown land** paragraph (f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2 **department**: replaced, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 **deputy**: inserted, on 14 October 1981, by [section 2(2)](../1981/44-land-amendment-act-1981.md#DLM48680) of the Land Amendment Act 1981 (1981 No 44).
 - Section 2 **Deputy Director-General**: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
@@ -609,7 +609,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 
 (2) Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection. The provisions of subsections (3), (4), (5), and (6) of [section 15](#DLM251161) shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
 
-(2A) The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, district plan changes).
+(2A) The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, plan changes under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)).
 
 (3) All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
 
@@ -624,6 +624,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 - Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 24(1)(ia): inserted, on 17 November 2022, by [section 21(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(2A): inserted, on 17 November 2022, by [section 21(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 24(2A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24(5): inserted, on 17 November 2022, by [section 21(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
@@ -1738,7 +1739,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 (4) As a condition of granting a commercial recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Commissioner may require the holder to surrender to the Commissioner any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
 
-(5) Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(5) Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (6) Every commercial recreation permit shall be issued on such other terms and subject to such other conditions (whether as to the payment of fees or otherwise) as the Commissioner may determine, whether generally or in a particular case.
 
@@ -1777,6 +1778,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 - Section 66A(4): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(4): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(5): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 66A(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 66A(5): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
@@ -2109,7 +2111,7 @@ provided that the Commissioner may in his discretion allow such further time for
 (3A) Where a record of title has been issued for the lease or licence,—
 
 - (a) the Commissioner may lodge for deposit with the Registrar-General of Land a plan of survey of definition or subdivision of the land in the lease or licence; and
-- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [sections 238](../1991/69-resource-management-act-1991.md#DLM237298) or [239](../1991/69-resource-management-act-1991.md#DLM237600) of the Resource Management Act 1991, the Commissioner shall request the Registrar-General of Land to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
+- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [section 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [593](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the Commissioner shall request the Registrar-General of Land to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
 
 (4) This section shall not apply to a pastoral lease or pastoral occupation licence under this Act, nor to a licence under [section 68](#DLM251787), nor to any lease or licence under [Part 11](#DLM252776), nor, unless the Board otherwise determines, to any lease or licence under [section 67](#DLM251778) or [section 69](#DLM251791).
 
@@ -2124,6 +2126,7 @@ provided that the Commissioner may in his discretion allow such further time for
 - Section 82(3A): inserted, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 82(3A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(3A)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 82(3A)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)(b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -2407,11 +2410,11 @@ Any executor or administrator who assigns any lease or licence to a person entit
 
 #### 93 Subdivision of leases or licences
 
-(1) Any lessee or licensee may, with the approval of the Board, subdivide in accordance with [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 his holding and transfer any subdivision thereof to any person who is qualified to acquire Crown land and who is approved by the Board as a transferee.
+(1) Any lessee or licensee may, with the approval of the Board, subdivide in accordance with [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 his holding and transfer any subdivision thereof to any person who is qualified to acquire Crown land and who is approved by the Board as a transferee.
 
 (2) The cost of all surveys and plans necessary to give effect to the subdivision shall be borne by the lessee or licensee.
 
-(3) The Board's approval of a subdivision may be given subject to the condition that the lessee or licensee shall pay to the Crown the value as determined by the Board of any land that vests as road on the deposit of a survey plan pursuant to [section 238](../1991/69-resource-management-act-1991.md#DLM237298) of the Resource Management Act 1991.
+(3) The Board's approval of a subdivision may be given subject to the condition that the lessee or licensee shall pay to the Crown the value as determined by the Board of any land that vests as road on the deposit of a survey plan pursuant to [section 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (4) On the approval of the plan of the subdivision and on the payment of such fee as may be prescribed for each new lease or licence, the Board may cancel the original lease or licence and issue new leases or licences over the several lots in the subdivision for the residue of the original term and subject to the same conditions, save that the original rent or balance of the purchase price shall be apportioned between the several lots in the subdivision as the Board may determine:
 
@@ -2421,8 +2424,10 @@ provided, however, that the yearly rent payable under any new lease or licence g
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 93(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 93(3): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 93(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -3946,7 +3951,7 @@ the Board may, in order to prevent the land or any interest therein being used f
 
 (6) *\[Repealed\]*
 
-(6A) Nothing in this section shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+(6A) Nothing in this section shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 1924 No 31 ss 347, 348
 
@@ -3957,6 +3962,7 @@ the Board may, in order to prevent the land or any interest therein being used f
 - Section 165(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 165(6): repealed, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 - Section 165(6A): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 165(6A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4943,6 +4949,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Crown Pastoral Land Reform Act 2022 (2022 No 22): [Part 2](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371597)
 
