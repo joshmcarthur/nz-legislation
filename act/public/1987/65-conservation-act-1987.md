@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 31 March 1987
 
@@ -102,7 +102,7 @@ under [Part 3B](#DLM104633)
 
 **conservation management strategy** means a conservation management strategy approved under [section 17F](#DLM104608)
 
-**contaminant** has the same meaning as it has in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**contaminant** has the same meaning as it has in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **controlled dog area** means any area declared, by notice published under [section 26ZS](#DLM106043), to be a controlled dog area
 
@@ -122,7 +122,7 @@ under [Part 3B](#DLM104633)
 
 **Director-General** means the Director-General of Conservation
 
-**effect** has the same meaning as it has in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**effect** has the same meaning as it has in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **Fish and Game Council** means a Fish and Game Council established under [section 26P](#DLM105723)
 
@@ -392,6 +392,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **conservation management plan**: amended, on 27 September 2001, by [section 3(a)](../2001/59-conservation-amendment-act-2001.md#DLM112103) of the Conservation Amendment Act 2001 (2001 No 59).
 - Section 2(1) **conservation management strategy**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **contaminant**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **contaminant**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **controlled dog area**: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **controlled dog area**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **customary marine title area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -400,6 +401,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **Director**: inserted, on 25 November 1994, by [section 2(1)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **District Anglers Notice**: repealed, on 13 March 1996, by [section 2(1)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **effect**: inserted, on 13 March 1996, by [section 2(4)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) **effect**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **Fish and Game Council**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **fish and game ranger**: inserted, on 25 November 1994, by [section 2(2)](../1994/108-conservation-amendment-act-1994.md#DLM341436) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 2(1) **fishery**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -1125,7 +1127,8 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 
 - (a) to make recommendations to the Minister on any matters arising from the environmental, ecological, and social effects of the operation of the Manapouri-Te Anau hydroelectric power scheme on the townships of Manapouri and Te Anau, Lakes Manapouri and Te Anau and their shorelines, and on the rivers flowing in and out of those lakes, having particular regard to the effects of the operation on social values, conservation, recreation, tourism, and related activities and amenities:
 - (b) to make recommendations to the Minister on any matters arising from the environmental, ecological, and social effects of the operation of the Monowai Power Scheme on Lake Monowai, its shoreline, and on the rivers flowing in and out of Lake Monowai, having particular regard to the effects of the operation on social values, conservation, recreation, tourism, and related activities and amenities:
-- (c) to make to the Minister, and to the Minister responsible for the administration of the [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211), recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of [section 4A](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) of that Act.
+- (c) to make to the Minister, and to the Minister responsible for the administration of the [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211), recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of [section 4A](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) of that Act:
+- (d) to participate in the process under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) for preparing the regional spatial strategy that relates to Lakes Manapouri, Monowai, and Te Anau in a manner that is consistent with the other functions of the Guardians.
 
 (3) The Guardians shall in each year make a report to the Minister on their meetings and recommendations.
 
@@ -1136,6 +1139,7 @@ The Boards shall be serviced by the Department in such manner as the Minister ma
 - Section 6X: inserted, on 10 April 1990, by [section 5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 6X(1): amended, on 22 October 1998, by [section 274(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430144) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6X(1A): inserted, on 22 October 1998, by [section 274(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430144) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6X(2)(d): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
 
 </details>
 
@@ -1871,15 +1875,15 @@ The following provisions shall apply to the preparation and approval of draft co
 
 <a id="DLM104638"></a>
 
-#### 17P Relationship with the Resource Management Act 1991
+#### 17P Relationship with Natural and Built Environment Act 2023
 
-(1) Except as provided in subsection (2), this Part does not relieve any person from any obligation to obtain a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(1) This Part does not relieve any person from any obligation to obtain a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
-(2) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to any lease granted by the Minister.
+(2) However, [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to any lease granted by the Minister.
 
 <details><summary>Amendment history</summary>
 
-- Section 17P: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17P: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2010,14 +2014,14 @@ Every application for a concession must include the following information:
 
 #### 17SD Minister may require applicant to provide further information
 
-(1) The Minister may, by notice in writing, require an applicant for a concession to supply any further information (including an environmental impact assessment) that the Minister considers necessary to enable a decision to be made.
+(1) The Minister may, by notice in writing, require an applicant for a concession to supply any further information (including an assessment of environmental effects) that the Minister considers necessary to enable a decision to be made.
 
 (2) The applicant must provide the information within any reasonable time that is specified in the notice.
 
-(3) An environmental impact assessment that is provided for the purposes of this section must be—
+(3) An assessment of environmental effects that is provided for the purposes of this section must—
 
-- (a) in the form set out in [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the Resource Management Act 1991; or
-- (b) in any other form that the Minister requires.
+- (a) contain the information required by [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 to be in an assessment of environmental effects under that Act; or
+- (b) be in a form that the Minister requires.
 
 (4) If the applicant does not provide all of the information within the specified time and the Minister determines that the information not provided is necessary to enable a decision to be made on the application, the Minister may return the application to the applicant with the reasons for the determination.
 
@@ -2029,6 +2033,8 @@ Every application for a concession must include the following information:
 <details><summary>Amendment history</summary>
 
 - Section 17SD: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 17SD(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 17SD(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2811,7 +2817,7 @@ Every sanctuary area shall be managed to preserve in their natural state the ind
 - (c) held under [section 21(2)(a)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9004) of the Queen Elizabeth the Second National Trust Act 1977; or
 - (d) subject to an agreement under [section 76](../1977/66-reserves-act-1977.md#DLM444911) or [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977, [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977, or [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014,—
 
-adjoins any river, lake, or stream, for which a water conservation order has been made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
+adjoins any river, lake, or stream, for which a water conservation order has been made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
 
 (2) No land to which paragraph (c) of subsection (1) applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of the Queen Elizabeth the Second National Trust.
 
@@ -2828,6 +2834,7 @@ adjoins any river, lake, or stream, for which a water conservation order has bee
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 23(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 23(1)(d): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -2899,7 +2906,7 @@ whichever is the greater.
 
 (4) Nothing in this section shall affect any right, title, or interest any person may have in respect of any assets or improvements lawfully existing on any marginal strip at the commencement of this section.
 
-(5) Nothing in this section shall limit or affect [section 230](../1991/69-resource-management-act-1991.md#DLM237255) of the Resource Management Act 1991.
+(5) Nothing in this section shall limit or affect [section 611](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (6) Every disposition of any land by the Crown to a State enterprise pursuant to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), on or after the commencement of this section (whether the agreement to dispose of that land was entered into before that date or is entered into after that date), shall be deemed to be a disposition of land for the purposes of this section.
 
@@ -2927,6 +2934,7 @@ whichever is the greater.
 - Section 24(1)(c): amended, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 24(2A): inserted, on 13 March 1996, by [section 9(1)](../1996/1-conservation-amendment-act-1996.md#DLM372897) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24(5): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(7): amended, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 24(7): amended, on 13 March 1996, by [section 9(2)](../1996/1-conservation-amendment-act-1996.md#DLM372897) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24(7A): inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
@@ -5742,7 +5750,16 @@ issue permits for hunting in the area or any specified part of it.
 
 (5) For the purposes of this section, a person shall be deemed to allow a contaminant or water containing a contaminant to enter into water if that person places or discharges or causes or permits to be placed or discharged any contaminant or water containing any contaminant, in a position where that contaminant or any other contaminant emanating as a result of a natural process from that contaminant is liable to flow, fall, or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 
-(6) Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
+(6) Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one.
+
+(6A) However, it is a defence to a charge under subsection (4) if the defendant—
+
+- (a) can show that the discharge of the contaminant was authorised by and carried out in accordance with—
+  - (i) a discharge permit granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (ii) a framework rule in the national planning framework made under that Act; or
+  - (iii) a rule in the relevant natural and built environment plan made under that Act; or
+  - (iv) a provision (including any exemption) in regulations made under that Act; and
+- (b) produces a certificate to that effect from the relevant regional council.
 
 (7) Subsection (4) shall apply in respect of any marine and coastal area administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -5761,9 +5778,9 @@ issue permits for hunting in the area or any specified part of it.
 - Section 39(4): amended, on 13 March 1996, by [section 34(7)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): substituted, on 13 March 1996, by [section 34(8)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 39(6): amended, on 25 October 2013, by [section 5(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(6): amended, on 13 March 1996, by [section 34(9)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(6): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 39(6A): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 39(7): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(7): amended, on 1 April 2011, by[section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -8653,6 +8670,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
