@@ -9,17 +9,17 @@ assent: "1951-12-04"
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 5 December 1951
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the drainage and sewerage system of Christchurch and surrounding districts
 
@@ -932,7 +932,7 @@ provided that if the owner or occupier of such land has given notice in writing 
 
 #### 43 Removal of obstructions by owners
 
-(1) Subject to the provisions of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) and of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the carrying out within a time specified in such order (being not less than 24 hours after the service of the order) of all or any of the following works:
+(1) Subject to the provisions of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) and of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the carrying out within a time specified in such order (being not less than 24 hours after the service of the order) of all or any of the following works:
 
 - (a) the removal from any watercourse of any obstruction to the free flow of water or sewage in the watercourse:
 - (b) the construction, maintenance, renewal, or removal of, or other specified dealing with, any crossings, structures, or things of any kind whatsoever in, over, or under any watercourse, either wholly or in part:
@@ -948,7 +948,7 @@ provided that if the owner or occupier of such land has given notice in writing 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 3 August 1979, by section 3(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
-- Section 43(1): amended, on 1 October 1991, pursuant to [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Section 43(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1878,13 +1878,13 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1969, 
 
 #### 4 Surface water may be led into watercourses
 
-(1) Subject to the provisions of the Resource Management Act 1991, the Board may lead surface water into any watercourse, whether covered or open, within the district.
+(1) Subject to the provisions of the Natural and Built Environment Act 2023, the Board may lead surface water into any watercourse, whether covered or open, within the district.
 
 (2) Without limiting the provisions of section 56 of the principal Act, it is hereby declared that every person having any estate or interest in any land damaged or injuriously affected by the exercise of the powers given by subsection (1) shall be entitled to full compensation from the Board, and sections 56 and 57 of the principal Act shall apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 4: amended, on 1 October 1991, pursuant to [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Section 4(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1908,21 +1908,25 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1975, 
 
 (3) Every renewal fund formed under section 55 of the principal Act and in existence immediately before the commencement of this section shall, on and after the commencement of this section, be deemed to be a special fund established under the said section 55 (as substituted by subsection (1)).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Christchurch District Drainage Act 1951 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Christchurch District Drainage Act 1951 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
@@ -1937,8 +1941,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(2)](../../public/2001/100-publ
 Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956)
 
 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
-
-Resource Management Act 1991 (1991 No 69): [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392)
 
 Rating Powers Act 1988 (1988 No 97): sections 208(1), 209(1)
 
