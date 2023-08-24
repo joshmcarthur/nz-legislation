@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 20 April 2005
 
@@ -2357,7 +2357,7 @@ A decision of the Agency or the Director appealed against under [section 68](#DL
 
 #### 77 Power to prevent damage to railway
 
-(1) Subject to the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), for the purposes of protecting a railway, or preventing or lessening the risk of damage to any railway infrastructure or railway premises, a licensed access provider or railway premises owner may—
+(1) Subject to the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), for the purposes of protecting a railway, or preventing or lessening the risk of damage to any railway infrastructure or railway premises, a licensed access provider or railway premises owner may—
 
 - (a) construct, maintain, alter, or reconstruct an embankment, groyne, or other protective work on any land or on the bank of a river or stream; or
 - (b) divert, dam, or take away any part of the whole of the water of a river or stream, or alter the course of a river or stream; or
@@ -2378,6 +2378,12 @@ A decision of the Agency or the Director appealed against under [section 68](#DL
 - (c) to take effective measures to prevent damage to land on which the railway infrastructure or railway premises is situated, whether caused by grazing animals or otherwise.
 
 1992 No 111 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 77(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM342663"></a>
 
@@ -3368,6 +3374,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 33](../2022/75-statutes-amendment-act-2022.md#LMS600227)
 
