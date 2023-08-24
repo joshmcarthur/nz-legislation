@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 23 December 1977
 
@@ -656,7 +656,7 @@ in order to provide for the application of management policies to protect the va
 
 (2) No such resolution shall be passed before the expiration of 1 month after notice of intention to pass the same and calling for objections thereto in writing has been published in 1 or more newspapers circulating in its district, and until it has considered all such objections received within that period:
 
-provided that such a notice of intention shall not be necessary where a district plan makes provision for the use of the land as a reserve or the land is designated as a proposed reserve under an operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+provided that such a notice of intention shall not be necessary where a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) provides for the use of the land as a reserve or the land is designated as a proposed reserve under an operative plan under that Act.
 
 (3) A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, together with all objections (if any) received as aforesaid and the comments of the local authority thereon.
 
@@ -669,6 +669,7 @@ provided that such a notice of intention shall not be necessary where a district
 <details><summary>Amendment history</summary>
 
 - Section 14(2) proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 14(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -682,7 +683,7 @@ provided that this power shall not be exercised with respect to any reserve vest
 
 (2) No such resolution shall be passed before the expiration of 1 month after notice of intention to pass the resolution and calling for objections thereto in writing has been published in 1 or more newspapers circulating in the district of the administering body or, as the case may be, in the district or locality the inhabitants of which benefit from or enjoy the reserve, and until the administering body has considered all such objections received within that period. A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, and shall be accompanied by all objections received as aforesaid and the comments of the local authority thereon:
 
-provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) The Minister in the name and on behalf of the Sovereign or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
 
@@ -701,7 +702,7 @@ provided that such a notice of intention shall not be necessary where, in order 
 <details><summary>Amendment history</summary>
 
 - Section 15 heading: amended, on 19 April 2017, by [section 186(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 15(2) proviso: amended, on 19 April 2017, by [section 186(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 15(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 15(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
 
@@ -714,30 +715,30 @@ provided that such a notice of intention shall not be necessary where, in order 
 (1) A person may apply to the administering body of a recreation reserve to exchange all or part of the land comprised in the reserve (the **recreation reserve land**) for other land to be held for the same purposes if—
 
 - (a) the application is made jointly—
-  - (i) with an application for a resource consent under [section 88(1) and (1A)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (the **RMA**); or
-  - (ii) with a request for a change to a district plan or a regional plan (including a regional coastal plan) under [section 65(4) and (4A)](../1991/69-resource-management-act-1991.md#DLM233613) or [73(2) and (2A)](../1991/69-resource-management-act-1991.md#DLM233667) of the RMA; and
-- (b) the recreation reserve land is vested in the administering body for the reserve; and
-- (c) the administering body of the reserve is also the relevant local authority under the RMA.
+  - (i) with an application for a resource consent under [section 239(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (the **NBEA**); or
+  - (ii) with a request for a change to a plan under [clause 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the NBEA; and
+- (b) the recreation reserve land is vested in the administering body of the reserve; and
+- (c) the administering body of the reserve is also the relevant local authority under the NBEA.
 
 (2) If an application is made under subsection (1)(a)(i), subsection (4) applies if—
 
 - (a) the application to exchange the recreation reserve land has been—
-  - (i) processed in accordance with [section 88(6)(a)](../1991/69-resource-management-act-1991.md#DLM233858) of the RMA; and
-  - (ii) publicly notified under [section 95A](../1991/69-resource-management-act-1991.md#DLM2416409) of the RMA; and
+  - (i) processed in accordance with [section 239(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA; and
+  - (ii) publicly notified under [sections 266](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [205(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA; and
 - (b) the resource consent—
   - (i) has been granted; but
   - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
-- (c) the time allowed under the RMA for appeals against the decision to grant the resource consent has expired and any appeals have been determined.
+- (c) the time allowed under the NBEA for appeals against the decision to grant the resource consent has expired and any appeals have been determined.
 
 (3) If an application is made under subsection (1)(a)(ii), subsection (4) applies if—
 
 - (a) the application to exchange the recreation reserve land has been—
-  - (i) processed in accordance with [clause 21(5)(a)](../1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the RMA; and
-  - (ii) publicly notified under [clause 26](../1991/69-resource-management-act-1991.md#DLM241530) of Schedule 1 of the RMA; and
+  - (i) processed in accordance with [clause 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the NBEA; and
+  - (ii) publicly notified under [clause 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the NBEA; and
 - (b) the plan change—
   - (i) has been approved by the local authority; but
   - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
-- (c) the time allowed under the RMA for appeals against the decision to change the plan has expired and any appeals have been determined.
+- (c) the time allowed under the NBEA for appeals against the decision to change the plan has expired and any appeals have been determined.
 
 (4) If this subsection applies, the administering body must—
 
@@ -747,7 +748,7 @@ provided that such a notice of intention shall not be necessary where, in order 
 
 (5) The administering body must not grant the application unless—
 
-- (a) it has had regard to any submissions that were made on the application during the public notification process under the RMA and that relate to the exchange; and
+- (a) it has had regard to any submissions that were made on the application during the public notification process under the NBEA and that relate to the exchange; and
 - (b) it considers that the exchange would result in a net benefit for recreation opportunities for the community that uses, benefits from, or enjoys the reserve.
 
 (6) If the administering body authorises the exchange, [section 15(3) to (8)](#DLM444484) applies as if the exchange were an exchange effected under section 15.
@@ -755,6 +756,14 @@ provided that such a notice of intention shall not be necessary where, in order 
 <details><summary>Amendment history</summary>
 
 - Section 15AA: inserted, on 19 April 2017, by [section 187](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132721) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 15AA(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(2)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(2)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(2)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(3)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(3)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(3)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15AA(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -820,7 +829,7 @@ provided that, where a reserve is controlled or managed by an administering body
 - (d) created under section 13 of the Land Subdivision in Counties Act 1946; or
 - (e) purchased out of money paid out of the Land for Settlements Account in accordance with section 14(2) of the Land Subdivision in Counties Act 1946; or
 - (f) created under [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974; or
-- (g) created under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991—
+- (g) created under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023—
 
 and is or remains vested in a local authority, that local authority shall, by resolution, classify the reserve according to its principal or primary purpose, as defined in [sections 17 to 23](#DLM444605).
 
@@ -870,7 +879,7 @@ and, subject to this Act, the land shall thereafter be so held.
 (5) Notwithstanding subsection (4), no such public notice shall be necessary where—
 
 - (a) the classification proposed for any reserve is substantially the same as the purpose for which the reserve was held and administered immediately before the commencement of this Act; or
-- (b) the intended use of the land is in conformity with the relevant operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) the intended use of the land is in conformity with the relevant operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (c) the classification proposed is a condition subject to which the land was acquired for reserve purposes; or
 - (d) the land is classified under subsection (2C) or subsection (2D).
 
@@ -913,6 +922,7 @@ provided that the Minister shall not change the name of a reserve that is contro
 - Section 16(2): replaced, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2A)(g): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2A)(g): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 16(2B): inserted, on 27 December 1983, by section 3(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 16(2C): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2D): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
@@ -921,6 +931,7 @@ provided that the Minister shall not change the name of a reserve that is contro
 - Section 16(2G): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(2H): inserted, on 13 March 1996, by [section 3(1)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(5)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 16(5)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 16(5)(c): amended, on 13 March 1996, by [section 3(2)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(5)(d): inserted, on 13 March 1996, by [section 3(2)](../1996/3-reserves-amendment-act-1996.md#DLM373379) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 16(8): amended, on 27 December 1983, by section 3(2) of the Reserves Amendment Act 1983 (1983 No 43).
@@ -1158,7 +1169,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
   provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
-  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under Part 20 of the [Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245) or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
+  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under Part 20 of the [Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245) or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 or under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
 
 - (b) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -1172,6 +1183,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2)(a) first proviso: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 23(2)(a) second proviso: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1211,7 +1223,7 @@ provided that the classification of any government purpose reserve for railway p
 
 (6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
 
-(7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+(7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 
 provided that the Minister may, after considering such evidence as may be submitted to him or her, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
@@ -1251,6 +1263,7 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by [section 8(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 24(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24(7): amended, on 17 December 1997, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 24(8): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
@@ -1279,8 +1292,8 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (3) Nothing in subsection (2) shall apply in any case where the reason for the proposed change of purpose is to bring the specific purpose for which the reserve is classified into conformity with—
 
-- (a) the operative district plan in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the district in which the reserve is situated:
-- (b) any resource consent applying to the reserve granted by the territorial authority or regional council in accordance with [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of that Act.
+- (a) the operative plan in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the region in which the reserve is situated:
+- (b) any resource consent applying to the reserve granted by the territorial authority or regional council in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1290,8 +1303,9 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24A(2)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 24A(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 24A(3)(a): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24A(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24A(3)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1897,7 +1911,7 @@ the Minister may authorise it.
 
 #### 48 Grants of rights of way and other easements
 
-(1) Subject to subsection (2) and to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in the case of reserves vested in an administering body, the administering body, with the consent of the Minister and on such conditions as the Minister thinks fit, may grant rights of way and other easements over any part of the reserve for—
+(1) Subject to subsection (2) and to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), in the case of reserves vested in an administering body, the administering body, with the consent of the Minister and on such conditions as the Minister thinks fit, may grant rights of way and other easements over any part of the reserve for—
 
 - (a) any public purpose; or
 - (b) providing access to any area included in an agreement, lease, or licence granted under the powers conferred by this Act; or
@@ -1924,6 +1938,7 @@ by the establishment and lawful exercise of the right of way or other easement.
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 48(1)(c): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 48(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 48(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -2096,9 +2111,9 @@ provided that where there is an administering body or bodies of 1 or more of tho
   - (iii) with the prior consent of the Minister, for compounds for animals for display to persons using the reserve, and construct and develop such compounds, and fix reasonable charges for viewing the animals therein:
 - (i) make, stop, divert, widen, or alter any bridges, ways, or watercourses in, upon, through, across, or over any part of the reserve, subject to the payment of compensation for damage thereby to adjacent land:
 
-  provided that any such power in relation to watercourses shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  provided that any such power in relation to watercourses shall be exercised subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 
-- (j) with the prior consent of the Minister and subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve or of any lake, river, or stream within the reserve, do all such things on the reserve as it considers necessary, including the erection of buildings and structures on the reserve, to enable the public to obtain the maximum recreational use and enjoyment of that sea, lake, river, or stream:
+- (j) with the prior consent of the Minister and subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve or of any lake, river, or stream within the reserve, do all such things on the reserve as it considers necessary, including the erection of buildings and structures on the reserve, to enable the public to obtain the maximum recreational use and enjoyment of that sea, lake, river, or stream:
 - (k) with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or of rangers or for other buildings considered desirable or necessary for the proper and beneficial management, administration, control, protection, and maintenance of the reserve:
 - (l) appoint officers and servants, whether paid or unpaid:
 - (m) with the prior consent of the Minister, erect or authorise the erection of huts for the use of officers of any department of State or other persons engaged under lawful authority in the destruction or eradication of introduced flora and fauna:
@@ -2114,6 +2129,8 @@ provided that the administering body shall not afforest the reserve or any part 
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(i) proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 53(1)(j): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 53(1)(j): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -2152,7 +2169,7 @@ the prior consent of the Minister shall not be required before the administering
 (2A) Nothing in subsection (2) shall apply in any case where the proposal—
 
 - (a) is in conformity with and contemplated by the approved management plan for the reserve; or
-- (b) is made following the granting of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) where the application for the resource consent was notified in accordance with [section 93(2)](../1991/69-resource-management-act-1991.md#DLM234301) of that Act.
+- (b) is made following the granting of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) where the application for the resource consent was notified in accordance with [sections 266](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [205(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
 
 (3) *\[Repealed\]*
 
@@ -2170,7 +2187,7 @@ the prior consent of the Minister shall not be required before the administering
 - Section 54(2A): inserted, on 1 January 1980, by section 18(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 54(2A)(a): amended, on 1 July 1996, by [section 8(1)(d)](../1996/3-reserves-amendment-act-1996.md#DLM373384) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(2A)(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
-- Section 54(2A)(b): amended, on 1 August 2003, by [section 99](../2003/23-resource-management-amendment-act-2003.md#DLM197003) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 54(2A)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 54(3): repealed, on 1 January 1980, by section 20(2) of the Reserves Amendment Act 1979 (1979 No 63).
 
 </details>
@@ -2189,7 +2206,7 @@ the prior consent of the Minister shall not be required before the administering
 - (c) subject to [section 42](#DLM444685), lay out and construct footpaths and driveways necessary for the management of the reserve or to enable the public to use and enjoy the reserve:
 - (d) make, stop, divert, widen, or alter any bridges, ways, or watercourses in, upon, through, across, or over any part of the reserve, subject to the payment of compensation for damage thereby to adjacent lands:
 
-  provided that any such power in relation to watercourses shall be exercised subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  provided that any such power in relation to watercourses shall be exercised subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 
   provided also that the exercise of any such power shall not alter or impair the natural water table or any stands of indigenous swamp vegetation or other indigenous vegetation:
 
@@ -2203,7 +2220,7 @@ the prior consent of the Minister shall not be required before the administering
 - (c) subject to any lease or licence granted pursuant to [section 56(1)(b)](#DLM444733), prohibit or regulate the carrying on of any trade, business, or occupation within the reserve:
 - (d) with the prior consent of the Minister and having regard to the conservation of natural vegetation and features, set apart any areas for gardens, baths, picnic grounds, camping grounds, parking places for vehicles, or mooring places for boats necessary for the convenience of the public using the reserve or for facilities and amenities necessary for the public using the reserve; and construct or develop such gardens, baths, picnic grounds, camping grounds, parking or mooring places, or other facilities and amenities; and fix reasonable charges for the use of such baths, picnic grounds, camping grounds, parking or mooring places, facilities, and amenities:
 - (e) with the prior consent of the Minister, erect buildings and other structures on such terms as to plans, size, structure, situation, and otherwise in all respects as the administering body determines:
-- (f) with the prior consent of the Minister, and subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve, or of any lake, river, or stream within the reserve, do all such things as it considers necessary, including the erection of buildings and structures for public use, to enable the public to obtain the benefit and enjoyment of that sea, lake, river, or stream:
+- (f) with the prior consent of the Minister, and subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and having regard to the need to conserve the natural beauty of any sea, lake, river, or stream bounding the reserve, or of any lake, river, or stream within the reserve, do all such things as it considers necessary, including the erection of buildings and structures for public use, to enable the public to obtain the benefit and enjoyment of that sea, lake, river, or stream:
 - (g) with the prior consent of the Minister, set apart and use any part of the reserve as sites for residences for officers or servants of the administering body or for rangers, and for other buildings and structures necessary for the proper and beneficial management, administration, and control of the reserve, and for the protection, maintenance, and well-being of the reserve.
 
 (3) The Minister shall not give his or her consent under any provision of paragraphs (d) to (g) of subsection (2), unless he or she is satisfied that the facilities or amenities or buildings or structures referred to in that provision are necessary for the purposes specified in the relevant paragraph and cannot readily be provided outside and in close proximity to the reserve.
@@ -2213,6 +2230,8 @@ the prior consent of the Minister shall not be required before the administering
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(d) first proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 55(1)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 55(2)(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 55(2)(f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -2235,7 +2254,7 @@ the prior consent of the Minister shall not be required before the administering
 (3) Nothing in subsection (2) shall apply in any case where the proposal—
 
 - (a) is in conformity with and contemplated by the approved management plan for the reserve; or
-- (b) is made following the granting of any appropriate resource consent in accordance with [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991.
+- (b) is made following the granting of any appropriate resource consent in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 1953 No 69 s 27(10A); 1956 No 35 s 9
 
@@ -2246,6 +2265,7 @@ the prior consent of the Minister shall not be required before the administering
 - Section 56(3): inserted, on 1 January 1980, by section 18(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 56(3)(a): amended, on 1 July 1996, by [section 9(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373385) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 56(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 56(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2329,7 +2349,7 @@ The administering body of an historic reserve may from time to time, in the exer
 (3) Nothing in subsection (2) shall apply in any case where the proposal—
 
 - (a) is in conformity with and contemplated by the approved management plan for the reserve; or
-- (b) is made following the granting of any appropriate resource consent granted by the territorial authority or regional council in accordance with [Part 6](../1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991.
+- (b) is made following the granting of any appropriate resource consent granted by the territorial authority or regional council in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (4) A lease granted pursuant to subsection (1) shall be subject to the following conditions:
 
@@ -2345,6 +2365,7 @@ The administering body of an historic reserve may from time to time, in the exer
 - Section 58A(2): amended, on 27 December 1983, by section 7(2) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 58A(3)(a): amended, on 1 July 1996, by [section 10(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373386) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 58A(3)(b): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 58A(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 58A(3)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -4835,6 +4856,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -4876,8 +4899,6 @@ Protected Objects Amendment Act 2006 (2006 No 37): [section 35](../2006/37-prote
 [Reserves Amendment Act 2005](../2005/68-reserves-amendment-act-2005.md#DLM348957) (2005 No 68)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Resource Management Amendment Act 2003 (2003 No 23): [section 99](../2003/23-resource-management-amendment-act-2003.md#DLM197003)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
