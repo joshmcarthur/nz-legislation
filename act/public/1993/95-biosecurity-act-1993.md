@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 26 August 1993
 
@@ -616,7 +616,7 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 - (a) to the extent provided in subsections (1), (5), and (6), and [sections 7A to 7D](#DLM315235); and
 - (b) to the extent that those enactments are expressly amended by [section 168(1)](#DLM316769),—
 
-this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 (3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and, in particular, the provisions of this Act do not affect the obligations of any person under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to goods.
 
@@ -637,6 +637,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(2): amended, on 8 September 2018, by [section 13](../2018/27-statutes-amendment-act-2018.md#DLM7227055) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 7(2): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 7(2): amended, on 28 June 2013, by [section 169(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -652,11 +653,11 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 <a id="DLM315235"></a>
 
-#### 7A Relationship with Resource Management Act 1991
+#### 7A Relationship with Natural and Built Environment Act 2023
 
-(1) The responsible Minister may exempt an action from the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 if the action is taken in accordance with [Part 6](#DLM316048) of this Act in an attempt to eradicate an organism and if—
+(1) The responsible Minister may exempt an action from the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 if the action is taken in accordance with [Part 6](#DLM316048) of this Act in an attempt to eradicate an organism and if—
 
-- (a) the action would be in breach of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991; and
+- (a) the action would be in breach of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (b) the responsible Minister is satisfied that it is likely that—
   - (i) the organism is not established in New Zealand, the organism is not known to be established in New Zealand, or the organism is established in New Zealand but is restricted to certain parts of New Zealand; and
   - (ii) the organism has the potential to cause 1 or more of significant economic loss, significant adverse effects on human health, or significant environmental loss if it becomes established in New Zealand, or if it becomes established throughout New Zealand; and
@@ -669,18 +670,25 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 - (a) must consult the relevant consent authority (to the extent that is possible in the circumstances); and
 - (b) may consult such other persons as the responsible Minister considers are representative of the persons likely to be affected by the eradication attempt.
 
-(4) If an exemption is granted under subsection (1) or continued by regulations made under [section 7D](#DLM5307712), [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 does not apply to the action while the exemption continues.
+(4) If an exemption is granted under subsection (1) or continued by regulations made under [section 7D](#DLM5307712), [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to the action while the exemption continues.
 
 (5) After the exemption ends,—
 
-- (a) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the action and its adverse effects to the same extent as those provisions would have applied but for the exemption; and
-- (b) the responsible Minister must remedy or mitigate the adverse effects to which the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) would have applied if not for the exemption.
+- (a) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) apply to the action and its adverse effects to the same extent as those provisions would have applied but for the exemption; and
+- (b) the responsible Minister must remedy or mitigate the adverse effects to which the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) would have applied if not for the exemption.
 
-(6) For the purposes of this section, **consent authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(6) For the purposes of this section, **consent authority** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: replaced, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 7A heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(5)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7A(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -742,7 +750,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, make regulations—
 
-- (a) continuing the exemption under [section 7A](#DLM315235) of an action from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991:
+- (a) continuing the exemption under [section 7A](#DLM315235) of an action from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
 - (b) continuing the exemption under [section 7B](#DLM5307710) of an action from [Part 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464009) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 (2) The responsible Minister must not make a recommendation for the purposes of subsection (1) unless he or she considers that it is necessary to continue the action to attempt to eradicate or manage the organism beyond the duration of the exemption.
@@ -766,6 +774,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7D: inserted, on 28 June 2013, by [section 170](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 7D(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7D(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7D(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -4186,7 +4195,7 @@ If the council is satisfied that [section 70](#DLM315719) has been complied with
   - (i) the national policy direction; or
   - (ii) any other pest management plan on the same organism; or
   - (iii) any pathway management plan; or
-  - (iv) a regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iv) a plan prepared under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (v) any regulations; and
 - (b) that, during the development of the proposal, the process requirements for a plan in the national policy direction, if there were any, were complied with; and
 - (c) that the proposal has merit as a means of eradicating or effectively managing the subject of the proposal, which means—
@@ -4219,6 +4228,7 @@ If the council is satisfied that [section 70](#DLM315719) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 71: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 71(a)(iv): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4341,7 +4351,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
   - (i) the national policy direction; or
   - (ii) any other pest management plan on the same organism; or
   - (iii) any pathway management plan; or
-  - (iv) a regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iv) a plan prepared under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (v) any regulations; and
 - (b) that, for each subject of the plan, the benefits of the plan outweigh the costs, after taking account of the likely consequences of inaction or other courses of action; and
 - (c) that, for each subject of the plan, persons who are required, as a group, to meet directly any or all of the costs of implementing the plan—
@@ -4355,6 +4365,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 74: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 74(a)(iv): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4404,7 +4415,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
 
 (5) The application must be made within 15 working days after the date of the public notice.
 
-(6) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) The application is made under [clause 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 and regulations made under that Act.
 
 (7) The court must hold a public hearing on the application.
 
@@ -4416,6 +4427,7 @@ If the council is satisfied that [section 73](#DLM315730) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 76: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 76(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4974,7 +4986,7 @@ If the council is satisfied that [section 90](#DLM315795) has been complied with
 - (a) that the proposal is not inconsistent with—
   - (i) the national policy direction; or
   - (ii) any other pathway management plan or pest management plan; or
-  - (iii) a regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iii) a plan prepared under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (iv) any regulations; and
 - (b) that, during the development of the proposal, the process requirements for a plan in the national policy direction, if there were any, were complied with; and
 - (c) that the proposal has merit as a means of managing the subject of the proposal, which means the pathway or pathways; and
@@ -5005,6 +5017,7 @@ If the council is satisfied that [section 90](#DLM315795) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 91: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 91(a)(iii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -5116,7 +5129,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 - (a) that the plan is not inconsistent with—
   - (i) the national policy direction; or
   - (ii) any other pathway management plan or pest management plan; or
-  - (iii) a regional policy statement or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iii) a National Planning Framework or plan prepared under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (iv) any regulations; and
 - (b) that, for each subject of the plan, the benefits of the plan outweigh the costs, after taking account of the likely consequences of inaction or other courses of action; and
 - (c) that, for each subject of the plan, persons who are required, as a group, to meet directly any or all of the costs of implementing the plan—
@@ -5130,6 +5143,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 94: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 94(a)(iii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -5179,7 +5193,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 
 (5) The application must be made within 15 working days after the date of the public notice.
 
-(6) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) The application is made under [clause 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 and regulations made under that Act.
 
 (7) The court must hold a public hearing on the application.
 
@@ -5191,6 +5205,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 <details><summary>Amendment history</summary>
 
 - Section 96: replaced, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 96(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -5543,7 +5558,7 @@ A plan ceases to have effect when the earliest of the following occurs:
 
 (2) A person may apply to the Environment Court on the basis that there is an inconsistency between the national policy direction and the regional pest management plan or the regional pathway management plan.
 
-(3) The application is made under [section 291](../1991/69-resource-management-act-1991.md#DLM238240) of the Resource Management Act 1991 and regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(3) The application is made under [clause 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 and regulations made under that Act.
 
 (4) The court must hold a public hearing on the application.
 
@@ -5557,6 +5572,7 @@ A plan ceases to have effect when the earliest of the following occurs:
 <details><summary>Amendment history</summary>
 
 - Section 100F: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100F(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -12301,6 +12317,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 5](../2022/75-statutes-amendment-act-2022.md#LMS600064)
 
