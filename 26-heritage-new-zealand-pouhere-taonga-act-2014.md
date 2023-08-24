@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 19 May 2014
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 **emergency authority** means an authority granted by Heritage New Zealand Pouhere Taonga under [subpart 3](#DLM4005585) of Part 3
 
-**Environment Court** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**Environment Court** means the Environment Court continued by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023
 
 **exploratory investigation** means a physically invasive investigation of any site or locality for exploratory purposes so as to determine whether the site or locality is an archaeological site, and, if so, the nature and extent of the archaeological site
 
@@ -134,9 +134,9 @@ In this Act, unless the context otherwise requires,—
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](#DLM4005508)
 
-**heritage order** has the meaning given in [section 187](../1991/69-resource-management-act-1991.md#DLM236705) of the Resource Management Act 1991
+**heritage protection authority** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**heritage protection authority** has the meaning given in [section 187](../1991/69-resource-management-act-1991.md#DLM236705) of the Resource Management Act 1991
+**heritage protection order** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **historic area** means an area of land that—
 
@@ -206,7 +206,7 @@ In this Act, unless the context otherwise requires,—
 
 **site of interest to Māori** means an archaeological site or other place in which an iwi or a hapū has, or at any time has had, an interest
 
-**statutory acknowledgement** means a statutory acknowledgement made by the Crown under an Act specified in [Schedule 11](../1991/69-resource-management-act-1991.md#DLM242504) of the Resource Management Act 1991
+**statutory acknowledgement** means a statutory acknowledgement made by the Crown under an Act specified in [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **structure**—
 
@@ -235,7 +235,12 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **Environment Court**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 **heritage order**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 **heritage protection authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 **heritage protection order**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 **registered interest** paragraph (a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 6 **statutory acknowledgement**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
@@ -249,7 +254,7 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 - (a) in [section 10](#DLM4005509), for the appointment, in consultation with the Minister of Māori Affairs, of at least 3 members of the Board of Heritage New Zealand Pouhere Taonga who are qualified for appointment having regard to their knowledge of te ao Māori and tikanga Māori; and
 - (b) in [sections 13](#DLM4005511) and [14](#DLM4005512), that Heritage New Zealand Pouhere Taonga—
   - (i) has functions that relate to wāhi tūpuna, wāhi tapu, and wāhi tapu areas; and
-  - (ii) has the powers to carry out those functions, including the power to be a heritage protection authority under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991; and
+  - (ii) has the powers to carry out those functions, including the power to be a heritage protection authority under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (c) in [section 22](#DLM4005523), that Heritage New Zealand Pouhere Taonga has the power to delegate functions and powers to the Māori Heritage Council continued by [section 26](#DLM4005530); and
 - (d) in [sections 27](#DLM4005532) and [28](#DLM4005533), for the functions and powers of that Council to ensure the appropriate protection of wāhi tūpuna, wāhi tapu, wāhi tapu areas, historic places, and historic areas of interest to Māori; and
 - (e) in [section 39](#DLM4005548), for the power of Heritage New Zealand Pouhere Taonga to enter into heritage covenants over wāhi tūpuna, wāhi tapu, and wāhi tapu areas; and
@@ -257,6 +262,12 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 - (g) in [sections 66](#DLM5034914), [68](#DLM5034917), [69](#DLM5034918), [70](#DLM5034920), [72](#DLM5034923), and [78](#DLM5034931), for a power for the Council to enter, or to determine applications to enter, wāhi tūpuna, wāhi tapu, and wāhi tapu areas on the New Zealand Heritage List/Rārangi Kōrero, and to review or remove such entries; and
 - (h) in [section 74](#DLM5034926), a power for the Council to make recommendations to relevant local authorities in respect of wāhi tapu areas entered on the New Zealand Heritage List/Rārangi Kōrero under [Part 4](#DLM5034909) and a duty on local authorities to have particular regard to such recommendations; and
 - (i) in [sections 75](#DLM5034927) and [82](#DLM5034941), requirements that the Council (and in section 82, the Minister of Māori Affairs) be consulted in certain circumstances relating to the New Zealand Heritage List/Rārangi Kōrero and the Landmarks list respectively.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005504"></a>
 
@@ -342,7 +353,7 @@ This Act binds the Crown.
 - (f) to manage, administer, and control historic places, buildings, and other property owned or controlled by Heritage New Zealand Pouhere Taonga or vested in it to ensure their protection, preservation, and conservation:
 - (g) in the event of a national or local emergency or a national or local transition period (under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)), to provide advice on heritage matters:
 - (h) to establish and maintain a list of places of outstanding national heritage value, to be called the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu:
-- (i) to act as a heritage protection authority under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 for the purposes of protecting—
+- (i) to act as a heritage protection authority under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for the purposes of protecting—
   - (i) the whole or part of a historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area; and
   - (ii) land surrounding the historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area that is reasonably necessary to ensure the protection and reasonable enjoyment of the historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area.
 
@@ -355,6 +366,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(g): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 13(1)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -511,10 +523,16 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 - (g) borrow money:
 - (h) adopt any statement of general policy under [section 17](#DLM4005518):
 - (i) adopt a conservation plan under [section 19](#DLM4005519):
-- (j) give notice to a territorial authority of a requirement for a heritage order under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, unless the delegation is one that must be jointly exercised by any 2 of the following persons:
+- (j) give notice to a territorial authority of a requirement for a heritage protection order under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, unless the delegation is one that must be jointly exercised by any 2 of the following persons:
   - (i) the chairperson:
   - (ii) 1 Board member:
   - (iii) the chief executive of Heritage New Zealand Pouhere Taonga.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(j): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005523"></a>
 
@@ -809,8 +827,14 @@ The acts and proceedings of the Council, or of any person acting as a member of 
 
 (2) To avoid doubt,—
 
-- (a) entering into a heritage covenant does not prevent Heritage New Zealand Pouhere Taonga from exercising any powers under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in relation to the historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area to which the covenant relates; and
+- (a) entering into a heritage covenant does not prevent Heritage New Zealand Pouhere Taonga from exercising any powers under this Act or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in relation to the historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area to which the covenant relates; and
 - (b) a heritage covenant does not permit a person to carry out an action contrary to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005556"></a>
 
@@ -944,10 +968,17 @@ The following applications may be made by any person to Heritage New Zealand Pou
 - (a) have the consent of the appropriate iwi or hapū; and
 - (b) provide evidence of that consent in the information given under subsection (2).
 
-(5) An applicant who provides the information required under subsection (2) for the purposes of a resource consent application or notice of requirement for a designation under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (the **planning application**)—
+(5) An applicant who provides the information required under subsection (2) for the purposes of a resource consent application or notice of requirement for a designation under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (the **planning application**)—
 
-- (a) may provide the same information to Heritage New Zealand Pouhere Taonga as that provided for the planning application under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) may provide the same information to Heritage New Zealand Pouhere Taonga as that provided for the planning application under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); but
 - (b) must ensure that all of the information required by subsection (2) is also provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 46(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005565"></a>
 
@@ -1224,13 +1255,20 @@ The following applications may be made by any person to Heritage New Zealand Pou
 (3) The notice of appeal must—
 
 - (a) state the reasons for the appeal and the relief sought; and
-- (b) state any matters that are prescribed in regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for appeals under [section 120](../1991/69-resource-management-act-1991.md#DLM234891) of that Act; and
+- (b) state any matters that are prescribed in regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for appeals under [section 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
 - (c) not later than 15 working days after notice is given of the decision being appealed against,—
   - (i) be lodged with the Environment Court; and
   - (ii) be served on Heritage New Zealand Pouhere Taonga; and
 - (d) not later than 5 working days after the notice of appeal is lodged with the Environment Court, be served, as relevant, on the applicant and owner (if different from the applicant) to whom the appeal relates.
 
-(4) Subject to this section and [section 59](#DLM4005584), an appeal must be heard and determined by the Environment Court in the manner provided for by or under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(4) Subject to this section and [section 59](#DLM4005584), an appeal must be heard and determined by the Environment Court in the manner provided for by or under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 58(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005584"></a>
 
@@ -1247,13 +1285,20 @@ The following applications may be made by any person to Heritage New Zealand Pou
   - (vi) the relationship of Māori and their culture and traditions with their ancestral lands, water, sites, wāhi tūpuna, wāhi tapu, and other taonga; and
 - (b) may confirm or reverse the decision appealed against or modify the decision in the manner that the Environment Court thinks fit.
 
-(2) Subsection (1) does not limit the powers of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) Subsection (1) does not limit the powers of the Environment Court under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) For the purposes of subsection (1)(a)(v), if the Environment Court has regard to a statutory acknowledgement, it must do so in accordance with the provisions of the relevant Act.
 
 (4) If the decision appealed against relates to a customary marine title area in respect of which a planning document has been lodged with Heritage New Zealand Pouhere Taonga under [section 86(1)(b)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213414) of the Marine and Coastal Area (Takutai Moana) Act 2011, the Environment Court must comply with [section 89(b)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213418) of that Act.
 
-(5) Nothing in this section limits or affects the power of Heritage New Zealand Pouhere Taonga to issue a requirement for a heritage order under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(5) Nothing in this section limits or affects the power of Heritage New Zealand Pouhere Taonga to issue a requirement for a heritage protection order under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 59(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4005585"></a>
 
@@ -1395,7 +1440,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 - (a) to inform members of the public about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas:
 - (b) to notify the owners of historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas, as needed, for the purposes of this Act:
-- (c) to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (c) to be a source of information about historic places, historic areas, wāhi tūpuna, wāhi tapu, and wāhi tapu areas for the purposes of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (4) The New Zealand Heritage List/Rārangi Kōrero must—
 
@@ -1411,6 +1456,12 @@ The following applications may be made by any person to Heritage New Zealand Pou
 - (a) situated in or on that place; and
 - (b) considered by Heritage New Zealand Pouhere Taonga to contribute to the significance of that place; and
 - (c) proposed by Heritage New Zealand Pouhere Taonga for inclusion on the New Zealand Heritage List/Rārangi Kōrero.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Criteria for inclusion on New Zealand Heritage List/Rārangi Kōrero
 
@@ -1977,7 +2028,7 @@ In this subpart, **place**—
   - (i) that person has threatened to commit, or is already committing, the offence or breach; or
   - (ii) Heritage New Zealand Pouhere Taonga has reasonable cause to believe that such an offence or breach is likely to occur.
 
-(2) An application under subsection (1) is to be treated as if it were an application for an enforcement order under [section 314](../1991/69-resource-management-act-1991.md#DLM238530) of the Resource Management Act 1991, and [sections 315(1) to (3)](../1991/69-resource-management-act-1991.md#DLM238540), [317](../1991/69-resource-management-act-1991.md#DLM238546), [318](../1991/69-resource-management-act-1991.md#DLM238548), [320](../1991/69-resource-management-act-1991.md#DLM238555), and [321](../1991/69-resource-management-act-1991.md#DLM238559) of that Act apply to an application, except as those provisions are modified by this section or [section 93](#DLM6098410).
+(2) An application under subsection (1) is to be treated as if it were an application for an enforcement order under [section 641](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, and [sections 642(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [644](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [645](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [647](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [648](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act apply to an application, except as those provisions are modified by this section or [section 93](#DLM6098410).
 
 (3) After considering an application made under subsection (1), the Environment Court may—
 
@@ -1987,21 +2038,32 @@ In this subpart, **place**—
 (4) An order may be granted under this section—
 
 - (a) on the terms and conditions that the Environment Court thinks fit; and
-- (b) despite anything in any enactment other than [Part 12](../1991/69-resource-management-act-1991.md#DLM238504) of the Resource Management Act 1991; and
+- (b) despite anything in any enactment other than [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (c) whether or not proceedings in relation to the breach or offence have been commenced; and
 - (d) even if a person is convicted of the breach or offence,—
   - (i) in substitution for, or in addition to, any other penalty; or
   - (ii) in subsequent proceedings.
 
-(5) An interim order may be made by an Environment Judge under this section as if the order were made under [section 320](../1991/69-resource-management-act-1991.md#DLM238555) of the Resource Management Act 1991.
+(5) An interim order may be made by an Environment Judge under this section as if the order were made under [section 647](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (6) An interim order made under subsection (5) remains in force until—
 
 - (a) an application for an order made under subsection (1) is determined under this section; or
-- (b) the interim order is changed, cancelled, or confirmed by an Environment Judge as if [section 320(5)](../1991/69-resource-management-act-1991.md#DLM238555) of the Resource Management Act 1991 applied; or
-- (c) the interim order is cancelled by the Environment Court as if [section 321](../1991/69-resource-management-act-1991.md#DLM238559) of the Resource Management Act 1991 applied.
+- (b) the interim order is changed, cancelled, or confirmed by an Environment Judge as if [section 647(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applied; or
+- (c) the interim order is cancelled by the Environment Court as if [section 648](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applied.
 
-(7) Despite anything in [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991, the Environment Court does not have the jurisdiction to make orders for costs under this section.
+(7) Despite anything in [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the Environment Court does not have the jurisdiction to make orders for costs under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(4)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(6)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(6)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 92(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6098410"></a>
 
@@ -3734,6 +3796,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
