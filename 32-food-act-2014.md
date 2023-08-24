@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 6 June 2014
 
@@ -8126,7 +8126,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (f) the [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371); or
 - (g) the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674); or
 - (h) the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673); or
-- (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (i) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (j) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
 - (k) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); or
 - (l) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
@@ -8164,6 +8164,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 - Section 368(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 368(3)(i): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 368(3)(xa): inserted, on 6 April 2023, by [section 162(2)](../2023/14-organic-products-and-production-act-2023.md#LMS522684) of the Organic Products and Production Act 2023 (2023 No 14).
 
@@ -13390,6 +13391,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Therapeutic Products Act 2023 (2023 No 37): Part 11 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md)
 
