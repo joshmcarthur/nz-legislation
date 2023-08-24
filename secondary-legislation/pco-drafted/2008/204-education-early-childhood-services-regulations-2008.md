@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2023-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2023
+**Version as at:** 24 August 2023
 
 Anand Satyanand, Governor-General
 
@@ -305,7 +305,7 @@ For the purpose of determining whether the individual who is the applicant and e
 - (a) a floor plan of the buildings concerned and a site plan of the premises concerned, showing dimensions and clearly indicating the uses to which each part of the buildings and the entire premises (whether indoor or outdoor) will be put; and
 - (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618), and the requirements of [regulation 20A](#DLM3902707) (which relates to premises), and is suitable for use as a centre; and
 - (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
-- (d) evidence that the premises comply with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) in respect of their use as a centre; and
+- (d) evidence that the premises comply with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in respect of their use as a centre; and
 - (e) if the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) applies, evidence that the premises comply with that Act in respect of their use as a centre and, if applicable, a copy of—
   - (i) a compliance schedule required under [section 100](../../../act/public/2004/72-building-act-2004.md#DLM306860) of the Building Act 2004; and
   - (ii) a current building warrant of fitness issued under [section 108](../../../act/public/2004/72-building-act-2004.md#DLM306870) of that Act (if required).
@@ -321,6 +321,7 @@ For the purpose of determining whether the individual who is the applicant and e
 - Regulation 9(1)(b): amended, on 1 July 2011, by [regulation 5](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773553) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 9(1)(b): amended, on 1 February 2009, by [regulation 5(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(c): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Regulation 9(1)(d): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Regulation 9(1)(e): substituted, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(f): revoked, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(2)(a): amended, on 1 February 2009, by [regulation 5(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
@@ -543,9 +544,15 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 
 <a id="DLM1412581"></a>
 
-#### 20 Consents under Resource Management Act 1991
+#### 20 Consents under Natural and Built Environment Act 2023
 
-The Secretary must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+The Secretary must not grant any licence for an early childhood education and care centre unless satisfied that the use of the premises in respect of their use as a centre complies with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3902707"></a>
 
@@ -1804,6 +1811,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
