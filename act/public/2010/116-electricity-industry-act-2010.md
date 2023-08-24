@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2022-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 5 October 2010
 
@@ -2839,7 +2839,7 @@ In this subpart, unless the context otherwise requires,—
 
 **board** means the board of directors of a State generator
 
-**consent authority** means a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**consent authority** means a consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **Genesis** means Genesis Energy Limited, and includes any subsidiary of that company
 
@@ -2847,7 +2847,7 @@ In this subpart, unless the context otherwise requires,—
 
 **Mighty River** means Mighty River Power Limited, and includes any subsidiary of that company
 
-**permit** means a water permit or a discharge permit granted, or deemed to be granted, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**permit** means a water permit or a discharge permit granted, or deemed to be granted, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **shareholding Ministers** means the Minister of Finance and the Minister for State Owned Enterprises
 
@@ -2859,7 +2859,9 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 116 **consent authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 116 **Genesis**: amended, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Section 116 **permit**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2967,7 +2969,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 (3) An order under this section—
 
 - (a) *\[Repealed\]*
-- (b) takes effect on a date specified in the order (which may be on or before the date that the permits are transferred to Genesis under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) but may not be before the date of the notice in the *Gazette*); and
+- (b) takes effect on a date specified in the order (which may be on or before the date that the permits are transferred to Genesis under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) but may not be before the date of the notice in the *Gazette*); and
 - (c) takes effect as if it were a change to a condition that had been made by the consent authority.
 - (d) *\[Repealed\]*
 
@@ -2989,6 +2991,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 <details><summary>Amendment history</summary>
 
 - Section 122(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 122(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 122(3)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 122(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -3058,13 +3061,20 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 
 <a id="DLM3002228"></a>
 
-#### 126 Interface with Resource Management Act 1991
+#### 126 Interface with Natural and Built Environment Act 2023
 
-(1) [Sections 88 to 121](../1991/69-resource-management-act-1991.md#DLM233858) and [127](../1991/69-resource-management-act-1991.md#DLM235220) of the Resource Management Act 1991 do not apply in respect of any matters under [sections 121 to 125](#DLM3002223).
+(1) [Sections 239 to 325](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [334](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply in respect of any matters under [sections 121 to 125](#DLM3002223).
 
 (2) There are no other appeal rights in respect of any matters under[sections 121 to 125](#DLM3002223).
 
 (3) To avoid doubt, the Waitaki Catchment Water Allocation Regional Plan is not changed by this Act, and its effect on permits that are transferred or changed under this subpart is not affected by the transfer or change.
+
+<details><summary>Amendment history</summary>
+
+- Section 126 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 126(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Asset reconfiguration provision in respect of Whirinaki
 
@@ -5114,6 +5124,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Electricity Industry Amendment Act 2022 (2022 No 46): [Part 1](../2022/46-electricity-industry-amendment-act-2022.md#LMS543480)
 
