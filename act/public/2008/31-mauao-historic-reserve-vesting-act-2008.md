@@ -9,9 +9,9 @@ assent: "2008-05-22"
 
 # Mauao Historic Reserve Vesting Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/31/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/31-mauao-historic-reserve-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/31/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 22 May 2008
 
@@ -203,7 +203,7 @@ The vesting of Mauao historic reserve under [section 5(1)](#DLM1037734) does not
 
 #### 11 Application of other enactments
 
-(1) Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to the vesting of Mauao historic reserve under [section 5(1)](#DLM1037734).
+(1) Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to the vesting of Mauao historic reserve under [section 5(1)](#DLM1037734).
 
 (2) The vesting of Mauao historic reserve under [section 5(1)](#DLM1037734) does not limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
@@ -215,6 +215,12 @@ The vesting of Mauao historic reserve under [section 5(1)](#DLM1037734) does not
 - (b) the reservation of part of the reserve as a reserve is revoked, in which case—
   - (i) the part of the reserve is to be treated as having been disposed of by the Crown for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697); and
   - (ii) that Part, other than [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), [24AA](../1987/65-conservation-act-1987.md#DLM104914), and [24B](../1987/65-conservation-act-1987.md#DLM104917), applies accordingly with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1037746"></a>
 
@@ -365,6 +371,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
