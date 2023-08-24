@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 24 December 2002
 
@@ -205,7 +205,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**natural hazard** has the meaning given to it in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**natural hazard** has the meaning given to it in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **network infrastructure** has the meaning set out in [section 197(2)](#DLM173499)
 
@@ -357,6 +357,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **lump sum contribution**: inserted, on 28 June 2006, by [section 15(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5(1) **member** paragraph (ca): inserted, on 8 August 2014, by [section 4(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **natural hazard**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5(1) **natural hazard**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **pecuniary interest**: inserted, on 20 November 2022, by [section 5](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS514947) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
@@ -1748,6 +1749,8 @@ A local authority must act in accordance with the following principles in relati
 
 (5) A mayor is a member of each committee of a territorial authority.
 
+(5A) Despite subsections (1) to (5), any appointment of a mayor or other member of a territorial authority to a regional planning committee under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) must be made only in accordance with that Act.
+
 (6) To avoid doubt, a mayor must not delegate any of his or her powers under subsection (3).
 
 (7) To avoid doubt,—
@@ -1758,6 +1761,7 @@ A local authority must act in accordance with the following principles in relati
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 12 October 2013, by [section 21](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499240) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 41A(5A): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1902,6 +1906,18 @@ A local authority must act in accordance with the following principles in relati
 - (b) the member acted honestly and reasonably and, having regard to all the circumstances of the case, the member ought fairly to be excused.
 
 1974 No 66 [s 706](../1974/66-local-government-act-1974.md#DLM424313)
+
+<a id="LMS902618"></a>
+
+#### 47A Application of sections 43 to 47 to planning committees under Natural and Built Environment Act 2023
+
+[Sections 43 to 47](#DLM171861) apply to the acts and failures of a member of a regional planning committee under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (whether the person is a member of a local authority or appointed to represent other interests under that Act) that occur in the course of, and relate to, the business of the planning committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM171866"></a>
 
@@ -2104,7 +2120,7 @@ The membership of a local board consists of—
 
 (1) The governing body is responsible and democratically accountable for—
 
-- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
+- (a) the decision making of the unitary authority in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the unitary authority under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
 - (b) the decision making of the unitary authority in relation to—
   - (i) transport networks and infrastructure; and
   - (ii) any non-regulatory activities of the unitary authority that are allocated to the governing body in accordance with [section 48L](#DLM6236195); and
@@ -2122,6 +2138,7 @@ The membership of a local board consists of—
 <details><summary>Amendment history</summary>
 
 - Section 48J: inserted, on 8 August 2014, by [section 17](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706856) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 48J(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2518,6 +2535,8 @@ The role of a community board is to—
 - (b) members who have been elected under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) to a community board that is part of the local authority; and
 - (c) members who have been elected under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) to a local board that is part of the local authority.
 
+(1A) A regional planning committee must keep a register of the pecuniary interests of its members appointed under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
 (2) The register must comprise the pecuniary interest returns that—
 
 - (a) are made by members under [section 54C](#LMS787696); and
@@ -2533,6 +2552,7 @@ The role of a community board is to—
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 20 November 2022, by [section 4](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS646555) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
+- Section 54A(1A): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2552,7 +2572,7 @@ The purpose of the register of members’ pecuniary interests is to record membe
 
 #### 54C Members to make pecuniary interest returns
 
-(1) A member described in [section 54A(1)(a), (b), or (c)](#LMS787694) must make a pecuniary interest return containing the information specified in [sections 54E](#LMS787707) and [54F](#LMS787709) in respect of the 12-month period that ended on the day that is 1 month before each date specified for the return in subsection (2).
+(1) A member described in [section 54A(1)(a), (b), (c), or (1A)](#LMS787694) must make a pecuniary interest return containing the information specified in [sections 54E](#LMS787707) and [54F](#LMS787709) in respect of the 12-month period that ended on the day that is 1 month before each date specified for the return in subsection (2).
 
 (2) The member must make the pecuniary interest return by the following dates:
 
@@ -2564,6 +2584,7 @@ The purpose of the register of members’ pecuniary interests is to record membe
 <details><summary>Amendment history</summary>
 
 - Section 54C: inserted, on 20 November 2022, by [section 4](../2022/24-local-government-pecuniary-interests-register-amendment-act-2022.md#LMS646555) of the Local Government (Pecuniary Interests Register) Amendment Act 2022 (2022 No 24).
+- Section 54C(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -3233,11 +3254,14 @@ This Part—
 
 (5) When adopting or amending a policy under this section, the local authority must consult in accordance with [section 82](#DLM172327) unless it considers on reasonable grounds that it has sufficient information about community interests and preferences to enable the purpose of the policy to be achieved.
 
+(5A) Despite what may be set out in a policy adopted under this section, public engagement on matters provided for in a regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) must be limited to options for dealing with those matters in a way that is consistent with the strategy.
+
 (6) To avoid doubt, [section 80](#DLM172324) applies when a local authority deviates from this policy.
 
 <details><summary>Amendment history</summary>
 
 - Section 76AA: inserted, on 8 August 2014, by [section 20](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706889) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 76AA(5A): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
 
 </details>
 
@@ -3317,7 +3341,7 @@ This Part—
 - (b) the extent of the local authority's resources; and
 - (c) the extent to which the nature of a decision, or the circumstances in which a decision is taken, allow the local authority scope and opportunity to consider a range of options or the views and preferences of other persons.
 
-(3) The nature and circumstances of a decision referred to in subsection (2)(c) include the extent to which the requirements for such decision-making are prescribed in or under any other enactment (for example, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)).
+(3) The nature and circumstances of a decision referred to in subsection (2)(c) include the extent to which the requirements for such decision-making are prescribed in or under any other enactment (for example, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)).
 
 (4) Subsection (3) is for the avoidance of doubt.
 
@@ -3325,6 +3349,7 @@ This Part—
 
 - Section 79(1)(a): amended, on 8 August 2014, by [section 22](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706893) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 79(3): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Section 79(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 79(4): added, on 7 July 2004, by [section 9](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303906) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
@@ -4494,7 +4519,7 @@ Section 98A is repealed on 1 February 2021.
 - (a) a revenue and financing policy; and
 - (b) a liability management policy; and
 - (c) an investment policy; and
-- (d) a policy on development contributions or financial contributions; and
+- (d) a policy on development contributions or environmental contributions; and
 - (e) a policy on the remission and postponement of rates on Māori freehold land; and
 - (f) in the case of a unitary authority for a district that includes 1 or more local board areas, a local boards funding policy.
 
@@ -4505,7 +4530,7 @@ Section 98A is repealed on 1 February 2021.
 
 (3A) The following policies must also support the principles set out in the [Preamble](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289885) to Te Ture Whenua Maori Act 1993:
 
-- (a) the revenue and financing policy, the policy on development contributions or financial contributions, and the policy on the remission and postponement of rates on Māori freehold land adopted under subsection (1):
+- (a) the revenue and financing policy, the policy on development contributions or environmental contributions, and the policy on the remission and postponement of rates on Māori freehold land adopted under subsection (1):
 - (b) any rates remission policy or rates postponement policy adopted under subsection (3).
 
 (4) A local authority—
@@ -4521,9 +4546,11 @@ Section 98A is repealed on 1 February 2021.
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 27 November 2010, by [section 19](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922440) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 102(2)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 102(2)(e): amended, on 8 August 2014, by [section 37(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 102(2)(f): inserted, on 8 August 2014, by [section 37(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 102(3A): inserted, on 1 July 2021, by [section 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
+- Section 102(3A)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 102(4): replaced, on 8 August 2014, by [section 37(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707223) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -4550,7 +4577,7 @@ Section 98A is repealed on 1 February 2021.
 - (e) borrowing:
 - (f) proceeds from asset sales:
 - (g) development contributions:
-- (h) financial contributions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (h) environmental contributions under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (i) grants and subsidies:
 - (ia) regional fuel taxes under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (j) any other source.
@@ -4565,6 +4592,7 @@ Section 98A is repealed on 1 February 2021.
 
 - Section 103(1): amended, on 27 November 2010, by [section 20(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(2)(ba): inserted, on 28 June 2006, by [section 15(4)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 103(2)(h): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 103(2)(ia): inserted, on 27 June 2018, by [section 10(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 103(3): amended, on 27 November 2010, by [section 20(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): added, on 27 November 2010, by [section 20(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -4619,21 +4647,21 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 <a id="DLM172364"></a>
 
-#### 106 Policy on development contributions or financial contributions
+#### 106 Policy on development contributions or environmental contributions
 
-(1) In this section, **financial contributions** has the meaning given to it by [section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991.
+(1) In this section, **environmental contributions** has the meaning given to it by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(2) A policy adopted under [section 102(1)](#DLM172359) must, in relation to the purposes for which development contributions or financial contributions may be required,—
+(2) A policy adopted under [section 102(1)](#DLM172359) must, in relation to the purposes for which development contributions or environmental contributions may be required,—
 
 - (a) summarise and explain the total cost of capital expenditure identified in the long-term plan, or identified under [clause 1(2)](#DLM176091) of Schedule 13 that the local authority expects to incur to meet the increased demand for community facilities resulting from growth; and
 - (b) state the proportion of that total cost of capital expenditure that will be funded by—
   - (i) development contributions:
-  - (ii) financial contributions:
+  - (ii) environmental contributions:
   - (iii) other sources of funding; and
 - (c) explain, in terms of the matters required to be considered under [section 101(3)](#DLM172358), why the local authority has determined to use these funding sources to meet the expected total cost of capital expenditure referred to in paragraph (a); and
-- (d) identify separately each activity or group of activities for which a development contribution or a financial contribution will be required and, in relation to each activity or group of activities, specify the total amount of funding to be sought by development contributions or financial contributions; and
+- (d) identify separately each activity or group of activities for which a development contribution or an environmental contribution will be required and, in relation to each activity or group of activities, specify the total amount of funding to be sought by development contributions or environmental contributions; and
 - (e) if development contributions will be required, comply with the requirements set out in [sections 201 to 202A](#DLM173839); and
-- (f) if financial contributions will be required, summarise the provisions that relate to financial contributions in the district plan or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (f) if environmental contributions will be required, summarise the provisions that relate to environmental contributions in the plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (2A) This section does not prevent a local authority from calculating development contributions over the capacity life of assets or groups of assets for which development contributions are required, so long as—
 
@@ -4653,7 +4681,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (3) If development contributions are required, the local authority must keep available for public inspection the full methodology that demonstrates how the calculations for those contributions were made.
 
-(4) If financial contributions are required, the local authority must keep available for public inspection the provisions of the district plan or regional plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that relate to financial contributions.
+(4) If environmental contributions are required, the local authority must keep available for public inspection the provisions of the plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that relate to environmental contributions.
 
 (5) The places within its district or region at which the local authority must keep the information specified in subsections (3) and (4) available for public inspection are—
 
@@ -4670,17 +4698,24 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 <details><summary>Amendment history</summary>
 
+- Section 106 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 106(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 106(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 106(2): amended, on 27 November 2010, by [section 23(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922445) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 106(2)(a): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2)(a): amended, on 8 August 2014, by [section 38(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 106(2)(b): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(b)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 106(2)(c): amended, on 8 August 2014, by [section 38(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 106(2)(e): amended, on 8 August 2014, by [section 38(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(2)(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 106(2A): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2B): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2C): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2C)(a)(i): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 106(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 106(6): replaced, on 8 August 2014, by [section 38(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(7): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 
@@ -5134,12 +5169,13 @@ In this Part,—
 (3) A territorial authority must also consider the findings and implications of the assessment in relation to—
 
 - (a) the territorial authority’s current and future infrastructure strategy and long-term plan; and
-- (b) the territorial authority’s district plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) the territorial authority’s plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (c) the territorial authority’s broader duty to improve, promote, and protect public health within its district in accordance with [section 23](../1956/65-health-act-1956.md#DLM306680) of the Health Act 1956.
 
 <details><summary>Amendment history</summary>
 
 - Section 126: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+- Section 126(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -5818,7 +5854,7 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 - (b) must ensure that a copy of a notice required under subsection (2) is sent to the persons registered under paragraph (a); and
 - (c) may remove from the register the name of a person who has ceased to be the owner or occupier of trade premises within its district, or who has requested the local authority in writing to remove his or her name from the register.
 
-(6) Nothing in this section limits the provisions of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) Nothing in this section limits the provisions of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (7) The requirements in this section are in addition to the requirements in [section 156](#DLM173404), but a territorial authority may comply with both sections by using a single process.
 
@@ -5826,6 +5862,7 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 <details><summary>Amendment history</summary>
 
+- Section 148(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 148(7): substituted, on 20 September 2007, by [section 5](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968412) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 
 </details>
@@ -6815,10 +6852,16 @@ Section 160B repealed
 (5) This section does not apply to—
 
 - (a) a dog control officer or dog ranger acting under a power of entry conferred by the [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409); or
-- (b) an enforcement officer acting under a power conferred by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) an enforcement officer acting under a power conferred by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (c) an inspector or authorised person acting under a power conferred by the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
 
 1974 No 66 [s 710](../1974/66-local-government-act-1974.md#DLM425245)
+
+<details><summary>Amendment history</summary>
+
+- Section 174(5)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Recovery for damage
 
@@ -7173,10 +7216,10 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 (1) The discharge of domestic sewage into a sewerage drain under the control of a local authority in accordance with the bylaws of the local authority, and the discharge of trade wastes into a sewerage drain in accordance with trade wastes bylaws, is not a breach of—
 
 - (a) this Act; or
-- (b) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act; or
+- (b) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or regulations made under that Act; or
 - (c) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) or regulations made under that Act.
 
-(2) However, this section does not absolve a local authority from liability for the discharge, in contravention of this Part or of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), of a contaminant from a sewerage drain under the control of the local authority.
+(2) However, this section does not absolve a local authority from liability for the discharge, in contravention of this Part or of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), of a contaminant from a sewerage drain under the control of the local authority.
 
 (3) The Minister of Health may, by notice in the *Gazette*, declare that a bylaw made by a local authority and specified in the notice is a trade wastes bylaw for the purposes of this section.
 
@@ -7184,7 +7227,9 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 <details><summary>Amendment history</summary>
 
+- Section 195(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 195(1)(c): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 195(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -7197,9 +7242,15 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 - (a) with the consent of the territorial authority; or
 - (b) without consent if, and to the extent that, the discharge is permitted by trade wastes bylaws.
 
-(2) This section does not override any trade wastes bylaws, or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) This section does not override any trade wastes bylaws, or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 1974 No 66 [s 499](../1974/66-local-government-act-1974.md#DLM421402)
+
+<details><summary>Amendment history</summary>
+
+- Section 196(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM173498"></a>
 
@@ -7250,7 +7301,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 (1) In this subpart and [Schedule 13](#DLM176090),—
 
-**allotment** has the meaning given to it in [section 218(2)](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+**allotment** has the meaning given to it in [section 575](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020
 
@@ -7261,7 +7312,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 **methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
 
-**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
+**network utility operator** has the meaning given to it by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (2) In this Act, unless the context otherwise requires,—
 
@@ -7295,13 +7346,14 @@ The purpose of the development contributions provisions in this Act is to enable
 
 **objector** means a person who lodges a development contribution objection
 
-**resource consent** has the meaning given to it in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a change to a condition of a resource consent under [section 127](../1991/69-resource-management-act-1991.md#DLM235220) of that Act
+**resource consent** has the meaning given by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, and includes a change to a condition of a resource consent under [section 334](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act
 
 **service connection** means a physical connection to a service provided by, or on behalf of, a territorial authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 197(1): amended, on 28 June 2006, by [section 22(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 197(1) **allotment**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 197(1) **capital expenditure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 197(1) **community facilities**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **community infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
@@ -7309,6 +7361,7 @@ The purpose of the development contributions provisions in this Act is to enable
 - Section 197(1) **development contribution**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **development contribution policy**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **network infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 197(1) **network utility operator**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 197(1) **service connection**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2): inserted, on 5 December 2012, by [section 30(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2) **accommodation units**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -7317,7 +7370,7 @@ The purpose of the development contributions provisions in this Act is to enable
 - Section 197(2) **development contribution objection**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(2) **development contributions commissioner**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(2) **objector**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 197(2) **resource consent**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **resource consent**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -7329,7 +7382,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 (1) A territorial authority may require a development contribution to be made to the territorial authority when—
 
-- (a) a resource consent is granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a development within its district:
+- (a) a resource consent is granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for a development within its district:
 - (b) a building consent is granted under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work situated in its district (whether by the territorial authority or a building consent authority):
 - (c) an authorisation for a service connection is granted.
 
@@ -7360,6 +7413,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 - Section 198(1): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 198(1): amended, on 28 June 2006, by [section 23(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 198(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 198(1)(b): amended, on 28 June 2006, by [section 23(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(2): amended, on 8 August 2014, by [section 52(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 198(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -7702,7 +7756,7 @@ A territorial authority must supply all secretarial and administrative services 
 
 (1) A territorial authority must not require a development contribution for a reserve, network infrastructure, or community infrastructure if, and to the extent that—
 
-- (a) it has, under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991, imposed a condition on a resource consent in relation to the same development for the same purpose; or
+- (a) it has, under [section 295(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, imposed a condition on a resource consent in relation to the same development for the same purpose; or
 - (b) the developer will fund or otherwise provide for the same reserve, network infrastructure, or community infrastructure; or
 - (ba) the territorial authority has already required a development contribution for the same purpose in respect of the same building work, whether on the granting of a building consent or a certificate of acceptance; or
 - (c) a third party has funded or provided, or undertaken to fund or provide, the same reserve, network infrastructure, or community infrastructure.
@@ -7742,6 +7796,7 @@ A territorial authority must supply all secretarial and administrative services 
 
 <details><summary>Amendment history</summary>
 
+- Section 200(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -7829,7 +7884,7 @@ A territorial authority must supply all secretarial and administrative services 
   - (ii) network infrastructure; and
   - (iii) community infrastructure; and
 - (b) the event that will give rise to a requirement for a development contribution under [section 198](#DLM173823), whether upon granting—
-  - (i) a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (i) a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (ii) a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
   - (iii) an authorisation for a service connection.
 
@@ -7840,6 +7895,7 @@ A territorial authority must supply all secretarial and administrative services 
 <details><summary>Amendment history</summary>
 
 - Section 202 heading: amended, on 8 August 2014, by [section 58](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707284) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 202(1)(b)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 202(1)(b)(ii): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -8046,10 +8102,10 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 (3) A development agreement does not oblige a territorial authority or any other consent authority to—
 
-- (a) grant a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (a) grant a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (b) issue a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
 - (c) issue a code compliance certificate under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
-- (d) grant a certificate under [section 224](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991; or
+- (d) grant a certificate under [section 578](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
 - (e) grant an authorisation for a service connection.
 
 (4) A territorial authority or other consent authority must not refuse to grant or issue a consent, certificate, or authorisation (as the case may be) referred to in subsection (3) on the basis that a development agreement has not been entered into.
@@ -8059,6 +8115,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 <details><summary>Amendment history</summary>
 
 - Section 207D: inserted, on 8 August 2014, by [section 62](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707289) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 207D(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 207D(3)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -8107,8 +8165,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 (1) Until a development contribution required in relation to a development has been paid or made under [section 198](#DLM173823), a territorial authority may,—
 
 - (a) in the case of a development contribution required under [section 198(1)(a)](#DLM173823),—
-  - (i) withhold a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991:
-  - (ii) prevent the commencement of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (i) withhold a certificate under [section 578](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+  - (ii) prevent the commencement of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (b) in the case of a development contribution required under [section 198(1)(b)](#DLM173823), withhold a code compliance certificate under [section 95](../2004/72-building-act-2004.md#DLM306852) of the Building Act 2004:
 - (ba) in the case of a development contribution required under [section 198(4A)](#DLM173823), withhold a certificate of acceptance under [section 99](../2004/72-building-act-2004.md#DLM306858) of the Building Act 2004:
 - (c) in the case of a development contribution required under [section 198(1)(c)](#DLM173823), withhold a service connection to the development:
@@ -8120,6 +8178,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 <details><summary>Amendment history</summary>
 
+- Section 208(1)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 208(1)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 208(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 208(1)(ba): inserted, on 8 August 2014, by [section 63](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707297) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 208(1)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -8137,8 +8197,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 (1) A territorial authority must refund or return to the consent holder or to his or her personal representative a development contribution paid or land set aside under this subpart if—
 
 - (a) the resource consent—
-  - (i) lapses under [section 125](../1991/69-resource-management-act-1991.md#DLM235211) of the Resource Management Act 1991; or
-  - (ii) is surrendered under [section 138](../1991/69-resource-management-act-1991.md#DLM235272) of that Act; or
+  - (i) lapses under [section 332](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+  - (ii) is surrendered under [section 350](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; or
 - (b) the building consent lapses under [section 52](../2004/72-building-act-2004.md#DLM306388) of the Building Act 2004; or
 - (c) the development or building in respect of which the resource consent or building consent was granted does not proceed; or
 - (d) the territorial authority does not provide the reserve, network infrastructure, or community infrastructure for which the development contribution was required.
@@ -8147,6 +8207,8 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 <details><summary>Amendment history</summary>
 
+- Section 209(1)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 209(1)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 209(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -8166,10 +8228,11 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 #### 211 Application of other Acts
 
-This subpart is in addition to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+This subpart is in addition to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
+- Section 211: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 211: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -8194,11 +8257,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 **crime involving dishonesty** has the meaning given to it by [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
-**plan** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **proceeds** means property that is derived or realised, directly or indirectly, by a person from the commission of a serious offence
-
-**proposed plan** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **removal order** or **order** means an order made under [section 216](#DLM173893) to remove or alter any fence, structure, or vegetation
 
@@ -8224,6 +8283,8 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 - Section 212 **applicant**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 212  **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 212 **plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 212 **proposed plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 212 **unauthorised weapon** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 212 **unauthorised weapon** paragraph (b)(i): replaced, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
@@ -8433,16 +8494,13 @@ If a party to proceedings under this subpart appeals to the High Court under [Pa
 
 <a id="DLM174004"></a>
 
-#### 222 Provisions of Resource Management Act 1991 and Building Act 2004 continue to apply
+#### 222 Provisions of Natural and Built Environment Act 2023 and Building Act 2004 continue to apply
 
-Except as otherwise provided in this subpart or in [Schedule 14](#DLM176093), [sections 215 to 221](#DLM173891) and Schedule 14 apply in addition to, and not in derogation of, the provisions relating to the removal or alteration of fences, structures, or vegetation under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
-
-1974 No 66 [s 692ZD(8)](../1974/66-local-government-act-1974.md#DLM424211)
+Except as otherwise provided in this subpart or in [Schedule 14](#DLM176093), [sections 215 to 221](#DLM173891) and Schedule 14 apply in addition to, and not in derogation of, the provisions relating to the removal or alteration of fences, structures, or vegetation under this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 <details><summary>Amendment history</summary>
 
-- Section 222 heading: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
-- Section 222: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 222: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -8509,7 +8567,7 @@ Every person who contravenes [section 192](#DLM173489) and continues to waste wa
 
 - (a) is authorised by a valid consent granted under—
   - (i) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), regulations made under that Act, or the [Building Code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
-  - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act; or
+  - (ii) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or regulations made under that Act; or
 - (b) was carried out in accordance with a valid building, plumbing, or drainage consent.
 
 (3) It is a defence to an offence under subsection (1)(d) or (e) if the work—
@@ -8525,6 +8583,7 @@ Every person who contravenes [section 192](#DLM173489) and continues to waste wa
 - Section 225(1)(e): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 225(2): amended, on 20 September 2007, by [section 6(3)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 - Section 225(2)(a)(i): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 225(2)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 225(3): amended, on 20 September 2007, by [section 6(3)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 
 </details>
@@ -12487,7 +12546,7 @@ In this schedule, unless the context otherwise requires,—
 - (c) in relation to a reorganisation initiative or plan that relates solely to 1 or more matters described in [section 24(1)(i) to (m)](#DLM171833) (which relates to local board areas),—
   - (i) for the purposes of any of [clauses 3(1)(b)](#DLM4926393), [4(1)(b)(i)](#DLM4926394), 4(1)(c)(ii), and [5(1)(a)](#DLM4926395), means the area of the local board or proposed local board; and
   - (ii) for all other purposes, means the area comprising the district of the unitary authority; and
-- (d) in the case of a plan to which [clause 23(1)(e)](#DLM4927118) applies (which relates to the transfer from one local authority to another of responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or in relation to water services or transport services) means the districts or regions of both local authorities
+- (d) in the case of a plan to which [clause 23(1)(e)](#DLM4927118) applies (which relates to the transfer from one local authority to another of responsibilities, duties, and powers under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or in relation to water services or transport services) means the districts or regions of both local authorities
 
 **affected elector** means—
 
@@ -12525,6 +12584,7 @@ In this schedule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 2 **affected area**: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 2 **affected area** paragraph (d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 3 clause 2 **affected iwi or hapū**: inserted, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 2 **implementation date**: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 2 **investigation request**: inserted, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
@@ -13293,7 +13353,7 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 - (d) the assumption by a territorial authority of the powers of a regional council as a unitary authority:
 - (e) the transfer from one local authority to another of—
   - (i) responsibilities, duties, and powers in relation to water services or transport services; or
-  - (ii) responsibilities, duties, and powers under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+  - (ii) responsibilities, duties, and powers under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (2) Despite subclause (1)(e), this subpart does not apply to a transfer of responsibilities, duties, and powers described in that subclause if the Commission is satisfied, on reasonable grounds, that the transfer—
 
@@ -13303,11 +13363,13 @@ When preparing a reorganisation plan or (if [clause 14(4)](#DLM4927107) applies)
 (3) For the purposes of subclause (2), a transfer of responsibilities, duties, and powers is a **major transfer** if the responsibilities, duties, or powers to be transferred—
 
 - (a) represent 50% or more of the transferring local authority’s operational expenditure, or assets, or staff, in respect of water services, transport services, or resource management functions (as the case may be); or
-- (b) include responsibility for preparing a policy statement, plan, variation, or plan change under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (b) include responsibility for preparing a policy statement, plan, variation, or plan change under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 23: replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 23(1)(e)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 3 clause 23(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -13820,8 +13882,8 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 - (c) provisions dealing with the requirements and application of long-term plans, annual plans, and annual reports as provided for under this enactment:
 - (d) provisions dealing with the requirements in any enactment that relate to plans, programmes, and strategies, including (but not limited to) regional land transport programmes and regional land transport strategies under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (e) provisions dealing with—
-  - (i) the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-  - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM7239716) of that Act:
+  - (i) the administration of an existing, proposed, or operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+  - (ii) the administration of any designations, resource consents, and notices of requirement under that Act, but subject to [Parts 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of that Act:
 - (f) if an area is included in the district of another territorial authority, provisions that the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
 - (g) if a new district or region is constituted, provisions that every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
 - (h) provisions requiring the establishment, by 1 or more affected local authorities, of a council-controlled organisation, which may specify—
@@ -13856,6 +13918,7 @@ Without limiting [clause 42](#DLM4927150), a reorganisation implementation schem
 
 - Schedule 3 clause 43(1): amended, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Schedule 3 clause 43(1)(b): replaced, on 22 October 2019, by [section 31](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868343) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Schedule 3 clause 43(1)(e): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 3 clause 43(1)(h): replaced, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 3 clause 43(1)(ha): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 3 clause 43(1)(hb): inserted, on 8 August 2014, by [section 69](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707306) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -15068,7 +15131,8 @@ In deciding whether or not to constitute a community, the territorial authority 
 - (c) chairpersons and members of community boards:
 - (d) chairpersons of committees of community boards:
 - (e) chairpersons and members of local boards:
-- (f) chairpersons of committees of local boards.
+- (f) chairpersons of committees of local boards:
+- (g) chairpersons and members of regional planning committees.
 
 (2) The Remuneration Authority may also determine the remuneration, allowances, and expenses payable to the following persons, if requested to do so by a local authority:
 
@@ -15118,6 +15182,7 @@ In deciding whether or not to constitute a community, the territorial authority 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 6: replaced, on 5 December 2012, by [section 38(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 7 clause 6(1)(g): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 7 clause 6(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 6(8): repealed, on 22 October 2019, by [section 34(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290981) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
@@ -16605,6 +16670,25 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 A long-term plan must, to the extent determined appropriate by the local authority, describe the community outcomes for the local authority's district or region.
 
+<a id="LMS902538"></a>
+
+#### 1A Implementation of regional spatial strategy
+
+(1) A long-term plan must set out steps to implement or progress the key actions for which the local authority is a lead under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
+
+(2) The steps must provide for the local authority to implement or progress the key actions in a way that the local authority considers appropriate, having regard to competing demands and any other relevant circumstances.
+
+(3) The steps must provide for the local authority to implement or progress the key actions only to the extent that the local authority is reasonably able to do so—
+
+- (a) in the period covered by the long-term plan; and
+- (b) consistently with the local authority's role, functions, duties, and powers under this Act and any other legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 1A: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
+
 <a id="DLM3419211"></a>
 
 #### 2 Groups of activities
@@ -17051,6 +17135,21 @@ An annual report must include an audited statement that—
   - (i) the amount of funds produced from each source of funding; and
   - (ii) how the funds were applied; and
 - (b) compare the information in paragraph (a) with information included in the long-term plan in accordance with [clause 5(2)](#DLM3419214).
+
+<a id="LMS902553"></a>
+
+#### 26A Statement on implementation of regional spatial strategy
+
+An annual report must include a statement that sets out—
+
+- (a) the steps that the local authority has taken to implement or progress the key actions for which the local authority is a lead under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); and
+- (b) the steps that the local authority intended to take (but has not taken) to implement or progress the key actions and an explanation of why the local authority has not taken them.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 26A: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
 
 <a id="DLM3419238"></a>
 
@@ -17737,18 +17836,11 @@ A removal order does not take effect unless—
 
 #### 4 Circumstances when certain other Acts do not apply
 
-A removal order may be made under [section 216](#DLM173893) even if the fence, structure, or vegetation—
-
-- (a) does not contravene a rule in a plan or in a proposed plan to which [section 19](../1991/69-resource-management-act-1991.md#DLM232517) of the Resource Management Act 1991 applies; or
-- (b) has been constructed or is otherwise in accordance with—
-  - (i) a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-  - (ii) a building consent granted under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
-
-1974 No 66 [s 692ZD(7)](../1974/66-local-government-act-1974.md#DLM424211)
+A removal order may be made under [section 216](#DLM173893) even if the fence, structure, or vegetation complies with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 4(b)(ii): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Schedule 14 clause 4: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -22548,6 +22640,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 4](../2023/44-water-services-entities-amendment-act-2023.md#LMS855446)
 
