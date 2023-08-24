@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 4 September 2015
 
@@ -4769,7 +4769,7 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 |  | • notify it in the *Gazette* |  |
 |  | • make it available on a website maintained by, or on behalf of, the regulator |  |
 |  | • make it available for purchase in hard copy at a reasonable charge |  |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -4819,7 +4819,7 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 
 <a id="DLM6544178"></a>
 
-#### 230 Relationship between regulations relating to hazardous substances under this Act and Resource Management Act 1991
+#### 230 Relationship between regulations relating to hazardous substances under this Act and Natural and Built Environment Act 2023
 
 (1) *\[Repealed\]*
 
@@ -4828,17 +4828,21 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 (3) Nothing prescribed in regulations made under this Act for the safe use, handling, manufacture, or storage of hazardous substances applies in relation to any resource consent to which this subsection applies that is—
 
 - (a) a land use consent relating to the use, handling, manufacture, or storage of any hazardous substance; or
-- (b) a coastal permit to do something that would otherwise contravene [section 15](../1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991; or
+- (b) a coastal permit to do something that would otherwise contravene [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
 - (c) a discharge permit.
 
-(4) Subsection (3) applies where the resource consent concerned was granted before the coming into force of any regulations made under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) and until such time as the conditions on the resource consent are reviewed in accordance with [section 128](../1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991.
+(4) Subsection (3) applies where the resource consent concerned was granted before the coming into force of any regulations made under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) and until such time as the conditions on the resource consent are reviewed in accordance with [section 337](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(5) In this section, **resource consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(5) In this section, **resource consent** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 <details><summary>Amendment history</summary>
 
+- Section 230 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 230(1): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 230(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 230(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 230(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 230(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -7314,6 +7318,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30): [Part 1](../2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788036)
 
