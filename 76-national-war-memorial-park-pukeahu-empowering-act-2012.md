@@ -9,17 +9,17 @@ assent: "2012-10-03"
 
 # National War Memorial Park (Pukeahu) Empowering Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2015
+**Version as at:** 24 August 2023
 
 **Assent:** 3 October 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Culture and Heritage.
 
@@ -86,22 +86,22 @@ In this Act, unless the context otherwise requires,—
 - (a) [sections 20 to 22](#DLM4680500), in relation to statutory authorisations granted to the Agency:
 - (b) [section 24](#DLM4680505), in relation to statutory authorisations granted to the chief executive of the Ministry
 
-**consent authority** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**consent authority** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**designation** has the meaning given in [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
+**designation** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**discharge permit** has the meaning given in [section 87(e)](../1991/69-resource-management-act-1991.md#DLM233848) of the Resource Management Act 1991
+**discharge permit** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **district plan**—
 
-- (a) means the Wellington City District Plan as approved by the Wellington City Council under [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991; and
+- (a) means the plan for the Wellington Region as approved under [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (b) includes all operative changes to that plan; and
 - (c) includes a proposed plan, to the extent that—
-  - (i) it has legal effect under [section 86B](../1991/69-resource-management-act-1991.md#DLM2414465) of the Resource Management Act 1991; or
-  - (ii) must be treated as operative under [section 86F](../1991/69-resource-management-act-1991.md#DLM2414472) of that Act; and
-- (d) includes any changes to the district plan notified before 1 October 2009
+  - (i) it has legal effect under [section 198](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+  - (ii) it must be treated as operative under [section 202](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
+- (d) includes any changes to the former district plan notified before 1 October 2009
 
-**land use consent** has the meaning given in [section 87(a)](../1991/69-resource-management-act-1991.md#DLM233848) of the Resource Management Act 1991
+**land use consent** has the meaning given in [section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **local authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -117,9 +117,9 @@ In this Act, unless the context otherwise requires,—
 
 **Park land** has the meaning given in [section 5](#DLM4680470)
 
-**requiring authority** has the meaning given in section 166 of the Resource Management Act 1991
+**requiring authority** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**resource consent** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**resource consent** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **roading network** means the roading network that is reconstructed or otherwise altered under the designation provided by [section 9](#DLM4680478)
 
@@ -136,7 +136,20 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**water permit** has the meaning given in [section 87(d)](../1991/69-resource-management-act-1991.md#DLM233848) of the Resource Management Act 1991.
+**water permit** has the meaning given in [section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **consent authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **designation**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **discharge permit**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **district plan**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **land use consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **requiring authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **resource consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **water permit**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4680470"></a>
 
@@ -252,7 +265,7 @@ This Act binds the Crown.
 
 (3) The land to which the designation applies is shown in [figure 1](#DLM4750700) of Schedule 9.
 
-(4) The provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the designation provided for by this section (other than as excluded by subsection (5)).
+(4) The provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) apply to the designation provided for by this section.
 
 (5) The following provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply in relation to the designation provided by this section:
 
@@ -261,6 +274,12 @@ This Act binds the Crown.
 - (c) [section 176A](../1991/69-resource-management-act-1991.md#DLM236267) (which requires that an outline plan of work to be carried out on designated land be submitted to the territorial authority).
 
 (6) The designation provided for by subsection (1) has effect on and after the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4680479"></a>
 
@@ -1397,5 +1416,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76): [sections 26](#DLM4680508), [37(5)](#DLM4680522)
