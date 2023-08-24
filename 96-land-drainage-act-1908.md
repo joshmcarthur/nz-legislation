@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 4 August 1908
 
@@ -77,13 +77,13 @@ In this Act, if not inconsistent with the context,—
 
 <a id="DLM166804"></a>
 
-#### 2A Relationship to Resource Management Act 1991
+#### 2A Relationship with Natural and Built Environment Act 2023
 
-Nothing in this Act shall derogate from the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+Nothing in this Act derogates from the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 2A: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1488,6 +1488,8 @@ This is a consolidation of the Land Drainage Act 1908 that incorporates all the 
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
