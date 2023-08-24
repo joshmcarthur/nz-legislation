@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 4 October 2021
 
@@ -78,7 +78,7 @@ This Act is the Water Services Act 2021.
 - (a) providing a drinking water regulatory framework that is consistent with internationally accepted best practice, including a duty on drinking water suppliers to—
   - (i) have a drinking water safety plan; and
   - (ii) comply with legislative requirements (such as drinking water standards) on a consistent basis; and
-- (b) providing a source water risk management framework that, together with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), regulations made under that Act, and the National Policy Statement for Freshwater Management, enables risks to source water to be properly identified, managed, and monitored; and
+- (b) providing a source water risk management framework that, together with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), regulations made under that Act, and the relevant part of the national planning framework under that Act, enables risks to source water to be properly identified, managed, and monitored; and
 - (c) providing mechanisms that enable the regulation of drinking water to be proportionate to the scale, complexity, and risk profile of each drinking water supply.
 
 (2) This Act has the following additional purposes:
@@ -86,6 +86,12 @@ This Act is the Water Services Act 2021.
 - (a) to establish a framework to provide transparency about the performance of drinking water, wastewater, and stormwater networks and network operators; and
 - (b) to provide mechanisms that build and maintain capability among drinking water suppliers and across the wider water services sector; and
 - (c) to establish a framework for the continuous and progressive improvement of the quality of water services in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS374569"></a>
 
@@ -184,9 +190,9 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement
-
 **New Zealand Defence Force** has the same meaning as the term Defence Force in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**NPF freshwater provisions** means a framework rule under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that relates to freshwater management
 
 **officer**, in relation to a drinking water supply,—
 
@@ -275,6 +281,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **National Policy Statement for Freshwater Management**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5 **NPF freshwater provisions**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5 **water**: inserted, on 23 August 2023, by [section 48](../2023/44-water-services-entities-amendment-act-2023.md#LMS871556) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
 </details>
@@ -427,8 +435,8 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 
 (1) In this Act, **Te Mana o te Wai**—
 
-- (a) has the meaning set out in the National Policy Statement for Freshwater Management (as that term is defined in [section 5](#LMS374656) of this Act); and
-- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 5](#LMS374656) of this Act).
+- (a) has the meaning set out in the national planning framework made by Order in Council under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (and *see also* [sections 5](#LMS374656), [10](#LMS374671), [17](#LMS374685), and [18](#LMS374687) of this Act):
+- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 **Effect**
 
@@ -437,7 +445,7 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 15 December 2022, by [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
-- Section 14(1)(b): amended, on 23 August 2023, by [section 49](../2023/44-water-services-entities-amendment-act-2023.md#LMS873944) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 14(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -995,10 +1003,16 @@ Taumata Arowai must—
 
 #### 41 Purpose of subpart
 
-The purpose of this subpart is to provide a framework to ensure that, together with measures set out in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), regulations made under that Act, and the National Policy Statement for Freshwater Management,—
+The purpose of this subpart is to provide a framework to ensure that, together with measures set out in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), regulations made under that Act, and the national planning framework freshwater provisions,—
 
 - (a) the risks and hazards to source water are identified, assessed, managed, and monitored by drinking water suppliers and local authorities; and
 - (b) information on source water, and measures to manage risks and hazards to source water, are published on a regular basis by regional councils.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS491366"></a>
 
@@ -1025,7 +1039,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 - (a) identify any hazards that relate to the source water, including emerging or potential hazards; and
 - (b) assess any risks that are associated with those hazards; and
 - (c) identify how those risks will be managed, controlled, monitored, or eliminated as part of a drinking water safety plan; and
-- (d) have regard to any values identified by local authorities under the National Policy Statement for Freshwater Management that relate to a freshwater body that the supplier uses as a source of a drinking water supply.
+- (d) have regard to any values identified by local authorities under the NPF freshwater provisions that relate to a freshwater body that the supplier uses as a source of a drinking water supply.
 
 (3) A source water risk management plan is part of the supplier’s drinking water safety plan and, unless the context otherwise requires, references in this Act to a drinking water safety plan must be read as including a reference to a source water risk management plan.
 
@@ -1036,6 +1050,12 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
   - (ii) water quality monitoring of the source of a drinking water supply conducted by a regional council; and
   - (iii) any known risks or hazards that could affect the source of a drinking water supply; and
 - (b) undertaking any actions to address risks or hazards to the source of a drinking water supply that local authorities have agreed to undertake on behalf of a drinking water supplier, as specified in a schedule attached to a source water risk management plan or otherwise agreed in writing.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS374722"></a>
 
@@ -1576,9 +1596,9 @@ No drinking water emergency declaration may remain in force for longer than 28 d
 
 <a id="LMS374749"></a>
 
-#### 65 Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991
+#### 65 Actions taken under emergency powers may be exempted from requirements of Part 2 of Natural and Built Environment Act 2023
 
-(1) If any action under [section 62](#LMS374746) is an activity that breaches the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991, Taumata Arowai may exempt the action taken from those provisions during the period specified under [section 59(4)(d)](#LMS374743).
+(1) If any action under [section 62](#LMS374746) is an activity that breaches the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, Taumata Arowai may exempt the action taken from those provisions during the period specified under [section 59(4)(d)](#LMS374743).
 
 (2) Before granting an exemption, Taumata Arowai—
 
@@ -1594,11 +1614,18 @@ No drinking water emergency declaration may remain in force for longer than 28 d
 
 1956 No 65 [s 69ZZF(1)–(3)](../1956/65-health-act-1956.md#DLM1410323)
 
+<details><summary>Amendment history</summary>
+
+- Section 65 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 65(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS374750"></a>
 
 #### 66 Regulations relating to emergency situations
 
-(1) If any action has been exempted from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 under [section 65](#LMS374749) and Taumata Arowai considers that it is necessary, on the grounds prescribed in [section 59(1)](#LMS374743), to continue the action beyond the period specified under section 59(4)(d),—
+(1) If any action has been exempted from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 under [section 65](#LMS374749) and Taumata Arowai considers that it is necessary, on the grounds prescribed in [section 59(1)](#LMS374743), to continue the action beyond the period specified under section 59(4)(d),—
 
 - (a) Taumata Arowai may request the Minister to recommend the making of regulations that extend the exemption; and
 - (b) the Minister may recommend that the regulations be made; and
@@ -1626,13 +1653,25 @@ No drinking water emergency declaration may remain in force for longer than 28 d
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS374751"></a>
 
 #### 67 Effect of exemption
 
-If an exemption is granted under [section 65](#LMS374749) or extended under [section 66(1)](#LMS374750), the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 do not apply to the actions taken under [section 62](#LMS374746) to which the exemption relates while the exemption remains in force.
+If an exemption is granted under [section 65](#LMS374749) or extended under [section 66(1)](#LMS374750), the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to the actions taken under [section 62](#LMS374746) to which the exemption relates while the exemption remains in force.
 
 1956 No 65 [s 69ZZG](../1956/65-health-act-1956.md#DLM1410324)
+
+<details><summary>Amendment history</summary>
+
+- Section 67: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS374758"></a>
 
@@ -2258,7 +2297,7 @@ A compliance officer may exercise a power under this subpart only for 1 or more 
 
 #### 106 Requirements relating to exercise of section 105 powers
 
-(1) The exercise of any power referred to in [section 105(3)](#LMS374805) that would otherwise involve the contravention of any of [sections 9](../1991/69-resource-management-act-1991.md#DLM231918), [12](../1991/69-resource-management-act-1991.md#DLM231949), [13](../1991/69-resource-management-act-1991.md#DLM231970), [14](../1991/69-resource-management-act-1991.md#DLM231974), and [15](../1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991 is not a contravention of any of those sections if, before the exercise of the power, the compliance officer—
+(1) The exercise of any power referred to in [section 105(3)](#LMS374805) that would otherwise involve the contravention of any of [sections 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 is not a contravention of any of those sections if, before the exercise of the power, the compliance officer—
 
 - (a) consults the relevant consent authority and takes account of any views expressed by the authority about the way in which the power is to be exercised; and
 - (b) obtains the consent of Taumata Arowai to the exercise of the power.
@@ -2274,6 +2313,12 @@ A compliance officer may exercise a power under this subpart only for 1 or more 
 - (b) has declared a drinking water emergency under [section 59](#LMS374743) in relation to the risk of harm that was the reason for imposing that direction.
 
 1956 No 65 [s 69ZO(3)–(5)](../1956/65-health-act-1956.md#DLM1410300)
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Power to take samples
 
@@ -4883,6 +4928,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): Part 2 [subpart 8](../2023/44-water-services-entities-amendment-act-2023.md#LMS855470)
 
