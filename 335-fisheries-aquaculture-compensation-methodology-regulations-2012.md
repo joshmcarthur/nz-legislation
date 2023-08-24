@@ -10,7 +10,9 @@ gazetted: "2012-11-08"
 
 # Fisheries (Aquaculture Compensation Methodology) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/335/en/2012-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/335/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 5th day of November 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 186ZR](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075838) of the Fisheries Act 1996, His Excellency the Governor-General makes the following regulations, acting—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+Pursuant to [section 186ZR](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075838) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries.
@@ -54,9 +62,18 @@ In these regulations, unless the context otherwise requires,—
 **party** means—
 
 - (a) the holder of a coastal permit in relation to which the chief executive has made a reservation; or
-- (b) an affected quota owner
+- (b) an affected quota owner; or
+- (c) in relation to an aquaculture area decision, the negotiator appointed by the Minister in accordance with [section 186ZEA(1)](../../../act/public/1996/88-fisheries-act-1996.md#LMS894360) of the Act
 
-**proposed aquaculture activities** means aquaculture activities authorised by a coastal permit in relation to which the chief executive has made a reservation.
+**proposed aquaculture activities** means aquaculture activities authorised by a coastal permit, or aquaculture activities provided for in an aquaculture area, in relation to which the chief executive has made a reservation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **party** paragraph (b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 3 **party** paragraph (c): inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 3 **proposed aquaculture activities**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4841817"></a>
 
@@ -111,7 +128,16 @@ where—
 
 *gp* is the greenweight production per hectare per annum, in kilograms, of the relevant aquaculture species.
 
-(2) The arbitrator must determine the relevant aquaculture species for the purposes of subclause (1) based on data provided by the parties or by reference to the coastal permit application.
+(2) The arbitrator must determine the relevant aquaculture species for the purposes of subclause (1) based on data provided by the parties or by reference to the coastal permit application or by reference to the aquaculture area rules.
+
+(3) If the aquaculture area rules are used to determine the species, the arbitrator may estimate the area of aquaculture activity in an aquaculture area based on aquaculture area rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 2(3): inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Economic value of fishing
 
@@ -125,7 +151,7 @@ economic value = ep × cl
 
 where—
 
-*cl* is the average annual catch loss for the fish stock, in kilograms, as specified in the aquaculture decision made by the chief executive under [section 186E](../../../act/public/1996/88-fisheries-act-1996.md#DLM397995) of the Act
+*cl* is the average annual catch loss for the fish stock, in kilograms, as specified in the aquaculture decision made by the chief executive under [section 186E](../../../act/public/1996/88-fisheries-act-1996.md#DLM397995) of the Act or in the aquaculture area decision made by the chief executive under [section 186JB](../../../act/public/1996/88-fisheries-act-1996.md#LMS894283) of the Act
 
 *ep* is the greenweight export price, in dollars per kilogram, of the fish stock.
 
@@ -135,6 +161,12 @@ where—
 
 - (a) export price data for the fish stock is unavailable; and
 - (b) excluding the fish stock would make no significant difference to the economic value.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(1) formula item cl: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### General provisions
 
@@ -182,7 +214,13 @@ where—
 
 *qv* is the value, in dollars, of 1 quota share.
 
-(2) The arbitrator may adjust the compensation payable to take account of any proposed complementary uses of the site submitted by the parties under [section 186ZQ(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075837) of the Act.
+(2) The arbitrator may adjust the compensation payable to take account of any proposed complementary uses of the site or aquaculture area submitted by the parties under [section 186ZQ(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075837) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4841833"></a>
 
@@ -209,27 +247,26 @@ where—
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4841843"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 7 December 2012, prescribe the methodology that an arbitrator appointed under [section 186ZO(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075835) of the Fisheries Act 1996 (the **[Act](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)**) must follow to determine—
-
-- whether the aquaculture activities proposed by the holder of a coastal permit, or fishing in relation to which the chief executive of the Ministry for Primary Industries (the **chief executive**) has made a reservation, is of materially greater value to New Zealand; and
-- the compensation payable to affected quota owners for the loss in value of affected fishing quota caused by the aquaculture activities authorised by a coastal permit.
-
-Coastal permits granted under [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991 authorising aquaculture activities to be undertaken in the coastal marine area are granted subject to an aquaculture decision by the chief executive. An aquaculture decision may include a reservation to the effect that the chief executive is not satisfied that the aquaculture activities authorised by the coastal permit will not have an undue effect on fishing.
-
-If the chief executive makes a reservation, the holder of the coastal permit may seek an aquaculture agreement with the quota owners of commercial fish stocks subject to the reservation. If no agreement is reached, and the coastal permit holder wishes to proceed with the proposed aquaculture activities, the coastal permit holder is required, under [section 186ZN](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075833) of the Act, to pay compensation to affected quota owners.
-
-Under [section 186ZO(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075835) of the Act, the coastal permit holder may request that an arbitrator determine the amount of compensation payable to quota owners. Before determining the compensation payable, the arbitrator must determine, under [section 186ZP(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075836) of the Act, whether the proposed aquaculture activities, or the fishing in relation to which the chief executive has made a reservation, is of materially greater economic value to New Zealand.
-
-Under [section 186ZP(6)](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075836) of the Act, if the arbitrator determines that the fishing is of materially greater economic value, or if the question cannot be decided either way, the arbitrator must not determine the compensation payable to quota owners. If the arbitrator determines that the proposed aquaculture activities are of materially greater economic value, the arbitrator must, under [section 186ZQ](../../../act/public/1996/88-fisheries-act-1996.md#DLM4075837) of the Act, follow the methodology specified in the regulations to determine the compensation payable to quota owners.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 November 2012.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Aquaculture Compensation Methodology) Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
