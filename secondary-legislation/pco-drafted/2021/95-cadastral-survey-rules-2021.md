@@ -10,7 +10,15 @@ gazetted: "2021-05-06"
 
 # Cadastral Survey Rules 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2021-05-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These rules are administered by Land Information New Zealand.
 
 These rules are made by the Surveyor-General under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994).
 
@@ -1059,7 +1067,7 @@ A survey report must contain the following information:
 **General information**
 
 - (a) the purpose for which the survey was conducted, including reference to the statutory provisions relevant to achieving that purpose where it is not otherwise clear:
-- (b) an explanation of why a CSD for a Crown subdivision does not include a certificate under [section 223](../../../act/public/1991/69-resource-management-act-1991.md#DLM237213) of the Resource Management Act 1991:
+- (b) an explanation of why a CSD for a Crown subdivision does not include a certificate under [section 579](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
 
 **Bearings and levels**
 
@@ -1093,6 +1101,12 @@ A survey report must contain the following information:
 - (r) notification from the Māori Land Court to support a boundary marking exemption under [rule 35(1)(b)](#LMS489377).
 
 SR 2010/492 r 8.2
+
+<details><summary>Amendment history</summary>
+
+- Rule 72(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS489433"></a>
 
@@ -1935,7 +1949,7 @@ In these rules, unless the context otherwise requires,—
 
 **common marine and coastal area** has the same meaning as in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**company lease** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**company lease** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **conflict** means that—
 
@@ -1945,7 +1959,7 @@ In these rules, unless the context otherwise requires,—
   - (iii) between the same boundary as recorded in an approved CSD and other evidence, including field evidence; and
 - (b) the difference has not been resolved by 1 or more approved CSDs
 
-**cross lease** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**cross lease** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **CSD** means cadastral survey dataset
 
@@ -1955,7 +1969,7 @@ In these rules, unless the context otherwise requires,—
 
 **disturbed survey mark** means an old survey mark that is in a different position from where it was originally placed, but does not include a change of position due to Canterbury earthquake movement or fault zone movement
 
-**esplanade strip** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**esplanade strip** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **estate boundary** means the boundary of an estate recorded in a tenure system for—
 
@@ -2051,6 +2065,14 @@ In these rules, unless the context otherwise requires,—
 **vector** means a bearing and distance between 2 points
 
 **vertical control mark** means a survey mark as specified in [Schedule 6](#LMS489623).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **company lease**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 **cross lease**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 **esplanade strip**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS489620"></a>
 
@@ -2233,255 +2255,28 @@ SR 2010/492 r 12.4
 
 Dated at Wellington this 3rd day of May 2021.
 
-<br>Anselm Haanen, <br>Surveyor-General.
+Anselm Haanen, <br>Surveyor-General.
 
-<a id="LMS489667"></a>
-
-## Explanatory note
-
-**This note is not part of the rules, but is intended to indicate their general effect.**
-
-These rules, which come into force on 30 August 2021, reform and replace the [Rules for Cadastral Survey 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) (the **2010 rules**).
-
-<a id="LMS489655"></a>
-
-### 1 Preliminary provisions
-
-*[Part 1](#LMS489327)* states the purpose of these rules, provides for transitional, savings, and related provisions (as set out in *[Schedule 1](#LMS489515)*), and provides that the dictionary in *[Schedule 2](#LMS489619)* defines terms used in these rules.
-
-<a id="LMS489656"></a>
-
-### 2 Duty of surveyor
-
-*Part 2* states the duty of a surveyor when defining a boundary by survey. The duty was stated in similar terms in rule 6.1 of the 2010 rules.
-
-<a id="LMS489658"></a>
-
-### 3 Boundaries
-
-*[Subpart 1](#LMS489336)* contains substantive definitions of the terms arc boundary, height-limited boundary, irregular boundary, right-line boundary, water boundary, and water centre-line boundary. Notable features include—
-
-- requiring the survey of an existing water boundary to account for erosion:
-- allowing an existing water boundary to be adopted as an irregular boundary where it has moved by avulsion or artificial diversion:
-- adding a water centre-line boundary as a new form of boundary:
-- replacing the term stratum boundary with the term height-limited boundary.
-
-*[Subpart 2](#LMS489342)* states which boundaries and boundary points must be defined by survey and provides how existing boundaries may be adopted or accepted. Notable features include—
-
-- removing the previous requirement to define by survey a class A boundary point on a parcel less than 0.4 ha:
-- linking the requirements to define by survey directly to the requirement to mark a boundary point:
-- removing the requirement to define by adoption:
-- giving adoption the ability to incorporate verified information from a cadastral survey dataset (a **CSD**) that was lodged for recording purposes only:
-- allowing water or water centre-line boundaries to be accepted if they are part of a parcel that is to retain its limited or interim status.
-
-<a id="LMS489660"></a>
-
-### 4 Field survey
-
-*[Subpart 1](#LMS489347)* relates to horizontal datum and vertical datum. Notable features include,—
-
-- if magnetic bearings are included in a CSD, requiring them to be expressed in terms of the chosen horizontal projection:
-- requiring every new boundary point on a new primary parcel to be connected to a cadastral survey network mark, with new distance criteria:
-- no longer permitting alternative or assumed vertical datums:
-- where a new height-limited boundary point is defined by a reduced level, requiring a vertical control mark to be included in the survey, with new distance criteria.
-
-*[Subpart 2](#LMS489371)* states accuracy standards for surveys. Notable features include—
-
-- requiring a single-tier specification of accuracy:
-- setting a new vertical accuracy standard that applies to the slope distance between new and old non-boundary marks:
-- setting a new accuracy standard that applies between adopted cadastral survey network marks and old or new non-boundary marks:
-- setting a new accuracy standard that applies between vertical control marks and height-limited boundary points:
-- capping all non-boundary accuracy standards at 0.20 m:
-- reducing the horizontal accuracy tolerance for boundary referencing from 0.04 m to 0.03 m:
-- no longer specifying classes for water, water centre-line, and irregular boundaries:
-- where a right-line boundary intersects a water, a water centre-line, or an irregular boundary, requiring the bearing to be class A, B, or C and the distance to be class D.
-
-*[Subpart 3](#LMS489376)* provides for reference marks. Notable features include—
-
-- replacing the requirement for witness marks with a stronger requirement for 3 permanent reference marks (**PRMs**) within the specified distances:
-- requiring PRMs to be placed to remain usable in the foreseeable future, but no longer specifying a 50-year term:
-- requiring at least 2 PRMS to have reduced levels when referencing a height-limited boundary point.
-
-*[Subpart 4](#LMS489380)* provides for boundary marking. Notable features include—
-
-- requiring all new boundary points on a Māori Land CSD to be marked:
-- no longer providing for the adoption of boundary points of a parcel whose limitation as to parcels is being removed (previously an exemption was provided in guidance):
-- requiring an existing boundary that is only defined on a diagram on transfer to be marked:
-- requiring an unmarked non-primary parcel that is converted to a primary parcel to be marked:
-- clarifying that new boundary points coinciding with water or water centre-line boundaries do not need to be marked:
-- expressly providing for disturbed boundary marks to be removed and driven below the ground.
-
-<a id="LMS489661"></a>
-
-### 5 Parcels
-
-This Part relates to parcels. Notable features include—
-
-- requiring an area to be assigned to each portion of land claimed as dry stream bed or adverse possession:
-- requiring a proposed unit created under former survey regulations to retain its appellation:
-- providing new parcel type components for height-limited parcel appellations:
-- providing that parcel identifiers for unit appellations may also be a letter followed by a number.
-
-<a id="LMS489662"></a>
-
-### 6 Non-primary parcels
-
-This new Part has been introduced to separate the requirements for non-primary parcels.
-
-*[Subpart 1](#LMS489336)* relates to the forms of boundary applicable to non-primary parcels. Notable features include—
-
-- requiring the form of a boundary to be the same as the underlying primary parcel:
-- allowing an existing irregular boundary on a non-primary parcel to remain irregular.
-
-*[Subpart 2](#LMS489401)* relates to parcels. Notable features include—
-
-- allowing a non-primary parcel to cross a primary parcel boundary, but not an estate boundary:
-- if part of an easement or a covenant is surrendered, requiring both the portion to remain and the portion to be surrendered to be defined (if the underlying parcel is not being created by the survey):
-- requiring all centre-line easements to be represented as a polygon where the width is known.
-
-*[Subpart 3](#LMS489409)* relates to the application of accuracy standards. Notable features include—
-
-- allowing an inaccurate relationship between the non-primary parcel and the underlying primary parcel, subject to specific survey requirements:
-- requiring class D boundaries on an existing non-primary parcel to be upgraded where the primary parcel is being created with class A boundaries:
-- allowing class C parcel boundaries of new easements to be used if the estate record is greater than 100 ha and the underlying parcel is not being created by the survey:
-- providing reduced survey requirements where an inaccurate relationship between a class C non-primary parcel and the underlying primary parcel has been determined:
-- allowing an existing non-primary parcel boundary to be accepted if it is within a primary parcel that is accepted:
-- adding a decision tree to illustrate where the different accuracy and survey requirements apply for non-primary parcels.
-
-*[Subpart 4](#LMS489412)* relates to permanent structure boundaries. Notable features include—
-
-- allowing a permanent structure boundary to be used to define a covenant as well as an easement:
-- providing simplified methods for defining the location of permanent structure boundaries and the accuracies of those boundaries.
-
-*[Subpart 5](#LMS489415)* relates to existing unit and lease developments. A notable feature is that a CSD deposited in substitution for a previously deposited CSD must retain the same number.
-
-*[Subpart 6](#LMS489419)* relates to height-limited boundaries. Notable features include—
-
-- requiring height-limited easements, covenants, and leases to be connected to a vertical control mark, but not to be referenced to a PRM:
-- requiring subsequent stages of a unit development to continue to be in terms of the previously deposited CSD:
-- if an unofficial datum is used, requiring a vertical control mark to be provided with a reduced level in terms of the unit title development.
-
-*[Subpart 7](#LMS489422)* relates to boundary marking and reference marks. Notable features include—
-
-- clarifying that non-primary parcels are not required to be marked:
-- confirming that reference mark requirements apply to a new or an old mark on a class A or class B boundary point.
-
-*[Subpart 8](#LMS489429)* is new and contains specific requirements for non-primary parcels over water. The survey requirements have been aligned to those used when determining an inaccurate relationship under *[subpart 3](#LMS489409)*.
-
-<a id="LMS489663"></a>
-
-### 7 Cadastral survey datasets
-
-*[Subpart 1](#LMS489436)* relates to generic CSD requirements. Notable features include—
-
-- simplifying the content of a CSD:
-- requiring a CSD to include a dataset description:
-- requiring a CSD to include all relevant field information and an accurate record of the location of a water boundary:
-- no longer requiring an origin mark because there is now a mandatory connection to vertical control marks that must record a reduced level:
-- requiring a survey report to include a reference to relevant enactments if the survey is to remove the limited or interim status of a title, an adverse possession, an accretion, a dry stream bed claim, or legalisation:
-- no longer requiring the reasons for accepting a boundary:
-- providing for requirements about reporting on ground movement to be covered in decisions referred to in [rule 72(i)](#LMS489432):
-- requiring a survey report to include relevant information as to why the physical margin of a water body is no longer coincident with an adopted water boundary:
-- clarifying the meaning of source CSD for adoptions.
-
-*[Subpart 2](#LMS489444)* relates to the record of survey, which was previously referred to as the CSD plan. Notable features include—
-
-- requiring the date on which the survey was completed:
-- requiring a dataset description:
-- requiring the CSD number and sheet numbers:
-- requiring all occupation information to be provided in graphic form:
-- requiring occupation information whenever a boundary is required to be marked:
-- requiring an annotation if there is no occupation:
-- applying unique survey mark name requirements to boundary marks as well as to non-boundary marks:
-- allowing an existing survey mark to be made unique by adding an identifier within round brackets:
-- requiring attribute data (that a mark has been disturbed, renewed, removed, impracticable to mark, searched for and not found, or destroyed) to be recorded against the survey mark:
-- clarifying the description information required for PRMs.
-
-*[Subpart 3](#LMS489457)* relates to survey diagram requirements. Notable features include—
-
-- renaming the diagram of survey as the survey diagram:
-- clarifying that the vertical extent of all parcels must be shown:
-- no longer requiring parcel information for unit and cross lease developments to be depicted on the survey diagram:
-- simplifying how height-limited boundaries are described:
-- grouping survey diagram annotations together in 2 tables:
-- clarifying and simplifying requirements for vectors shown on the survey diagram and removing the separate requirement for sufficient vectors to be included in the CSD:
-- no longer requiring boundary dimensions.
-
-*[Subpart 4](#LMS489463)* relates to title plan requirements. Notable features include—
-
-- renaming the diagram of parcels as the title diagram:
-- including a requirement to record easements to be surrendered and covenants revoked:
-- requiring easement schedules to refer to burdened and benefited land to reflect the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002):
-- requiring a title plan for legalisation purposes to include an area schedule.
-
-*[Subpart 5](#LMS489477)* relates to title diagram requirements. Notable features include—
-
-- no longer requiring a non-primary parcel to be depicted in terms of the entire underlying parcel:
-- clarifying when a title diagram needs to depict existing non-primary parcels:
-- requiring a title diagram to include information relating to height-limited boundaries:
-- grouping title diagram annotations together in 2 tables:
-- adding annotations related to non-primary parcels, accepted boundaries, and water boundaries:
-- requiring a title diagram to include bearings:
-- simplifying requirements for depicting an existing non-primary parcel.
-
-<a id="LMS489664"></a>
-
-### 8 Ground movement
-
-*[Part 8](#LMS489491)* simplifies the survey requirements relating to ground movement. Notable features include—
-
-- extending the definition of the term affected to all forms of ground movement:
-- replacing the definition of the term deep-seated movement with a definition of the term fault zone movement:
-- requiring all affected primary parcel boundaries to be defined by survey and ground marked, unless they can be accepted:
-- retaining provisions for defining non-primary parcels in greater Christchurch:
-- clarifying provisions for defining non-primary parcels in other areas of ground movement:
-- including all annotations relating to ground movement in the annotation tables for survey and title diagrams.
-
-<a id="LMS489665"></a>
-
-### 9 Boundary reinstatement
-
-*[Part 9](#LMS489509)* relates to boundary reinstatement. Notable features include—
-
-- not allowing certain boundaries to be reinstated:
-- allowing boundary reinstatement to be simple or complex, with specific provisions for each:
-- requiring a complex boundary reinstatement to be used in specific circumstances:
-- confirming that reference marks are not required for a simple reinstatement CSD:
-- simplifying reporting requirements for a simple reinstatement CSD:
-- reducing diagram requirements for a simple reinstatement CSD:
-- adding a decision tree to illustrate where complex and simple reinstatement surveys can be used.
-
-<a id="LMS489666"></a>
-
-### 10 Revocation
-
-*[Part 10](#LMS489511)* (*[rule 122](#LMS489510)*) revokes the [Rules for Cadastral Survey 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md).
-
-**Schedules**
-
-*[Schedule 1](#LMS489515)* contains a savings provision relating to surveys commenced before these rules come into force. These surveys may be completed in accordance with the 2010 rules as long as the CSD is lodged before 25 February 2022.
-
-*[Schedule 2](#LMS489619)* contains a dictionary of terms used in these rules.
-
-*[Schedule 3](#LMS489620)* contains the official geodetic datum and projections previously contained in LINZR65300. The provisions are unchanged.
-
-*[Schedule 4](#LMS489621)* contains a standard for cadastral survey network marks previously contained in LINZR65302. The provisions are unchanged.
-
-*[Schedule 5](#LMS489622)* contains official vertical datums previously contained in LINZR65301. The provisions are unchanged.
-
-*[Schedule 6](#LMS489623)* contains a standard for vertical control marks previously contained in LINZR65303. The provisions are unchanged.
-
-*[Schedule 7](#LMS489653)* contains provisions relating to diagram symbols, line styles, and text. Notable features include—
-
-- specifying a new symbol for cadastral survey network marks and vertical control marks:
-- confirming that the same symbol for a peg is to be used where a boundary mark is placed in a post:
-- specifying a new line style for reinstated boundaries:
-- clarifying the line style for exterior primary parcel boundaries depicted on unit and cross lease developments:
-- specifying a new line style for proposed unit developments:
-- specifying a new line style for a territorial authority boundary.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 May 2021.
 
-These rules are administered by Land Information New Zealand.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Cadastral Survey Rules 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
