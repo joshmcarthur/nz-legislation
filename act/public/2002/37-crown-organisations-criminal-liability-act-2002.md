@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 17 October 2002
 
@@ -42,13 +42,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 The purpose of this Act is to—
 
 - (a) implement recommendations of the report of the Royal Commission of Inquiry into the collapse of a viewing platform at Cave Creek near Punakaiki on the West Coast (the **Noble report**):
-- (b) enable the prosecution of Crown organisations for offences under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (b) enable the prosecution of Crown organisations for offences under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (c) enable injunctions to be granted requiring Crown organisations to comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (d) make related amendments to other enactments.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(b): substituted, on 1 October 2009, by [section 163(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 3(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 3(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 3(c): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
@@ -118,7 +119,7 @@ This Act binds the Crown.
 
 - (a) an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (b) an offence under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
-- (c) an offence against the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (c) an offence against the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (d) an offence against the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (e) an offence against [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014.
 
@@ -130,6 +131,7 @@ This Act binds the Crown.
 - Section 6(1)(a): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 6(1)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 6(1)(c): added, on 1 October 2009, by [section 163(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 6(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(1)(d): inserted, on 28 June 2013, by [section 172(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 6(1)(e): inserted, on 1 July 2015, by [section 42(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501730) of the Vulnerable Children Act 2014 (2014 No 40).
 - Section 6(1)(e): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
@@ -142,7 +144,7 @@ This Act binds the Crown.
 
 A Crown organisation that is not a body corporate has a separate legal personality for the purposes of—
 
-- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014; and
+- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014; and
 - (b) the bringing, hearing, and determination of proceedings against it for an offence referred to in [section 6](#DLM156462); and
 - (c) the imposition of sentence if that organisation is convicted; and
 - (d) the enforcement of any sentence imposed on that organisation.
@@ -150,6 +152,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 <details><summary>Amendment history</summary>
 
 - Section 7(a): substituted, on 1 October 2009, by [section 163(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 7(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(a): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
 - Section 7(a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 7(a): amended, on 1 July 2015, by [section 42(3)](../2014/40-vulnerable-children-act-2014.md#DLM5501730) of the Vulnerable Children Act 2014 (2014 No 40).
@@ -169,12 +172,13 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 (4) Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in [section 6(1)(a), (c), or (d)](#DLM156462).
 
-(5) This section is subject to [sections 176](../2011/81-criminal-procedure-act-2011.md#DLM3360306) and [246](../2011/81-criminal-procedure-act-2011.md#DLM3360421) of the Criminal Procedure Act 2011 and [section 4(9)](../1991/69-resource-management-act-1991.md#DLM231900) of the Resource Management Act 1991.
+(5) This section is subject to [sections 176](../2011/81-criminal-procedure-act-2011.md#DLM3360306) and [246](../2011/81-criminal-procedure-act-2011.md#DLM3360421) of the Criminal Procedure Act 2011 and [section 16(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 <details><summary>Amendment history</summary>
 
 - Section 8(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 8(5): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 8(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -200,7 +204,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
   - (iv) section 26 of the Public Finance Act 1977; or
   - (v) [section 133](../2004/115-crown-entities-act-2004.md#DLM330501) of the Crown Entities Act 2004; or
   - (vi) [clauses 3](../2020/40-public-service-act-2020.md#LMS356980) and [4](../2020/40-public-service-act-2020.md#LMS170335) of Schedule 3 of the Public Service Act 2020; or
-  - (vii) [section 22](../1991/69-resource-management-act-1991.md#DLM232531) of the Resource Management Act 1991; or
+  - (vii) [section 726](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
 - (c) a request for official information made in accordance with [section 12](../1982/156-official-information-act-1982.md#DLM65382) of the Official Information Act 1982; or
 - (d) to supply information requested by—
   - (i) the Minister of the Crown or other person for the time being responsible for the Crown organisation; or
@@ -214,7 +218,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 - Section 10(1)(b)(iii): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 10(1)(b)(v): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)(b)(vi): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 10(1)(b)(vii): added, on 1 October 2009, by [section 163(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 10(1)(b)(vii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -395,6 +399,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
