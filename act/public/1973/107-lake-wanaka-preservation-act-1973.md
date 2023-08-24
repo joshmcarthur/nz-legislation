@@ -2,24 +2,24 @@
 title: "Lake Wanaka Preservation Act 1973"
 work: "act/public/1973/107"
 number: "1973 No 107"
-assent: "1973-11-23"
+assent: "1973-11-22"
 ---
 
 <a id="DLM411130"></a>
 
 # Lake Wanaka Preservation Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/107/en/1998-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/107/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 1998
+**Version as at:** 24 August 2023
 
 **Assent:** 23 November 1973
 
 **Commencement:** 23 November 1973
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -76,7 +76,8 @@ The purposes of this Act are—
 - (b) in particular—
   - (i) to declare as an emergency any state of affairs existing when the lake water appears likely to attain such a level as to cause loss or damage to human life, livestock, or property by flooding:
   - (ii) to consult the Otago Regional Council from time to time on those functions of the Otago Regional Council which may affect the lake, and to advise the Minister of Conservation of any such consultation and its outcome:
-  - (iii) to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of [section 11](#DLM411168).
+  - (iii) to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of [section 11](#DLM411168):
+  - (iv) to participate in the process under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) for preparing the regional spatial strategy that relates to Lake Wanaka in a manner that is consistent with the other functions of the Guardians.
 
 <details><summary>Amendment history</summary>
 
@@ -88,6 +89,7 @@ The purposes of this Act are—
 - Section 5(2)(b)(ii): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 5(2)(b)(iii): amended, on 16 December 1988, by section 2(b) of the Lake Wanaka Preservation Amendment Act (No 2) 1988 (1988 No 195).
 - Section 5(2)(b)(iii): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 5(2)(b)(iv): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
 
 </details>
 
@@ -95,7 +97,7 @@ The purposes of this Act are—
 
 #### 6 Lake levels not to be controlled
 
-(1) Notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), or any other Act, or [section 7](#DLM411157) of this Act,—
+(1) Notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), or any other Act, or [section 7](#DLM411157) of this Act,—
 
 - (a) no person shall, except for the duration of an emergency, impound or control the water in the body of the lake by any works:
 - (b) no person shall, except for the duration of an emergency, build, construct, erect, or excavate any works which could measurably increase or decrease the natural rate of flow of lake water between the outlet of the lake which forms the source of the Clutha River and the confluence of that river and the Cardrona River.
@@ -106,6 +108,7 @@ The purposes of this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(1): amended, on 1 April 1992, pursuant to [section 173(1)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 6(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 6(1): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -122,13 +125,14 @@ Where, at the commencement of this Act, there exists any right or power vested, 
 
 #### 8 Otago Regional Council to implement policy of the Government
 
-(1) In the exercise of its functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in respect of the lake and its tributaries, the Otago Regional Council shall have regard to the purposes of this Act and shall give effect to the policy of the Government in relation to those functions as communicated to it from time to time in writing by the Minister of Conservation.
+(1) In the exercise of its functions under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in respect of the lake and its tributaries, the Otago Regional Council shall have regard to the purposes of this Act and shall give effect to the policy of the Government in relation to those functions as communicated to it from time to time in writing by the Minister of Conservation.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 8 heading: amended, on 1 November 1989, pursuant to Part II of the Local Government (Otago Region) Reorganisation Order 1989 (*Gazette* 1989, p 2408).
+- Section 8(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 8(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 8(1): amended, on 1 November 1989, pursuant to Part II of the Local Government (Otago Region) Reorganisation Order 1989 (*Gazette* 1989, p 2408).
 - Section 8(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -183,46 +187,23 @@ No provision of any Act shall derogate from the provisions of this Act unless th
 
 ### 1 General
 
-This is a reprint of the Lake Wanaka Preservation Act 1973. The reprint incorporates all the amendments to the Act as at 22 October 1998, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Lake Wanaka Preservation Act 1973 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
 
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 275(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430145)
 
