@@ -9,11 +9,19 @@ assent: "2016-06-21"
 
 # Riccarton Racecourse Development Enabling Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/30/en/2016-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/30/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 **Assent:** 21 June 2016
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -136,11 +144,17 @@ A scheme submitted to the Minister must—
 
 **Other requirements**
 
-- (c) be capable of satisfying the relevant regional and district planning requirements, including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
+- (c) be capable of satisfying the relevant planning requirements under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
 - (d) provide for the transfer of the Paparua Stream land to the Christchurch City Council to be held as reserve or reserves no later than 5 years after the approval date; and
 - (e) protect the interests of Ngāi Tahu in the development land as required by [section 10](#DLM6632352); and
 - (f) provide for fibre-optic broadband connections to be provided to all premises; and
 - (g) explain how the Board will ensure that the development land is developed in a manner that will satisfy the requirements in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6632352"></a>
 
@@ -257,20 +271,22 @@ As soon as is reasonably practicable after a scheme is approved, the chief execu
 
 (6) Subsection (3) replaces any requirements of the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) in respect of notations on certificates of title or registered leases in relation to the development land.
 
-**Legislative history**
+**Notes**
 
-2015-10-19 Introduction (Bill 80–1)
+### 1 General
 
-2015-11-03 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Riccarton Racecourse Development Enabling Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2016-03-07 Reported from Local Government and Environment Committee (Bill 80–2)
+### 2 Legal status
 
-2016-06-01 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2016-06-14 Committee of the whole House (Bill 80–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2016-06-16 Third reading
+### 3 Editorial and format changes
 
-2016-06-21 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
