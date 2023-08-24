@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2023
+**Version as at:** 24 August 2023
 
 Patsy Reddy, Governor-General
 
@@ -280,9 +280,13 @@ The publication requirements in [regulation 8](#LMS472251) do not apply to secon
 
 | **Empowering legislation** | **Empowering provision(s)** |
 | --- | --- |
-|  |  |
+| [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) | [Sections 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [clause 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 |
 
-There are no provisions listed in Part 1 in these regulations as made.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS509840"></a>
 
@@ -323,6 +327,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 164](../../../act/public/2023/14-organic-products-and-production-act-2023.md#LMS538136)
 
