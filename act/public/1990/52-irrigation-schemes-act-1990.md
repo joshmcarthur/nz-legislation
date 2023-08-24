@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Irrigation Schemes Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/52-irrigation-schemes-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/52/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/52-irrigation-schemes-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/52/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 3 July 1990
 
@@ -316,13 +316,13 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 
 <a id="DLM211842"></a>
 
-#### 12 Section 11 and Part 10 of Resource Management Act 1991 and Part 21 of Local Government Act 1974 not to apply
+#### 12 Section 22 and Part 10 of Natural and Built Environment Act 2023 and Part 21 of Local Government Act 1974 not to apply
 
-[Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 and [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974 shall not apply to or in respect of the transfer of any land or interest in land pursuant to this Part nor to any subdivision required in respect of any such transfer.
+[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to or in respect of the transfer of any land or interest in land under this Part and do not apply to any subdivision required in respect of the transfer.
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 12: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -330,11 +330,11 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 
 #### 13 Activity permitted as of right
 
-For the purposes of [section 375(1)(a)(iii)](../1991/69-resource-management-act-1991.md#DLM239834) of the Resource Management Act 1991 and for the avoidance of doubt, where any irrigation scheme is sold or otherwise disposed of under this Part, any use for irrigation purposes of the land upon which the irrigation scheme is situated shall be deemed to be a permitted activity within the meaning of that Act, and section 375 of that Act shall apply accordingly.
+To avoid doubt, if any irrigation scheme is sold or otherwise disposed of under this Part, any use for irrigation purposes of the land upon which the irrigation scheme is situated is deemed to be a permitted activity within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 13: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -362,7 +362,7 @@ For the purposes of [section 375(1)(a)(iii)](../1991/69-resource-management-act-
 - (b) the Valetta Irrigation Scheme; or
 - (c) the Ashburton Lyndhurst Irrigation Scheme—
 
-such taking of water shall be deemed to be authorised as if section 21(2) of the Water and Soil Conservation Act 1967 applied thereto and [section 386](../1991/69-resource-management-act-1991.md#DLM239872) of the Resource Management Act 1991 shall apply accordingly.
+such taking of water shall be deemed to be authorised as if section 21(2) of the Water and Soil Conservation Act 1967 applied thereto and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) shall apply accordingly.
 
 (2) The maximum amounts and rates of flow of water that, under the authority of subsection (1), may be taken from the Rangitata Diversion Race during any season beginning on 10 September in any year and ending with 9 May in the following year, for the purposes of each scheme referred to in that subsection, shall be as follows:
 
@@ -375,6 +375,7 @@ such taking of water shall be deemed to be authorised as if section 21(2) of the
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 15(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -454,6 +455,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
