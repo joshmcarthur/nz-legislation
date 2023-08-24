@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 April 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 22 July 1991
 
@@ -2214,11 +2214,13 @@ The Minister of Aquaculture has the following functions under this Act:
 
 - (a) suspending the receipt of applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZD](#DLM236088):
 - (b) making a direction to process and hear together applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZFA](#DLM4119120):
-- (c) recommending the making of regulations under [sections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area.
+- (c) recommending the making of regulations under [sections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area:
+- (d) making decisions on the allocation of authorisations under [Part 7A](#DLM236003) where the Minister is specified as the decision maker in a regional plan (as a result of amendments to the regional plan by regulations made under [section 360A](#DLM4119186)).
 
 <details><summary>Amendment history</summary>
 
 - Section 28B: inserted, on 1 October 2011, by [section 8](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959729) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 28B(d): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2616,50 +2618,13 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 #### 33 Transfer of powers
 
-(1) A local authority may transfer any 1 or more of its functions, powers, or duties under this Act, except this power of transfer, to another public authority in accordance with this section.
-
-(2) For the purposes of this section, **public authority** includes—
-
-- (a) a local authority; and
-- (b) an iwi authority; and
-- (c) *\[Repealed\]*
-- (d) a government department; and
-- (e) a statutory authority; and
-- (f) a joint committee set up for the purposes of section 80; and
-- (g) a local board.
-
-(3) *\[Repealed\]*
-
-(4) A local authority shall not transfer any of its functions, powers, or duties under this section unless—
-
-- (a) it has used the special consultative procedure set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002; and
-- (b) before using that special consultative procedure it serves notice on the Minister of its proposal to transfer the function, power, or duty; and
-- (c) both authorities agree that the transfer is desirable on all of the following grounds:
-  - (i) the authority to which the transfer is made represents the appropriate community of interest relating to the exercise or performance of the function, power, or duty:
-  - (ii) efficiency:
-  - (iii) technical or special capability or expertise.
-
-(5) *\[Repealed\]*
-
-(6) A transfer of functions, powers, or duties under this section shall be made by agreement between the authorities concerned and on such terms and conditions as are agreed.
-
-(7) A public authority to which any function, power, or duty is transferred under this section may accept such transfer, unless expressly forbidden to do so by the terms of any Act by or under which it is constituted; and upon any such transfer, its functions, powers, and duties shall be deemed to be extended in such manner as may be necessary to enable it to undertake, exercise, and perform the function, power, or duty.
-
-(8) A local authority which has transferred any function, power, or duty under this section may change or revoke the transfer at any time by notice to the transferee.
-
-(9) A public authority to which any function, power, or duty has been transferred under this section, may relinquish the transfer in accordance with the transfer agreement.
-
 <details><summary>Amendment history</summary>
 
-- Section 33(1): replaced, on 1 August 2003, by [section 12(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 33(2): replaced, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 33(2)(c): repealed, on 1 October 2011, by [section 11](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959733) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 33(2)(g): amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 33(3): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 33(4)(a): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 33(5): repealed, on 1 August 2003, by [section 12(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195945) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 33: repealed, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM233000"></a>
 
@@ -4290,7 +4255,7 @@ A national environmental standard for an activity that is a discharge may descri
 
 (2) For the purposes of subsection (1)(a), the Minister—
 
-- (a) must consider a report and any recommendations made to the Minister under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires; and
+- (a) must consider a report and any recommendations made to the Minister under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires, and consider the desirability of consistency with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) may make any changes, or no changes, to the proposed national environmental standard as the Minister thinks fit.
 
 (2) *\[Repealed\]*
@@ -4300,13 +4265,20 @@ A national environmental standard for an activity that is a discharge may descri
 - (a) that has no more than a minor effect; or
 - (b) that corrects errors or makes similar technical alterations.
 
+(4) The Minister need not follow the steps in [section 46A](#DLM233349) if the Minister is recommending the making of an amendment to remove content and is satisfied that—
+
+- (a) the content would be more efficiently addressed through the processes in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); or
+- (b) the content is redundant because of the transition from the RMA to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
+
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 44(1): replaced, on 19 April 2017, by [section 33(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 44(2): inserted, on 1 July 2020, by [section 13](../2020/30-resource-management-amendment-act-2020.md#LMS259110) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 44(2)(a): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 44(2): repealed, on 19 April 2017, by [section 33(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 44(3): amended, on 19 April 2017, by [section 33(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669194) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 44(4): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4613,6 +4585,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - (c) any submissions received on the proposed national direction; and
 - (ca) if applicable, any additional material provided by the Minister under [section 47A(1)(b)](#DLM2413642); and
 - (d) any evidence received; and
+- (da) the desirability of consistency with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (e) any other relevant matter.
 
 (2) After considering the matters, the board of inquiry must arrange for a report and recommendations to be made to the Minister within any terms of reference set by the Minister.
@@ -4624,6 +4597,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - Section 51(1)(c): amended, on 19 April 2017, by [section 43](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132634) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 51(1)(ca): inserted, on 1 October 2009, by [section 50](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218577) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 51(1)(ca): amended, on 1 July 2020, by [section 15](../2020/30-resource-management-amendment-act-2020.md#LMS322244) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 51(1)(da): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -4652,7 +4626,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (1) In the case of a national policy statement, whether made in accordance with [section 46A(3)(a) or (b)](#DLM233349), the Minister—
 
-- (a) first, must consider a report and any recommendations made to him or her by a board of inquiry under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires; and
+- (a) first, must consider a report and any recommendations made to the Minister by a board of inquiry under [section 46A(4)(c)](#DLM233349) or [51](#DLM233364), as the case requires, and consider the desirability of consistency with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) secondly, may—
   - (i) make any changes, or no changes, to the proposed national policy statement as he or she thinks fit; or
   - (ii) withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal; and
@@ -4694,7 +4668,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 - Section 52 heading: amended, on 1 October 2009, by [section 52(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 52(1): replaced, on 3 December 2013, for all purposes, by [section 75](../2013/63-resource-management-amendment-act-2013.md#DLM5463703) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 52(1): amended, on 19 April 2017, by [section 44(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 52(1)(a): amended, on 19 April 2017, by [section 44(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 52(1)(a): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(1)(c): amended, on 19 April 2017, by [section 44(3)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 52(3)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4715,6 +4689,11 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 - (a) amend a national policy statement if the amendment is of minor effect or corrects a minor error:
 - (b) amend the NPS-UD in accordance with [section 77S(2)](#LMS633989).
+
+(2A) The Minister may, without using a process referred to in subsection (1), amend a national policy statement to remove content if the Minister is satisfied that—
+
+- (a) the content would be more efficiently addressed through the processes in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); or
+- (b) the content is redundant because of the transition from the RMA to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
 
 (3) A change, revocation, or amendment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -4749,6 +4728,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 - Section 53(1): amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 53(2): replaced, on 21 December 2021, by [section 7](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS611764) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 53(2A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -5018,6 +4998,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 (1) Before approving a national planning standard, the Minister must—
 
 - (a) consider the report and recommendations made under [section 58D(3)(d)(ii)](#DLM7235899); and
+- (aa) consider the desirability of consistency with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) carry out a further evaluation of the draft national planning standard in accordance with [section 32AA](#DLM5602511) and have particular regard to that evaluation when deciding whether to approve the national planning standard.
 
 (2) The Minister may—
@@ -5045,6 +5026,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 <details><summary>Amendment history</summary>
 
 - Section 58E: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 58E(1)(aa): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 58E(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 58E(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5099,6 +5081,11 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 (2A) The Minister may change the period for compliance specified in standards 17.2.a and 17.8.a of the National Planning Standards 2019 from 3 years to 5 years without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200), other than to give notice of the change in the *Gazette* and on the Internet site referred to in [section 58F(2)](#DLM7236201).
 
+(2B) The Minister may change a national planning standard to remove content without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200) if the Minister is satisfied that—
+
+- (a) the content would be more efficiently addressed through the processes in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); or
+- (b) the content is redundant because of the transition from the RMA to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
+
 (3) The Minister may revoke a national planning standard in whole or in part, but must first give the public and iwi authorities notice, with adequate time and opportunity to comment on the proposed revocation.
 
 (4) The revocation of the whole or part of a national planning standard does not have the effect of revoking any provision of a plan included at the direction of, or in reliance on, a revoked provision of the national planning standard.
@@ -5135,6 +5122,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 - Section 58H: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 58H(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 58H(2A): inserted, on 3 November 2021, by Schedule 3 [clause 9](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558119) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 58H(2B): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 58H(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 58H(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -6951,6 +6939,18 @@ Each specified territorial authority may, if it considers it appropriate to do s
 
 </details>
 
+<a id="LMS901787"></a>
+
+#### 79A Local authority not required to commence full plan review after Natural and Built Environment Act 2023 receives Royal assent
+
+Despite [section 79](#DLM233814) or any other provision of this Act, a local authority is not required to commence a full review of a regional or district plan on and from the day after the date that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS594563"></a>
 
 #### 79AA Application of temporary provisions in respect of section 79
@@ -7098,16 +7098,14 @@ Section 79AA repealed
 
 (2) A **freshwater planning instrument** means—
 
-- (a) a proposed regional plan or regional policy statement for the purpose of giving effect to any national policy statement for freshwater management:
-- (b) a proposed regional plan or regional policy statement that relates to freshwater (other than for the purpose described in paragraph (a)):
-- (c) a change or variation to a proposed regional plan or regional policy statement if the change or variation—
-  - (i) is for the purpose described in paragraph (a); or
-  - (ii) otherwise relates to freshwater.
+- (a) any part of a proposed regional plan or regional policy statement that relates to objectives that give effect to the national policy statement for freshwater management:
+- (b) any provisions of a proposed regional plan or regional policy statement in relation to which the regional council has decided to use the freshwater planning process under subsection (6B)(b):
+- (c) any regional policy statement (including any change or variation to the statement) in relation to which the council has decided to use the freshwater planning process under subsection (6B)(c):
+- (d) any change or variation to a proposed regional plan or regional policy statement if the change or variation—
+  - (i) relates to objectives that give effect to the national policy statement for freshwater management; or
+  - (ii) relates to a provision described in paragraph (b).
 
-(3) A regional council must prepare a freshwater planning instrument in accordance with this subpart and [Part 4](#DLM7240122) of Schedule 1. However, if the council is satisfied that only part of the instrument relates to freshwater, the council must—
-
-- (a) prepare that part in accordance with this subpart and [Part 4](#DLM7240122) of Schedule 1; and
-- (b) prepare the parts that do not relate to freshwater in accordance with [Part 1](#DLM240690) of Schedule 1 or, if applicable, [subpart 5](#DLM7236566) of this Part.
+(3) A regional council must prepare a freshwater planning instrument in accordance with this subpart and [Part 4](#DLM7240122) of Schedule 1.
 
 (4) A regional council must—
 
@@ -7133,6 +7131,17 @@ Section 79AA repealed
 - (b) [clauses 16](#DLM241278), [16A](#DLM241284), [16B](#DLM241286), [17](#DLM241290), [20](#DLM241504), and [20A](#DLM241511); and
 - (c) if a request is made by a person under [clause 21(1)](#DLM241515) in relation to a freshwater planning instrument, [Part 2](#DLM241513) of Schedule 1 applies to the request.
 
+(6A) A proposed regional plan or regional policy statement (or any part of it) relates to freshwater if—
+
+- (a) it relates (in whole or in part) to an objective of the regional plan or regional policy statement; and
+- (b) the objective relates to the performance of a function in [section 30(1)(c), (e), (f), (fa), (g), or (ga)](#DLM232560).
+
+(6B) A regional council—
+
+- (a) must use the freshwater planning process when preparing any part of a regional plan or regional policy statement that relates to objectives that give effect to the national policy statement for freshwater management; and
+- (b) may use the freshwater planning process when preparing other provisions of a regional plan or regional policy statement that relate to freshwater; and
+- (c) may use the freshwater planning process when preparing a regional policy statement or change or variation to the statement if the council is satisfied that doing so is necessary to achieve integrated management of the natural and physical resources of the whole region.
+
 (7) This section does not affect the Minister’s ability to call in a matter that the Minister considers is or is part of a proposal of national significance under [section 142](#DLM235402).
 
 (8) In subsection (2), a proposed regional plan does not include a proposed regional coastal plan or a change or variation to that plan.
@@ -7146,6 +7155,13 @@ Section 79AA repealed
 <details><summary>Amendment history</summary>
 
 - Section 80A: replaced, on 1 July 2020, by [section 22](../2020/30-resource-management-amendment-act-2020.md#LMS259117) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 80A(2)(a): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(2)(b): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(2)(c): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(2)(d): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(3): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(6A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 80A(6B): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -7750,6 +7766,22 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 - Section 85A: inserted, on 17 January 2005, by [section 21](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320765) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 85A: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="LMS901796"></a>
+
+#### 85AA Plan must be updated to reflect changes to aquaculture settlement area
+
+If a notice issued under [section 12](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324506) of the Maori Commercial Aquaculture Claims Settlement Act 2004 declares space in the coastal marine area to be an aquaculture settlement area or adds or removes space from an aquaculture settlement area, a regional council must—
+
+- (a) amend any aquaculture settlement area shown on the plan to reflect any new aquaculture settlement areas or changes to existing areas made by the notice; and
+- (b) make the amendment as soon as practicable after the notice is issued; and
+- (c) make the amendment without using the process set out in [Schedule 1](#DLM240686).
+
+<details><summary>Amendment history</summary>
+
+- Section 85AA: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -8548,6 +8580,13 @@ The consent authority that would have determined the application had the Environ
 - (a) processed, with the resource consent application, in accordance with [sections 88 to 88F](#DLM233858), [91(1) and (2)](#DLM233881), [91A to 92B](#DLM6397905), [95](#DLM234326), [95A(2)](#DLM2416409), and [96 to 103B](#DLM234329); then
 - (b) decided under [section 15AA](../1977/66-reserves-act-1977.md#DLM7234104) of the Reserves Act 1977.
 
+(7) If a person applies for a resource consent relating to an area where an applicant group seeks customary marine title,—
+
+- (a) the person must comply with [section 62A](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#LMS903067) of the Marine and Coastal Area (Takutai Moana) Act 2011 (which requires the person to notify applicant groups, provide a list of the groups notified, and record their views); and
+- (b) the application must be treated as incomplete if this is not done.
+
+(8) In this section, **applicant group** has the meaning given to it by [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 1 August 2003, by [section 37](../2003/23-resource-management-amendment-act-2003.md#DLM196300) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -8564,6 +8603,8 @@ The consent authority that would have determined the application had the Environ
 - Section 88(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(5): amended, on 10 August 2005, by [section 50](../2005/87-resource-management-amendment-act-2005.md#DLM360103) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 88(6): inserted, on 19 April 2017, by [section 188(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88(7): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88(8): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14448,15 +14489,20 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 (2) Subsection (1) applies subject to—
 
 - (a) subsection (3); and
-- (b) any Order in Council made under section 165K.
+- (b) any Order in Council made under [section 165K](#DLM236043); and
+- (c) subsection (4).
 
 (3) A regional council must give the Minister not less than 4 months' notice before making an offer of authorisations under subsection (1).
+
+(4) If a regional coastal plan includes a rule that provides for public tendering or another method of allocating authorisations and the Minister of Aquaculture is identified as the decision maker as a result of an amendment to the regional coastal plan by regulations under [section 360A](#DLM4119186), the Minister of Aquaculture must, by public notice and in accordance with the rule, offer authorisations for coastal permits for the occupation of space in the common marine and coastal area.
 
 1991 No 69 s 165F
 
 <details><summary>Amendment history</summary>
 
 - Section 165I: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165I(2)(c): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165I(4): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14828,7 +14874,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 #### 165U Public notice of offer of authorisations by regional council
 
-(1) A notice given under [section 165I](#DLM236039) or [165P(1)](#DLM236054) must—
+(1) A notice given under [section 165I(1)](#DLM236039) or [165P(1)](#DLM236054) must—
 
 - (a) specify the activities that the authorisation will apply to after it is issued; and
 - (b) describe the space in the common marine and coastal area that offers for authorisations are invited for, including the size and location of the space; and
@@ -14857,6 +14903,38 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 <details><summary>Amendment history</summary>
 
 - Section 165U: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165U(1): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901817"></a>
+
+#### 165UA Public notice of offer of authorisations by Minister of Aquaculture
+
+(1) A notice given under [section 165I(4)](#DLM236039) must—
+
+- (a) specify the activities that the authorisation will apply to after it is issued; and
+- (b) describe the space in the common marine and coastal area that offers for authorisations are invited for, including the size and location of the space; and
+- (c) subject to [sections 123](#DLM235205) and [123A](#DLM4119047), specify the maximum term of the coastal permit; and
+- (d) specify the closing date for offers; and
+- (e) specify the criteria that the Minister will apply in selecting successful offers for authorisations; and
+- (f) specify the manner in which offers for authorisations must be submitted; and
+- (g) specify any charge payable under [section 36(1)(ca)](#DLM233023); and
+- (h) specify any other matter that the Minister considers appropriate in the circumstances.
+
+(2) A notice may specify conditions on which the authorisation will be granted, including—
+
+- (a) a date earlier than 2 years from the date of its granting on which the authorisation will lapse; and
+- (b) restrictions on the transfer of authorisations.
+
+(3) If an offer of authorisations is to be by tender, the notice must also—
+
+- (a) specify the form of remuneration required, whether all by advance payment, or by deposit and annual rental payments; and
+- (b) specify whether there is a reserve price.
+
+<details><summary>Amendment history</summary>
+
+- Section 165UA: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14897,7 +14975,7 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (1) In conducting a tender of authorisations under this Part, a regional council must give effect to any preferential right to purchase a proportion of the authorisations.
 
-(2) Subsection (1) applies to preferential rights conferred by—
+(2) Subsections (1) and (4) applies to preferential rights conferred by—
 
 - (a) [section 316](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430240) of the Ngāi Tahu Claims Settlement Act 1998:
 - (b) [section 119](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193625) of the Ngati Ruanui Claims Settlement Act 2003:
@@ -14908,11 +14986,18 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (3) For the purposes of subsection (1), provisions in the Acts referred to in subsection (2) relating to a preferential right that contain references to the Minister of Conservation or [Part 7](#DLM235456) of this Act apply as if the references were to the regional council and relevant provisions of this Part.
 
+(4) In conducting a tender of authorisations under this Part, the Minister of Aquaculture must give effect to any preferential right to purchase a proportion of authorisations.
+
+(5) For the purposes of subsection (4), provisions in the Acts referred to in subsection (2) relating to a preferential right that refer to the Minister of Conservation or [Part 7](#DLM235456) of this Act apply as if the references were to the Minister of Aquaculture and relevant provisions of this Part.
+
 1991 No 69 s 165R
 
 <details><summary>Amendment history</summary>
 
 - Section 165W: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165W(2): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165W(4): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165W(5): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14933,11 +15018,14 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 
 (4) If an offer is accepted or an agreement is reached, the notice under subsection (3) must include details of the name of the person who made the offer and the nature of the activity that the offer or agreement relates to.
 
+(5) For the purposes of offers of authorisations where a public notice has been issued under [section 165I(4)](#DLM236039), this section applies as if the references to a regional council were references to the Minister of Aquaculture.
+
 1991 No 69 s 165S
 
 <details><summary>Amendment history</summary>
 
 - Section 165X: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165X(5): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14952,6 +15040,18 @@ If the regional council accepts an offer or reaches an agreement with a person w
 <details><summary>Amendment history</summary>
 
 - Section 165Y: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="LMS901824"></a>
+
+#### 165YA Grant of authorisation
+
+If the Minister of Aquaculture accepts an offer or reaches an agreement with a person who made an offer under [section 165X](#DLM4118218), the Minister must direct the relevant regional council to grant an authorisation to the person concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 165YA: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15001,39 +15101,37 @@ The regional council must apply its share of the remuneration to achieving the p
 
 #### 165ZB Regional council may request suspension of applications to occupy common marine and coastal area for purposes of aquaculture activities
 
-(1) This section applies if—
+(1) A regional council may request the Minister of Aquaculture to suspend receipt of applications for coastal permits to occupy space in a common marine and coastal area for the purpose of aquaculture activities if—
 
-- (a) a regional council has identified actual or anticipated high demand or competing demands for coastal permits for occupation of space in a common marine and coastal area for the purpose of aquaculture activities; and
-- (b) in the regional council's opinion—
-  - (i) the provisions of a regional coastal plan will not enable it to manage effectively the identified demands; and
-  - (ii) it is desirable that applications for coastal permits for occupation of space in a common marine and coastal area for the purpose of aquaculture activities be suspended to enable the regional council to amend its regional coastal plan or to use other measures available under this subpart to deal with the identified demands.
+- (a) the council has identified actual or anticipated high demand or competing demands for those permits and considers that—
+  - (i) the provisions of the plan will not enable it to manage the demand effectively; and
+  - (ii) the suspension is desirable to enable it to amend the plan or to use other measures available under the Act to deal with the demand; or
+- (b) the council identifies an actual or emerging biosecurity concern relating to aquaculture activities and considers that—
+  - (i) the provisions of a plan will not enable it to manage effectively the biosecurity concern; and
+  - (ii) the suspension is desirable to enable the plan to be amended or other measures available under this Act or other legislation to be used to manage the biosecurity concern.
 
-(2) The regional council may request the Minister of Aquaculture to suspend the receipt of applications for coastal permits to occupy the space for the purpose of aquaculture activities.
-
-(3) A request under subsection (2) must—
+(2) A request under subsection (1) must—
 
 - (a) specify—
   - (i) the space in the common marine and coastal area it is proposed the suspension will apply to; and
   - (ii) the aquaculture activities that it is proposed the suspension will apply to; and
-  - (iii) the planning or other measure that the council proposes to implement to deal with the identified demand; and
+  - (iii) the planning or other measure that the council proposes to implement to deal with the identified demand or biosecurity concern; and
   - (iv) the proposed duration of the suspension, which must be not more than 12 months; and
-- (b) be accompanied by information about the actual or anticipated high demand or competing demands for coastal permits for occupation of the space for the purposes of the aquaculture activities covered by the request.
+- (b) be accompanied by information about the actual or anticipated high demand or competing demands for coastal permits for occupation of the space for the purposes of the aquaculture activities or biosecurity concern covered by the request.
 
-(4) A regional council must—
+(3) A regional council must—
 
-- (a) give public notice of a request under subsection (2) on the day the request is made or as soon as practicable after the request is made; and
+- (a) give public notice of a request under subsection (1) on the day the request is made or as soon as practicable after the request is made; and
 - (b) give notice of the request to the Environmental Protection Authority.
 
-(5) A public notice under subsection (4) must include—
+(4) A public notice under subsection (3) must include—
 
-- (a) the matters specified in subsection (3)(a); and
+- (a) the matters specified in subsection (2)(a); and
 - (b) a statement to the effect of [section 165ZC(2) and (3)](#DLM4118230).
-
-(6) To avoid doubt, this section may apply in relation to an aquaculture activity, 1 or more classes of aquaculture activities, or all aquaculture activities.
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZB: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZB: replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15041,30 +15139,30 @@ The regional council must apply its share of the remuneration to achieving the p
 
 #### 165ZC Effect on applications of request under section 165ZB
 
-(1) Subsection (2) applies if a regional council has made a request under [section 165ZB(2)](#DLM4118228).
+(1) Subsection (2) applies if a regional council has made a request under [section 165ZB(1)](#DLM4118228).
 
-(2) A person must not apply for a coastal permit to occupy any space that is the subject of the request for the purpose of an aquaculture activity in the request during the period commencing on the day on which public notice of the request is given under [section 165ZB(4)(a)](#DLM4118228), and ending on,—
+(2) A person must not apply for a coastal permit to occupy any space that is the subject of the request for the purpose of an aquaculture activity in the request during the period commencing on the day on which public notice of the request is given under [section 165ZB(3)(a)](#DLM4118228), and ending on,—
 
 - (a) if the request is declined, the day on which the regional council publicly notifies under [section 165ZD(6)](#DLM236088) that the request has been declined; or
 - (b) if the request is granted, the date on which the *Gazette* notice issued by the Minister of Aquaculture under [section 165ZD](#DLM236088) in response to the request expires.
 
 (3) Neither this section nor [section 165ZD](#DLM236088) affects—
 
-- (a) any application received by the regional council before the request was made under [section 165ZB(2)](#DLM4118228):
+- (a) any application received by the regional council before the request was made under [section 165ZB(1)](#DLM4118228):
 - (b) any application to which [section 165ZH](#DLM236097) applies:
 - (c) any application made in accordance with an authorisation.
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZC: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZC: replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
 <a id="DLM236088"></a>
 
-#### 165ZD Minister of Aquaculture may suspend applications to occupy the common marine and coastal area for the purposes of aquaculture activities
+#### 165ZD Minister of Aquaculture may suspend applications to occupy common marine and coastal area for purposes of aquaculture activities
 
-(1) If the Minister of Aquaculture receives a request under [section 165ZB(2)](#DLM4118228), the Minister—
+(1) If the Minister of Aquaculture receives a request under [section 165ZB(1)](#DLM4118228), the Minister—
 
 - (a) must consult the Minister of Conservation; and
 - (b) may—
@@ -15073,37 +15171,87 @@ The regional council must apply its share of the remuneration to achieving the p
 - (c) must, within 25 working days after receiving the request,—
   - (i) approve the request by notice in the *Gazette*—
     - (A) on the terms specified by the regional council in the request; or
-    - (B) on terms that in the Minister’s opinion will better manage the actual or anticipated high demand or competing demands in the space; or
+    - (B) on terms that in the Minister’s opinion will better manage the actual or anticipated high demand or competing demands in the space or biosecurity concerns; or
   - (ii) decline the request.
 
 (2) A failure to comply with the time limit in subsection (1)(c) does not prevent the Minister from making a decision on the request.
 
 (3) Any period of consultation under subsection (1)(b)(i) is excluded from the period specified in subsection (1)(c).
 
-(4) The Minister must not approve the request unless he or she considers that—
+(4) The Minister must not approve the request unless they consider that—
 
-- (a) there is actual or likely high demand or competing demands for coastal permits for occupation of the space for the purpose of the aquaculture activities that the request applies to; and
-- (b) the planning or other measure that the council proposes to implement, or any modified terms determined by the Minister will—
-  - (i) effectively manage the high demand or competing demands identified under paragraph (a); and
-  - (ii) be implemented within a time frame that is, in the Minister’s opinion, reasonable.
+- (a) there is actual or likely high demand or competing demands for coastal permits for occupation of the space for the purpose of the aquaculture activities that the request applies to; or
+- (b) there are actual or emerging biosecurity concerns relating to aquaculture activities; and
+- (c) the planning or other measure that the council proposes to implement, or any modified terms determined by the Minister will—
+  - (i) effectively manage the high demand or competing demands identified under paragraph (a); or
+  - (ii) effectively manage the biosecurity concern; and
+  - (iii) be implemented within a time frame that is, in the Minister’s opinion, reasonable.
 
 (5) A *Gazette* notice under subsection (1)(c)(i) must specify—
 
 - (a) the space and aquaculture activities that the suspension on applications will apply to; and
 - (b) the date the notice expires, which must not be more than 12 months after the date of the *Gazette* notice.
 
-(6) If the Minister declines a request made under section 165ZB(2),—
+(6) If the Minister declines a request made under [section 165ZB(1)](#DLM4118228),—
 
 - (a) the Minister must notify the regional council of the decision to decline the request; and
 - (b) the regional council must, as soon as practicable after receiving notice under paragraph (a), publicly notify that—
   - (i) the request was declined; and
   - (ii) applications may be made for coastal permits to occupy any space for any aquaculture activity that was the subject of the request.
 
-(7) The Minister must notify the Minister of Conservation and the Environmental Protection Authority of a decision to issue a *Gazette* notice, or to decline a request for a suspension on receipt of applications.
+(7) The Minister must notify the Minister of Conservation and the Environmental Protection Authority of a decision to issue a *Gazette* notice or to decline a request for a suspension on receipt of applications.
 
 <details><summary>Amendment history</summary>
 
-- Section 165ZD: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZD: replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901835"></a>
+
+#### 165ZDA Minister of Aquaculture may suspend applications to occupy common marine and coastal area for purposes of aquaculture activities on own initiative
+
+(1) The Minister of Aquaculture may, at their own initiative, suspend receipt of applications for coastal permits to occupy space in a common marine and coastal area for the purpose of aquaculture activities if the Minister—
+
+- (a) has identified actual or anticipated high demand or competing demands for coastal permits for occupation of space in a common marine and coastal area for the purpose of aquaculture activities and considers that—
+  - (i) the provisions of the operative plan will not enable the demand to be managed effectively; and
+  - (ii) the suspension is desirable—
+    - (A) to enable the operative plan to be amended or for other measures available under this Act to be used to manage the demand; or
+    - (B) for the Minister to use other measures available under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348) for the purpose of upholding the Crown’s settlement obligations under that Act in the region; or
+- (b) has identified an actual or emerging biosecurity concern relating to aquaculture activities and considers that—
+  - (i) the provisions of the operative plan will not enable the biosecurity concern to be managed effectively; and
+  - (ii) the suspension is desirable to enable the operative plan to be amended or for other measures available under this Act or other legislation to be used to manage the biosecurity concern.
+
+(2) The Minister must consult the regional council and Minister of Conservation, and may consult any other person the Minister considers it appropriate to consult.
+
+(3) The Minister must issue the suspension by notice in the *Gazette*, which must specify—
+
+- (a) the space and aquaculture activities that the suspension on applications will apply to; and
+- (b) the date the notice expires, which must not be more than 12 months after the date of the *Gazette* notice.
+
+(4) To avoid doubt, this section may apply in relation to an aquaculture activity, 1 or more classes of aquaculture activities, or all aquaculture activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZDA: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901839"></a>
+
+#### 165ZDB Effect on applications of suspension under section 165ZDA
+
+(1) A person must not apply for a coastal permit to occupy any space that is the subject of a *Gazette* notice issued by the Minister of Aquaculture under [section 165ZDA](#LMS901835) for the purpose of an aquaculture activity during the period commencing on the day on which the *Gazette* notice is issued and ending on the date on which the *Gazette* notice expires.
+
+(2) Neither this section nor [section 165ZDA](#LMS901835) affects—
+
+- (a) any application received by the regional council before the *Gazette* notice was issued by the Minister of Aquaculture under [section 165ZDA](#LMS901835):
+- (b) any application to which [section 165ZH](#DLM236097) applies:
+- (c) any application made in accordance with an authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 165ZDB: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15111,19 +15259,33 @@ The regional council must apply its share of the remuneration to achieving the p
 
 #### 165ZE Subsequent requests for direction in relation to suspension of receipt of applications
 
-(1) The Minister of Aquaculture may issue a further *Gazette* notice under section 165ZD before the expiry of a notice issued under that section if—
+(1) The Minister of Aquaculture may issue a further *Gazette* notice under [section 165ZD](#DLM236088) before the expiry of a notice issued under that section if the regional council requests a further suspension on receipt under [section 165ZB](#DLM4118228) and—
 
-- (a) a request for a further suspension on the receipt of applications is made by a regional council under [section 165ZB](#DLM4118228); and
-- (b) the Minister considers that—
+- (a) the Minister considers that—
   - (i) there remains actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities; and
   - (ii) the regional council does not have in place planning or other measures that will satisfactorily manage the high demand or competing demands; and
-  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions to deal with the demand.
+  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions to deal with the demand; or
+- (b) the Minister considers that—
+  - (i) there remains an actual or emerging biosecurity concern relating to aquaculture activities; and
+  - (ii) the regional council does not have in place planning or other measures that will satisfactorily manage the biosecurity concern; and
+  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions or other measures to deal with the biosecurity concern.
 
 (2) [Sections 165ZB to 165ZD](#DLM4118228) apply with any necessary modifications to a request for a further suspension of receipt of applications.
 
+(3) The Minister of Aquaculture may issue a further *Gazette* notice under [section 165ZDA](#LMS901835) before the expiry of a notice issued under that section if—
+
+- (a) the Minister considers that—
+  - (i) there remains actual or likely high demand or competing demands for coastal permits to occupy the space for the relevant activity or activities; and
+  - (ii) planning or other measures are not in place that will satisfactorily manage the high demand or competing demands; and
+  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions or other measures to deal with the demand; or
+- (b) the Minister considers that—
+  - (i) there remains an actual or emerging biosecurity concern relating to aquaculture activities; and
+  - (ii) planning or other measures are not in place that will satisfactorily manage the biosecurity concern; and
+  - (iii) the Minister is satisfied that more time is needed to put in place plan provisions or other measures to deal with the biosecurity concern.
+
 <details><summary>Amendment history</summary>
 
-- Section 165ZE: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZE: replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -18292,14 +18454,16 @@ In this Part, unless the context otherwise requires,—
 
 **auditor** means a person who—
 
-- (a) is appointed under [section 217K](#LMS376086); and
+- (a) is appointed under [section 217K](#LMS376086) or by an approved industry organisation; and
 - (b) meets the criteria prescribed in regulations made under [section 217M(1)(h)](#LMS376090)
+
+**certification and audit services** means the services prescribed for the purposes of [section 217KA](#LMS901869) in regulations (if any) prescribed under [section 217M](#LMS376090)
 
 **certified freshwater farm plan** means a freshwater farm plan certified under [section 217G](#LMS376078), as amended from time to time in accordance with [section 217E(2) or (3)](#LMS375851)
 
 **certifier** means a person who—
 
-- (a) is appointed under [section 217K](#LMS376086); and
+- (a) is appointed under [section 217K](#LMS376086) or by an approved industry organisation; and
 - (b) meets the criteria prescribed in regulations made under [section 217M(1)(h)](#LMS376090)
 
 **farm** means a farm where all or part of the farm is—
@@ -18320,11 +18484,20 @@ In this Part, unless the context otherwise requires,—
 
 **relevant regional council** means the regional council (as defined in [section 2](#DLM230272)) in whose jurisdiction the farm is located
 
-**specified instrument** means any designation, national environmental standard, national planning standard, regulations made under [Part 14](#DLM239098), resource consent, rule in a plan, or water conservation order.
+**specified instrument** means any designation, national environmental standard, national planning standard, regulations made under [Part 14](#DLM239098), resource consent, rule in a plan, or water conservation order
+
+**statutory land use area threshold**,—
+
+- (a) in relation to a land use described in any of paragraphs (a), (b), (c), and (e) of [section 217D(1)](#LMS375849), means the area specified in that section for that land use:
+- (b) in relation to the land use described in [section 217D(1)(d)](#LMS375849), means the area prescribed in regulations made under [section 217M](#LMS376090) for that land use.
 
 <details><summary>Amendment history</summary>
 
 - Section 217B: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217B **auditor** paragraph (a): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 217B **certifier** paragraph (a): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 217B **certification and audit services**: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 217B **statutory land use area threshold**: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -18342,7 +18515,12 @@ In this Part, unless the context otherwise requires,—
 - (a) that this Part applies to a specified district, region, or part of New Zealand; and
 - (b) the date on which this Part applies to that district, region, or part of New Zealand.
 
-(3) Before making a recommendation under subsection (2), the Minister must—
+(2A) The Governor-General may, by Order in Council, on the recommendation of the Minister, in relation to a region, district, or part of New Zealand to which this Part applies,—
+
+- (a) disapply a statutory land use area threshold; or
+- (b) disapply a statutory land use area threshold and prescribe a higher land use area threshold in its place.
+
+(3) Before making a recommendation under subsection (2) or (2A), the Minister must—
 
 - (a) be satisfied that regulations are necessary to achieve the purpose of this Part in the specified district, region, or part of New Zealand; and
 - (b) consult the Minister of Agriculture.
@@ -18362,6 +18540,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 217C: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217C(2A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 217C(3): amended, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217C(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -18378,11 +18558,17 @@ In this Part, unless the context otherwise requires,—
 - (d) a prescribed area of the farm is other agricultural land use prescribed in regulations made under [section 217M(1)(b)](#LMS376090); or
 - (e) 20 or more hectares of the farm is a combination of any 2 or more of the land uses described above.
 
+(1A) However,—
+
+- (a) if an order made under [section 217C(2A)(a)](#LMS375847) disapplies a statutory land use area threshold, a farm is not subject to that threshold; and
+- (b) if an order made under [section 217C(2A)(b)](#LMS375847) disapplies a statutory land use area threshold and prescribes a higher land use area threshold in its place, a farm is subject to the higher threshold.
+
 (2) A certified freshwater farm plan applies to the entire farm.
 
 <details><summary>Amendment history</summary>
 
 - Section 217D: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217D(1A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -18500,6 +18686,7 @@ A freshwater farm plan must—
 - (a) to enforce the observance of the requirements of this Part and regulations to the extent that their powers under this Act enable them to do so; and
 - (b) to monitor compliance by farm operators with their duties under this Part and with any requirements in regulations; and
 - (c) to receive notifications of freshwater farm plans that have been certified; and
+- (ca) to appoint certifiers and auditors under [section 217K](#LMS376086); and
 - (d) to receive audit reports and related notifications from auditors.
 
 (2) A regional council may require a farm operator to produce a certified freshwater farm plan for inspection.
@@ -18507,6 +18694,7 @@ A freshwater farm plan must—
 <details><summary>Amendment history</summary>
 
 - Section 217I: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217I(ca): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -18541,6 +18729,27 @@ A regional council must keep and maintain, in relation to each farm in its juris
 <details><summary>Amendment history</summary>
 
 - Section 217K: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+<a id="LMS901869"></a>
+
+#### 217KA Regional council may approve industry organisation to provide certification or audit services
+
+(1) A regional council may give approval to an industry organisation that applies to the council to provide certification and audit services under this Part if the council is satisfied that the organisation meets the standards issued under subsection (2).
+
+(2) The Minister may, by notice in the *Gazette*, issue standards by which industry organisations must be assessed for the purpose of determining their suitability to be an approved industry organisation.
+
+(3) Standards may also—
+
+- (a) set out the kind of organisation eligible to be approved for the purposes of this Part; and
+- (b) include content and processes to provide for compliance with the standards, for example, by requiring the industry to run training programmes and ensuring that conflicts are appropriately managed.
+
+(4) A regional council may request information from an approved industry organisation that the council considers reasonably necessary for carrying out their functions under [section 217I](#LMS376082).
+
+<details><summary>Amendment history</summary>
+
+- Section 217KA: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -18583,6 +18792,7 @@ A regional council must keep and maintain, in relation to each farm in its juris
   - (i) time frames that must be complied with by the farm operator and certifier; and
   - (ii) any fees payable by the farm operator or the manner of calculating those fees:
 - (f) prescribe the circumstances in which a certified freshwater farm plan must be amended and recertified:
+- (fa) prescribe requirements for approval of industry organisations under [section 217KA](#LMS901869), including any further obligations for approved industry organisations:
 - (g) for the purpose of audits of farms for compliance with certified freshwater farm plans, prescribe—
   - (i) the time frame by which a farm must be audited; and
   - (ii) the frequency at which those audits must be carried out; and
@@ -18615,6 +18825,7 @@ A regional council must keep and maintain, in relation to each farm in its juris
 <details><summary>Amendment history</summary>
 
 - Section 217M: inserted, on 1 July 2020, by [section 64](../2020/30-resource-management-amendment-act-2020.md#LMS362301) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 217M(1)(fa): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 217M(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -24230,6 +24441,8 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (3) Subsection (1)(f) and (g) apply to an application made under [section 127](#DLM235220) for a change or cancellation of a condition of a resource consent.
 
+(3A) Subsection (1)(f) and (g) applies to a determination by a consent authority under [clause 40](#DLM233077) of Schedule 12 that the application for a resource consent is not primarily for an activity described in clause 40(3) of that schedule.
+
 (4) Subsection (1)(f) and (g) apply to a review of the conditions of a resource consent under [sections 128 to 132](#DLM235230).
 
 (5) Subsection (1)(f) and (g) apply to an application made under [section 221](#DLM237203) to vary or cancel a condition specified in a consent notice.
@@ -24246,6 +24459,7 @@ any of those persons may apply to the Environment Court for an order authorising
 - Section 357A(1)(g): inserted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(2): replaced, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(3): replaced, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(3A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 357A(4): inserted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(5): inserted, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -24601,7 +24815,10 @@ All rents, royalties, and other sums of money which the holders of resource cons
 
 #### 360A Regulations amending regional coastal plans in relation to aquaculture activities
 
-(1) The Governor-General may, by Order in Council, amend provisions in a regional coastal plan that relate to the management of aquaculture activities in the coastal marine area.
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister of Aquaculture,—
+
+- (a) amend provisions in a regional coastal plan that relate to the management of aquaculture activities in the coastal marine area; and
+- (b) amend a regional coastal plan to establish a process for the allocation of authorisations for aquaculture activities.
 
 (2) An amendment made under subsection (1)—
 
@@ -24612,10 +24829,22 @@ All rents, royalties, and other sums of money which the holders of resource cons
   - (ii) in accordance with [Schedule 1](#DLM240686); or
   - (iii) under any other provision of this Act.
 
+(2A) Regulations establishing a process for the allocation of authorisations for aquaculture activities—
+
+- (a) must provide for how allocation offers for those authorisations are to be decided; and
+- (b) may specify—
+  - (i) that the Minister of Aquaculture is the decision maker for allocation offers made under the process; and
+  - (ii) the circumstances in which the Minister must make those decisions; and
+  - (iii) criteria by which the Minister must make those decisions; and
+- (c) may require the regional council to issue any aquaculture-related authorisation in respect of any allocation offer that the Minister has accepted under the process; and
+- (d) may provide for any other matter necessary for establishing or giving effect to the process.
+
 (3) In this section and [sections 360B](#DLM4119188) and [360C](#DLM4119190), **amend provisions** includes—
 
 - (a) omitting provisions (whether other provisions are substituted or not):
 - (b) adding provisions.
+
+(3A) In this section, **authorisation** has the same meaning as in [section 165C](#DLM236025).
 
 (4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -24632,6 +24861,9 @@ All rents, royalties, and other sums of money which the holders of resource cons
 <details><summary>Amendment history</summary>
 
 - Section 360A: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 360A(1): replaced, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 360A(2A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 360A(3A): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 360A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -24650,6 +24882,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
   - (ii) other Ministers that the Minister of Aquaculture considers relevant to the proposed regulations; and
   - (iii) any regional council that will be affected by the proposed regulations; and
   - (iv) the public and iwi authorities in accordance with subsection (3); and
+  - (v) any customary marine title group in the area covered by the plan; and
+  - (vi) any applicant group as defined in [section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011 in the area affected by the plan; and
 - (c) is satisfied that—
   - (i) the proposed regulations are necessary or desirable for the management of aquaculture activities in accordance with the Government's policy for aquaculture in the coastal marine area; and
   - (ii) the matters to be addressed by the proposed regulations are of regional or national significance; and
@@ -24659,7 +24893,11 @@ All rents, royalties, and other sums of money which the holders of resource cons
     - (BA) a national planning standard; and
     - (C) any regional policy statement; and
   - (iv) the regional coastal plan as amended by the proposed regulations will not duplicate or conflict with any national environmental standard; and
-- (d) has prepared an evaluation report for the proposed regulations in accordance with [section 32](#DLM232582) and had particular regard to that report when deciding whether to recommend the making of the regulations.
+- (d) has prepared an evaluation report for the proposed regulations in accordance with [section 32](#DLM232582) and had particular regard to that report when deciding whether to recommend the making of the regulations; and
+- (e) has considered any content in a relevant planning document—
+  - (i) that has been lodged under [section 91A](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#LMS903359) of the Marine and Coastal Area (Takutai Moana) Act 2011 or lodged with the regional council under [section 86](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213414) of that Act; and
+  - (ii) that the Minister considers relevant to their decision whether to recommend the making of the regulations; and
+- (f) has first had regard to how the proposed regulations may affect the preferential rights provided for in [section 165W](#DLM4118215), if the proposed regulations would amend a regional coastal plan to establish a process for the allocation of authorisations for aquaculture activities.
 
 (3) For the purposes of subsection (2)(b)(iv), the Minister of Aquaculture must—
 
@@ -24674,9 +24912,13 @@ All rents, royalties, and other sums of money which the holders of resource cons
 <details><summary>Amendment history</summary>
 
 - Section 360B: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 360B(2)(b)(v): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 360B(2)(b)(vi): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 360B(2)(c)(iii)(BA): inserted, on 19 April 2017, by [section 115](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669339) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360B(2)(c)(iv): amended, on 3 December 2013, for all purposes, by [section 82(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 360B(2)(d): inserted, on 3 December 2013, for all purposes, by [section 82(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360B(2)(e): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 360B(2)(f): inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -33281,7 +33523,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 part 6: inserted, on 1 December 2022, by [section 29](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563761) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+- Schedule 12 Part 6: inserted, on 1 December 2022, by [section 29](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563761) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
 
 </details>
 
@@ -33296,6 +33538,159 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 12 clause 38: inserted, on 1 December 2022, by [section 29](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563761) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS901992"></a>
+
+## Part 6 Provisions relating to Natural and Built Environment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 6: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901987"></a>
+
+#### 38 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**affected resource consent** means any of the following resource consents for the following activities under this Act:
+
+- (a) a water permit for an activity that takes, uses, dams, or diverts freshwater:
+- (b) a discharge permit for an activity that—
+  - (i) discharges any contaminant or water into freshwater; or
+  - (ii) discharges any contaminant onto or into land in circumstances that may result in that contaminant (or any other contaminant emanating as a result of natural processes from that contaminant) entering freshwater:
+- (c) a land use consent for an activity that would otherwise contravene section 15(1)(b) by discharging a contaminant onto or into land in circumstances that may result in the contaminant entering freshwater
+
+**applicable interim period**, in relation to an application for an affected resource consent, means the period—
+
+- (a) commencing on the day after the date that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) receives the Royal assent; and
+- (b) ending on the date that the relevant rules for the region (in which the application is lodged) have legal effect in accordance with [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 1 of the Natural and Built Environment Act 2023
+
+**relevant rules** means rules in the first natural and built environment plan for a region that provide for allocation methods.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 38: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901988"></a>
+
+#### 39 Duration of affected resource consent
+
+(1) The duration of an affected resource consent must be determined in accordance with this clause if, during the applicable interim period,—
+
+- (a) an application for an affected resource consent is lodged with a consent authority; and
+- (b) the consent authority grants the application.
+
+(2) The consent authority may grant the affected resource consent for a fixed period or require that it expire by a fixed date but, in either case, the duration of the consent must not exceed 5 years after the date that the relevant rules have legal effect in accordance with [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 1 of the Natural and Built Environment Act 2023.
+
+(3) A consent authority must, no later than 10 working days after receiving an application for an affected resource consent, notify the applicant whether clauses 38 to 40 are relevant to their application.
+
+(4) Subclause (3) does not apply if the consent authority determines under [section 88(3)](#DLM233858) that the application is incomplete and returns it to the applicant in accordance with section 88(3A).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 39: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901989"></a>
+
+#### 40 When clause 39 does not affect duration of resource consent
+
+(1) Clause 39 does not affect the duration of an affected resource consent if—
+
+- (a) a person (regardless of whether they are a holder of an affected resource consent)—
+  - (i) applies, during the applicable interim period, for an affected resource consent (or an affected resource consent for the same activity applied for in accordance with [section 124](#DLM235206)); and
+  - (ii) seeks, as part of their resource consent application, a determination from the consent authority that clause 39 does not affect the duration of the consent; and
+  - (iii) demonstrates that the application is primarily for an activity described in subclause (3); and
+- (b) the consent authority determines that clause 39 does not affect the duration of the consent after being satisfied that the application is primarily for an activity described in subclause (3).
+
+(2) If subclause (1)(b) applies, the consent authority must determine the duration of the affected resource consent in accordance with [sections 104](#DLM234355) and [123](#DLM235205).
+
+(3) The activities referred to in subclause (1)(a)(iii) and (b) are as follows:
+
+- (a) the construction, operation, upgrading, or maintenance of local authority or community reticulated water supply networks:
+- (b) the construction, operation, upgrading, and maintenance of infrastructure that forms part of a public wastewater or stormwater network:
+- (c) the operation, upgrading, or maintenance of any hydro-electricity generation scheme that exists on the day after the date that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) receives the Royal assent:
+- (d) the construction, operation, upgrading, or maintenance of any of the following infrastructure activities:
+  - (i) State highways:
+  - (ii) the high-pressure gas transmission pipeline network operating in the North Island:
+  - (iii) the national grid electricity transmission network or local distribution network:
+  - (iv) the New Zealand rail network (including light rail):
+  - (v) renewable electricity generation facilities, excluding any hydro-electricity generation facility, that connect directly to the national grid electricity transmission network or that connect to a local distribution network:
+  - (vi) any airport used for regular air transport services by aeroplanes capable of carrying more than 30 passengers:
+  - (vii) port facilities of each port company referred to in item 6 of [Part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of Schedule 1 of the Civil Defence Emergency Management Act 2002:
+  - (viii) infrastructure that forms part of a public telecommunications network:
+- (e) replacement, repair, or removal activities for the purpose of an activity described in paragraphs (a) to (d):
+- (f) an activity specified in an Order in Council made under this clause.
+
+(4) The activities described in subclause (3)(d)(vi) and (vii) do not include any ancillary commercial activity or facilities for that activity.
+
+(5) The Governor-General may, on the recommendation of the Minister, make regulations specifying further infrastructure activities that are not affected by clause 39.
+
+(6) Before making a recommendation under subclause (5), the Minister must be satisfied that the activity is—
+
+- (a) an infrastructure activity that has regional or national significance; or
+- (b) an activity that is associated with an activity described in paragraph (a); or
+- (c) the construction, operation, upgrading, and maintenance of water storage facilities for the purpose of improving outcomes related to resilience to environmental change or climate change.
+
+(7) Regulations made under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 40: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901990"></a>
+
+#### 41 Public notification of applications for affected resource consent for same activity precluded
+
+(1) During the applicable interim period, a consent authority must not give public notification of an application for an affected resource consent if—
+
+- (a) clause 39 would affect the duration of the consent if the application were granted; and
+- (b) the application is for the same activity to which an application under [section 124](#DLM235206) relates.
+
+(2) To avoid doubt, subclause (1)—
+
+- (a) applies despite any provision of this Act or any rule in a national environmental standard or regional plan; and
+- (b) does not prevent a consent authority from giving limited notification of the affected resource consent.
+
+(3) However, this clause does not apply if an applicant for an affected resource consent requests that the consent authority give public notification of the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 41: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS901991"></a>
+
+#### 42 Submitters’ appeal rights restricted for limited notified affected resource consent application
+
+(1) This section applies to a person who made a submission on a limited notified application for an affected resource consent the duration of which has been determined in accordance with clause 39(2).
+
+(2) The person may not, despite [section 120(1)(b)](#DLM234891), appeal against the whole or any part of a decision of a consent authority on the application, unless the Environment Court is satisfied that the person has an interest in the application that is greater than the interest that the general public has.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 42: inserted, on 24 August 2023, by [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -33826,6 +34221,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
 Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): Part 3 [subpart 3](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825697)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 4](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822502)
@@ -34001,8 +34398,6 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2
 Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922)
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
-
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
