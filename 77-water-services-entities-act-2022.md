@@ -9,9 +9,9 @@ assent: "2022-12-14"
 
 # Water Services Entities Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 14 December 2022
 
@@ -260,6 +260,8 @@ In this Act, unless the context otherwise requires,—
 
 **regional representative group** means, in relation to a water services entity, the regional representative group established for the entity under [section 27](#LMS537724)
 
+**regional spatial strategy** has the meaning set out in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023
+
 **regulations** means regulations made under [section 210](#LMS534618)
 
 **service area** means, in relation to a water services entity, the area identified in [Schedule 2](#LMS534627) as the service area of the entity
@@ -273,8 +275,8 @@ In this Act, unless the context otherwise requires,—
 
 **Te Mana o te Wai**—
 
-- (a) has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (and *see also* [sections 4](#LMS677447), [5](#LMS534828), and [14](#LMS534856) of this Act); and
-- (b) applies, for the purposes of this Act, to water (as that term is defined in this section)
+- (a) has the meaning set out in the national planning framework made by Order in Council under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (and *see also* [sections 4](#LMS677447), [5](#LMS534828), and [14](#LMS534856) of this Act); and
+- (b) applies, for the purposes of this Act, to water (as that term is defined in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023)
 
 **Te Mana o te Wai statement for water services** means a statement provided by mana whenua to a water services entity under [section 143](#LMS540588)
 
@@ -346,7 +348,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 6 **Te Mana o te Wai** paragraph (b): amended, on 23 August 2023, by [section 6(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS873941) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 6 **regional spatial strategy**: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 6 **Te Mana o te Wai**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 **water**: inserted, on 23 August 2023, by [section 6(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS873941) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 - Section 6 **water body**: inserted, on 23 August 2023, by [section 6(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS873941) of the Water Services Entities Amendment Act 2023 (2023 No 44).
 
@@ -3258,6 +3261,14 @@ The purpose of a statement of intent is to promote the public accountability of 
 - (a) in detail for each of the first 3 financial years covered by the statement; and
 - (b) in outline for each of the later financial years covered by the statement.
 
+(7) In preparing a statement of intent, the board must take into account each regional spatial strategy and implementation plan (as defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023) that applies within the entity’s service area.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(7): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
+
 <a id="LMS540592"></a>
 
 #### 149 Content of statement of intent
@@ -3325,7 +3336,7 @@ The board of a water services entity must, as soon as practicable after providin
 
 #### 152 Content of asset management plan
 
-An asset management plan for a water services entity must, for the period to which it relates, set out—
+(1) An asset management plan for a water services entity must, for the period to which it relates, set out—
 
 - (a) the investment priorities for the infrastructure assets of the entity; and
 - (b) how the entity will—
@@ -3334,6 +3345,14 @@ An asset management plan for a water services entity must, for the period to whi
 - (c) how the plan meets the proposed activities and intention of the entity set out in its statement of intent; and
 - (d) any actions the entity intends to take in a particular geographic area (consistent with its statement of intent) in response to advice provided (to the entity’s regional representative group) by a regional advisory panel; and
 - (e) how the plan relates to any actions the entity intends to take (consistent with its plan under [section 144(2)](#LMS540625)) as part of its response to a Te Mana o te Wai statement for water services.
+
+(2) An asset management plan must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(2): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
 
 <a id="LMS603710"></a>
 
@@ -3357,6 +3376,14 @@ As soon as practicable after an asset management plan is provided to the regiona
 - (a) cover a period of not less than 10 consecutive financial years; and
 - (b) comply with [section 155](#LMS540240); and
 - (c) be prepared in accordance with [Part 3](#LMS540912) of Schedule 3.
+
+(3) In preparing the financial strategy required by [section 155(1)(c)](#LMS540240), the board must take into account each regional spatial strategy that applies within the entity’s service area.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(3): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
 
 <a id="LMS540240"></a>
 
@@ -3457,7 +3484,15 @@ As soon as practicable after a funding and pricing plan is provided to the regio
 - (a) that infrastructure strategy; and
 - (b) the infrastructure strategies prepared and adopted (under [section 101B](../2002/84-local-government-act-2002.md#DLM6236897) of the Local Government Act 2002) by local authorities in the entity’s service area.
 
+(9) An infrastructure strategy must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+
 2002 No 84 [s 101B](../2002/84-local-government-act-2002.md#DLM6236897)
+
+<details><summary>Amendment history</summary>
+
+- Section 158(9): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
 
 <a id="LMS604046"></a>
 
@@ -8211,5 +8246,9 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [Part 1](../2023/44-water-services-entities-amendment-act-2023.md#LMS855406)
