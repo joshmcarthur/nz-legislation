@@ -9,9 +9,9 @@ assent: "1967-11-24"
 
 # Costs in Criminal Cases Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 24 November 1967
 
@@ -71,7 +71,7 @@ This Act shall bind the Crown.
 
 (4) Any costs allowed under this section shall be specified in the conviction and may be recovered in the same manner as a fine.
 
-(5) If subsection (1) or subsection (3) applies and the defendant or person convicted is a Crown organisation convicted of an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), any costs and fees awarded must be paid from the funds of that organisation.
+(5) If subsection (1) or subsection (3) applies and the defendant or person convicted is a Crown organisation convicted of an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), any costs and fees awarded must be paid from the funds of that organisation.
 
 1957 No 87 [s 72(1), (4), (6)](../1957/87-summary-proceedings-act-1957.md#DLM311827); 1961 No 43 [s 402(1), (4)](../1961/43-crimes-act-1961.md#DLM332175)
 
@@ -79,6 +79,7 @@ This Act shall bind the Crown.
 
 - Section 4(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4(5): inserted, on 18 October 2002, by [section 20](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156489) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 4(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 4(5): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(5): amended, on 1 October 2009, by [section 162(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 4(5): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -141,7 +142,7 @@ Where any defendant is convicted but the court is of the opinion that the prosec
 
 and in any such case costs shall not be paid under subsection (1) but shall be paid by, and may be recovered as a debt from, the government department, officer of the Crown, local authority, public body, or person specified in the order.
 
-(3) If an order under [section 5](#DLM385051) or [section 6](#DLM385053) relating to the payment of costs is made in favour of a Crown organisation that was prosecuted for an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), those costs must be paid to that Crown organisation.
+(3) If an order under [section 5](#DLM385051) or [section 6](#DLM385053) relating to the payment of costs is made in favour of a Crown organisation that was prosecuted for an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), those costs must be paid to that Crown organisation.
 
 <details><summary>Amendment history</summary>
 
@@ -150,6 +151,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 - Section 7(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7(3): inserted, on 18 October 2002, by [section 21](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156490) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 7(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(3): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 7(3): amended, on 1 October 2009, by [section 162(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 7(3): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -206,7 +208,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 - (a) the order as to costs shall, in the case of an appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, be included in the notice of the decision sent in accordance with [section 342](../2011/81-criminal-procedure-act-2011.md#DLM3360546) of that Act, and, except where the party ordered to pay costs is the Crown, or a person acting for or on behalf of the Crown, be enforceable as if it were a fine imposed by the District Court:
 - (b) the amount of the costs shall be recoverable from the Crown where the party ordered to pay costs is the Crown or a person acting for or on behalf of the Crown.
 
-(2) Despite subsection (1), if, on the determination of any appeal to which a Crown organisation convicted of an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is a party, the Crown organisation is ordered to pay costs, the order as to costs is enforceable as if it were a fine imposed on the Crown organisation by the District Court.
+(2) Despite subsection (1), if, on the determination of any appeal to which a Crown organisation convicted of an offence against the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is a party, the Crown organisation is ordered to pay costs, the order as to costs is enforceable as if it were a fine imposed on the Crown organisation by the District Court.
 
 1957 No 87 [s 142](../1957/87-summary-proceedings-act-1957.md#DLM313117)
 
@@ -215,6 +217,7 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 - Section 10(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(1)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(2): inserted, on 18 October 2002, by [section 22](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156491) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 10(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 10(2): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 10(2): amended, on 1 October 2009, by [section 162(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 10(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -338,6 +341,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
