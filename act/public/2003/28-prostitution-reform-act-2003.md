@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 27 June 2003
 
@@ -248,14 +248,22 @@ Without limiting [section 145](../2002/84-local-government-act-2002.md#DLM172978
 
 #### 15 Resource consents in relation to businesses of prostitution
 
-(1) When considering an application for a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a land use relating to a business of prostitution, a territorial authority must have regard to whether the business of prostitution—
+(1) When considering an application for a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for a land use relating to a business of prostitution, a territorial authority must have regard to whether the business of prostitution—
 
 - (a) is likely to cause a nuisance or serious offence to ordinary members of the public using the area in which the land is situated; or
 - (b) is incompatible with the existing character or use of the area in which the land is situated.
 
-(2) Having considered the matters in subsection (1)(a) and (b) as well as the matters it is required to consider under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the territorial authority may, in accordance with [sections 104A to 104D](../1991/69-resource-management-act-1991.md#DLM234363) of that Act, grant or refuse to grant a resource consent, or, in accordance with [section 108](../1991/69-resource-management-act-1991.md#DLM234810) of that Act, impose conditions on any resource consent granted.
+(2) Having considered the matters in subsection (1)(a) and (b) as well as the matters it is required to consider under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the territorial authority may, in accordance with [sections 287](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, grant or refuse to grant a resource consent, or, in accordance with [section 294](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, impose conditions on any resource consent granted.
 
-(3) Subsection (1) does not limit or affect the operation of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in any way, and it may be overriden, with respect to particular areas within a district, by the provisions of a district plan or proposed district plan.
+(3) Subsection (1) does not limit or affect the operation of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in any way, and it may be overriden, with respect to particular areas within a district, by the provisions of a plan or proposed plan under the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Protections for sex workers
 
@@ -953,6 +961,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
