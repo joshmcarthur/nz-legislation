@@ -10,7 +10,9 @@ gazetted: "2022-12-01"
 
 # Infrastructure Funding and Financing (Western Bay of Plenty Transport System Plan Levy) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/308/en/2022-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/308/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 28th day of November 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Housing and Urban Development.
 
 This order is made under [section 29](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS238429) of the [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092)—
 
@@ -206,7 +214,13 @@ The eligible infrastructure that is to be constructed is described in [Schedule 
 (3) For the purposes of [section 32(2)](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS263929) of the Act, the categories of leviable land in subclause (1) are defined in terms of the following matters listed in [Schedule 2](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002:
 
 - (a) the use to which the land is put (item 1 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)):
-- (b) the activities that are permitted, controlled, or discretionary for the area in which the land is situated, and the rules to which the land is subject under an operative district plan or regional plan under the Resource Management Act 1991 (item 2 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)).
+- (b) the activities that are permitted, controlled, or discretionary for the area in which the land is situated, and the rules to which the land is subject under an operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (item 2 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(3)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS782458"></a>
 
@@ -615,39 +629,26 @@ There are no transitional, savings, or related provisions in this order as made.
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS782490"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 January 2023, authorises the use of a levy for the purpose of funding certain costs relating to transport infrastructure that is to be constructed in Tauranga. *Schedule 2* describes this infrastructure.
-
-The order is made under the Infrastructure Funding and Financing Act 2020 (the **Act**). The purpose of the Act is to provide a funding and financing model for the provision of infrastructure for housing and urban development, that—
-
-- supports the functioning of urban land markets; and
-- reduces the impact of local authority financing and funding constraints; and
-- supports community needs; and
-- appropriately allocates the costs of infrastructure.
-
-The maximum amount of levy revenue that may be collected under the order is $524,846,339.54 plus goods and services tax (if any).
-
-The order authorises the levy to be set for all leviable land in the Tauranga City Council district (other than protected Māori land within that district).
-
-The levy must be paid by ratepayers of commercial rating units and residential rating units. Half of the annual levy must be paid by ratepayers of commercial rating units and half by ratepayers of residential rating units. Those ratepayers are levypayers under the Act.
-
-The levy is payable over a levy period that starts on 1 July 2024 and ends on 30 June 2054 (but that period may be reduced under [section 52](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284587) of the Act).
-
-The special purpose vehicle that is entitled to the levy that is collected under this order is TSP Finance LP. *[Clause 23](#LMS782467)* sets out details of the incorporation and ownership of this limited partnership.
-
-The Act provides for the assessment, invoicing, and collection of the levy. In summary,—
-
-- the Tauranga City Council (as the responsible levy authority) must assess the levy to be paid by levypayers in accordance with this order (*see* [section 68](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS251861) of the Act):
-- the Tauranga City Council must give to a levypayer notice of the levypayer’s liability for the levy and must deliver to a levypayer a levy invoice (*see* [sections 70](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS251863) and [72](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS251865) of the Act):
-- various provisions of the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393) apply to a levy assessment and a levy invoice (*see* [section 73](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132734) of the Act) and to the collection of the levy (*see* [section 74](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132735) of the Act). That is, the levy is payable in a similar manner to rates.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 December 2022.
 
-This order is administered by the Ministry of Housing and Urban Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Infrastructure Funding and Financing (Western Bay of Plenty Transport System Plan Levy) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
