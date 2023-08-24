@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2022-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 23 June 1998
 
@@ -2686,12 +2686,13 @@ has been registered or (in the case of land held under an occupation licence) wh
 
 #### 96 Implementation not subdivision
 
-(1) Taking action under [Part 3](#DLM427085) so that different parts of any land are dealt with in different manners is not a subdivision of the land for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(1) Taking action under [Part 3](#DLM427085) so that different parts of any land are dealt with in different manners is not a subdivision of the land for the purposes of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (2) Subsection (1) is for the avoidance of doubt.
 
 <details><summary>Amendment history</summary>
 
+- Section 96(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 96(1): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
@@ -3710,12 +3711,13 @@ subject (in addition to any other conditions) to the creation of 1 or more prote
 
 The Commissioner must—
 
-- (a) have a copy of every notice under section 43 given to the iwi authority (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) of the area where the land concerned is situated; and
+- (a) have a copy of every notice under section 43 given to the iwi authority (within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) of the area where the land concerned is situated; and
 - (b) consult the authority on the proposal.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AC clause 44: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Schedule 1AC clause 44(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -3985,6 +3987,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Crown Pastoral Land Reform Act 2022 (2022 No 22): [Part 1](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371590)
 
