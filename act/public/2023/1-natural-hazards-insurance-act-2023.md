@@ -9,11 +9,19 @@ assent: "2023-02-27"
 
 # Natural Hazards Insurance Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/1/en/2023-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 **Assent:** 27 February 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1310,14 +1318,20 @@ For the number of dwellings in a building, *see* [section 10](#LMS622157).
 
 **area cap** means,—
 
-- (a) if there is a district plan minimum area, the lesser of—
-  - (i) the district plan minimum area; and
+- (a) if there is an NBE plan minimum area, the lesser of—
+  - (i) the NBE plan minimum area; and
   - (ii) 4,000 square metres; or
-- (b) if there is no district plan minimum area, 4,000 square metres
+- (b) if there is no NBE plan minimum area, 4,000 square metres
 
-**district plan** means the operative district plan (within the meaning of [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991) for the district where the damaged residential land is situated
+**NBE plan** means the operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the region where the damaged residential land is situated
 
-**district plan minimum area** means the minimum area (in square metres) allowable under the district plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
+**NBE plan minimum area** means the minimum area (in square metres) allowable under the NBE plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS539038"></a>
 
@@ -4026,20 +4040,22 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), in
 > | Natural Hazards Insurance Act 2023 | 147 | Authorised person may obtain and execute warrant to enter dwelling or marae for purposes of obtaining information | Subpart 3 |
 > |  | 149 | Power to enter if investigating offence | All (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815) and [subpart 8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883)) |
 
-**Legislative history**
+**Notes**
 
-2022-03-16 Introduction (Bill 113–1)
+### 1 General
 
-2022-03-30 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Natural Hazards Insurance Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-09-30 Reported from Finance and Expenditure Committee (Bill 113–2)
+### 2 Legal status
 
-2022-11-15 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-12-08 Committee of the whole House (Bill 113–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-02-21 Third reading
+### 3 Editorial and format changes
 
-2023-02-27 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Treasury.
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
