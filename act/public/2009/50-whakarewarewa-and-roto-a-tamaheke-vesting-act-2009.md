@@ -9,9 +9,9 @@ assent: "2009-11-06"
 
 # Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 6 November 2009
 
@@ -205,16 +205,20 @@ This Act binds the Crown.
 
 #### 9 Application of other enactments
 
-(1) [Section 11](#DLM1569951) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 (which relate to subdivisions and reclamations) do not apply to—
-
-- (a) the vesting of the fee simple estate in the Southern Arikikapakapa Reserve under this Part; or
-- (b) any matter incidental to, or required for the purpose of, that vesting.
+(1) *\[Repealed\]*
 
 (2) The vesting of the fee simple estate in the Southern Arikikapakapa Reserve under this Part does not—
 
 - (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
 - (b) affect other rights to subsurface minerals; or
-- (c) limit the rights and obligations of the Crown or of a local authority in respect of geothermal energy (as defined by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) under any enactment or rule of law.
+- (c) limit the rights and obligations of the Crown or of a local authority in respect of geothermal energy (as defined by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023) under any enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(2)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1569949"></a>
 
@@ -475,7 +479,7 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
 
 (2) The Minister of Māori Affairs must give the certificate required by subsection (1)(c) if he or she is satisfied that the subdivision and transfer complies with the conditions set out in the vesting deed, but no more than 1 certificate may be given for the purposes of this section.
 
-(3) If this section applies, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to the subdivision and transfer or to any matter incidental to or required for the purpose of it.
+(3) If this section applies, [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to the subdivision and transfer or to any matter incidental to or required for the purpose of it.
 
 (4) However, the subdivision and transfer may not take place unless the Minister of Conservation consents in writing to the transfer.
 
@@ -496,6 +500,12 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
 (7) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way that may be required for the purposes of the subdivision and transfer.
 
 (8) Nothing in this section affects or limits the application of any enactment or rule of law to a subdivision of a relevant Reserve if this section does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM1569979"></a>
 
@@ -775,6 +785,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
