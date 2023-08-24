@@ -9,9 +9,9 @@ assent: "1966-10-18"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 19 October 1966
 
@@ -322,7 +322,7 @@ Except as provided in [section 3BA](#DLM380005), nothing in this Act shall be co
 An airport operated or managed by an airport authority which is not a local authority shall—
 
 - (a) *\[Repealed\]*
-- (b) for the purposes of the Public Works Act 1981, be deemed to be a Government work.
+- (b) for the purposes of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), be deemed to be a Government work.
 
 <details><summary>Amendment history</summary>
 
@@ -477,7 +477,7 @@ provided that no lessee shall erect or make structural alterations to any buildi
 
 (7) In the exercise of any of the powers conferred by this section, any airport authority shall ensure that the granting of any lease, or the erection, alteration, or removal of any building, equipment, or appurtenances under any lease, or the construction of any road or access-way, or the subdivision of any land for the purposes of this section, shall not affect the safe operation of aircraft on or over the airport and, in this respect, shall consult with and have regard to the directions of the Civil Aviation Authority of New Zealand.
 
-(8) The provisions of [Parts 8 to 12](../1981/35-public-works-act-1981.md#DLM47308) of the Public Works Act 1981, [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, and [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 shall not apply to the subdivision of any airport under the provisions of this section or to the laying out of any access roads to the land so subdivided.
+(8) The provisions of [Parts 8 to 12](../1981/35-public-works-act-1981.md#DLM47308) of the Public Works Act 1981, [Part 21](../1974/66-local-government-act-1974.md#DLM420324) of the Local Government Act 1974, and [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 shall not apply to the subdivision of any airport under the provisions of this section or to the laying out of any access roads to the land so subdivided.
 
 (9) *\[Repealed\]*
 
@@ -486,6 +486,7 @@ provided that no lessee shall erect or make structural alterations to any buildi
 - Section 6(6): amended, on 1 July 1997, pursuant to [section 18](../1996/99-arbitration-act-1996.md#DLM405708) of the Arbitration Act 1996 (1996 No 99).
 - Section 6(7): amended, on 1 February 1998, by [section 7](../1996/93-airport-authorities-amendment-act-1996.md#DLM403223) of the Airport Authorities Amendment Act 1996 (1996 No 93).
 - Section 6(8): replaced, on 23 July 1993, by section 2(1) of the Airport Authorities Amendment Act 1993 (1993 No 72).
+- Section 6(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6(8): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 6(9): repealed, on 26 November 1998, by [section 5](../1997/90-airport-authorities-amendment-act-1997.md#DLM417063) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 
@@ -777,6 +778,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 89](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506595)
 
