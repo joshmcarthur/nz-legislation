@@ -9,9 +9,9 @@ assent: "2018-12-18"
 
 # New Plymouth District Council (Waitara Lands) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/local/2018/2/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/local/2018/2/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 18 December 2018
 
@@ -151,7 +151,7 @@ The purposes of this Act are to—
 
 **East Beach River Mouth** means that part of the Vested Land described by that name in [Part 2](#LMS133077) of Schedule 3
 
-**Former Borough Land** means the land described in [subparts 2, 3, and 4 of Part 1](#DLM6961869) of Schedule 3
+**Former Borough Land** means the land described in [subparts 2](#DLM6961872), [3](#DLM6961874), and [4](#DLM6961876) of Part 1 of Schedule 3
 
 **Fund** means the fund established by [section 36](#DLM6961824)
 
@@ -171,7 +171,7 @@ The purposes of this Act are to—
 
 **Manukorihi Hapū Charitable Trust** means the incorporated trust of that name created by trust deed dated 4 December 2018 and incorporated under the [Charitable Trusts Act 1957](../../public/1957/18-charitable-trusts-act-1957.md#DLM308795), number 2723132
 
-**Portfolio Land** means the land described in [subpart 5 of Part 1](#DLM6961869) of Schedule 3
+**Portfolio Land** means the land described in [subpart 5](#DLM6961878) of Part 1 of Schedule 3
 
 **registered valuer** has the same meaning as in [section 2](../../public/1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948
 
@@ -187,7 +187,7 @@ The purposes of this Act are to—
 
 **Waitara Endowment Land** means,—
 
-- (a) subject to paragraph (b), the land described in [subparts 1 to 4 of Part 1](#DLM6961869) of Schedule 3:
+- (a) subject to paragraph (b), the land described in [subparts 1 to 4](#DLM6961870) of Part 1 of Schedule 3:
 - (b) in [Part 3](#DLM6961808), [subpart 2](#DLM6961815) of Part 4, and [section 53](#DLM6961835), the land described in paragraph (a) and the Portfolio Land
 
 **Waitara hapū** means Manukorihi hapū and Otaraua hapū of Te Atiawa (within the meaning of [section 13](../../public/2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460112) of the Te Atiawa Claims Settlement Act 2016)
@@ -612,7 +612,7 @@ This Act binds the Crown.
 
 (1) This Part does not prevent the Council from entering into an agreement to sell the fee simple estate in any Waitara Endowment Land to a person other than the lessee (if any) of that land before the Council receives a notice from the lessee under [section 24(1)(a)](#DLM6961811).
 
-(2) Before selling the fee simple estate in any Waitara Endowment Land to any person other than the lessee of that land, the Council must seek and have particular regard to the views of the lessee (if any), Te Kōwhatu Tū Moana, and, in relation to that part of the Waitara Endowment Land that is described in [subpart 1 of Part 1](#DLM6961869) of Schedule 3, TRC.
+(2) Before selling the fee simple estate in any Waitara Endowment Land to any person other than the lessee of that land, the Council must seek and have particular regard to the views of the lessee (if any), Te Kōwhatu Tū Moana, and, in relation to that part of the Waitara Endowment Land that is described in [subpart 1](#DLM6961870) of Part 1 of Schedule 3, TRC.
 
 (3) If a party whose views are sought under subsection (2) fails to provide its views before the day that is 30 working days after the date on which they were sought, the Council may proceed with the proposed sale on the basis that the party has no views on the matter.
 
@@ -690,7 +690,7 @@ This Part does not prevent the Council from exercising its rights and powers as 
 (2) The accumulated income is allocated as follows:
 
 - (a) one-third of the accumulated income, less any historical hapū costs, is payable to the Hapū Land Fund:
-- (b) half of the income that has been derived from that part of the Waitara Endowment Land that is described in [subpart 1 of Part 1](#DLM6961869) of Schedule 3, less any historical TRC costs, is payable to TRC:
+- (b) half of the income that has been derived from that part of the Waitara Endowment Land that is described in [subpart 1](#DLM6961870) of Part 1 of Schedule 3, less any historical TRC costs, is payable to TRC:
 - (c) the balance of the accumulated income, less any historical Council costs that have not already been paid out of the accumulated income and remain outstanding on the commencement of this Act, is payable to the Waitara Perpetual Community Fund.
 
 (3) In this section,—
@@ -1200,15 +1200,22 @@ The Council must—
 
 <a id="DLM6961835"></a>
 
-#### 53 Application of Resource Management Act 1991
+#### 53 Application of Natural and Built Environment Act 2023
 
-[Section 11](../../public/1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
+[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to—
 
 - (a) the vesting of the Vested Land under [section 8](#DLM6961786); or
 - (b) the transfer of a Council transfer property under [section 12](#LMS121780); or
 - (c) the transfer of a Crown transfer property under [section 16](#LMS130268); or
 - (d) any transfer of Waitara Endowment Land to a lessee under [Part 3](#DLM6961808); or
 - (e) any matter incidental to, or required to give effect to, any vesting or transfer contemplated by any of paragraphs (a) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 53 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 53: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS121835"></a>
 
@@ -2772,5 +2779,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
