@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/206/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 24 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -203,7 +203,7 @@ These regulations come into force on 24 May 2013.
 
 **permit maintenance and consent costs**—
 
-- (a) means payments made to the Crown and other governmental authorities by a permit holder to maintain an exploration permit or a mining permit, or both, including payments made to maintain associated resource consents and costs in relation to the preparation of any environmental impact statement required under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); but
+- (a) means payments made to the Crown and other governmental authorities by a permit holder to maintain an exploration permit or a mining permit, or both, including payments made to maintain associated resource consents and costs in relation to the preparation of any environmental impact statement required under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); but
 - (b) does not mean—
   - (i) cash bonus bid payments; or
   - (ii) costs incurred in purchasing title to an existing exploration permit or mining permit or in purchasing an ownership interest in such a permit; or
@@ -253,6 +253,7 @@ These regulations come into force on 24 May 2013.
 
 - Regulation 4(1) **auditor**: replaced, on 1 April 2014, by [regulation 5(1)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 - Regulation 4(1) **GAAP**: amended, on 1 April 2014, by [regulation 5(2)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
+- Regulation 4(1) **permit maintenance and consent costs** paragraph (a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Regulation 4(1) **PPI**: amended, on 1 September 2022, by [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Regulation 4(1) **specific rate royalty** paragraph (a): amended, on 1 April 2014, by [regulation 5(3)](../2014/56-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md#DLM5939031) of the Crown Minerals (Royalties for Minerals Other than Petroleum) Amendment Regulations 2014 (LI 2014/56).
 
@@ -802,7 +803,13 @@ If restoration costs exceed the net sales revenues in a reporting period, a perm
 
 (4) If there is an operating loss in any of the reporting periods, the operating losses may be carried forward in accordance with [regulation 27](#DLM5211545).
 
-(5) In subclause (1), **ongoing monitoring costs** means the costs related to any ongoing monitoring required from the permit holder under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), the amount of which the chief executive has agreed with the permit holder. In agreeing an amount, any bond or monetary deposit held by a local authority for that purpose may be taken into account.
+(5) In subclause (1), **ongoing monitoring costs** means the costs related to any ongoing monitoring required from the permit holder under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the amount of which the chief executive has agreed with the permit holder. In agreeing an amount, any bond or monetary deposit held by a local authority for that purpose may be taken into account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(5): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM5211805"></a>
 
@@ -1294,6 +1301,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../../../act/public/2022/39-data-and-statistics-act-2022.md#LMS418634)
 
