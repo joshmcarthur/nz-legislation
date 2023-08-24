@@ -10,9 +10,9 @@ gazetted: "2011-10-13"
 
 # Māori Land Court Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 24 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -4297,7 +4297,7 @@ The Māori Land Court of New Zealand
 
 ###### Application
 
-I/We\*, \[*full name(s)*\], apply for an order \[*specify nature of the order sought, and if the application is not under [Te Ture Whenua Maori Act](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), specify details of the Act and section that apply*\].
+I/We\*, \[*full name(s)*\], apply for an order \[*specify nature of the order sought, and if the application is not under [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), specify details of the Act and section that apply*\].
 
 |  |
 | --- |
@@ -5283,7 +5283,7 @@ Sealed:
 
 ### 18 Application to hear and determine representation of class or group of Māori
 
-[9.11](#DLM4072158)
+[r 9.11](#DLM4072158)
 
 [Section 30](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290757), Te Ture Whenua Maori Act 1993
 
@@ -5715,7 +5715,7 @@ I/We\*, \[*full name(s)*\], make application to vest the Māori land interests o
     - (•) the next of kin as set out in questions 10 and 12; or
     - (•) the persons set out in the certificate by administrator ([form 20](#DLM4073167)); or
     - (•) the following persons: \[*specify*\].
-  - (•) the following persons who are entitled in accordance with an agreed arrangement under [section 117(3)(c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291256) of Te Ture Whenua Act 1993: \[*specify*\].
+  - (•) the following persons who are entitled in accordance with an agreed arrangement under [section 117(3)(c)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291256) of Te Ture Whenua Maori Act 1993: \[*specify*\].
 - (23) I am an administrator/We are administrators\* of this estate. Yes/No\*
 
   |  |
@@ -6197,7 +6197,7 @@ The grounds on which I make this application are that—
 
 - the life tenant/joint tenant\* died on \[*date*\].
 - I wish/the life tenant wishes\* to surrender the life interest.
-- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by [section 2(d)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property Relationships Act 1976\*.
+- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by [section 2(d)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property (Relationships) Act 1976\*.
 
   |  |
   | --- |
@@ -7148,7 +7148,7 @@ I/We\*, \[*full name(s)*\], apply to the Court to constitute a whānau trust in 
 
   **Note**: Care must be taken in selecting the tupuna as the beneficiaries of the trust are the descendants of that tupuna. If an applicant is forming a trust for his or her children, his or her name should be the tupuna name.
 
-- (3) [Section 218](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291892) of Te Ture Wheua Maori Act 1993 contains a list of Māori community purposes to which income from the whānau trust may be applied if provision is made in the trust order. Do you want discretionary power included in your trust order to allow income to be applied to Māori community purposes? Yes/No\*
+- (3) [Section 218](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291892) of Te Ture Whenua Maori Act 1993 contains a list of Māori community purposes to which income from the whānau trust may be applied if provision is made in the trust order. Do you want discretionary power included in your trust order to allow income to be applied to Māori community purposes? Yes/No\*
 
   |  |
   | --- |
@@ -7560,7 +7560,7 @@ Name(s) of applicant(s):
 
   If **yes**, specify the certificate of title:
 
-- (5) Is this partition intended to be a hapū partition in terms of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)? Yes/No\*
+- (5) Is this partition intended to be a hapū partition in terms of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)? Yes/No\*
 
   |  |
   | --- |
@@ -7633,6 +7633,12 @@ Address:
 - Consent of committee of management of Māori incorporation (if applicable)
 - Consent of lessees (where applicable)
 - Copy of current roll valuation or valuation by a registered valuer
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 39: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM4073187"></a>
 
@@ -8365,7 +8371,7 @@ The applicant must serve a copy of the application on all other parties to the d
 
 ###### Details of dispute
 
-- (4) I am/We are\* a party to a dispute under the [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463) (the Act).
+- (4) I am/We are\* a party to a dispute under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463) (the Act).
 
   |  |
   | --- |
@@ -8665,7 +8671,7 @@ Address of witness:
 
   - proceedings under [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
   - proceedings under the [Maori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md#DLM311463):
-  - proceedings under the [Maori Commercial Aquaculture Settlement Claims Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
+  - proceedings under the [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
 - (2) Special aid funding is sought to cover my/our\* reasonable out-of-pocket expenses <sup>†</sup>*and the reasonable fees of my/our\* lawyer*.
 
   |  |
@@ -8823,6 +8829,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
