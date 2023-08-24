@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 24 August 2023
 
 **Former title:** Building Code
 
@@ -359,9 +359,9 @@ In this building code unless the context otherwise requires, words shall have th
   - (a) subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and is comprised in one certificate of title or for which one certificate of title could be issued under that Act; or
   - (b) not subject to that Act and was acquired by its owner under one instrument of conveyance.
 - (2) For the purpose of subsection (1), the subdivision shown on the survey plan referred to in that subsection is:
-  - (a) the subdivision approved by way of a subdivision consent granted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); or
+  - (a) the subdivision approved by way of a subdivision consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
   - (b) the subdivision allowed or granted under any other Act.
-- (3) For the purposes of subsection (1), an *allotment* shall be deemed to be a continuous area of land notwithstanding that part of it is physically separated from any other part by a road or in any other manner whatsoever, unless the division of the *allotment* into such parts has been allowed by a subdivision consent granted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or a subdivision approval under any former enactment relating to the subdivision of land
+- (3) For the purposes of subsection (1), an *allotment* shall be deemed to be a continuous area of land notwithstanding that part of it is physically separated from any other part by a road or in any other manner whatsoever, unless the division of the *allotment* into such parts has been allowed by a subdivision consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or a subdivision approval under any former enactment relating to the subdivision of land
 
 **alter**, in relation to a *building*, includes to rebuild, re-erect, repair, enlarge and extend; and **alteration** has a corresponding meaning
 
@@ -458,7 +458,7 @@ In this building code unless the context otherwise requires, words shall have th
 
 **construct** in relation to a *building*, includes to build, erect, prefabricate, and relocate; and **construction** has a corresponding meaning
 
-**contaminant** has the meaning ascribed to it by the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
+**contaminant** has the meaning ascribed to it by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **Department of Conservation** means the department of State established by [section 5](../../../act/public/1987/65-conservation-act-1987.md#DLM104080) of the Conservation Act 1987
 
@@ -665,7 +665,7 @@ and includes any road
 
 **surface water** all naturally occurring water, other than sub-surface water, which results from rainfall on the site or water flowing onto the site, including that flowing from a *drain*, stream, river, lake or sea
 
-**territorial authority** has the meaning ascribed to it by [section 2](../../../act/public/1974/66-local-government-act-1974.md#DLM415539) of the Local Government Act 1974; and includes any organisation which is authorised to permit structures pursuant to [section 12(1)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991
+**territorial authority** has the meaning ascribed to it by [section 2](../../../act/public/1974/66-local-government-act-1974.md#DLM415539) of the Local Government Act 1974; and includes any organisation which is authorised to permit structures pursuant to [section 23(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **thermal resistance** the resistance to heat flow of a given component of a *building element*. It is equal to the air temperature difference (°C) needed to produce unit heat flux (W/m<sup>2</sup>) through unit area (m<sup>2</sup>) under steady conditions. The units are °Cm<sup>2</sup>/W
 
@@ -684,6 +684,8 @@ and includes any road
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause A2 **allotment** paragraph (2)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause A2 **allotment** paragraph (3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1 clause A2 **approved temperature data**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **backcountry hut**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **backcountry hut sleeping area**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
@@ -706,6 +708,7 @@ and includes any road
 - Schedule 1 clause A2 **combustible building materials**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **combustion appliance**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **concealed space**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **contaminant**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1 clause A2 **cool location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day total**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
@@ -744,6 +747,7 @@ and includes any road
 - Schedule 1 clause A2 **safe path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **smoke separation**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **specified features**: inserted, on 21 June 2007, by [regulation 6(2)](../2007/124-building-amendment-regulations-2007.md#DLM436835) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause A2 **territorial authority**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1 clause A2 **thermal resistance**: amended, on 29 December 2000, by regulation 3(4) of the Building Amendment Regulations 2000 (SR 2000/119).
 - Schedule 1 clause A2 **total wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **unprotected area**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
@@ -1085,12 +1089,13 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 | **Functional requirement** |  |
 | - (E1.2) *Buildings* and *sitework* shall be constructed in a way that protects people and *other property* from the adverse effects of *surface water*. |  |
 | **Performance** |  |
-| - (E1.3.1) Except as otherwise required under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) for the protection of other property, *surface water*, resulting from an event having a 10% probability of occurring annually and which is collected or concentrated by *buildings* or *sitework*, shall be disposed of in a way that avoids the likelihood of damage or nuisance to *other property*. |  |
+| - (E1.3.1) Except as otherwise required under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the protection of other property, *surface water*, resulting from an event having a 10% probability of occurring annually and which is collected or concentrated by *buildings* or *sitework*, shall be disposed of in a way that avoids the likelihood of damage or nuisance to *other property*. |  |
 | - (E1.3.2) *Surface water*, resulting from an event having a 2% probability of occurring annually, shall not enter *buildings*. | Performance E1.3.2 shall apply only to *housing*, *communal residential* and *communal non-residential buildings*. |
 | - (E1.3.3) Drainage systems for the disposal of *surface water* shall be constructed to:<br>- (a) convey *surface water* to an appropriate *outfall* using gravity flow where possible,<br>- (b) avoid the likelihood of blockages,<br>- (c) avoid the likelihood of leakage, penetration by roots, or the entry of ground water where pipes or lined channels are used,<br>- (d) provide reasonable access for maintenance and clearing blockages,<br>- (e) avoid the likelihood of damage to any *outfall*, in a manner acceptable to the *network utility operator*, and<br>- (f) avoid the likelihood of damage from superimposed loads or normal ground movements. |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause E1.3.1: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1 clause E1.3.1: amended, on 3 January 2002, by regulation 3(7) of the Building Amendment Regulations 2001 (SR 2001/374).
 - Schedule 1 clause E1.3.1: amended, on 22 December 1994, by regulation 4 of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause E1.3.2: amended, on 3 January 2002, by regulation 3(8) of the Building Amendment Regulations 2001 (SR 2001/374).
@@ -1620,12 +1625,13 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 | - (G13.3.1) The *plumbing system* shall be constructed to:<br>- (a) convey *foul water* from *buildings* to a drainage system,<br>- (b) avoid the likelihood of blockage and leakage,<br>- (c) avoid the likelihood of foul air and gases entering *buildings*, and<br>- (d) provide reasonable access for maintenance and clearing blockages. |  |
 | - (G13.3.2) The drainage system shall:<br>- (a) convey *foul water* to an appropriate *outfall*,<br>- (b) be constructed to avoid the likelihood of blockage,<br>- (c) be supported, jointed and protected in a way that will avoid the likelihood of penetration of roots or the entry of ground water,<br>- (d) be provided with reasonable access for maintenance and clearing blockages,<br>- (e) be ventilated to avoid the likelihood of foul air and gases accumulating in the drainage system and *sewer*, and<br>- (f) be constructed to avoid the likelihood of damage from superimposed loads or normal ground movement. |  |
 | - (G13.3.3) Where a *sewer* connection is available, the drainage system shall be connected to the *sewer*, and the connection shall be made in a manner that avoids damage to the *sewer* and is to the approval of the *network utility operator*. |  |
-| - (G13.3.4) If no *sewer* is available, facilities for the storage, treatment, and disposal of *foul water* must be constructed—<br>- (a) with *adequate* capacity for the volume of *foul water* and the frequency of disposal; and<br>- (b) with *adequate* vehicle access for collection if required; and<br>- (c) to avoid the likelihood of contamination of any potable water supplies in compliance with [Clause G12](#DLM164987) **Water supplies**; and<br>- (d) to avoid the likelihood of contamination of soils, ground water, and waterways except as permitted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and<br>- (e) from materials that are impervious both to the *foul water* for which disposal is required, and to water; and<br>- (f) to avoid the likelihood of blockage and leakage; and<br>- (g) to avoid the likelihood of foul air and gases accumulating within or entering into *buildings*; and<br>- (h) to avoid the likelihood of unauthorised access by people; and<br>- (i) to permit easy cleaning and maintenance; and<br>- (j) to avoid the likelihood of damage from superimposed loads or normal ground movement; and<br>- (k) if those facilities are buried underground, to resist hydrostatic uplift pressures. |  |
+| - (G13.3.4) If no *sewer* is available, facilities for the storage, treatment, and disposal of *foul water* must be constructed—<br>- (a) with *adequate* capacity for the volume of *foul water* and the frequency of disposal; and<br>- (b) with *adequate* vehicle access for collection if required; and<br>- (c) to avoid the likelihood of contamination of any potable water supplies in compliance with [Clause G12](#DLM164987) **Water supplies**; and<br>- (d) to avoid the likelihood of contamination of soils, ground water, and waterways except as permitted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and<br>- (e) from materials that are impervious both to the *foul water* for which disposal is required, and to water; and<br>- (f) to avoid the likelihood of blockage and leakage; and<br>- (g) to avoid the likelihood of foul air and gases accumulating within or entering into *buildings*; and<br>- (h) to avoid the likelihood of unauthorised access by people; and<br>- (i) to permit easy cleaning and maintenance; and<br>- (j) to avoid the likelihood of damage from superimposed loads or normal ground movement; and<br>- (k) if those facilities are buried underground, to resist hydrostatic uplift pressures. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause G13.2: substituted, on 21 June 2007, by [regulation 7(1)](../2007/124-building-amendment-regulations-2007.md#DLM436850) of the Building Amendment Regulations 2007 (SR 2007/124).
 - Schedule 1 clause G13.3.4: substituted, on 21 June 2007, by [regulation 7(2)](../2007/124-building-amendment-regulations-2007.md#DLM436850) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause G13.3.4(d): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1641,11 +1647,12 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 | - (G14.2) *Buildings*, in which industrial liquid waste is generated shall be provided with *adequate* spaces and facilities for the safe and hygienic collection, holding, treatment and disposal of the waste. |  |
 | **Performance** |  |
 | - (G14.3.1) Industrial liquid waste shall be conveyed to storage containers and within disposal systems in a way which will:<br>- (a) transfer wastes from *buildings* safely and hygienically,<br>- (b) avoid the likelihood of blockage and leakage,<br>- (c) avoid the likelihood of foul air and gases entering *buildings*, and<br>- (d) provide reasonable access for clearing of blockages. |  |
-| - (G14.3.2) Facilities for the storage, treatment, and disposal of industrial liquid waste must be constructed—<br>- (a) with *adequate* capacity for the volume of waste and the frequency of disposal; and<br>- (b) with *adequate* vehicle access for collection if required; and<br>- (c) to avoid the likelihood of contamination of any potable water supplies in compliance with [Clause G12](#DLM164987) **Water supplies**; and<br>- (d) to avoid the likelihood of contamination of soils, ground water, and waterways except as permitted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and<br>- (e) from materials that are impervious both to the waste for which disposal is required, and to water; and<br>- (f) to avoid the likelihood of blockage and leakage; and<br>- (g) to avoid the likelihood of foul air and gases accumulating within or entering into *buildings*; and<br>- (h) to avoid the likelihood of unauthorised access by people; and<br>- (i) to permit easy cleaning and maintenance; and<br>- (j) to avoid the likelihood of damage from superimposed loads or normal ground movement; and<br>- (k) if those facilities are buried underground, to resist hydrostatic uplift pressures. |  |
+| - (G14.3.2) Facilities for the storage, treatment, and disposal of industrial liquid waste must be constructed—<br>- (a) with *adequate* capacity for the volume of waste and the frequency of disposal; and<br>- (b) with *adequate* vehicle access for collection if required; and<br>- (c) to avoid the likelihood of contamination of any potable water supplies in compliance with [Clause G12](#DLM164987) **Water supplies**; and<br>- (d) to avoid the likelihood of contamination of soils, ground water, and waterways except as permitted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and<br>- (e) from materials that are impervious both to the waste for which disposal is required, and to water; and<br>- (f) to avoid the likelihood of blockage and leakage; and<br>- (g) to avoid the likelihood of foul air and gases accumulating within or entering into *buildings*; and<br>- (h) to avoid the likelihood of unauthorised access by people; and<br>- (i) to permit easy cleaning and maintenance; and<br>- (j) to avoid the likelihood of damage from superimposed loads or normal ground movement; and<br>- (k) if those facilities are buried underground, to resist hydrostatic uplift pressures. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause G14.3.2: substituted, on 21 June 2007, by [regulation 8](../2007/124-building-amendment-regulations-2007.md#DLM436853) of the Building Amendment Regulations 2007 (SR 2007/124).
+- Schedule 1 clause G14.3.2(d): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1987,6 +1994,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
