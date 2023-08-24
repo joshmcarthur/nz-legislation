@@ -9,9 +9,9 @@ assent: "2017-12-21"
 
 # Christ Church Cathedral Reinstatement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 21 December 2017
 
@@ -544,11 +544,17 @@ The enactments referred to in [section 8](#DLM7504634) are—
 - (e) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
 - (f) the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
 - (g) the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
-- (h) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (h) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (i) an Act that replaces (in whole or in part) an Act referred to in any of paragraphs (a) to (h):
 - (j) an Act specified for the purposes of this schedule in an Order in Council made under [section 19](#DLM7504651):
 - (k) regulations made under an Act referred to in any of paragraphs (a) to (i) or specified under paragraph (j):
 - (l) any plan, programme, bylaw, or rule made under an enactment referred to in any of paragraphs (a) to (k).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 paragraph (h): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM7518408"></a>
 
@@ -575,5 +581,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
