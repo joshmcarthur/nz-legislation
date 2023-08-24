@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2022-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2022
+**Version as at:** 24 August 2023
 
 Patsy Reddy, Governor-General
 
@@ -10135,7 +10135,7 @@ In this subpart, unless the context otherwise requires,—
     - (B) an allotment or parcel for which a separate certificate of title could be issued without the further consent of the relevant local authority; or
   - (ii) 2 or more adjoining legally defined parcels of land held together in 1 certificate of title in such a way that the lots cannot be dealt with separately without the further consent of the relevant local authority; or
   - (iii) 2 or more adjoining certificates of title that are—
-    - (A) subject to a condition imposed under [section 37](../../../act/public/2004/72-building-act-2004.md#DLM306372) of the Building Act 2004 or [section 240](../../../act/public/1991/69-resource-management-act-1991.md#DLM237606) of the Resource Management Act 1991; or
+    - (A) subject to a condition imposed under [section 37](../../../act/public/2004/72-building-act-2004.md#DLM306372) of the Building Act 2004 or [section 628](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
     - (B) held together in such a way that they cannot be dealt with separately without the further consent of the relevant local authority; and
 - (b) contains—
   - (i) for land subdivided under the cross lease or company lease systems (other than strata titles),—
@@ -10150,6 +10150,12 @@ In this subpart, unless the context otherwise requires,—
 **use**, in relation to methyl bromide, includes to apply, discharge, or ventilate methyl bromide
 
 **ventilate**, in relation to methyl bromide, means the release of methyl bromide into the atmosphere, and **ventilation** has a corresponding meaning.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14.32 **site** paragraph (a)(iii)(A): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Quarantine or pre-shipment uses of methyl bromide
 
@@ -19905,6 +19911,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 [Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576398) (SL 2021/372)
 
