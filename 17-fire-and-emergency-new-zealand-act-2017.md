@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2023-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2023
+**Version as at:** 24 August 2023
 
 **Assent:** 11 May 2017
 
@@ -229,7 +229,7 @@ In this Act, unless the context otherwise requires,—
 
 **fire in open air** means fire other than in—
 
-- (a) a fireplace that is located in a building or structure and that complies with any relevant requirement of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the relevant district plan; or
+- (a) a fireplace that is located in a building or structure and that complies with any relevant requirement of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the relevant plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (b) a place or thing, or a type of place or thing, that is—
   - (i) prescribed by regulations made under [section 187](#DLM6888453); or
   - (ii) authorised by FENZ
@@ -370,6 +370,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6 **contract of fire insurance**: replaced, on 6 April 2023, by [section 5](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756117) of the Fire and Emergency New Zealand (Levy) Amendment Act 2023 (2023 No 15).
+- Section 6 **fire in open air** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 6 **relevant fire safety legislation** paragraph (a) replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6 **relevant fire safety legislation** paragraph (b)(vii) amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1405,12 +1406,18 @@ Subsections (2A) and (2B) are repealed: when the Epidemic Preparedness (COVID-19
 
 (5) In this section, **in open air** means other than in—
 
-- (a) a fireplace that is located in a building or structure and that complies with any relevant requirement of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the relevant district plan; or
+- (a) a fireplace that is located in a building or structure and that complies with any relevant requirement of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and the relevant plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (b) a place or thing, or a type of place or thing, that is—
   - (i) prescribed by regulations made under [section 187](#DLM6888453); or
   - (ii) authorised by FENZ.
 
 1977 No 52 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 61(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6888242"></a>
 
@@ -5595,6 +5602,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 [Fire and Emergency New Zealand (Levy) Amendment Act 2023](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756103) (2023 No 15)
 
