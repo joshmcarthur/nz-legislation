@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 24 August 2023
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1211,7 +1211,7 @@ This Act shall bind the Crown.
 
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
-**Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**Environment Court** means the Environment Court continued by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose
 
@@ -1251,7 +1251,7 @@ and, unless repugnant to the context, includes all roads which have been or may 
 
 - Section 43(1) **Chief Surveyor**: repealed, on 30 November 2022, by [section 60(1)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
 - Section 43(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 43(1) **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 43(1) **Environment Court**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 43(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **road** paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
 - Section 43(1) **road** paragraph (d): amended, on 30 November 2022, by [section 60(2)](../2022/75-statutes-amendment-act-2022.md#LMS600146) of the Statutes Amendment Act 2022 (2022 No 75).
@@ -1383,7 +1383,7 @@ and all persons concerned shall be bound by any such order.
 
 (7C) Any appeal from an order or a direction made under subsection (7) must be made to the High Court (even for an order or a direction of the Maori Land Court).
 
-(8) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(8) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 1981 No 35 [s 126](../1981/35-public-works-act-1981.md#DLM47351)
 
@@ -1409,7 +1409,7 @@ and all persons concerned shall be bound by any such order.
 - Section 48(7A): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(7B): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(7C): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 48(8): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 48(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1839,7 +1839,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 (9C) Any appeal from an order or a direction made under subsection (9) must be made to the High Court (even for an order or a direction of the Maori Land Court).
 
-(10) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(10) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (11) Nothing in this section shall divest any territorial authority of the property in any road that may form part of a State highway.
 
@@ -1884,7 +1884,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - Section 61(9A): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(9B): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(9C): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 61(10): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 61(10): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2143,8 +2143,8 @@ Subject to the restrictions specified in this Part and subject to [section 17](#
 - (b) take machinery and vehicles of any kind on to and across any land within the area set out in the notice defining the route of the motorway, and use the machinery and vehicles on that land:
 - (c) make any part of the motorway on and along any part of any road, access way, or service lane:
 - (d) make the motorway on, across, over, or under any road, motorway, access way, service lane, railway, or tramway along the defined route; and alter the level of any road, access way, motorway, service lane, railway, or tramway for that purpose:
-- (e) subject to compliance with the Harbours Act 1950 and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), make the motorway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
-- (f) subject to compliance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
+- (e) subject to compliance with the Harbours Act 1950 and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), make the motorway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
+- (f) subject to compliance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
 - (g) remove or alter any drain or sewer or any pipes, wire, cable, or duct, together with any associated equipment, belonging to any person, within or adjacent to the defined limits of the motorway:
 - (h) make or construct all such buildings, bridges, roads, approaches, and other structures and works in connection with the motorway as the Agency thinks necessary:
 - (i) construct such roads as the Agency thinks desirable for the purpose of giving access to any motorway:
@@ -2158,8 +2158,8 @@ Subject to the restrictions specified in this Part and subject to [section 17](#
 - Section 73: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 73(d): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 73(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 73(f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 73(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 73(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 73(h): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(j): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2588,7 +2588,7 @@ The Agency must at all times ensure that the Auckland Harbour Bridge is adequate
 - (b) which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to [section 96(1)](#DLM175476); or
 - (c) whose administration has passed to the Agency under [section 96(2)](#DLM175476).
 
-(6) Where any land becomes State highway by virtue of [section 238(1)(c)](../1991/69-resource-management-act-1991.md#DLM237298) of the Resource Management Act 1991 and [section 60](#DLM175415), and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
+(6) Where any land becomes State highway by virtue of [section 592(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and [section 60](#DLM175415), and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
 1981 No 35 [s 153](../1981/35-public-works-act-1981.md#DLM47722)
 
@@ -2598,7 +2598,7 @@ The Agency must at all times ensure that the Auckland Harbour Bridge is adequate
 - Section 88(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(5)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 88(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -3482,6 +3482,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 19](../2022/75-statutes-amendment-act-2022.md#LMS600147)
 
