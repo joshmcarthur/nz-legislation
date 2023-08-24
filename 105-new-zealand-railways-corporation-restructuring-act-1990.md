@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # New Zealand Railways Corporation Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 28 August 1990
 
@@ -319,12 +319,13 @@ Notwithstanding any other provision of this Act, Crown land within the meaning o
 
 (2) *\[Repealed\]*
 
-(3) [Section 11(1)](../1991/69-resource-management-act-1991.md#DLM231942) of the Resource Management Act 1991 does not apply in respect of the granting of a lease to a railway operator under subsection (1) unless the land in respect of which the lease is granted is used, or is intended to be used, solely or principally for car parking, or for administration or residential purposes, or for any purpose that is not connected with the operation of a railway.
+(3) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply in respect of the granting of a lease to a railway operator under subsection (1) unless the land in respect of which the lease is granted is used, or is intended to be used, solely or principally for car parking, or for administration or residential purposes, or for any purpose that is not connected with the operation of a railway.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(2): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 12(3): added, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 12(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -568,12 +569,12 @@ the transferee company or the railway operator may sell or otherwise dispose of 
 
 #### 25A Subdivision
 
-(1) Subject to the provisions of this section, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to [section 23](#DLM223118) or [section 24](#DLM223119) or [section 26](#DLM223131), if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
+(1) Subject to the provisions of this section, [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to [section 23](#DLM223118) or [section 24](#DLM223119) or [section 26](#DLM223131), if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
 
 (2) Every transfer or other disposition to which subsection (1) applies, shall be deemed to be subject to a condition that—
 
 - (a) the land being transferred or disposed of shall be held in one certificate of title with the owner's adjoining land; or
-- (b) where subsection (4) applies, a covenant shall be entered into between the owner of the adjoining land and the territorial authority that the land being transferred or disposed of shall not, otherwise than in accordance with a subdivision consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), be transferred, leased, or otherwise disposed of except in conjunction with the owner's adjoining land.
+- (b) where subsection (4) applies, a covenant shall be entered into between the owner of the adjoining land and the territorial authority that the land being transferred or disposed of shall not, otherwise than in accordance with a subdivision consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), be transferred, leased, or otherwise disposed of except in conjunction with the owner's adjoining land.
 
 (3) The Corporation, transferee company, or the railway operator (as the case may be) shall consult with the District Land Registrar as to the practicality of a condition of a kind referred to in subsection (2)(a).
 
@@ -586,7 +587,7 @@ the transferee company or the railway operator may sell or otherwise dispose of 
 
 (6) Where a condition of a kind referred to in subsection (2)(a) has been complied with—
 
-- (a) the separate parcels of land included in the certificate of title in accordance with the condition shall not be capable of being disposed of individually or being held under separate certificates of title, otherwise than in accordance with a subdivision consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (a) the separate parcels of land included in the certificate of title in accordance with the condition shall not be capable of being disposed of individually or being held under separate certificates of title, otherwise than in accordance with a subdivision consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (b) on the issue of a certificate of title, the District Land Registrar shall enter on the certificate of title a memorandum that the land is subject to this subsection.
 
 (7) Every covenant of a kind referred to in subsection (2)(b) shall be in writing, be signed by the owner of the adjoining land, have affixed to it the common seal of the territorial authority, and be deemed—
@@ -615,7 +616,7 @@ the land being transferred or disposed of shall be deemed to be and always to ha
 
 (12) For the purposes of this section—
 
-**allotment** has the same meaning as in [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+**allotment** has the same meaning as in [section 575](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **amalgamated** means amalgamated pursuant to a condition under subsection (3)
 
@@ -624,6 +625,10 @@ the land being transferred or disposed of shall be deemed to be and always to ha
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 23 July 1993, by section 3 of the New Zealand Railways Corporation Restructuring Amendment Act 1993 (1993 No 79).
+- Section 25A(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 25A(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 25A(6)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 25A(12) **allotment**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 25A(12) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -1015,6 +1020,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
