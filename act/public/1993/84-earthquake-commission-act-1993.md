@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Earthquake Commission Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 10 August 1993
 
@@ -452,13 +452,19 @@ There shall be payable by the Commission to the Crown each year, on such date as
 Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), where a residential building is deemed to be insured under this Act against natural disaster damage, the residential land on which that building is situated shall, while that insurance of the residential building is in force, be deemed to be insured under this Act against natural disaster damage to the amount (exclusive of goods and services tax) which is the sum of, in the case of any particular damage,—
 
 - (a) the value, at the site of the damage, of—
-  - (i) if there is a district plan operative in respect of the residential land, an area of land equal to the minimum area allowable under the district plan for land used for the same purpose that the residential land was being used at the time of the damage; or
+  - (i) if there is a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) operative in respect of the residential land, an area of land equal to the minimum area allowable under that plan for land used for the same purpose that the residential land was being used at the time of the damage; or
   - (ii) an area of land of 4 000 square metres; or
   - (iii) the area of land that is actually lost or damaged—
 
   whichever is the smallest; and
 
 - (b) the indemnity value of any property referred to in paragraphs (d) and (e) of the definition of the term residential land in [section 2(1)](#DLM305973) that is lost or damaged.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM306763"></a>
 
@@ -1687,6 +1693,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
