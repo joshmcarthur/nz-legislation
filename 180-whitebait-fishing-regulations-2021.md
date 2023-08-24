@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Whitebait Fishing Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2023-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2023
+**Version as at:** 24 August 2023
 
 Patsy Reddy, Governor-General
 
@@ -69,9 +69,9 @@ In these regulations, unless the context otherwise requires,—
 
 **fixed fishing gear** means any fishing gear that is set to fish for whitebait, except when used from a licensed structure
 
-**licensed structure** means a structure authorised to be used for the purpose of fishing for whitebait under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
+**licensed structure** means a structure authorised to be used for the purpose of fishing for whitebait under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)—
 
-- (a) by a regional plan or a regional coastal plan; or
+- (a) by a natural and built environment plan; or
 - (b) by a resource consent
 
 **river**, **stream**, **estuary**, or **channel** means the waters of the river, stream, estuary, or channel, as the case may be, and includes all waters that are contained by natural or artificial banks
@@ -93,6 +93,12 @@ In these regulations, unless the context otherwise requires,—
 - (b) the young or fry of the fish commonly called smelt, of which the scientific name is *Retropinna retropinna*
 
 **whitebait net** means any net or part of a net, contrivance, instrument, or device used or capable of being used to fish for whitebait, but does not include a drag net.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **licensed structure**: replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS513940"></a>
 
@@ -604,5 +610,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Whitebait Fishing Regulations 2021 (LI 2021/280): Schedule 1 [clauses 2](#LMS513966), [3](#LMS513967)
