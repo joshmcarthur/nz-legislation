@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 24 August 2023
 
 Silvia Cartwright, Governor-General
 
@@ -206,7 +206,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 (6) A business that is involved in an irrigation scheme is a SIB if—
 
 - (a) the scheme involves a water supply system for the collection and storage or reticulation (or both) of water primarily for agricultural production; and
-- (b) the business has 1 or more resource consents under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) to take (in total) more than 25 million cubic meters of water per year.
+- (b) the business has 1 or more resource consents under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) to take (in total) more than 25 million cubic meters of water per year.
 
 **Business that develops, produces, maintains, or otherwise has access to sensitive information**
 
@@ -225,6 +225,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Regulation 3C: inserted, on 16 June 2020, by [regulation 4](../2020/110-overseas-investment-amendment-regulations-2020.md#LMS345429) of the Overseas Investment Amendment Regulations 2020 (LI 2020/110).
 - Regulation 3C(5A) heading: inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 - Regulation 3C(5A): inserted, on 29 July 2021, by [regulation 5](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500825) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 3C(6)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -456,12 +457,13 @@ In [regulations 13 to 25](#DLM341906), a reference to a numbered clause is a ref
   - (iii) a historic place, or a wāhi tapu area, under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
   - (iv) coastal and marine area subject to customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
   - (v) a historic reserve, or a scenic reserve, nature reserve, or scientific reserve, under any of [sections 18 to 21](../../../act/public/1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977:
-- (g) whether that parcel of land contains an area or areas that is or are contaminated land (as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991):
+- (g) whether that parcel of land contains an area or areas that is or are contaminated land (as defined in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023):
 - (h) whether that parcel of land contains an area or areas that is or are, or is or are likely to be, subject to 1 or more natural hazards (as defined in [section 71(3)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 13(2)(g): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -5620,6 +5622,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 [Overseas Investment Amendment Regulations 2023](../2023/154-overseas-investment-amendment-regulations-2023.md#LMS857147) (SL 2023/154)
 
