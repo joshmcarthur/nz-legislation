@@ -9,9 +9,9 @@ assent: "1993-06-25"
 
 # Housing Assets Transfer Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 25 June 1993
 
@@ -159,7 +159,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 (3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in Kāinga Ora–Homes and Communities pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
-(4) The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any other enactment relating to land.
+(4) The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or any other enactment relating to land.
 
 (5) Where, by virtue of this Act, any land vests in Kāinga Ora–Homes and Communities, the land shall vest in Kāinga Ora–Homes and Communities for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in Kāinga Ora–Homes and Communities.
 
@@ -176,6 +176,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 - Section 7(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 7(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 7(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(6): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -392,6 +393,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
