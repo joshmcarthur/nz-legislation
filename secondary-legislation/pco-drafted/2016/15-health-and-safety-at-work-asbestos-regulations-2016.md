@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Asbestos) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 24 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1035,12 +1035,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 471
 (1) Subject to subclauses (2), (3), and (4), an asbestos removalist must ensure that asbestos waste—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose under a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (2) An asbestos removalist must ensure that any equipment (including personal protective equipment) used in asbestos removal work and contaminated with asbestos—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose under a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the asbestos removalist must ensure that the clothing—
 
@@ -1060,6 +1060,13 @@ Model Work Health and Safety Regulations 2011 (Aust) r 471
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 472
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 40(2)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6729269"></a>
 
@@ -1395,12 +1402,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 483
 (1) Subject to subclauses (2), (3), and (4), a PCBU for which asbestos-related work is carried out must ensure that asbestos waste—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose under a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (2) The PCBU must ensure that equipment (including personal protective equipment) used in asbestos-related work and contaminated with asbestos—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose under a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the PCBU must ensure that the clothing—
 
@@ -1420,6 +1427,13 @@ Model Work Health and Safety Regulations 2011 (Aust) r 483
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 484
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 53(2)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6729217"></a>
 
@@ -1536,7 +1550,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 491
 - (f) if the applicant is an individual,—
   - (i) a declaration as to whether the applicant has ever been convicted or found guilty of any offence under the Act or regulations, under a former Act, or under any corresponding law; and
   - (ii) details of any conviction or finding of guilt declared under subparagraph (i); and
-  - (iii) a declaration as to whether the applicant has been convicted or found guilty of any offence in relation to the unlawful disposal of hazardous waste under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iii) a declaration as to whether the applicant has been convicted or found guilty of any offence in relation to the unlawful disposal of hazardous waste under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
   - (iv) details of any conviction or finding of guilt declared under subparagraph (iii); and
   - (v) a declaration as to whether the applicant has ever entered into an enforceable undertaking under the Act or under any corresponding law; and
   - (vi) details of any enforceable undertaking declared under subparagraph (v); and
@@ -1552,6 +1566,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 491
 - (i) in the case of an asbestos assessor licence, the additional information referred to in [regulation 62](#DLM6729279).
 
 Model Work Health and Safety Regulations 2011 (Aust) r 492
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(2)(f)(iii): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM6729286"></a>
 
@@ -1685,7 +1705,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 499
 (1) For the purposes of [regulation 64(2)(d) and (e)](#DLM6729220), WorkSafe must have regard to all relevant matters, including the following:
 
 - (a) any offence under the Act or regulations, under a former Act, or under a corresponding law of which the applicant has been convicted or found guilty:
-- (b) any offence in relation to the unlawful disposal of hazardous waste under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) of which the applicant has been convicted or found guilty:
+- (b) any offence in relation to the unlawful disposal of hazardous waste under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of which the applicant has been convicted or found guilty:
 - (c) any enforceable undertaking the applicant has entered into under the Act or a corresponding law:
 - (d) in relation to any equivalent licence applied for or held by the applicant under the Act or these regulations or other regulations made under the Act or under a corresponding law,—
   - (i) any refusal to grant the licence; and
@@ -1702,6 +1722,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 500
 
 <details><summary>Amendment history</summary>
 
+- Regulation 67(1)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Regulation 67(2): amended, on 15 May 2017, by [regulation 9](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193614) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
 
 </details>
@@ -2441,25 +2462,29 @@ Until 4 April 2018, the holder of an asbestos removal licence applying under [re
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety at Work (Asbestos) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety at Work (Asbestos) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../../../act/public/2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
