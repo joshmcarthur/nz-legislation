@@ -10,9 +10,9 @@ gazetted: "2001-09-12"
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2023-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 June 2023
+**Version as at:** 24 August 2023
 
 Silvia Cartwright, Governor-General
 
@@ -54,7 +54,7 @@ These rules come into force on the day after the date of their notification in t
 
 **bottom trawling** means trawling or dredging for aquatic life using a trawl net or dredge that is designed to come into contact with, and be dragged along, the seabed
 
-**certificate of compliance** has the meaning given by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**certificate of compliance** has the meaning given by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **costs** includes both direct and indirect costs
 
@@ -95,7 +95,7 @@ These rules come into force on the day after the date of their notification in t
 - (a) protected under the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813) or the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110); and
 - (b) taken as non-targeted species by commercial fishers
 
-**resource consent** has the meaning given by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**resource consent** has the meaning given by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **shellfish fisheries resources** does not include cockles, paua, pipis, rock lobster, or tuatua
 
@@ -109,12 +109,14 @@ These rules come into force on the day after the date of their notification in t
 
 - Rule 3(1) **bottom trawling**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
 - Rule 3(1) **certificate of compliance**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 3(1) **certificate of compliance**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Rule 3(1) **coastal permit**: revoked, on 1 July 2022, by [rule 4(2)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 3(1) **deepwater benthic research**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
 - Rule 3(1) **fish-farm licence**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 3(1) **monitored vessel**: inserted, on 22 June 2023, by [rule 4](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823077) of the Fisheries (Cost Recovery) Amendment Rules 2023 (SL 2023/105).
 - Rule 3(1) **registered fish farmer**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
 - Rule 3(1) **resource consent**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 3(1) **resource consent**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -490,6 +492,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 [Fisheries (Cost Recovery) Amendment Rules 2023](../2023/105-fisheries-cost-recovery-amendment-rules-2023.md#LMS823069) (SL 2023/105)
 
