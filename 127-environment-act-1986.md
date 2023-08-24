@@ -9,17 +9,17 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 24 August 2023
 
 **Assent:** 18 December 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) any Act specified in the [Schedule](#DLM99782):
 - (b) any regulation, rule, Order in Council, Proclamation, notice, or bylaw in force under any of those Acts:
-- (c) any operative regional plan or district plan or proposed plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)—
+- (c) any plan or proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 and which it is necessary to obtain before the lawful commencement of any undertaking or activity which may affect the environment
 
@@ -101,7 +101,7 @@ and which it is necessary to obtain before the lawful commencement of any undert
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **consent** paragraph (c): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 2 **consent** paragraph (c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2 **contaminant**: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **environment** paragraph (a): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **environment** paragraph (c): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -571,7 +571,9 @@ The Ministry shall have the following functions:
   - (iii) ways of ensuring that effective provision is made for public participation in environmental planning and policy formulation processes in order to assist decision making, particularly at the regional and local level:
 - (b) to solicit and obtain information from any source, and to conduct and supervise research, so far as it is necessary for the formulation of advice to the Government on environmental policies:
 - (c) to provide the Government, its agencies, and other public authorities with advice on—
-  - (i) the application, operation, and effectiveness of the Acts specified in the [Schedule](#DLM99782) in relation to the achievement of the objectives of this Act:
+  - (i) the application, operation, and effectiveness of the following Acts in relation to the achievement of the objectives of this Act:
+    - (A) the Acts specified in the [Schedule](#DLM99782):
+    - (B) the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md):
   - (ii) procedures for the assessment and monitoring of environmental impacts:
   - (iii) pollution control and the co-ordination of the management of pollutants in the environment:
   - (iv) the identification and likelihood of natural hazards and the reduction of the effects of natural hazards:
@@ -583,6 +585,7 @@ The Ministry shall have the following functions:
 
 <details><summary>Amendment history</summary>
 
+- Section 31(c)(i): replaced, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
 - Section 31(g): added, on 1 August 2003, by [section 53](../2002/40-climate-change-response-act-2002.md#DLM160013) of the Climate Change Response Act 2002 (2002 No 40).
 
 </details>
@@ -704,6 +707,8 @@ Iron and Steel Industry Act 1959
 
 [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
+[Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
 [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
 [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500)
@@ -746,6 +751,7 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 - Schedule Maritime Transport Act 1994: inserted, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
 - Schedule Mining Act 1971: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Schedule National Roads Act 1953: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
+- Schedule Natural and Built Environment Act 2023: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule Noise Control Act 1982: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Schedule Pesticides Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Schedule Petroleum Act 1937: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
@@ -762,21 +768,27 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Environment Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Environment Act 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
