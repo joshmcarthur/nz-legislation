@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 31 March 2011
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM3213133"></a>
 
@@ -191,7 +191,7 @@ To avoid doubt, this Act does not affect—
   - (ii) an agreement; and
 - (b) includes a legal entity (whether corporate or unincorporate) or natural person appointed by 1 or more iwi, hapū, or whānau groups to be the representative of that applicant group and to apply for, and hold, an order or enter into an agreement on behalf of the applicant group
 
-**aquaculture activities** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**aquaculture activities** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **chief executive** means the chief executive of Land Information New Zealand
 
@@ -208,7 +208,7 @@ To avoid doubt, this Act does not affect—
 
 **concession** means a concession granted following the process required by [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987
 
-**consent authority** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**consent authority** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **conservation area** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
@@ -267,11 +267,28 @@ To avoid doubt, this Act does not affect—
 - (a) in the case of a recognition order made under [section 98](#DLM3213435), the date on which the order is sealed under [section 113](#DLM3597415); and
 - (b) in the case of an agreement entered into under [section 95](#DLM3213431), the date on which the agreement is brought into effect under [section 96(1)](#DLM3597409)
 
-**environment** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**environment** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**infrastructure** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**environmental limit** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**kaitiakitanga** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**infrastructure** means—
+
+- (a) pipelines that distribute or transmit natural or manufactured gas, petroleum, biofuel, or geothermal energy:
+- (b) a network for the purpose of telecommunication as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001:
+- (c) a network for the purpose of radiocommunications as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989:
+- (d) facilities for the generation of electricity, lines used or intended to be used to convey electricity, and support structures for lines used or intended to be used to convey electricity, excluding facilities, lines, and support structures if a person—
+  - (i) uses them in connection with the generation of electricity for the person's use; and
+  - (ii) does not use them to generate any electricity for supply to any other person:
+- (e) a water supply distribution system, including a system for irrigation:
+- (f) a drainage or sewerage system:
+- (g) structures for transport on land by cycleways, rail, roads, walkways, or any other means:
+- (h) facilities for the loading or unloading of cargo or passengers transported on land by any means:
+- (i) an airport as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966:
+- (j) a navigation installation as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port-related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
+- (l) anything described as a network utility operation in regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the purposes of the definition of network utility operator in that Act
+
+**kaitiakitanga** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **local authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -286,13 +303,40 @@ To avoid doubt, this Act does not affect—
 - (a) means the area that is bounded,—
   - (i) on the landward side, by the line of mean high-water springs; and
   - (ii) on the seaward side, by the outer limits of the territorial sea; and
-- (b) includes the beds of rivers that are part of the coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)); and
+- (b) includes the beds of rivers that are part of the coastal marine area (within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)); and
 - (c) includes the airspace above, and the water space (but not the water) above, the areas described in paragraphs (a) and (b); and
 - (d) includes the subsoil, bedrock, and other matter under the areas described in paragraphs (a) and (b)
 
 **mineral** has the meaning given in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**plan** has the meaning given in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991, and also includes any proposed plan
+**Minister responsible for aquaculture** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, has overall responsibility for aquaculture activities
+
+**national planning framework** means the framework provided for in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**NBEA permission right** means the right held by a customary marine title group under a customary marine title order or agreement as provided for in [sections 66 to 68](#DLM3213382)
+
+**network utility operator** means a person who—
+
+- (a) undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
+- (b) operates or proposes to operate a network for the purpose of—
+  - (i) telecommunication as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; or
+  - (ii) radiocommunications as defined in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989; or
+- (c) is an electricity operator or electricity distributor as defined in [section 2](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992 for the purpose of line function services as defined in that section; or
+- (d) undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
+- (e) undertakes or proposes to undertake a drainage or sewerage system; or
+- (f) constructs, operates, or proposes to construct or operate, a road or railway line; or
+- (g) is an airport authority as defined by the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) for the purposes of operating an airport as defined by that Act; or
+- (h) is a provider of any approach control service within the meaning of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+- (i) is a responsible special purpose vehicle that is constructing or proposing to construct eligible infrastructure; or
+- (j) undertakes or proposes to undertake a project or work prescribed by regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) as a network utility operation for the purposes of the definition of network utility operator in that Act—
+
+and **network facility operation** has a corresponding meaning
+
+**permitted activity** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**permitted activity notice** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**plan** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, and also includes any proposed plan
 
 **planning document** means the document that may be prepared by a customary marine title group under [section 85](#DLM3597401)
 
@@ -301,7 +345,7 @@ To avoid doubt, this Act does not affect—
 - (a) has the same meaning as the definition of existing privilege in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991; and
 - (b) also means prospecting, exploration, and mining permits granted under that Act, and their associated mining operations (within the meaning of [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of that Act)
 
-**proposed plan** has the meaning given in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of the Resource Management Act 1991
+**proposed plan** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **protected customary right** means an activity, use, or practice—
 
@@ -319,25 +363,27 @@ To avoid doubt, this Act does not affect—
 
 **protected customary rights order** means an order of the Court granted in recognition of the protected customary rights of a protected customary rights group in respect of a protected customary rights area and sealed under [section 113](#DLM3597415)
 
-**public notice** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**public notice** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **quota management system** has the meaning given in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **recognition order** means a protected customary rights order or a customary marine title order, as the case requires, made under [section 98(1)](#DLM3213435)
 
-**regional council** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**regional council** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **regional document** has the meaning given in [section 92](#DLM3597403)
+
+**regional planning committee** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**regional spatial strategy** has the meaning given in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023, and includes any draft regional spatial strategy
 
 **register** means the marine and coastal area register that must be kept by the chief executive in accordance with [subpart 3 of Part 4](#DLM3213458)
 
 **Registrar** means the Registrar-General of Land appointed in accordance with [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017
 
-**resource consent** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**resource consent** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **responsible Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of any provision in this Act
-
-**RMA permission right** means the right held by a customary marine title group under a customary marine title order or agreement as provided for in [sections 66 to 68](#DLM3213382)
 
 **road** means—
 
@@ -358,10 +404,14 @@ To avoid doubt, this Act does not affect—
 
 **structure**—
 
-- (a) has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
+- (a) has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (b) includes any breakwater, groyne, mole, or other such structure that is made by people and fixed to land
 
 **taonga tūturu** has the meaning given in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975
+
+**target** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**te Oranga o te Taiao** has the meaning given in [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **territorial authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -373,15 +423,52 @@ To avoid doubt, this Act does not affect—
 
 **warden** means a person appointed under [section 80](#DLM3213404).
 
-(2) In [Schedule 1](#DLM3213506) and elsewhere as the context requires, **effect** has the meaning given in [section 3](../1991/69-resource-management-act-1991.md#DLM231795) of the Resource Management Act 1991.
+(2) In [Schedule 1](#DLM3213506) and elsewhere as the context requires, **effect** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1) **aquaculture activities**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **consent authority**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **environment**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **environmental limit**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **High Court Rules**: repealed, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 9(1) **infrastructure**: replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **kaitiakitanga**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **marine and coastal area**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **Minister responsible for aquaculture**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **national planning framework**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **NBEA permission right**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **network utility operator**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **permitted activity**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **permitted activity notice**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **plan**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **privilege** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) **proposed plan**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **public notice**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **regional council**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **regional planning committee**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **regional spatial strategy**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1) **resource consent**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **RMA permission right**: repealed, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **specified freehold land** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1) **structure** paragraph (a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **target**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(1) **te Oranga o te Taiao**: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 9(2) **effect**: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS903019"></a>
+
+#### 9A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS903387) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -565,7 +652,7 @@ This Act binds the Crown.
 (3A) The regional council must—
 
 - (a) undertake an inquiry under subsection (2); or
-- (b) remove the structure under [section 12(7)](../1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991.
+- (b) remove the structure under [section 23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (3B) The regional council may take action under subsection (3A)(b) if, in the opinion of the council, an inquiry under subsection (2) is not warranted because—
 
@@ -576,8 +663,8 @@ This Act binds the Crown.
 
 (3C) A regional council may determine whether to remove a structure, in whole or in part,—
 
-- (a) in accordance with the provisions of the regional coastal plan; or
-- (b) without complying with any conditions in the regional coastal plan or obtaining a resource consent if, in the council’s opinion, any adverse effects of removing the structure would be no more than minor.
+- (a) in accordance with the provisions of the plan; or
+- (b) without complying with any conditions in the plan or obtaining a resource consent if, in the council’s opinion, any adverse effects of removing the structure would be no more than minor.
 
 (4) Every inquiry under subsection (2) must be undertaken in accordance with regulations made under [section 118](#DLM3213466).
 
@@ -591,8 +678,11 @@ This Act binds the Crown.
 
 - Section 19(3): replaced, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 19(3A): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3A)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 19(3B): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 19(3C): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3C)(a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 19(3C)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -666,7 +756,7 @@ Nothing in this Act limits or affects—
 
 (3) The Registrar may require the deposit of any survey plan necessary for the issue of a record of title under subsection (2)(b).
 
-(4) To avoid doubt, no action taken under this section is subject to [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
+(4) To avoid doubt, no action taken under this section is subject to [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 <details><summary>Amendment history</summary>
 
@@ -677,6 +767,7 @@ Nothing in this Act limits or affects—
 - Section 23(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(4): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -813,7 +904,7 @@ Nothing in this Act limits or affects—
 
 (1) Subsection (2) applies to any reclaimed land that is formed from the common marine and coastal area as a result of a lawful reclamation.
 
-(2) The full legal and beneficial ownership in any reclaimed land to which this subsection applies vests in the Crown absolutely if, after the commencement of this Act, a regional council approves a plan of survey, under [section 245(5)](../1991/69-resource-management-act-1991.md#DLM237630) of the Resource Management Act 1991, in respect of that land.
+(2) The full legal and beneficial ownership in any reclaimed land to which this subsection applies vests in the Crown absolutely if, after the commencement of this Act, a regional council approves a plan of survey, under [section 605](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, in respect of that land.
 
 (3) Subsection (4) applies to reclaimed land that is formed from the common marine and coastal area as a result of an unlawful reclamation.
 
@@ -825,6 +916,12 @@ Nothing in this Act limits or affects—
 (5) A certificate signed under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matter stated in the certificate.
 
 (6) The [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) does not apply to reclaimed land vested by this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213329"></a>
 
@@ -901,7 +998,13 @@ Nothing in this Act limits or affects—
 
 (6) The fees referred to in subsection (5) are recoverable as a debt due to the Crown.
 
-(7) In this section, **network utility operator** and **network utility operation** have the same meanings as in [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
+(7) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 35(7): repealed, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213335"></a>
 
@@ -973,7 +1076,7 @@ Nothing in this Act limits or affects—
 
 - (a) the vesting is in accordance with a determination made under [section 36(1)](#DLM3213335), as varied by any variations under [section 38(3)](#DLM3213337); and
 - (b) any conditions imposed under [section 36(1)(c)](#DLM3213335) have been complied with or that adequate provision has been made to ensure that those conditions will be complied with; and
-- (c) a certificate under [section 245(5)(b)](../1991/69-resource-management-act-1991.md#DLM237630) of the Resource Management Act 1991 has been issued in respect of the reclaimed land.
+- (c) a certificate under [section 605(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 has been issued in respect of the reclaimed land.
 
 (2) Every *Gazette* notice published under subsection (1) must—
 
@@ -992,6 +1095,7 @@ Nothing in this Act limits or affects—
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1)(c): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 39(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 39(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 39(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -1070,7 +1174,7 @@ Nothing in this Act limits or affects—
 
 (4) Before the Minister makes a determination under subsection (3)(c), the Minister must give the customary marine title group a reasonable opportunity to comment on the proposed determination.
 
-(5) If satisfied that a certificate under [section 245(5)(b)](../1991/69-resource-management-act-1991.md#DLM237630) of the Resource Management Act 1991 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
+(5) If satisfied that a certificate under [section 605(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
 
 (6) Every *Gazette* notice published under subsection (5) must—
 
@@ -1084,6 +1188,7 @@ Nothing in this Act limits or affects—
 
 <details><summary>Amendment history</summary>
 
+- Section 43(5): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 43(6)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -1262,20 +1367,26 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (d) that relates to—
   - (i) wildlife within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), or any animals specified in [Schedule 6](../1953/31-wildlife-act-1953.md#DLM278592) of that Act:
   - (ii) marine mammals within the meaning of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110); or
-- (e) that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991).
+- (e) that is based on a spiritual or cultural association, unless that association is manifested by the relevant group in a physical activity or use related to a natural or physical resource (within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023).
 
 (3) An applicant group does not need to have an interest in land in or abutting the specified part of the common marine and coastal area in order to establish protected customary rights.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2)(e): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213363"></a>
 
 #### 52 Scope and effect of protected customary rights
 
-(1) A protected customary right may be exercised under a protected customary rights order or an agreement without a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply in or under [sections 12 to 17](../1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991.
+(1) A protected customary right may be exercised under a protected customary rights order or an agreement without any further approval, including a resource consent, despite any prohibition, restriction, or imposition that would otherwise apply under [sections 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [23 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (2) In exercising a protected customary right, a protected customary rights group is not liable for—
 
-- (a) the payment of coastal occupation charges imposed under [section 64A](../1991/69-resource-management-act-1991.md#DLM233610) of the Resource Management Act 1991; or
-- (b) the payment of royalties for sand and shingle imposed by regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (a) the payment of coastal occupation charges imposed under [section 182](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+- (b) the payment of royalties for sand and shingle imposed by regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) However, subsections (1) and (2) apply only if a protected customary right is exercised in accordance with—
 
@@ -1292,6 +1403,14 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
   - (ii) a non-commercial fishery activity that is not a right or interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 - (c) determine who may carry out any particular activity, use, or practice in reliance on a protected customary rights order or agreement:
 - (d) limit or suspend, in whole or in part, the exercise of a protected customary right.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 52(2)(a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 52(2)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213364"></a>
 
@@ -1336,18 +1455,31 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 (3) The existence of a protected customary right does not limit or otherwise affect the grant of—
 
-- (a) a coastal permit under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to permit existing aquaculture activities to continue to be carried out in a specified part of the common marine and coastal area,—
+- (a) a coastal permit under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) to permit existing aquaculture activities to continue to be carried out in a specified part of the common marine and coastal area,—
   - (i) regardless of when the application is lodged or whether there is any change in the species farmed or in the method of marine farming; and
   - (ii) provided that there is no increase in the area, or change to the location, of the coastal space occupied by the aquaculture activity for which the existing coastal permit was granted; or
-- (b) a resource consent under [section 330A](../1991/69-resource-management-act-1991.md#DLM239008) of the Resource Management Act 1991 for an emergency activity (within the meaning of [section 63](#DLM3597253)) undertaken in accordance with [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of that Act, as if the emergency activity were an emergency work to which section 330 applies; or
+- (b) a resource consent under [section 695](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for an emergency activity (within the meaning of [section 63](#DLM3597253)) undertaken in accordance with [section 694](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, as if the emergency activity were an emergency work to which section 330 applies; or
 - (c) a resource consent for an existing accommodated infrastructure (within the meaning of [section 63](#DLM3597253)) if any adverse effects of the proposed activity on the exercise of a protected customary right will be or are likely to be—
   - (i) the same or similar in character, intensity, and scale as those that existed before the application for the resource consent was lodged; or
   - (ii) if more than minor or temporary in nature; or
 - (d) a resource consent for a deemed accommodated activity (within the meaning of [section 65(1)(b)(i)](#DLM3597270)).
 
+(3A) The existence of a protected customary right does not limit or otherwise affect an aquaculture activity being carried out under a permitted activity notice in a specified part of the common marine and coastal area,—
+
+- (a) regardless of when an application is lodged or whether there is any change in the species farmed or method of marine farming; and
+- (b) provided there is no increase in the area or change to the location of the coastal space occupied by the aquaculture activity for which the permitted activity notice was issued.
+
 (4) In the case where a deemed accommodated activity within the meaning of [section 65(1)(b)(i)](#DLM3597270) applies, the consent authority must, when considering applications for a resource consent relating to that activity, have particular regard to the nature of the protected customary right.
 
 (5) The provisions of [Part 1](#DLM3213507) of Schedule 1 apply for the purposes of subsections (2) and (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(3)(a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 55(3)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 55(3A): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Controls
 
@@ -1449,11 +1581,17 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (a) land that directly abuts the specified area; or
 - (b) land that does not directly abut the specified area, but does directly abut any of the following:
   - (i) a marginal strip (as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987) that directly abuts the specified area:
-  - (ii) an esplanade reserve (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991), but only to the extent that it directly abuts the specified area:
+  - (ii) an esplanade reserve (as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023), but only to the extent that it directly abuts the specified area:
   - (iii) a reserve (as defined in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977), but only to the extent that it directly abuts the specified area:
   - (iv) a Māori reservation (as defined in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) that directly abuts the specified area:
   - (v) a road that directly abuts the specified area:
   - (vi) a railway line that directly abuts the specified area.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(4)(b)(ii): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Rights under customary marine title
 
@@ -1471,13 +1609,20 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 - (a) may use, benefit from, or develop a customary marine title area (including derive commercial benefit) by exercising the rights conferred by a customary marine title order or agreement, but is not exempt from obtaining any relevant resource consent, permit, or approval that may be required under another enactment for the use and development of that customary marine title area; and
 - (b) is not liable for payment, in relation to the customary marine title area, of—
-  - (i) coastal occupation charges imposed under [section 64A](../1991/69-resource-management-act-1991.md#DLM233610) of the Resource Management Act 1991; or
-  - (ii) royalties for sand and shingle imposed by regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+  - (i) coastal occupation charges imposed under [section 182](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+  - (ii) royalties for sand and shingle imposed by regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) A customary marine title group may—
 
 - (a) delegate the rights conferred by a customary marine title order or an agreement in accordance with tikanga; or
 - (b) transfer a customary marine title order or an agreement in accordance with tikanga.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(b)(i): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(2)(b)(ii): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597251"></a>
 
@@ -1503,7 +1648,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 (1) The following rights are conferred by, and may be exercised under, a customary marine title order or an agreement on and from the effective date:
 
-- (a) a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (**RMA**) permission right (*see* [sections 66 to 70](#DLM3213382)); and
+- (a) an NBEA permission right (*see* [sections 66 to 70](#DLM3213382)); and
 - (b) a conservation permission right (*see* [sections 71 to 75](#DLM3213390)); and
 - (c) a right to protect wāhi tapu and wāhi tapu areas (*see* [sections 78 to 81](#DLM3213401)); and
 - (d) rights in relation to—
@@ -1527,6 +1672,32 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 - (a) notify the applicant group about the application; and
 - (b) seek the views of the group on the application.
 
+<details><summary>Amendment history</summary>
+
+- Section 62(1)(a): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS903067"></a>
+
+#### 62A Information requirements for applicants for resource consents
+
+(1) This section applies in a case where a person applies for a resource consent relating to an area where applicant groups seek customary marine title.
+
+(2) The person applying for a resource consent must—
+
+- (a) confirm that they have notified the applicant groups in the area to which the resource consent application relates and that they have sought the views of those applicant groups; and
+- (b) provide a list of the applicant groups notified; and
+- (c) record the views obtained from the applicant groups, describing how those views have influenced the contents of the resource consent application.
+
+(3) If an application does not contain the information described in subsection (2), the consent authority must return the application as incomplete in accordance with [section 240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 ### Accommodated activities
 
 <a id="DLM3597253"></a>
@@ -1537,7 +1708,7 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 
 **accommodated activities** are activities that are—
 
-- (a) expressly excluded under [section 64(1)](#DLM3597268) from the exercise of an RMA permission right or a conservation permission right by a customary marine title group; and
+- (a) expressly excluded under [section 64(1)](#DLM3597268) from the exercise of an NBEA permission right or a conservation permission right by a customary marine title group; and
 - (b) within the scope of the activities provided for by [section 64(1)](#DLM3597268)
 
 **accommodated infrastructure** means infrastructure (including structures and associated operations) that is—
@@ -1546,17 +1717,18 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 - (b) owned, operated, or carried out by 1 or more of the following:
   - (i) the Crown, including a Crown entity:
   - (ii) a local authority or a council-controlled organisation:
-  - (iii) a network utility operator (within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991):
+  - (iii) a network utility operator:
   - (iv) an electricity generator (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992):
   - (v) a port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
   - (vi) a port operator (as defined in [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994):
+  - (vii) each of the water service entities established by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022:
 - (c) reasonably necessary for—
   - (i) the national social or economic well-being; or
   - (ii) the social or economic well-being of the region in which the infrastructure is located
 
 **associated operations** means activities that are necessary for the functioning of an accommodated infrastructure, including—
 
-- (a) an activity carried out under a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to permit existing accommodated infrastructure to continue in the same location; and
+- (a) an activity carried out under a resource consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) to permit existing accommodated infrastructure to continue in the same location; and
 - (b) maintenance, remedial, and restoration work; and
 - (c) the upgrading of existing infrastructure, but only if the effects on the environment of the upgraded infrastructure, assessed at the date when an application is made to upgrade the existing infrastructure, are to be the same or similar in character, intensity, and scale as the effects of the infrastructure that is being upgraded; and
 - (d) the replacement of a part of existing infrastructure by a new part of the same or similar nature; and
@@ -1581,14 +1753,19 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
   - (iii) an emergency or a special emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996; or
   - (iv) a marine oil spill response under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); or
   - (v) an emergency within the meaning of [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017; or
-  - (vi) emergency works described in [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the Resource Management Act 1991
+  - (vi) emergency works described in [sections 692](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [694](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **existing**, in relation to an activity, means an activity for which, before the effective date, any necessary resource consents have been granted, whether or not any or all of them have been given effect to before the effective date.
 
 <details><summary>Amendment history</summary>
 
+- Section 63 **accommodated activities** paragraph (a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63 **accommodated infrastructure** paragraph (b)(iii): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 63 **accommodated infrastructure** paragraph (b)(vi): replaced, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 63 **accommodated infrastructure** paragraph (b)(vii): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63 **associated operations** paragraph (a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 63 **emergency activity** paragraph (c)(v): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 63 **emergency activity** paragraph (c)(vi): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1599,22 +1776,22 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 (1) An accommodated activity—
 
 - (a) may be carried out in a part of the common marine and coastal area despite customary marine title being recognised in respect of that part under [subpart 1](#DLM3213427) or [2](#DLM3598252) of Part 4; and
-- (b) is not limited or otherwise affected by the exercise of an RMA permission right or a conservation permission right; but
+- (b) is not limited or otherwise affected by the exercise of an NBEA permission right or a conservation permission right; but
 - (c) does not limit or otherwise affect the exercise of any other right referred to in [section 62(1)](#DLM3213379).
 
 (2) For the purposes of this subpart, **accommodated activity** means any of the following activities, to the extent that they are within a customary marine title area:
 
-- (a) an activity authorised under a resource consent, whenever granted, if the application for the consent is first accepted by the consent authority before the effective date:
-- (b) an activity that may be carried out under a resource consent, whenever granted, for a minimum impact activity (as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) relating to petroleum (as defined in section 2(1) of that Act):
+- (a) an activity authorised by a resource consent, whenever granted, or a permitted activity notice, whenever issued, if the application or request is accepted by the consent authority before the effective date:
+- (b) an activity that may be carried out under a resource consent, whenever granted, or a permitted activity notice, whenever issued, for a minimum impact activity (as defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) relating to petroleum (as defined in section 2(1) of that Act):
 - (c) accommodated infrastructure:
-- (d) the management activities for which a resource consent is required in relation to—
+- (d) the management activities for which a resource consent or permitted activity notice is required in relation to—
   - (i) an existing marine reserve:
   - (ii) an existing wildlife sanctuary:
   - (iii) an existing marine mammal sanctuary:
   - (iv) an existing concession:
-- (e) an activity carried out under a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to permit existing aquaculture activities to continue to be carried out in a specified part of the common marine and coastal area,—
-  - (i) regardless of when the application is lodged or whether there is any change in the species farmed or in the method of marine farming; but
-  - (ii) provided that there is no increase in the area, or change of location, of the coastal space occupied by the aquaculture activities for which the existing coastal permit was granted:
+- (e) an existing aquaculture activity carried out in a specified part of the common marine and coastal area may continue to be carried out in that part of the common marine and coastal area,—
+  - (i) regardless of when the application or permitted activity notice is lodged or whether there is any change in the species farmed or in the method of marine farming; but
+  - (ii) not so as to increase the area, or change the location, of the coastal space occupied by the aquaculture activities for which the existing coastal permit or permitted activity notice was granted or accepted:
 - (f) an emergency activity:
 - (g) scientific research or monitoring that is undertaken or funded by—
   - (i) the Crown:
@@ -1630,6 +1807,16 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 (4) Either party to the dispute may refer the dispute to the Minister for Land Information for resolution.
 
 (5) The decision of the Minister is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(2)(a): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(2)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(2)(d): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(2)(e): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597270"></a>
 
@@ -1658,35 +1845,58 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 - (a) to decline an application for a resource consent; or
 - (b) to impose conditions on the resource consent.
 
-### RMA permission right
+### NBEA permission right
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213382"></a>
 
-#### 66 Scope of Resource Management Act 1991 permission right
+#### 66 Scope of Natural and Built Environment Act 2023 permission right
 
-(1) An RMA permission right applies to activities that are to be carried out under a resource consent, including a resource consent for a controlled activity, to the extent that the resource consent is for an activity to be carried out within a customary marine title area.
+(1) An NBEA permission right applies—
 
-(2) A customary marine title group may give or decline permission, on any grounds, for an activity to which an RMA permission right applies.
+- (a) to activities that are to be carried out under—
+  - (i) a resource consent; or
+  - (ii) in the case of aquaculture activities, a resource consent or permitted activity notice; or
+  - (iii) in the case of an activity that is the subject of a rule in a plan required by [section 188(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, a permitted activity notice; and
+- (b) to the extent that the activities are to be carried out within a customary marine title area.
+
+(2) A customary marine title group may give or decline permission, on any grounds, for an activity to which an NBEA permission right applies.
 
 (3) Permission given by a customary marine title group cannot be revoked.
 
-(4) An RMA permission right does not apply to the grant or exercise of a resource consent for an accommodated activity.
+(4) An NBEA permission right does not apply to the grant or exercise of a resource consent or permitted activity notice for an accommodated activity.
 
-(5) An RMA permission right, or permission given under such a right, does not limit the discretion of a consent authority—
+(5) An NBEA permission right, or permission given under such a right, does not limit the discretion of a consent authority—
 
 - (a) to decline an application for a resource consent; or
 - (b) to impose conditions.
 
-(6) In this section, **consent authority** includes the Minister of Conservation and the Minister for the Environment exercising the powers of a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) In this section, **consent authority** includes the Minister of Conservation and the Minister for the Environment exercising the powers of a consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 66 heading: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(1): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(2): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(4): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(5): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66(6): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213384"></a>
 
-#### 67 Procedural matters relevant to exercise of RMA permission right
+#### 67 Procedural matters relevant to exercise of NBEA permission right
 
-(1) A person seeking to carry out an activity (the **applicant**) to which an RMA permission right applies—
+(1) A person seeking to carry out an activity (the **applicant**) to which an NBEA permission right applies—
 
-- (a) must make a request for permission by notice to the relevant customary marine title group; and
-- (b) may do so at any time before the relevant resource consent may commence.
+- (a) must make a request for permission by notice in writing to the relevant customary marine title group; and
+- (b) may do so any time before the activity may commence under the relevant resource consent or permitted activity notice.
 
 (2) The customary marine title group must—
 
@@ -1698,31 +1908,57 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
   - (ii) the applicant who is to have the benefit of the permission; and
   - (iii) the duration of the permission.
 
-(3) Unless the customary marine title group has already notified its decision to the applicant under subsection (2), it must do so not later than 40 working days after it receives a notice from the applicant that the applicant has been granted the relevant resource consent (whether or not the applicant had previously notified the customary marine title group of the application).
+(3) Unless the customary marine title group has already notified its decision to the applicant under subsection (2), it must do so not later than 40 working days after it receives a notice from the applicant that the applicant has been granted the relevant resource consent or issued the permitted activity notice (whether or not the applicant had previously notified the customary marine title group of the application or request).
 
 (4) The customary marine title group is to be treated as having given permission for the resource consent, for its duration, if notice of its decision is not received by the applicant in accordance with subsection (3).
 
-(5) In subsection (3), the grant of a resource consent means that the consent has been granted and any appeal rights exhausted, and that the resource consent would, but for the requirement for the permission of the customary marine title group, commence under [section 116](../1991/69-resource-management-act-1991.md#DLM234865) of the Resource Management Act 1991.
+(5) In subsection (3), the grant of a resource consent or the issue of a permitted activity notice means that—
+
+- (a) the consent or notice has been granted or issued (as the case may be); and
+- (b) any appeal rights have been exhausted; and
+- (c) the consent or notice would, but for the permission of the customary marine title group, commence under [sections 318 to 323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+(6) When the relevant consent authority receives an application for a resource consent or information to obtain a permitted activity notice to which an NBEA permission right applies, it must refer the application or information to the relevant customary marine title group as soon as practicable unless the group has already notified its decision in accordance with subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 67 heading: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(1): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(1)(a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(1)(b): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(3): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(5): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67(6): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213386"></a>
 
-#### 68 Effect of RMA permission right
+#### 68 Effect of NBEA permission right
 
-(1) The holder of a resource consent for an activity in a customary marine title area to which an RMA permission right applies must not commence the activity to which the consent applied unless—
+(1) The holder of a resource consent or a permitted activity notice for an activity in a customary marine title area to which an NBEA permission right applies must not commence the activity unless—
 
-- (a) permission has been given by the relevant customary marine title group under [section 66(2)](#DLM3213382) for that activity; and
-- (b) the permission covers the activity to which the resource consent applies.
+- (a) permission has been given by the relevant customary marine title group under [section 66(2)](#DLM3213382); and
+- (b) the permission covers the activity to which the resource consent or permitted activity notice applies.
 
 (2) To avoid doubt, a decision of a customary marine title group to give or to decline permission for an activity is not subject to—
 
 - (a) a right of appeal; or
-- (b) a right of objection under [section 357](../1991/69-resource-management-act-1991.md#DLM239342) or [357A](../1991/69-resource-management-act-1991.md#DLM239356) of the Resource Management Act 1991.
+- (b) a right of objection under [sections 764](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [765](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 68 heading: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 68(1): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 68(2)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213387"></a>
 
 #### 69 Offence and penalty provision
 
-(1) In relation to an activity to which an RMA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under [section 66(2)](#DLM3213382) or is to be treated as having given permission under [section 67(4)](#DLM3213384).
+(1) In relation to an activity to which an NBEA permission right applies, it is an offence to commence the activity in the relevant customary title area unless the relevant customary marine title group has given permission under [section 66(2)](#DLM3213382) or is to be treated as having given permission under [section 67(4)](#DLM3213384).
 
 (2) Every person who commits an offence against subsection (1) is liable, on conviction,—
 
@@ -1749,6 +1985,7 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 69(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1757,10 +1994,10 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 
 #### 70 Environment Court may make enforcement orders
 
-(1) Subsection (3) applies only if, in relation to the exercise of a resource consent,—
+(1) Subsection (3) applies only if, in relation to the exercise of a resource consent or permitted activity notice,—
 
-- (a) the RMA permission right is applicable; and
-- (b) a resource consent is exercised without the permission of the customary marine title group being obtained.
+- (a) the NBEA permission right is applicable; and
+- (b) the activity is carried out under the resource consent or permitted activity notice without the permission of the customary marine title group being obtained.
 
 (2) If proceedings for an offence are commenced in the Environment Court, the [Criminal Procedure Act 2011](81-criminal-procedure-act-2011.md#DLM3359902) applies as if a reference to the District Court were a reference to the Environment Court, with any other necessary modifications.
 
@@ -1772,6 +2009,7 @@ In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 70(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1887,13 +2125,30 @@ In making a determination under [section 74(2)](#DLM3213394), the Minister of Co
 
 (3) The notice must include a copy of the proposed permit and sufficient information to enable the customary marine title group to provide its views on the application.
 
-### New Zealand coastal policy statement
+### National planning framework
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213399"></a>
 
 #### 77 Consultation
 
-If the Minister of Conservation is proposing to prepare, issue, change, review, or revoke a New Zealand coastal policy statement under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991, the Minister must seek and consider the views of the customary marine title groups recorded on the register.
+(1) If the responsible Minister within the meaning of [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 proposes to prepare, issue, change, review, or revoke any provisions in the national planning framework that apply to the whole or part of the coastal marine area, the Minister must seek and consider the views of the customary marine title groups recorded on the register.
+
+(2) The responsible Minister must,—
+
+- (a) in deciding whether to set an environmental limit or target nationally or regionally, consider whether the limit or target would directly affect a customary marine title group and (if they agree that it would) consider that as a factor in favour of setting the limit or target regionally; and
+- (b) in setting a limit or target that applies to a specific management unit that includes a customary marine title area, consider any planning document prepared under [section 85](#DLM3597401).
+
+<details><summary>Amendment history</summary>
+
+- Section 77: replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Wāhi tapu protection right
 
@@ -2049,7 +2304,7 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 (2) A customary marine title group is entitled to receive the following royalties:
 
 - (a) from the Crown, any royalties due to the Crown under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) in respect of minerals (other than petroleum, gold, silver, and uranium existing in their natural condition) that are subject to any privilege referred to in subsection (1)(a) to (d) that applies to its customary marine title area; and
-- (b) from the regional council, any royalties for sand and shingle taken from the customary marine title area imposed by regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (b) from the regional council, any royalties for sand and shingle taken from the customary marine title area imposed by regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 (3) Royalties due under subsection (2)—
 
@@ -2059,6 +2314,12 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 - (b) must be calculated from the date on which an application is made for—
   - (i) a recognition agreement under [section 95](#DLM3213431); or
   - (ii) a recognition order under [section 100](#DLM3213439).
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2)(b): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Planning document
 
@@ -2071,29 +2332,38 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 (2) The purposes of the planning document are—
 
 - (a) to identify issues relevant to the regulation and management of the customary marine title area of the group; and
-- (b) to set out the regulatory and management objectives of the group for its customary marine title area; and
-- (c) to set out policies for achieving those objectives.
+- (b) to set out the vision and regulatory and management objectives of the group for its customary marine title area; and
+- (c) to set out the strategic direction, key actions, and policies for achieving the vision and regulatory and management objectives.
 
-(3) A planning document may include any matter that can be regulated under the enactments specified in subsection (5), including matters that are relevant to—
+(3) A planning document may include any matter that can be regulated or managed under the enactments specified in subsection (5), including matters that are relevant to—
 
-- (a) promoting the sustainable management of the natural and physical resources of the customary marine title area; and
-- (b) the protection of the cultural identity and historic heritage of the group.
+- (a) promoting the use, development, and protection of the environment in the customary marine title area; and
+- (b) recognising and upholding te Oranga o te Taiao; and
+- (c) the protection of the cultural identity and heritage of the group.
+
+(3A) A planning document may contain content relevant to the decision by the Minister responsible for aquaculture to recommend the making of regulations under [section 793](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (4) A planning document may relate—
 
 - (a) only to the customary marine title area of the group; or
 - (b) if it relates to areas outside the customary marine title area, only to the part of the common marine and coastal area where the group exercises kaitiakitanga.
 
-(5) The planning document may include only matters that may be regulated under—
+(5) The planning document may include only matters that may be regulated or managed under—
 
 - (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the Acts listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act:
 - (b) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (c) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
-- (d) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (d) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
+- Section 85(2)(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 85(2)(c): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 85(3): replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 85(3A): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 85(5): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 85(5)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 85(5)(d): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2104,10 +2374,18 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 (1) A planning document is of no effect until it is lodged with—
 
 - (a) the regional council with jurisdiction in the region to which the planning instrument relates; and
-- (b) any of the agencies referred to in [sections 88 to 91](#DLM3213417) whose jurisdiction is relevant to the contents of the planning document; and
+- (aa) the regional planning committee for the region to which the planning instrument relates; and
+- (b) any of the agencies referred to in [sections 88 to 91A](#DLM3213417) whose jurisdiction is relevant to the contents of the planning document; and
 - (c) the chief executive.
 
 (2) A document is deemed to be registered on the day that is 20 working days after it is first lodged with an agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(aa): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 85(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597402"></a>
 
@@ -2164,6 +2442,18 @@ If a customary marine title group lodges a planning document with Heritage New Z
   - (i) included in a planning document that are provided for by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (ii) that are relevant to fisheries management.
 
+<a id="LMS903359"></a>
+
+#### 91A Obligations on Minister responsible for aquaculture
+
+If a customary marine title group lodges a planning document with the Minister responsible for aquaculture, the Minister must consider the document when deciding to recommend the making of regulations under [section 793](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 that directly affect the customary marine title area of the group.
+
+<details><summary>Amendment history</summary>
+
+- Section 91A: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="DLM3597403"></a>
 
 #### 92 Interpretation
@@ -2172,10 +2462,18 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 
 **regional document** means any of the following:
 
-- (a) a regional plan or regional policy statement (within the meanings given in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991):
-- (b) a proposed regional plan or proposed policy statement (within the meanings of [sections 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) and [43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of that Act)
+- (a) a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (b) a proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (c) a regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md):
+- (d) a draft regional spatial strategy that has been made publicly available under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
 
 **relevant regional document** means a regional document that relates, directly or indirectly, to all or part of the area to which a planning document applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 92 **regional document**: replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597408"></a>
 
@@ -2183,58 +2481,66 @@ In this section and [section 93](#DLM3597408), unless the context otherwise requ
 
 **Preliminary obligations**
 
-(1) A regional council with functions in a region where 1 or more planning documents are registered in accordance with [section 86](#DLM3213414) must, until the requirements of subsection (5) have been completed, attach the planning documents to copies of its relevant regional documents that it makes publicly available.
+(1) A regional planning committee in a region where 1 or more planning documents are registered in accordance with [section 86](#DLM3213414) must, until the requirements of subsection (5) have been completed, attach the planning documents to copies of its relevant regional documents that it makes publicly available.
 
-**Identification and application of resource management matters included in planning document**
+**Identification and application of natural and built environment matters included in planning document**
 
-(2) Between the time that a planning document is lodged under [section 86(1)](#DLM3213414) and the time it is deemed to be registered under section 86(2), a regional council must identify the matters in the planning document that relate to resource management issues within its functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), to the extent that those matters are relevant within—
+(2) Between the time that a planning document is lodged under [section 86(1)](#DLM3213414) and the time it is deemed to be registered under section 86(2), a regional planning committee must identify the matters in the planning document that relate to natural and built environment issues under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and spatial planning issues under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md), to the extent that those matters are within its functions under those Acts and are relevant within—
 
 - (a) the customary marine title area to which the planning document relates; and
 - (b) any parts of the common marine and coastal area to which the planning document relates other than the customary marine title area.
 
-(3) When considering, under [section 104](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991, a resource consent application for an activity that would, if the consent were granted, directly affect, wholly or in part, the area to which the planning document applies, a consent authority of a regional council must have regard to any matters identified under subsection (2).
+(3) When considering under [section 286](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 a resource consent application for an activity that would, if the consent were granted, directly affect, wholly or in part, the area to which the planning document applies, a consent authority of a regional council must have regard to any matters identified under subsection (2).
 
 (4) The obligation under subsection (3) applies only to the matters in respect of which a regional council is able to exercise discretion.
 
 (5) The obligation under subsection (3) continues until—
 
-- (a) a regional document, altered in accordance with this section, becomes operative in accordance with [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991; or
-- (b) 30 working days after the date that the customary marine title group is informed of the decision under subsection (11) that no alterations are to be made to the relevant regional documents.
+- (a) a regional document, altered in accordance with this section, becomes operative in accordance with [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+- (b) the date that is 30 working days after the date that the customary marine title group is informed of the decision under subsection (11) that no alterations are to be made to the relevant regional documents.
+
+(6) A regional planning committee must notify the regional council when the alteration of the regional document in accordance with this section becomes operative.
 
 **Obligations with respect to relevant regional documents**
 
-(6) A regional council must initiate a process to determine whether to alter its relevant regional documents, if and to the extent that any alteration would achieve the purpose of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in order to—
+(7) A regional planning committee must initiate a process to determine whether to alter its relevant regional documents, if and to the extent that any alteration would achieve the purpose of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md), in order to—
 
 - (a) recognise and provide for any matters identified under subsection (2)(a); and
-- (b) take into account any matters identified under subsection (2)(b).
+- (b) have particular regard to any matters identified under subsection (2)(b).
 
-(7) The process required by subsection (6) may be commenced—
+(8) The process required by subsection (7) may be commenced—
 
 - (a) at any time after a planning document is registered; but
-- (b) not later than the first proposed change to, or variation or review of, any provision in a relevant regional document that applies to a customary marine title area.
+- (b) not later than the first proposed relevant regional document that applies to the customary marine title area or the first proposed changes to, or variation or review of, that document.
 
-(8) In making a determination under subsection (6), a regional council must consider the extent to which alterations must be made to its relevant regional documents to—
+(9) In making a determination under subsection (7), a regional planning committee must consider the extent to which alterations must be made to its relevant regional documents to—
 
 - (a) recognise and provide for the matters in a planning document that relate to the customary marine title area; and
-- (b) take into account the matters in a planning document that relate to the parts of the common marine and coastal area other than the customary marine title area.
+- (b) have particular regard to the matters in a planning document that relate to the parts of the common marine and coastal area other than the customary marine title area.
 
-(9) The obligations on a regional council under subsection (8) must be carried out in accordance with the requirements and procedures that relate to regional documents in—
+(10) The obligations on a regional planning committee under subsection (9) must be carried out in accordance with the requirements and procedures that relate to regional documents in—
 
-- (a) [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991; and
-- (b) [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of that Act.
+- (a) [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (b) the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
 
-(10) A regional council may decide, in conducting the process required by subsection (6), not to alter its relevant regional documents, but only on the grounds that the matters in the planning document—
+(11) A regional planning committee may decide, in conducting the process required by subsection (7), not to alter its relevant regional documents, but only on the grounds that the matters in the planning document—
 
 - (a) are already provided for in a relevant regional document; or
-- (b) would not achieve the purpose of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) would not achieve the purpose of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); or
 - (c) would be more effectively and efficiently addressed in another way.
 
-(11) If a regional council determines that no alterations should be notified in a proposed policy statement or plan that is notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
+(12) If a regional planning committee determines that no alterations should be notified in a plan that is notified under [clause 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023, or a regional spatial strategy that is made public under [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023, it must inform the customary marine title group in writing and provide reasons for its decision within 5 working days of that decision.
 
-(12) If an application is made to a regional council under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991 for a private plan change that includes a customary marine title area in respect of which a planning document has been lodged,—
+(13) If an application is made to a regional planning committee under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 2 of Schedule 6 of the Natural and Built Environment Act 2023 for a private plan change that includes a customary marine title area in respect of which a planning document has been lodged,—
 
-- (a) the provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of that schedule apply to the application, subject to the regional council having regard to any matters in the planning document when making a decision under [clause 25](../1991/69-resource-management-act-1991.md#DLM241526) of that schedule; and
-- (b) if the private plan change is not rejected or treated as a resource consent application, the regional council must adopt the request and initiate the process required by subsection (6).
+- (a) the provisions of [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 2 of that schedule apply to the application, subject to the regional planning committee having regard to any matters in the planning document when making a decision under [clause 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that schedule; and
+- (b) if the private plan change is not rejected or treated as a resource consent application, the regional council must adopt the request and initiate the process required by subsection (7).
+
+<details><summary>Amendment history</summary>
+
+- Section 93: replaced, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3213426"></a>
 
@@ -2528,6 +2834,7 @@ Rules not inconsistent with this Act may be made under [section 148](../2016/48-
 - (b) send a copy of the sealed order to—
   - (i) the local authorities that have statutory functions in the area of the common marine and coastal area to which the order applies; and
   - (ii) any local authorities with statutory functions in an area adjacent to the area of the common marine and coastal area to which the order applies; and
+  - (iia) the relevant regional planning committee; and
   - (iii) the Minister of Conservation; and
   - (iv) the Minister of Māori Affairs; and
   - (v) each person who appeared on the application; and
@@ -2542,6 +2849,7 @@ Rules not inconsistent with this Act may be made under [section 148](../2016/48-
 
 <details><summary>Amendment history</summary>
 
+- Section 110(2)(b)(iia): inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 110(3)(b)(ii): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
@@ -2918,6 +3226,88 @@ The enactments specified in [Schedule 3](#DLM3213527)are amended in the manner s
 
 [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Commodity Levies (Mussel, Oyster, and Salmon) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) [Marine Mammals Protection Regulations 1992](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168285) [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259)
 
+<a id="LMS903387"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 9A](#LMS903019)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS903386"></a>
+
+## Part 1 Provisions relating to Natural and Built Environment Act 2023 and Spatial Planning Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS903384"></a>
+
+#### 1 Definitions
+
+In this Part, unless the context otherwise requires,—
+
+**applicable interim period** means, for a customary marine title group, the period—
+
+- (a) commencing on the day after the date that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) receives the Royal assent; and
+- (b) ending on the date that the relevant plan or regional spatial strategy is notified
+
+**notification** means notification, as the case may be, of—
+
+- (a) a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+- (b) a regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+**relevant plan** means, in relation to a customary marine title group, the first plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the region in which the customary marine title area is located
+
+**relevant regional spatial strategy** means, in relation to a customary marine title group, the first regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) for the region in which the customary marine title area is located.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS903385"></a>
+
+#### 2 Lodgement and consideration of planning documents during applicable interim period
+
+(1) A customary marine title group may, during the applicable interim period, lodge a planning document in accordance with [section 86](#DLM3213414).
+
+(2) If a planning document is lodged with a regional council during the applicable interim period before a regional planning committee has been established,—
+
+- (a) the regional council must comply with [section 93](#DLM3597408) as it was immediately before it was amended by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (b) the regional council must, as soon as practicable after the regional planning committee for the region is established, provide the regional planning committee with the planning document; and
+- (c) the fact that the regional council has provided the planning document to the regional planning committee constitutes lodgement of the planning document under [section 86](#DLM3213414); and
+- (d) the regional planning committee must, as soon as practicable after lodgement of the planning document, advise the customary marine title group in writing—
+  - (i) that the planning document has been lodged; and
+  - (ii) of the matters referred to in subclauses (3) and (4).
+
+(3) A customary marine title group may lodge a revised planning document prior to notification of the first relevant regional spatial strategy or the first relevant plan.
+
+(4) A customary marine title group must lodge a revised planning document by the date specified by the regional planning committee in a public notice published on an Internet site maintained by the committee.
+
+(5) If a revised planning document is not lodged by that date, the regional planning committee must fulfil its obligations in [section 93(7)](#DLM3597408) in relation to the planning document that is currently lodged when developing the relevant regional spatial strategy or relevant plan.
+
+(6) If a planning document is lodged by the regional council under subclause (2)(c) or by the customary marine title group under subclause (4), a regional planning committee has a period of 40 working days after the date of lodgement (instead of 20 working days after that date) to fulfil its obligations under [section 93(2)](#DLM3597408) in relation to the planning document.
+
+(7) Before specifying a date for the purpose of subclause (4), a regional planning committee must take into account—
+
+- (a) the need for customary marine title groups to review their planning documents and prepare any revised planning documents; and
+- (b) the expected time frames for the preparation and notification of the relevant plan or relevant regional spatial strategy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="DLM3213506"></a>
 
 ## Schedule 1 Resource consents and controls in protected customary rights area
@@ -3190,7 +3580,13 @@ The Minister of Conservation may—
 
 #### 1
 
-Prior to an application being lodged under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for any resource consents for proposed infrastructure (within the meaning of [section 65(1)(a)](#DLM3597270)) in a customary marine title area, the proposed infrastructure may become a deemed accommodated activity in accordance with this Part.
+Prior to an application being lodged under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for any resource consents for proposed infrastructure (within the meaning of [section 65(1)(a)](#DLM3597270)) in a customary marine title area, the proposed infrastructure may become a deemed accommodated activity in accordance with this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597427"></a>
 
@@ -3238,8 +3634,14 @@ For the avoidance of doubt, a decision under [clause 4(a)](#DLM3597430) is not a
 After making a decision under [clause 4(a)](#DLM3597430) that there is sufficient information (or after receiving further information under [clause 4(b)](#DLM3597430)), the Minister must, before determining the application,—
 
 - (a) provide to the customary marine title group a copy of the application and any further information received from the applicant; and
-- (b) invite the customary marine title group to identify appropriate compensation for the removal of its RMA permission right or conservation permission right and any other affected right associated with the customary marine title for the proposed infrastructure, in the event that it does not wish to agree to the construction of the proposed infrastructure going ahead; and
+- (b) invite the customary marine title group to identify appropriate compensation for the removal of its NBEA permission right or conservation permission right and any other affected right associated with the customary marine title for the proposed infrastructure, in the event that it does not wish to agree to the construction of the proposed infrastructure going ahead; and
 - (c) negotiate in good faith with the customary marine title group in an attempt to compensate for the waiver of its permission rights with respect to the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(b): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597433"></a>
 
@@ -3274,10 +3676,17 @@ In making his or her decision under [clause 8](#DLM3597434), the Minister must c
 
 If the customary marine title group agrees to waive the permission rights, or a decision is made by the Minister under [clause 8](#DLM3597434) to waive the permission rights, then the proposed infrastructure will become a deemed accommodated activity, except that—
 
-- (a) the waiver of the RMA permission right will operate only for the particular resource consents applied for with respect to the proposed infrastructure (and only as far as the proposed infrastructure is defined in the *Gazette* notice set out in [clause 11](#DLM3597437)); and
+- (a) the waiver of the NBEA permission right will operate only for the particular resource consents applied for with respect to the proposed infrastructure (and only as far as the proposed infrastructure is defined in the *Gazette* notice set out in [clause 11](#DLM3597437)); and
 - (b) the waiver of the permission rights will not otherwise take away the legal effect of the customary marine title order or agreement, except as the customary marine title group expressly agrees otherwise or the Minister decides otherwise; and
 - (c) the waiver of the permission rights will only apply to the activity that is the subject of an application under [clause 3](#DLM3597429) and, unless expressly provided otherwise, it will not prevent the customary marine title group from exercising its permission rights under a customary marine title order or agreement within the same area for any other resource consent application not included in the *Gazette* notice published under [clause 11](#DLM3597437); and
-- (d) the customary marine title order or agreement will still be a relevant matter for the consent authority when considering the resource consents necessary for the deemed accommodated activity under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (d) the customary marine title order or agreement will still be a relevant matter for the consent authority when considering the resource consents necessary for the deemed accommodated activity under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10(a): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 clause 10(d): amended, on 24 August 2023, by [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM3597437"></a>
 
@@ -4036,6 +4445,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
