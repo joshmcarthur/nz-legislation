@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 8 November 1974
 
@@ -91,13 +91,11 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **district council** means a district council constituted under [Part 1A](#DLM416451)
 
-**district plan**, **operative**, in relation to a district plan, and **proposed plan** have the same meaning as in [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **elector** means a person qualified to be an elector by virtue of [section 23](../2001/35-local-electoral-act-2001.md#DLM93948) or [section 24](../2001/35-local-electoral-act-2001.md#DLM93949) of the Local Electoral Act 2001
 
 **engineer**, in relation to any council, means the engineer appointed by the council; and includes any person for the time being appointed by the council to perform the duties of engineer thereto
 
-**Environment Court** means the Environment Court as defined in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**Environment Court** means the Environment Court continued by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023
 
 **equity security** has the same meaning as in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -146,9 +144,13 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **navigational aid** has the same meaning as it has in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
+**NBEA plan** means a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
 **net capital value**, in relation to any district, means the total of the capital value of all the rateable property in the district and the value of all property in the district in respect of which the local authority receives grants in lieu of rates
 
 **occupier**, in relation to any property, means the inhabitant occupier of that property
+
+**operative**, in relation to an NBEA plan, has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **owner**, in relation to any property, means the person entitled to receive the rack rent thereof, or who would be so entitled if the property were let to a tenant at a rack rent
 
@@ -199,7 +201,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 **road** has the meaning defined in [section 315](#DLM420326)
 
-**rural area** means an area zoned rural in a proposed or an operative district plan
+**rural area** means an area zoned rural in a proposed or an operative NBEA plan
 
 **Secretary** means the Secretary for Local Government
 
@@ -275,13 +277,13 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 2(1) **district community council**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **district council**: amended, on 1 November 1989, by [section 2(15)(a)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **district health board**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 2(1) **district plan, operative**: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 2(1) **district plan, operative** and **proposed plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **district scheme, operative**: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2(1) **divided district**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **elector**: replaced, on 17 June 1986, by [section 2(1)](../1986/21-local-government-amendment-act-1986.md#DLM92835) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 2(1) **elector**: amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Section 2(1) **engineer**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) **Environment Court**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **equity security**: inserted, on 1 November 1989, by [section 2(5)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **farm land**: inserted, on 1 April 1979, by [section 3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 2(1) **final scheme**: replaced, on 6 June 1989, by [section 2(6)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
@@ -303,8 +305,10 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 2(1) **member**: replaced, on 1 November 1989, by [section 2(9)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **navigation bylaws**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) **navigational aid**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 2(1) **NBEA plan**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **net capital value**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **occupier**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 2(1) **operative**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **out-district**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **owner**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **parliamentary elector**: inserted, on 17 June 1986, by [section 2(2)](../1986/21-local-government-amendment-act-1986.md#DLM92835) of the Local Government Amendment Act 1986 (1986 No 21).
@@ -339,6 +343,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 2(1) **road** first definition: repealed, on 20 November 1981, by section 2 of the Local Government Amendment Act (No 2) 1981 (1981 No 111).
 - Section 2(1) **road**: inserted, on 1 April 1980, by [section 8(1)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) **rural area**: inserted, on 1 April 1979, by [section 3(2)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 2(1) **rural area**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 2(1) **scheme**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **ship**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) **special consultative procedure**: replaced, on 7 July 2004, by [section 3(3)](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303973) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
@@ -10597,7 +10602,7 @@ provided that—
 - (b) *\[Repealed\]*
 - (c) to lay out new roads:
 - (d) to divert or alter the course of any road:
-- (e) to increase or diminish the width of any road subject to and in accordance with the provisions of the district plan, if any, and to this Act and any other Act:
+- (e) to increase or diminish the width of any road subject to and in accordance with the provisions of the NBEA plan, if any, and to this Act and any other Act:
 - (f) to determine what part of a road shall be a carriageway, and what part a footpath or cycle track only:
 - (g) to alter the level of any road or any part of any road:
 - (h) to stop or close any road or part thereof in the manner and upon the conditions set out in [section 342](#DLM420607) and [Schedule 10](#DLM425592):
@@ -10613,9 +10618,10 @@ provided that—
 <details><summary>Amendment history</summary>
 
 - Section 319: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 319(a): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 319(b): repealed, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
-- Section 319(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 319(1)(a): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 319(1)(b): repealed, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 319(1)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 319(1)(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 319(2): inserted, on 6 August 2010, by [section 27](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924944) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 
 </details>
@@ -11092,11 +11098,11 @@ the council may construct the crossing and recover the cost from him.
 
 (3) Any person may, within 1 month after the making of a declaration, or within such further time as the Environment Court may allow, appeal to the Environment Court against the declaration.
 
-(4) The appeal must be made and determined by the Environment Court in accordance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
+(4) The appeal must be made and determined by the Environment Court in accordance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and any regulations made under that Act and the court may quash or affirm the declaration, or affirm the declaration with modification.
 
 (5) The decision of the Environment Court under subsection (4) is final.
 
-(6) Subsections (2)(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) Subsections (2)(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an NBEA plan.
 
 (7) Every person commits an offence who drives, rides, or parks any vehicle or rides any animal, or causes or permits any vehicle to be driven, ridden, or parked or any animal to be ridden, in contravention of a declaration (including a declaration modified by the Environment Court).
 
@@ -11115,6 +11121,8 @@ the council may construct the crossing and recover the cost from him.
 <details><summary>Amendment history</summary>
 
 - Section 336: replaced, on 7 July 2004, by [section 9](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303988) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 336(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 336(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 336(9): replaced, on 21 March 2019, by [section 12](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49048) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
@@ -11187,7 +11195,7 @@ provided that no such shelter may be erected so as to unreasonably prevent acces
 
 #### 340 Motor garages
 
-(1) Subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the council may grant permits for the erection of private motor garages adjacent to the line of the road or to a line intermediate between the line of the road and the building line.
+(1) Subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the council may grant permits for the erection of private motor garages adjacent to the line of the road or to a line intermediate between the line of the road and the building line.
 
 (2) Every such permit may be at any time cancelled by the council. Within 1 month after the date of the cancellation, or within such extended time as the council may in any case allow, the owner shall remove the garage and shall not be entitled to any compensation in respect thereof.
 
@@ -11200,6 +11208,7 @@ provided that no such shelter may be erected so as to unreasonably prevent acces
 <details><summary>Amendment history</summary>
 
 - Section 340: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 340(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 340(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -11213,7 +11222,7 @@ provided that no such shelter may be erected so as to unreasonably prevent acces
 - (a) grant a lease to any person of the airspace or any part of the airspace above the surface of any road; or
 - (b) grant a lease to any person of the subsoil or any part of the subsoil beneath the surface of any road:
 
-provided that no such lease shall be granted for any purpose that would be in contravention of any provision of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+provided that no such lease shall be granted for any purpose that would be in contravention of any provision of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 
 provided also that, in exercising the powers conferred by this subsection in relation to any airspace, the council shall ensure that sufficient airspace remains above the surface of the road for the free and unobstructed passage of vehicles and pedestrians lawfully using the road.
 
@@ -11230,6 +11239,7 @@ provided also that, in exercising the powers conferred by this subsection in rel
 <details><summary>Amendment history</summary>
 
 - Section 341: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 341(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 341(1) first proviso: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 341(2): amended, on 1 July 2003, pursuant to [section 138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 341(2): amended, on 1 July 2003, pursuant to [section 143(1)(c)](../2002/6-local-government-rating-act-2002.md#DLM133507) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -11384,14 +11394,14 @@ provided also that, in exercising the powers conferred by this subsection in rel
 
 (2B) On the issue of a record of title to the land referred to in subsection (2A), the Registrar-General of Land shall enter on the record of title a memorandum that the land to which it relates is subject to paragraph (a) of that subsection, and, if the circumstances so require, that it is subject to paragraph (b) of that subsection.
 
-(3) Where any road or any part of a road along the mark of mean high water springs of the sea, or along the bank of any river with an average width of 3 metres or more, or the margin of any lake with an area of 8 hectares or more is stopped, there shall become vested in the council as an esplanade reserve (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) for the purposes specified in [section 229](../1991/69-resource-management-act-1991.md#DLM237253) of the Resource Management Act 1991—
+(3) Where any road or any part of a road along the mark of mean high water springs of the sea, or along the bank of any river with an average width of 3 metres or more, or the margin of any lake with an area of 8 hectares or more is stopped, there shall become vested in the council as an esplanade reserve (as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023) for the purposes specified in [section 609](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act—
 
 - (a) a strip of land forming part of the land that ceases to be road not less than 20 metres wide along the mark of mean high water springs of the sea, or along the bank of any river or the margin of any lake (as the case may be); or
 - (b) the full width of the land which ceases to be road—
 
 whichever is the lesser.
 
-(4) The obligation under subsection (3) to set aside a strip of land not less than 20 metres in width as an esplanade reserve is subject to any rule included in a district plan under [section 77](../1991/69-resource-management-act-1991.md#DLM233695) of the Resource Management Act 1991.
+(4) The obligation under subsection (3) to set aside a strip of land not less than 20 metres in width as an esplanade reserve is subject to any rule included in an NBEA plan.
 
 (5) On the issue of any record of title for land which has become vested in the council as an esplanade reserve under subsection (3), the Registrar-General of Land shall enter thereon a memorandum that the land is subject to that subsection.
 
@@ -11411,7 +11421,9 @@ whichever is the lesser.
 - Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - Section 345(2B): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(3): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 345(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 345(4): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 345(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 345(5): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 345(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(6): repealed, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -11577,9 +11589,9 @@ Without restricting any provision of any other Act, it is hereby declared that n
 - (a) the refusal of the council to issue a notice to the Registrar-General of Land under subsection (1); or
 - (b) any condition subject to which any such notice is issued—
 
-may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the regulations under that Act.
+may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the regulations under that Act.
 
-(3) Subject to [section 299](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991, the decision of the Environment Court on any such objection shall be final.
+(3) Subject to [clause 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023, the decision of the Environment Court on any such objection shall be final.
 
 1954 No 76 s 170B(6); 1970 No 89 s 4
 
@@ -11587,9 +11599,11 @@ may object in writing to the Environment Court within 1 month after being notifi
 
 - Section 346G: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 346G(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 346G(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 346G(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 346G(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 346G(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 346G(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -11664,7 +11678,7 @@ Every person commits an offence against this Act who—
 
 #### 347 Grades and formation of private roads
 
-Subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the provisions of this Part relating to the grades and formation of roads and to building lines shall apply to private roads as they apply to other roads under the control of the council.
+Subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the provisions of this Part relating to the grades and formation of roads and to building lines shall apply to private roads as they apply to other roads under the control of the council.
 
 1954 No 76 s 179
 
@@ -11672,6 +11686,7 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 
 - Section 347: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 347 heading: amended, on 1 October 1991, pursuant to [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 347: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 347: amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -11699,7 +11714,7 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 
 (5) Subsection (4) shall apply to every private way which for the time being serves as an approach to 2 or more allotments that are separately owned or separately occupied or to any allotment on which there are 2 or more buildings that are separately occupied.
 
-(6) Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(6) Nothing in this section applies to a private road or right of way lawfully created as part of a subdivision under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 1954 No 76 ss 180, 184; 1956 No 64 ss 198A, 198E; 1961 No 131 s 40; 1964 No 119 s 14; 1968 No 123 s 16; 1968 No 124 s 16
 
@@ -11710,6 +11725,7 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 - Section 348(2)(b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 348(3): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
 - Section 348(6): inserted, on 1 August 2003, by [section 98(2)](../2003/23-resource-management-amendment-act-2003.md#DLM197002) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 348(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14358,13 +14374,15 @@ This Part—
 
 <a id="DLM421433"></a>
 
-#### 502 This Part to be subject to Resource Management Act 1991
+#### 502 This Part to be subject to Natural and Built Environment Act 2023
 
-Nothing in this Part shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+Nothing in this Part shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 502: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 502 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 502: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14829,13 +14847,13 @@ Without limiting the powers of the council to make bylaws conferred by [section 
 
 <a id="DLM421509"></a>
 
-#### 517A This Part subject to Resource Management Act 1991 and Soil Conservation and Rivers Control Act 1941
+#### 517A This Part subject to Natural and Built Environment Act 2023 and Soil Conservation and Rivers Control Act 1941
 
-Nothing in this Part derogates from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).
+Nothing in this Part derogates from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).
 
 <details><summary>Amendment history</summary>
 
-- Section 517A: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517A: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -14861,7 +14879,7 @@ In this Part, unless the context otherwise requires,—
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 - (c) all financial reserves, and any rights therein:
 - (d) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and all applications for and objections against applications for such rights:
+- (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and all applications for and objections against applications for such rights:
 - (f) annual revenue (or any proportion thereof) received by a local authority from land vested in the local authority in trust or as an endowment for the purpose of or in relation to the land drainage scheme or water race scheme; but does not include any interest in any such land
 
 **scheme liabilities** means any liabilities of the local authority that were incurred (whether solely or partially) for the purposes of any land drainage scheme or water race scheme proposed to be transferred under this Part and, without limiting the generality of the foregoing provisions of this definition, includes—
@@ -14883,6 +14901,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 517B: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517B **scheme asset** paragraph (e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15018,14 +15037,17 @@ The transfer proposal must—
 - (f) identify such of the assets identified in paragraph (e) as are, upon transfer of the scheme, to be purchased from the local authority (because they are not held or used by the local authority solely for the purposes of, or in relation to, the scheme to be transferred); and
 - (g) identify the price proposed to be paid or the method for determining the price that should be paid for the scheme assets identified in paragraph (f); and
 - (h) propose a procedure for the transfer of such of the scheme assets and scheme liabilities as are proposed to be transferred with the scheme and a timetable for their transfer; and
-- (i) identify any rights conferred by designations under operative district plans applying to any land relating to the scheme; and
-- (j) identify any rules or proposed rules in any regional plan or proposed regional plan relating to the scheme; and
-- (k) identify any resource consents relating to the scheme, including any water permits or discharge permits that have become resource consents under [section 386](../1991/69-resource-management-act-1991.md#DLM239872) of the Resource Management Act 1991; and
+- (i) identify any rights conferred by designations under operative NBEA plans applying to any land relating to the scheme; and
+- (j) identify any rules or proposed rules in any NBEA plan or proposed NBEA plan relating to the scheme; and
+- (k) identify any resource consents relating to the scheme, including any water permits or discharge permits that are resource consents under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
 - (l) identify any leases, easements, permits, or rights of any kind in respect of any scheme assets or scheme liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 517I: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517I(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517I(j): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517I(k): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15245,11 +15267,12 @@ Where the Commission considers any transfer proposal under [section 517T](#DLM42
 - (b) the purposes of this Part as set out in [section 517C](#DLM421539); and
 - (c) the extent to which the transfer of the scheme would impact upon, or be prejudicial to, the operation of any other drainage system or water supply system that utilises the scheme; and
 - (d) the extent to which the transfer of the scheme would be oppressive, unfairly discriminatory, or unfairly prejudicial to any scheme user or particular scheme users; and
-- (e) the extent to which the transfer of the scheme would impact upon the functions, powers, and duties of any local authority under the Local Government Act 1974, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), or any other Act.
+- (e) the extent to which the transfer of the scheme would impact upon the functions, powers, and duties of any local authority under the Local Government Act 1974, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 517U: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517U(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15354,12 +15377,12 @@ Where a transfer proposal becomes a transfer plan under [section 517X](#DLM42158
 (1) Notwithstanding any Act, rule of law, or agreement, where a transfer proposal becomes a transfer plan under [section 517Q](#DLM421568) or [section 517X](#DLM421583) and that plan is to be given effect to by the transfer of a land drainage scheme or water race scheme, the local authority must on the transfer day—
 
 - (a) transfer to the person or group of persons to whom the scheme is transferred, the scheme assets and scheme liabilities; and
-- (b) vest in the person or group of persons to whom the scheme is transferred any rights conferred by designations under district plans applying to any land transferred pursuant to this Part; and
+- (b) vest in the person or group of persons to whom the scheme is transferred any rights conferred by designations under NBEA plans applying to any land transferred pursuant to this Part; and
 - (c) grant to the person or group of persons to whom the scheme is transferred leases, easements, permits, consents, or rights of any kind in respect of any scheme assets or scheme liabilities as provided for by the transfer proposal, the amended transfer proposal, or the Commission's determination, as the case may be.
 
 (2) Where a local authority continues, on behalf of scheme users, to collect revenue from land vested in the local authority in trust or as an endowment for the purposes of or in relation to a land drainage scheme or water race scheme transferred under this Part, the local authority is entitled to deduct from such revenue all reasonable costs and expenses incurred in the collection of such revenue.
 
-(3) Where any designation is, under subsection (1)(b) vested in a person or group of persons, that person or group of persons may, within the period of 2 years beginning on the transfer day, apply under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 for approval as a requiring authority and is, until that application is disposed of or until that period of 2 years expires, whichever is the sooner, deemed to be a requiring authority within the meaning of that Act.
+(3) Where any designation is, under subsection (1)(b) vested in a person or group of persons, that person or group of persons may, within the period of 2 years beginning on the transfer day, apply under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for approval as a requiring authority and is, until that application is disposed of or until that period of 2 years expires, whichever is the sooner, deemed to be a requiring authority within the meaning of that Act.
 
 (4) Scheme assets that are fixed to, or are under or over, any land may be transferred under this Part, whether or not any interest in the land is also transferred. Where any such asset is so transferred, the asset and the land are to be regarded as separate assets each capable of separate ownership.
 
@@ -15370,6 +15393,8 @@ Where a transfer proposal becomes a transfer plan under [section 517X](#DLM42158
 <details><summary>Amendment history</summary>
 
 - Section 517Z: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517Z(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 517Z(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -15573,15 +15598,13 @@ applies to, or in respect of, any right to which subsection (1) applies.
 
 <a id="DLM421806"></a>
 
-#### 517ZH Section 11 and Part 10 of Resource Management Act 1991 and Part 21 of this Act not to apply
+#### 517ZH Section 22 and Part 10 of Natural and Built Environment Act 2023 and Part 21 of this Act not to apply
 
-[Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 and [Part 21](#DLM420324) of this Act do not apply to or in respect of the transfer of any land or interest in land under this Part nor to any subdivision required in respect of any such transfer.
-
-1990 No 52 [s 12](../1990/52-irrigation-schemes-act-1990.md#DLM211842); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
+[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and [Part 21](#DLM420324) of this Act do not apply to or in respect of the transfer of any land or interest in land under this Part or any subdivision required in respect of that transfer.
 
 <details><summary>Amendment history</summary>
 
-- Section 517ZH: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZH: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -23138,11 +23161,12 @@ If objections are received as aforesaid, the council shall, after the expiration
 
 #### 6
 
-The Environment Court shall consider the district plan, the plan of the road proposed to be stopped, the council's explanation under [clause 1](#DLM425595), and any objection made thereto by any person, and confirm, modify, or reverse the decision of the council which shall be final and conclusive on all questions.
+The Environment Court shall consider the NBEA plan, the plan of the road proposed to be stopped, the council's explanation under [clause 1](#DLM425595), and any objection made thereto by any person, and confirm, modify, or reverse the decision of the council which shall be final and conclusive on all questions.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 6: replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Schedule 10 clause 6: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 10 clause 6: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -23695,6 +23719,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
