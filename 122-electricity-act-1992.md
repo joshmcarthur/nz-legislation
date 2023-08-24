@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 17 December 1992
 
@@ -1071,19 +1071,21 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (5) The Environment Court must give not less than 15 working days' notice of any time and place so appointed to the objector and to the other party to the dispute.
 
-(6) The Environment Court has power to make a declaration as if the proceeding had been brought under [sections 310 to 313](../1991/69-resource-management-act-1991.md#DLM238510) of the Resource Management Act 1991.
+(6) The Environment Court has power to make a declaration as if the proceeding had been brought under [sections 637 to 640](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (7) The findings of the Environment Court are binding on the objector and the other party to the dispute.
 
 (8) The Environment Court may award those costs that it considers just either in favour of or against either party.
 
-(9) Subject to [sections 299 to 308](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991, no appeal lies from any declaration of the Environment Court under this section.
+(9) Subject to [clauses 79 to 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023, no appeal lies from any declaration of the Environment Court under this section.
 
 1981 No 35 [s 24](../1981/35-public-works-act-1981.md#DLM45797)
 
 <details><summary>Amendment history</summary>
 
 - Section 23F: inserted, on 8 August 2001, by [section 12](../2001/40-electricity-amendment-act-2001.md#DLM97439) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23F(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 23F(9): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -1149,18 +1151,20 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (2) Nothing in subsection (1) limits a local authority's or other body's or person's ability to impose reasonable conditions under [section 24(2)](#DLM282470).
 
-(3) However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
+(3) However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
 
 (4) If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
-(5) In subsection (3), a reference to a district plan includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
+(5) In subsection (3), a reference to a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
 
 2001 No 103 [s 119](../2001/103-telecommunications-act-2001.md#DLM127423)
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 6 August 2010, by [section 15](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924925) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 24A(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 24A(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 24A(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -8304,6 +8308,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
