@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 6 August 2020
 
@@ -65,9 +65,15 @@ This Act is the Urban Development Act 2020.
 
 <a id="LMS290741"></a>
 
-#### 4 Treaty of Waitangi
+#### 4 Tiriti o Waitangi
 
-In achieving the purpose of this Act, all persons performing functions or exercising powers under it must take into account the principles of the Treaty of Waitangi (Te Tiriti o Waitangi).
+All persons exercising powers and performing functions and duties under this Act must give effect to the principles of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Specified development projects
 
@@ -79,16 +85,23 @@ In achieving the purpose of this Act, all persons performing functions or exerci
 
 - (a) have particular regard to providing, or enabling,—
   - (i) integrated and effective use of land and buildings; and
-  - (ii) quality infrastructure and amenities that support community needs; and
+  - (ii) quality infrastructure and facilities that support community needs; and
   - (iii) efficient, effective, and safe transport systems; and
   - (iv) access to open space for public use and enjoyment; and
   - (v) low-emission urban environments; and
-- (b) promote the sustainable management of natural and physical resources and, in doing so,—
-  - (i) recognise and provide for the matters in [section 6](../1991/69-resource-management-act-1991.md#DLM231907) of the Resource Management Act 1991; and
-  - (ii) have particular regard to the matters in [section 7](../1991/69-resource-management-act-1991.md#DLM231910) of that Act; but
-  - (iii) recognise that amenity values may change.
+- (b) promote te Oranga o te Taiao through—
+  - (i) complying with the national environmental limits set under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (ii) promoting the system outcomes set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(2) In this section, **sustainable management** has the same meaning as in [section 5(2)](../1991/69-resource-management-act-1991.md#DLM231905) of the Resource Management Act 1991.
+(2) In this section, **te Oranga o te Taiao** has the meaning given in [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(1)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS290750"></a>
 
@@ -121,7 +134,7 @@ In achieving the purpose of this Act, all persons performing functions or exerci
 
 (2) Most of the functions, powers, rights, and duties set out in [Parts 3](#LMS291289) and [4](#LMS291391) are available to Kāinga Ora only after a project’s development plan becomes operative. Broadly, they relate to—
 
-- (a) resource consenting and designations under the Resource Management Act 1991 (*see* [subpart 2](#LMS291218) of Part 3):
+- (a) resource consenting and designations under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (*see* [subpart 2](#LMS291218) of Part 3):
 - (b) the use and reconfiguration of reserves, and the use of land that is subject to conservation interests (*see* [subpart 3](#LMS291223) of Part 3):
 - (c) certain infrastructure (roads, water supply, wastewater, and drainage) and the changing of related bylaws (*see* [subpart 4](#LMS291288) of Part 3):
 - (d) rating and other funding powers (*see* [Part 4](#LMS291391)).
@@ -132,6 +145,12 @@ In achieving the purpose of this Act, all persons performing functions or exerci
 
 - (a) [section 48(1)](#LMS291086) for an overview of the effect of a specified development project being established; and
 - (b) [section 86](#LMS291137) as to the effect of a development plan becoming operative.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS290749"></a>
 
@@ -164,8 +183,6 @@ In this Act, unless the context otherwise requires,—
 
 **alter** is defined in [section 150(2)](#LMS291253) for the purposes of water-related infrastructure powers
 
-**amenity values** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **Auckland Transport** means the entity established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009
 
 **authorised person** is defined in [section 279](#LMS291449) for the purposes of [subpart 1](#LMS291457) of Part 6
@@ -182,9 +199,7 @@ In this Act, unless the context otherwise requires,—
 
 **claimant group**, in relation to the definitions of **post-settlement governance entity**, **Treaty settlement Act**, and **Treaty settlement deed**, means a group of Māori with Treaty of Waitangi claims against the Crown, whether or not those claims have been lodged with, or heard by, the Waitangi Tribunal under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)
 
-**coastal marine area** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
-**combined planning instrument** means a document of the kind described in [section 80](../1991/69-resource-management-act-1991.md#DLM233820) of the Resource Management Act 1991
+**coastal marine area** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **committee** is defined in [section 286](#LMS291459) for the purposes of [subpart 2](#LMS291473) of Part 6
 
@@ -220,31 +235,31 @@ In this Act, unless the context otherwise requires,—
 
 **Crown protected area** has the same meaning as in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
+**cultural heritage** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
 **customary marine title** and **customary marine title group** have the same meanings as in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **deed of recognition** means the redress of that name included in certain Treaty settlement Acts
 
 **designation**—
 
-- (a) has the same meaning as in [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991; and
+- (a) has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (b) if the context requires, also includes a designation included in a development plan under this Act
 
 **development** is defined in [section 220](#LMS291351) for the purposes of [subpart 3](#LMS291374) of Part 4
 
 **development contribution** means a contribution comprising money or land (or both), where land—
 
-- (a) includes a specified reserve or esplanade reserve (other than in relation to a subdivision consent within the meaning of [section 87(b)](../1991/69-resource-management-act-1991.md#DLM233848) of the Resource Management Act 1991); and
+- (a) includes a specified reserve or esplanade reserve (other than in relation to a subdivision consent within the meaning of [section 220(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023); and
 - (b) excludes protected land described in [section 17(2)](#LMS291038)
 
 **development plan** means an operative development plan gazetted under [section 83(5)](#LMS291132)
 
 **disestablishment order** means an Order in Council made under [clause 7](#LMS291504) of Schedule 2 that disestablishes a specified development project
 
-**district plan** has the same meaning as in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991
-
 **draft development plan** means a development plan that is in the process of being prepared before its approval and notification under [section 83](#LMS291132)
 
-**dwelling house** has the same meaning as dwellinghouse in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**dwelling house** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **establishment date**, in relation to a specified development project, means the commencement date of its establishment order
 
@@ -274,15 +289,15 @@ In this Act, unless the context otherwise requires,—
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**historic heritage** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **holder**, in relation to a right of first refusal or a right of second refusal, means the 1 or more post-settlement governance entities that have the right of first refusal or the right of second refusal in relation to the RFR land
 
 **housing** is defined in [section 251](#LMS291411) for the purposes of [Part 5](#LMS291447)
 
 **IHP** means an independent hearing panel established in accordance with [Schedule 3](#LMS291541)
 
-**infrastructure** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**implementation plan** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023
+
+**infrastructure** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **infrastructure and service charge** means a charge that may be fixed under [section 241](#LMS354243)
 
@@ -290,21 +305,22 @@ In this Act, unless the context otherwise requires,—
 
 **interest**, in relation to a Māori entity, means—
 
-- (a) any right or interest held by, or granted to, a Māori entity under a Treaty settlement deed, Treaty settlement Act, or other iwi participation legislation:
+- (a) any right or interest held by, or granted to, a Māori entity under a Treaty settlement deed, Treaty settlement Act, or other iwi and hapū participation legislation:
 - (b) an ownership interest in land:
 - (c) a customary or other interest in land that is recognised under an enactment or a judgment or an order of a court of competent jurisdiction:
 - (d) a customary marine title or a protected customary right
 
-**iwi authority** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**iwi and hapū participation legislation** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**iwi participation legislation** has the same meaning as in [section 58L](../1991/69-resource-management-act-1991.md#DLM7236239) of the Resource Management Act 1991
+**iwi authority** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **iwi planning document** means a plan, including a management plan or a strategy, prepared in whole or in part by a Māori entity under legislation, including under—
 
 - (a) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (b) a Treaty settlement Act or other iwi participation legislation; or
+- (b) a Treaty settlement Act or other iwi and hapū participation legislation; or
 - (c) a Treaty settlement deed; or
-- (d) the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
+- (d) the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102); or
+- (e) [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 **joint Ministers** means the responsible Minister and the Minister of Finance, acting jointly
 
@@ -316,11 +332,11 @@ In this Act, unless the context otherwise requires,—
 
 **land**,—
 
-- (a) except in [Parts 4](#LMS291391) and [5](#LMS291447), has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
+- (a) except in [Parts 4](#LMS291391) and [5](#LMS291447), has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
 - (b) is defined in [section 182(1)](#LMS291307) for the purposes of [Part 4](#LMS291391):
 - (c) is defined in [section 251](#LMS291411) for the purposes of [Part 5](#LMS291447)
 
-**limited notification** is the form of notification described in [section 95B](../1991/69-resource-management-act-1991.md#DLM2416410) of the Resource Management Act 1991
+**limited notification** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **local authority**,—
 
@@ -340,7 +356,7 @@ In this Act, unless the context otherwise requires,—
 - (e) a Māori Trust Board:
 - (f) a Māori association:
 - (g) the Māori Trustee:
-- (h) a board, committee, authority, or other body, incorporated or unincorporated, recognised in, or established under, iwi participation legislation:
+- (h) a board, committee, authority, or other body, incorporated or unincorporated, recognised in, or established under, iwi and hapū participation legislation:
 - (i) a body corporate, the trustees of a trust, or any other entity or persons who have an ownership interest in Māori land:
 - (j) a body corporate or the trustees of a trust appointed to administer a Māori reservation:
 - (k) a customary marine title group or protected customary rights group:
@@ -356,6 +372,8 @@ In this Act, unless the context otherwise requires,—
 
 **Minister for Land Information** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
+**national planning framework** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
 **nationally significant infrastructure** means any of the following:
 
 - (a) State highways:
@@ -364,11 +382,13 @@ In this Act, unless the context otherwise requires,—
 - (d) the high-pressure gas transmission pipeline network operating in the North Island:
 - (e) the refinery pipeline between Marsden Point and Wiri:
 - (f) the New Zealand rail network (including light rail):
-- (g) land and airspace designated for defence purposes under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (g) land and airspace designated for defence purposes under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
 - (h) airports used for regular air transport services by aeroplanes capable of carrying more than 30 passengers:
 - (i) the port companies referred to in item 6 of Part A of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
 
-**network utility operator** has the same meaning as in [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991
+**natural and built environment plan** has the same meaning as plan in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+
+**network utility operator** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **New Zealand Transport Agency** means the Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
@@ -381,13 +401,11 @@ In this Act, unless the context otherwise requires,—
   - (ii) acquired or used principally for community, recreational, environmental, cultural, or spiritual purposes; but
 - (b) does not include land that is held as a reserve, or part of a reserve, under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-**participation arrangement** means an arrangement entered into under a Treaty settlement Act, Treaty settlement deed, or other enactment such as the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that provides a right for a Māori entity to participate in processes, including a right—
+**participation arrangement** means an arrangement entered into under a Treaty settlement Act, Treaty settlement deed, or other enactment such as the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that provides a right for a Māori entity to participate in processes, including a right—
 
-- (a) to produce, or participate in producing, a planning instrument, iwi planning document, strategy, or management plan that relates to a project area:
+- (a) to produce, or participate in producing, a natural and built environment plan, iwi planning document, strategy, or management plan that relates to a project area:
 - (b) to appoint members to a standing committee of a territorial authority under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that operates in a project area:
 - (c) to appoint persons to hear and determine resource consent applications for activities within the project area
-
-**planning instrument** means a regional or district plan, a combined planning instrument, or a regional policy statement
 
 **post-settlement governance entity—**
 
@@ -413,7 +431,7 @@ In this Act, unless the context otherwise requires,—
 
 **public housing** has the same meaning as in [section 5(1)](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169192) of the Kāinga Ora–Homes and Communities Act 2019
 
-**public notice** has the same meaning as in [section 2AB](../1991/69-resource-management-act-1991.md#DLM7471351) of the Resource Management Act 1991
+**public notice** has the same meaning as in [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **public transport infrastructure** is defined in [section 182(1)](#LMS291307) for the purposes of [Part 4](#LMS291391)
 
@@ -436,9 +454,9 @@ In this Act, unless the context otherwise requires,—
 
 **regional park** has the same meaning as in [section 139(1)](../2002/84-local-government-act-2002.md#DLM172964) of the Local Government Act 2002
 
-**regional plan** has the same meaning as in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991
+**regional planning committee** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
-**regional policy statement** has the same meaning as in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991
+**regional spatial strategy** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023
 
 **register of land** has the same meaning as register in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
@@ -456,11 +474,11 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a specified development project (or a project being assessed as a potential specified development project), means every territorial authority whose district includes land in the project area (or proposed project area):
 - (b) for the purposes of [subpart 4](#LMS291288) of Part 3, is defined in [section 142(1)](#LMS291241) as including, in Auckland, Auckland Transport
 
-**requiring authority** has the same meaning as in section 166 of the Resource Management Act 1991 and includes Kāinga Ora, subject to [section 131(2) and (3)](#LMS291213)
+**requiring authority** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and includes Kāinga Ora, subject to [section 131(2) and (3)](#LMS291213)
 
 **reserve** has the same meaning as in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
-**resource consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**resource consent** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -510,6 +528,8 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
+**te Tiriti o Waitangi** has the same meaning as Treaty in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
+
 **three waters services** includes services associated with drinking water, wastewater, and stormwater
 
 **transfer order** means an order made under [clause 4](#LMS291500) of Schedule 2
@@ -549,7 +569,48 @@ In this Act, unless the context otherwise requires,—
 
 **water-related infrastructure powers** has the meaning set out in [section 150(1)](#LMS291253)
 
-**working day** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+**working day** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 9 **amenity values**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **coastal marine area**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **combined planning instrument**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **cultural heritage**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **designation** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **development contribution** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **district plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **dwelling house**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **historic heritage**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **implementation plan**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **infrastructure**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **interest** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **iwi and hapū participation legislation**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **iwi authority**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **iwi participation legislation**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **iwi planning document** paragraph (b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **iwi planning document** paragraph (e): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **land** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **limited notification**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **Māori entity** paragraph (h): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **national planning framework**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **nationally significant infrastructure** paragraph (g): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **natural and built environment plan**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **network utility operator**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **participation arrangement**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **participation arrangement** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **planning instrument**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **public notice**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **regional plan**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **regional planning committee**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **regional policy statement**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **regional spatial strategy**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **requiring authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **resource consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **te Tiriti o Waitangi**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9 **working day**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291015"></a>
 
@@ -604,7 +665,7 @@ This Act binds the Crown.
 (1) Except as otherwise specified in this Act,—
 
 - (a) all persons performing functions or exercising powers under this Act must comply with any provisions of any other enactment that apply to that function or power; and
-- (b) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) continue to apply in relation to a project area.
+- (b) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) continue to apply in relation to a project area.
 
 (2) Nothing in this Act limits or otherwise affects the following enactments:
 
@@ -619,6 +680,12 @@ This Act binds the Crown.
 - (b) the setting apart of a part of the marine and coastal area under [section 255](#LMS291417) of this Act for a specified work.
 
 (4) In this section, **applicant group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291025"></a>
 
@@ -706,13 +773,19 @@ If a provision of this Act is inconsistent with a Treaty settlement obligation, 
 
 **land held by a post-settlement governance entity** includes land that is, in accordance with a Treaty settlement Act, held in the name of a person such as a tipuna of the claimant group (rather than the entity itself)
 
-**mana whenua** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+**mana whenua** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
 **Māori customary land** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
 **related company** has the same meaning as in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **subsidiary** has the same meaning as in [section 5(1)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(5) **mana whenua**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291039"></a>
 
@@ -906,7 +979,7 @@ The criteria for accepting a recommendation of Kāinga Ora, in accordance with t
 
 - (b) are satisfied that the project objectives are consistent with—
   - (i) [subpart 1](#LMS290745) of Part 1; and
-  - (ii) existing national directions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (ii) the national planning framework; and
 
 **Project area**
 
@@ -932,6 +1005,12 @@ The criteria for accepting a recommendation of Kāinga Ora, in accordance with t
 - (h) either—
   - (i) are satisfied that there is overall support from the relevant territorial authorities for the project being established as a specified development project; or
   - (ii) consider that the project is in the national interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(b)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Project selection
 
@@ -962,13 +1041,21 @@ A direction for the purposes of [section 29(b)](#LMS291058) is not a direction f
 
 #### 31 Kāinga Ora assesses project
 
-Kāinga Ora must assess a project selected in accordance with [section 29](#LMS291058) by—
+(1) Kāinga Ora must assess a project selected in accordance with [section 29](#LMS291058) by—
 
 - (a) identifying, in general terms, constraints and opportunities that arise for the project from the matters listed in [section 32(1)](#LMS291063); and
 - (b) engaging as required by [section 33](#LMS291065); and
 - (c) considering the identified constraints and opportunities, feedback from its engagement, and anything else that Kāinga Ora considers relevant, and refining (if necessary) the key features that it is considering for the project; and
 - (d) publicly notifying the assessment of the project as required by [section 35](#LMS291069), and considering the feedback received; and
 - (e) determining whether to recommend that the project be established as a specified development project and, if so, determining the key features to recommend to the joint Ministers for a decision under this subpart.
+
+(2) However, Kāinga Ora may stop an assessment at any time if Kāinga Ora decides that the project should not be established as a specified development project (*see* [sections 37](#LMS291073) and [39](#LMS291075) for requirements that then apply).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291063"></a>
 
@@ -992,14 +1079,22 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 - (d) the information that the relevant local authorities hold on the following:
   - (i) natural hazards within or otherwise relevant to the proposed project area:
   - (ii) contaminated land within the proposed project area; and
-- (e) the Māori cultural, archaeological, and historic heritage values of land within the proposed project area; and
-- (f) the extent to which the project (including any infrastructure requirements identified), in general terms, aligns with any documents that are published by a relevant local authority and that set out its plans (whether alone or with other local authorities or entities) for urban growth; and
+- (e) the Māori cultural, archaeological, and cultural heritage values of land within the proposed project area; and
+- (f) the extent to which the project (including any infrastructure requirements identified), in general terms, aligns with any documents that are published by a relevant local authority and that set out its plans (whether alone or with other local authorities or entities) for urban growth, including how the project aligns with the regional spatial strategy; and
 - (g) potential funding options for any infrastructure requirements identified.
 
 (2) Kāinga Ora must also identify—
 
-- (a) the existing planning instruments and iwi planning documents that apply to the proposed project area; and
+- (a) the iwi planning documents that apply to the proposed project area; and
 - (b) any publicly available reports on climate change matters, prepared in accordance with the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) or New Zealand’s obligations under an international treaty, that are relevant to the proposed project area.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(1)(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 32(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291065"></a>
 
@@ -1028,11 +1123,11 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 - (c) Heritage New Zealand Pouhere Taonga; and
 - (d) the New Zealand Police; and
 - (e) Fire and Emergency New Zealand; and
-- (f) the requiring authorities of any land or airspace designated for defence purposes under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and the operators of any other nationally significant infrastructure, that is in or adjacent to the proposed project area; and
+- (f) the requiring authorities of any land or airspace designated for defence purposes under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and the operators of any other nationally significant infrastructure, that is in or adjacent to the proposed project area; and
 - (g) the operators of any other infrastructure that will be, or is likely to be, affected by the project; and
 - (h) if any specified conservation-related area is in or adjacent to the proposed project area, the Minister of Conservation.
 
-(5) In engaging with Heritage New Zealand Pouhere Taonga, Kāinga Ora must seek recommendations on the protection or enhancement of historic heritage values within the proposed project area.
+(5) In engaging with Heritage New Zealand Pouhere Taonga, Kāinga Ora must seek recommendations on the protection or enhancement of cultural heritage values within the proposed project area.
 
 (6) Kāinga Ora must also seek, from Māori entities, expressions of interest in developing, as part of the project, any land within the proposed project area (other than protected land described in [section 17(2)](#LMS291038)) in which they have an interest.
 
@@ -1040,6 +1135,13 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 
 - (a) that Māori entities have obligations under other legislation, trust deeds, and other governance documents; and
 - (b) tikanga Māori.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(4)(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291068"></a>
 
@@ -1106,13 +1208,19 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 
 - (a) prepare a project assessment report for the project; and
 - (b) comply with [section 40](#LMS291076) (which relates to seeking territorial authority support) unless this subpart does not require it; and
-- (c) give that report, once finalised, to the joint Ministers.
+- (c) give that report, once finalised, to the joint Ministers unless [section 39](#LMS291075) does not require it.
 
 (2) The report must be in writing.
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291074"></a>
 
-#### 38 Contents of report: recommendation to establish specified development project
+#### 38 Contents of report: project should be established
 
 (1) This section applies if a project assessment report prepared by Kāinga Ora recommends that the project be established as a specified development project.
 
@@ -1126,7 +1234,7 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
   - (v) a summary of expressions of interest received in accordance with [section 33(6)](#LMS291065); and
   - (vi) whether other engagement with Māori or key stakeholders has informed the project assessment (for example, engagement undertaken before the project was selected for assessment as a specified development project) and, if so, a summary of that engagement (including when it was undertaken); and
   - (vii) if any Māori or key stakeholders have not engaged with Kāinga Ora, a summary of the attempts that Kāinga Ora made to engage with them; and
-  - (viii) any recommendations made by Heritage New Zealand Pouhere Taonga on the protection or enhancement of historic heritage values, and how these have been considered; and
+  - (viii) any recommendations made by Heritage New Zealand Pouhere Taonga on the protection or enhancement of cultural heritage values, and how these have been considered; and
   - (ix) constraints and opportunities identified in accordance with [section 31(a)](#LMS291061); and
 - (b) the recommendation of Kāinga Ora that the project be established as a specified development project, along with the recommended key features; and
 - (c) a concept plan that shows, generally, the layout of the land within the recommended project area after the project is delivered; and
@@ -1138,23 +1246,37 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 
 (3) The report may include anything else that Kāinga Ora considers relevant.
 
+<details><summary>Amendment history</summary>
+
+- Section 38 heading: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 38(2)(a)(viii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291075"></a>
 
-#### 39 Contents of report: recommendation not to establish
+#### 39 Contents of report: project should not be established
 
-(1) This section applies if, during or on completion of an assessment,—
+(1) This section applies if, during or on completion of an assessment, Kāinga Ora decides that a project should not be established as a specified development project.
 
-- (a) Kāinga Ora decides to recommend that a project not be established as a specified development project; and
-- (b) either or both of the following apply:
-  - (i) the project has been publicly notified as a potential specified development project:
-  - (ii) the joint Ministers selected the project, and their direction has not been withdrawn.
+(2) The project assessment report must—
 
-(2) Kāinga Ora must still give the joint Ministers a report for the project that, broadly, describes and assesses the project, but—
+- (a) broadly describe and assess the project; and
+- (b) set out why Kāinga Ora has decided that the project should not be established as a specified development project; and
+- (c) if the report must be provided to the joint Ministers under subsection (4), include a recommendation that the project not be established as a specified development project.
 
-- (a) the report does not have to include all of the things in [section 38(2)](#LMS291074); and
-- (b) Kāinga Ora does not have to comply with [section 40](#LMS291076).
+(3) The report does not have to include all of the things in [section 38(2)](#LMS291074) and Kāinga Ora does not have to comply with [section 40](#LMS291076).
 
-(3) Kāinga Ora must set out in the report the reasons why Kāinga Ora decided to recommend that the project not be established as a specified development project.
+(4) Kainga Ora must provide the report to the joint Ministers if either or both of the following apply:
+
+- (a) the project has been publicly notified as a potential specified development project:
+- (b) the joint Ministers selected the project in accordance with [section 29](#LMS291058), and their direction has not been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291076"></a>
 
@@ -1327,7 +1449,7 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
   - (i) plan changes applying in the project area:
   - (ii) resource consent applications in the project area:
   - (iii) changes or cancellations of conditions of resource consents in the project area:
-- (c) a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under [section 33](../1991/69-resource-management-act-1991.md#DLM232593) of the Resource Management Act 1991:
+- (c) a consent authority may transfer its consenting functions in the project area to Kāinga Ora as if Kāinga Ora were a public authority under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
 - (d) various other powers, rights, and duties under this Act apply to Kāinga Ora, for example,—
   - (i) duties relating to assistance, information, and advice (*see* [sections 107](#LMS291168) and [108](#LMS291169)):
   - (ii) powers to enter land for purposes related to preparing the development plan (*see* [section 280(1)(b)](#LMS291451)):
@@ -1338,6 +1460,12 @@ Kāinga Ora must assess a project selected in accordance with [section 29](#LMS2
 **Appointment of identified project governance body**
 
 (3) If an establishment order identifies an entity as the project governance body for a project, that entity is appointed as the project governance body for the project on the commencement of the establishment order.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291087"></a>
 
@@ -1368,13 +1496,19 @@ Kāinga Ora must notify the relevant local authorities as soon as practicable af
 - (a) to exercise a delegated power under this Act; and
 - (b) to hear resource consent applications, objections, and other matters as provided for in this Act.
 
-(2) Kāinga Ora may only appoint a person as a hearings commissioner if the person is accredited (within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991).
+(2) Kāinga Ora may only appoint a person as a hearings commissioner if the person is accredited (within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023).
 
 (3) Kāinga Ora must establish processes for managing any conflicts of interest of hearings commissioners in relation to particular matters.
 
 (4) Persons who are members of any iwi or hapū or other group of Māori with an interest in a project area or in land adjoining a project area are not, by virtue only of that fact, disqualified from appointment as hearings commissioners.
 
 1991 No 69 [s 39B](../1991/69-resource-management-act-1991.md#DLM233072)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Amendments, transfer, and disestablishment
 
@@ -1479,7 +1613,7 @@ Kāinga Ora must notify the relevant local authorities as soon as practicable af
 
 Kāinga Ora has the following functions for the purpose of preparing, amending, or reviewing a development plan for a specified development project:
 
-- (a) establishing, implementing, and reviewing the objectives of any planning instrument, and the policies, rules, and methods relevant to resource management, to achieve the project objectives:
+- (a) establishing, implementing, and reviewing the plan outcomes of any natural and built environment plan, and the policies, rules, and methods relevant to resource management, to achieve the project objectives:
 - (b) controlling the actual or potential effects of the use, development, and protection of land—
   - (i) to achieve the project objectives:
   - (ii) to ensure, as far as is reasonably practicable, that, as a contribution to district and regional capacity, there is sufficient land for residential and business development to meet the expected demand in the project area:
@@ -1490,21 +1624,26 @@ Kāinga Ora has the following functions for the purpose of preparing, amending, 
   - (ii) about any actual or potential effects of activities in relation to the surface of water in rivers and lakes:
   - (iii) to control subdivision.
 
+<details><summary>Amendment history</summary>
+
+- Section 57(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291098"></a>
 
 #### 58 Relevance of certain national instruments
 
 A development plan must not be inconsistent with—
 
-- (a) the following instruments made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-  - (i) national policy statements:
-  - (ii) a New Zealand Coastal Policy Statement:
-  - (iii) national environmental standards and other regulations (other than a national environmental standard):
-  - (iv) all applicable provisions of national planning standards approved under [section 58E](../1991/69-resource-management-act-1991.md#DLM7236200) of the Resource Management Act 1991, including as they relate to—
-    - (A) matters of structure, format, definitions, and metrics; and
-    - (B) the requirements for electronic functionality and accessibility; and
-    - (C) regional and district spatial layers standards (*see* National Planning Standard clauses 11 and 12); or
+- (a) the national planning framework:
 - (b) any national land transport policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS347391"></a>
 
@@ -1548,16 +1687,32 @@ A development plan must not be inconsistent with—
   - (i) the use of any part of a specified reserve or coastal marine area:
   - (ii) the acquisition of land subject to a conservation interest:
   - (iii) the use of any part of other land in the project area that is integral to the conditions stipulated in subparagraphs (i) and (ii); and
-- (b) if Kāinga Ora adopts any participation arrangement or other measure provided by or under any iwi participation legislation to protect the interests of an iwi, hapū, or other group of Māori, a description of the arrangement or other measure.
+- (b) if Kāinga Ora adopts any participation arrangement or other measure provided by or under any iwi and hapū participation legislation to protect the interests of an iwi, hapū, or other group of Māori, a description of the arrangement or other measure.
 
-**Modification of planning instruments**
+**Modification of natural and built environment plans**
 
 (5) A development plan must set out the following:
 
-- (a) any modifications to be made to objectives, policies, methods, and rules in planning instruments to enable the project objectives to be achieved; and
-- (b) if any iwi participation legislation requires a local authority to include a statement of every resource management issue of significance to a Māori entity within the district or region, that statement must be included; and
-- (c) the rules for public notification of a controlled or restricted discretionary activity, unless the evaluation report justifies not doing so; and
+- (a) any provisions that override, add to, or suspend any plan outcomes or policies, rules, or other methods in natural and built environment plans to enable the project objectives to be achieved; and
+- (b) if any iwi and hapū participation legislation requires a local authority to include a statement of every resource management issue of significance to a Māori entity within the district or region, that statement must be included; and
+- (c) the rules for public notification of a controlled  activity, unless the evaluation report justifies not doing so; and
 - (d) any designations that apply, wholly or in part, in the project area.
+
+**Modification of consent authority identity**
+
+(6) A development plan may provide that Kāinga Ora will not become the consent authority for the project area (*see* [section 109](#LMS291178) for the effect of this).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(4)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5) heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(5)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(6) heading: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(6): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291102"></a>
 
@@ -1642,23 +1797,29 @@ A development plan must not be inconsistent with—
 
 (5) For the purposes of subsections (2) and (4), the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) applies, with all necessary modifications, as if—
 
-- (a) a reference to an operative district plan included a development plan:
+- (a) a reference to an operative natural and built environment plan included a development plan:
 - (b) a reference to a local authority were a reference to Kāinga Ora.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291105"></a>
 
-#### 64 Provisions that modify planning instruments
+#### 64 Provisions that modify natural and built environment plans
 
-(1) A development plan may incorporate material by reference, applying the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM241548) of Schedule 1 of the Resource Management Act 1991 with all necessary modifications, as if—
+(1) A development plan may incorporate material by reference, applying the provisions of [Schedule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 with all necessary modifications, as if—
 
-- (a) a reference to a plan or proposed plan included a development plan:
-- (b) a reference to a local authority were a reference to Kāinga Ora:
+- (a) a reference to a natural and built environment plan or proposed natural and built environment plan included a development plan:
+- (b) a reference to the Ministry for the Environment were a reference to Kāinga Ora:
 - (c) a reference to the Minister were a reference to the responsible Minister under this Act.
 
-(2) Any objectives, policies, methods, or rules of a development plan that override, add to, or suspend any provisions of a regional policy statement or a plan made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) must—
+(2) Any plan outcomes or policies, rules, or other methods of a development plan that override, add to, or suspend any provisions of a natural and built environment plan must—
 
-- (a) not go beyond the scope provided for plans or regional policy statements prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (b) provide for classes of activities to be specified that are consistent with those set out in [section 87A](../1991/69-resource-management-act-1991.md#DLM2414711) of the Resource Management Act 1991; and
+- (a) not go beyond the scope provided for natural and built environment plans under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (b) provide for classes of activities to be specified that are consistent with those set out in [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (c) be clearly identified in the development plan; and
 - (d) if relevant, enable the provision of all necessary infrastructure for a specified development project.
 
@@ -1670,6 +1831,14 @@ A development plan must not be inconsistent with—
 - (d) apply all of the time or for stated periods or seasons:
 - (e) may be specific or general in their application:
 - (f) manage activities that are not anticipated by the development plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 64 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 64(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Inclusion of designations in draft development plan
 
@@ -1746,10 +1915,10 @@ A development plan must not be inconsistent with—
 
 - (a) may have regard to any matter it considers relevant to the specified development project; but
 - (b) must have regard to each of the following documents, to the extent that they are relevant to the specified development project to which the plan relates:
-  - (i) regional policy statements, regional plans, and district plans made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+  - (i) any relevant regional spatial strategies and implementation plans made under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) and natural and built environment plans made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
   - (ii) regional land transport plans and regional public transport plans made under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and in the case of Auckland, made under the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900):
   - (iii) the long-term plans of relevant local authorities made under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), and in the case of Auckland, made under the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900):
-  - (iv) any spatial plans prepared under the [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900):
+  - (iv) *\[Repealed\]*
   - (v) the key urban design qualities set out in the Ministry for the Environment’s New Zealand Urban Design Protocol (2005) and any subsequent editions or replacements of that document:
   - (vi) any relevant planning document recognised by an iwi authority or hapū and lodged with any relevant local authority, to the extent that it has a bearing on the resource management issues within the project area:
   - (vii) any emissions reduction plan or national adaptation plan applying in a project area, in accordance with the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
@@ -1761,13 +1930,20 @@ A development plan must not be inconsistent with—
 
 (3) Kāinga Ora must also take into account the matters set out in [section 101(3)(a) and (b)](../2002/84-local-government-act-2002.md#DLM172358) of the Local Government Act 2002 if it is considering using any of the funding sources provided for in [Part 4](#LMS291391).
 
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(b)(i): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 68(1)(b)(iv): repealed, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
+
 ### Documents to support contents of development plan
 
 <a id="LMS291113"></a>
 
 #### 69 Evaluation report: general matters
 
-(1) Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would change the planning instruments otherwise applying in the project area.
+(1) Kāinga Ora must prepare an evaluation report on the provisions of the draft development plan, with particular attention to any proposal that would override, add to, or suspend the natural and built environment plan otherwise applying in the project area.
 
 (2) An evaluation report prepared under this section must be notified under [section 73](#LMS291118) at the same time, and in the same manner, as the draft development plan is notified.
 
@@ -1775,15 +1951,16 @@ A development plan must not be inconsistent with—
 
 (4) The report must—
 
-- (a) examine whether the proposals in the draft development plan are the most appropriate way to achieve the project objectives by—
-  - (i) identifying other reasonably practicable options for achieving the project objectives; and
-  - (ii) assessing the efficiency and effectiveness of the provisions in the draft development plan in achieving the project objectives; and
-  - (iii) providing the reasons for preferring those provisions over the other options examined; and
-- (b) identify and assess the benefits and costs of the environmental, economic, social, and cultural effects that are anticipated from implementing the provisions of the draft development plan, including the economic growth or reduction of growth that is anticipated from implementation of the development plan; and
-- (c) assess the risk of acting or not acting if the information on the relevant matters is insufficient or uncertain; and
-- (d) identify how the draft development plan or a proposed amendment to a development plan, as the case may be,—
-  - (i) is consistent with a relevant national environmental standard; and
-  - (ii) takes into account any applicable iwi participation arrangements; and
+- (a) examine the extent to which the objectives of the proposal in the draft development plan are the most appropriate way to achieve the project objectives, by—
+  - (i) identifying other reasonably practicable options for achieving the objectives; and
+  - (ii) assessing the efficiency and effectiveness of the provisions in achieving the objectives; and
+  - (iii) summarising the reasons for deciding on the provisions; and
+- (b) contain a level of detail that corresponds to the scale and significance of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the provisions of the draft development plan; and
+- (c) identify and assess the benefits and costs of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the provisions of the draft development plan, including the opportunities for—
+  - (i) economic growth that are anticipated to be provided or reduced; and
+  - (ii) employment that are anticipated to be provided or reduced; and
+- (d) if practicable, quantify the benefits and costs referred to in paragraph (c); and
+- (da) assess the risk of acting or not acting if there is uncertain or insufficient information about the subject matter of the provisions; and
 - (e) summarise the recommendations and comments received on the draft development plan from Māori entities and the response, including any provisions that give effect to the recommendations or comments received; and
 - (f) in relation to land within the project area, provide information on—
   - (i) how Kāinga Ora intends to use any RFR land or land that is subject to other relevant redress under a Treaty settlement Act; and
@@ -1795,6 +1972,17 @@ A development plan must not be inconsistent with—
 
 (6) The detail provided in an evaluation report must correspond to the scale and significance of the environmental, economic, social, and cultural effects that are anticipated from implementing the provisions of the development plan.
 
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)(c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)(d): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69(4)(da): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291114"></a>
 
 #### 70 Evaluation report: environmental matters
@@ -1803,7 +1991,7 @@ A development plan must not be inconsistent with—
 
 - (a) how environmental constraints and opportunities associated with a specified development project will be managed; and
 - (b) if relevant, a statement as to how the following matters have been provided for in the draft development plan:
-  - (i) the Māori cultural, archaeological, and historic heritage values identified in accordance with [section 32(1)(e)](#LMS291063) as part of the project assessment under [subpart 1](#LMS291095):
+  - (i) the Māori cultural, archaeological, and cultural heritage values identified in accordance with [section 32(1)(e)](#LMS291063) as part of the project assessment under [subpart 1](#LMS291095):
   - (ii) the recommendations of Heritage New Zealand Pouhere Taonga received as part of that assessment; and
 - (c) a broad assessment of the likely effects on the environment of the matters reported on in paragraphs (a) and (b) and any recommendations of Heritage New Zealand Pouhere Taonga; and
 - (d) how Kāinga Ora has had regard to—
@@ -1811,6 +1999,12 @@ A development plan must not be inconsistent with—
   - (ii) any emissions reduction plan or national adaptation plan (as provided for in [Parts 1B](../2002/40-climate-change-response-act-2002.md#LMS282055) and [1C](../2002/40-climate-change-response-act-2002.md#LMS282070) of the Climate Change Response Act 2002 that applies within the project area).
 
 (2) [Section 69(5) and (6)](#LMS291113) applies in relation to the matters that must be included in an evaluation report under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1)(b)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291115"></a>
 
@@ -1865,7 +2059,7 @@ As part of its evaluation report, Kāinga Ora must prepare an infrastructure sta
 
 (8) Kāinga Ora must—
 
-- (a) submit to the Minister of Conservation for approval any provisions in a draft development plan that override, add to, or suspend provisions in a regional coastal plan; and
+- (a) submit to the Minister of Conservation for approval any provisions in a draft development plan that override, add to, or suspend provisions in a natural and built environment plan; and
 - (b) if the draft development plan provides for the revocation or cancellation of a conservation interest in land that is not owned by Kāinga Ora, obtain the land owner’s agreement to the revocation or cancellation, subject to any conditions that the Minister of Conservation may impose on the use of the land.
 
 (9) If a specified development project is within, or includes any part of, the coastal marine area, a specified reserve, or land subject to any conservation interest, the following approvals of the Minister of Conservation are required for the development of the land under a specified development project before a draft development plan is publicly notified:
@@ -1873,7 +2067,7 @@ As part of its evaluation report, Kāinga Ora must prepare an infrastructure sta
 - (a) approval of any conditions applying to a proposal—
   - (i) to set apart, classify, or vest an existing specified reserve or a proposed reserve:
   - (ii) that relates to a covenant over land; and
-- (b) approval of any provisions of the draft development plan that override, add to, or suspend the provisions of a regional coastal plan.
+- (b) approval of any provisions of the draft development plan that override, add to, or suspend the provisions of a natural and built environment plan.
 
 (10) In approving the matters specified in subsections (8) and (9), the Minister of Conservation must—
 
@@ -1883,8 +2077,8 @@ As part of its evaluation report, Kāinga Ora must prepare an infrastructure sta
 - (d) in the case of scenic reserves, be satisfied that any loss of scenic values will be appropriately mitigated by—
   - (i) implementing measures to improve any remaining part of the reserve:
   - (ii) offsetting the loss of all or part of the reserve by providing new reserve land in reasonable proximity to the community served by the original reserve and with the same purpose and values as the original reserve; and
-- (e) in the case of historic reserves, be satisfied that adequate provision will be made for public visual appreciation of, and appropriate public access to, the historic heritage values of the reserve; and
-- (f) in the case of esplanade reserves and esplanade strips, be satisfied that approval will not compromise the purposes of esplanade reserves and esplanade strips, as set out in [section 229](../1991/69-resource-management-act-1991.md#DLM237253) of the Resource Management Act 1991; and
+- (e) in the case of historic reserves, be satisfied that adequate provision will be made for public visual appreciation of, and appropriate public access to, the cultural heritage values of the reserve; and
+- (f) in the case of esplanade reserves and esplanade strips, be satisfied that approval will not compromise the purposes of esplanade reserves and esplanade strips, as set out in [section 609](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
 - (g) in the case of a proposed reserve that is to become a Crown protected area, be satisfied that the proposed reserve name complies with any rules, standards, or guidelines developed under [section 12(b)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065481) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 for naming Crown protected areas.
 
 **Approvals by local authority**
@@ -1901,6 +2095,15 @@ As part of its evaluation report, Kāinga Ora must prepare an infrastructure sta
 **Approvals by Responsible Minister**
 
 (13) Kāinga Ora must obtain approval in writing from the responsible Minister before giving public notice of the draft development plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(8)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(9)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(10)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 72(10)(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291118"></a>
 
@@ -2108,7 +2311,7 @@ In making a decision under [section 81](#LMS291129), the responsible Minister mu
 
 (3) If the responsible Minister approves a recommendation of the IHP to decline the draft development plan, notice of that must be given under subsection (5).
 
-(4) A decision of the responsible Minister under subsection (1) or (2) includes the approval of any provisions in the plan that override, add to, or suspend provisions in a regional coastal plan.
+(4) A decision of the responsible Minister under subsection (1) or (2) includes the approval of any provisions in the plan that override, add to, or suspend provisions in a natural and built environment plan.
 
 (5) After the responsible Minister has given approval under this section, Kāinga Ora must notify the draft development plan in the *Gazette*, stating—
 
@@ -2123,6 +2326,12 @@ In making a decision under [section 81](#LMS291129), the responsible Minister mu
   - (i) every notice of requirement, designation, or modification included by Kāinga Ora in a draft development plan; and
   - (ii) all notices of requirement lodged by other requiring authorities for a designation or modifications of a designation included in a draft development plan:
 - (b) the draft development plan does not become operative until all appeal rights under [section 85](#LMS291135) are disposed of or have expired.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291133"></a>
 
@@ -2154,8 +2363,8 @@ Kāinga Ora must provide any relevant Māori entity with a copy of the statement
 
 On and from the date on which a development plan is notified under [section 83(5)(a)](#LMS291132) as taking effect, and until the specified development project is disestablished,—
 
-- (a) Kāinga Ora is the consent authority for resource consent applications to the territorial authority for the project area, as defined in the development plan (*see* [section 109(1)](#LMS291178)):
-- (b) a designation in a district plan within a project area ceases to apply in the project area, and only designations included in the development plan have effect in the project area (*see* [section 87(2)](#LMS291138)):
+- (a) Kāinga Ora is the consent authority for resource consent applications to the territorial authority for the project area, as defined in the development plan, unless the development plan provides otherwise or another exception applies (*see* [section 109(1)](#LMS291178)):
+- (b) a designation in a natural and built environment plan within a project area ceases to apply in the project area, and only designations included in the development plan have effect in the project area (*see* [section 87(2)](#LMS291138)):
 - (c) Kāinga Ora is a territorial authority for the purpose of considering notices of requirement lodged by requiring authorities other than Kāinga Ora for designations in the project area:
 - (d) under [subpart 3](#LMS291223) of Part 3 and in accordance with the development plan,—
   - (i) reserves may be set apart and new reserves may be created for the purposes of the specified development project (*see* [section 138(1)](#LMS291221)); and
@@ -2164,36 +2373,68 @@ On and from the date on which a development plan is notified under [section 83(5
 - (f) Kāinga Ora may exercise the infrastructure powers set out in [subpart 4](#LMS291288) of Part 3 in accordance with the development plan (*see* [section 140(1)](#LMS291225)):
 - (g) Kāinga Ora may use the various funding mechanisms provided for in [Part 4](#LMS291391) in accordance with the development plan.
 
+<details><summary>Amendment history</summary>
+
+- Section 86(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 86(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291138"></a>
 
-#### 87 Continuing application of planning instruments in project area
+#### 87 Continuing application of natural and built environment plan in project area
 
-(1) The planning instruments that apply in a project area continue to apply in the project area unless overridden by, added to, or suspended by a development plan.
+(1) The natural and built environment plans that apply in a project area continue to apply in the project area unless overridden by, added to, or suspended by a development plan.
 
-(2) Despite subsection (1), the provisions of a designation included in a district plan will not apply within a project area on and from the date of the development plan becoming operative (*see* [section 83(5)(a)](#LMS291132)).
+(2) Despite subsection (1), the provisions of a designation included in a natural and built environment plan will not apply within a project area on and from the date of the development plan becoming operative (*see* [section 83(5)(a)](#LMS291132)).
 
-(3) However, if there is any inconsistency, the development plan prevails over any relevant planning instrument.
+(3) However, if there is any inconsistency, the development plan prevails over any relevant natural and built environment plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 87 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 87(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 87(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 87(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291139"></a>
 
-#### 88 When development plan and planning instruments may be inconsistent
+#### 88 When development plan and natural and built environment plan may be inconsistent
 
-(1) Subject to [section 58](#LMS291098), a development plan may, for the duration of the specified development project, override, add to, or suspend the whole or part of any planning instrument that applies to the project area.
+(1) Subject to [section 58](#LMS291098), a development plan may, for the duration of the specified development project, override, add to, or suspend the whole or part of any natural and built environment plan that applies to the project area and, despite [sections 167(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, may be inconsistent with the applicable regional spatial strategy.
 
-(2) However, subsection (1) does not apply to any objective, policy, rule, or other method relating to historic heritage included in a planning instrument, unless the change imposes more stringent management or protection for historic heritage.
+(2) However, subsection (1) does not apply to any plan outcome or policy, rule, or other method relating to cultural heritage included in a natural and built environment plan, unless the change imposes more stringent management or protection for cultural heritage.
+
+<details><summary>Amendment history</summary>
+
+- Section 88 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291140"></a>
 
 #### 89 Status and relevance of iwi planning documents
 
-(1) If an enactment specifies that an iwi planning document is to be treated as part of a planning instrument, a development plan does not override or have any effect on the iwi planning document, which continues to apply in the relevant project area.
+(1) If an enactment specifies that an iwi planning document is to be treated as part of a natural and built environment plan, a development plan does not override or have any effect on the iwi planning document, which continues to apply in the relevant project area.
 
 (2) Subsection (1) has effect as if a reference in that enactment—
 
 - (a) to a local authority were a reference to Kāinga Ora; and
-- (b) to a planning instrument were a reference to a development plan made under this Act.
+- (b) to a natural and built environment plan were a reference to a development plan made under this Act.
 
-(3) Kāinga Ora is not bound by a Mana Whakahono a Rohe (*see* [subpart 2](../1991/69-resource-management-act-1991.md#DLM7236238) of Part 5 of the Resource Management Act 1991).
+(3) Kāinga Ora is not bound by a Mana Whakahono a Rohe (*see* [subpart 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 3 of the Natural and Built Environment Act 2023).
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 89(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 89(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Review and amendment of development plans
 
@@ -2208,11 +2449,20 @@ On and from the date on which a development plan is notified under [section 83(5
 
 (2) A review of a development plan must be publicly notified as if it were an amendment to that plan.
 
-(3) If under any iwi participation legislation, a local authority—
+(3) If under any iwi and hapū participation legislation, a local authority—
 
-- (a) is required to review a planning instrument, the requirement applies to Kāinga Ora when it reviews the development plan:
-- (b) is required to prepare or change a planning instrument, the requirement applies to Kāinga Ora when it starts to prepare or change the development plan:
-- (c) must notify a planning instrument, the requirement applies to Kāinga Ora when it notifies the draft development plan for public consultation (*see* [section 73](#LMS291118)).
+- (a) is required to review a natural and built environment plan, the requirement applies to Kāinga Ora when it reviews the development plan:
+- (b) is required to prepare or change a natural and built environment plan, the requirement applies to Kāinga Ora when it starts to prepare or change the development plan:
+- (c) must notify a natural and built environment plan, the requirement applies to Kāinga Ora when it notifies the draft development plan for public consultation (*see* [section 73](#LMS291118)).
+
+<details><summary>Amendment history</summary>
+
+- Section 90(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(3)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291143"></a>
 
@@ -2226,13 +2476,20 @@ On and from the date on which a development plan is notified under [section 83(5
 (2) However, Kāinga Ora may amend a development plan without following the process required by [sections 73](#LMS291118) and [74](#LMS291119) if the amendments are required—
 
 - (a) to maintain consistency with—
-  - (i) the planning instruments applying in the project area before any change was made, if an instrument is changed; or
-  - (ii) any relevant new or amended national direction applying to the specified development project or in the project area; or
+  - (i) the natural and built environment plans applying in the project area before any change was made, if a natural and built environment plan is changed; or
+  - (ii) any amendments to the national planning framework applying to the specified development project or in the project area; or
 - (b) to make technical or incidental minor changes, and the responsible Minister has approved the changes.
 
 (3) Kāinga Ora may amend a development plan otherwise than as provided for by subsection (1) or (2), but must follow the processes set out in [sections 73](#LMS291118) and [74](#LMS291119).
 
 (4) When a development plan is amended, an evaluation report must be prepared in relation to the new content proposed for the development plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 91(2)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 91(2)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Private plan change to development plan
 
@@ -2240,7 +2497,7 @@ On and from the date on which a development plan is notified under [section 83(5
 
 #### 92 Requests for private changes to development plans
 
-(1) Any person may request a change to the way in which a planning instrument is modified by a development plan, as long as—
+(1) Any person may request a change to the way in which a natural and built environment plan is overridden by, added to, or suspended by a development plan, as long as—
 
 - (a) the change is not requested within 2 years of the development plan becoming operative; and
 - (b) Kāinga Ora has not notified a draft development plan that proposes changes to the development plan for the same project area; and
@@ -2257,6 +2514,12 @@ On and from the date on which a development plan is notified under [section 83(5
   - (v) is inconsistent with good resource management practice; or
   - (vi) is frivolous or vexatious.
 
+<details><summary>Amendment history</summary>
+
+- Section 92(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291146"></a>
 
 #### 93 Process for requesting private change to development plan
@@ -2266,7 +2529,13 @@ On and from the date on which a development plan is notified under [section 83(5
 - (a) stating the purpose of, and reasons for, the proposed change; and
 - (b) providing an evaluation report on the proposed change, prepared in accordance with [sections 69](#LMS291113) and [70](#LMS291114) (which apply with the necessary modifications).
 
-(2) The provisions of [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991 apply with the necessary modifications and as relevant to a request made under [section 92](#LMS291145).
+(2) The provisions of [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 2 of Schedule 6 of the Natural and Built Environment Act 2023 apply with the necessary modifications and as relevant to a request made under [section 92](#LMS291145).
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291289"></a>
 
@@ -2297,20 +2566,28 @@ On and from the date on which a development plan is notified under [section 83(5
 
 <a id="LMS291152"></a>
 
-#### 95 Continuing application of planning instruments and role of local authorities in project area
+#### 95 Continuing application of natural and built environment plans and role of local authorities in project area
 
 In the transitional period for a specified development project, except as modified by this subpart,—
 
-- (a) the planning instruments that apply in a project area continue to apply in the project area; and
-- (b) the relevant local authorities retain all of their functions, powers, and duties under the Resource Management Act 1991 in relation to the project area.
+- (a) the natural and built environment plans that apply in a project area continue to apply in the project area; and
+- (b) the relevant local authorities retain all of their functions, powers, and duties under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in relation to the project area.
+
+<details><summary>Amendment history</summary>
+
+- Section 95 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 95(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 95(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291153"></a>
 
-#### 96 Local authorities must include map of project area, etc, in planning instruments
+#### 96 Local authorities must include map of project area, etc, in natural and built environment plans
 
-(1) Without using the processes required for a plan change under [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991, every local authority must include in the electronic versions of its planning instruments—
+(1) Without using the processes required for a plan change under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 2 of Schedule 6 of the Natural and Built Environment Act 2023 or the process required by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023, every regional planning committee must include in the electronic versions of its natural and built environment plan and regional spatial strategy—
 
-- (a) a map showing the area of any project area within their district or region; and
+- (a) a map showing the area of any project area within its district or region; and
 - (b) advice on where to access the relevant development plan or draft development plan.
 
 (2) The obligations under subsection (1) are obligations that apply—
@@ -2318,38 +2595,70 @@ In the transitional period for a specified development project, except as modifi
 - (a) as soon as practicable after any specified development project is established; and
 - (b) for the duration of that project.
 
+<details><summary>Amendment history</summary>
+
+- Section 96 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 96(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291154"></a>
 
 #### 97 Local authority may transfer consenting functions to Kāinga Ora
 
-(1) In the transitional period for a specified development project, a local authority may transfer to Kāinga Ora any 1 or more of the local authority’s functions, powers, or duties as a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for resource consent applications in the project area.
+(1) In the transitional period for a specified development project, a local authority may transfer to Kāinga Ora any 1 or more of the local authority’s functions, powers, or duties as a consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for resource consent applications in the project area.
 
-(2) [Section 33](../1991/69-resource-management-act-1991.md#DLM232593) of the Resource Management Act 1991 applies in relation to the transfer as if Kāinga Ora were a public authority under section 33(2) of that Act.
+(2) [Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies in relation to the transfer as if Kāinga Ora were a public authority under section 57(5) of that Act.
 
 (3) [Section 111](#LMS347404) (which contains a governance principle) applies with the necessary modifications to Kāinga Ora performing the transferred functions and powers.
 
 (4) On expiration of the transitional period, this section continues to apply in respect of any resource consent applications in the project area in respect of which a local authority is the consent authority (*see* [section 109](#LMS291178)).
 
-### Regional or district plan changes in transitional period
+<details><summary>Amendment history</summary>
+
+- Section 97(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 97(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+### Natural and built environment plan changes in transitional period
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291156"></a>
 
 #### 98 Local authority preparing or changing plan must have regard to certain additional matters
 
-(1) This section applies if, in a transitional period, a local authority is preparing or changing a district or regional plan that applies (or would apply) in the relevant project area.
+(1) This section applies if, in a transitional period, a regional planning committee is preparing or changing a natural and built environment plan that applies (or would apply) in the relevant project area.
 
-(2) The local authority must have regard to the project area and the relevant project objectives, to the extent that their content has a bearing on resource management issues in the district or region (as relevant).
+(2) The regional planning committee must have regard to the project area and the relevant project objectives, to the extent that their content has a bearing on resource management issues in the district or region (as relevant).
+
+<details><summary>Amendment history</summary>
+
+- Section 98(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 98(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291157"></a>
 
-#### 99 Relevant local authority must notify Kāinga Ora before final consideration of plan change
+#### 99 Regional planning committee must notify Kāinga Ora before final consideration of plan change
 
-(1) This section applies if a change to a district or regional plan applying in a project area will, if approved, become operative in the project’s transitional period.
+(1) This section applies if a change to a natural and built environment plan applying in a project area will, if approved, become operative in the project’s transitional period.
 
-(2) The relevant local authority must notify Kāinga Ora of that fact, in writing, at least 20 working days before whichever of the following is relevant to the plan change:
+(2) The regional planning committee must notify Kāinga Ora of that fact, in writing, at least 20 working days before the date on which the committee considers whether to approve or adopt the plan change under [clause 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023.
 
-- (a) the date on which the relevant local authority considers whether to approve or adopt the plan change under [clause 17](../1991/69-resource-management-act-1991.md#DLM241290) or [18](../1991/69-resource-management-act-1991.md#DLM241296) of Schedule 1 of the Resource Management Act 1991:
-- (b) the date on which the relevant local authority submits the information required by [clause 83(1)](../1991/69-resource-management-act-1991.md#DLM7239718) of Schedule 1 of the Resource Management Act 1991 to the Minister described in that clause.
+<details><summary>Amendment history</summary>
+
+- Section 99 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291158"></a>
 
@@ -2357,10 +2666,10 @@ In the transitional period for a specified development project, except as modifi
 
 **Decision**
 
-(1) Kāinga Ora may, within 15 working days of receiving a notice under [section 99](#LMS291157) (or of otherwise becoming aware of an approval, adoption, or submission of information under [clause 17](../1991/69-resource-management-act-1991.md#DLM241290), [18](../1991/69-resource-management-act-1991.md#DLM241296), or [83(1)](../1991/69-resource-management-act-1991.md#DLM7239718) of Schedule 1 of the Resource Management Act 1991 for which it should have received that notice),—
+(1) Kāinga Ora may, within 15 working days of receiving a notice under [section 99](#LMS291157) (or of otherwise becoming aware of a decision under [clause 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023 for which it should have received that notice),—
 
 - (a) decide that the plan change, or a part of the plan change, will not apply in the project area; and
-- (b) give written notice to the relevant local authority of its decision.
+- (b) give written notice to the regional planning committee of its decision.
 
 (2) However, Kāinga Ora may only make and give notice of its decision under subsection (1) if Kāinga Ora considers that, in order to achieve the project objectives for the relevant specified development project, it is reasonably necessary to make that decision.
 
@@ -2368,7 +2677,7 @@ In the transitional period for a specified development project, except as modifi
 
 (3) A decision of Kāinga Ora under subsection (1)—
 
-- (a) has the effects set out in subsection (5) only if the written notice is given to the relevant local authority within the time frame in subsection (1); and
+- (a) has the effects set out in subsection (5) only if the written notice is given to the regional planning committee within the time frame in subsection (1); and
 - (b) otherwise, has no effects.
 
 (4) If a decision relates to only part of a plan change, the notice by Kāinga Ora must clearly specify which part will not apply in the project area.
@@ -2385,7 +2694,16 @@ In the transitional period for a specified development project, except as modifi
 - (a) the plan change being approved and becoming operative in respect of areas outside the project area:
 - (b) in the case of a notice that relates to a specified part of the plan change, the rest of the plan change being approved and becoming operative in respect of the project area.
 
-(7) This section applies despite anything to the contrary in this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(7) This section applies despite anything to the contrary in this Act or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291159"></a>
 
@@ -2395,9 +2713,15 @@ In the transitional period for a specified development project, except as modifi
 
 - (a) the applicant for the plan change (if any):
 - (b) the relevant local authority:
-- (c) any person who made a submission under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) on the plan change.
+- (c) any person who made a submission under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) on the plan change.
 
 (2) A person who has a right of appeal under subsection (1)(c) may appeal only in respect of a matter raised in the person’s submission.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Decisions on resource consents in transitional period
 
@@ -2421,13 +2745,19 @@ In the transitional period for a specified development project, except as modifi
 - (b) Kāinga Ora has given its written approval to the application; or
 - (c) the application is not complete.
 
-(4) In this section, **local authority** means the local authority as consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(4) In this section, **local authority** means the local authority as consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 102(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291162"></a>
 
 #### 103 What consent authority must do with relevant applications
 
-(1) This section applies, despite anything to the contrary in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), to a relevant application (as defined in [section 102](#LMS347080)).
+(1) This section applies, despite anything to the contrary in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), to a relevant application (as defined in [section 102](#LMS347080)).
 
 (2) Before the consent authority may grant the resource consent or change or cancel the condition, it must give to Kāinga Ora a copy of the relevant application, along with a copy of the following, in order that Kāinga Ora may make a decision under [section 104(1)](#LMS291163):
 
@@ -2443,7 +2773,14 @@ In the transitional period for a specified development project, except as modifi
   - (i) the date that is 10 working days after date A:
   - (ii) the date on which the consent authority receives written notice of a decision of Kāinga Ora under [section 104](#LMS291163).
 
-(5) That time period is excluded from any time limits under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) relating to the relevant application.
+(5) That time period is excluded from any time limits under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) relating to the relevant application.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 103(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291163"></a>
 
@@ -2456,7 +2793,13 @@ In the transitional period for a specified development project, except as modifi
 
 (2) However, Kāinga Ora may only make and give notice of a decision under subsection (1) if Kāinga Ora considers that, in order to achieve the project objectives for the relevant project, it is reasonably necessary to make that decision.
 
-(3) When exercising a power under subsection (1), [sections 104 to 111](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991 apply to Kāinga Ora as if it were the consent authority, but with the modification that references, in those sections, to Part 2 of that Act are treated as references to [subpart 1](#LMS290745) of Part 1 of this Act.
+(3) When Kāinga Ora is exercising a power under subsection (1), [sections 286 to 299](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply as if Kāinga Ora were the consent authority, but with the modification that a reference to the purpose of that Act must be treated as a reference to [subpart 1](#LMS290745) of Part 1 of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291164"></a>
 
@@ -2466,7 +2809,13 @@ In the transitional period for a specified development project, except as modifi
 
 (2) The objection must be heard by a hearings commissioner.
 
-(3) [Sections 357C to 358](../1991/69-resource-management-act-1991.md#DLM239360) of the Resource Management Act 1991 apply, with the necessary modifications, as if the objection was made under [section 357A(1)(f) or (g)](../1991/69-resource-management-act-1991.md#DLM239356) of that Act.
+(3) [Sections 768 to 771](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, with the necessary modifications, as if the objection were made under [section 765](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 105(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291165"></a>
 
@@ -2489,9 +2838,9 @@ Kāinga Ora and every relevant territorial authority for a project area (the **a
 
 #### 108 Information, advice, and record-keeping obligations from establishment
 
-(1) Subsection (2) applies if a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation applying in a project area requires a local authority—
+(1) Subsection (2) applies if a Treaty settlement Act, Treaty settlement deed, or other iwi and hapū participation legislation applying in a project area requires a local authority—
 
-- (a) to keep and maintain records under [section 35A](../1991/69-resource-management-act-1991.md#DLM233021) of the Resource Management Act 1991:
+- (a) to keep and maintain records under [section 755](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
 - (b) to provide certain information or advice at the request of a Māori entity.
 
 (2) Kāinga Ora must—
@@ -2499,12 +2848,20 @@ Kāinga Ora and every relevant territorial authority for a project area (the **a
 - (a) comply with the requirement in subsection (1)(a) as if it were the local authority; and
 - (b) comply with a request from a relevant Māori entity for information or advice as if it were the local authority, to the extent that Kāinga Ora holds the information or can provide the advice.
 
-(3) If an advisory board, committee, or authority has been established under a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation to provide advice on the management of a natural resource within a project area, Kāinga Ora must, in the manner required by that Act, deed, or other legislation—
+(3) If an advisory board, committee, or authority has been established under a Treaty settlement Act, Treaty settlement deed, or other iwi and hapū participation legislation to provide advice on the management of a natural resource within a project area, Kāinga Ora must, in the manner required by that Act, deed, or other legislation—
 
 - (a) respond to the advice given:
 - (b) seek, and have regard to, any advice if Kāinga Ora—
   - (i) is preparing, changing, or reviewing a development plan:
   - (ii) publishes a draft development plan for public consultation.
+
+<details><summary>Amendment history</summary>
+
+- Section 108(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 108(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 108(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291218"></a>
 
@@ -2518,33 +2875,54 @@ Kāinga Ora and every relevant territorial authority for a project area (the **a
 
 (1) On and from the date on which a development plan for a specified development project becomes operative in accordance with [section 83](#LMS291132), Kāinga Ora—
 
-- (a) is the consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for all resource consent applications in the project area, if the territorial authority would otherwise be the consent authority for the purposes of that Act; but
-- (b) is not the consent authority if a regional council, the Minister for the Environment, or the Environmental Protection Authority would be the consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (a) is the consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for all resource consent applications in the project area, if the territorial authority would otherwise be the consent authority for the purposes of that Act; but
+- (b) is not the consent authority if—
+  - (i) a regional council, the Minister for the Environment, or the Environmental Protection Authority would be the consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (ii) the development plan states that Kāinga Ora is not to be the consent authority (in which case each relevant territorial authority is the consent authority for the part of the project area that is within its district and this section and [sections 110 to 128](#LMS347403) apply to the territorial authority with the necessary modifications).
 
 (2) Kāinga Ora must also perform the functions of monitoring, enforcing, and promoting compliance in a project area for—
 
 - (a) resource consents granted by Kāinga Ora; and
-- (b) activities specified as permitted activities in the district plan as amended by the development plan; and
-- (c) activities not permitted under the district plan as amended by the development plan and for which a resource consent has not been granted.
+- (b) activities specified as permitted activities in the natural and built environment plan as overridden by, added to, or suspended by the development plan; and
+- (c) activities not permitted under the natural and built environment plan as overridden by, added to, or suspended by the development plan and for which a resource consent has not been granted.
 
-(3) For the purposes of carrying out its functions under subsection (2), Kāinga Ora may, as if it were a local authority, authorise enforcement officers under [section 38](../1991/69-resource-management-act-1991.md#DLM7239171) of the Resource Management Act 1991.
+(3) For the purposes of carrying out its functions under subsection (2), Kāinga Ora may, as if it were a local authority, authorise enforcement officers under [section 725](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(4) Enforcement undertaken under this subpart in respect of activities that are not permitted under the development plan or by a resource consent must comply with the requirements for entry onto private property under [sections 332](../1991/69-resource-management-act-1991.md#DLM239020), [334](../1991/69-resource-management-act-1991.md#DLM239029), and [335](../1991/69-resource-management-act-1991.md#DLM239031) of the Resource Management Act 1991.
+(4) Enforcement undertaken under this subpart in respect of activities that are not permitted under the development plan or by a resource consent must comply with the requirements for entry onto private property under [sections 727](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [729 to 731](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(5) If a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation that applies in a project area has provisions for a local authority and a Māori entity to discuss and agree matters of the kind described in subsection (6), those provisions apply as if Kāinga Ora were the local authority.
+(5) If a Treaty settlement Act, Treaty settlement deed, or other iwi and hapū participation legislation that applies in a project area has provisions for a local authority and a Māori entity to discuss and agree matters of the kind described in subsection (6), those provisions apply as if Kāinga Ora were the local authority.
 
 (6) The matters referred to in subsection (5) are—
 
 - (a) priorities and methods for monitoring, and the extent of, and responses to, that monitoring; and
 - (b) the role of the Māori entity in monitoring and enforcement.
 
+<details><summary>Amendment history</summary>
+
+- Section 109(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(1)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(2)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 109(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS347403"></a>
 
 #### 110 Monitoring and enforcement of subdivision consents
 
-(1) In relation to subdivision consents within a project area, the functions of a territorial authority in respect of monitoring and enforcement under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 become the functions of Kāinga Ora under this subpart.
+(1) In relation to subdivision consents within a project area, the functions of a territorial authority in respect of monitoring and enforcement under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 become the functions of Kāinga Ora under this subpart.
 
-(2) [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to subdivision consents granted under this subpart as if Kāinga Ora were the territorial authority.
+(2) [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to subdivision consents granted under this subpart as if Kāinga Ora were the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 110(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS347404"></a>
 
@@ -2562,6 +2940,27 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (3) In this section, the terms **statutory acknowledgement, deed of recognition**, and **overlay classification** have the meanings given to those terms in the relevant Treaty settlement Act.
 
+<a id="LMS897526"></a>
+
+#### 112A Kāinga Ora may transfer consenting functions to relevant territorial authorities
+
+(1) Kāinga Ora may, at any time, transfer its functions, duties, and powers under [sections 109](#LMS291178) and [110](#LMS347403) to each of the relevant territorial authorities for a specified development project.
+
+(2) Kāinga Ora—
+
+- (a) must give each relevant territorial authority at least 20 working days’ written notice of the transfer; but
+- (b) may make the transfer regardless of whether the relevant territorial authority agrees to it.
+
+(3) Nothing in subsection (2)(b) limits the ability of Kāinga Ora and a relevant territorial authority to agree the terms of a transfer.
+
+(4) If Kāinga Ora makes a transfer under this section to a relevant territorial authority, the territorial authority is the consent authority for the part of the project area that is within its district and [sections 109 to 112](#LMS291178) and [113 to 128](#LMS291185) apply to the territorial authority with the necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 ### Basis of decision making in relation to resource consent applications under this Part
 
 <a id="LMS291185"></a>
@@ -2571,38 +2970,64 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 (1) Every person exercising a power in relation to a resource consent application under this subpart must have regard to the following matters, giving them weight in the order listed, from greater to lesser:
 
 - (a) the project objectives; and
-- (b) the matters that arise for consideration under [sections 104 to 107](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991, modified in accordance with subsection (2).
+- (b) the matters that arise for consideration under [sections 286 to 293](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, modified in accordance with subsection (2).
 
-(2) The modifications referred to in subsection (1)(b) are:
+(2) The modifications referred to in subsection (1)(b) are as follows:
 
-- (a) a reference to [Part 2](../1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 is to be read as a reference to [subpart 1](#LMS290745) of Part 1 of this Act:
-- (b) a reference to a plan or proposed plan is to be read as a reference to a plan as overridden by, added to, or suspended by a development plan.
+- (a) a reference to the purpose of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is to be read as a reference to [subpart 1](#LMS290745) of Part 1 of this Act:
+- (b) a reference to a natural and built environment plan or proposed natural and built environment plan is to be read as a reference to a natural and built environment plan as overridden by, added to, or suspended by a development plan:
+- (c) [section 286(2)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply:
+- (d) [section 286(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act does not apply to the extent that it relates to a regional spatial strategy.
 
-(3) Subsection (4) applies if a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation applying in a project area—
+(3) Subsection (4) applies if a Treaty settlement Act, Treaty settlement deed, or other iwi and hapū participation legislation applying in a project area—
 
-- (a) provides for a Māori entity to prepare, or contribute to, an iwi planning document for a district that is, or overlaps with, a project area and requires the relevant local authority to have regard to that planning document when determining resource consent applications under the district plan:
+- (a) provides for a Māori entity to prepare, or contribute to, an iwi planning document for a district that is, or overlaps with, a project area and requires the relevant local authority to have regard to that planning document when determining resource consent applications under the natural and built environment plan:
 - (b) provides an obligation for the local authority and a Māori entity jointly to develop criteria to assist local authority decision making in relation to resource consent applications.
 
-(4) When Kāinga Ora is acting as a consent authority in a project area, Kāinga Ora has the obligations described in subsection (3) as if it were the local authority and the development plan were a district plan.
+(4) When Kāinga Ora is acting as a consent authority in a project area, Kāinga Ora has the obligations described in subsection (3) as if it were the local authority and the development plan were a natural and built environment plan.
 
-### Application of provisions of Resource Management Act 1991
+<details><summary>Amendment history</summary>
+
+- Section 113(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 113(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 113(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 113(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 113(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+### Application of provisions of Natural and Built Environment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291187"></a>
 
 #### 114 Resource consents required for activities relating to specified development project
 
-(1) The restrictions applying to activities under [sections 9 to 15](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 apply, with any necessary modifications, to activities undertaken in a project area under this Act.
+(1) The restrictions applying to activities under [sections 21 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, with any necessary modifications, to activities undertaken in a project area under this Act.
 
-(2) [Sections 87AA to 87D](../1991/69-resource-management-act-1991.md#DLM233846) of the Resource Management Act 1991 apply, to the extent that they are relevant, to a specified development project, modified as follows:
+(2) [Sections 153 to 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, to the extent that they are relevant, to a specified development project, modified as follows:
 
 - (a) a reference to a plan or proposed plan means a plan as overridden by, added to, or suspended by a development plan; and
 - (b) a reference to a consent authority includes a reference to Kāinga Ora.
 
-(3) The following provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply with the following modifications:
+(3) The following provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) apply with the following modifications:
 
-- (a) [section 87E](../1991/69-resource-management-act-1991.md#DLM2414716) (except subsection (6A)):
-- (b) [section 87F](../1991/69-resource-management-act-1991.md#DLM2414717) (but subsection (5) is to be read as including Kāinga Ora, unless Kāinga Ora is acting as the consent authority):
-- (c) [section 87G(6) and (7)](../1991/69-resource-management-act-1991.md#DLM2414718) must be read as requiring the Court to apply the decision-making framework set out in [section 113](#LMS291185) of this Act if the Environment Court is determining a new consent application or an application for a change to, or cancellation of, a resource consent.
+- (a) [sections 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (except section 234(4)):
+- (b) [section 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (but subsection (5) is to be read as including Kāinga Ora, unless Kāinga Ora is acting as the consent authority):
+- (c) [sections 236 to 238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (but section 236(6) and (7) must be read as requiring the Environment Court to apply the decision-making framework set out in [section 113](#LMS291185) of this Act if the court is determining a new consent application or an application for a change to, or cancellation of, a resource consent).
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 114(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 114(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Resource consent processes
 
@@ -2612,10 +3037,12 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (1) Any person may apply to the consent authority for a resource consent for an activity to be undertaken within a project area.
 
-(2) An application must be made in the form and manner prescribed under [section 88(2)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (with the necessary modifications) and must include—
+(2) An application must be made in the form and manner prescribed under [section 239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (with the necessary modifications) and must include—
 
 - (a) information relating to the activity, including information specified by the development plan; and
-- (b) an assessment of environmental effects that complies, to the extent that is relevant, with [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of that Act (modified to replace a reference to [Part 2](../1991/69-resource-management-act-1991.md#DLM231904) of that Act with a reference to [subpart 1](#LMS290745) of Part 1 of this Act).
+- (b) an assessment of environmental effects that complies, to the extent that is relevant, with *Schedule 9* of that Act, modified to replace—
+  - (i) a reference to the purpose of that Act with a reference to [subpart 1](#LMS290745) of Part 1 of this Act:
+  - (ii) a reference to a natural and built environment plan with a reference to a natural and built environment plan as overridden by, added to, or suspended by the development plan.
 
 **Complete applications**
 
@@ -2627,13 +3054,23 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 (4) A consent authority must—
 
 - (a) assess and determine whether an application is complete—
-  - (i) for any application for a controlled or restricted discretionary activity, within 5 working days of receiving the application:
-  - (ii) for an application for a discretionary or non-complying activity within the jurisdiction of a territorial authority, within 10 working days of receiving the application; and
+  - (i) for any application for a controlled  activity, within 5 working days of receiving the application:
+  - (ii) for an application for a discretionary  activity within the jurisdiction of a territorial authority, within 10 working days of receiving the application; and
 - (b) return an incomplete application to the applicant without delay, giving its reasons in writing for determining that the application is incomplete.
 
 (5) If the applicant lodges the returned application again, it is to be treated as a new application.
 
-(6) Except as expressly applied in this section, [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 does not apply to applications for resource consents made under this section.
+(6) Except as expressly applied in this section, [section 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to applications for resource consents made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 115(2)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 115(4)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 115(4)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 115(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291190"></a>
 
@@ -2641,19 +3078,26 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (1) If an application is accepted as complete in accordance with [section 115(4)](#LMS291189), the consent authority must, from the date of that decision, track the processing time of the application.
 
-(2) [Sections 88A to 88E](../1991/69-resource-management-act-1991.md#DLM233863), [89](../1991/69-resource-management-act-1991.md#DLM233874), and [89A](../1991/69-resource-management-act-1991.md#DLM2416165) of the Resource Management Act 1991 apply to the processing of any resource consent applications in a project area.
+(2) [Sections 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [253 to 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [262](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [263](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to the processing of any resource consent applications in a project area.
 
-(3) [Section 91](../1991/69-resource-management-act-1991.md#DLM233881) of the Resource Management Act 1991 (deferral pending application for additional consents) applies, modified by reading the reference to additional consents under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) as a reference to additional consents under a development plan or under the Resource Management Act 1991 (*see* [section 91(1)(a)](../1991/69-resource-management-act-1991.md#DLM233881) of that Act).
+(3) [Section 241](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (deferral pending application for additional consents) applies, modified by reading the reference to additional consents under that Act as a reference to additional consents under a development plan or under that Act (*see* section 241(1)(a) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 116(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 116(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291191"></a>
 
 #### 117 Deferral and suspension
 
-[Sections 91A to 91F](../1991/69-resource-management-act-1991.md#DLM6397905) of the Resource Management Act 1991 apply to applications made under this subpart or under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for further consents in relation to a project area.
+[Sections 242 to 248](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to applications made under this subpart or under that Act for further consents in relation to a project area.
 
 <details><summary>Amendment history</summary>
 
-- Section 117: amended, on 30 September 2020, by [section 298(2)](#LMS376985).
+- Section 117: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -2661,9 +3105,16 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 #### 118 Further information may be requested at any time
 
-(1) A consent authority may at any time, in accordance with [section 92](../1991/69-resource-management-act-1991.md#DLM233884) of the Resource Management Act 1991, request further information before hearing an application under this subpart.
+(1) A consent authority may at any time, in accordance with [sections 249](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, request further information before hearing an application under this subpart.
 
-(2) [Sections 92A](../1991/69-resource-management-act-1991.md#DLM233895) and [92B](../1991/69-resource-management-act-1991.md#DLM233897) of the Resource Management Act 1991 apply if a request is made under subsection (1).
+(2) [Sections 250](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply if a request is made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 118(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291193"></a>
 
@@ -2674,22 +3125,35 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 - (a) a provision in the relevant development plan specifies that notification is required; or
 - (b) the consent authority determines that notification is required, and the nature of that notification, in accordance with subsection (3).
 
-(2) However, subsection (1) does not apply if a rule in the development plan, or in a plan as modified by the development plan, precludes notification.
+(2) However, subsection (1) does not apply if a rule in the development plan, or in a natural and built environment plan as overridden by, added to, or suspended by the development plan, precludes notification.
 
-(3) For activities other than those required to be notified by rules in a development plan, district plan, or regional plan, the consent authority may determine whether to notify an application for a resource consent, applying the relevant provisions of [sections 95 to 95G](../1991/69-resource-management-act-1991.md#DLM234326) of the Resource Management Act 1991, modified by reading—
+(3) For activities other than those required to be notified by rules in a development plan or natural and built environment plan, the consent authority may determine whether to notify an application for a resource consent, applying the relevant provisions of [sections 264 to 205](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, modified by—
 
-- (a) a reference to a district plan as including a reference to a development plan; and
-- (b) a reference to a rule as including a reference to a rule in a development plan; and
-- (c) the time limits required under subsection (4) instead of those provided for in [section 95(2)](../1991/69-resource-management-act-1991.md#DLM234326) of the Resource Management Act 1991.
+- (a) reading a reference to a natural and built environment plan—
+  - (i) as a reference to a natural and built environment plan as overridden by, added to, or suspended by the development plan; and
+  - (ii) as including a reference to a development plan; and
+- (b) applying the time limits required under subsection (4) instead of that provided for in [section 266(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (4) The consent authority must,—
 
-- (a) for controlled and restricted discretionary activities for land use or subdivision, decide whether to notify within 10 working days after the application is first lodged:
+- (a) for controlled activities for land use or subdivision, decide whether to notify within 10 working days after the application is first lodged:
 - (b) for all other activities, decide whether to notify within 20 working days after the application is first lodged.
 
 (5) The consent authority must make its decisions under subsection (3) in accordance with [sections 95A](../1991/69-resource-management-act-1991.md#DLM2416409) and [95B](../1991/69-resource-management-act-1991.md#DLM2416410) of the Resource Management Act 1991.
 
-(6) A rule for notification in a district or regional plan under the Resource Management Act 1991 continues to apply if it is not displaced by a provision in the relevant development plan.
+(6) A rule for notification continues to apply if—
+
+- (a) the rule is in a natural and built environment plan as overridden by, added to, or suspended by the development plan; or
+- (b) the rule is in the national planning framework.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 119(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 119(4)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 119(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Processing applications
 
@@ -2699,7 +3163,7 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (1) For resource consent applications lodged under the development plan but not notified under [section 119](#LMS291193), a consent authority must give notice of its decision on the application within the following time limits:
 
-- (a) for applications for controlled or restricted discretionary land use or subdivision activities, within 10 working days of the application being first lodged:
+- (a) for applications for controlled land use or subdivision activities, within 10 working days of the application being first lodged:
 - (b) for all other applications, within 20 working days of the application first being lodged.
 
 (2) A consent authority must issue its decision on an application notified under this subpart within the following time limits:
@@ -2707,7 +3171,14 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 - (a) if a hearing is held, not later than 15 working days after the last day of the hearing:
 - (b) if no hearing is held, not later than 20 working days after the closing date for submissions on the application.
 
-(3) This section applies instead of [section 115](../1991/69-resource-management-act-1991.md#DLM234861) of the Resource Management Act 1991.
+(3) This section applies instead of [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 120(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Notified applications: submissions
 
@@ -2715,7 +3186,7 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 #### 121 Submission process for notified applications
 
-(1) If an application is given public or limited notification, [sections 96 to 99A](../1991/69-resource-management-act-1991.md#DLM234329) and [100A](../1991/69-resource-management-act-1991.md#DLM2416444) of the Resource Management Act 1991 apply, with the necessary modifications, as to—
+(1) If an application is given public or limited notification, [sections 272 to 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, with the necessary modifications, as to—
 
 - (a) who may make a submission:
 - (b) service of submissions:
@@ -2723,7 +3194,14 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (2) A consent authority may, at its own discretion, extend the time for making submissions.
 
-(3) In applying [section 100A(2) and (4)](../1991/69-resource-management-act-1991.md#DLM2416444), if Kāinga Ora has delegated its consenting functions to a local authority, an applicant or submitters are not permitted to request a hearing by a hearings commissioner.
+(3) In applying [section 280(2) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, if Kāinga Ora has delegated its consenting functions to a local authority, an applicant or submitters are not permitted to request a hearing by a hearings commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 121(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Hearings
 
@@ -2739,19 +3217,35 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 (4) Even if no request is made for a hearing, the consent authority may hold a hearing if it considers that a hearing is necessary.
 
-(5) Despite subsections (2) to (4), there is no right to a hearing in respect of applications for resource consents for land use or subdivision activities that are controlled or restricted discretionary activities under the district plan as that plan is modified by the development plan.
+(5) Despite subsections (2) to (4), there is no right to a hearing in respect of applications for resource consents for land use or subdivision activities that are anticipated activities under the natural and built environment plan as that plan is overridden by, added to, or suspended by the development plan.
 
-(6) However, this section applies subject to [section 41D](../1991/69-resource-management-act-1991.md#DLM7471354) of the Resource Management Act 1991.
+(6) However, this section applies subject to [clause 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(5): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 122(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291200"></a>
 
 #### 123 Hearings
 
-[Sections 101 to 103B](../1991/69-resource-management-act-1991.md#DLM234345) of the Resource Management Act 1991 apply to the conduct of a hearing by a consent authority, but with the following modifications:
+[Sections 279](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [281 to 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to the conduct of a hearing by a consent authority, but with the following modifications:
 
-- (a) in [section 101(3)](../1991/69-resource-management-act-1991.md#DLM234345) of that Act, notice must also be given to Kāinga Ora, if Kāinga Ora has delegated or transferred its role as a consent authority:
-- (b) in [section 102(2)](../1991/69-resource-management-act-1991.md#DLM234350) of that Act, the reference to the regional council is to be read as a reference to Kāinga Ora, unless the consent authorities with responsibilities for an application agree that another authority should be responsible for notification:
-- (c) in [section 103B(2)(a)](../1991/69-resource-management-act-1991.md#DLM6399400) of that Act, the reference to a report prepared under [section 42A(1)](../1991/69-resource-management-act-1991.md#DLM233096) is to be read as a reference to a report required under this Act.
+- (a) in [section 279(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, notice must also be given to Kāinga Ora, if Kāinga Ora has delegated or transferred its role as a consent authority:
+- (b) in [section 281(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the reference to the regional council is to be read as a reference to Kāinga Ora, unless the consent authorities with responsibilities for an application agree that another authority should be responsible for notification:
+- (c) in [section 284(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the reference to a report prepared under [clause 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 is to be read as a reference to a report required under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 123: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 123(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 123(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 123(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291201"></a>
 
@@ -2759,8 +3253,15 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 If a right is granted under a Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation to a Māori entity to appoint persons to hear and determine resource consent applications, that right continues to apply under this Act to applications that relate to all or part of a project area as if—
 
-- (a) the persons appointed under that Treaty settlement Act, Treaty settlement deed, or other iwi participation legislation were appointed under this Act; and
-- (b) the development plan were the regional or district plan.
+- (a) the persons appointed under that Treaty settlement Act, Treaty settlement deed, or other iwi and hapū participation legislation were appointed under this Act; and
+- (b) the development plan were the natural and built environment plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 124(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Conditions of resource consents
 
@@ -2768,11 +3269,20 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 #### 125 Conditions and other obligations
 
-[Sections 108 to 111](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 apply to resource consents granted under this subpart by a consent authority, but with the following modifications:
+[Sections 294 to 299](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [677](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to resource consents granted under this subpart by a consent authority, but with the following modifications:
 
-- (a) in [section 108(10)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of that Act, the reference to a plan means a plan as overridden by, added to, or suspended by a development plan:
-- (b) in [section 108AA(1)(b)(ii)](../1991/69-resource-management-act-1991.md#DLM7471372) of that Act, the reference to an applicable district or regional rule includes a reference to an applicable rule in the relevant development plan:
-- (c) in [section 109(3)](../1991/69-resource-management-act-1991.md#DLM234840) of that Act, replace the reference to [section 171](../2002/84-local-government-act-2002.md#DLM173446) of the Local Government Act 2002 with a reference to [section 280](#LMS291451) of this Act.
+- (a) for the purposes of [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the consent authority may include a condition when granting a resource consent only after being satisfied—
+  - (i) of the matters described in [section 294(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
+  - (ii) that the condition will not adversely affect the ability of the specified development project to achieve its project objectives:
+- (b) in [section 294(2)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the reference to an applicable provision in a natural and built environment plan means a provision in an applicable natural and built environment plan as overridden by, added to, or suspended by a development plan:
+- (c) in [section 295(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, a reference to a natural and built environment plan means a natural and built environment plan as overridden by, added to, or suspended by a development plan:
+- (d) in [section 677(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the reference to [section 171](../2002/84-local-government-act-2002.md#DLM173446) of the Local Government Act 2002 is a reference to [section 280](#LMS291451) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 125: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Decision to be in writing and served on specified persons
 
@@ -2780,13 +3290,22 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 #### 126 Form and service of decision
 
-(1) [Sections 113](../1991/69-resource-management-act-1991.md#DLM234856) and [114(1) to (3)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 apply, as far as they are relevant, to decisions made on resource consent applications under this subpart, but with the following modifications:
+(1) [Sections 301](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [303(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, as far as they are relevant, to decisions made on resource consent applications under this subpart, but with the following modifications:
 
-- (a) in [section 113(1)(a)](../1991/69-resource-management-act-1991.md#DLM234856) of that Act, the reference to relevant statutory provisions includes a reference to the relevant provisions in this Act:
-- (b) in [section 113(1)(ab)](../1991/69-resource-management-act-1991.md#DLM234856) of that Act, a reference to a regional policy statement or a plan is a reference to a regional policy statement or plan, as the case requires, overridden by, added to, or suspended by a development plan:
-- (c) [section 114(2)](../1991/69-resource-management-act-1991.md#DLM234859) of that Act includes service on Kāinga Ora if it is not the consent authority.
+- (a) in [section 301(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, the reference to relevant statutory provisions includes a reference to the relevant provisions in this Act:
+- (b) in [section 301(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, a reference to a natural and built environment plan is a reference to a natural and built environment plan, as the case requires, overridden by, added to, or suspended by a development plan:
+- (c) [section 303(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act includes service on Kāinga Ora if it is not the consent authority.
 
 (2) Kāinga Ora must serve a copy of its decision on the relevant local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 126(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 126(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 126(1)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 126(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### When resource consents commence
 
@@ -2794,7 +3313,13 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 #### 127 Commencement of resource consents
 
-[Sections 116 to 119A](../1991/69-resource-management-act-1991.md#DLM234865) of the Resource Management Act 1991 (which relate to the commencement of resource consents) apply, as far as relevant, to consents granted under this subpart, including an application subject to the grant of an application to exchange reserve land under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)).
+[Sections 318 to 325](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (which relate to the commencement of resource consents) apply, as far as relevant, to consents granted under this subpart, including an application subject to the grant of an application to exchange reserve land under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)).
+
+<details><summary>Amendment history</summary>
+
+- Section 127: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Rights of objection and appeal
 
@@ -2802,9 +3327,15 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 #### 128 Rights of objection under this Act
 
-(1) [Sections 357 to 358](../1991/69-resource-management-act-1991.md#DLM239342) of the Resource Management Act 1991 (rights of objection and rights of appeal) apply to all rights of objection under this Act as if those sections referred to Kāinga Ora instead of to a territorial authority or requiring authority.
+(1) [Sections 764 to 771](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (rights of objection and rights of appeal) apply to all rights of objection under this Act as if those sections referred to Kāinga Ora instead of to a territorial authority or requiring authority.
 
 (2) Any objection must be heard by a hearings commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291210"></a>
 
@@ -2818,19 +3349,32 @@ If a right is granted under a Treaty settlement Act, Treaty settlement deed, or 
 
 (2) Kāinga Ora may be a party to any appeal on a resource consent decision that relates to a project area.
 
-(3) An appeal under subsection (1) is to be treated as if it were an appeal under [section 120](../1991/69-resource-management-act-1991.md#DLM234891) of the Resource Management Act 1991.
+(3) An appeal under subsection (1) is to be treated as if it were an appeal under [section 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
-(4) [Section 121](../1991/69-resource-management-act-1991.md#DLM234897) of the Resource Management Act 1991 applies to an appeal under this section, except that the reference in section 121(1)(c) to the consent authority must be read as including Kāinga Ora if Kāinga Ora is not the consent authority.
+(4) [Section 314](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to an appeal under this section, except that the reference in section 314(1)(c) to the consent authority must be read as including Kāinga Ora if Kāinga Ora is not the consent authority.
 
 (5) An appeal may be made to the High Court against a decision of the Environment Court, but the appeal may be made only on points of law.
 
 (6) The High Court is the final court of appeal on matters to which this section applies.
 
+<details><summary>Amendment history</summary>
+
+- Section 129(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 129(4): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291211"></a>
 
-#### 130 Right of appeal against direction given under section 85 of Resource Management Act 1991
+#### 130 Right of appeal against direction given under section 206 of Natural and Built Environment Act 2023
 
-Nothing in this Act limits or affects a right of appeal to the High Court on points of law under [section 299](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991 that a person may have against a direction given under [section 85](../1991/69-resource-management-act-1991.md#DLM233831) of that Act (which relates to the reasonable use of land that is subject to controls).
+Nothing in this Act limits or affects a right of appeal to the High Court on points of law under [clause 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 that a person may have against a direction given under [section 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act (which relates to the reasonable use of land that is subject to controls).
+
+<details><summary>Amendment history</summary>
+
+- Section 130: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### Designations
 
@@ -2838,7 +3382,7 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 
 #### 131 Kāinga Ora is requiring authority
 
-(1) Kāinga Ora is to be treated as being approved as a network utility operator and a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 for the purpose of carrying out—
+(1) Kāinga Ora is to be treated as being approved as a network utility operator and a requiring authority under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for the purpose of carrying out—
 
 - (a) certain activities within a project area, in accordance with the requirements of subsection (2); and
 - (b) certain activities outside a project area, in accordance with the requirements of subsection (3).
@@ -2864,6 +3408,12 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 - (b) land transport within the meaning of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (c) public transport services within the meaning of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
 
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
 <a id="LMS291214"></a>
 
 #### 132 Notices of requirements for designations
@@ -2875,50 +3425,78 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 - (a) is incorporated into the development plan for a project area; and
 - (b) is altered after its incorporation into a development plan.
 
-(3) [Sections 168 to 186](../1991/69-resource-management-act-1991.md#DLM236221) (but not [section 168A](../1991/69-resource-management-act-1991.md#DLM236227) or [170](../1991/69-resource-management-act-1991.md#DLM236240)) of the Resource Management Act 1991 apply, with the following necessary modifications, as if—
+(3) [Sections 517 to 546](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply, with all necessary modifications, as if—
 
-- (a) a reference to [Part 2](../1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 were a reference to [subpart 1](#LMS290745) of Part 1 of this Act; and
-- (b) a reference to the territorial authority were a reference to Kāinga Ora, as the context may require; and
-- (c) a reference to a rule in [section 169](../1991/69-resource-management-act-1991.md#DLM236237) of the Resource Management Act 1991, and in [sections 149ZCB](../1991/69-resource-management-act-1991.md#DLM7471375), [149ZCC](../1991/69-resource-management-act-1991.md#DLM7471376), [149ZCD](../1991/69-resource-management-act-1991.md#DLM7471377), [149ZCE](../1991/69-resource-management-act-1991.md#DLM7471378), and [149ZCF](../1991/69-resource-management-act-1991.md#DLM7471379) of that Act (as applied by section 169(1) of that Act) included a rule in a development plan; and
-- (d) a reference to a district plan were a reference to a development plan; and
-- (e) references to both a district and regional plan were references to a plan as modified by a development plan (*see* [sections 171(1)(a)(iv)](../1991/69-resource-management-act-1991.md#DLM236241) and [176(2)](../1991/69-resource-management-act-1991.md#DLM236261) of the Resource Management Act 1991); and
-- (f) the reference to [section 170](../1991/69-resource-management-act-1991.md#DLM236240) in [section 169(2)](../1991/69-resource-management-act-1991.md#DLM236237) of the Resource Management Act 1991 were a reference to [section 134(4)](#LMS291216) of this Act; and
-- (g) the reference to a proposed plan in [section 178(3)(e)](../1991/69-resource-management-act-1991.md#DLM236271) of the Resource Management Act 1991 were a reference to the draft development plan; and
-- (h) a reference to a recommendation of a territorial authority were a reference to a decision of Kāinga Ora; and
-- (i) a reference to the process under Schedule 1 of the Resource Management Act 1991 were a reference to the process for preparing a development plan under [subpart 2](#LMS291147) of Part 2 of this Act; and
-- (j) a reference to [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Schedule 1 of the Resource Management Act 1991 were a reference to this section.
+- (a) a reference to a territorial authority or regional planning committee were a reference to Kāinga Ora, as the context may require; and
+- (b) a reference to a natural and built environment plan were a reference to a natural and built environment plan as overridden by, added to, or suspended by a development plan; and
+- (c) a reference to the purpose of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) were a reference to the project objectives of the specified development project and [subpart 1](#LMS290745) of Part 1 of this Act; and
+- (d) the references to a proposed plan in [sections 526](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [533(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 were references to the draft development plan; and
+- (e) a reference to a recommendation of a territorial authority or regional planning committee (or both) were a reference to a decision of Kāinga Ora; and
+- (f) a reference to the process in [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 were a reference to the process for preparing a development plan under [subpart 2](#LMS291147) of Part 2 of this Act; and
+- (g) a reference to [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023 were a reference to, as applicable, [section 65](#LMS291106), [66](#LMS291107), [67](#LMS347396), or [134(4)](#LMS291216) of this Act.
 
-(4) References to a proposed district plan in [sections 175](../1991/69-resource-management-act-1991.md#DLM236254), [176](../1991/69-resource-management-act-1991.md#DLM236261), [177](../1991/69-resource-management-act-1991.md#DLM236269), and [181](../1991/69-resource-management-act-1991.md#DLM236282) of the Resource Management Act 1991 do not apply to designations within the meaning of this subpart.
+(4) References to a proposed natural and built environment plan in [sections 522](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [527](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [530](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [536](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to designations within the meaning of this subpart.
 
-(5) [Section 180](../1991/69-resource-management-act-1991.md#DLM236280) of the Resource Management Act 1991 applies, subject to Kāinga Ora, the responsible Minister, and the relevant territorial authority being advised of a transfer, as well as the Minister for the Environment.
+(5) [Section 541](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies, subject to Kāinga Ora, the responsible Minister, and the relevant territorial authority being advised of a transfer, as well as the Minister for the Environment.
 
-(6) [Section 186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991 has no application to land that is protected land under this Act.
+(6) [Section 540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 has no application to land that is protected land under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 132(4): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 132(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 132(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291215"></a>
 
-#### 133 Further modifications to Part 8 of Resource Management Act 1991
+#### 133 Further modifications to Part 9 of Natural and Built Environment Act 2023
 
-(1) Despite [section 176(1)](../1991/69-resource-management-act-1991.md#DLM236261) of the Resource Management Act 1991, Kāinga Ora need not obtain the written permission of another requiring authority to do anything in accordance with a designation held by Kāinga Ora.
+(1) Despite [section 531(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, Kāinga Ora need not obtain the written permission of another requiring authority to do anything in accordance with a designation held by Kāinga Ora.
 
-(2) However, the other requiring authority must obtain the permission of Kāinga Ora under [section 176(1)(b)](../1991/69-resource-management-act-1991.md#DLM236261) of the Resource Management Act 1991 before it does anything in accordance with its designation.
+(2) However, the other requiring authority must obtain the permission of Kāinga Ora under [section 531(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 before it does anything in accordance with its designation.
 
-(3) In applying [section 177](../1991/69-resource-management-act-1991.md#DLM236269) of the Resource Management Act 1991, a designation for which Kāinga Ora is the requiring authority—
+(3) In applying [section 532](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, a designation for which Kāinga Ora is the requiring authority—
 
 - (a) must be treated as the earliest designation that applies in the project area; but
-- (b) must not be treated as having been introduced earlier than an existing heritage order recorded in the district plan that applies in the project area.
+- (b) must not be treated as having been introduced earlier than an existing heritage order recorded in the natural and built environment plan that applies in the project area.
 
 (4) Subsections (1), (2), and (3) do not apply to designations for nationally significant infrastructure.
 
-(5) [Section 171(1)](../1991/69-resource-management-act-1991.md#DLM236241) of the Resource Management Act 1991 must be applied as if, for the purpose of applying [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act to this subpart, the requiring authority (whether Kāinga Ora or the territorial authority) must have particular regard to—
+(5) [Section 526](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies with the necessary modifications, including the following:
 
-- (a) all the matters set out in that subsection; and
-- (b) the relevant project objectives; and
-- (c) whether the work and designation are reasonably necessary for achieving those project objectives.
+- (a) subsection (1) of that section does not apply:
+- (b) subsection (2) of that section applies if Kāinga Ora proposes to include a requirement in a draft development plan under *section 67 or 134(4) of this Act*.
 
-(6) [Section 178(2) to (6)](../1991/69-resource-management-act-1991.md#DLM236271) of the Resource Management Act 1991 (interim effect of requirements for designations) applies, with the necessary modifications,—
+(5A) [Sections 527](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [528](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply with the necessary modifications, including the following:
+
+- (a) [section 527(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act does not apply:
+- (b) [section 527(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act applies as if the person considering a requirement (whether Kāinga Ora or a local authority) must—
+  - (i) have regard to the matters set out in that subsection (other than subsection (3)(b)); and
+  - (ii) have particular regard to—
+    - (A) the project objectives of the specified development project and [subpart 1](#LMS290745) of Part 1 of this Act; and
+    - (B) whether the work and designation are reasonably necessary for achieving the project objectives:
+- (c) a requiring authority making a decision under [section 528](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 must have particular regard to the matters described in paragraph (b)(ii) of this subsection.
+
+(6) [Section 533(2) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (interim effect of requirements for designations) applies, with the necessary modifications,—
 
 - (a) on and from the day on which a notice of requirement is lodged, if a requiring authority gives notice of the requirement for a designation in a project area:
 - (b) when the draft development plan for a project area is notified under [section 73](#LMS291118), if Kāinga Ora includes a notice of requirement for a designation in the draft development plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 133 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(5): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(5A): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291216"></a>
 
@@ -2955,7 +3533,13 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 
 (1) This section applies to a notice of requirement for a designation or to alter a designation that would be wholly or partly within a project area.
 
-(2) A requiring authority must not lodge a requirement with the Environmental Protection Authority under [section 145](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991 for a designation or to alter a designation unless the designation relates to nationally significant infrastructure.
+(2) A requiring authority must not lodge a requirement with the Environmental Protection Authority under [clause 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023 for a designation or to alter a designation unless the designation relates to nationally significant infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS347405"></a>
 
@@ -2966,24 +3550,35 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 - (a) to establish a new designation within or outside a project area; or
 - (b) to alter an existing designation held by Kāinga Ora that applies within or outside a project area.
 
-(2) In either case, Kāinga Ora must lodge a notice of requirement with the relevant territorial authority in accordance with [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991.
+(2) In either case, Kāinga Ora must lodge a notice of requirement with the relevant territorial authority in accordance with [section 517](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (3) Kāinga Ora must state in the notice of requirement to whom the designation is to be transferred.
 
-(4) [Sections 169 to 185](../1991/69-resource-management-act-1991.md#DLM236237) (but not [section 175](../1991/69-resource-management-act-1991.md#DLM236254)) of the Resource Management Act 1991 apply, with the necessary modifications, to a notice of requirement or designation, as the case may be.
+(4) [Sections 517 to 542](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (but not [section 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) of the Natural and Built Environment Act 2023 apply, with the necessary modifications, to a notice of requirement or designation, as the case may be.
 
-(5) The modifications to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) provided in [section 132(3)(a), (c), and (g), (4), (5), and (6)](#LMS291214) apply to a notice of requirement or designation, as the case requires.
+(5) The modifications to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) provided in [section 132(3)(c) and (d), (4), (5), and (6)](#LMS291214) apply to a notice of requirement or designation, as the case requires.
 
 (6) A designation applying wholly within a project area must be included in the development plan that applies in the project area.
 
-(7) A designation applying wholly outside a project area must be included in the relevant district plan, as required by [section 175](../1991/69-resource-management-act-1991.md#DLM236254) of the Resource Management Act 1991.
+(7) A designation applying wholly outside a project area must be included in the relevant natural and built environment plan, as required by [section 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
 
 (8) If a designation is partly within and partly outside a project area,—
 
 - (a) the part of the designation within the project area must be included in the development plan; but
-- (b) the part of the designation outside the project area must be included in the district plan.
+- (b) the part of the designation outside the project area must be included in the natural and built environment plan.
 
-(9) A designation referred to in subsection (6), (7), or (8) must be included in a development plan or district plan, as the case requires, without applying [section 91](#LMS291143) of this Act or [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991.
+(9) A designation referred to in subsection (6), (7), or (8) must be included in a development plan or natural and built environment plan, as the case requires, without applying [section 91](#LMS291143) of this Act or [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 136(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 136(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 136(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 136(7): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 136(8)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 136(9): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291223"></a>
 
@@ -3167,7 +3762,7 @@ In this Act, **roading powers** means all of the following functions and powers:
 
 - (a) as if references in those enactments to a council or other statutory body included references to Kāinga Ora; and
 - (b) as if references in those enactments to a district included references to the project area; and
-- (c) as if references in those enactments to a scheme plan, an operative district scheme, or a district plan included references to the development plan; and
+- (c) as if references in those enactments to a natural and built environment plan included references to the development plan; and
 - (d) with all other necessary modifications.
 
 (4) [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989 applies as if works done or to be done by Kāinga Ora, acting with the roading powers, are local works.
@@ -3177,6 +3772,12 @@ In this Act, **roading powers** means all of the following functions and powers:
 (6) Nothing in this section vests ownership of any road, land, or other property in Kāinga Ora or affects the operation of [section 316(1)](../1974/66-local-government-act-1974.md#DLM420361) of the Local Government Act 1974.
 
 (7) Subsection (2) is subject to [section 147](#LMS291248).
+
+<details><summary>Amendment history</summary>
+
+- Section 144(3)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291246"></a>
 
@@ -4547,7 +5148,7 @@ Kāinga Ora must determine the amount of a development contribution in accordanc
 
 (1) Kāinga Ora may require a development contribution to be made to Kāinga Ora—
 
-- (a) on the date that a resource consent is granted under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a development within a project area; or
+- (a) on the date that a resource consent is granted under this Act or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for a development within a project area; or
 - (b) on the date that a building consent is granted under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) for building work situated within a project area; or
 - (c) on the date that an authorisation is granted for a service connection within a project area; or
 - (d) on the date or dates agreed in writing between Kāinga Ora and the developer.
@@ -4561,6 +5162,12 @@ Kāinga Ora must determine the amount of a development contribution in accordanc
 (5) [Section 198(3) and (4)](../2002/84-local-government-act-2002.md#DLM173823) of the Local Government Act 2002 applies in relation to a requirement for a development contribution under subsection (1)(a) or (b).
 
 2002 No 84 [s 198](../2002/84-local-government-act-2002.md#DLM173823)
+
+<details><summary>Amendment history</summary>
+
+- Section 223(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291360"></a>
 
@@ -4732,8 +5339,8 @@ An objection to a development contribution must be lodged with Kāinga Ora in ac
 (1) Until a development contribution required by Kāinga Ora has been paid, Kāinga Ora may,—
 
 - (a) in the case of a development contribution required when a resource consent is granted,—
-  - (i) withhold a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991; or
-  - (ii) prevent the commencement of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (i) withhold a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+  - (ii) prevent the commencement of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
 - (b) in the case of a development contribution required when a building consent is granted, require that a code compliance certificate under [section 95](../2004/72-building-act-2004.md#DLM306852) of the Building Act 2004 be withheld; or
 - (c) in the case of a development contribution required in accordance with [section 223(3)](#LMS291355), require that a certificate of acceptance under section 99 of the Building Act 2004 be withheld; or
 - (d) in the case of a development contribution required when an authorisation for a service connection is granted, withhold a service connection to the development.
@@ -4745,6 +5352,13 @@ An objection to a development contribution must be lodged with Kāinga Ora in ac
 (4) [Section 99AA](../2004/72-building-act-2004.md#DLM6236601) of the Building Act 2004 applies if a certificate of acceptance is withheld under subsection (1)(c).
 
 2002 No 84 [s 208](../2002/84-local-government-act-2002.md#DLM173850)
+
+<details><summary>Amendment history</summary>
+
+- Section 232(1)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 232(1)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291370"></a>
 
@@ -4792,12 +5406,18 @@ An objection to a development contribution must be lodged with Kāinga Ora in ac
 - (a) grant a resource consent; or
 - (b) issue a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
 - (c) issue a code of compliance under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
-- (d) grant a certificate under [section 244](../1991/69-resource-management-act-1991.md#DLM237627) of the Resource Management Act 1991; or
+- (d) grant a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
 - (e) issue an authorisation for a service connection.
 
 (5) A person may not refuse to grant or issue anything referred to in subsection (4) on the basis that a development agreement has not been entered into under this section.
 
 (6) *See* [section 224](#LMS291360) (limits on power to require development contribution) if a development agreement is entered into in addition to requiring a development contribution.
+
+<details><summary>Amendment history</summary>
+
+- Section 235(4)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291373"></a>
 
@@ -4955,12 +5575,12 @@ Kāinga Ora must use any money received under [section 238](#LMS291375) or [239]
 - (f) charges payable by a holder of a resource consent for the carrying out by Kāinga Ora of its functions in relation to the administration, monitoring, and supervision of the resource consent (including a certificate of compliance or existing use certificate):
 - (g) charges payable by a holder of a resource consent for the carrying out by Kāinga Ora of its functions in relation to reviewing consent conditions if the review is carried out—
   - (i) at the request of the consent holder; or
-  - (ii) under [section 128(1)(a) or (c)](../1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991; or
-  - (iii) in accordance with [section 128(2)](../1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991:
-- (h) charges payable by a person who carries out a permitted activity in a project area, for the monitoring of the activity, if a local authority is empowered to charge for the monitoring in accordance with [section 43A(8)](../1991/69-resource-management-act-1991.md#DLM233307) of the Resource Management Act 1991:
+  - (ii) under [section 337](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+  - (iii) *\[Repealed\]*
+- (h) *\[Repealed\]*
 - (i) charges for providing information or documents, payable by the person requesting the information or documents:
 - (j) any kind of charge that—
-  - (i) is authorised by regulations made for the purposes of [section 36](../1991/69-resource-management-act-1991.md#DLM233023) of the Resource Management Act 1991 (*see* [section 36(1)(g)](../1991/69-resource-management-act-1991.md#DLM233023) of that Act); and
+  - (i) is authorised by regulations made for the purposes of [section 757](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
   - (ii) relates to functions, powers, or duties of a local authority that correspond with those of Kāinga Ora under [subpart 2](#LMS291218) of Part 3 of this Act.
 
 (2) Kāinga Ora may also fix administrative charges to recover its costs in relation to any request to exchange recreation reserve land under [section 15AA](../1977/66-reserves-act-1977.md#DLM7234104) of the Reserves Act 1977 that is made jointly with—
@@ -4971,6 +5591,15 @@ Kāinga Ora must use any money received under [section 238](#LMS291375) or [239]
 (3) In subsection (1), a reference to a requiring authority does not include Kāinga Ora.
 
 1991 No 69 [s 36](../1991/69-resource-management-act-1991.md#DLM233023)
+
+<details><summary>Amendment history</summary>
+
+- Section 244(1)(g)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)(g)(iii): repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)(h): repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 244(1)(j)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 ### All charges under this subpart
 
@@ -5374,7 +6003,7 @@ The actual and reasonable costs and expenses incurred by the Minister for Land I
 - (a) grant a resource consent; or
 - (b) issue a building consent under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
 - (c) issue a code of compliance under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035); or
-- (d) grant a certificate under [section 224](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991; or
+- (d) grant a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
 - (e) issue an authorisation for a service connection.
 
 (5) A person may not refuse to grant or issue anything referred to in subsection (4) on the basis that a development agreement has not been entered into under this section.
@@ -5393,6 +6022,12 @@ The actual and reasonable costs and expenses incurred by the Minister for Land I
 
 - (a) that the transfer is permitted by the conditions; or
 - (b) that the conditions have been satisfied or are no longer necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 265(4)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291431"></a>
 
@@ -5971,6 +6606,131 @@ Amend the enactments specified in [Schedule 4](#LMS291569) as set out in that sc
 
 **development agreement** means a contract made between Kāinga Ora and 1 or more developers for the provision, supply, or exchange of infrastructure, land, or money to provide reserves, infrastructure, community facilities, or specified works.
 
+<a id="LMS898450"></a>
+
+## Part 2 Provisions relating to Natural and Built Environment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS898444"></a>
+
+#### 2 Meaning of region’s NBEA date
+
+In this Part, **region’s NBEA date** has the meaning given in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 1 of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS898446"></a>
+
+#### 3 Transitional provisions for projects under way before region’s NBEA date
+
+(1) This clause applies if a specified development project is under way, but not completed, immediately before the relevant region’s NBEA date.
+
+(2) The project may continue to proceed under the development plan provisions, planning instruments, and other relevant legislation as in force immediately before the region’s NBEA date if—
+
+- (a) the development plan has already been approved; or
+- (b) the development plan has been notified but is subject to any amendments or decisions before being approved.
+
+(3) Subclause (2) does not apply if the development plan is prepared after the region’s NBEA date.
+
+(4) At the review of a development plan in accordance with [section 90(1)](#LMS291142) after commencement, the development plan may be amended to align with the legislative changes made to this Act by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that are in force when the review is conducted.
+
+(5) Any project area shown in a planning instrument must also be included in the relevant natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) when it is prepared, unless the project has been disestablished.
+
+(6) In subclause (2), **relevant legislation** means this Act and any other legislation that—
+
+- (a) applies to the project by operation of this Act; and
+- (b) is amended by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS898448"></a>
+
+#### 4 Disestablishment process for projects disestablished after natural and built environment plan notified
+
+(1) This clause applies if,—
+
+- (a) before a natural and built environment plan for a region is notified, a development plan for a project in the region overrode, added to, or suspended a planning instrument under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) a disestablishment proposal for the project—
+  - (i) is being prepared when the natural and built environment plan is notified; or
+  - (ii) is started after the natural and built environment plan is notified (including at any time when the plan is operative).
+
+(2) Kāinga Ora must—
+
+- (a) identify any provisions of the development plan that it considers should be carried across to the natural and built environment plan (the **continued provisions**) and consider how those provisions can be aligned with the natural and built environment plan; and
+- (b) provide an opportunity for the local authorities and regional planning committee for the project area to provide comments on the format and drafting of the continued provisions.
+
+(3) Unless any comments about the format and drafting of the continued provisions are provided within 20 working days, those provisions are to be considered appropriate for inclusion into the natural and built environment plan.
+
+(4) Kāinga Ora must consider any comments received on the continued provisions and may amend any of those provisions in response to the comments received.
+
+(5) As soon as practicable after the disestablishment order for the project takes effect, and without using any plan change process under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the regional planning committee must—
+
+- (a) include the continued provisions (with any amendments made under subclause (4)) in the natural and built environment plan: and
+- (b) include in the natural and built environment plan any designations that are in the development plan; and
+- (c) remove the project area from the natural and built environment plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS898449"></a>
+
+#### 5 Interim modifications to certain provisions
+
+(1) The following provisions of this Act (as amended by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) apply with the following modifications:
+
+- (a) in [section 109(1)(b)(i)](#LMS291178), the reference to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) must be read as a reference to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (b) in [section 119(2)](#LMS291193), the reference to a natural and built environment plan must be read as a reference to a planning instrument:
+- (c) in [section 126(1)(a)](#LMS291205), the reference to [section 301(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 must be read as a reference to [section 113(1)(aa)](../1991/69-resource-management-act-1991.md#DLM234856) of the Resource Management Act 1991:
+- (d) in [section 235(4)(d)](#LMS291372), the reference to [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 must be read as a reference to [section 224](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991.
+
+(2) A modification set out in this clause ceases to apply in relation to a region on the region’s NBEA date.
+
+(3) This clause overrides [clause 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 1 of the Natural and Built Environment Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
+
+<a id="LMS898731"></a>
+
+## Part 3 Provision relating to Spatial Planning Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
+
+<a id="LMS898730"></a>
+
+#### 2 Application of provision relating to spatial plan for Auckland
+
+Despite the repeal of [section 68(1)(b)(iv)](#LMS291109) by the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md), that section continues to apply until a regional spatial strategy for Auckland is adopted under the Spatial Planning Act 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+
+</details>
+
 <a id="LMS291508"></a>
 
 ## Schedule 2 Transfer and disestablishment
@@ -6178,19 +6938,27 @@ A specified development project lapses and is disestablished if a draft developm
 (2) Subclause (1) applies to an activity—
 
 - (a) as if the operative date of the rule were the date on which the disestablishment order came into force; but
-- (b) only to the extent permitted for an existing activity by [section 10](../1991/69-resource-management-act-1991.md#DLM231927), [10A](../1991/69-resource-management-act-1991.md#DLM231936), [10B](../1991/69-resource-management-act-1991.md#DLM231938), or [20A(2)](../1991/69-resource-management-act-1991.md#DLM232526) of the Resource Management Act 1991, as the case may require.
+- (b) only to the extent permitted for an existing activity by [sections 30 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, as the case may require.
 
-(3) After a disestablishment order comes into force, the relevant local authorities, without using the processes in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991,—
+(3) After a disestablishment order comes into force, the relevant local authorities, without using the processes in [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
 
-- (a) may adopt any of the resource management objectives, policies, rules, or methods from a development plan; and
-- (b) must update the district plans to include the designations that were in the development plan; and
-- (c) must remove the project area from the planning instruments.
+- (a) may include any applicable plan outcomes and policies, rules, and other methods from a development plan in the natural and built environment plan; and
+- (b) must update the natural and built environment plan to include the designations that were in the development plan; and
+- (c) must remove the project area from the natural and built environment plan.
 
 (4) Subclause (3) applies only in relation to the area of a district that is defined as the project area in the establishment order made under [section 47](#LMS291085).
 
 (5) Any resource management objectives, policies, rules, or methods from a development plan must be adopted within 40 working days of the disestablishment order coming into force.
 
-(6) The modifications to the planning instruments are to be treated as being operative from the date the disestablishment order comes into force.
+(6) The modifications to the natural and built environment plan are to be treated as being operative from the date the disestablishment order comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 clause 10(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 clause 10(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291541"></a>
 
@@ -6206,7 +6974,7 @@ A specified development project lapses and is disestablished if a draft developm
 
 (1) An IHP must comprise not fewer than 3 members, 1 of whom must be an Environment Judge or alternate Environment Judge, or a former Environment Judge or former alternate Environment Judge, to act as the chairperson of the IHP.
 
-(2) At least 1 member of an IHP who is an accredited person in accordance with [section 39A](../1991/69-resource-management-act-1991.md#DLM233070) of the Resource Management Act 1991 must be given hearing authority under [section 39B](../1991/69-resource-management-act-1991.md#DLM233072) of that Act, but more than 1 member who is accredited may be given hearing authority.
+(2) At least 1 member of an IHP who is an accredited person in accordance with [clause 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023 must be given hearing authority under [clause 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of that Act, but more than 1 member who is accredited may be given hearing authority.
 
 (3) Before making appointments to an IHP, the responsible Minister must—
 
@@ -6218,9 +6986,9 @@ A specified development project lapses and is disestablished if a draft developm
 
 - (a) the various communities within the project area, including mana whenua groups; and
 - (b) economic matters that affect property development; and
-- (c) the Treaty of Waitangi and its principles; and
+- (c) [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles; and
 - (d) tikanga Māori as it applies in the project area; and
-- (e) any iwi participation legislation that applies in the project area; and
+- (e) any iwi and hapū participation legislation that applies in the project area; and
 - (f) the Māori land tenure system under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), if there is Māori land within the project area.
 
 (5) Members must be appointed in accordance with [clause 2](#LMS291512), but a failure to comply with that provision does not affect the validity of the appointment of a member once made.
@@ -6231,6 +6999,14 @@ A specified development project lapses and is disestablished if a draft developm
 
 - (a) that an IHP has been established for the relevant specified development project; and
 - (b) of the names of its members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 3 clause 1(4)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 3 clause 1(4)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291512"></a>
 
@@ -6305,13 +7081,19 @@ A specified development project lapses and is disestablished if a draft developm
 (1) Kāinga Ora must ensure that an IHP is provided with administrative support, provided—
 
 - (a) by a relevant local authority or the Environmental Protection Authority (with the agreement of the local authority or Environmental Protection Authority) on the basis that its costs are recovered from Kāinga Ora; or
-- (b) by any person who has hearing authority under [section 39B](../1991/69-resource-management-act-1991.md#DLM233072) of the Resource Management Act 1991 or is otherwise suitably skilled to undertake the role, as long as the person is not involved in the preparation of the draft development plan or its supporting documents.
+- (b) by any person accredited in accordance with [clause 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023 or is otherwise suitably skilled to undertake the role, as long as the person is not involved in the preparation of the draft development plan or its supporting documents.
 
 (2) All persons appointed by Kāinga Ora to provide administrative support to an IHP are entitled to recover their reasonable costs from Kāinga Ora.
 
 (3) The level of support provided is at the sole discretion of Kāinga Ora.
 
 (4) Kāinga Ora may only contract with another person or body to provide administrative support to an IHP if Kāinga Ora is satisfied that the person or body is capable of working effectively with Māori entities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 6(1)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291520"></a>
 
@@ -6341,12 +7123,18 @@ A specified development project lapses and is disestablished if a draft developm
 
 (1) The IHP must hold a hearing of submissions on a draft development plan if a submitter requests to be heard.
 
-(2) For the purposes of subclause (1), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies, with any necessary modifications, to an IHP as if the IHP were a board of inquiry with authority to conduct a hearing under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991.
+(2) For the purposes of subclause (1), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) applies, with any necessary modifications, to an IHP as if the IHP were a board of inquiry with authority to conduct a hearing under [clause 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023.
 
 (3) A hearing must be held in public unless otherwise permitted under—
 
 - (a) [clause 20](#LMS291538):
 - (b) [section 48](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095) of the Local Government Official Information and Meetings Act 1987 (which empowers local authorities to exclude the public from hearings), as that Act applies under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS291523"></a>
 
@@ -6883,10 +7671,12 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 85–101](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464738)
-
-Urban Development Act 2020 (2020 No 42): [section 298](#LMS376985)
