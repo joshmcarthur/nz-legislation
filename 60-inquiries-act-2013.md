@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 24 August 2023
 
 **Assent:** 26 August 2013
 
@@ -746,7 +746,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 | [s 38](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM186190) |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 | [ss 110](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190016), [129](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190051) |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 | [ss 91](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192945), [108](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192969) |
-| Resource Management Act 1991 | [s 41](../1991/69-resource-management-act-1991.md#DLM233079) |
 | River Boards Amendment Act 1913 | [s 4](../1913/35-river-boards-amendment-act-1913.md#DLM180322) |
 | Rotorua Borough Act 1922 | [s 10](../1922/9-rotorua-borough-act-1922.md#DLM195387) |
 | Sale and Supply of Alcohol Act 2012 | [s 201](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339692) |
@@ -766,6 +765,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1: amended, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
@@ -907,6 +907,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
