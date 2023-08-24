@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fish Farming Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 24 August 2023
 
 David Beattie, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 19th day of December 1983
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -86,7 +86,7 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 **tag** means a coded metal or plastic tag approved by the Ministry of Agriculture and Forestry
 
-**Taupo District** means the district described in the [Taupo District Order 1983](287-taupo-district-order-1983.md#DLM94184), made pursuant to [section 14(8)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926
+**Taupo District** means the district described in the [Taupo District Order 1983](287-taupo-district-order-1983.md#DLM94184), made pursuant to [section 14(8)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926
 
 **transfer** means the transportation of fish obtained from a fish farm licensed under these regulations to or from a leased or licensed area within the meaning of the Marine Farming Act 1971, or to or from another fish farm, or to a point of release into any waters, or to or from any other place
 
@@ -98,11 +98,11 @@ Pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislat
 
 - Regulation 2(1) **authorised officer**: substituted, on 26 July 2001, by [regulation 3](../2001/154-freshwater-fish-farming-amendment-regulations-2001.md#DLM58725) of the Freshwater Fish Farming Amendment Regulations 2001 (SR 2001/154).
 - Regulation 2(1) **fish**: substituted, on 1 October 1996, by regulation 2 of the Freshwater Fish Farming Regulations 1983, Amendment No 4 (SR 1996/275).
-- Regulation 2(1) **fish farm** paragraph (a): amended, on 1 July 2011, pursuant to the [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136).
+- Regulation 2(1) **fish farm** paragraph (a): amended, on 1 July 2011, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011 (SR 2011/136).
 - Regulation 2(1) **fish farm** paragraph (a): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Regulation 2(1) **fish farm** paragraph (a): amended, on 1 April 1987, by [section 65(3)](../../../act/public/1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Regulation 2(1) **licence**: amended, on 22 June 2000, by [regulation 3](../2000/80-freshwater-fish-farming-amendment-regulations-2000.md#DLM4439) of the Freshwater Fish Farming Amendment Regulations 2000 (SR 2000/80).
-- Regulation 2(1) **tag**: amended, on 1 July 2011, pursuant to the [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136).
+- Regulation 2(1) **tag**: amended, on 1 July 2011, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) of the State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011 (SR 2011/136).
 
 </details>
 
@@ -142,17 +142,18 @@ Except with the consent of the Minister of Conservation, no licence shall be iss
 
 <a id="DLM94108"></a>
 
-#### 5 Applicant to obtain right to take or discharge water required by Water and Soil Conservation Act 1967
+#### 5 Applicant to obtain right to take or discharge water required by Natural and Built Environment Act 2023
 
-(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
+(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
 
-(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
+(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Regulation 5 heading: replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 5(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Regulation 5(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 5(2): amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Regulation 5(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Regulation 5(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -232,11 +233,11 @@ provided that before determining any application for a licence, the Minister sha
 
 #### 9 Conditions as to discharge of effluents
 
-Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
+Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9: amended, on 1 October 1991, pursuant to [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+- Regulation 9: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
 
@@ -712,7 +713,7 @@ Every person commits an offence against these regulations who obstructs, hinders
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 December 1983.
 
@@ -720,46 +721,21 @@ Date of notification in *Gazette*: 21 December 1983.
 
 ### 1 General
 
-This is a reprint of the Freshwater Fish Farming Regulations 1983. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Freshwater Fish Farming Regulations 1983 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -784,8 +760,6 @@ Fishing Industry Board Repeal Act 2001 (2001 No 34): [section 5(6)](../../../act
 Freshwater Fish Farming Amendment Regulations 1997 (SR 1997/191)
 
 Freshwater Fish Farming Regulations 1983, Amendment No 4 (SR 1996/275)
-
-Resource Management Act 1991 (1991 No 69): [section 361(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239392)
 
 Conservation Law Reform Act 1990 (1990 No 31): [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752)
 
