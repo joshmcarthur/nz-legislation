@@ -10,7 +10,9 @@ gazetted: "2022-07-05"
 
 # Biosecurity (National PA Pest Management Plan) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/208/en/2022-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/208/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 August 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 4th day of July 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Primary Industries.
 
 This order is made under [sections 66](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315701) and [165(14)(c)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316753) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)—
 
@@ -510,7 +518,13 @@ A local authority may contribute to the implementation of the Plan by—
 - (a) contributing to the funding of the implementation of the Plan in its region or district; and
 - (b) co-ordinating and undertaking compliance activities to implement the Plan in its region or district; and
 - (c) actively managing PA on publicly owned lands; and
-- (d) regulating earthworks under its district or regional plans under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+- (d) regulating earthworks under the plan for its region or district under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(d): replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="LMS711692"></a>
 
@@ -577,74 +591,26 @@ In [Schedule 1](../2010/67-biosecurity-infringement-offences-regulations-2010.md
 
 Rachel Hayward,<br>Acting Clerk of the Executive Council.
 
-<a id="LMS711702"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order makes the National PA Pest Management Plan (the **Plan**). The order (except for *[clause 19](#LMS711681)*) comes into force on 2 August 2022. *Clause 19*, which requires certain people to have and operate in accordance with an earthworks risk management plan, comes into force on 2 August 2023.
-
-The matters that are required to be included in the Plan are set out in [section 64](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315397) of the Biosecurity Act 1993 (the **Act**).
-
-In summary, the Plan, as made by *[clause 4](#LMS711659)*, provides that the Ministry for Primary Industries is the management agency (*see [clause 25](#LMS711689)*) and, as such, has various powers available to it to manage the PA organism which is the primary causal agent of kauri disease.
-
-*[Clauses 6 to 8](#LMS711661)* set out the objectives of the Plan, and *[clauses 9](#LMS711668) and [10](#LMS711669)* deal with the principal measures to be taken to achieve those objectives and how their effectiveness is to be monitored and measured.
-
-*[Clause 11](#LMS711670)* provides that funding for the implementation of the Plan is from Crown funding, from any other funds received by the management agency for implementation of the Plan, and from any funds received by local authorities that may be used for the implementation of the Plan.
-
-*[Clause 12](#LMS711671)* provides that there are no limitations on the way in which those funds may be used to implement the Plan.
-
-*[Clause 13](#LMS711672)* sets out the powers under [Part 6](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316048) of the Act that are available to authorised persons (those appointed under [section 103](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act) in relation to the implementation of the Plan. The principal measures available to the management agency include—
-
-- determining and establishing special risk areas; and
-- growing awareness, partnerships, and hapū- and iwi-led collaboration and engagement across the community in the management of PA; and
-- applying mātauranga Māori, including cultural harvest, and the results of science and research to the management of PA; and
-- carrying out surveillance and monitoring for various purposes related to PA and its impact on kauri; and
-- implementing hygiene standards and programmes, and imposing movement controls on risk items that are, or may be, capable of contributing to the spread of PA; and
-- excluding stock from kauri forests where PA has been detected; and
-- excluding or controlling animal vectors from areas of kauri land and supporting alternative hunting opportunities; and
-- managing kauri forest access in collaboration and partnership with mana whenua; and
-- improving track user infrastructure, including track upgrades, and rerouting to manage and mitigate the spread of PA; and
-- applying effective treatments to kauri trees; and
-- protecting high-value kauri germplasm and planting kauri trees that are less susceptible to PA.
-
-*[Clause 14](#LMS711674)* deals with the Plan rules, which are set out in *[clauses 15 to 24](#LMS711675)*. A person who fails to comply with a Plan rule commits an offence (*see* [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act). Plan rules 1 to 10 relate to—
-
-- reporting kauri that exhibit symptoms of PA (Plan rule 1):
-- providing information to the management agency, an inspector, or an authorised person (Plan rule 2):
-- having, and operating in accordance with, a production plan if kauri are moved (Plan rule 3):
-- having, and operating in accordance with, a PA risk management plan if given notice that land is at risk of PA (Plan rule 4):
-- having, and operating in accordance with, an earthworks PA risk management plan if undertaking earthworks in a kauri hygiene zone (Plan rule 5):
-- stock exclusion notices (Plan rule 6):
-- restrictions on the release of animals into or in the vicinity of a kauri forest (Plan rule 7):
-- cleaning items prior to entry into and exit from kauri forests (Plan rule 8):
-- the use of cleaning stations on tracks and roads in kauri forests (Plan rule 9):
-- requirements for tracks and roads in kauri forests (Plan rule 10).
-
-*[Clause 26](#LMS711691)* sets out the actions that local authorities may take to implement the Plan.
-
-*[Clause 27](#LMS711692)* provides that the Plan does not apply to the exclusive economic zone.
-
-*[Clause 28](#LMS711693)* provides that the Plan applies to roads open to the public that pass through kauri forests.
-
-*[Clause 29](#LMS711695)* provides that the Plan, except *[clause 19](#LMS711681)*, commences when this order comes into force (2 August 2022: *see [clause 2](#LMS711624)*). The Plan terminates on 2 August 2032.
-
-*[Clause 30](#LMS711696)* sets out when compensation is payable for losses as a direct result of implementation of the Plan.
-
-*[Clauses 31](#LMS711698) and [32](#LMS711700)* make a consequential amendment to [Schedule 1](../2010/67-biosecurity-infringement-offences-regulations-2010.md#DLM2806510) of the Biosecurity (Infringement Offences) Regulations 2010. The amendment makes a breach of Plan rule 8 or 9 an infringement offence under the Act. The infringement fee for failing to comply with Plan rule 8 is $300. The infringement fee for failing to comply with Plan rule 9 is $400.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 20 December 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/49195-National-Phytopthera-agacthidicida-Pest-Management-Plan-Regulatory-Impact-Statement
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 July 2022.
 
-This order is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Biosecurity (National PA Pest Management Plan) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
