@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 August 2023
 
 **Assent:** 15 June 1992
 
@@ -825,12 +825,18 @@ whichever is later, and the parties have not agreed on other terms for the sale 
 
 #### 32 Transfer of land not to constitute a subdivision or development
 
-Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to the transfer of land or an interest in land to a Crown Research Institute—
+Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to the transfer of land or an interest in land to a Crown Research Institute—
 
 - (a) pursuant to this Act; or
 - (b) by another Crown Research Institute,—
 
 where that transfer occurs not later than 30 June 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+
+</details>
 
 <a id="DLM265641"></a>
 
@@ -1332,6 +1338,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
