@@ -9,11 +9,25 @@ assent: "2023-05-17"
 
 # Appropriation (2021/22 Confirmation and Validation) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/19/en/2023-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/19/en/2023-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 August 2023
 
 **Assent:** 17 May 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2021/22 Confirmation and Validation) Act 2023: repealed, on 25 August 2023, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/50-appropriation-2023-24-estimates-act-2023.md) of the Appropriation (2023/24 Estimates) Act 2023 (2023 No 50).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -213,14 +227,22 @@ The [Public Finance (Transfers Between Outputs) Order 2022](../../../secondary-l
 |  |  |  | COVID-19 Resurgence Support Payment |  | 4,768 |
 |  |  |  |  |  |  |
 
-**Legislative history**
+**Notes**
 
-2023-03-16 Introduction (Bill 233–1)
+### 1 General
 
-2023-03-28 First reading, second reading
+This is a consolidation of the Appropriation (2021/22 Confirmation and Validation) Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-05-16 Committee of the whole House, third reading
+### 2 Legal status
 
-2023-05-17 Royal assent
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-This Act is administered by the Treasury.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2023/24 Estimates) Act 2023 (2023 No 50): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/50-appropriation-2023-24-estimates-act-2023.md)
