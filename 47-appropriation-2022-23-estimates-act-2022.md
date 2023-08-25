@@ -9,11 +9,25 @@ assent: "2022-09-21"
 
 # Appropriation (2022/23 Estimates) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/47/en/2022-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/47/en/2023-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 August 2023
 
 **Assent:** 21 September 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2022/23 Estimates) Act 2022: repealed, on 25 August 2023, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/50-appropriation-2023-24-estimates-act-2023.md) of the Appropriation (2023/24 Estimates) Act 2023 (2023 No 50).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1130,16 +1144,22 @@ s 9
 
 #### Appropriation (2021/22 Supplementary Estimates) Act 2022
 
-**Legislative history**
+**Notes**
 
-2022-05-19 Introduction (Bill 123–1), first reading
+### 1 General
 
-2022-06-01 Second reading
+This is a consolidation of the Appropriation (2022/23 Estimates) Act 2022 that incorporates the amendments made to the Act so that it shows the law as at its stated date.
 
-2022-09-01 Committee of the whole House
+### 2 Legal status
 
-2022-09-20 Third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-09-21 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Appropriation (2023/24 Estimates) Act 2023 (2023 No 50): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/50-appropriation-2023-24-estimates-act-2023.md)
