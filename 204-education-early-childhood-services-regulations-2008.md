@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2023-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 28 August 2023
 
 Anand Satyanand, Governor-General
 
@@ -943,7 +943,10 @@ Every licence must be—
 
 - (a) the service provider wants to make any alterations to the service that would affect the conditions of the licence; or
 - (b) the service provider wants to make any changes to the operation of the service that would make any matter specified in the licence incorrect; or
-- (c) the service provider wants to make any change in the identity of the service provider operating the licensed early childhood service.
+- (c) the service provider wants to make any change in the identity of the service provider operating the licensed early childhood service; or
+- (d) the service provider—
+  - (i) wants to move permanently to new premises; and
+  - (ii) meets the requirements of subclause (7).
 
 (2) If subclause (1) applies, the Secretary must review the licence and, as seems appropriate, confirm it, suspend or cancel it, amend any of the particulars specified in it, or decline to amend the licence.
 
@@ -954,23 +957,41 @@ Every licence must be—
 
 (4) If subclause (1)(c) applies, and the Secretary is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Secretary must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, amend any of the particulars specified in it, or decline to amend the licence.
 
-(4A) In reviewing a licence under subclause (4), the Secretary may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
+(4A) In reviewing a licence under subclause (2) or (4), the Secretary may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
 
-(5) A licence may not—
+(5) When assessing an application to amend a licence under subclause (2) or (4), the Secretary must consider the matters that the Secretary considers relevant in—
 
-- (a) be amended under this regulation to authorise the service provider to move to new premises; or
-- (b) *\[Revoked\]*
-- (c) *\[Revoked\]*
-- (d) in the case of a transitional licence, be cancelled under this regulation.
+- (a) [sections 17(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS274559) and [17A](../../../act/public/2020/38-education-and-training-act-2020.md#LMS729721) of the Act; and
+- (b) [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/269-education-early-childhood-services-network-approval-regulations-2022.md) of the Education (Early Childhood Services Network Approval) Regulations 2022.
+
+(6) Subclause (5) does not apply to—
+
+- (a) an application to amend a licence for an excluded early childhood education service; or
+- (b) the part of an application that seeks to amend a licence to authorise the service provider to move permanently to new premises.
+
+(7) The Secretary may amend a licence to authorise the service provider to move permanently to new premises if, and only if,—
+
+- (a) the service provider’s existing premises are situated on land acquired under—
+  - (i) [Part 2](../../../act/public/1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981; or
+  - (ii) [Part 5](../../../act/public/2020/42-urban-development-act-2020.md#LMS291447) of the Urban Development Act 2020; and
+- (b) the relevant application is complete and submitted—
+  - (i) no later than 90 days after the date on which the service ceases to operate at the existing premises; and
+  - (ii) no more than 90 days before, and no less than 30 working days before, the intended operating date of the service at the new premises; and
+- (c) the Secretary considers that—
+  - (i) the new premises are located in the same proximate geographical area as the existing premises and serve the same or similar enrolled families or community; and
+  - (ii) the physical size of the new premises and the number of children that can be accommodated within the premises are not materially different to the size and capacity of the existing premises.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 33(1)(c): replaced, on 1 February 2022, by [regulation 13(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(1)(d): inserted, on 28 August 2023, by [regulation 4(1)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
 - Regulation 33(2): amended, on 1 February 2022, by [regulation 13(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(4): amended, on 1 February 2022, by [regulation 13(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(4A): inserted, on 1 February 2022, by [regulation 13(4)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
-- Regulation 33(5)(b): revoked, on 1 February 2009, by [regulation 15](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808318) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Regulation 33(5)(c): revoked, on 1 February 2009, by [regulation 15](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808318) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 33(4A): amended, on 28 August 2023, by [regulation 4(2)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(5): replaced, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(6): inserted, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
+- Regulation 33(7): inserted, on 28 August 2023, by [regulation 4(3)](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870941) of the Education (Early Childhood Services) Amendment Regulations 2023 (SL 2023/177).
 
 </details>
 
@@ -1594,7 +1615,6 @@ The service provider for a licensed hospital-based education and care service mu
 | From 1 January 2024 | Sixty percent of educators must hold home-based service qualification |
 | From 1 January 2025 | Eighty percent of educators must hold home-based service qualification |
 | From 1 January 2025 | Within 6 months of joining a licensed home-based education and care service, educators without a home-based service qualification must be enrolled in a course offering a home-based service qualification and they must complete the qualification—<br>- (a) within 4 years of enrolment, if the qualification is an early childhood teaching qualification at level 7 or above on the Qualifications Framework; or<br>- (b) within 2 years of enrolment, for any other qualification |
-|  |  |
 
 <a id="DLM1412637"></a>
 
@@ -1813,6 +1833,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+[Education (Early Childhood Services) Amendment Regulations 2023](../2023/177-education-early-childhood-services-amendment-regulations-2023.md#LMS870935) (SL 2023/177)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
