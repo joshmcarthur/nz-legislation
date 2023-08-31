@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 22 September 2009
 
@@ -237,9 +237,18 @@ Part 2 of schedule 2 amended by subs (4) of this section
 
 #### 8 Governing body of Auckland Council
 
-(1) The governing body of the Auckland Council must comprise a mayor and 20 members elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+(1) The governing body of the Auckland Council must comprise—
+
+- (a) a mayor elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
+- (b) no fewer than 5 other members and no more than 29 other members elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
 (2) The mayor must be elected by the electors of Auckland as a whole.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): replaced, on 31 August 2023, by [section 52](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721839) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 <a id="DLM2044937"></a>
 
@@ -3384,6 +3393,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government Electoral Legislation Act 2023 (2023 No 57): [Part 3](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721840)
 
 Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
 
