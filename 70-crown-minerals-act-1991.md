@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 22 July 1991
 
@@ -49,7 +49,7 @@ Title
 
 #### 1A Purpose
 
-(1) The purpose of this Act is to promote prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
+(1) The purpose of this Act is to manage prospecting for, exploration for, and mining of Crown owned minerals for the benefit of New Zealand.
 
 (2) To this end, this Act provides for—
 
@@ -61,6 +61,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 24 May 2013, by [section 6](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756123) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 1A(1): amended, on 31 August 2023, by [section 4](../2023/53-crown-minerals-amendment-act-2023.md#LMS788104) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -601,7 +602,7 @@ All persons exercising functions and powers under this Act shall have regard to 
 
 The Minister has the following functions under this Act:
 
-- (a) to attract permit applications, including by way of public tender:
+- (a) to from time to time offer permits for application by public tender:
 - (b) to grant permits, grant changes to permits, and revoke permits:
 - (c) to prepare minerals programmes:
 - (ca) to make decisions on decommissioning petroleum infrastructure and wells, requirements for financial securities, payments for post-decommissioning work, and related matters:
@@ -614,6 +615,7 @@ The Minister has the following functions under this Act:
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 24 May 2013, by [section 12](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756187) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 5(a): amended, on 31 August 2023, by [section 5](../2023/53-crown-minerals-amendment-act-2023.md#LMS788105) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 5(ca): inserted, on 2 December 2021, by [section 7](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508559) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 </details>
@@ -842,7 +844,10 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 
 (2) In [sections 17](#DLM246319) and [18](#DLM246320), a reference to a draft minerals programme includes a reference to a draft change to a minerals programme.
 
-(3) Nothing in [section 17](#DLM246319) or [18](#DLM246320) applies to any change to a minerals programme if the purpose of the change is to correct any error and the effect of the change is minor.
+(3) Nothing in section 17 or 18 applies to any change to a minerals programme if the purpose of the change is to—
+
+- (a) correct any error and the effect of the change is minor; or
+- (b) reflect and give effect to the amendments made by the [Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094).
 
 (4) Subsection (5) applies if the Minister decides not to proceed with a proposed change to a minerals programme and no recommendation is made to the Governor-General under [section 19(1)](#DLM246321).
 
@@ -854,6 +859,7 @@ The Minister must, as soon as practicable, prepare a draft minerals programme fo
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 24 May 2013, by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 16(3): replaced, on 31 August 2023, by [section 6](../2023/53-crown-minerals-amendment-act-2023.md#LMS788106) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -1043,12 +1049,13 @@ The Minister must notify every person who made a submission on the draft program
 - (a) a person may not apply under this section for an exploration permit for petroleum (but *see* [section 24(1) and (5A)](#DLM246327)):
 - (b) a person may apply under this section for a prospecting permit for petroleum, or a mining permit for petroleum, in respect of any land in the onshore Taranaki region only:
 - (c) the chief executive must not accept an application for a permit for petroleum in respect of any land outside the onshore Taranaki region:
-- (d) this subsection applies despite anything to the contrary in this Act (including [sections 1A](#DLM5222604), [25(1)(b)(i)](#DLM246328), and [32](#DLM246341)).
+- (d) this subsection applies despite anything to the contrary in this Act (including [sections 25(1)(b)(i)](#DLM246328) and [32](#DLM246341)).
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 24 May 2013, by [section 19](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081532) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 23A(2): inserted, on 13 November 2018, by [section 5](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90468) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 23A(2)(d): amended, on 31 August 2023, by [section 7](../2023/53-crown-minerals-amendment-act-2023.md#LMS788108) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -1080,7 +1087,7 @@ The Minister must notify every person who made a submission on the draft program
 - (a) an offer may be made in respect of any land in the onshore Taranaki region only:
 - (b) the Minister must not accept a tender for a permit for petroleum in respect of any land outside the onshore Taranaki region:
 - (c) a person may submit a tender for a permit for petroleum only in accordance with an offer (if any) made in accordance with this section:
-- (d) this subsection applies despite anything to the contrary in this Act (including section 1A).
+- (d) this subsection applies despite anything to the contrary in this Act.
 
 (6) A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
@@ -1091,6 +1098,7 @@ The Minister must notify every person who made a submission on the draft program
 - Section 24(2)(cb): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by [section 20A(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(5A): inserted, on 13 November 2018, by [section 6](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90469) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 24(5A)(d): amended, on 31 August 2023, by [section 8](../2023/53-crown-minerals-amendment-act-2023.md#LMS788109) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -1111,7 +1119,7 @@ The Minister must notify every person who made a submission on the draft program
 
 (2) However, the Minister is not obliged to grant a permit to any person or persons unless expressly required to do so under [section 32](#DLM246341).
 
-(2A) The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act (including [section 1A](#DLM5222604))).
+(2A) The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act).
 
 (3) Each permit granted by the Minister must specify—
 
@@ -1135,6 +1143,7 @@ The Minister must notify every person who made a submission on the draft program
 
 - Section 25: replaced, on 24 May 2013, by [section 21](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756207) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 25(2A): inserted, on 13 November 2018, by [section 7](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS106965) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 25(2A): amended, on 31 August 2023, by [section 9](../2023/53-crown-minerals-amendment-act-2023.md#LMS788110) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -1309,7 +1318,8 @@ Where the Minister considers it appropriate to do so, the Minister may require t
   - (ii) the applicant's financial capability; and
   - (iii) any relevant information on the applicant’s failure to comply with permits or rights, or conditions in respect of those permits or rights, to prospect, explore, or mine in New Zealand or internationally; and
 - (c) that the applicant is highly likely to comply with the relevant obligations under the Act or the regulations in respect of reporting and the payment of fees and royalties; and
-- (d) in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+- (d) in the case of a Tier 1 permit for exploration or mining, that the proposed permit operator has, or is highly likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit; and
+- (e) in the case of an application for a permit as defined in [section 89D](#LMS622212), that the applicant is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B.
 
 (3) For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)(d), the Minister—
 
@@ -1323,7 +1333,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 - (a) whether the permit holder or permit operator is required to obtain any permit, consent, or other permission under any health and safety or environmental legislation:
 - (b) the granting to the permit holder or permit operator of any permit, consent, or other permission necessary under any health and safety or environmental legislation by any government agency, consent authority, or Minister responsible for the administration of that legislation.
 
-(5) This section is subject to [section 29B](#DLM5227554).
+(5) This section is subject to [sections 29B](#DLM5227554) and 29C.
 
 <details><summary>Amendment history</summary>
 
@@ -1331,7 +1341,9 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 - Section 29A(2)(b): amended, on 2 December 2021, by [section 8(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)(c): amended, on 2 December 2021, by [section 8(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 29A(2)(d): amended, on 2 December 2021, by [section 8(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508561) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 29A(2)(e): inserted, on 31 August 2023, by [section 10(1)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788111) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 29A(3)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 29A(5): amended, on 31 August 2023, by [section 10(2)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788111) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -1532,16 +1544,67 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 
 (2) Every holder of a Tier 2 permit of any class or kind specified in the regulations must provide to the Minister an annual report of the holder's engagement with iwi or hapū whose rohe includes some or all of the permit area or who otherwise may be directly affected by the permit.
 
+(2A) Before providing an annual report to the Minister, the permit holder must—
+
+- (a) provide a draft annual report to iwi or hapū whose rohe includes some or all of the permit area or who otherwise may be directly affected by the permit; and
+- (b) give those iwi or hapū a reasonable opportunity or the prescribed period (if any) to comment on the draft report.
+
+(2B) The annual report must—
+
+- (a) meet the minimum required content as prescribed; and
+- (b) include any comments provided by those iwi or hapū on the draft annual report within a reasonable period or the prescribed period (if any).
+
 (3) Regulations may specify—
 
 - (a) an annual period to which annual reports must apply, which may vary for different classes or kinds of Tier 2 permit:
-- (b) a time by which annual reports must be provided, which may vary for different classes or kinds of Tier 2 permit.
+- (b) a time by which annual reports must be provided, which may vary for different classes or kinds of Tier 2 permit:
+- (c) the minimum required content as prescribed for annual engagement reports, which may vary for different classes or kinds of Tier 2 permit.
 
 (4) The first report to be provided under subsection (1) must relate to the period of 12 months ending with 31 December 2014.
 
 <details><summary>Amendment history</summary>
 
 - Section 33C: inserted, on 24 May 2013, by [section 26](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756218) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 33C(2A): inserted, on 31 August 2023, by [section 12(1)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788114) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 33C(2B): inserted, on 31 August 2023, by [section 12(1)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788114) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 33C(3)(c): inserted, on 31 August 2023, by [section 12(2)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788114) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS906908"></a>
+
+#### 33CA Annual review meeting about iwi engagement reports
+
+(1) This section applies only if—
+
+- (a) an iwi engagement report is required under [section 33C](#DLM5228915); and
+- (b) any relevant iwi or hapū asks the chief executive to arrange a meeting under this section.
+
+(2) The chief executive may require the holder of a permit in relation to which an iwi engagement report is required to attend, once in each permit year, a review meeting—
+
+- (a) to discuss an iwi engagement report or draft iwi engagement report; and
+- (b) to provide an opportunity for discussion about the report or draft report (including any matter relating to the quality of engagement by the permit holder with iwi or hapū), between any iwi or hapū, the chief executive, the permit holder, the appropriate Minister (but only if the permit relates to Crown land), and any regulatory agency that the chief executive has invited to attend the meeting.
+
+(3) Without limiting subsection (2)(b), the chief executive—
+
+- (a) must—
+  - (i) invite all iwi or hapū identified in an iwi engagement report or a draft iwi engagement report as a relevant iwi or hapū; and
+  - (ii) invite any other iwi or hapū whom the chief executive considers to be directly affected by the permit to the meeting; and
+  - (iii) give all invited iwi or hapū a reasonable opportunity to confirm their attendance; and
+- (b) may invite any regulatory agency that the chief executive thinks is likely to have regulatory oversight of the activities under the permit.
+
+(4) Unless otherwise agreed between all attending iwi or hapū, the chief executive, and the permit holder, a review meeting must be—
+
+- (a) attended by at least 1 representative of the permit operator who has sufficient seniority, expertise, and knowledge to enable full discussion of the work programme and conditions of the permit; and
+- (b) held on a date and at a place notified to the attending iwi or hapū and the permit holder by the chief executive (which must be at least 20 working days after the date of notification).
+
+(5) The chief executive must inform all attending iwi and hapū if any person other than those referred to in subsections (2) and (3) is attending the review meeting.
+
+(6) In this section, **relevant iwi or hapū** means an iwi or a hapū whose rohe includes some or all of the permit area or who otherwise may be directly affected by the permit in question.
+
+<details><summary>Amendment history</summary>
+
+- Section 33CA: inserted, on 31 August 2023, by [section 13](../2023/53-crown-minerals-amendment-act-2023.md#LMS788117) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -2033,14 +2096,17 @@ and any such extension shall be only for such period as the Minister considers r
 
 (5) If the transferee is a company, a statement of financial capability must be signed on behalf of all the directors by at least 2 directors of the company or, if the company has only 1 director, by that director.
 
-(6) Before granting consent, the Minister must be satisfied that the transferee is highly likely to be able to comply with the conditions of, and give proper effect to, the permit.
+(6) Before granting consent, the Minister must be satisfied that the transferee is highly likely to be able to comply with—
+
+- (a) the conditions of, and give proper effect to, the permit; and
+- (b) in the case of a permit as defined in [section 89D](#LMS622212), the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B.
 
 (7) The chief executive must record the transfer of any participating interest consented to by the Minister under this section on the permit concerned and the transfer is effective, for the purposes of the permit, this Act, and the regulations from the date of the Minister's consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 41(6): amended, on 2 December 2021, by [section 11](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508563) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 41(6): replaced, on 31 August 2023, by [section 14](../2023/53-crown-minerals-amendment-act-2023.md#LMS788118) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -2169,6 +2235,7 @@ and any such extension shall be only for such period as the Minister considers r
   - (i) has the financial capability to meet its obligations under the permit; and
   - (ii) is highly likely to comply with, and give proper effect to, the work programme for the permit; and
   - (iii) is highly likely to comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
+  - (iv) in the case of a permit as defined in [section 89D](#LMS622212), is highly likely to comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B; and
 - (b) in the case of a Tier 1 permit for exploration or mining, the permit operator, after undergoing the change of control, has, or is highly likely to have by the time the relevant work in the permit is undertaken, the capability and systems that are likely to be required to meet the health and safety requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) for the types of activities to be carried out under the permit.
 
 (2) [Section 29A(3) and (4)](#DLM5227553) applies for the purposes of subsection (1)(b), with all necessary modifications.
@@ -2178,6 +2245,7 @@ and any such extension shall be only for such period as the Minister considers r
 - Section 41AE: inserted, on 19 February 2019, by [section 8](../2019/2-crown-minerals-amendment-act-2019.md#LMS30933) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 41AE(1)(a)(ii): amended, on 2 December 2021, by [section 12(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 41AE(1)(a)(iii): amended, on 2 December 2021, by [section 12(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 41AE(1)(a)(iv): inserted, on 31 August 2023, by [section 15](../2023/53-crown-minerals-amendment-act-2023.md#LMS788119) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 41AE(1)(b): amended, on 2 December 2021, by [section 12(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508564) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
 </details>
@@ -2311,6 +2379,7 @@ and any such extension shall be only for such period as the Minister considers r
 - (a) if the Minister is satisfied that the permit holder, given the change in permit operator, is highly likely to—
   - (i) comply with, and give proper effect to, the work programme for the permit; and
   - (ii) comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
+  - (iii) in the case of a permit as defined in [section 89D](#LMS622212), comply with the relevant obligations in [subparts 2](#LMS622158) and 3 of Part 1B; and
 - (b) if the change of operator relates to a Tier 1 permit for exploration or mining, if the health and safety regulator—
   - (i) is satisfied that any requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are highly likely to be, met; and
   - (ii) has advised the chief executive that it is so satisfied.
@@ -2319,6 +2388,7 @@ and any such extension shall be only for such period as the Minister considers r
 
 - Section 41C: inserted, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 41C(3)(a): amended, on 2 December 2021, by [section 13](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508565) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 41C(3)(a)(iii): inserted, on 31 August 2023, by [section 16](../2023/53-crown-minerals-amendment-act-2023.md#LMS788120) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 41C(3)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 41C(3)(b)(i): amended, on 2 December 2021, by [section 13](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508565) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 
@@ -2626,7 +2696,7 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 
 (1) No permit holder (or employee, agent, or contractor of a permit holder) may enter Taranaki conservation land for a purpose in connection with a permit for petroleum other than as set out in [sections 49](#DLM246396) and [50](#DLM246397) (carrying out a minimum impact activity).
 
-(2) Subsection (1) applies despite anything to the contrary in this Act (including [sections 1A](#DLM5222604) and [53 to 80](#DLM246703)).
+(2) Subsection (1) applies despite anything to the contrary in this Act (including sections [53 to 80](#DLM246703)).
 
 (3) However, this section does not prevent prospecting, exploration, or mining carried out below the surface of Taranaki conservation land in accordance with [section 57](#DLM246710).
 
@@ -2638,6 +2708,7 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 13 November 2018, by [section 9](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90473) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+- Section 50A(2): amended, on 31 August 2023, by [section 17](../2023/53-crown-minerals-amendment-act-2023.md#LMS788121) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -3633,7 +3704,7 @@ This subpart applies to—
 
 #### 89D Interpretation
 
-In this subpart, unless the context otherwise requires,—
+(1) In this subpart, unless the context otherwise requires,—
 
 **commencement**, in relation to any provision in this subpart, means the day on which that provision commences
 
@@ -3660,9 +3731,15 @@ In this subpart, unless the context otherwise requires,—
 
 **wellhead** means any pressure-containing equipment on top of the well.
 
+(2) To avoid doubt, subsection (3) applies if a person is required to comply with provisions that are expressed to apply to persons of a different status (for example, a person who, in order to obtain the Minister’s consent to the transfer of a participating interest in a permit or licence, is required to comply with provisions in this subpart (*see* [sections 89L(3)](#LMS622297), [89T(3)](#LMS622415), and [89ZL to 89ZR](#LMS622933)), that relate to financial securities and that are expressed to apply only to a permit holder or licence holder).
+
+(3) If this subsection applies, the provisions that the person is required to comply with apply as if the person were a person to whom the provision is expressed to apply and with any other necessary modifications.
+
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
+- Section 89D(2): inserted, on 31 August 2023, by [section 18](../2023/53-crown-minerals-amendment-act-2023.md#LMS788122) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+- Section 89D(3): inserted, on 31 August 2023, by [section 18](../2023/53-crown-minerals-amendment-act-2023.md#LMS788122) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
@@ -6637,7 +6714,10 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 - (b) prescribing the information to be provided with applications for permits:
 - (c) prescribing conditions on which permits may be applied for, granted, changed, or extended:
 - (ca) specifying for the purposes of [section 33C](#DLM5228915) the kind or class of permits for which an annual report of the permit holder's engagement with iwi affected by the permit must be provided to the Minister:
-- (cb) prescribing, in relation to iwi engagement reports required under [section 33C](#DLM5228915), the manner in which the reports are to be provided, the periods to which the reports must apply, and the time by which the reports must be provided:
+- (cb) prescribing, in relation to iwi engagement reports to which [sections 33C](#DLM5228915) and [33CA](#LMS906908) apply, the minimum required content, the manner in which the reports are to be provided, the periods to which the reports must apply, and the respective times by which—
+  - (i) draft reports must be provided to iwi and hapū for feedback:
+  - (ii) feedback on the draft reports must be given by iwi or hapū to the permit holder or holder of an existing privilege, as the case requires:
+  - (iii) reports must be provided to the chief executive.
 - (d) prescribing the manner in which permits may be surrendered:
 - (e) prescribing the manner in which persons wishing to apply for permits in respect of any land are to mark out or identify the land and prescribing a graticular system for the purpose of defining areas or parts of areas comprised in permits, applications for permits, or extensions of permits:
 - (f) prescribing registers to be kept under this Act, the form of such registers, the matters to be entered therein, and the means by which entries shall be verified:
@@ -6717,7 +6797,7 @@ A person may be prosecuted or convicted of any offence referred to in the Act (r
 - Section 105(1)(a): replaced, on 24 May 2013, by [section 57(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(a): amended, on 2 December 2021, by [section 27(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 105(1)(ca): inserted, on 24 May 2013, by [section 57(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 105(1)(cb): inserted, on 24 May 2013, by [section 57(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 105(1)(cb): replaced, on 31 August 2023, by [section 19](../2023/53-crown-minerals-amendment-act-2023.md#LMS788123) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 - Section 105(1)(f): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(g): amended, on 24 May 2013, by [section 57(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756299) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 105(1)(gaa): inserted, on 2 December 2021, by [section 27(2)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508748) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
@@ -7887,6 +7967,80 @@ If [clause 35](#LMS625383) does not apply but a current licence holder has or wi
 
 </details>
 
+<a id="LMS907034"></a>
+
+## Part 5 Provisions relating to Crown Minerals Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS907029"></a>
+
+#### 38 Interpretation
+
+In this schedule,—
+
+**amended section** means the specified section of this Act as amended by the amendment Act
+
+**amendment Act** means the [Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094)
+
+**new section** means the specified section of this Act as inserted by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS907030"></a>
+
+#### 39 Amended section 33C to apply to existing privileges
+
+Amended [section 33C](#DLM5228915) applies to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS907031"></a>
+
+#### 40 New section 33CA applies to existing privileges
+
+New [section 33CA](#LMS906908) applies to each existing privilege as if the existing privilege were a permit and the holder of the privilege a permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
+<a id="LMS907033"></a>
+
+#### 41 Existing applications determined in accordance with this Act as amended
+
+(1) Any application that is lodged or submitted, but not determined, before the day after the date on which the amendment Act receives the Royal assent must be determined in accordance with this Act as in force on the day after the date on which the amendment Act receives the Royal assent.
+
+(2) Subclause (1) applies despite anything to the contrary in this Act.
+
+(3) In this clause, **application** means—
+
+- (a) an application under [section 23A](#DLM5227519) (application for permits):
+- (b) a tender under [section 24](#DLM246327) (allocation by public tender):
+- (c) an application under [section 41](#DLM246363) (transfer of interest in permit):
+- (d) a notification under [section 41AB](#LMS160736) (change of control of permit operator of Tier 1 permit):
+- (e) an application under [section 41C](#DLM5230468) (change of permit operator).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41: inserted, on 31 August 2023, by [section 20(a)](../2023/53-crown-minerals-amendment-act-2023.md#LMS788124) of the Crown Minerals Amendment Act 2023 (2023 No 53).
+
+</details>
+
 <a id="DLM247369"></a>
 
 ## Schedule 2 Regulations revoked
@@ -8159,6 +8313,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094) (2023 No 53)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
