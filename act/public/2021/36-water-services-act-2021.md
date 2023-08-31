@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 4 October 2021
 
@@ -85,11 +85,13 @@ This Act is the Water Services Act 2021.
 
 - (a) to establish a framework to provide transparency about the performance of drinking water, wastewater, and stormwater networks and network operators; and
 - (b) to provide mechanisms that build and maintain capability among drinking water suppliers and across the wider water services sector; and
+- (ba) to ensure that a quantity of drinking water sufficient to support the ordinary drinking water and sanitary needs of consumers is provided to each point of supply; and
 - (c) to establish a framework for the continuous and progressive improvement of the quality of water services in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3(2)(ba): inserted, on 31 August 2023, by [section 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 
 </details>
 
@@ -632,7 +634,7 @@ A drinking water supplier must take all reasonably practicable steps to supply d
 
 (2) In this Act, **sufficient quantity**, in relation to the drinking water supplied to a point of supply, means—
 
-- (a) the quantity of drinking water that is sufficient to support the ordinary drinking water needs of consumers at the point of supply; or
+- (a) the quantity of drinking water that is sufficient to support the ordinary drinking water and sanitary needs of consumers at the point of supply; or
 - (b) if compliance rules have been made prescribing the quantity of drinking water or a formula for determining the quantity of drinking water that is sufficient to support the ordinary drinking water needs of consumers at a point of supply, the amount specified in, or calculated according to the formula set out in, those rules.
 
 (3) Subsection (1) does not prevent a drinking water supplier restricting or interrupting the provision of drinking water to a point of supply if, in the opinion of the supplier, the action is necessary because of—
@@ -678,7 +680,16 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 (8) This section is subject to [section 26](#LMS374698) and to any contrary provisions in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
 
+(9) Nothing in this section limits or affects the power of a compliance officer appointed under the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) to restrict the water supply to land or a building under section 373 of that Act.
+
 1956 No 65 [s 69S](../1956/65-health-act-1956.md#DLM1410277)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2)(a): amended, on 31 August 2023, by [section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(9): inserted, on 31 August 2023, by [section 236(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374698"></a>
 
@@ -840,9 +851,16 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 (5) If the event organiser supplies drinking water from a temporary drinking water supply, the event organiser must ensure that the drinking water is supplied in accordance with—
 
 - (a) the requirements of the temporary drinking water safety plan; and
-- (b) any conditions imposed by Taumata Arowai.
+- (b) any conditions imposed by Taumata Arowai; and
+- (c) any directions issued by a compliance officer under [section 104](#LMS374802).
 
 1956 No 65 [ss 69G](../1956/65-health-act-1956.md#DLM1409680), [69ZI](../1956/65-health-act-1956.md#DLM1410293), [69ZJ](../1956/65-health-act-1956.md#DLM1410294)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(5)(c): inserted, on 31 August 2023, by [section 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374710"></a>
 
@@ -858,9 +876,15 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 (3) A person who supplies drinking water on an unplanned basis must—
 
 - (a) comply with [sections 21](#LMS374692) and [22](#LMS374693), as far as is reasonably practicable; and
-- (b) notify Taumata Arowai immediately of the temporary drinking water supply arrangement and comply with any directions issued by Taumata Arowai under [section 104](#LMS374802).
+- (b) notify Taumata Arowai immediately of the temporary drinking water supply arrangement and comply with any directions issued by a compliance officer under [section 104](#LMS374802).
 
 (4) If a person supplies drinking water from an unregistered drinking water supply on an unplanned basis for more than 60 days in any 12-month period, they must register the supply and comply with legislative requirements (except if a state of emergency declaration or transition period under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is in effect).
+
+<details><summary>Amendment history</summary>
+
+- Section 34(3)(b): amended, on 31 August 2023, by [section 240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374715"></a>
 
@@ -896,6 +920,29 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<a id="LMS905891"></a>
+
+#### 35A Water services entity or regional council may be required to warn users of domestic self-supply about contamination
+
+(1) This section applies if a medical officer of health or Taumata Arowai believes that a source of water for domestic self-supply is contaminated in a way that affects, or is likely to affect, that domestic self-supply.
+
+(2) The medical officer of health or Taumata Arowai may issue a notice to the water services entity responsible for the service area or to the regional council responsible for the area to which water is supplied from that source, or to both.
+
+(3) A water services entity or regional council that receives a notice under subsection (2) must—
+
+- (a) ensure that an assessment is made as to whether any domestic self-supply is abstracting or otherwise receiving unsafe water from the source specified in the notice; and
+- (b) if that assessment so requires, take all practicable steps—
+  - (i) to warn users of that supply—
+    - (A) that drinking water must not be used for domestic use and food preparation; or
+    - (B) that drinking water may only be used for domestic use and food preparation if certain steps are first taken (for example, boiling the water); and
+  - (ii) to exercise any other power or take any action to remedy the situation.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 31 August 2023, by [section 241](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374713"></a>
 
@@ -948,52 +995,58 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 <a id="LMS374719"></a>
 
-### Subpart 4 Consumer complaints
+### Subpart 4 Consumer information
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: amended, on 31 August 2023, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS374716"></a>
 
-#### 38 Requirement for supplier to provide information to consumers and have complaints process
+#### 38 Requirement for supplier to provide information to consumers
 
 (1) A drinking water supplier must, in accordance with regulations that apply to the supplier,—
 
 - (a) provide any prescribed information to consumers; and
-- (b) establish, maintain, and administer a consumer complaints process; and
-- (c) report annually to Taumata Arowai on its consumer complaints process.
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
-(2) A drinking water supplier must ensure that complaints are dealt with—
+(2) *\[Repealed\]*
 
-- (a) in accordance with its consumer complaints process; and
-- (b) in an efficient and effective manner.
+<details><summary>Amendment history</summary>
+
+- Section 38 heading: amended, on 31 August 2023, by [section 165(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 38(1)(b): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 38(1)(c): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 38(2): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS374717"></a>
 
 #### 39 Review by Taumata Arowai
 
-(1) A drinking water consumer who is not satisfied with the outcome of a complaint under this subpart may, in the approved form, request Taumata Arowai to review the complaint.
+<details><summary>Amendment history</summary>
 
-(2) Taumata Arowai must—
+- Section 39: repealed, on 31 August 2023, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 
-- (a) investigate the drinking water supplier’s handling of the complaint; and
-- (b) take any action that Taumata Arowai considers necessary as a result of Taumata Arowai’s investigation findings.
+</details>
 
-(3) Taumata Arowai may appoint a person to provide a dispute resolution process on its behalf for the purposes of subsection (2).
-
-(4) Taumata Arowai may, at its discretion, decide to take no action or, as the case may require, no further action on any complaint if, in the opinion of Taumata Arowai,—
-
-- (a) the length of time that has elapsed between the date when the subject matter of the complaint arose and the date when the complaint was made is such that an investigation of the complaint is no longer practicable or desirable; or
-- (b) the complaint is trivial, frivolous, or vexatious, or is not made in good faith; or
-- (c) the person alleged to be aggrieved does not want action to be taken or, as the case may be, continued; or
-- (d) the complainant does not have sufficient personal interest in the subject matter of the complaint; or
-- (e) there is in all the circumstances an adequate remedy or right of appeal, other than the right to petition the House of Representatives or to make a complaint to an Ombudsman, that it would be reasonable for the aggrieved person to exercise.
+*\[Repealed\]*
 
 <a id="LMS374718"></a>
 
 #### 40 Taumata Arowai to monitor compliance with complaints process
 
-Taumata Arowai must—
+<details><summary>Amendment history</summary>
 
-- (a) monitor compliance with this subpart; and
-- (b) have regard to the scale, complexity, and risk profile of a drinking water supplier when performing the functions in this subpart.
+- Section 40: repealed, on 31 August 2023, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS374725"></a>
 
@@ -1351,7 +1404,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 - (f) requirements relating to end-point treatment (*see* [section 28](#LMS374700)):
 - (g) to have a drinking water safety plan (*see* [section 30](#LMS374704)):
 - (h) to keep records (*see* [section 37](#LMS374714)):
-- (i) to provide information to consumers and have a consumer complaints process (*see* [section 38](#LMS374716)).
+- (i) to provide information to consumers (*see* [section 38](#LMS374716)).
 
 **Example**
 
@@ -1395,6 +1448,12 @@ A person who supplies drinking water at backcountry huts or isolated campsites i
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(i): amended, on 31 August 2023, by [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS492755"></a>
 
@@ -2253,7 +2312,7 @@ A compliance officer may exercise a power under this subpart only for 1 or more 
 
 #### 104 Directions
 
-(1) A compliance officer may issue a direction to a drinking water supplier, or to any person supplying drinking water under [section 34](#LMS374710), for the purposes in section 103(a) to (d).
+(1) A compliance officer may issue a direction to a drinking water supplier, or to any person supplying drinking water under [section 33](#LMS374708) or [34](#LMS374710), for the purposes in [section 103(a) to (d)](#LMS374800).
 
 (2) A drinking water supplier or other person to whom a direction is issued must comply with the direction within any time frame (including immediately) specified in the direction (if any).
 
@@ -2264,6 +2323,12 @@ A compliance officer may exercise a power under this subpart only for 1 or more 
 (5) A compliance officer must issue a direction under this section in accordance with the requirements in [section 125](#LMS374834).
 
 (6) To avoid doubt, a direction issued under this section may require the treatment of drinking water.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1): amended, on 31 August 2023, by [section 244](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 ### Dealing with serious risk to public health
 
@@ -3326,7 +3391,7 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 | [185](#LMS374920) | Failure to comply with emergency directions |
 | [186](#LMS374922) | Breach of requirements relating to authorisations |
 | [187](#LMS374924) | Offences relating to planned events or unplanned supply of drinking water |
-| [188](#LMS374926) | Failure to advise consumers about, provide, and report on complaint process |
+| [188](#LMS374926) | Failure to provide consumers with prescribed information |
 | [192](#LMS374931) | Failure to comply with duty of due diligence |
 
 (2) The defendant has a defence if the defendant proves that—
@@ -3347,6 +3412,12 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 - (d) the availability and suitability of ways to eliminate or minimise the risk.
 
 2014 No 32 [s 251](../2014/32-food-act-2014.md#DLM2996371)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 31 August 2023, by [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 ### Liability of certain persons
 
@@ -3396,12 +3467,18 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 | [172](#LMS374901) | Negligence in supply of unsafe drinking water |
 | [175](#LMS374904) | Negligence in failure to take immediate action when drinking water unsafe |
 | [177](#LMS374908) | Failure to provide sufficient quantity of drinking water |
-| [188](#LMS374926) | Failure to advise consumers about, provide, and report on complaint process |
+| [188](#LMS374926) | Failure to provide consumers with prescribed information |
 | [192](#LMS374931) | Failure to comply with duty of due diligence |
 
 (2) A volunteer acting in that capacity may not be charged with an offence to which this subsection applies.
 
 (3) In this section, **volunteer** means a person who is acting on a voluntary basis (whether or not the person receives out-of-pocket expenses).
+
+<details><summary>Amendment history</summary>
+
+- Section 169(1): amended, on 31 August 2023, by [section 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS374897"></a>
 
@@ -3691,24 +3768,39 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 - (a) for an individual, to a fine not exceeding $50,000:
 - (b) for a body corporate or an unincorporated body, to a fine not exceeding $200,000.
 
-### Offence relating to consumer complaints
+### Offence relating to consumer information
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 31 August 2023, by [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS374926"></a>
 
-#### 188 Offence involving failure to advise consumers about, provide, and report on complaint process
+#### 188 Offence involving failure to provide consumers with prescribed information
 
 (1) A drinking water supplier commits an offence against this section if the supplier fails,—
 
 - (a) in accordance with regulations that apply to the supplier,—
   - (i) to comply with the duty under [section 38(1)(a)](#LMS374716) to provide consumers with prescribed information; or
-  - (ii) to comply with the duty under [section 38(1)(b)](#LMS374716) to establish, maintain, and administer a complaints process; or
-  - (iii) to comply with the duty under [section 38(1)(c)](#LMS374716) to report annually to Taumata Arowai on its consumer complaints process; or
-- (b) to comply with the duty under [section 38(2)](#LMS374716) to deal with consumer complaints.
+  - (ii) *\[Repealed\]*
+  - (iii) *\[Repealed\]*
+- (b) *\[Repealed\]*
 
 (2) A supplier who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for a body corporate or an unincorporated body, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 188 heading: replaced, on 31 August 2023, by [section 171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 188(1)(a)(ii): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 188(1)(a)(iii): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 188(1)(b): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 ### Offences relating to duties associated with administration of Act
 
@@ -3905,16 +3997,10 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (a) prescribing the information that drinking water suppliers, or classes of drinking water supplier, must provide to consumers, including—
   - (i) the legislative requirements that apply to a supplier’s drinking water supply; and
   - (ii) whether drinking water that is supplied by a supplier meets those legislative requirements; and
-  - (iii) how a consumer may make a complaint to a drinking water supplier; and
+  - (iii) *\[Repealed\]*
   - (iv) the form in which information must be provided to consumers, and its frequency:
-- (b) prescribing requirements relating to consumer complaints that drinking water suppliers, or classes of drinking water supplier, must meet, including requirements for—
-  - (i) the investigation of consumer complaints; and
-  - (ii) the time frame for decisions on consumer complaints; and
-  - (iii) notification of decisions on complaints, including any action that was taken to resolve the matters that gave rise to the complaint; and
-  - (iv) records that must be kept by drinking water suppliers about consumer complaints:
-- (c) prescribing requirements for annual reporting about consumer complaints to Taumata Arowai by drinking water suppliers, or classes of drinking water supplier, including—
-  - (i) the number of complaints that have been received; and
-  - (ii) the outcome of complaints, including any action taken:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) prescribing matters relating to identity cards:
 - (e) prescribing the time frame, and form and manner, in which information required to be provided to Taumata Arowai under this Act must be provided:
 - (f) prescribing fees or charges for doing any act or providing any service for the purposes of this Act or regulations:
@@ -3941,6 +4027,14 @@ If a court finds a person guilty of an offence against this Act, the court may i
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 200(1)(a)(iii): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 200(1)(b): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 200(1)(c): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
 
 <a id="LMS374945"></a>
 
@@ -4106,13 +4200,22 @@ Taumata Arowai may recover any fee or levy payable to Taumata Arowai in any cour
 
 (1) Taumata Arowai must ensure that the following instruments are published in accordance with subsection (2):
 
-- (a) templates and models:
-- (b) environmental performance measures or targets for networks developed under [section 145](#LMS556288).
+- (a) templates and models issued under [section 52](#LMS374732):
+- (b) a drinking water compliance, monitoring, and enforcement strategy prepared under [section 136](#LMS374848):
+- (c) an annual drinking water regulation report prepared under [section 137](#LMS374849):
+- (d) environmental performance measures or targets for networks developed under [section 145](#LMS556288):
+- (e) an annual report on networks under [section 147](#LMS556290).
 
 (2) The instruments must be—
 
 - (a) publicly available free of charge on an Internet site maintained by or on behalf of Taumata Arowai; and
 - (b) available for purchase at a reasonable price at the offices of Taumata Arowai.
+
+<details><summary>Amendment history</summary>
+
+- Section 205(1): replaced, on 31 August 2023, by [section 249](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374952"></a>
 
@@ -4928,6 +5031,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54): [sections 164–172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
+
+Water Services Legislation Act 2023 (2023 No 52): Part 2 [subpart 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
