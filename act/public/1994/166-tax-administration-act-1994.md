@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 20 December 1994
 
@@ -6313,7 +6313,7 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 - (f) a multi-rate PIE that attributes income to an investor or a proxy for an investor, *see* [section 25J](#LMS336633):
 - (g) *\[Repealed\]*
 - (h) a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* [section 25L](#LMS336635):
-- (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) or FL 3 of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
+- (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) or [FL 3](../2007/97-income-tax-act-2007.md#LMS835743) of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
 - (ib) a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* [section 25MB](#LMS337495):
 - (j) a person who would be liable to pay an amount referred to in paragraph (a) but for the circumstances described in subsection (2).
 
@@ -6481,7 +6481,7 @@ A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investme
 (2) The relevant date is,—
 
 - (a) for an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders, the date that is 3 months after the time of emigration:
-- (b) for an emigrating company that is treated under section FL 3 of the Income Tax Act 2007 as paying a dividend to shareholders, the date that is 3 months after the earliest of the events described in subsection (1)(a) to (c) of that section occurs.
+- (b) for an emigrating company that is treated under [section FL 3](../2007/97-income-tax-act-2007.md#LMS835743) of the Income Tax Act 2007 as paying a dividend to shareholders, the date that is 3 months after the earliest of the events described in subsection (1)(a) to (c) of that section occurs.
 
 <details><summary>Amendment history</summary>
 
@@ -6994,7 +6994,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 - (a) at the time of payment of the dividend, if neither of paragraphs (b) and (c) applies; or
 - (b) before the date that is 3 months after the time of emigration, if the company is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying the dividend; or
-- (c) before the date that is 3 months after the earliest of the events described in section FL 3(1)(a) to (c) of that Act occurs, if the company is treated under that section as paying the dividend.
+- (c) before the date that is 3 months after the earliest of the events described in [section FL 3(1)(a) to (c)](../2007/97-income-tax-act-2007.md#LMS835743) of that Act occurs, if the company is treated under that section as paying the dividend.
 
 (2) For the purposes of this section, a shareholder dividend statement is treated as given to a shareholder if it is delivered in a way described in [section 14F(4)](#DLM6866174) to—
 
@@ -27006,7 +27006,7 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
-Income Tax Act 1994
+[Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)
 
 [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -27024,7 +27024,9 @@ Income Tax Act 1994
 
 [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903)
 
-Tax Administration Act 1994
+[Tax Administration Act 1994](#DLM348342)
+
+[Taxation Principles Reporting Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md)
 
 [Taxation Review Authorities Act 1994](165-taxation-review-authorities-act-1994.md#DLM347443)
 
@@ -27032,6 +27034,7 @@ Tax Administration Act 1994
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 August 2023, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md) of the Taxation Principles Reporting Act 2023 (2023 No 55).
 - Schedule 1: amended (with effect on 1 March 2021), on 30 March 2021, by [section 178](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS432495) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 1: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Schedule 1: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -30042,6 +30045,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation Principles Reporting Act 2023 (2023 No 55): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 51](../2023/45-education-and-training-amendment-act-2023.md#LMS823986)
 
