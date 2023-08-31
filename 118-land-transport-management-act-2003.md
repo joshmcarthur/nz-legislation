@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 12 November 2003
 
@@ -142,7 +142,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (a) means the scheme administered by the Agency under [section 95(1)(ma)](#DLM228046), established for the purpose of promoting the transition of New Zealand’s light vehicle fleet to zero- and low-emission vehicles and reducing vehicle carbon dioxide emissions; and
 - (b) includes—
   - (i) the provision of rebates in relation to the carbon dioxide emissions of a vehicle; and
-  - (ii) the imposition of charges under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act; and
+  - (ii) the imposition of charges under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of [section 167A](../1998/110-land-transport-act-1998.md#LMS648522) of that Act; and
   - (iii) actual and reasonable costs incurred by the Agency in relation to administration of the scheme; and
   - (iv) any funding provided to the Agency by the Crown for the purposes of the scheme and the repayment of that funding
 
@@ -190,9 +190,9 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (a) is contracted or funded by the Ministry of Education for the sole or primary purpose of transporting school children to and from school; or
 - (b) is not available to the public generally, and is operated for the sole or primary purpose of transporting to or from a predetermined event all the passengers carried by the service; or
 - (c) is not available to the public generally, and is operated for the sole or primary purpose of tourism; or
-- (d) does not fall within any of paragraphs (a) to (c), and is not operated to a schedule
+- (d) *\[Repealed\]*
 
-**exempt service** means a public transport service that is exempt under [section 130(2)](#DLM5285432) or treated as exempt under [section 153(2)](#DLM5285464)
+**exempt service** is defined in [section 114A](#LMS907253)
 
 **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
@@ -305,7 +305,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
   - (vi) any other mode of transport (other than air transport) that is available to the public generally; but
 - (b) in relation to [Part 5](#DLM5285410), does not include—
   - (i) an excluded passenger service; or
-  - (ii) a shuttle service
+  - (ii) *\[Repealed\]*
 
 **rail activity** has the meaning set out in [section 5A](#LMS374386)
 
@@ -381,6 +381,15 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (c) for the purposes of regional land transport plans, the national land transport programme, and any expenditures approved under [section 20](#DLM227180) by the Agency, a proposed State highway; and
 - (d) land that becomes a State highway under [section 88(2)](../1989/75-transit-new-zealand-act-1989.md#DLM175464) of the Government Roading Powers Act 1989
 
+**subsidy**, in [Part 5](#DLM5285410),—
+
+- (a) means any funding from—
+  - (i) the national land transport fund; or
+  - (ii) a local authority; but
+- (b) does not include—
+  - (i) anything done under an agreement between the relevant regional council and an operator to reduce passenger fares; or
+  - (ii) financial assistance provided by the relevant regional council for a passenger service identified in the council’s regional public transport plan under [section 120(1)(a)(vii)](#DLM5285419)
+
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **toll** means a toll that is payable under [Part 2](#DLM227127), and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -398,11 +407,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **transport-disadvantaged** means people who the regional council has reasonable grounds to believe are the least able to travel to basic community activities and services (for example, work, education, health care, welfare, and shopping)
 
-**unit** means a public transport service, or group of public transport services,—
-
-- (a) that a regional council identifies as integral to the region's public transport network; and
-- (b) that operates, or will operate, on the entire length of 1 or more routes specified in the regional council's regional public transport plan; and
-- (c) that includes all of the public transport services operating to a timetable that applies to the entire route or routes specified for the unit
+**unit** is defined in [section 114B](#LMS907395)
 
 **unitary authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -454,7 +459,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **excise duty**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **excise-equivalent duty**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **excluded passenger service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) **exempt service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **excluded passenger service** paragraph (d): repealed, on 31 August 2023, by [section 4(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796285) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 5(1) **exempt service**: replaced, on 31 August 2023, by [section 4(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796285) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) **fees and charges**: repealed, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) **financial year**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **GPS**: repealed, on 13 June 2013, by [section 6(11)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -493,6 +499,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **public organisation** paragraph (g): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **public transport service**: replaced, on 13 June 2013, by [section 6(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **public transport service** paragraph (b)(ii): repealed, on 31 August 2023, by [section 4(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796285) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) **rail activity**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **rail network investment programme**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **rail vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -524,13 +531,14 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(13)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **State highway** paragraph (d): inserted, on 13 June 2013, by [section 6(14)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **statutorily independent function**: repealed, on 1 April 2021, by [section 4(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 5(1) **subsidy**: inserted, on 31 August 2023, by [section 4(4)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796285) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) **taxi service**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **toll payment point**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **traffic management**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **Transit**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **transport-disadvantaged**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) **unit**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **unit**: replaced, on 31 August 2023, by [section 4(5)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796285) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 5(1) **unitary authority**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **working day**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(2): added, on 1 August 2008, by [section 6(10)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2072,7 +2080,9 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 (4) Payments may be made out of a land transport disbursement account only for approved activities or combinations of activities, and only—
 
 - (a) within the limits and terms and conditions of the approval granted under [sections 20](#DLM227180) and [20B](#DLM1471915); and
-- (b) in accordance with a procurement procedure unless exempt by or under [section 26](#DLM227502).
+- (b) in accordance with a procurement procedure, unless the payment is—
+  - (i) of a type specified in [section 26](#DLM227502) (and so is not required to be made in accordance with a procurement procedure); or
+  - (ii) for a public transport service operated by a regional council.
 
 (5) An approved organisation may—
 
@@ -2082,6 +2092,7 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 <details><summary>Amendment history</summary>
 
 - Section 24: substituted, on 1 August 2008, by [section 22](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313454) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 24(4)(b): replaced, on 31 August 2023, by [section 5](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796286) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -2106,6 +2117,8 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 
 (6) Nothing in this section compels an organisation or person to accept the lowest tender received by it for the provision of any outputs.
 
+(7) Subsections (2), (4), and (5) do not apply to any procurement procedure (or its approval) that relates to procurement of a public transport service.
+
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 1 August 2008, by [section 23(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313456) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2117,6 +2130,7 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 - Section 25(4): substituted, on 1 August 2008, by [section 23(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313456) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 25(5): amended, on 1 August 2008, by [section 23(6)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313456) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 25(5): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 25(7): inserted, on 31 August 2023, by [section 6](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796287) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -2170,19 +2184,18 @@ If the Agency grants itself an exemption under [section 26(a)](#DLM227502) or ap
 
 <a id="DLM227506"></a>
 
-#### 27 Manner in which certain local authority interests in public transport service must be held
+#### 27 Local authority may hold interest in public transport services and infrastructure
 
-(1) Any interest that a local authority has in a public transport service to which this section applies must be held in a council-controlled trading organisation, whether or not in conjunction with another local authority.
+(1) A local authority may hold an interest in, or acquire the ownership of, either or both of the following:
 
-(2) This section applies to a public transport service held by a local authority if, and only if, the public transport service indirectly receives funding for the purpose from the national land transport fund.
+- (a) a public transport service:
+- (b) public transport infrastructure and associated assets.
 
-(3) A regional council may, subject to subsection (1), hold an interest in, or acquire the ownership of, a public transport service or any public transport infrastructure.
-
-1974 No 66 [s 594ZR](../1974/66-local-government-act-1974.md#DLM422690)
+(2) To avoid doubt, subsection (1)(a) applies whether or not the local authority receives any funding from the national land transport fund in relation to the service.
 
 <details><summary>Amendment history</summary>
 
-- Section 27(2): amended, on 1 August 2008, by [section 26](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313460) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27: replaced, on 31 August 2023, by [section 7](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796289) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6224,11 +6237,63 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 #### 114 Application of certain provisions of Local Government Act 2002 to Auckland Transport
 
-For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-act-2002.md#DLM172319), [87](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002 apply, with any necessary modifications, to Auckland Transport as if it were a local authority.
+For the purposes of this Act, sections [76 to](../2002/84-local-government-act-2002.md#DLM172319)[83A](../2002/84-local-government-act-2002.md#DLM172329) and [87](../2002/84-local-government-act-2002.md#DLM172336) of the Local Government Act 2002 apply, with any necessary modifications, to Auckland Transport as if it were a local authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 114: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 114: amended, on 31 August 2023, by [section 20](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796315) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907253"></a>
+
+#### 114A Meaning of exempt service
+
+In this Part, an **exempt service** is a public transport service that satisfies one of the following:
+
+- (a) it operates in a region that is required to have a regional public transport plan, but—
+  - (i) when it started operating, it was not identified in that plan as integral to the public transport network in that region; and
+  - (ii) it operates without a subsidy for its provision:
+- (b) it operates in a region that is not required to have a regional public transport plan:
+- (c) it operates inter-regionally between 2 or more regions, at least 1 of which is required to have a regional public transport plan, but—
+  - (i) when it started operating, it was not identified in any plans as integral to the public transport network in any of those regions; and
+  - (ii) it operates without a subsidy for its provision:
+- (d) it operates inter-regionally between 2 or more regions that are not required to have regional public transport plans:
+- (e) it is specified as an exempt service by regulations made under [section 150](#DLM5285459).
+
+<details><summary>Amendment history</summary>
+
+- Section 114A: inserted, on 31 August 2023, by [section 8](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796297) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907395"></a>
+
+#### 114B Meaning of unit
+
+(1) In this Part, a **unit** is a defined geographic area (of any size)—
+
+- (a) that is specified in a regional public transport plan; and
+- (b) for which the regional council for the region has specified (in any way) how public transport services must be operated.
+
+(2) For example, a regional council may specify the geographic boundaries of a unit by reference to—
+
+- (a) cadastral, electoral, regional, territorial, or other central or local government administrative boundaries; or
+- (b) suburbs, roads, motorways, or railways; or
+- (c) landmarks; or
+- (d) destinations (for example, a hospital, public library, shopping centre, or transport depot).
+
+(3) For example, a regional council may specify how public transport services in a unit are to be operated by reference to 1 or more of the following:
+
+- (a) operation along the whole or a part of the length of 1 or more specified routes within the unit:
+- (b) operation according to a schedule that applies to the whole or a part of 1 or more specified routes within the unit:
+- (c) operation from or to a particular destination within the unit:
+- (d) operation within the unit without predetermined routes or schedules.
+
+<details><summary>Amendment history</summary>
+
+- Section 114B: inserted, on 31 August 2023, by [section 8](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796297) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6236,13 +6301,17 @@ For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-a
 
 #### 115 Principles
 
-(1) All persons exercising powers or performing functions under this Part in relation to public transport services must be guided by each of the following principles to the extent relevant to the particular power or function:
+(1) All persons exercising powers or performing functions under this Part must be guided by each of the following principles to the extent relevant to the particular power or function:
 
-- (a) regional councils and public transport operators should work in partnership and collaborate with territorial authorities to deliver the regional public transport services and infrastructure necessary to meet the needs of passengers:
-- (b) the provision of public transport services should be coordinated with the aim of achieving the levels of integration, reliability, frequency, and coverage necessary to encourage passenger growth:
-- (c) competitors should have access to regional public transport markets to increase confidence that public transport services are priced efficiently:
-- (d) incentives should exist to reduce reliance on public subsidies to cover the cost of providing public transport services:
-- (e) the planning and procurement of public transport services should be transparent.
+- (a) well-used public transport services reduce the environmental and health impacts of land transport, including by reducing reliance on single-occupant vehicles and using zero-emission technology:
+- (b) public transport services support a mode shift from private motor vehicle use and equitable access to places, facilities, services, and social and economic opportunities if they are co-ordinated, integrated, reliable, frequent, accessible, affordable, and safe:
+- (c) fair and equitable employment or engagement of people in the public transport workforce should ensure that there is a sufficiently robust labour market to sustain and expand public transport services:
+- (d) regional councils, territorial authorities, and public transport operators should work together to co-ordinate public transport services, the provision of infrastructure, and land use as necessary—
+  - (i) to meet the needs of passengers; and
+  - (ii) to encourage more people to use the services:
+- (e) public transport services should be provided in a way that assists—
+  - (i) public transport investment to be efficient; and
+  - (ii) public transport investment to give value for money.
 
 (2) Without limiting subsection (1), the principles specified in subsection (1) must be taken into account by—
 
@@ -6260,21 +6329,70 @@ For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-a
 <details><summary>Amendment history</summary>
 
 - Section 115: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 115(1): replaced, on 31 August 2023, by [section 9](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796298) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 115(3): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
 <a id="DLM5285413"></a>
 
-#### 116 Public transport services must be provided under contract
+#### 116 Planning, procuring, and operating public transport services
 
-(1) Any public transport service operated in a region must be provided under contract with a regional council as part of a unit unless it is an exempt service.
+(1) Planning, procuring, and operating public transport services must be carried out in an open and transparent manner, irrespective of who operates the service.
 
-(2) A regional council must contract for the provision of every unit on an exclusive basis.
+(2) Without limiting subsection (1), openness and transparency are required in relation to the following matters:
+
+- (a) operating costs:
+- (b) service performance (for example, by reference to key performance indicators such as reliability and punctuality):
+- (c) the vehicles, vessels, or other transport modes used or to be used to operate the services:
+- (d) the financial performance of the person operating or to be operating the services (for example, the person’s assets, liabilities, and equity):
+- (e) the aggregate terms and conditions of the workforce operating or to be operating the services.
+
+(3) This section does not require a regional council or the Agency to disclose information that it would be entitled to withhold in response to a request for information under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+(4) However, subsection (3) does not limit or affect—
+
+- (a) a regional council’s obligation to publish information under [section 127(1)(b)](#DLM5285426); or
+- (b) the obligations of a regional council to provide information under [section 128](#DLM5285427).
 
 <details><summary>Amendment history</summary>
 
-- Section 116: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 116: replaced, on 31 August 2023, by [section 10](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796300) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907264"></a>
+
+#### 116A Limitations on operating integral public transport services
+
+(1) A public transport service identified in a regional public transport plan as integral to the public transport network—
+
+- (a) must be operated in a unit or part of a unit; and
+- (b) may only be operated by—
+  - (i) the regional council; or
+  - (ii) a territorial authority whose district is within the region, under a contract with the regional council; or
+  - (iii) any other person, under a contract with the regional council.
+
+(2) However, subsection (1) does not apply if the public transport service is an exempt service.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 31 August 2023, by [section 10](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796300) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907396"></a>
+
+#### 116B Limitations on payment of subsidies
+
+A subsidy may only be provided to a public transport service that is—
+
+- (a) identified in a regional public transport plan as integral to the region’s public transport network; and
+- (b) operated in a unit or part of a unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 116B: inserted, on 31 August 2023, by [section 10](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796300) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6294,7 +6412,7 @@ For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-a
 
 The purpose of a regional public transport plan is to provide—
 
-- (a) a means for encouraging regional councils and public transport operators to work together in developing public transport services and infrastructure; and
+- (a) a means for encouraging regional councils, territorial authorities, and public transport operators to work together in developing public transport services and infrastructure; and
 - (b) an instrument for engaging with the public in the region on the design and operation of the public transport network; and
 - (c) a statement of—
   - (i) the public transport services that are integral to the public transport network; and
@@ -6304,6 +6422,7 @@ The purpose of a regional public transport plan is to provide—
 <details><summary>Amendment history</summary>
 
 - Section 117: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 117(a): amended, on 31 August 2023, by [section 11](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796302) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6334,10 +6453,11 @@ A regional public transport plan is not invalid merely because the regional coun
 
 #### 119 Adoption of regional public transport plans
 
-(1) A regional council must, by resolution on or before 1 July 2015, adopt a regional public transport plan unless it does not intend to—
+(1) A regional council must adopt a regional public transport plan if it intends to—
 
-- (a) enter into any contract for the supply of any public transport service:
-- (b) provide any financial assistance to any operator or user of any other passenger service in a small passenger service vehicle.
+- (a) enter into a contract for the supply of a public transport service; or
+- (b) operate a public transport service itself; or
+- (c) provide financial assistance to an operator or user of any other passenger service in a small passenger service vehicle.
 
 (2) A regional council may, by resolution at any time, vary or renew a regional public transport plan previously adopted by it.
 
@@ -6350,7 +6470,7 @@ A regional public transport plan is not invalid merely because the regional coun
 <details><summary>Amendment history</summary>
 
 - Section 119: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 119(1)(b): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 119(1): replaced, on 31 August 2023, by [section 12](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796303) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6361,11 +6481,13 @@ A regional public transport plan is not invalid merely because the regional coun
 (1) A regional council, in a regional public transport plan,—
 
 - (a) must—
-  - (i) identify the public transport services that are integral to the public transport network that the regional council proposes to provide; and
-  - (ii) provide an outline of the routes, frequency, and hours of operation of the services identified under subparagraph (i); and
+  - (i) identify the public transport services that are integral to the public transport network; and
+  - (ia) identify the infrastructure necessary to support the services identified under subparagraph (i); and
+  - (ii) for scheduled services identified under subparagraph (i), provide an outline of their routes, frequency, and hours of operation; and
+  - (iia) for unscheduled services identified under subparagraph (i), provide an outline of their geographic area, and hours, of operation; and
   - (iii) arrange all of the public transport services identified under subparagraph (i) into units; and
-  - (iv) indicate the date by which a unit is expected to start operating; and
-  - (v) indicate the date by which any exempt service that is to be replaced by a unit is to be deregistered; and
+  - (iv) indicate the date by which any service in a unit or part of a unit is expected to start operating; and
+  - (v) indicate the date by which any exempt service that is to be replaced by a service or services in a unit is to be deregistered; and
   - (vi) identify any units for which the regional council intends to provide financial assistance; and
   - (vii) identify any passenger services in small passenger service vehicles for which the regional council intends to provide financial assistance; and
   - (viii) describe how the network of public transport services and the services referred to in subparagraph (vii) will assist the transport-disadvantaged; and
@@ -6380,9 +6502,9 @@ A regional public transport plan is not invalid merely because the regional coun
 - (a) accessibility, quality, and performance; and
 - (b) fares and the method or formula or other basis for setting and reviewing those fares; and
 - (c) the process for establishing units; and
-- (d) the approach that will be taken to procuring the delivery of the service or services in a unit; and
-- (e) how the procurement of units will be phased in over time; and
-- (f) managing, monitoring, and evaluating the performance of units.
+- (d) the approach that will be taken to provide the service or services in a unit or part of a unit, including, if relevant, whether the service or services will be operated by the council itself or another person; and
+- (e) how the procurement of services in units will be phased in over time; and
+- (f) managing, monitoring, and evaluating the performance of services in units.
 
 (3) The approach to procurement specified in subsection (2)(d) must, in relation to a public transport service for which the regional council does not intend to provide financial assistance, be approved by the Agency.
 
@@ -6398,7 +6520,16 @@ A regional public transport plan is not invalid merely because the regional coun
 <details><summary>Amendment history</summary>
 
 - Section 120: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 120(1)(a)(i): amended, on 31 August 2023, by [section 13(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)(a)(ia): inserted, on 31 August 2023, by [section 13(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)(a)(ii): replaced, on 31 August 2023, by [section 13(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)(a)(iia): inserted, on 31 August 2023, by [section 13(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)(a)(iv): amended, on 31 August 2023, by [section 13(4)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(1)(a)(v): amended, on 31 August 2023, by [section 13(5)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 120(1)(a)(vii): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 120(2)(d): replaced, on 31 August 2023, by [section 13(6)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(2)(e): amended, on 31 August 2023, by [section 13(7)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 120(2)(f): amended, on 31 August 2023, by [section 13(8)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796304) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6478,37 +6609,48 @@ A regional council must, before adopting a regional public transport plan,—
 - (c) take into account—
   - (i) any national energy efficiency and conservation strategy; and
   - (ii) any relevant plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (iia) the transport component of any plan or strategy that has been developed and publicly consulted on by—
+    - (A) a territorial authority within the region; or
+    - (B) the regional council if it has transferred its public transport responsibilities to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
   - (iii) the public transport funding likely to be available within the region; and
-  - (iv) the need to obtain the best value for money, having regard to the desirability of encouraging a competitive and efficient market for public transport services; and
+  - (iv) the need to obtain the best value for money; and
+  - (iva) the views of the territorial authorities in the region; and
   - (v) the views of public transport operators in the region; and
+  - (vi) the views of the public transport workforce and its representative unions registered under [Part 4](../2000/24-employment-relations-act-2000.md#DLM58631) of the Employment Relations Act 2000; and
 - (d) consider the needs of persons who are transport-disadvantaged.
 
 <details><summary>Amendment history</summary>
 
 - Section 124: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 124(c)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 124(c)(iia): inserted, on 31 August 2023, by [section 14(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)(iv): amended, on 31 August 2023, by [section 14(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)(iva): inserted, on 31 August 2023, by [section 14(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 124(c)(vi): inserted, on 31 August 2023, by [section 14(4)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
 <a id="DLM5285424"></a>
 
-#### 125 Consultation requirements for regional public transport plans
+#### 125 Preparation of regional public transport plans
 
-(1) When preparing a draft regional public transport plan, a regional council must consult—
+(1) When preparing a draft regional public transport plan, a regional council must—
 
-- (a) the relevant regional transport committee (and, in the case of Auckland Transport, the Auckland Council and each affected local board of the Auckland Council); and
-- (b) the Agency; and
-- (c) every operator of a public transport service in the region; and
-- (d) every person who has notified the regional council of a proposal to operate an exempt service in the region; and
-- (e) the Minister of Education; and
-- (f) the territorial authorities in the region; and
-- (g) the relevant railway line access provider; and
-- (h) if there are any specified development projects in the region, Kāinga Ora–Homes and Communities.
+- (a) (except Auckland Transport) prepare the draft in collaboration with the territorial authorities in the region; and
+- (b) consult all the following entities:
+  - (i) the relevant regional transport committee (but Auckland Transport must consult the Auckland Council and each affected local board of the Auckland Council):
+  - (ii) the Agency:
+  - (iii) every operator of a public transport service in the region:
+  - (iv) every person who has notified the regional council of a proposal to operate an exempt service in the region:
+  - (v) the Minister of Education:
+  - (vi) the relevant railway line access provider:
+  - (vii) Kāinga Ora–Homes and Communities, if there are any specified development projects in the region:
+  - (viii) if the regional council proposes to plan, procure, or operate an inter-regional public transport service, all relevant local authorities in the other regions in which the service is proposed to operate.
 
-(2) Before adopting a regional public transport plan, a regional council or Auckland Transport (as the case may be)—
+(2) Before adopting a regional public transport plan, a regional council—
 
 - (a) must consult in accordance with the consultative principles specified in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) may use the special consultative procedure specified in [sections 83](../2002/84-local-government-act-2002.md#DLM172328), [87](../2002/84-local-government-act-2002.md#DLM172336), and [89](../2002/84-local-government-act-2002.md#DLM172338) of the Local Government Act 2002, and those sections apply for the purposes of this section with the necessary modifications.
+- (b) may use the special consultative procedure specified in sections [83](../2002/84-local-government-act-2002.md#DLM172328) and [87](../2002/84-local-government-act-2002.md#DLM172336) of the Local Government Act 2002, and those sections apply for the purposes of this section with the necessary modifications.
 
 (3) A regional council that is preparing a regional public transport plan may request any information from any territorial authority within its region that the regional council considers necessary to perform its functions under this Act in relation to that plan, and the territorial authority must promptly comply with that request.
 
@@ -6517,7 +6659,10 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 125: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 125(1)(h): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 125 heading: amended, on 31 August 2023, by [section 15(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796306) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 125(1): replaced, on 31 August 2023, by [section 15(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796306) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 125(2): amended, on 31 August 2023, by [section 15(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796306) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 125(2)(b): amended, on 31 August 2023, by [section 15(4)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796306) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6552,25 +6697,32 @@ A regional council must, before adopting a regional public transport plan,—
 
 (1) A regional council—
 
-- (a) may require an operator of a unit to provide the regional council with patronage data and fare revenue data for that unit; and
+- (a) may require an operator of a service in a unit to provide the regional council with patronage data and fare revenue data for that service; and
 - (b) must publish—
   - (i) patronage data provided under paragraph (a); and
-  - (ii) data that shows the extent to which the unit is subsidised; and
-- (c) may disclose the fare revenue data provided under paragraph (a) to any person who is registered by the regional council to tender for the provision of a unit.
+  - (ii) data that shows the extent to which the service is subsidised; and
+- (c) may disclose the fare revenue data provided under paragraph (a) to any person who is registered by the regional council to tender for the provision of a service.
 
 (2) A regional council may require the information required under subsection (1) to be provided to the regional council in any specified form in which, having regard to the manner in which the information is kept by the operator, it is reasonable to expect the operator to provide it.
 
 <details><summary>Amendment history</summary>
 
 - Section 127: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 127(1)(a): amended, on 31 August 2023, by [section 21(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820175) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 127(1)(a): amended, on 31 August 2023, by [section 21(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820175) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 127(1)(b)(ii): amended, on 31 August 2023, by [section 21(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820175) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 127(1)(c): amended, on 31 August 2023, by [section 21(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820175) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
 <a id="DLM5285427"></a>
 
-#### 128 Power to require information from regional councils and Auckland Transport
+#### 128 Power to require information from regional councils
 
-(1) The Agency may require a regional council to provide it with information related to public transport planning, contracting, and monitoring that is necessary to enable the Agency to perform its functions under this Act, including information provided to the regional council under [section 127](#DLM5285426).
+(1) The Agency may require a regional council to provide it with information related to public transport planning and public transport services that is necessary to enable the Agency to perform its functions under this Act, including information that—
+
+- (a) is provided to the regional council under [section 127](#DLM5285426); or
+- (b) the regional council holds in relation to planning, procuring, and operating public transport services (for example, any information relating to the matters listed in [section 116(2)](#DLM5285413) that the regional council has collected when exercising a power or performing a function under this Part).
 
 (2) If the Agency requires the regional council to provide information under subsection (1), the regional council must provide the information as soon as is reasonably practicable.
 
@@ -6581,6 +6733,8 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 128: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 128 heading: amended, on 31 August 2023, by [section 16(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796307) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 128(1): replaced, on 31 August 2023, by [section 16(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796307) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6588,7 +6742,7 @@ A regional council must, before adopting a regional public transport plan,—
 
 #### 129 Disclosure of information received under sections 127 and 128
 
-(1) If a regional council or the Auckland Council (an **organisation**) receives under [section 127](#DLM5285426) or [128](#DLM5285427) fare revenue data that may, in the organisation’s opinion, be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator of the unit that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
+(1) If a regional council or the Auckland Council (an **organisation**) receives under [section 127](#DLM5285426) or [128](#DLM5285427) fare revenue data that may, in the organisation’s opinion, be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 or that has been described by the operator that provided it as commercially sensitive, the organisation must not disclose the fare revenue data without the operator’s consent except—
 
 - (a) to registered tenderers under [section 127(1)(c)](#DLM5285426); or
 - (b) to the organisation’s professional advisers; or
@@ -6598,7 +6752,7 @@ A regional council must, before adopting a regional public transport plan,—
 - (f) subject to subsection (2), in response to a request made under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); or
 - (g) where the fare revenue data was provided to the organisation 5 years or more before the date of the disclosure; or
 - (h) where—
-  - (i) the operator of the unit (the **former operator**) no longer exists; and
+  - (i) the operator (the **former operator**) no longer exists; and
   - (ii) the former operator’s public transport business has not been disposed of as a going concern to any other person.
 
 (2) If an organisation receives a request under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) to release any information described in subsection (1),—
@@ -6607,13 +6761,13 @@ A regional council must, before adopting a regional public transport plan,—
 - (b) the person must, within 10 working days after receiving the notice, advise the organisation whether that person believes the information should be withheld under [section 7(2)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122287) of the Local Government Official Information and Meetings Act 1987 and give reasons for that belief; and
 - (c) the organisation may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person’s response (if any), the organisation cannot identify any reason for withholding the information under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
 
-(3) If the Agency receives under [section 128(1)](#DLM5285427) fare revenue data that was provided to a regional council under [section 127](#DLM5285426) and that may, in the Agency’s opinion, be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 or has been described by the operator of the unit that provided it as commercially sensitive, the Agency must not disclose that information without the operator’s consent except—
+(3) If the Agency receives under [section 128(1)](#DLM5285427) fare revenue data that was provided to a regional council under [section 127](#DLM5285426) and that may, in the Agency’s opinion, be withheld under [section 9(2)(b)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 or has been described by the operator that provided it as commercially sensitive, the Agency must not disclose that information without the operator’s consent except—
 
 - (a) to the Agency’s professional advisers; or
 - (b) subject to subsection (4), in response to a request made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
 - (c) where the information received from the regional council was provided to the regional council 5 years or more before the date of the Agency’s disclosure; or
 - (d) where—
-  - (i) the operator of the unit (the **former operator**) no longer exists; and
+  - (i) the operator (the **former operator**) no longer exists; and
   - (ii) the former operator’s public transport business has not been disposed of as a going concern to any other person.
 
 (4) If the Agency receives a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) to release any information described in subsection (3),—
@@ -6625,6 +6779,10 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 129: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 129(1): amended, on 31 August 2023, by [section 22(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820176) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 129(1)(h)(i): amended, on 31 August 2023, by [section 22(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820176) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 129(3): amended, on 31 August 2023, by [section 22(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820176) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 129(3)(d)(i): amended, on 31 August 2023, by [section 22(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820176) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6648,26 +6806,21 @@ A regional council must, before adopting a regional public transport plan,—
 
 <a id="DLM5285432"></a>
 
-#### 130 All exempt services to be registered
+#### 130 Exempt services must be registered to operate
 
-(1) No person may operate an exempt service specified in subsection (2) in a region unless, at the time it is operated, the service is registered with the regional council of that region.
+(1) A person must not operate an exempt service in a region unless the service is registered as an exempt service with the regional council of that region.
 
-(2) The following public transport services are exempt services:
+(2) Despite subsection (1), a person may operate an exempt service in a region without the service being registered if—
 
-- (a) an inter-regional public transport service:
-- (b) a public transport service,—
-  - (i) in a region that is required to have a regional public transport plan, that—
-    - (A) begins, or is to begin, operating after the plan is adopted; and
-    - (B) is not identified in the plan as integral to the public transport network; and
-    - (C) operates without a subsidy for the provision of the service:
-  - (ii) in a region that is not required to have a regional public transport plan, that operates within the region:
-- (c) a public transport service that is specified as an exempt service by an Order in Council made under [section 150](#DLM5285459).
-
-(3) For the purposes of subsection (2)(b)(i)(C), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
+- (a) the service can be reserved for use by a single person or a self-selected group of people; or
+- (b) the service is an unscheduled service that is operated—
+  - (i) using fewer than 10 vehicles; or
+  - (ii) using vehicles with 9 or fewer seating positions, including the driver’s; or
+- (c) the service is a shuttle service.
 
 <details><summary>Amendment history</summary>
 
-- Section 130: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 130: replaced, on 31 August 2023, by [section 17](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796309) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6675,14 +6828,14 @@ A regional council must, before adopting a regional public transport plan,—
 
 #### 131 Register of exempt services
 
-(1) A regional council must keep a current register of all public transport services that are exempt services.
+(1) A regional council must keep a current register of all exempt services that must be registered under [section 130](#DLM5285432).
 
 (2) A regional council must record in the register—
 
 - (a) the name of the operator of the exempt service; and
 - (b) if the operator is a company that is not a listed company, the name of each shareholder of the operator (or, if the operator is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, the name of its ultimate holding company); and
 - (c) the contact details of the operator of the exempt service, including the operator’s business address, telephone number, email address (if any), and Internet site (if any); and
-- (d) the routes of the exempt service; and
+- (d) the route or routes, or geographic area of operation, of the exempt service; and
 - (e) the date the exempt service is intended to begin.
 
 (3) Despite subsection (1), a public transport service that was operating as a registered exempt service before it was identified in the regional council’s regional public transport plan as integral to the public transport network must remain on the register and may continue operating as if it were an exempt service until it is deregistered under [section 137](#DLM5285442).
@@ -6690,6 +6843,8 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 131: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 131(1): amended, on 31 August 2023, by [section 23(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817041) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 131(2)(d): amended, on 31 August 2023, by [section 23(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817041) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6710,15 +6865,15 @@ A regional council that keeps a register of exempt services under this subpart m
 
 <a id="DLM5285436"></a>
 
-#### 133 Notification of proposal to operate or vary exempt services
+#### 133 Notification of proposal to operate or vary exempt services that must be registered
 
 (1) In accordance with the applicable period referred to in subsection (4), a person who proposes to—
 
-- (a) operate an exempt service must notify every regional council in whose region the proposed service is to operate of—
+- (a) operate an exempt service that must be registered under [section 130](#DLM5285432) must notify every regional council in whose region the proposed service is to operate of—
   - (i) the name of the operator; and
   - (ii) the name of each shareholder of the operator (or, if the operator is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, the name of its ultimate holding company) if the operator is a company that is not a listed company; and
   - (iii) the contact details of the operator (including the operator’s business address, telephone number, email address, and Internet site address (if any)); and
-  - (iv) the proposed route or routes of the service; and
+  - (iv) the proposed route or routes, or geographic area of operation, of the service; and
   - (v) the date the service is intended to commence; and
   - (vi) the timetables for the service; and
   - (vii) the stops, stations, or terminals for the service:
@@ -6744,6 +6899,9 @@ A regional council that keeps a register of exempt services under this subpart m
 <details><summary>Amendment history</summary>
 
 - Section 133: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 133 heading: amended, on 31 August 2023, by [section 24(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817042) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 133(1)(a): amended, on 31 August 2023, by [section 24(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817042) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 133(1)(a)(iv): amended, on 31 August 2023, by [section 24(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817042) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6754,13 +6912,13 @@ A regional council that keeps a register of exempt services under this subpart m
 (1) A regional council may, on the grounds set out in subsection (2), decline to—
 
 - (a) register an exempt service; or
-- (b) record in the register a variation of the route or routes of an exempt service.
+- (b) record in the register a variation of the route or routes, or geographic area of operation, of an exempt service.
 
 (2) The grounds are that—
 
-- (a) the exempt service, or the variation of the route or routes, is—
-  - (i) likely to have a material adverse effect on the financial viability of any unit; or
-  - (ii) likely to increase the net cost to the regional council of any unit; or
+- (a) the exempt service, or the variation, is—
+  - (i) likely to have a material adverse effect on the financial viability of any service in a unit; or
+  - (ii) likely to increase the net cost to the regional council of any service in a unit; or
   - (iii) contrary to sound traffic management or any environmental factor identified by the regional council as important to its region; or
 - (b) the regional council is yet to adopt its regional public transport plan; or
 - (c) the regional council has adopted a regional public transport plan and it identifies the service as integral to the public transport network.
@@ -6768,6 +6926,10 @@ A regional council that keeps a register of exempt services under this subpart m
 <details><summary>Amendment history</summary>
 
 - Section 134: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 134(1)(b): amended, on 31 August 2023, by [section 25(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817043) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 134(2)(a): amended, on 31 August 2023, by [section 25(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817043) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 134(2)(a)(i): amended, on 31 August 2023, by [section 25(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817043) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 134(2)(a)(ii): amended, on 31 August 2023, by [section 25(4)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817043) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6775,7 +6937,7 @@ A regional council that keeps a register of exempt services under this subpart m
 
 #### 135 Process for declining registrations or variations of exempt services
 
-If a regional council declines to register an exempt service or record in the register a variation of a route of an exempt service under [section 134](#DLM5285439), it must, within 15 working days (or such longer period as the regional council and operator may agree) of receiving notice under [section 133(1)](#DLM5285436), give written notice to the operator of—
+If a regional council declines to register an exempt service or record in the register a variation of the route or routes, or geographic area of operation, of an exempt service under [section 134](#DLM5285439), it must, within 15 working days (or such longer period as the regional council and operator may agree) of receiving notice under [section 133(1)](#DLM5285436), give written notice to the operator of—
 
 - (a) the decision; and
 - (b) the reasons for the decision and a summary of the information supporting the decision; and
@@ -6784,6 +6946,7 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 135: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 135: amended, on 31 August 2023, by [section 26](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817047) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6794,13 +6957,14 @@ If a regional council declines to register an exempt service or record in the re
 (1) Within 15 working days (or such longer period as the regional council and operator may agree) of receiving a notice under [section 133(1)](#DLM5285436), a regional council must (as the case may be)—
 
 - (a) register the exempt service to which the notice relates, unless the regional council declines to register the service under [section 134](#DLM5285439); or
-- (b) record in the register the variation of the details of the exempt service to which the notice relates, unless the variation relates to the route or routes of the exempt service and is declined by the regional council under [section 134](#DLM5285439).
+- (b) record in the register the variation of the details of the exempt service to which the notice relates, unless the variation relates to the route or routes, or geographic area of operation, of the exempt service and is declined by the regional council under [section 134](#DLM5285439).
 
 (2) The registration of an exempt service or the variation of an exempt service under this section remains in effect until the service is deregistered, or the details of the variation are removed, in accordance with [section 137(1), (2), or (4)](#DLM5285442), or [139(3)](#DLM5285444).
 
 <details><summary>Amendment history</summary>
 
 - Section 136: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 136(1)(b): amended, on 31 August 2023, by [section 27](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817048) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6813,18 +6977,20 @@ If a regional council declines to register an exempt service or record in the re
 - (a) has persistently failed to operate the exempt service or part of the exempt service; or
 - (b) has failed to commence operating the exempt service within 90 days after the registration of the exempt service.
 
-(2) A regional council may, at any time, remove the details of a variation to the route or routes of an exempt service from the register, if the regional council is satisfied that the exempt service has failed to commence operating in accordance with the variation within 90 days after the regional council records the details of the variation in the register.
+(2) A regional council may, at any time, remove the details of a variation to the route or routes, or geographic area of operation, of an exempt service from the register, if the regional council is satisfied that the exempt service has failed to commence operating in accordance with the variation within 90 days after the regional council records the details of the variation in the register.
 
 (3) A regional council may not deregister all or part of an exempt service under subsection (1) or remove the details of a variation under subsection (2) if the operator has failed to operate the exempt service owing to circumstances beyond the reasonable control of the operator.
 
 (4) A regional council must, on the date specified by the regional council in a notice to the operator, deregister a public transport service that was operating as an exempt service before it was—
 
-- (a) required, by Order in Council, to be replaced by a unit; and
+- (a) required, by Order in Council, to be replaced by a service in a unit; and
 - (b) identified in the regional council's regional public transport plan as integral to the public transport network.
 
 <details><summary>Amendment history</summary>
 
 - Section 137: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 137(2): amended, on 31 August 2023, by [section 28(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817052) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 137(4)(a): amended, on 31 August 2023, by [section 28(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817052) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6873,15 +7039,23 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 139 Withdrawal of exempt services
 
-(1) The operator of an exempt service who proposes to withdraw from providing the exempt service must notify the regional council in whose region the exempt service is registered of that proposal not less than 15 working days before the exempt service is to cease operating.
+(1) The operator of an exempt service that must be registered under [section 130](#DLM5285432) must notify the regional council in whose region the service is registered if the operator intends to withdraw from operating the service.
 
-(2) The regional council may reduce or waive the period of notice required by subsection (1), if it is satisfied that the public would not be unreasonably disadvantaged by the earlier withdrawal of the exempt service.
+(1A) The operator must give notice—
+
+- (a) at least 60 working days before ceasing to operate the exempt service, if the service is identified in the relevant regional public transport plan as integral to the public transport network; or
+- (b) at least 15 working days before ceasing to operate the service, in any other case.
+
+(2) The regional council may reduce or waive the period of notice required by subsection (1A), if it is satisfied that the public would not be unreasonably disadvantaged by the earlier withdrawal of the exempt service.
 
 (3) The regional council must remove the withdrawn exempt service from the register of exempt services within 15 working days after the date that the exempt service ceases to operate.
 
 <details><summary>Amendment history</summary>
 
 - Section 139: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 139(1): replaced, on 31 August 2023, by [section 18(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796310) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 139(1A): inserted, on 31 August 2023, by [section 18(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796310) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 139(2): amended, on 31 August 2023, by [section 18(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796310) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -6907,7 +7081,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 140 Right to appeal to Environment Court
 
-(1) An operator of a public transport service may appeal to the Environment Court against the arrangement of public transport services into units and the allocation of those units in a regional public transport plan if affected by the arrangement or allocation.
+(1) An operator of a public transport service may appeal to the Environment Court against the arrangement of public transport services into units and the allocation of those services in a regional public transport plan if affected by the arrangement or allocation.
 
 (2) An operator of a public transport service who wishes to appeal must lodge a notice of appeal with the Environment Court within 15 working days after receiving notice of the adoption and a copy of the plan under [section 121(1)(b)](#DLM5285420) or a longer time that the court allows.
 
@@ -6929,6 +7103,7 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 140: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 140(1): amended, on 31 August 2023, by [section 29](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820177) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 140(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 140(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
@@ -6943,14 +7118,16 @@ If a regional council declines to register an exempt service or record in the re
 (2) For the purposes of subsection (1), **adverse decision** means a decision of a regional council to—
 
 - (a) decline to register an exempt service under [section 134](#DLM5285439); or
-- (b) decline to record in the register a variation of the route or routes of an exempt service under [section 134](#DLM5285439); or
+- (b) decline to record in the register a variation of the route or routes, or geographic area of operation, of an exempt service under [section 134](#DLM5285439); or
 - (c) deregister an exempt service under [section 137](#DLM5285442); or
-- (d) remove the details of a variation of the route or routes of an exempt service from the register under [section 137](#DLM5285442).
+- (d) remove the details of a variation of the route or routes, or geographic area of operation, of an exempt service from the register under [section 137](#DLM5285442).
 
 <details><summary>Amendment history</summary>
 
 - Section 141: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 141(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 141(2)(b): amended, on 31 August 2023, by [section 30(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817102) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 141(2)(d): amended, on 31 August 2023, by [section 30(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817102) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -7047,9 +7224,9 @@ If a regional council declines to register an exempt service or record in the re
 
 <a id="DLM5285455"></a>
 
-#### 147 Operating public transport services that are not exempt or contracted
+#### 147 Operating public transport services that are not exempt or in a unit
 
-(1) A person who, without reasonable excuse, operates, in a region, a public transport service that is not an exempt service and is not provided as a unit or part of a unit under contract with the regional council commits an offence and is liable on conviction to a fine not exceeding—
+(1) A person who, without reasonable excuse, operates, in a region, a public transport service that is not an exempt service and is not operated in a unit or part of a unit commits an offence and is liable on conviction to a fine not exceeding—
 
 - (a) $30,000, in the case of a first offence against this section; and
 - (b) $60,000, in the case of a second or subsequent offence against this section.
@@ -7062,6 +7239,8 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 147: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 147 heading: amended, on 31 August 2023, by [section 31(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS814047) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+- Section 147(1): amended, on 31 August 2023, by [section 31(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS814047) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 147(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -7070,7 +7249,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 148 Varying registered exempt services without giving notice required by section 133
 
-A person who, without reasonable excuse, operates, in a region, a registered exempt service and varies the route or routes, timetables, or stops, stations, or terminals of the registered exempt service without giving the notice required under [section 133](#DLM5285436) commits an offence and is liable on conviction to a fine not exceeding—
+A person who, without reasonable excuse, operates, in a region, a registered exempt service and varies the route or routes, geographic area of operation, timetables, or stops, stations, or terminals of the registered exempt service without giving the notice required under [section 133](#DLM5285436) commits an offence and is liable on conviction to a fine not exceeding—
 
 - (a) $30,000, in the case of a first offence against this section; and
 - (b) $60,000, in the case of a second or subsequent offence against this section.
@@ -7078,6 +7257,7 @@ A person who, without reasonable excuse, operates, in a region, a registered exe
 <details><summary>Amendment history</summary>
 
 - Section 148: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 148: amended, on 31 August 2023, by [section 32](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS817103) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 148: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -7106,32 +7286,47 @@ A person who, without reasonable excuse, operates, in a region, a registered exe
 
 <a id="DLM5285459"></a>
 
-#### 150 Regulations
+#### 150 Regulations relating to exempt services
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister tendered on the request of the Agency, make regulations—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-- (a) specifying that a public transport service is an exempt service for the purposes of this Part:
-- (b) requiring an exempt service to be replaced by a unit or part of a unit to be provided under contract:
-- (c) requiring an inter-regional service operating before the commencement of this Part to be contracted as part of a unit, provided the service was receiving a subsidy.
+- (a) specifying that a public transport service is an exempt service; or
+- (b) requiring an exempt service to be operated in a unit or part of a unit.
 
-(2) Before recommending the making of an Order in Council under subsection (1), the Minister must be satisfied that the Agency has consulted any relevant regional council and,—
+(2) The Minister may make a recommendation for the purposes of subsection (1)(a) only if—
 
-- (a) in the case of an Order in Council under subsection (1)(a), that the Agency has consulted the operator of the public transport service, and that—
-  - (i) the public transport service, while operating as an exempt service,—
-    - (A) will not receive a subsidy for the provision of the service; and
-    - (B) will not be an integral part of the relevant region’s public transport network; and
-    - (C) will not need its fares to be regulated; or
-  - (ii) the public transport service is being provided as part of the local roading network:
-- (b) in the case of an Order in Council under subsection (1)(b), that the Agency has consulted the operator of the public transport service, and that the public transport service—
-  - (i) is an integral part of the relevant region’s public transport network; and
-  - (ii) needs its fares to be regulated:
-- (c) in the case of an Order in Council under subsection (1)(c), that the Agency has obtained the agreement of the operator of the public transport service.
+- (a) the Minister or a regional council has requested the Agency to investigate whether the Minister should recommend making the order; and
+- (b) the Agency, after consulting the operator of the service and the regional council, requests the Minister to recommend making the order; and
+- (c) the Minister is satisfied that the consultation has taken place and that—
+  - (i) the service is being, or will be, provided as part of a local roading network; or
+  - (ii) the service, while operating as an exempt service,—
+    - (A) will not receive a subsidy for its provision; and
+    - (B) will not be an integral part of the region’s public transport network; and
+    - (C) will not need its fares to be regulated; and
+    - (D) will reflect and reinforce the principles set out in [section 115(1)](#DLM5285412).
 
-(3) For the purposes of subsections (1)(c) and (2)(a)(i)(A), **subsidy** does not include anything done under an agreement between a regional council and an operator to reduce passenger fares.
+(3) The Minister may make a recommendation for the purposes of subsection (1)(b) only if—
 
-(4) To avoid doubt, the Minister may refuse the Agency's request that the Minister recommend the making of an Order in Council under this section.
+- (a) the Minister or a regional council has requested the Agency to investigate whether the Minister should recommend making the order; and
+- (b) the Agency, after consulting the operator of the service and the regional council, requests the Minister to recommend making the order; and
+- (c) the Minister is satisfied that the consultation has taken place and that—
+  - (i) the service is integral to the public transport network (whether or not it is identified as such in the relevant regional public transport plan); and
+  - (ii) either—
+    - (A) the service needs its fares to be regulated; or
+    - (B) operating the service in a unit or part of a unit will reflect and reinforce the principles set out in [section 115(1)](#DLM5285412); and
+  - (iii) the regional council has funding available to support the operation of the service in a unit or part of a unit.
 
-(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(4) If the relevant public transport service is an inter-regional public transport service, the following apply:
+
+- (a) the reference to a regional council in subsections (2)(a) and (3)(a) must be read as a reference to any regional council affected by the service:
+- (b) the reference to the regional council in subsections (2)(b) and (3)(b) must be read as a reference to all affected regional councils:
+- (c) the reference to the regional council in subsection (3)(c)(iii) must be read as a reference to any 1 or more of the affected regional councils:
+- (d) the reference to a local roading network in subsection (2)(c)(i) must be read as a reference to the local roading network of any 1 or more of the affected regions:
+- (e) the reference to a public transport network in subsections (2)(c)(ii)(B) and (3)(c)(i) must be read as a reference to the public transport network of any 1 or more of the affected regions:
+- (f) the reference to the relevant regional public transport plan in subsection (3)(c)(i) must be read as a reference to the regional public transport plan of any 1 or more of the affected regional councils:
+- (g) the references to a unit in subsection (3)(c)(ii)(B) and (iii) must be read as a reference to a unit in any 1 or more of the affected regions.
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
 
 **Example**
 
@@ -7139,14 +7334,13 @@ A person who, without reasonable excuse, operates, in a region, a registered exe
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 150: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 150(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150: replaced, on 31 August 2023, by [section 19](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796313) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -7503,6 +7697,104 @@ On and from the transfer date, a reference to the Agency in a land transport doc
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 8: inserted, on 1 April 2021, by [section 22](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350573) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS907355"></a>
+
+## Part 3 Provisions relating to Land Transport Management (Regulation of Public Transport) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907349"></a>
+
+#### 9 Definition
+
+In this Part, **amendment Act** means the [Land Transport Management (Regulation of Public Transport) Amendment Act 2023](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796267).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907350"></a>
+
+#### 10 Regional public transport plan treated as complying with certain requirements
+
+(1) This clause applies if a regional council has adopted a regional public transport plan under [section 119](#DLM5285418) before the amendment Act commences.
+
+(2) On and from the commencement of the amendment Act, the plan must be treated as having been made in accordance with [subpart 1](#DLM5285414) of Part 5 of this Act.
+
+(3) However, when the plan is first renewed or varied in accordance with [section 126](#DLM5285425), the regional council must, at the same time, comply with all requirements of this Act as amended by the amendment Act (for example, the requirements in [sections 115(1)](#DLM5285412) and [120(1)(a)(ia) and (2)(d)](#DLM5285419)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907352"></a>
+
+#### 11 Regional public transport plan treated as exempt from complying with certain requirements
+
+(1) This clause applies if a regional council, immediately before the amendment Act commences,—
+
+- (a) has a regional public transport plan (a **current plan**); and
+- (b) is in the process of adopting, varying, or renewing it under [section 119](#DLM5285418).
+
+(2) The requirement in [section 126(1)(a)](#DLM5285425) does not apply to the council’s current plan. However, the process in subclause (1)(b) must be completed as soon as is reasonably practicable.
+
+(3) To avoid doubt, the new plan must comply with all requirements of this Act as amended by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907353"></a>
+
+#### 12 Exempt inter-regional public transport services continue to be exempt
+
+(1) This clause applies to an inter-regional public transport service—
+
+- (a) that is operating and receiving a subsidy immediately before the amendment Act commences; and
+- (b) the funding arrangements for which remain substantially the same on and after that commencement.
+
+(2) Despite [sections 114A](#LMS907253) and [116B](#LMS907396), on and from the commencement of the amendment Act, the public transport service—
+
+- (a) continues to be an exempt service; and
+- (b) may continue to receive a subsidy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
+
+</details>
+
+<a id="LMS907354"></a>
+
+#### 13 Regulation-making processes already begun under section 150
+
+(1) This clause applies if, immediately before the amendment Act commences,—
+
+- (a) a consultation process under [section 150(2)](#DLM5285459) was underway; but
+- (b) regulations have not yet been made under [section 150(1)](#DLM5285459).
+
+(2) On and from the commencement of the amendment Act, all processes of consultation by the Agency and consideration and recommendation by the Minister may continue under [section 150(2)](#DLM5285459) as in force immediately before the amendment Act commences.
+
+(3) If the Minister continues consideration under subclause (2), the Minister’s consideration must be of the matters set out in [section 150(2)(a), (b), or (c)](#DLM5285459) (as applicable) as in force immediately before the amendment Act commences.
+
+(4) Regulations made on a recommendation that is made after consideration under subclause (3) have effect as if they were made under [section 150](#DLM5285459) as in force on and from the commencement of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 31 August 2023, by [section 33(a)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796320) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 
 </details>
 
@@ -7918,6 +8210,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport Management (Regulation of Public Transport) Amendment Act 2023](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796267) (2023 No 56)
 
 Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
 
