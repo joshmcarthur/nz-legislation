@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 29 May 2001
 
@@ -125,6 +125,8 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **allotment** has the meaning given by [section 575](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
 
+**assessment date** means a date after the last periodic census on which the Government Statistician assessed the number of persons
+
 **candidate**—
 
 - (a) means a person who has been nominated as a candidate in any election; and
@@ -170,6 +172,19 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - (b) the system commonly known as Single Transferable Voting (STV) using the New Zealand method of counting single transferable votes
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
+
+**estimated general electoral population** means the estimated total ordinarily resident population as at the assessment date with the exception of the estimated Māori electoral population
+
+**estimated Māori electoral population** means an estimated figure representing both the persons registered as electors of the Māori electoral districts and a proportion of Māori persons who are not registered as electors of any electoral district and a proportion of Māori persons under the age of 18 years, which figure must be fixed—
+
+- (a) by ascertaining a proportion determined by dividing—
+  - (i) the total number of persons, on the assessment date,—
+    - (A) registered as electors of Māori electoral districts; or
+    - (B) named on the dormant rolls for Māori electoral districts; by
+  - (ii) the total number of Māori persons, on the assessment date,—
+    - (A) registered as electors of Māori electoral districts or General electoral districts; or
+    - (B) named on the dormant rolls for Māori electoral districts or General electoral districts; and
+- (b) by applying the proportion ascertained under paragraph (a) to the total number of ordinarily resident Māori persons on the assessment date
 
 **extraordinary vacancy** means a vacancy occurring in any elective office except for the purpose of any triennial or other general election
 
@@ -246,6 +261,8 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; but does not include the Minister of the Crown who is responsible for the administration of that Act
 
+**unitary authority** has the meaning given in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **voting document** includes, if appropriate provision for electronic voting is made in regulations under this Act,—
 
 - (a) an electronic document or electronic message that is designed to enable a voter to record his or her vote at an election or poll and transmit it electronically for counting; and
@@ -279,6 +296,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **allotment**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **allotment**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5(1) **anonymous**: repealed, on 29 June 2013, by [section 4(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 5(1) **assessment date**: inserted, on 31 August 2023, by [section 4(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS867930) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) **candidate**: inserted, on 29 June 2013, by [section 4(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **census**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
@@ -293,6 +311,8 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **election**: amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 58(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) **electoral system** paragraph (b): amended, on 25 December 2002, by [section 4(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **estimated general electoral population**: inserted, on 31 August 2023, by [section 4(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS867930) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 5(1) **estimated Māori electoral population**: inserted, on 31 August 2023, by [section 4(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS867930) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) **First Past the Post**: inserted, on 7 July 2004, by [section 3(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) **general constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) **General electoral district**: inserted, on 31 March 2023, by [section 14(1)](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704208) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
@@ -317,6 +337,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **Single Transferable Voting**: inserted, on 7 July 2004, by [section 3(3)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) **subdivision**: amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **unitary authority**: inserted, on 31 August 2023, by [section 4(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS867930) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 5(1) **voting method** paragraph (d): amended, on 9 April 2019, by [section 4](../2019/7-local-electoral-matters-act-2019.md#LMS31181) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 5(1) **ward**: added, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
@@ -1012,6 +1033,37 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 </details>
 
+<a id="LMS906745"></a>
+
+#### 19JAA Review of local board area boundaries by unitary authority
+
+(1) A unitary authority may, when it passes a resolution under [section 19H](#DLM93477), determine by that resolution not only the matters referred to in that section but also new proposed boundaries of local board areas in the district of the unitary authority.
+
+(2) In determining new proposed boundaries of local board areas, the unitary authority must ensure that—
+
+- (a) the population affected by the new proposed boundaries will not exceed the population transfer limit prescribed by regulations made under this Act; and
+- (b) the boundaries of the local board areas will—
+  - (i) enable democratic local decision making by, and on behalf of, communities of interest throughout the district; and
+  - (ii) enable equitable provision to be made for the current and future well-being of all communities of interest within the affected area; and
+- (c) the boundaries of local board areas coincide with boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
+- (d) so far as is practicable, local board area boundaries coincide with ward boundaries.
+
+(3) Regulations may—
+
+- (a) prescribe a population transfer limit by specifying a limit on the proportion of the population of an existing local board area that would, if the new proposed boundaries were to take effect,—
+  - (i) cease to be included in the population of that local board area; or
+  - (ii) be added to the population of that local board area:
+- (b) apply different population transfer limits in different circumstances:
+- (c) set out 1 or more methods by which the applicable population transfer limit is calculated.
+
+(4) This section does not prevent a unitary authority from applying to the Local Government Commission for an alteration of the boundaries of local board areas as part of a local government reorganisation under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) instead of determining new proposed boundaries of local board areas in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 19JAA: inserted, on 31 August 2023, by [section 11](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721788) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
 <a id="DLM5313925"></a>
 
 #### 19JA Minor alterations to boundaries by territorial authority
@@ -1109,23 +1161,28 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 #### 19K Requirements for resolution
 
-(1AA) A resolution under [section 19H](#DLM93477), [19I](#DLM93479), or [19J](#DLM93481) that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed no earlier than 1 March of the year before the year of the election.
+(1AA) A resolution under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745) that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed no earlier than 20 December of the year that is 2 years before the year of the election and no later than 31 July of the year that is immediately before the year of the election.
 
 (1) Every resolution specified in subsection (3) must include or be accompanied by a description of each proposed ward, constituency, community, or subdivision, and its proposed boundaries, so as to make each proposed ward, constituency, community, or subdivision readily identifiable to the public.
 
-(2) If any resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries which applied at the last triennial general election of members of the territorial authority, regional council, local board, or community board, that resolution must include an explanation of the reasons for the proposed change.
+(2) If any resolution under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745) proposes any change to the basis of election, membership, or boundaries of wards, constituencies, communities, local board areas, or subdivisions of local board areas which applied at the last triennial general election of members of the territorial authority, regional council, local board, or community board, that resolution must include an explanation of the reasons for the proposed change.
 
-(3) Subsection (1) applies to every resolution under [section 19H(1)(a)(ii)](#DLM93477) or section 19H(1)(a)(iii) or section 19H(1)(g) or [section 19I(1)](#DLM93479) or [section 19J(2)(a)](#DLM93481) or section 19J(2)(b) or section 19J(2)(c) or section 19J(2)(d) or section 19J(2)(e) or section 19J(2)(h)(iii).
+(3) Subsection (1) applies to every resolution under any of the following provisions:
+
+- (a) [section 19H(1)(a)(ii) or (iii) or (g)](#DLM93477):
+- (b) [section 19I(1)](#DLM93479):
+- (c) [section 19J(2)(a) to (e) or (h)(iii)](#DLM93481):
+- (d) [section 19JAA(1)](#LMS906745).
 
 1974 No 66 [s 101H(3), (4)](../1974/66-local-government-act-1974.md#DLM417687)
 
 <details><summary>Amendment history</summary>
 
 - Section 19K: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19K(1AA): inserted, on 29 June 2013, by [section 9](../2013/40-local-electoral-amendment-act-2013.md#DLM4803524) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 19K(1AA): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19K(1AA): replaced, on 31 August 2023, by [section 12(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721789) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19K(2): amended, on 31 August 2023, by [section 12(3)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721789) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19K(2): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 19K(3): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19K(3): replaced, on 31 August 2023, by [section 12(4)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721789) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1133,7 +1190,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 #### 19L Distribution of copies of resolution
 
-If a territorial authority or regional council makes a resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), that territorial authority or regional council must, as soon as practicable after making that resolution,—
+If a territorial authority or regional council makes a resolution under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745), that territorial authority or regional council must, as soon as practicable after making that resolution,—
 
 - (a) send a copy of that resolution to—
   - (i) the Commission; and
@@ -1148,6 +1205,7 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19L: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19L: amended, on 31 August 2023, by [section 13(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS868073) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19L(a)(iv): replaced, on 29 June 2013, by [section 10](../2013/40-local-electoral-amendment-act-2013.md#DLM4803525) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
@@ -1156,7 +1214,7 @@ If a territorial authority or regional council makes a resolution under [section
 
 #### 19M Public notice of proposals and responsibilities in relation to submissions
 
-(1) A territorial authority or regional council that makes a resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 September), give public notice of the proposals contained in the resolution.
+(1) A territorial authority or regional council that makes a resolution under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745) must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 August), give public notice of the proposals contained in the resolution.
 
 (2) The public notice must—
 
@@ -1181,6 +1239,8 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19M: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19M(1): amended, on 31 August 2023, by [section 14(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721791) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19M(1): amended, on 31 August 2023, by [section 14(b)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721791) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1188,9 +1248,9 @@ If a territorial authority or regional council makes a resolution under [section
 
 #### 19N Response to submissions
 
-(1) The territorial authority or regional council must, within 6 weeks after the end of the period allowed for the making of submissions and specified in the notice given under [section 19M](#DLM93487),—
+(1) The territorial authority or regional council must, within 8 weeks after the end of the period allowed for the making of submissions and specified in the notice given under [section 19M](#DLM93487),—
 
-- (a) consider all submissions received and may, by resolution, make such amendments to the resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), as the case may be, as it thinks fit; and
+- (a) consider all submissions received and may, by resolution, make such amendments to the resolution made under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745), as the case may be, as it thinks fit; and
 - (b) give public notice of its proposals.
 
 (2) The public notice must—
@@ -1217,6 +1277,8 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19N: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19N(1): amended, on 31 August 2023, by [section 15(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721792) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19N(1)(a): amended, on 31 August 2023, by [section 15(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721792) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19N(2)(ba): inserted, on 29 June 2013, by [section 11(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19N(2)(bb): inserted, on 29 June 2013, by [section 11(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19N(3)(a)(iv): replaced, on 29 June 2013, by [section 11(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803526) of the Local Electoral Amendment Act 2013 (2013 No 40).
@@ -1227,12 +1289,12 @@ If a territorial authority or regional council makes a resolution under [section
 
 #### 19O Appeals
 
-(1) Any person who or organisation (including a local board or community board) that has made submissions on a resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
+(1) Any person who or organisation (including a local board or community board) that has made submissions on a resolution made under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745) may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
 
 (2) That date—
 
 - (a) must not be earlier than 1 month after the date of the first or only publication of the public notice; and
-- (b) must not, in a year immediately before the year of a triennial general election, be later than 20 December.
+- (b) must not, in a year immediately before the year of a triennial general election, be later than 3 December.
 
 (3) An appeal lodged under this section—
 
@@ -1244,7 +1306,9 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19O: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19O(1): amended, on 31 August 2023, by [section 16(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721793) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19O(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19O(2)(b): amended, on 31 August 2023, by [section 16(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721793) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1252,7 +1316,7 @@ If a territorial authority or regional council makes a resolution under [section
 
 #### 19P Objections
 
-(1) If the territorial authority or regional council has, under [section 19N(1)(a)](#DLM93489), amended the resolution made by it under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), any interested person or organisation (including a local board or community board) may lodge a written objection to the amended resolution at the principal office of the territorial authority or regional council on or before the date specified in the public notice, which date must be the same date as that specified for the closing of receipt of appeals under [section 19O](#DLM93491).
+(1) If the territorial authority or regional council has, under [section 19N(1)(a)](#DLM93489), amended the resolution made by it under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745), any interested person or organisation (including a local board or community board) may lodge a written objection to the amended resolution at the principal office of the territorial authority or regional council on or before the date specified in the public notice, which date must be the same date as that specified for the closing of receipt of appeals under [section 19O](#DLM93491).
 
 (2) An objection lodged under this section must identify the matters to which the objection relates.
 
@@ -1261,6 +1325,7 @@ If a territorial authority or regional council makes a resolution under [section
 <details><summary>Amendment history</summary>
 
 - Section 19P: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19P(1): amended, on 31 August 2023, by [section 17](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721794) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19P(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -1269,11 +1334,11 @@ If a territorial authority or regional council makes a resolution under [section
 
 #### 19Q Obligation to forward appeals and objections to Commission
 
-If the territorial authority or regional council receives any appeal under [section 19O](#DLM93491) or any objection under [section 19P](#DLM93493), the territorial authority or regional council must, as soon as practicable, but, in the year of a triennial general election, in no case later than 15 January, forward to the Commission—
+If the territorial authority or regional council receives any appeal under [section 19O](#DLM93491) or any objection under [section 19P](#DLM93493), the territorial authority or regional council must, as soon as practicable, but, in a year immediately before the year of a triennial general election, in no case later than 20 December, forward to the Commission—
 
-- (a) the resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) and any resolution made under [section 19N(1)(a)](#DLM93489) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
+- (a) the resolution made under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745) and any resolution made under [section 19N(1)(a)](#DLM93489) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
 - (b) a copy of the public notice given under [section 19N(1)(b)](#DLM93489); and
-- (c) every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481); and
+- (c) every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under [section 19H](#DLM93477), [19I](#DLM93479), [19J](#DLM93481), or [19JAA](#LMS906745); and
 - (d) every appeal and objection received by the territorial authority or regional council under [section 19O](#DLM93491) or [section 19P](#DLM93493); and
 - (e) such information concerning the communities of interest and population of the district or region or local board area or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of [section 19R](#DLM93497).
 
@@ -1282,6 +1347,9 @@ If the territorial authority or regional council receives any appeal under [sect
 <details><summary>Amendment history</summary>
 
 - Section 19Q: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Q: amended, on 31 August 2023, by [section 18(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721795) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19Q(a): amended, on 31 August 2023, by [section 18(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721795) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 19Q(c): amended, on 31 August 2023, by [section 18(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721795) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 19Q(e): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -1296,7 +1364,8 @@ If the territorial authority or regional council receives any appeal under [sect
 - (b) subject to [sections 19T](#DLM93901) and [19V](#DLM93905) in the case of a territorial authority, and to [sections 19U](#DLM93903) and 19V in the case of a regional council, determine,—
   - (i) in the case of a territorial authority that has made a resolution under [section 19H](#DLM93477), the matters specified in that section:
   - (ii) in the case of a regional council that has made a resolution under [section 19I](#DLM93479), the matters specified in that section:
-  - (iii) in the case of a territorial authority that has made a resolution under [section 19J](#DLM93481), the matters specified in that section.
+  - (iii) in the case of a territorial authority that has made a resolution under [section 19J](#DLM93481), the matters specified in that section:
+  - (iv) in the case of a unitary authority that has made a resolution under [section 19JAA](#LMS906745), the matters specified in that section.
 
 (2) For the purposes of making a determination under subsection (1)(b), the Commission—
 
@@ -1310,6 +1379,7 @@ If the territorial authority or regional council receives any appeal under [sect
 <details><summary>Amendment history</summary>
 
 - Section 19R: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19R(1)(b)(iv): inserted, on 31 August 2023, by [section 19(3)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721796) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -2016,7 +2086,7 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) notice of that resolution; and
 - (b) a statement that a poll is required to countermand that resolution.
 
-(2A) Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under [section 31](#DLM93989) and has specified a date for the holding of the poll that is on or before 21 May in the year before the next triennial general election, subsection (1) does not apply.
+(2A) Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under [section 31](#DLM93989) and has specified a date for the holding of the poll that is on or before 14 March in the year before the next triennial general election, subsection (1) does not apply.
 
 (3) This section is subject to [section 32](#DLM93993).
 
@@ -2026,6 +2096,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 28(1): amended, on 25 December 2002, by [section 10(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2): amended, on 25 December 2002, by [section 10(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 28(2A): inserted, on 25 December 2002, by [section 10(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2A): amended, on 31 August 2023, by [section 24](../2023/57-local-government-electoral-legislation-act-2023.md#LMS781497) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -2077,12 +2148,12 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) the elector's name; and
 - (b) the address for which the person is qualified as an elector of the local authority.
 
-(3A) If a valid demand is received after 21 February in the year before the next triennial general election, the poll required by the demand—
+(3A) If a valid demand is received after 11 December in the year that is 2 years before the next triennial general election, the poll required by the demand—
 
-- (a) must be held after 21 May in that year; and
+- (a) must be held after 14 March in the year before that election; and
 - (b) has effect in accordance with [section 34(2)](#DLM94300) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
-(4) The chief executive of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 29](#DLM93979) and this section.
+(4) The chief executive of the local authority must, within 2 working days after receiving it, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 29](#DLM93979) and this section.
 
 (5) This section is subject to [section 32](#DLM93993).
 
@@ -2092,7 +2163,9 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 30(2)(b)(i): amended, on 1 July 2012, by [section 58(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 30(2)(c)(i): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 30(3A): amended, on 26 March 2015, by [section 6](../2015/19-local-electoral-amendment-act-2015.md#DLM6403310) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 30(3A): amended, on 31 August 2023, by [section 25(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 30(3A)(a): amended, on 31 August 2023, by [section 25(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 30(4): amended, on 31 August 2023, by [section 25(3)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776438) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -2101,7 +2174,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 31 Local authority may resolve to hold poll
 
-(1) A local authority may, no later than 21 February in the year immediately before the year in which the next triennial general election is to be held, resolve that a poll be held on a proposal that a specified electoral system be used for the elections of the local authority and its local boards or community boards (if any).
+(1) A local authority may, no later than 11 December in the year that is 2 years before the year in which the next triennial general election is to be held, resolve that a poll be held on a proposal that a specified electoral system be used for the elections of the local authority and its local boards or community boards (if any).
 
 (2) A resolution may, but need not, specify a date on which the poll is to be held.
 
@@ -2109,7 +2182,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (3) The chief executive of the local authority must give notice to the electoral officer of any resolution under subsection (1),—
 
-- (a) if no date for the holding of the poll is specified in the resolution, as soon as is practicable:
+- (a) if no date for the holding of the poll is specified in the resolution, within 2 working days after the resolution is made:
 - (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that enables the poll to be conducted in accordance with [section 33(3)](#DLM93995).
 
 (4) This section is subject to [section 32](#DLM93993).
@@ -2117,11 +2190,12 @@ Two or more electors of a local government area or, in the case of an election i
 <details><summary>Amendment history</summary>
 
 - Section 31(1): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 31(1): amended, on 26 March 2015, by [section 7](../2015/19-local-electoral-amendment-act-2015.md#DLM6403311) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 31(1): amended, on 31 August 2023, by [section 26(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776480) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 31(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 31(2): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 31(2A): inserted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 31(3): substituted, on 25 December 2002, by [section 13(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(3)(a): amended, on 31 August 2023, by [section 26(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776480) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -2157,7 +2231,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 (3B) Voters at a poll held under this section decide the proposal or proposals that are the subject of the poll by voting for one of the electoral systems named in the voting document or, as the case may require, expressing a preference in respect of each of the electoral systems named in the voting document.
 
-(4) Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
+(4) Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 14 March in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
 
 - (a) the electoral system used at the previous general election of the local authority; or
 - (b) the electoral system specified in any resolution under [section 27](#DLM93969); or
@@ -2178,6 +2252,7 @@ Two or more electors of a local government area or, in the case of an election i
 - Section 33(3A): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(3B): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): substituted, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): amended, on 31 August 2023, by [section 27](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776481) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 33(4): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 33(5): added, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(5): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -2188,21 +2263,22 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 34 Effect of poll
 
-(1) If a poll is held under [section 33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
+(1) If a poll is held under [section 33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 14 March in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
 
 - (a) for the next 2 triennial general elections:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under [section 33](#DLM93995) takes effect, whichever occurs first.
 
 (2) If a poll is held under [section 33](#DLM93995) at some other time, the electoral system adopted or confirmed must be used—
 
 - (a) for the next but one triennial general election and the following triennial general election:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section 258I or 258M of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under [section 33](#DLM93995) takes effect, whichever occurs first.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 25 December 2002, by [section 16](../2002/85-local-electoral-amendment-act-2002.md#DLM181481) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 34(1): amended, on 31 August 2023, by [section 28](../2023/57-local-government-electoral-legislation-act-2023.md#LMS776477) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 34(1)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 34(2)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
@@ -2604,7 +2680,7 @@ In the case of a poll, a notice under [section 52](#DLM94326) must also—
   - (ii) the consent and certification required by paragraph (a):
   - (iii) the deposit required by paragraph (e).
 
-(3) The consent and certification required by subsection (2)(a) may be given in a manner other than in writing that is approved by the electoral officer, if the person nominated is outside New Zealand.
+(3) The consent and certification required by subsection (2)(a) may be given in a manner other than in writing that is approved by the electoral officer.
 
 (4) A nomination under subsection (1) must state—
 
@@ -2620,6 +2696,7 @@ In the case of a poll, a notice under [section 52](#DLM94326) must also—
 - Section 55(2)(e): replaced, on 29 June 2013, by [section 16(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 55(2)(f): inserted, on 29 June 2013, by [section 16(1)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 55(3): replaced, on 29 June 2013, by [section 16(2)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803531) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 55(3): amended, on 31 August 2023, by [section 29](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721801) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -3681,15 +3758,21 @@ In every case to which [section 88B](#DLM94712) or [section 88C](#DLM94714) appl
 
 <a id="DLM94725"></a>
 
-## Part 4 Disputed elections and polls
+## Part 4 Recounts and inquiries
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: replaced, on 31 August 2023, by [section 30](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721803) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 ### Recount of votes cast at election
 
 <a id="DLM94727"></a>
 
-#### 90 Application for recount
+#### 90 Application by candidate for recount
 
-(1) If any candidate has reason to believe that the public declaration by the electoral officer of the number of votes received by any candidate is incorrect, and that on a recount of those votes the first-mentioned candidate might be elected, he or she may, within 3 days after the public declaration, apply to a District Court Judge for a recount of the votes.
+(1) If any candidate has reason to believe that the public declaration by the electoral officer of the number of votes received by any candidate is incorrect, and that on a recount of those votes the first-mentioned candidate might be elected, he or she may, within 3 working days after the public declaration, apply to a District Court Judge for a recount of the votes.
 
 (2) Every application for a recount must be accompanied by the prescribed deposit.
 
@@ -3699,6 +3782,35 @@ In every case to which [section 88B](#DLM94712) or [section 88C](#DLM94714) appl
 - (b) give notice in writing to the electoral officer and to each of the candidates and to each scrutineer appointed under [section 66](#DLM94368) or [section 91](#DLM94728) of the time and place at which the recount will be made.
 
 1976 No 144 s 43(1)–(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 90 heading: amended, on 31 August 2023, by [section 31(1)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721804) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 90(1): amended, on 31 August 2023, by [section 31(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721804) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
+<a id="LMS906931"></a>
+
+#### 90A Application by electoral officer for recount
+
+(1) An electoral officer must apply to a District Court Judge for a recount if—
+
+- (a) an equal number of votes is received by 2 or more candidates in an election; and
+- (b) the addition of 1 vote would entitle one of those candidates to be declared elected.
+
+(2) The application must be made as soon as practicable after all valid votes have been counted and before the official results are declared.
+
+(3) The District Court Judge must, as soon as practicable after receiving the application,—
+
+- (a) cause a recount of the votes to be made; and
+- (b) give notice in writing to the electoral officer, each of the candidates, and each scrutineer appointed under [section 66](#DLM94368) or [91](#DLM94728) of the time and place at which the recount will be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 90A: inserted, on 31 August 2023, by [section 32](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721806) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 <a id="DLM94728"></a>
 
@@ -3725,9 +3837,60 @@ In every case to which [section 88B](#DLM94712) or [section 88C](#DLM94714) appl
 
 (3) If, on the recount, the District Court Judge finds that the public declaration was incorrect, the Judge must order the electoral officer to give an amended declaration under [section 86](#DLM94704) of the result of the election.
 
-(4) The District Court Judge may make any order as to the costs of, and incidental to, the recount that the Judge considers just and, subject to any order, must direct the deposit made under [section 90](#DLM94727) to be returned to the person who made it.
+(4) *\[Repealed\]*
 
 1976 No 144 s 43(6)–(9)
+
+<details><summary>Amendment history</summary>
+
+- Section 92(4): repealed, on 31 August 2023, by [section 33](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721807) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
+<a id="LMS906934"></a>
+
+#### 92A Costs of recount
+
+(1) If the recount is conducted on application by a candidate under [section 90](#DLM94727), the District Court Judge—
+
+- (a) may make any order as to the costs of, and incidental to, the recount that the Judge considers just; and
+- (b) subject to any order, must direct that the deposit required by [section 90](#DLM94727) be returned to the person who paid it.
+
+(2) If the recount is conducted on application by an electoral officer under [section 90A](#LMS906931), the District Court Judge must order the local authority to meet the costs of, and incidental to, the recount, unless the Judge considers that it would be unreasonable for the local authority to bear those costs.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 31 August 2023, by [section 34](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721813) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
+<a id="LMS907007"></a>
+
+#### 92B Affected candidate may withdraw if votes tied after recount
+
+(1) This section applies if—
+
+- (a) a recount determines that an equal number of votes has been received by 2 or more candidates (the **affected candidates**); and
+- (b) the addition of 1 vote would entitle any of those affected candidates to be declared elected.
+
+(2) An affected candidate may withdraw as a candidate for election by giving notice in writing (a **notice of withdrawal**) to the electoral officer within 3 working days after the recount.
+
+(3) A notice of withdrawal may be submitted by hand, post, fax, or electronic transmission.
+
+(4) If the electoral officer receives a notice of withdrawal from an affected candidate in accordance with subsections (2) and (3), that candidate ceases to be available for election.
+
+(5) However, a notice of withdrawal is ineffective and the affected candidate who gave it (the **relevant affected candidate**) does not cease to be available for election if—
+
+- (a) the electoral officer has received notices of withdrawal from all the affected candidates in accordance with subsections (2) and (3); and
+- (b) the notice of withdrawal given by the relevant affected candidate was the notice received last by the electoral officer.
+
+(6) If only 1 candidate remains available for election at the close of the third working day after the recount, the electoral officer must give an amended declaration under [section 86](#DLM94704) of the result of the election.
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 31 August 2023, by [section 34](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721813) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 ### Petition for inquiry into election or poll
 
@@ -5649,7 +5812,13 @@ Regulations made under [section 139(1)(b)](#DLM95311) may include (without limit
 - (c) to validate anything irregularly done in matter of form; or
 - (d) to make such other provision for the case as he or she thinks fit.
 
-1976 No 144 s 122; 1997 No 53 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1976 No 144 s 122; 1997 No 13 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 148 compare note: replaced, on 31 August 2023, by [section 35](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721814) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 <a id="DLM95326"></a>
 
@@ -5667,7 +5836,7 @@ Regulations made under [section 139(1)(b)](#DLM95311) may include (without limit
 
 #### 150 Amendment to Schedule 2 of New Zealand Public Health and Disability Act 2000
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM95330"></a>
 
@@ -5903,6 +6072,47 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS907011"></a>
+
+## Part 2 Provisions relating to Local Government Electoral Legislation Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 31 August 2023, by [section 36(3)(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721816) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
+<a id="LMS907013"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Local Government Electoral Legislation Act 2023](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721752)
+
+**commencement date** means the date on which [sections 30 to 34](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721803) of the amendment Act come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 31 August 2023, by [section 36(3)(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721816) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
+<a id="LMS907015"></a>
+
+#### 9 Transitional provision relating to certain recounts
+
+The amendments made by [sections 30 to 34](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721803) of the amendment Act apply in respect of an election if—
+
+- (a) the electoral officer has given public notice of the election before the commencement date and nominations for the election close after the commencement date; or
+- (b) on or after the commencement date, the electoral officer gives public notice under [section 52](#DLM94326), or fresh public notice under [section 120(3)](#DLM94782), of the election.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 31 August 2023, by [section 36(3)(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721816) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
 <a id="DLM95338"></a>
 
 ## Schedule 1 New Zealand method of counting single transferable votes
@@ -5931,7 +6141,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 1 Review of representation arrangements for election of territorial authority
 
-(1) If, for the purposes of a triennial general election, a district of a territorial authority (being a district that is not already divided into 1 or more Māori wards) is required to be divided into 1 or more Māori wards, the territorial authority must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19H](#DLM93477).
+(1) If, for the purposes of a triennial general election, a district of a territorial authority (being a district that is not already divided into 1 or more Māori wards) is required to be divided into 1 or more Māori wards, the territorial authority must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 July in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19H](#DLM93477).
 
 (2) That determination must be made as if the territorial authority were required by [section 19H](#DLM93477) to determine by resolution, in accordance with [Part 1A](#DLM93461),—
 
@@ -5951,6 +6161,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A clause 1(1): amended, on 31 August 2023, by [section 37(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 1(2)(b)(ii): amended, on 29 June 2013, by [section 42](../2013/40-local-electoral-amendment-act-2013.md#DLM4803597) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
@@ -5966,8 +6177,8 @@ nmm = mepd ÷ (mepd + gepd) × nm
 where—
 
 - (nmm) is the number of Māori ward members
-- (mepd) is the Māori electoral population of the district
-- (gepd) is the general electoral population of the district
+- (mepd) is the Māori electoral population or estimated Māori electoral population of the district
+- (gepd) is the general electoral population or estimated general electoral population of the district
 - (nm) is the proposed number of members of the territorial authority (other than the mayor).
 
 (2) If a determination is made under [clause 1(2)(b)(ii)](#DLM95360), the definition of nm in the formula must be applied as if for the words “proposed number of members of the territorial authority (other than the mayor)” there were substituted the words “proposed number of members of the territorial authority (other than the mayor and the members to be elected by electors of the district as a whole)”.
@@ -5985,6 +6196,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A clause 2(1) formula: amended, on 31 August 2023, by [section 37(4)(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 2(1) formula: amended, on 31 August 2023, by [section 37(4)(b)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 2(5): amended, on 28 June 2006, by [section 5(1)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 </details>
@@ -5993,7 +6206,7 @@ where—
 
 #### 3 Review of representation arrangements for election of regional council
 
-(1) If, for the purposes of a triennial general election, a region of a regional council (being a region that is not already divided into 1 or more Māori constituencies) is required to be divided into 1 or more Māori constituencies, the regional council must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19I](#DLM93479).
+(1) If, for the purposes of a triennial general election, a region of a regional council (being a region that is not already divided into 1 or more Māori constituencies) is required to be divided into 1 or more Māori constituencies, the regional council must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 July in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19I](#DLM93479).
 
 (2) That determination must be made as if the regional council were required by [section 19I](#DLM93479) to determine by resolution, in accordance with [Part 1A](#DLM93461),—
 
@@ -6006,6 +6219,12 @@ where—
 
 2001 No 1 (L) [s 5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3(1): amended, on 31 August 2023, by [section 37(2)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
+
 <a id="DLM95367"></a>
 
 #### 4 Calculation of number of Māori and general constituency members
@@ -6017,8 +6236,8 @@ nmm = mepr ÷ (mepr + gepr) × nm
 where—
 
 - (nmm) is the number of Māori constituency members
-- (mepr) is the Māori electoral population of the region
-- (gepr) is the general electoral population of the region
+- (mepr) is the Māori electoral population or estimated Māori electoral population of the region
+- (gepr) is the general electoral population or estimated general electoral population of the region
 - (nm) is the proposed number of members of the regional council.
 
 (2) If the number of the Māori constituency members calculated under subclause (1) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Māori constituency members must be the next whole number above the number that includes the fraction.
@@ -6034,6 +6253,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A clause 4(1) formula: amended, on 31 August 2023, by [section 37(4)(a)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 4(1) formula: amended, on 31 August 2023, by [section 37(4)(b)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 4(4): amended, on 28 June 2006, by [section 5(2)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 </details>
@@ -6060,22 +6281,36 @@ where—
 In determining the number of wards and the boundaries of Māori wards, and the number of constituencies and the boundaries of Māori constituencies, a territorial authority or regional council or, as the case may require, the Commission must, in addition to satisfying the requirements of [section 19T](#DLM93901) or [section 19U](#DLM93903),—
 
 - (a) ensure, to the extent that is reasonably practicable and is consistent with the requirements of paragraph (b), that—
-  - (i) the ratio of members to Māori electoral population in each Māori ward produces a variance of no more than plus or minus 10% (if 2 or more Māori wards for the district are proposed); and
-  - (ii) the ratio of members to Māori electoral population in each Māori constituency produces a variance of no more than plus or minus 10% (if 2 or more Māori constituencies for the region are proposed):
+  - (i) the ratio of members to Māori electoral population or estimated Māori electoral population in each Māori ward produces a variance of no more than plus or minus 10% (if 2 or more Māori wards for the district are proposed); and
+  - (ii) the ratio of members to Māori electoral population or estimated Māori electoral population in each Māori constituency produces a variance of no more than plus or minus 10% (if 2 or more Māori constituencies for the region are proposed):
 - (b) have regard to—
   - (i) the boundaries of any existing Māori electoral district; and
-  - (ii) communities of interest and tribal affiliations.
+  - (ii) communities of interest; and
+  - (iii) rohe of iwi and hapū.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 6(a)(i): amended, on 31 August 2023, by [section 37(7)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 6(a)(ii): amended, on 31 August 2023, by [section 37(7)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 6(b)(ii): amended, on 31 August 2023, by [section 37(9)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Schedule 1A clause 6(b)(iii): inserted, on 31 August 2023, by [section 37(10)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 <a id="DLM95374"></a>
 
 #### 7 Population figures
 
-(1) The Government Statistician must, at the request of a territorial authority or regional council or, if appropriate, the Commission, supply the territorial authority or regional council or the Commission with a certificate—
+(1) The Government Statistician must, at the request of a territorial authority or regional council or, if appropriate, the Commission, supply the territorial authority or regional council or the Commission with—
 
-- (a) specifying the Māori electoral population for the district or region; and
-- (b) the general electoral population of the district or region.
+- (a) a certificate specifying—
+  - (i) the Māori electoral population of the district or region; and
+  - (ii) the general electoral population of the district or region; or
+- (b) a certificate specifying—
+  - (i) the estimated Māori electoral population of the district or region; and
+  - (ii) the estimated general electoral population of the district or region.
 
-(2) The numbers included in the certificate must be derived from information contained in—
+(2) The numbers included in the certificate described in subclause (1)(a) must be derived from information contained in—
 
 - (a) the most recent report of the Government Statistician to the Surveyor-General and the other members of the Representation Commission made under [section 35(6)](../1993/87-electoral-act-1993.md#DLM308195) of the Electoral Act 1993; or
 - (b) if subclause (2A) applies, the alternative report referred to in subclause (2A)(b).
@@ -6091,7 +6326,9 @@ In determining the number of wards and the boundaries of Māori wards, and the n
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A clause 7(1): replaced, on 31 August 2023, by [section 37(11)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 7(2): replaced, on 31 March 2023, by [section 15](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704212) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Schedule 1A clause 7(2): amended, on 31 August 2023, by [section 37(12)](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721817) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Schedule 1A clause 7(2A): inserted, on 31 March 2023, by [section 15](../2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704212) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
@@ -6352,6 +6589,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government Electoral Legislation Act 2023 (2023 No 57): [Part 1](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721819)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
