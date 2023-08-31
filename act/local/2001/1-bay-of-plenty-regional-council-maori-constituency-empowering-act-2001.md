@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/1/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/1/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 8 October 2001
 
@@ -45,6 +45,10 @@ In this Act, unless the context otherwise requires,—
 
 **Council** means the Bay of Plenty Regional Council
 
+**estimated general electoral population** has the same meaning as in [section 5(1)](../../public/2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001
+
+**estimated Māori electoral population** has the same meaning as in [section 5(1)](../../public/2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001
+
 **general constituency**, in relation to the region, means every constituency of the region that is not a Māori constituency
 
 **general electoral population** has the same meaning as in [section 3(1)](../../public/1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
@@ -60,6 +64,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3 **constituency**: substituted, on 25 December 2002, by [section 52](../../public/2002/85-local-electoral-amendment-act-2002.md#DLM181939) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 3 **estimated general electoral population**: inserted, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 3 **estimated Māori electoral population**: inserted, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 3 **Māori electoral population**: replaced, on 31 March 2023, by [section 16(1)](../../public/2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704216) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
 
 </details>
@@ -112,15 +118,22 @@ where—
 
 *nmm* is the number of Māori constituency members
 
-*mepr* is the Māori electoral population of the region
+*mepr* is the Māori electoral population or estimated Māori electoral population of the region
 
-*gepr* is the general electoral population of the region
+*gepr* is the general electoral population or estimated general electoral population of the region
 
 *nm* is the proposed number of members of the Council.
 
 (2) If the number of the Māori constituency members calculated under subsection (1) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Māori constituency members must be the next whole number above the number that includes the fraction.
 
 (3) The number of members to be elected by the electors of the general constituencies is to be determined by subtracting from the proposed number of members of the Council the number of Māori constituency members, as calculated under subsections (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) formula item mepr: amended, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Section 6(1) formula item gepr: amended, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+
+</details>
 
 <a id="DLM85396"></a>
 
@@ -159,18 +172,24 @@ In determining the number of constituencies and boundaries of Māori constituenc
 
 #### 9 Population figures
 
-(1) The Government Statistician must, at the request of the Council or, if appropriate, the Local Government Commission, supply the Council or the Commission with a certificate—
+(1) The Government Statistician must, at the request of the Council or, if appropriate, the Local Government Commission, supply the Council or the Commission with—
 
-- (a) specifying the Māori electoral population for the region; and
-- (b) the general electoral population of the region.
+- (a) a certificate specifying—
+  - (i) the Māori electoral population of the region; and
+  - (ii) the general electoral population of the region; or
+- (b) a certificate specifying—
+  - (i) the estimated Māori electoral population of the region; and
+  - (ii) the estimated general electoral population of the region.
 
-(2) The numbers included in the certificate must be derived from information contained in the most recent of the reports referred to in [clause 7(2)](../../public/2001/35-local-electoral-act-2001.md#DLM95374) of Schedule 1A of the Local Electoral Act 2001.
+(2) The numbers included in the certificate described in subsection (1)(a) must be derived from information contained in the most recent of the reports referred to in [clause 7(2)](../../public/2001/35-local-electoral-act-2001.md#DLM95374) of Schedule 1A of the Local Electoral Act 2001.
 
 (3) A certificate issued under subsection (1) is conclusive evidence of the information contained in that certificate.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1): replaced, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Section 9(2): replaced, on 31 March 2023, by [section 16(2)](../../public/2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704216) of the Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62).
+- Section 9(2): amended, on 31 August 2023, by [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -185,7 +204,7 @@ In determining the number of constituencies and boundaries of Māori constituenc
   - (ii) are registered as an elector of a Māori electoral district; and
 - (b) those ratepayer electors of the region entitled to vote at the election of the Council—
   - (i) whose entitlement as an elector arises in respect of property in the constituency; and
-  - (ii) who are registered as an elector of a Māori electoral roll.
+  - (ii) who are registered as an elector of a Māori electoral district.
 
 (2) The electors of any Māori constituency created in accordance with this Part are, in the case of an election to fill an extraordinary vacancy,—
 
@@ -256,6 +275,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Local Government Electoral Legislation Act 2023 (2023 No 57): [section 38](../../public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818)
 
 Electoral (Māori Electoral Option) Legislation Act 2022 (2022 No 62): [section 16](../../public/2022/62-electoral-maori-electoral-option-legislation-act-2022.md#LMS704216)
 
