@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2022-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2022
+**Version as at:** 31 August 2023
 
 **Assent:** 5 May 2002
 
@@ -4068,7 +4068,7 @@ Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may onl
 - (ba) any intensive monitoring condition may apply only within the first 12 months of the term of the order; and
 - (bb) any condition requiring the offender to participate in a programme (as referred to in [section 15(3)(b)](#DLM138471)) must not—
   - (i) require that the offender be, or result in the offender being, supervised, monitored, or subject to other restrictions, for longer each day than is necessary to ensure the offender's attendance at classes or participation in other activities associated with the programme; or
-  - (ii) require the offender to reside with, or result in the offender residing with, any person, persons, or agency in whose care the offender is placed; and
+  - (ii) *\[Repealed\]*
 - (c) if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite [section 107J(1)(a)](#DLM139635)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
 (3A) Subsection (3B) applies if the Board has imposed or imposes on an offender any of the following special conditions:
@@ -4115,6 +4115,7 @@ Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may onl
 - Section 107K(3)(b): amended, on 4 April 2009, by [section 4(3)](../2009/6-parole-extended-supervision-orders-amendment-act-2009.md#DLM1942808) of the Parole (Extended Supervision Orders) Amendment Act 2009 (2009 No 6).
 - Section 107K(3)(ba): inserted, on 12 December 2014, by [section 18(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3)(bb): inserted, on 12 December 2014, by [section 18(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107K(3)(bb)(ii): repealed, on 31 August 2023, by [section 4](../2023/63-parole-amendment-act-2023.md#LMS894225) of the Parole Amendment Act 2023 (2023 No 63).
 - Section 107K(3A): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3B): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107K(3C): inserted, on 12 December 2014, by [section 18(4)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010232) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
@@ -4383,6 +4384,47 @@ Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may onl
 <details><summary>Amendment history</summary>
 
 - Section 107RB: inserted, on 12 December 2014, by [section 25](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010240) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="LMS905847"></a>
+
+#### 107RC Periodic reviews of certain special conditions imposed concurrently on offender
+
+(1) This section applies if at any time there is imposed concurrently on an offender who is subject to an extended supervision order—
+
+- (a) a special condition requiring the offender to participate in a programme (referred to in [section 15(3)(b)](#DLM138471)); and
+- (b) 1 or both of the following special conditions that require the offender to reside with, or result in the offender residing with, the provider of the programme:
+  - (i) a condition referred to in [section 15(3)(a)](#DLM138471) relating to the offender’s place of residence:
+  - (ii) a condition referred to in [section 15(3)(ab)](#DLM138471) relating to residential restrictions.
+
+(2) The Board must review the conditions at least once every 2 years during the period when the conditions are concurrently imposed on the offender.
+
+(3) Before a review under this section,—
+
+- (a) the chief executive must make a recommendation to the Board on whether—
+  - (i) all of the conditions are still appropriate; or
+  - (ii) 1 or more of the conditions should be discharged or varied and, if applicable, how those conditions should be discharged or varied; and
+- (b) the Board must advise the offender that a review is to take place and that the offender may make a written submission to the Board; and
+- (c) the Board may seek any other relevant information from any other person it considers has, or may have, an interest in the review.
+
+(4) The review may be determined without the Board hearing from any person, unless the Board—
+
+- (a) wishes to hear from any person orally; or
+- (b) is contemplating making the conditions more onerous, in which case the Board must give the offender an opportunity to appear before the Board.
+
+(5) In determining whether to confirm, discharge, or vary any of the conditions, the Board must consider all relevant matters, including whether the condition requiring the offender to participate in a programme—
+
+- (a) continues to offer the offender rehabilitation and reintegration that reduce the risk of further offending by the offender (*see* [section 15(3)(b)](#DLM138471)); and
+- (b) does not require that the offender be, or result in the offender being, supervised, monitored, or subject to other restrictions, for longer each day than is necessary to ensure the offender’s attendance at classes or participation in other activities associated with the programme (*see* [section 107K(3)(bb)(i)](#DLM139638)).
+
+(6) [Section 58(4)](#DLM138876) applies if the Board directs the variation or discharge of any of the conditions.
+
+(7) If time ceases to run on the offender’s extended supervision order for a period under [section 107P](#DLM139650), the time for completing a review under subsection (2) is extended for the same period.
+
+<details><summary>Amendment history</summary>
+
+- Section 107RC: inserted, on 31 August 2023, by [section 5](../2023/63-parole-amendment-act-2023.md#LMS894227) of the Parole Amendment Act 2023 (2023 No 63).
 
 </details>
 
@@ -5082,6 +5124,74 @@ In this schedule,—
 - (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by the Board on or after the commencement date; and
 - (b) as if the Board had complied with [section 16A(3)](#DLM7255777) in respect of the condition.
 
+<a id="LMS905860"></a>
+
+## Part 2 Provisions relating to Parole Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 31 August 2023, by [section 6(a)](../2023/63-parole-amendment-act-2023.md#LMS894229) of the Parole Amendment Act 2023 (2023 No 63).
+
+</details>
+
+<a id="LMS905857"></a>
+
+#### 4 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Parole Amendment Act 2023](../2023/63-parole-amendment-act-2023.md#LMS894215)
+
+**programme condition** means a condition requiring an offender to participate in a programme to reduce the risk of further offending by the offender through the rehabilitation and reintegration of the offender (*see* [section 15(3)(b)](#DLM138471))
+
+**residential condition** means 1 or both of the following special conditions:
+
+- (a) a condition relating to an offender’s place of residence (*see* [section 15(3)(a)](#DLM138471)):
+- (b) a condition imposing residential restrictions (*see* [section 15(3)(ab)](#DLM138471)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 31 August 2023, by [section 6(a)](../2023/63-parole-amendment-act-2023.md#LMS894229) of the Parole Amendment Act 2023 (2023 No 63).
+
+</details>
+
+<a id="LMS905858"></a>
+
+#### 5 Validation of special conditions relating to programmes
+
+(1) This clause applies if,—
+
+- (a) before it commences,—
+  - (i) a sentencing court imposes (under [section 107IA](#DLM139632)), or the Board imposes (under [section 107K](#DLM139638)), on an offender who is subject to an extended supervision order the following special conditions:
+    - (A) a residential condition; and
+    - (B) a programme condition; and
+  - (ii) those special conditions have not expired or been discharged; and
+- (b) taken together, the special conditions require the offender to reside with, or result in the offender residing with, the provider of the programme in which the offender is required to participate.
+
+(2) Any programme condition referred to in subclause (1) that would have been determined as invalid under [section 107K(3)(bb)(ii)](#DLM139638) is to be treated as valid if it could have been validly imposed had the amendment Act been in force at the time it was imposed.
+
+(3) The programme condition is valid from when it was imposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 31 August 2023, by [section 6(a)](../2023/63-parole-amendment-act-2023.md#LMS894229) of the Parole Amendment Act 2023 (2023 No 63).
+
+</details>
+
+<a id="LMS905859"></a>
+
+#### 6 Validation of actions taken in respect of special conditions relating to programmes
+
+(1) An action taken by any person before this clause commences for the purpose of ensuring any programme condition referred to in [clause 5(1)](#LMS905858) was complied with is valid if the action could have been validly taken had the amendment Act been in force at the time the action was taken.
+
+(2) The action is valid from when it was taken.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 31 August 2023, by [section 6(a)](../2023/63-parole-amendment-act-2023.md#LMS894229) of the Parole Amendment Act 2023 (2023 No 63).
+
+</details>
+
 <a id="DLM140119"></a>
 
 ## Schedule 2 Amendments to other enactments
@@ -5245,6 +5355,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Parole Amendment Act 2023](../2023/63-parole-amendment-act-2023.md#LMS894215) (2023 No 63)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [sections 18–21](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560016)
 
