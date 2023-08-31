@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 31 August 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of November 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -368,74 +368,70 @@ This regulation applies to a document if it—
 
 #### 16 Territorial authorities adopting joint LAP
 
-Where 2 or more territorial authorities jointly produce a provisional LAP or jointly adopt an LAP, this Part applies as if they were a single territorial authority with a single district.
+Where 2 or more territorial authorities jointly produce an LAP or jointly adopt an LAP, this Part applies as if they were a single territorial authority with a single district.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 31 August 2023, by [section 21](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791401) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM5737100"></a>
 
-#### 17 Public notice of provisional LAP
+#### 17 Public notice of finalised LAP
 
-(1) A public notice of a provisional LAP given by a territorial authority under [section 80(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339562) of the Act must—
+(1) *\[Revoked\]*
 
-- (a) state that (except for the Police and the Medical Officer of Health) only people who made a submission on the draft policy can appeal against an element of the provisional LAP; and
-- (b) state that the only ground on which an element of the provisional LAP can be appealed against is that it is unreasonable in the light of the object of the Act.
-
-(2) If the provisional LAP has been developed by a single territorial authority, the notice—
+(2) If the finalised LAP has been developed by a single territorial authority, the public notice given by a territorial authority under [section 80(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339562) of the Act—
 
 - (a) must be published once in a newspaper that is—
   - (i) a daily newspaper circulating in the authority's district; or
   - (ii) another newspaper in the district with a circulation not less than that of a daily newspaper circulating in the district; and
-- (b) for as long as the provisional LAP is current, must also be published by being prominently displayed on the authority’s internet site.
+- (b) for as long as the LAP is current, must also be published by being prominently displayed on the authority’s internet site.
 
-(3) If the provisional LAP has been developed by 2 or more territorial authorities, the notice—
+(3) If the finalised LAP has been developed by 2 or more territorial authorities, the public notice given by a territorial authority under [section 80(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339562) of the Act—
 
 - (a) must be published once in a newspaper that is—
   - (i) a daily newspaper circulating in the districts of all the authorities; or
   - (ii) another newspaper in those districts with a circulation not less than that of a daily newspaper circulating in those districts; and
-- (b) for as long as the provisional LAP is current, must also be published by being prominently displayed on the internet sites of each of the authorities.
+- (b) for as long as the  LAP is current, must also be published by being prominently displayed on the internet sites of each of the authorities.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17 heading: amended, on 31 August 2023, by [section 22(1)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(1): revoked, on 31 August 2023, by [section 22(2)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(2): amended, on 31 August 2023, by [section 22(3)(a)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(2): amended, on 31 August 2023, by [section 22(3)(b)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(2)(b): amended, on 31 August 2023, by [section 22(4)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(3): amended, on 31 August 2023, by [section 22(5)(a)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(3): amended, on 31 August 2023, by [section 22(5)(b)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Regulation 17(3)(b): amended, on 31 August 2023, by [section 22(6)](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791402) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM5737101"></a>
 
 #### 18 Appeal against element of provisional LAP
 
-(1) An appeal under [section 81](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339563) of the Act must be made by sending a notice of appeal to the secretary of the licensing authority.
+<details><summary>Amendment history</summary>
 
-(2) The notice must—
+- Regulation 18: revoked, on 31 August 2023, by [section 23](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791403) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-- (a) be in writing; and
-- (b) state the full legal name, address for service, telephone number, and any email address of the appellant; and
-- (c) state the element of the provisional LAP appealed against and state why the element is unreasonable in the light of the object of the Act.
+</details>
 
-(3) The notice must be accompanied by—
-
-- (a) the prescribed fee; and
-- (b) a copy of the submission that the appellant made on the draft policy that became the provisional LAP.
-
-(4) However, if the appellant is the Police or a Medical Officer of Health, the appellant is exempt from—
-
-- (a) subclause (3)(a); and
-- (b) where the appellant did not make a submission on the relevant draft policy, subclause (3)(b).
-
-(5) Either before or immediately after the notice is sent to the secretary of the licensing authority, a copy must be sent to the territorial authority.
+*\[Revoked\]*
 
 <a id="DLM5737102"></a>
 
 #### 19 Public notice of adoption of LAP
 
-(1) A public notice of the adoption of a provisional LAP given by a territorial authority under [section 90(1)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339569) of the Act must state that the provisional LAP has been adopted and has therefore ceased to be provisional.
+<details><summary>Amendment history</summary>
 
-(2) If the provisional LAP has been adopted by a single territorial authority, the notice—
+- Regulation 19: revoked, on 31 August 2023, by [section 24](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836951) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-- (a) must be published at least twice in a newspaper that is—
-  - (i) a daily newspaper circulating in the authority's district; or
-  - (ii) another newspaper in the district with a circulation not less than that of a daily newspaper circulating in the district; and
-- (b) until the LAP adopted is in force, must also be published by being prominently displayed on the authority’s internet site.
+</details>
 
-(3) If the provisional LAP has been adopted by a 2 or more territorial authorities, the notice—
-
-- (a) must be published at least twice (at reasonable intervals) in a newspaper that is—
-  - (i) a daily newspaper circulating in the districts of all the authorities; or
-  - (ii) another newspaper circulating in those districts with a circulation not less than that of a daily newspaper circulating in those districts; and
-- (b) until the LAP adopted is in force, must also be published by being prominently displayed on the internet sites of each of the authorities.
+*\[Revoked\]*
 
 <a id="DLM5737103"></a>
 
@@ -2401,25 +2397,29 @@ We, being electors of the trust, request that a poll be held on the amalgamation
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 November 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Sale and Supply of Alcohol Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Sale and Supply of Alcohol Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60): [Part 2](../../../act/public/2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791405)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
