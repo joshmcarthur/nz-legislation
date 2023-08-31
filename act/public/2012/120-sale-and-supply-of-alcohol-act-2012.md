@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 18 December 2012
 
@@ -388,6 +388,11 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - (a) has the meaning given by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
 - (b) in relation to any premises, means the territorial authority within whose district the premises are situated
 
+**trade competitor** means a person who holds a licence of any type to sell alcohol regardless of—
+
+- (a) whether the person actually sells alcohol; or
+- (b) where the person sells alcohol
+
 **verified the customer's age** means, in a manner of a kind described by regulations made under this Act for the purposes of this definition, ascertained that the customer appears to be of or over the purchase age
 
 **wine**, except in [section 58(3)](#DLM3951532), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
@@ -411,6 +416,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - Section 5(1) **permitted trading hours** paragraph (c): inserted, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA club**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **trade competitor**: inserted, on 31 August 2023, by [section 4](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791374) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 5(1) **working day**: replaced, on 13 December 2016, by [section 4](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6964801) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 5(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
@@ -438,6 +444,18 @@ An example provided in this Act of the operation of a provision of an enactment�
 (1) To the extent that this Act makes provision to the effect that any person must or may record, register, or make or keep a record or register of, any information or matter, the person may instead record the information or matter electronically; and this Act must be interpreted accordingly.
 
 (2) Subsection (1) does not limit or affect any obligation under this Act to display a notice or sign.
+
+<a id="LMS906474"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS906542) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 31 August 2023, by [section 5](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791376) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM3339456"></a>
 
@@ -2071,77 +2089,77 @@ Two or more territorial authorities may adopt a single local alcohol policy for 
 
 <a id="DLM3951543"></a>
 
-#### 79 Territorial authority must produce provisional policy by consulting on draft policy using special consultative procedure
+#### 79 Territorial authority must consult on draft policy using special consultative procedure
 
-(1) If, after producing a draft policy under [section 78](#DLM3951542), a territorial authority continues to wish to have a local alcohol policy, it must produce a provisional policy by using the special consultative procedure to consult on the draft policy.
+(1) If, after producing a draft policy under [section 78](#DLM3951542), a territorial authority continues to wish to have a local alcohol policy, it must use the special consultative procedure to consult on the draft policy.
 
-(2) When producing a provisional policy, a territorial authority must have regard to the matters stated in [section 78(2)](#DLM3951542).
-
-<a id="DLM3339562"></a>
-
-#### 80 Territorial authority wishing to adopt provisional policy must give public notice
-
-(1) If, after producing a provisional policy under [section 79](#DLM3951543), a territorial authority continues to wish to have a local alcohol policy, it must then give public notice of—
-
-- (a) the provisional policy; and
-- (b) rights of appeal against it; and
-- (c) the ground on which an appeal may be made.
-
-(2) The public notice must be given in accordance with regulations made under this Act.
-
-<a id="DLM3339563"></a>
-
-#### 81 Right of appeal to licensing authority
-
-(1) A person or an agency that made submissions as part of the special consultative procedure on a draft local alcohol policy may, within 30 days of the public notification of the resulting provisional local alcohol policy, appeal to the licensing authority against any element of that provisional local alcohol policy.
-
-(2) The Police or a Medical Officer of Health may, within 30 days of the public notification of the resulting provisional local alcohol policy, appeal to the licensing authority against any element of that provisional local alcohol policy.
-
-(3) Except as provided in subsection (2), a person or agency that did not make submissions as part of the special consultative procedure on a draft local alcohol policy cannot appeal against any element of the resulting provisional local alcohol policy.
-
-(4) The only ground on which an element of the provisional policy can be appealed against is that it is unreasonable in the light of the object of this Act.
-
-(5) The appeal must be made in accordance with regulations made under this Act.
-
-(6) The territorial authority concerned is the respondent in an appeal under this section.
+(2) When amending a draft policy as a result of consultation, a territorial authority must have regard to the matters stated in [section 78(2)](#DLM3951542).
 
 <details><summary>Amendment history</summary>
 
-- Section 81(1): replaced, on 26 March 2015, by [section 4](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404808) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
-- Section 81(2): replaced, on 26 March 2015, by [section 4](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404808) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 79 heading: amended, on 31 August 2023, by [section 6(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791377) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 79(1): amended, on 31 August 2023, by [section 6(2)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791377) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 79(2): amended, on 31 August 2023, by [section 6(3)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791377) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="DLM3339562"></a>
+
+#### 80 Territorial authority must give public notice of finalised policy
+
+(1) If, after consulting under [section 79](#DLM3951543) and finalising a local alcohol policy, a territorial authority wishes to adopt the policy, it must give public notice of the policy.
+
+(2) The public notice must be given in accordance with regulations made under this Act.
+
+(3) Regulations prescribing the manner in which the public notice must be given may require publication of the whole of the local alcohol policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 80: replaced, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="DLM3339563"></a>
+
+#### 81 When local alcohol policy adopted
+
+A local alcohol policy—
+
+- (a) is adopted 30 days after the date on which it is publicly notified; but
+- (b) has no effect until it is brought into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: replaced, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
 </details>
 
 <a id="DLM3951544"></a>
 
-#### 82 Appeals to be dealt with in public
+#### 82 Territorial authority may discontinue development of local alcohol policy
 
-The licensing authority must deal with every appeal under [section 81](#DLM3339563) by way of public hearing (but may consider, and come to its decisions, in private).
-
-<a id="DLM3339564"></a>
-
-#### 83 Consideration of appeals by licensing authority
-
-(1) The licensing authority must dismiss an appeal against an element of a provisional local alcohol policy if it—
-
-- (a) is not satisfied that the element is unreasonable in the light of the object of this Act; or
-- (b) is satisfied that the appellant did not make submissions as part of the special consultative procedure on the draft local alcohol policy concerned.
-
-(2) The licensing authority must ask the territorial authority concerned to reconsider an element of a provisional local alcohol policy appealed against if it is satisfied that—
-
-- (a) the appellant made submissions as part of the special consultative procedure on the draft local alcohol policy concerned; and
-- (b) the element is unreasonable in the light of the object of this Act.
-
-(3) The licensing authority must notify the appellant and territorial authority of its decision.
-
-(4) The appellant has no right of appeal against the decision of the licensing authority.
-
-(5) Subsection (4) does not limit or affect the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104).
+A territorial authority may discontinue the development of a local alcohol policy at any time before it is adopted.
 
 <details><summary>Amendment history</summary>
 
-- Section 83(2): amended, on 26 March 2015, by [section 5](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404809) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
-- Section 83(5): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 82: replaced, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="DLM3339564"></a>
+
+#### 83 Territorial authority may recommence development of local alcohol policy
+
+(1) A territorial authority may recommence the development of a local alcohol policy that it has discontinued developing.
+
+(2) If a territorial authority recommences the development of a local alcohol policy, the territorial authority must consult as required under this Act as if it were developing a new local alcohol policy unless the territorial authority—
+
+- (a) has completed consultation on the local alcohol policy before its development was discontinued; and
+- (b) has recommenced the development of the local alcohol policy within 6 years of the date on which its consultation was completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 83: replaced, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
 </details>
 
@@ -2149,66 +2167,67 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 
 #### 84 Actions territorial authority may take if asked to reconsider element of provisional policy
 
-(1) If the licensing authority asks a territorial authority to reconsider an element of a provisional local alcohol policy, the territorial authority must—
+<details><summary>Amendment history</summary>
 
-- (a) resubmit the policy to the licensing authority with the element deleted; or
-- (b) resubmit the policy to the licensing authority with the element replaced with a new or amended element; or
-- (c) appeal to the High Court against the licensing authority's finding that the element is unreasonable in the light of the object of this Act; or
-- (d) abandon the provisional policy.
+- Section 84: repealed, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-(2) In an appeal to the High Court against the licensing authority's finding that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, every person who appealed to the licensing authority against the element is a respondent.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3339566"></a>
 
 #### 85 Effect of High Court decisions on appeal by territorial authority
 
-(1) If the High Court overturns the licensing authority's finding that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, the element stands as part of the policy.
+<details><summary>Amendment history</summary>
 
-(2) If the High Court upholds the licensing authority's finding that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, the territorial authority must—
+- Section 85: repealed, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-- (a) resubmit the policy to the licensing authority with the element deleted; or
-- (b) resubmit the policy to the licensing authority with the element replaced with a new or amended element; or
-- (c) abandon the provisional policy.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3339567"></a>
 
 #### 86 Effect of resubmission of provisional policy to licensing authority
 
-(1) The licensing authority must deal with the resubmission of a provisional local alcohol policy under [section 84(1)(b)](#DLM3339565) or [85(2)(b)](#DLM3339566) as if it were an appeal against every new or amended element that has replaced an earlier element appealed against; and [sections 81 to 85](#DLM3339563) apply accordingly.
+<details><summary>Amendment history</summary>
 
-(2) The licensing authority may deal with all or any part of the resubmission in private.
+- Section 86: repealed, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-(3) Subsection (2) overrides subsection (1) and [section 82](#DLM3951544).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3339568"></a>
 
 #### 87 When local alcohol policy adopted
 
-(1) If no appeal against any element of a provisional local alcohol policy is made earlier, the policy is adopted 30 days after its public notification.
+<details><summary>Amendment history</summary>
 
-(2) If appeals against elements of a provisional local alcohol policy have been made but they have all been dismissed by the licensing authority, the policy is adopted 30 days after the last of them is dismissed.
+- Section 87: repealed, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
-(3) If a provisional local alcohol policy has been resubmitted to the licensing authority under [section 84(1)(b)](#DLM3339565) or [85(2)(b)](#DLM3339566) and the licensing authority decides that it is satisfied that every element it asked the territorial authority to reconsider (other than an element in respect of which the High Court has overturned the licensing authority's finding that it is unreasonable in the light of the object of this Act) has been either deleted or replaced by a new or amended element that is not unreasonable in the light of the object of this Act, the resubmitted policy is adopted when the licensing authority makes its decision.
+</details>
 
-(4) If the High Court has overturned every finding of the licensing authority that an element of a provisional local alcohol policy is unreasonable in the light of the object of this Act, the policy is adopted when the High Court makes its decision.
-
-(5) A provisional local alcohol policy ceases to be provisional when it is adopted.
-
-(6) Even after it has been adopted, a local alcohol policy or amendment of a local alcohol policy has no effect until it is brought into force.
+*\[Repealed\]*
 
 <a id="DLM3951545"></a>
 
 #### 88 Territorial authority may discontinue development of local alcohol policy
 
-(1) A territorial authority may at any time before the adoption of a local alcohol policy discontinue its development.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) overrides [section 87(1) to (4)](#DLM3339568).
+- Section 88: repealed, on 31 August 2023, by [section 7](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791382) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3951546"></a>
 
 #### 89 Disallowance of local alcohol policy
 
-(1) Once a provisional local alcohol policy has been adopted and ceased to be provisional,—
+(1) If a local alcohol policy has been adopted,—
 
 - (a) any elements of it relating to maximum trading hours or a one-way-door policy must be treated as secondary legislation under [section 161A(2)](../2002/84-local-government-act-2002.md#LMS599195) of the Local Government Act 2002; and [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019 (which relates to disallowance) applies accordingly; but
 - (b) the rest of it must be treated as not being secondary legislation within the meaning of that Act.
@@ -2219,6 +2238,7 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1): amended, on 31 August 2023, by [section 8](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791383) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 89(1)(a): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2229,19 +2249,16 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 
 #### 90 When local alcohol policy is in force
 
-(1) Once a provisional local alcohol policy has been adopted and ceased to be provisional, the territorial authority concerned—
-
-- (a) must give public notice of its adoption; and
-- (b) may then bring it into force on a day stated by resolution.
+(1) If a local alcohol policy has been adopted, the territorial authority concerned may bring it into force on a day stated by resolution.
 
 (2) If subsection (6) applies to a local alcohol policy (or an amendment of a local alcohol policy),—
 
-- (a) the element or elements (or modification or modifications) by virtue of which that subsection applies must not be brought into effect under subsection (1)(b) on a day earlier than the day 3 months after the day on which public notice of its adoption was given; but
-- (b) the rest of the policy or amendment may be brought into effect under subsection (1)(b) on any day stated by resolution.
+- (a) the element or elements (or modification or modifications) by virtue of which that subsection applies must not be brought into effect under subsection (1) on a day earlier than the day 3 months after the day on which public notice of the policy is given (*see* [section 80](#DLM3339562)); but
+- (b) the rest of the policy or amendment may be brought into effect under subsection (1) on any day stated by resolution.
 
 (3) Subsection (2) overrides subsection (1).
 
-(4) Regulations prescribing the manner in which public notice of the adoption of a local alcohol policy must be given may require publication of the whole of a local alcohol policy adopted (or, in the case of an amendment of a local alcohol policy, the whole of the policy as amended).
+(4) *\[Repealed\]*
 
 (5) Promptly after adopting a local alcohol policy or an amendment of a local alcohol policy to which subsection (6) applies, the territorial authority must take all reasonably practicable steps to give licensees affected by an element by virtue of which the subsection applies written notice of the adoption of the policy or amendment, and a brief written description of the effect of the element.
 
@@ -2253,6 +2270,16 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 - (b) applies to an amendment of a local alcohol policy if—
   - (i) it modifies (in such a way as to change the maximum trading hours stated for licensed premises, or licensed premises of any kind) an element having the effect of stating maximum trading hours for licensed premises; or
   - (ii) it modifies (in such a way as to change the one-way door restriction stated for licensed premises, or licensed premises of any kind) an element having the effect of stating a one-way door restriction for licensed premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1): replaced, on 31 August 2023, by [section 9(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791384) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 90(2)(a): amended, on 31 August 2023, by [section 9(2)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791384) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 90(2)(a): amended, on 31 August 2023, by [section 9(3)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791384) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 90(2)(b): amended, on 31 August 2023, by [section 9(2)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791384) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 90(4): repealed, on 31 August 2023, by [section 9(4)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791384) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM4925323"></a>
 
@@ -2380,9 +2407,16 @@ An applicant for a licence must,—
 
 #### 102 Objections to applications
 
-(1) A person may object to the grant of a licence only if he or she has a greater interest in the application for the licence than the public generally.
+(1) Any person may object to an application for the grant of a licence, whether as an individual or as a representative of a group or an organisation.
 
-(2) An objection must be in writing and filed with the licensing committee within 15 working days after the first publication of the public notice of the making of the application.
+(1A) However,—
+
+- (a) a trade competitor may object to an application only if the trade competitor is directly affected by the application in a way that does not relate to—
+  - (i) trade competition; or
+  - (ii) the effects of trade competition; and
+- (b) a person may not object to an application if the person receives, or is likely to receive, direct or indirect help from a trade competitor to object to the application.
+
+(2) An objection must be in writing and filed with the licensing committee within 25 working days after the first publication of the public notice of the making of the application.
 
 (3) No objection may be made in relation to a matter other than a matter specified in [section 105](#DLM3339585).
 
@@ -2397,7 +2431,9 @@ An applicant for a licence must,—
 
 <details><summary>Amendment history</summary>
 
-- Section 102(1): amended, on 17 December 2016, by [section 88](../2016/104-statutes-amendment-act-2016.md#DLM6623879) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 102(1): replaced, on 31 August 2023, by [section 10(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791385) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 102(1A): inserted, on 31 August 2023, by [section 10(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791385) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 102(2): amended, on 31 August 2023, by [section 10(2)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791385) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 - Section 102(4): replaced, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
 - Section 102(4A): inserted, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
 
@@ -2728,7 +2764,14 @@ Any condition subject to which a licence is issued may do either or both of the 
 
 (3) The applicant must comply with the notification requirements in [section 101](#DLM3339580).
 
-(4) A person may object to the grant of the application if he or she has a greater interest in the application than the public generally.
+(4) Any person may object to the grant of the application, whether as an individual or as a representative of a group or an organisation.
+
+(4A) However,—
+
+- (a) a trade competitor may object to the grant only if the trade competitor is directly affected by the grant in a way that does not relate to—
+  - (i) trade competition; or
+  - (ii) the effects of trade competition; and
+- (b) a person may not object to the grant if the person receives, or is likely to receive, direct or indirect help from a trade competitor to object to the grant.
 
 (5) Every objection must comply with the requirements set out in [section 102(2) to (5)](#DLM3339581).
 
@@ -2737,6 +2780,13 @@ Any condition subject to which a licence is issued may do either or both of the 
 (7) In considering the application, the licensing authority or licensing committee concerned must have regard to any relevant matter that is specified in [section 105](#DLM3339585).
 
 (8) In deciding whether or not, or to what extent, to vary any conditions imposed on a licence, the licensing authority or licensing committee concerned must have regard to any inconsistency between the conditions as proposed to be varied and any relevant local alcohol policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 120(4): replaced, on 31 August 2023, by [section 11](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836960) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 120(4A): inserted, on 31 August 2023, by [section 11](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836960) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 ### Duration
 
@@ -2837,13 +2887,28 @@ The licensing authority or licensing committee concerned must not renew a licenc
 
 #### 128 Objections to renewal
 
-(1) A person may object to a renewal of a licence if he or she has a greater interest in the application than the public generally.
+(1) Any person may object to an application for the renewal of a licence, whether as an individual or as a representative of a group or an organisation.
 
-(2) Every objection must be in writing, and must be filed with the licensing committee within 15 working days after the first publication of the public notice of the making of the application.
+(1A) However,—
+
+- (a) a trade competitor may object to an application only if the trade competitor is directly affected by the application in a way that does not relate to—
+  - (i) trade competition; or
+  - (ii) the effects of trade competition; and
+- (b) a person may not object to an application if the person receives, or is likely to receive, direct or indirect help from a trade competitor to object to the application.
+
+(2) Every objection must be in writing, and must be filed with the licensing committee within 25 working days after the first publication of the public notice of the making of the application.
 
 (3) No objection may be made in relation to any matter other than those stated in [section 131](#DLM3339609).
 
 (4) The secretary must send a copy of every objection to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): replaced, on 31 August 2023, by [section 12(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791386) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 128(1A): inserted, on 31 August 2023, by [section 12(1)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791386) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 128(2): amended, on 31 August 2023, by [section 12(2)](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791386) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM3339606"></a>
 
@@ -2902,15 +2967,16 @@ The obligations of the secretary, Police, Medical Officer of Health, and inspect
 
 #### 133 Renewal of licences where relevant local alcohol policy exists
 
-(1) In considering whether to renew a licence, the licensing authority or licensing committee concerned must not take into account any inconsistency between a relevant local alcohol policy and—
+A licensing committee or the licensing authority may—
 
-- (a) the renewal of the licence; or
-- (b) the consequences of its renewal.
+- (a) decline to renew a licence if it considers that renewing the licence would be inconsistent with any policy set out in the relevant local alcohol policy relating to a matter specified in [section 77(1)(a) to (d)](#DLM3072303):
+- (b) impose conditions on any licence it renews if it considers that the renewal of the licence, or the consequences of the renewal of the licence, without those conditions would be inconsistent with the relevant local alcohol policy.
 
-(2) The licensing authority or licensing committee concerned may impose particular conditions on any licence it renews if—
+<details><summary>Amendment history</summary>
 
-- (a) there is any relevant local alcohol policy; and
-- (b) it considers that the renewal of the licence, or the consequences of the renewal of the licence, without those conditions imposed on it would be inconsistent with the policy.
+- Section 133: replaced, on 31 August 2023, by [section 13](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791388) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM3339612"></a>
 
@@ -3024,10 +3090,14 @@ An applicant for a special licence—
 
 #### 140 Objections to applications
 
-(1) A person may object to the grant of a special licence only if—
+(1) Any person may object to the grant of a special licence, whether as an individual or as a representative of a group or an organisation, but only if the secretary of the licensing committee concerned has under [section 139(b)](#DLM3339620) required the applicant to give notice of the application for the grant.
 
-- (a) he or she has a greater interest in the application for it than the public generally; and
-- (b) the secretary of the licensing committee concerned has under [section 139(b)](#DLM3339620) required the applicant to give notice of the application.
+(1A) However,—
+
+- (a) a trade competitor may object to the grant under subsection (1) only if the trade competitor is directly affected by the grant in a way that does not relate to—
+  - (i) trade competition; or
+  - (ii) the effects of trade competition; and
+- (b) a person may not object to the grant under subsection (1) if the person receives, or is likely to receive, direct or indirect help from a trade competitor to object to the grant.
 
 (2) An objection must be in writing, and filed with the licensing committee within any period the secretary requires after the applicant has complied with the requirement under [section 139(b)](#DLM3339620).
 
@@ -3036,6 +3106,13 @@ An applicant for a special licence—
 (4) The secretary must give a copy of every objection to the applicant.
 
 1989 No 63 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 140(1): replaced, on 31 August 2023, by [section 14](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836969) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 140(1A): inserted, on 31 August 2023, by [section 14](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836969) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM3339622"></a>
 
@@ -7858,6 +7935,94 @@ section 418(2)
 
 section 418(3)
 
+<a id="LMS906542"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#LMS906474)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 August 2023, by [section 19](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791398) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="LMS906534"></a>
+
+## Part 1 Provisions relating to this Act
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 August 2023, by [section 19](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791398) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+There are no transitional, savings, or related provisions in this Act as enacted, apart from those set out in [sections 406 to 415](#DLM4925352) (as they read on 18 December 2012).
+
+<a id="LMS906541"></a>
+
+## Part 2 Provisions relating to Sale and Supply of Alcohol (Community Participation) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 31 August 2023, by [section 19](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791398) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="LMS906539"></a>
+
+#### 1 Transitional provisions in respect of certain local alcohol policies
+
+**Interpretation**
+
+(1) In this clause,—
+
+**new rules** means this Act and the [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5736955), as in force on the commencement of this clause
+
+**old rules** means this Act and the [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5736955), as in force immediately before the commencement of this clause.
+
+**Draft local alcohol policies**
+
+(2) The new rules apply to a draft local alcohol policy in existence immediately before the commencement of this clause as if it were produced under [section 78](#DLM3951542) (as in force on the commencement of this clause).
+
+**Provisional local alcohol policies**
+
+(3) The old rules continue to apply to a provisional local alcohol policy in existence immediately before the commencement of this clause if an appeal has been made against any element of the policy under [section 81](#DLM3339563) (as in force immediately before the commencement of this clause).
+
+(4) The new rules apply to a provisional local alcohol policy in existence immediately before the commencement of this clause as if it were a draft local alcohol policy that has been consulted on under [section 79](#DLM3951543) (as in force on the commencement of this clause) and finalised, if no public notice of the policy has been given under [section 80(1)](#DLM3339562) (as in force immediately before the commencement of this clause).
+
+(5) The new rules apply to a provisional local alcohol policy in existence immediately before the commencement of this clause as if it were a finalised local alcohol policy in respect of which public notice has been given under [section 80](#DLM3339562) (as in force on the commencement of this clause), if the following conditions are met:
+
+- (a) public notice of the policy has been given under [section 80(1)](#DLM3339562) (as in force immediately before the commencement of this clause); and
+- (b) no appeal has been made against any element of the policy under [section 81](#DLM3339563) (as in force immediately before the commencement of this clause).
+
+**Adopted local alcohol policies**
+
+(6) The new rules apply to an adopted local alcohol policy in existence immediately before the commencement of this clause as if it were a local alcohol policy adopted under [section 81](#DLM3339563) (as in force on the commencement of this clause).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 August 2023, by [section 19](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791398) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
+<a id="LMS906540"></a>
+
+#### 2 Transitional provisions in respect of applications for licences
+
+(1) This clause applies to an application for a licence that is lodged before the commencement of this clause but not determined before that commencement.
+
+(2) If this clause applies,—
+
+- (a) in the case of proceedings begun before the commencement of this clause, the procedures specified in this Act immediately before the commencement of this clause continue to apply as if the [Sale and Supply of Alcohol (Community Participation) Amendment Act 2023](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791357) had not been enacted:
+- (b) in the case of proceedings not begun before the commencement of this clause, the procedures specified in this Act immediately after the commencement of this clause (as amended by the [Sale and Supply of Alcohol (Community Participation) Amendment Act 2023](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791357)) apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 31 August 2023, by [section 19](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791398) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
 <a id="DLM3340037"></a>
 
 ## Schedule 1 Existing licensing and community trusts
@@ -8375,7 +8540,7 @@ Definition of **occupier** in [regulation 28](https://github.com/joshmcarthur/nz
 | Sun 17 Sep, 3.45 NZST | Sat 16 Sep, 17.45 CEST | Wales v Portugal |
 | Sun 17 Sep, 7.00 NZST | Sat 16 Sep, 21.00 CEST | Ireland v Tonga |
 |  |  |  |
-| Mon 18, 1.00 NZST | Sun 17 Sep, 15.00 CEST | South Africa v Romania |
+| Mon 18 Sep, 1.00 NZST | Sun 17 Sep, 15.00 CEST | South Africa v Romania |
 | Mon 18 Sep, 3.45 NZST | Sun 17 Sep, 17.45 CEST | Australia v Fiji |
 | Mon 18 Sep, 7.00 NZST | Sun 17 Sep, 21.00 CEST | England v Japan |
 |  |  |  |
@@ -8478,6 +8643,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60): [Part 1](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791399)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
