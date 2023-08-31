@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 31 August 2023
 
 Anand Satyanand, Governor-General
 
@@ -201,7 +201,7 @@ The allowance for the purpose of [clause 3(1)(a)](../../../act/public/2011/4-leg
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 September 2013, by [regulation 4](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383815) of the Legal Services Amendment Regulations 2013 (SR 2013/309).
+- Heading: revoked, on 31 August 2023, by [section 16](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784893) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -209,73 +209,25 @@ The allowance for the purpose of [clause 3(1)(a)](../../../act/public/2011/4-leg
 
 #### 9A User charge
 
-(1) For the purposes of [section 18A](../../../act/public/2011/4-legal-services-act-2011.md#DLM5588311) of the Act, the amount of the user charge is,—
-
-- (a) before 1 January 2023, $43.48; and
-- (b) on and after 1 January 2023, $0.00.
-
-(2) Any user charge payable before 1 January 2023 and unpaid as of that date remains payable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9A: replaced, on 1 January 2023, by [regulation 7](../2022/300-legal-services-amendment-regulations-2022.md#LMS777827) of the Legal Services Amendment Regulations 2022 (SL 2022/300).
+- Regulation 9A: revoked, on 31 August 2023, by [section 16](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784893) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6642402"></a>
 
 #### 9B Exemption from user charge for proceedings relating to historical abuse
 
-(1) The following proceedings are exempt from the user charge payable under [section 18A](../../../act/public/2011/4-legal-services-act-2011.md#DLM5588311) of the Act:
-
-- (a) the proceedings described in subclause (2); and
-- (b) any appeals made in connection with those proceedings.
-
-(2) The proceedings referred to in subclause (1)(a) are proceedings commenced by an aided person against the Crown in respect of an incident, or an alleged incident, that—
-
-- (a) occurred before 1 July 1993; and
-- (b) involved the abuse (whether physical, sexual, or psychological) or ill-treatment of the aided person; and
-- (c) occurred while the aided person—
-  - (i) had a disability or was under 18; and
-  - (ii) was in the care of the Crown.
-
-(3) In this regulation,—
-
-**care of the Crown** means care provided under the direction or supervision of a specified agency in—
-
-- (a) a psychiatric hospital; or
-- (b) a hospital care institution as defined in [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
-- (c) an institution as defined in section 2 of the Child Welfare Act 1925; or
-- (d) a residence as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989; or
-- (e) a residential special school; or
-- (f) any other place—
-  - (i) defined or referred to in a repealed enactment and carrying a similar meaning to a place described in paragraphs (a) to (e); or
-  - (ii) that is otherwise closely associated with, or similar to, a place described in paragraphs (a) to (e)
-
-**disability** has the meaning given in [section 21(1)(h)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993
-
-**psychiatric hospital** means a hospital within the meaning of [section 2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
-
-**residential special school** means a special school established under [section 197](../../../act/public/2020/38-education-and-training-act-2020.md#LMS180401) of the Education and Training Act 2020 that has a boarding facility for students attending the school
-
-**specified agency** means—
-
-- (a) the Ministry of Education and the Ministry of Social Development; and
-- (b) any former government department that exercised substantially the same functions as a Ministry specified in paragraph (a) but operated under a different name; and
-- (c) a board constituted under [subpart 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020; and
-- (d) any of the following whose liabilities have since been transferred to the Crown under [section 28(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012:
-  - (i) a hospital board:
-  - (ii) an area health board:
-  - (iii) any other organisation.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9B: inserted, on 1 November 2015, by [regulation 4](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590675) of the Legal Services Amendment Regulations 2015 (LI 2015/224).
-- Regulation 9B(3) **care of the Crown** paragraph (d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Regulation 9B(3) **residential special school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Regulation 9B(3) **specified agency** paragraph (c): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9B: revoked, on 31 August 2023, by [section 16](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784893) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Revoked\]*
 
 ### Prescribed repayment amount
 
@@ -346,7 +298,7 @@ The following expenses are specified for the purposes of [section 33(d)](../../.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 September 2013, by [regulation 6](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383821) of the Legal Services Amendment Regulations 2013 (SR 2013/309).
+- Heading: revoked, on 31 August 2023, by [section 17](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784894) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -354,29 +306,25 @@ The following expenses are specified for the purposes of [section 33(d)](../../.
 
 #### 14 Interest rate
 
-(1) For the purposes of [section 40](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142859) of the Act, interest is payable any time before 1 January 2023 at the rate that, at that time, is the default public sector discount rate published by the Treasury as a percentage.
-
-(2) For the purposes of [section 40](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142859) of the Act, interest is payable any time on or after 1 January 2023 at the rate of 0.00%.
-
-(3) Any interest accrued on a legal aid debt before 1 January 2023 and unpaid as of that date remains payable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14: replaced, on 1 January 2023, by [regulation 8](../2022/300-legal-services-amendment-regulations-2022.md#LMS777829) of the Legal Services Amendment Regulations 2022 (SL 2022/300).
+- Regulation 14: revoked, on 31 August 2023, by [section 17](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784894) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5588517"></a>
 
 #### 14A Period during which interest accrues
 
-The period referred to in [section 40(2)](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142859) of the Act is the period commencing on the day that is 6 months after the date on which the debt is finally determined under [section 21](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142836) of the Act and ending when the debt has been repaid in full.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14A: inserted, on 2 September 2013, by [regulation 6](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383821) of the Legal Services Amendment Regulations 2013 (SR 2013/309).
+- Regulation 14A: revoked, on 31 August 2023, by [section 17](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784894) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Revoked\]*
 
 ### Victims' claims proceedings
 
@@ -688,13 +636,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../../../act/public/2023/61-legal-services-amendment-act-2023.md#LMS784895)
+
 [Legal Services Amendment Regulations 2022](../2022/300-legal-services-amendment-regulations-2022.md#LMS777814) (SL 2022/300)
-
-Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
-
-Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
-
-[Legal Services Amendment Regulations 2015](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590667) (LI 2015/224)
 
 [Legal Services Amendment Regulations 2013](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383808) (SR 2013/309)
 
