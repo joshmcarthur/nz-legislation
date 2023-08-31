@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2023-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 28 April 1986
 
@@ -619,6 +619,8 @@ Trade Practices Act 1974 s 4M (Aust)
 
 (3A) One of the members must be appointed by the Governor-General as Grocery Commissioner under [section 167](../2023/31-grocery-industry-competition-act-2023.md#LMS743892) of the Grocery Industry Competition Act 2023.
 
+(3B) One of the members must be appointed by the Governor-General as Water Services Commissioner under [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023.
+
 (4) The Minister must not recommend a person for appointment as a member under subsection (2) unless,—
 
 - (a) in the opinion of the Minister, that person is qualified for appointment, having regard to the functions of the Commission, by virtue of that person's knowledge of or experience in industry, commerce, economics, law, accountancy, public administration, or consumer affairs; and
@@ -632,6 +634,7 @@ Trade Practices Act 1974 s 4M (Aust)
 - Section 9(1): amended, on 5 May 2022, by [section 8(1)](../2022/11-commerce-amendment-act-2022.md#LMS412137) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 9(2): amended, on 5 May 2022, by [section 8(2)](../2022/11-commerce-amendment-act-2022.md#LMS412137) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 9(3A): inserted, on 10 July 2023, by [section 201](../2023/31-grocery-industry-competition-act-2023.md#LMS823748) of the Grocery Industry Competition Act 2023 (2023 No 31).
+- Section 9(3B): inserted, on 31 August 2023, by [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 
 </details>
 
@@ -10177,6 +10180,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54): [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md)
 
 Grocery Industry Competition Act 2023 (2023 No 31): [sections 200](../2023/31-grocery-industry-competition-act-2023.md#LMS823747), [201](../2023/31-grocery-industry-competition-act-2023.md#LMS823748)
 
