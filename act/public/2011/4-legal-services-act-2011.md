@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 31 August 2023
 
 **Assent:** 11 April 2011
 
@@ -209,8 +209,6 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **Tribunal** means the Legal Aid Tribunal established under [section 62](#DLM3142891)
 
-**user charge** means the amount that aided persons are required to pay by [section 18A](#DLM5588311)
-
 **victim**—
 
 - (a) means—
@@ -252,7 +250,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - Section 4(1) **specified application** paragraph (cb): inserted, on 20 December 2019, by [section 37(2)](../2019/79-terrorism-suppression-control-orders-act-2019.md#LMS294033) of the Terrorism Suppression (Control Orders) Act 2019 (2019 No 79).
 - Section 4(1) **specified application** paragraph (f)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **specified application** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 4(1) **user charge**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 4(1) **user charge**: repealed, on 31 August 2023, by [section 4](../2023/61-legal-services-amendment-act-2023.md#LMS784877) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -742,28 +740,13 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 #### 18A User charge payable by aided person
 
-(1) Every grant of legal aid for a civil matter, other than a grant to which subsection (4) applies, is subject to the condition that the aided person pay a user charge of the prescribed amount to the lead provider.
-
-(2) The condition relating to the user charge is satisfied once the user charge is paid and no further user charges are payable in respect of the grant to which the condition attaches.
-
-(3) The lead provider is authorised to receive the user charge from, or on behalf of, the aided person and may—
-
-- (a) decline to provide any services under the grant of legal aid until the user charge under subsection (1) is paid; or
-- (b) if the user charge has not been paid but any services of that kind have been provided, recover the user charge from the aided person.
-
-(4) This section does not apply to—
-
-- (a) a grant of legal aid made on a specified application; or
-- (b) an application for legal aid by a person of a class specified in regulations as exempted from the application of this section; or
-- (c) an application for legal aid in respect of a proceeding of a class specified in regulations as exempted from the application of this section.
-
-(5) A grant of legal aid is also within subsection (4) if it is made on an application for matters referred to in that subsection as well as for other matters.
-
 <details><summary>Amendment history</summary>
 
-- Section 18A: inserted, on 2 September 2013, by [section 10](../2013/43-legal-services-amendment-act-2013.md#DLM3935442) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 18A: repealed, on 31 August 2023, by [section 5](../2023/61-legal-services-amendment-act-2023.md#LMS784878) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3142833"></a>
 
@@ -1069,7 +1052,7 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 
 - (a) the amount of interim repayments outstanding (if any); and
 - (b) if the proceedings have concluded, the amount of repayment payable (if any), determined in accordance with [section 21](#DLM3142836); and
-- (c) any interest payable under [section 40](#DLM3142859) in accordance with regulations; and
+- (c) *\[Repealed\]*
 - (d) the amount of any expense reasonably incurred by the Commissioner for the purpose of enforcing or securing a debt payable to the Commissioner by the aided person, but only if the expense is of a kind specified by the regulations for the purposes of this paragraph.
 
 2000 No 42 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
@@ -1078,7 +1061,7 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 
 - Section 33: amended, on 2 September 2013, by [section 11(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935444) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 33(b): amended, on 2 September 2013, by [section 11(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935444) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 33(c): inserted, on 2 September 2013, by [section 11(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935444) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 33(c): repealed, on 31 August 2023, by [section 9](../2023/61-legal-services-amendment-act-2023.md#LMS784883) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 33(d): inserted, on 2 September 2013, by [section 11(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935444) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -1220,28 +1203,13 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 
 #### 40 Interest on unpaid legal aid debt
 
-(1) Subsection (2) applies to any amount that is payable in respect of a grant of legal aid made on or after the commencement of this section (as substituted by [section 13](../2013/43-legal-services-amendment-act-2013.md#DLM3935445) of the Legal Services Amendment Act 2013).
-
-(2) An aided person must pay the Commissioner interest, calculated in accordance with, and at the rate or rates prescribed by, the regulations on any debt that is owed, during any period specified in the regulations, by the aided person to the Commissioner in respect of a grant of legal aid.
-
-(3) Subsection (4) applies to a debt (a **prior debt**) that is owed by an aided person to the Commissioner in respect of a grant of legal aid made before the commencement of this section (as substituted by the [Legal Services Amendment Act 2013](../2013/43-legal-services-amendment-act-2013.md#DLM3935402)).
-
-(4) The Commissioner may, by written notice, require the aided person to pay interest in respect of the prior debt (whether or not the person is in default), and then, as from the date stated in the notice for the purpose, subsection (2) applies to the person and to the prior debt.
-
-(5) Despite subsection (2), interest is not payable—
-
-- (a) on any interim repayment; or
-- (b) unless the regulations otherwise provide, on any interest.
-
-(6) The interest must be calculated and paid in accordance with the regulations.
-
-(7) Subsection (4) does not affect any subsisting requirement under [section 40(1)](#DLM3142859) (as in force before the commencement of [section 13](../2013/43-legal-services-amendment-act-2013.md#DLM3935445) of the Legal Services Amendment Act 2013).
-
 <details><summary>Amendment history</summary>
 
-- Section 40: replaced, on 2 September 2013, by [section 13](../2013/43-legal-services-amendment-act-2013.md#DLM3935445) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 40: repealed, on 31 August 2023, by [section 10](../2023/61-legal-services-amendment-act-2023.md#LMS784884) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3142860"></a>
 
@@ -1536,7 +1504,7 @@ The provisions of [section 115](#DLM3142963) apply to a deduction notice given t
 
 #### 43 Commissioner may write off amounts payable
 
-(1) The Commissioner may write off all or any part of any repayment, interim repayment, interest, or any other debt payable to the Commissioner by an aided person in any of the following circumstances:
+(1) The Commissioner may write off all or any part of any repayment, interim repayment, or any other debt payable to the Commissioner by an aided person in any of the following circumstances:
 
 - (a) the enforcement of the debt would, in the opinion of the Commissioner, cause serious hardship to the aided person:
 - (b) the cost to the Commissioner of enforcing the debt is likely to exceed the amount of the debt that is likely to be repaid:
@@ -1554,6 +1522,12 @@ The provisions of [section 115](#DLM3142963) apply to a deduction notice given t
 
 2000 No 42 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 31 August 2023, by [section 11](../2023/61-legal-services-amendment-act-2023.md#LMS784885) of the Legal Services Amendment Act 2023 (2023 No 61).
+
+</details>
+
 <a id="DLM3142865"></a>
 
 #### 44 Commissioner to refund excess payments
@@ -1563,13 +1537,13 @@ The provisions of [section 115](#DLM3142963) apply to a deduction notice given t
 - (a) more than the aided person is or was required to pay; or
 - (b) more than the cost of services.
 
-(2) In assessing the cost of services for the purposes of subsection (1)(b), any interest paid under [section 40](#DLM3142859) must be disregarded.
+(2) *\[Repealed\]*
 
 2000 No 42 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 44(2): inserted, on 2 September 2013, by [section 15](../2013/43-legal-services-amendment-act-2013.md#DLM3935447) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 44(2): repealed, on 31 August 2023, by [section 12](../2023/61-legal-services-amendment-act-2023.md#LMS784886) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -2676,7 +2650,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 
 (2) A claim for payment must show—
 
-- (a) the fees claimed by, or the charges attributable to, the lead provider, less the user charge required to be paid by the aided person; and
+- (a) the fees claimed by, or the charges attributable to, the lead provider; and
 - (b) the fees claimed by, or the charges attributable to, any other provider who acted on the matter; and
 - (c) the disbursements claimed by the lead provider and any other provider who acted on the matter.
 
@@ -2684,7 +2658,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 
 <details><summary>Amendment history</summary>
 
-- Section 97(2)(a): amended, on 2 September 2013, by [section 21](../2013/43-legal-services-amendment-act-2013.md#DLM3935453) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 97(2)(a): replaced, on 31 August 2023, by [section 6](../2023/61-legal-services-amendment-act-2023.md#LMS784879) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -2719,7 +2693,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 - (b) where a claim or part of a claim is for, or is determined by the Commissioner to be for, work of a kind for which a fee is prescribed by regulations pursuant to [section 114(1)(ca)](#DLM3142961) or authorised pursuant to section 114(1)(cc), so much of that claim as exceeds the fee so prescribed or authorised; and
 - (c) any claim to the extent to which it is for a disbursement of a type not approved for payment by the Commissioner; and
 - (d) any claim or any part of a claim that has been determined to be excessive or inaccurate by an examination under subsection (2); and
-- (e) if the user charge has not been paid by the aided person, an amount of the claim that is the equivalent of that charge.
+- (e) *\[Repealed\]*
 
 (5) The Commissioner may decline any claim that was not made in accordance with the time frame referred to in [section 98](#DLM3142941).
 
@@ -2728,6 +2702,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 <details><summary>Amendment history</summary>
 
 - Section 99(4): replaced, on 2 September 2013, by [section 22](../2013/43-legal-services-amendment-act-2013.md#DLM4942405) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 99(4)(e): repealed, on 31 August 2023, by [section 7](../2023/61-legal-services-amendment-act-2023.md#LMS784880) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 99(5): inserted, on 2 September 2013, by [section 22](../2013/43-legal-services-amendment-act-2013.md#DLM4942405) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -3005,7 +2980,7 @@ Every provider or former provider commits an offence and is liable on conviction
   - (i) prescribing maximum levels of income and disposable capital:
   - (ii) prescribing a method of assessing financial means:
 - (e) prescribing allowances for use in calculating a person's disposable capital:
-- (ea) prescribing the amount of the user charge, including different amounts for user charges relating to different classes of proceeding:
+- (ea) *\[Repealed\]*
 - (f) prescribing deductions that may be made from the cost of services for the purpose of determining the repayment payable by an aided person under a grant of legal aid:
 - (g) prescribing the manner in which applications for, and grants of, legal aid in respect of minors, and other people with special requirements, are to be dealt with:
 - (h) making provision, in respect of the calculation of the income, disposable capital, or capital of an applicant for legal aid, for all or any of the following:
@@ -3017,13 +2992,13 @@ Every provider or former provider commits an offence and is liable on conviction
 - (i) prescribing matters relating to the way in which the Commissioner administers charges, including prescribing maximum rates of interest that may be charged:
 - (ia) specifying kinds of expenses or payments for the purposes of [section 33(d)](#DLM3142852):
 - (j) prescribing amounts or methods for calculating the cost of services:
-- (k) prescribing the way or ways in which the interest under [section 40](#DLM3142859) is to be calculated and, in particular and without limitation, the rate or rates of interest, the periods during which interest accrues, and the circumstances in which, and the intervals at which, interest is compounded:
+- (k) *\[Repealed\]*
 - (l) increasing, or prescribing a method for increasing, the maximum amount of income or disposable capital for the purposes of determining a person's eligibility for legal aid:
 - (m) adjusting, or prescribing a method for adjusting, the maximum amount of repayments for the purposes of [section 20](#DLM3142835):
 - (n) prescribing the information that must be contained in a report of the Waitangi Tribunal under [section 49](#DLM3142874):
 - (o) exempting, in accordance with subsection (8), any specified class or classes of person or proceeding from the application of—
   - (i) [section 10(2) and (4)(a) and (b)](#DLM3142821):
-  - (ii) [section 18](#DLM3142832) or [18A](#DLM5588311):
+  - (ii) [section 18](#DLM3142832):
 - (p) in relation to an approval to provide legal aid services or specified legal services,—
   - (i) prescribing the criteria that must be met by a person applying for approval:
   - (ii) prescribing the conditions that the Secretary may impose on an approval:
@@ -3041,7 +3016,7 @@ Every provider or former provider commits an offence and is liable on conviction
 
 **Regulations prescribing amounts**
 
-(2) When prescribing amounts, or methods of calculating amounts, including the calculation of interest, regulations made under this section may—
+(2) When prescribing amounts, or methods of calculating amounts, regulations made under this section may—
 
 - (a) distinguish between applicants for legal aid on any grounds, for example, the type of proceedings to which the application relates, or the level of income or disposable capital of the applicant; or
 - (b) distinguish between aided persons on any grounds, for example, the type of proceedings to which the grant relates, or the level of income, disposable capital, or capital of the aided person.
@@ -3097,15 +3072,15 @@ Every provider or former provider commits an offence and is liable on conviction
 - Section 114(1)(cb): inserted, on 2 September 2013, by [section 24(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)(cc): inserted, on 2 September 2013, by [section 24(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(1)(cd): inserted, on 2 September 2013, by [section 24(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(ea): inserted, on 2 September 2013, by [section 24(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(ea): repealed, on 31 August 2023, by [section 8](../2023/61-legal-services-amendment-act-2023.md#LMS784881) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(1)(ia): inserted, on 2 September 2013, by [section 24(3)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(k): replaced, on 2 September 2013, by [section 24(4)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(o)(ii): amended, on 2 September 2013, by [section 24(5)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)(k): repealed, on 31 August 2023, by [section 13(1)](../2023/61-legal-services-amendment-act-2023.md#LMS784887) of the Legal Services Amendment Act 2023 (2023 No 61).
+- Section 114(1)(o)(ii): amended, on 31 August 2023, by [section 13(2)](../2023/61-legal-services-amendment-act-2023.md#LMS784887) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(1)(s): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)(t): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)(u): repealed, on 24 October 2019, by [section 79](../2019/56-statutes-amendment-act-2019.md#LMS59005) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 114(1)(w): replaced, on 2 September 2013, by [section 24(6)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(2): amended, on 2 September 2013, by [section 24(7)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(2): amended, on 31 August 2023, by [section 13(3)](../2023/61-legal-services-amendment-act-2023.md#LMS784887) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 114(5): repealed, on 2 September 2013, by [section 24(8)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(6): repealed, on 2 September 2013, by [section 24(8)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(7): repealed, on 2 September 2013, by [section 24(8)](../2013/43-legal-services-amendment-act-2013.md#DLM3935456) of the Legal Services Amendment Act 2013 (2013 No 43).
@@ -3593,6 +3568,76 @@ Legal aid may be granted under section 7 in respect of pending proceedings even 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 1 July 2020, by [section 10](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344723) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
+
+</details>
+
+<a id="LMS906504"></a>
+
+## Part 2 Provisions relating to Legal Services Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 31 August 2023, by [section 14(a)](../2023/61-legal-services-amendment-act-2023.md#LMS784889) of the Legal Services Amendment Act 2023 (2023 No 61).
+
+</details>
+
+<a id="LMS906501"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**2023 Act** means the [Legal Services Amendment Act 2023](../2023/61-legal-services-amendment-act-2023.md#LMS784864)
+
+**commencement date** means the date on which the 2023 Act comes into force
+
+**legal aid debt** means a debt owed to the Commissioner in respect of a grant of legal aid.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 31 August 2023, by [section 14(a)](../2023/61-legal-services-amendment-act-2023.md#LMS784889) of the Legal Services Amendment Act 2023 (2023 No 61).
+
+</details>
+
+<a id="LMS906502"></a>
+
+#### 4 User charge
+
+(1) This clause applies in respect of a grant of legal aid for a civil matter that immediately before the commencement date was subject to the condition in [section 18A(1)](#DLM5588311) (that the aided person pay a user charge of the prescribed amount to the lead provider).
+
+(2) On and after the commencement date,—
+
+- (a) the grant of legal aid continues to be subject to the condition as if [section 18A(1)](#DLM5588311) had not been repealed by the 2023 Act; and
+- (b) the following provisions, as in force immediately before the commencement date, continue to apply as if the 2023 Act had not been enacted:
+  - (i) [section 18A(2) and (3)](#DLM5588311):
+  - (ii) [section 97(2)(a)](#DLM3142940):
+  - (iii) [section 99(4)(e)](#DLM3142942):
+  - (iv) [regulation 9A](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md#DLM5588501) of the Legal Services Regulations 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 31 August 2023, by [section 14(a)](../2023/61-legal-services-amendment-act-2023.md#LMS784889) of the Legal Services Amendment Act 2023 (2023 No 61).
+
+</details>
+
+<a id="LMS906503"></a>
+
+#### 5 Interest on unpaid legal aid debt
+
+(1) This clause applies in respect of any interest on a legal aid debt that immediately before the commencement date was payable by an aided person to the Commissioner under [section 40](#DLM3142859).
+
+(2) On and after the commencement date,—
+
+- (a) the interest continues to be payable by the aided person as if [section 40](#DLM3142859) had not been repealed by the 2023 Act; and
+- (b) the following provisions, as in force immediately before the commencement date, continue to apply as if the 2023 Act had not been enacted:
+  - (i) [section 33(c)](#DLM3142852):
+  - (ii) [section 43(1)](#DLM3142863):
+  - (iii) [section 44(2)](#DLM3142865):
+  - (iv) [regulations 14](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md#DLM3743627) and [14A](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md#DLM5588517) of the Legal Services Regulations 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 31 August 2023, by [section 14(a)](../2023/61-legal-services-amendment-act-2023.md#LMS784889) of the Legal Services Amendment Act 2023 (2023 No 61).
 
 </details>
 
@@ -4233,6 +4278,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../2023/61-legal-services-amendment-act-2023.md#LMS784895)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
