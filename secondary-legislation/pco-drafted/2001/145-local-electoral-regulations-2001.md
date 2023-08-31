@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2019
+**Version as at:** 31 August 2023
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 25th day of June 2001
 
 Present: <br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -965,11 +965,19 @@ The electoral officer must process voting documents as soon as practicable after
 
 (4) The determination under subclause (3) must be made using all votes.
 
-(5) If, in acting under subclause (3), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
+(5) The electoral officer must determine by lot which candidate is to be declared elected if,—
+
+- (a) when acting under subclause (3), the electoral officer determines that there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected; and
+- (b) after a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act has been completed, there is still an equality of votes between candidates; and
+- (c) 2 or more of those candidates have not withdrawn as candidates for election under [section 92B](../../../act/public/2001/35-local-electoral-act-2001.md#LMS907007) of the Act.
+
+(6) If the electoral officer makes a determination under subclause (5), the electoral officer must give an amended declaration under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act of the result of the election.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 58: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 58(5): replaced, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Regulation 58(6): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1052,6 +1060,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
+  - (iia) whether the electoral officer applied for a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act; and
   - (iii) the number of votes for each candidate; and
   - (iv) the candidates who are declared to be elected; and
   - (v) the number of blank votes recorded; and
@@ -1060,6 +1069,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 <details><summary>Amendment history</summary>
 
 - Regulation 62: substituted, on 1 January 2004, by [regulation 13](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237957) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 62(b)(iia): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1122,6 +1132,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 (1) When all voting documents have been dealt with as described in [regulation 65](#DLM55683), the electoral officer must prepare and sign a certificate that states—
 
 - (a) the total number of voting documents (including special voting documents) used at the election (other than spoilt voting documents); and
+- (aa) whether the electoral officer applied for a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act; and
 - (b) the total number of votes received by each candidate; and
 - (c) the names of the successful candidates; and
 - (d) the number of informal votes recorded; and
@@ -1132,6 +1143,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 <details><summary>Amendment history</summary>
 
 - Regulation 66(1): amended, on 1 January 2004, by [regulation 16(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 66(1)(aa): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Regulation 66(1)(d): amended, on 13 December 2002, by [regulation 13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 - Regulation 66(1)(e): added, on 13 December 2002, by [regulation 13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 - Regulation 66(2): revoked, on 1 January 2004, by [regulation 16(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
@@ -1282,11 +1294,19 @@ The electoral officer must process voting documents as soon as practicable after
 
 (4) The determination under subclause (3) must be made using all votes.
 
-(5) If, in acting under subclause (3), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
+(5) The electoral officer must determine by lot which candidate is to be declared elected if,—
+
+- (a) when acting under subclause (3), the electoral officer determines that there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected; and
+- (b) after a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act has been completed, there is still an equality of votes between candidates; and
+- (c) 2 or more of those candidates have not withdrawn as candidates for election under [section 92B](../../../act/public/2001/35-local-electoral-act-2001.md#LMS907007) of the Act.
+
+(6) If the electoral officer makes a determination under subclause (5), the electoral officer must give an amended declaration under [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the result of the election.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 79: substituted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 79(5): replaced, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
+- Regulation 79(6): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1369,6 +1389,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
+  - (iia) whether the electoral officer applied for a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act; and
   - (iii) the number of votes for each candidate; and
   - (iv) the candidates who are declared to be elected; and
   - (v) the number of blank votes recorded; and
@@ -1377,6 +1398,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 <details><summary>Amendment history</summary>
 
 - Regulation 81: substituted, on 1 January 2004, by [regulation 21](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237971) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 81(b)(iia): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 
 </details>
 
@@ -1430,6 +1452,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 (1) When all voting documents have been dealt with as described in [regulation 83](#DLM56231), the electoral officer must prepare and sign a certificate that states—
 
 - (a) the total number of voting documents (including special voting documents) used at the election (other than spoilt voting documents); and
+- (aa) whether the electoral officer applied for a recount under [section 90A](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906931) of the Act; and
 - (b) the total number of votes received by each candidate; and
 - (c) the names of the successful candidates; and
 - (d) the number of informal votes recorded; and
@@ -1440,6 +1463,7 @@ For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act
 <details><summary>Amendment history</summary>
 
 - Regulation 84(1): amended, on 1 January 2004, by [regulation 24(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 84(1)(aa): inserted, on 31 August 2023, by [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818) of the Local Government Electoral Legislation Act 2023 (2023 No 57).
 - Regulation 84(1)(d): amended, on 13 December 2002, by [regulation 18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 - Regulation 84(1)(e): added, on 13 December 2002, by [regulation 18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 - Regulation 84(2): revoked, on 1 January 2004, by [regulation 24(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
@@ -3380,25 +3404,29 @@ I declare the properties listed above are the only properties in respect of whic
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 June 2001.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Electoral Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Local Electoral Regulations 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Local Government Electoral Legislation Act 2023 (2023 No 57): [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818)
 
 Local Electoral Matters Act 2019 (2019 No 7): [section 14](../../../act/public/2019/7-local-electoral-matters-act-2019.md#LMS31186)
 
