@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Gambling (Harm Prevention and Minimisation) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/276/en/2023-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 September 2023
 
 Silvia Cartwright, Governor-General
 
@@ -61,6 +61,11 @@ These regulations are the Gambling (Harm Prevention and Minimisation) Regulation
 
 **Act** means the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)
 
+**gambling area sweep**, in relation to a class 4 venue, means the physical observation of a place where gaming machines are located to—
+
+- (a) observe player behaviour; and
+- (b) monitor for signs of harm, including those described in the [Schedule](#LMS906813)
+
 **gaming machine jackpot** means an accumulated prize amount that is generated from a linked series of gaming machines
 
 **new gaming machine** means a new gaming machine that was purchased by the holder of a class 4 operator’s licence or casino operator’s licence on or after 1 October 2005
@@ -75,6 +80,12 @@ These regulations are the Gambling (Harm Prevention and Minimisation) Regulation
 - (b) includes any feature of the gaming machine that is triggered by the wagering of the credits, unless all winning credits are transferred to the player’s credit meter before the feature is activated.
 
 (2) In these regulations, a term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **gambling area sweep**: inserted, on 1 September 2023, by [regulation 6](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839237) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+
+</details>
 
 ### Restrictions on venues
 
@@ -216,27 +227,85 @@ The holder of a class 4 venue licence or casino operator’s licence must, at a 
 
 #### 12 Requirement to provide problem gambling awareness training
 
-(1) The holder of a class 4 venue licence or casino operator’s licence must, in relation to a venue at which it conducts gambling, provide problem gambling awareness training—
+(1) The holder of a class 4 venue licence or casino operator’s licence must, in relation to a venue at which it conducts gambling,—
 
-- (a) in the case of a class 4 venue, to the venue manager and any other venue personnel so as to ensure that there is always a trained person at the venue when class 4 gambling is available:
-- (b) in the case of a casino venue, the manager of the venue and any employee of the venue who is in direct contact with players in the course of his or her duties at the venue.
+- (a) provide problem gambling awareness training, in the case of a class 4 venue, to the venue manager and any other venue personnel so as to ensure that there is always a trained person at the venue when class 4 gambling is available:
+- (b) provide problem gambling awareness training, in the case of a casino venue, to the manager of the venue and any employee of the venue who is in direct contact with players in the course of their duties at the venue.
 
-(2) As a minimum, the training referred to in subclause (1) must enable the manager or employee to whom the training has been provided to—
+(1A) As a minimum, the training referred to in subclause (1)(a) must enable the venue manager or venue personnel to whom the training has been provided to—
+
+- (a) approach a player that the venue manager or venue personnel have reasonable grounds to believe may be experiencing difficulties relating to gambling; and
+- (b) provide information to a player about the characteristics of problem gambling (including recognised signs of problem gambling); and
+- (c) provide information to a player about the potential dangers of problem gambling; and
+- (d) provide information to a player about how to access problem gambling services; and
+- (e) remind a player that the venue manager or a person acting on the manager’s behalf may identify a person who they have reasonable grounds to believe is a problem gambler and exclude the player from the gambling area of the venue for up to 2 years; and
+- (f) remind a player that they can identify themselves as a problem gambler and request that the venue manager or a person acting on the manager’s behalf exclude them from the gambling area of the venue for up to 2 years; and
+- (g) monitor for signs of harm, including through conducting gambling area sweeps.
+
+(1B) As a minimum, the training referred to in subclause (1)(a) must include—
+
+- (a) practical and interactive sessions on—
+  - (i) interacting with players to gain familiarity and build rapport with them; and
+  - (ii) initiating conversations with a player who may be experiencing harm; and
+  - (iii) how to interact with a player who is distressed or agitated; and
+  - (iv) how venue personnel can support problem gamblers through the exclusion process, including how to start conversations with players about the exclusion process and how players can access multi-venue exclusion; and
+- (b) the following information:
+  - (i) information about identifying the signs of harm (including those described in the Schedule):
+  - (ii) basic information about how gaming machines work, including why they can be addictive:
+  - (iii) first-hand accounts (which may be pre-recorded) from people who have experienced or been affected by harm:
+  - (iv) information about the types of harm:
+  - (v) information about local and national problem gambling services and other organisations that can provide support to people affected by harm:
+  - (vi) information about what harm resources are available to support venue managers or venue personnel to help prevent and minimise harm:
+  - (vii) the procedure for self-exclusion and venue-initiated exclusion, including when it is appropriate for the venue manager or a person acting on their behalf to consider excluding an individual; and
+- (c) guidance on the following matters:
+  - (i) how to maintain records to ensure that information is retained so that actual or potential problem gamblers can be identified, and obligations under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) can be complied with:
+  - (ii) how to conduct gambling area sweeps.
+
+(2) As a minimum, the training referred to in subclause (1)(b) must enable the manager or employee to whom the training has been provided to—
 
 - (a) approach a player that the manager or employee has reasonable grounds to believe may be experiencing difficulties related to gambling:
 - (b) provide information to a player about the characteristics of problem gambling (including recognised signs of problem gambling):
 - (c) provide information to a player about the potential dangers of problem gambling:
 - (d) provide information to a player about how to access problem gambling services:
-- (e) remind a player that the venue manager or the holder of a casino operator’s licence (as the case may be) may identify a person that the manager or operator has reasonable grounds to believe is a problem gambler and ban the player from the gambling area of the venue concerned for up to 2 years:
-- (f) remind a player that he or she can identify himself or herself as a problem gambler and request that the venue manager or casino operator (as the case may be) exclude the player from the gambling area of the venue for up to 2 years.
+- (e) remind a player that the the holder of a casino operator’s licence (as the case may be) may identify a person that the operator has reasonable grounds to believe is a problem gambler and ban the player from the gambling area of the venue concerned for up to 2 years:
+- (f) remind a player that he or she can identify himself or herself as a problem gambler and request that the casino operator (as the case may be) exclude the player from the gambling area of the venue for up to 2 years.
 
 (3) The holder of a class 4 venue licence must ensure that an employee who has received problem gambling awareness training is present at the class 4 venue at all times when gambling activities are available to players.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1): replaced, on 1 September 2023, by [regulation 7(1)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+- Regulation 12(1A): inserted, on 1 September 2023, by [regulation 7(1)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+- Regulation 12(1B): inserted, on 1 September 2023, by [regulation 7(1)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+- Regulation 12(2): amended, on 1 September 2023, by [regulation 7(2)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
 - Regulation 12(2)(c): amended, on 3 March 2015, by [section 131(2)](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1328613) of the Gambling Amendment Act 2015 (2015 No 3).
+- Regulation 12(2)(e): amended, on 1 September 2023, by [regulation 7(3)(a)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+- Regulation 12(2)(e): amended, on 1 September 2023, by [regulation 7(3)(b)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+- Regulation 12(2)(f): amended, on 1 September 2023, by [regulation 7(4)](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839238) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
 
 </details>
+
+<a id="LMS906813"></a>
+
+## Schedule Signs of harm
+
+[r 3](#DLM283939)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 1 September 2023, by [regulation 8](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839239) of the Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82).
+
+</details>
+
+For the purposes of these regulations, the **signs of harm** include (without limitation) the following:
+
+- (a) withdrawing, or attempting to withdraw, cash from an automatic teller machine or EFTPOS device on 2 or more occasions in 1 day to use for gambling at the venue:
+- (b) gambling during 9 or more consecutive gambling area sweeps:
+- (c) attempting to borrow money from venue personnel or other venue customers to use for gambling:
+- (d) leaving children in a car or otherwise unattended at the venue:
+- (e) waiting to gamble as soon as the venue opens:
+- (f) refusing to stop gambling at the venue when the venue is closing, or otherwise appearing unable to stop gambling:
+- (g) appearing visibly distressed or angry either during or after gambling (for example, crying, holding their head in their hands, or hitting a machine).
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -262,6 +331,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82): [Part 1](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839234)
+Gambling (Harm Prevention and Minimisation) Amendment Regulations 2023 (SL 2023/82): [Part 1](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839234), [Part 2](../2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md#LMS839240)
 
 Gambling Amendment Act 2015 (2015 No 3): [section 131](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1328613)
