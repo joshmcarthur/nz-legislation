@@ -10,7 +10,9 @@ gazetted: "2023-06-08"
 
 # Severe Weather Emergency Recovery (Local Government) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2023-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2023-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 September 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 6th day of June 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Department of Internal Affairs.
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -79,19 +87,25 @@ The rest of the order is revoked
 
 #### 5 Modification of period for entering triennial agreement
 
-(1) This clause applies to Napier City Council, Hastings District Council, Central Hawke's Bay District Council, Wairoa District Council, and Hawke's Bay Regional Council (the **local authorities**).
+<details><summary>Amendment history</summary>
 
-(2) The requirement under [section 15(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM171812) the Act for the local authorities to enter into a triennial agreement not later than 1 March 2023, in respect of the 2022 triennial general election, does not apply.
+- Clause 5: revoked, on the close of 1 September 2023, by [clause 3(1)](#LMS852080).
 
-(3) Instead, the latest date by which the local authorities must enter into the triennial agreement is 1 June 2023.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS852089"></a>
 
 #### 6 Modification of time for publishing local governance statements
 
-(1) The requirement under [section 40(2)](../../../act/public/2002/84-local-government-act-2002.md#DLM171856) of the Act for an affected local authority to make a local governance statement, made in accordance with [section 40(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM171856) of the Act, publicly available within 6 months after the triennial general election of members of the local authority does not apply in respect of the 2022 triennial general election.
+<details><summary>Amendment history</summary>
 
-(2) Instead, the affected local authority must make the local governance statement publicly available within 9 months after the 2022 triennial general election.
+- Clause 6: revoked, on the close of 1 September 2023, by [clause 3(1)](#LMS852080).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS852090"></a>
 
@@ -160,31 +174,11 @@ The rest of the order is revoked
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS852102"></a>
+<a id="LMS912075"></a>
 
-## Explanatory note
+## Statement of reasons
 
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the Severe Weather Emergency Recovery Legislation Act 2023 and its effect is temporary. *[Clauses 5](#LMS852088) and [6](#LMS852089)* are treated as having come into force on 12 February 2023 and the rest of the order comes into force on 9 June 2023. *Clauses 5 and 6* are revoked on the close of 1 September 2023 and the rest of the order is revoked on the close of 30 June 2024.
-
-*[Clause 5](#LMS852088)* relates to the requirement under [section 15](../../../act/public/2002/84-local-government-act-2002.md#DLM171812) of the Local Government Act 2002 (the **Act**) for all local authorities in a region, not later than 1 March after each triennial general election of members, to enter into a triennial agreement covering the period until the next triennial general election. The clause extends the date by which the triennial agreement is required to be entered into by the Napier City Council, Hastings District Council, Central Hawke's Bay District Council, Wairoa District Council, and the Hawke's Bay Regional Council, following the 2022 triennial general election, from 1 March 2023 to 1 June 2023.
-
-*[Clause 6](#LMS852089)* relates to the requirement under [section 40](../../../act/public/2002/84-local-government-act-2002.md#DLM171856) of the Act for local authorities to publish local governance statements (which include information on local authority processes, decision-making powers, and methods of community participation) within 6 months after each triennial general election of members of the local authority. This clause has the effect of extending the date by which Central Hawke's Bay District Council, Gisborne District Council, Thames-Coromandel District Council, Wairoa District Council, and Hawke's Bay Regional Council (the **affected local authorities**) are required to publish their statements from 8 April 2023 to 8 July 2023.
-
-*[Clauses 7](#LMS852090) and [10](#LMS852093)* modify the requirements under [sections 95(2)](../../../act/public/2002/84-local-government-act-2002.md#DLM172347), [108(4A)](../../../act/public/2002/84-local-government-act-2002.md#DLM172370), [109(2A)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172372), and [110(2A)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of the Act to comply with the principles of consultation set out in [section 82](../../../act/public/2002/84-local-government-act-2002.md#DLM172327) of the Act when consulting on their annual plans and rates remission and rates postponement policies so that affected local authorities must comply with those principles only to the extent reasonably practicable.
-
-*[Clause 8](#LMS852091)* modifies the restriction under [section 97(1)(a) and (2)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172350) of the Act on a local authority making decisions that alter the level of service provision for any significant activity or that transfer ownership or control of a strategic asset, including a decision to commence or cease any such activity, unless that is explicitly provided for in the long-term plan. Under this clause, for the duration of the 2023/2024 annual plan adopted by an affected local authority the authority may make such decisions without having included that matter in a previous long-term plan if the decision relates to responding to or recovering from Cyclone Gabrielle, which crossed the North Island between 12 February and 16 February 2023.
-
-*[Clause 9](#LMS852092)* exempts an affected local authority from the requirement under [section 101(3)](../../../act/public/2002/84-local-government-act-2002.md#DLM172358) of the Act to meet funding needs from appropriate sources. The exemption applies only in respect of the funding needs of the local authority in relation to actions taken respond to or recover from Cyclone Gabrielle and only for the duration of the 2023/2024 annual plan adopted by the local authority.
-
-*[Clause 11](#LMS852095)* modifies the procedure for setting rates set out in [section 23](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132238) of the Local Government (Rating) Act 2002 by providing for an affected local authority to set rates that are not in accordance with the relevant provisions of its long-term plan in order to respond to, or recover from, Cyclone Gabrielle. The modification applies to a local authority only for the duration of the 2023/2024 annual plan adopted by the local authority.
-
-*[Clause 12](#LMS852097)*  exempts affected local authorities from complying with obligations under certain provisions of the [Local Government (Financial Reporting and Prudence) Regulations 2014](../2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md#DLM5730400) to report on planned performance in relation to certain benchmarks in their annual plan. The exemption applies only for the duration of an affected local authority’s 2023/2024 annual plan.
-
-**Statement of reasons**
-
-*This statement of the Minister’s reasons for recommending the making of this order is published in accordance with section 10 of the Severe Weather Emergency Recovery Legislation Act 2023 (the SWERL Act).*
+*This statement of the Minister’s reasons for recommending the making of this order is published in accordance with [section 10](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825646) of the Severe Weather Emergency Recovery Legislation Act 2023 (the SWERL Act).*
 
 The relevant Minister (the Minister of Local Government) is satisfied that this order is necessary or desirable for 1 or more purposes of the SWERL Act and is no broader than is reasonably necessary to address the matters that gave rise to the order.
 
@@ -218,4 +212,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 8 June 2023.
 
-This order is administered by the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Local Government) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Local Government) Order 2023 (SL 2023/120): [clause 3(1)](#LMS852080)
