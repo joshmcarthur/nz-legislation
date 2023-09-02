@@ -10,7 +10,7 @@ gazetted: "2023-09-21"
 
 # Land Transport (Point-to-point Average Speed Systems) Notice 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/269/en/2023-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/269-land-transport-point-to-point-average-speed-systems-notice-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/269/en/2023-09-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is made by the Minister of Transport under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -43,8 +43,14 @@ This notice comes into force on 1 March 2024.
 
 (3) This clause applies to a system in which—
 
-- (a) each of the 2 items of approved vehicle surveillance equipment is the Redflex Halo camera system (*see* the [Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md)); and
+- (a) each of the 2 items of approved vehicle surveillance equipment is the Redflex Halo camera system (*see* the [Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025](../2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md#LMS1558249)); and
 - (b) the associated software is the Redflex software product called Alcyon.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(3)(a): editorial change made by the PCO, on 11 February 2026, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (o)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 Dated at Auckland this 2nd day of September 2023.
 
