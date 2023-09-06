@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 6 September 2023
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -11774,9 +11774,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (i) in the category of earners liable to pay the minimum levy set in regulations made for the purposes of [section 168B](#DLM101883); or
   - (ii) an earner in full-time employment; and
 - (b) had weekly earnings calculated under [clause 41](#DLM104871) or, if that clause does not apply, under any of [clauses 34](#DLM104833), [36](#DLM100952), [38](#DLM104848), or [39](#DLM104860) of less than the minimum weekly earnings as determined under subclause (3); and
-- (c) is incapacitated for more than 5 weeks after the incapacity first commenced.
+- (c) is incapacitated for more than 1 week after the incapacity first commenced.
 
-(2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the 5-week period, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause (3).
+(2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the first week of incapacity, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause (3).
 
 (3) The minimum weekly earnings are,—
 
@@ -11813,8 +11813,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - Schedule 1 clause 42(1)(a)(i): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Schedule 1 clause 42(1)(b): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 1 clause 42(1)(c): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 1 clause 42(2): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 1 clause 42(1)(c): amended, on 6 September 2023, by [section 9(1)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784612) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
+- Schedule 1 clause 42(2): amended, on 6 September 2023, by [section 9(2)](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784612) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 - Schedule 1 clause 42(3): replaced, on 30 October 2022, by [section 17(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Schedule 1 clause 42(4): inserted, on 30 October 2022, by [section 17(3)](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564311) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
 - Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
