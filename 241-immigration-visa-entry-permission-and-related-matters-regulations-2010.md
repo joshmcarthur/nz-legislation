@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2023-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2023
+**Version as at:** 7 September 2023
 
 Anand Satyanand, Governor-General
 
@@ -467,11 +467,12 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 A person must notify his or her interest in obtaining an invitation to apply for a residence class visa by—
 
 - (a) completing the approved form in English; and
-- (b) giving the form and the prescribed fee to an immigration officer (either in hard copy form or in an electronic form acceptable to the officer).
+- (b) giving the form and the prescribed fee (if any) to an immigration officer (either in hard copy form or in an electronic form acceptable to the officer).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9(a): replaced, on 7 December 2015, by [regulation 9(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651144) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 9(b): amended, on 7 September 2023, by [regulation 4](../2023/191-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS873615) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2023 (SL 2023/191).
 - Regulation 9(b): amended, on 7 December 2015, by [regulation 9(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651144) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 9(b): amended, at 2 am on 29 November 2010, by [regulation 11](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317324) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
@@ -2631,7 +2632,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 | **Regulation under which fee prescribed** | **Matter for which fee prescribed**<br>**New Zealand** | **Fee (NZ$)**<br>**Pacific** | **Rest of world** |  |
 | --- | --- | --- | --- | --- |
 | *Residence class visa* |  |  |  |  |
-| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,880 | 1,610 | 2,480 |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Skilled Migrant Category (hard copy) | 1,880 | 1,610 | 2,480 |
+| [23AA(1) and (5)(i)](#DLM6682179) or [23A(1)(a) and (4)(i)](#DLM6090115), as applicable | Residence class visa application—Skilled Migrant Category (online) | 1,880 | 1,610 | 2,480 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Active Investor Plus Category | 4,750 | 4,630 | 4,630 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Entrepreneur Residence Category | 3,710 | 3,710 | 3,710 |
 | [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Residence from Work Category | 1,090 | - | - |
@@ -2647,8 +2649,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 240 | 240 | 240 |
 | [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 240 | 240 | 240 |
 | *Residence class visa—related matters* |  |  |  |  |
-| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (hard copy) | 710 | 710 | 710 |
-| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (online) | 590 | 590 | 590 |
 | [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Parent Category (hard copy) | 550 | 550 | 550 |
 | [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Parent Category (online) | 430 | 430 | 430 |
 | [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 85 | 85 | 85 |
@@ -2713,6 +2713,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 7 September 2023, by [regulation 5(a)](../2023/191-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS873617) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2023 (SL 2023/191).
+- Schedule 4: amended, on 7 September 2023, by [regulation 5(b)](../2023/191-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS873617) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2023 (SL 2023/191).
 - Schedule 4: amended, on 19 September 2022, by [regulation 4(1)](../2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS731448) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2022 (SL 2022/234).
 - Schedule 4: amended, on 19 September 2022, by [regulation 4(2)](../2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS731448) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2022 (SL 2022/234).
 - Schedule 4: amended, on 19 September 2022, by [regulation 4(3)](../2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS731448) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2022 (SL 2022/234).
@@ -2929,6 +2931,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2023](../2023/191-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS873609) (SL 2023/191)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2023](../2023/77-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2023.md#LMS839465) (SL 2023/77)
 
