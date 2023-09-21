@@ -10,7 +10,9 @@ gazetted: "2022-05-12"
 
 # Building (Dam Safety) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2022-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 September 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 9th day of May 2022
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)—
 
@@ -610,10 +618,6 @@ Dam’s stored volume\* (in cubic metres):
 | --- |
 | \*[Regulation 7](#LMS489215) applies for the purpose of measuring a dam’s stored volume. |
 
-Flood performance (in terms of annual exceedance probability):
-
-Earthquake performance (in terms of annual exceedance probability):
-
 Relevant regional authority:
 
 <a id="LMS491396"></a>
@@ -652,6 +656,13 @@ Signature of recognised engineer:
 Full name of recognised engineer:
 
 Chartered professional engineer registration number:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 1: amended, on 21 September 2023, by [regulation 4(a)](../2023/198-building-dam-safety-amendment-regulations-2023.md#LMS878740) of the Building (Dam Safety) Amendment Regulations 2023 (SL 2023/198).
+- Schedule 3 form 1: amended, on 21 September 2023, by [regulation 4(b)](../2023/198-building-dam-safety-amendment-regulations-2023.md#LMS878740) of the Building (Dam Safety) Amendment Regulations 2023 (SL 2023/198).
+
+</details>
 
 <a id="LMS491392"></a>
 
@@ -831,34 +842,26 @@ Chartered professional engineer registration number:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS489228"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 13 May 2024, provide for a number of matters relating to dam safety for the purposes of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). These include—
-
-- defining a classifiable dam for the purposes of the Act. The owner of a classifiable dam must, under [section 134B](../../../act/public/2004/72-building-act-2004.md#DLM5769558) of the Act, classify the dam according to the potential impact of a failure of the dam on persons, property, and the environment:
-- prescribing criteria and standards for dam safety that the dam owner must apply when classifying the dam. A dam may be classified as low, medium, or high potential impact. The owner must submit the classification of the dam to a recognised engineer for audit. The owner of a medium or high potential impact dam must also prepare, or arrange for the preparation of, a dam safety assurance programme for the dam and submit the programme to a recognised engineer for audit (*see*[section 140](../../../act/public/2004/72-building-act-2004.md#DLM307321) of the Act):
-- prescribing criteria and standards for dam safety that a dam safety assurance programme must meet:
-- prescribing qualification and competency requirements for recognised engineers who certify and audit—
-  - potential impact classifications:
-  - dam safety assurance programmes:
-- prescribing forms for a dam classification certificate, a dam safety assurance programme, and an annual dam compliance certificate:
-- defining moderate earthquake, moderate flood, earthquake threshold event, and flood threshold event for the purposes of the Act. These definitions are used for determining whether a dam is dangerous under [section 153](../../../act/public/2004/72-building-act-2004.md#DLM307337) of the Act and whether the dam is earthquake-prone or flood-prone under [section 153A](../../../act/public/2004/72-building-act-2004.md#DLM1220589) of the Act. [Sections 153B to 162](../../../act/public/2004/72-building-act-2004.md#DLM5770145) of the Act set out various duties and powers relating to those dams.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 14 July 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/13916-impact-summary-regulatory-framework-for-dam-safety-proactiverelease-pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 May 2022.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Building (Dam Safety) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Building (Dam Safety) Amendment Regulations 2023](../2023/198-building-dam-safety-amendment-regulations-2023.md#LMS878734) (SL 2023/198)
