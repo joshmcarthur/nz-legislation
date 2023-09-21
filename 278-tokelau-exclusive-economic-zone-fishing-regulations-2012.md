@@ -10,9 +10,9 @@ gazetted: "2012-09-27"
 
 # Tokelau (Exclusive Economic Zone) Fishing Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2019-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2019
+**Version as at:** 21 September 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 24th day of September 2012
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
@@ -54,6 +54,8 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **Act** means the [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20058)
 
+**activated**, in relation to a FAD buoy, means satellite communication services for the FAD buoy have been enabled by the FAD buoy service provider
+
 **Administrator** means the Administrator of Tokelau
 
 **agency** means a body or person authorised to grant a regional fishery licence under a relevant international agreement or arrangement
@@ -65,12 +67,26 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **buffer zone of Tokelau** means that part of the exclusive economic zone of Tokelau that is beyond and adjacent to the territorial sea, having as its outer limits a line measured seaward from the baseline described in [section 5](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20098) of the Act, every point of which is 25 nautical miles from the nearest point of the baseline
 
+**deactivated**, in relation to a FAD buoy, means satellite communication services for the FAD buoy have been stopped or terminated by the FAD buoy service provider
+
+**deployed** means introduced to the sea
+
 **driftnet** means a gillnet or other net that—
 
 - (a) either singly or tied or connected together in combination with other nets is more than 1 kilometre in length; and
 - (b) acts by enmeshing, entrapping, or entangling any fish or aquatic life; and
 - (c) acts by drifting in, or on the surface of, the water; and
 - (d) does not have attached to it sufficient means of anchoring it to any point of land or the seabed (irrespective of whether the net has attached to it any means of being attached to any fishing craft)
+
+**FAD** or **fish aggregating device** means any human-made, or partly human-made, floating or semi-submerged device, whether anchored or not, intended for the purpose of aggregating fish, and includes any natural floating object on which a device has been placed to track or fix its location
+
+**FAD buoy** means any device or system that can be used by any vessel to locate, track, or otherwise monitor a FAD
+
+**FAD buoy operator** means the entity listed on the PNA FAD Buoy Register as responsible for a particular FAD buoy
+
+**FAD buoy service provider** means a business that provides FAD buoys and associated services to FAD buoy operators
+
+**FAD Buoy Tracking Arrangement** means the Fourth Arrangement Implementing the Nauru Agreement relating to Fish Aggregating Device (FAD) Tracking and FAD Buoy Registration
 
 **Fisheries Treaty**—
 
@@ -107,7 +123,9 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **longline vessel** means a foreign fishing craft that uses a longline to catch fish
 
-**New Zealand Government ship** means a ship that belongs to Her Majesty or is held by any person on behalf of, or for the benefit of, Her Majesty; but does not include a ship that is set aside for, or used by, the Armed Forces of New Zealand
+**Nauru Agreement** means the Nauru Agreement Concerning the Cooperation in the Management of Fisheries of Common Interest concluded on 11 February 1982, as amended
+
+**New Zealand Government ship** means a ship that belongs to the Sovereign or is held by any person on behalf of, or for the benefit of, the Sovereign; but does not include a ship that is set aside for, or used by, the Armed Forces of New Zealand
 
 **Palau Arrangement**—
 
@@ -117,6 +135,14 @@ These regulations come into force on the 28th day after the date of their notifi
   - (ii) the Longline VDS
 
 **party**, in relation to the Palau Arrangement, includes Tokelau acting under the Tokelau Participation Arrangement
+
+**PNA** means the parties to the Nauru Agreement
+
+**PNA FAD Buoy Register** means the FAD buoy register established by the chief executive of the PNA Office
+
+**PNA FIMS** means the PNA’s Fisheries Information Management System
+
+**PNA Office** means the office established under Article V of the Nauru Agreement
 
 **purse seine net** means a net that is operated from a vessel to encircle fish and drawn together at the bottom to enclose the fish
 
@@ -132,6 +158,10 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **subregional pooling arrangement** means an arrangement under the Purse Seine VDS or the Longline VDS under which vessel days are pooled by some parties to the Palau Arrangement for use in the exclusive economic zones of those parties
 
+**switched off**, in relation to a FAD buoy, means the FAD buoy has been manually turned off to prevent it being able to send or receive satellite transmission
+
+**switched on**, in relation to a FAD buoy, means the FAD buoy has been manually turned on to enable it to send or receive satellite transmission
+
 **Tokelau Participation Arrangement** means the Arrangement for the Participation of Tokelau in the Palau Arrangement Vessel Day Scheme between the Participants to the Palau Arrangement and Tokelau, entered into at Alotau on 1 May 2012
 
 **Tokelau’s party allowable effort** (or **Tokelau’s PAE**), for a calendar year, means—
@@ -146,14 +176,26 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **transhipment** means the transfer of fish, aquatic life, or seaweed from a fishing craft to another vessel
 
+**unique identification number**, in relation to a FAD, means its manufacturer’s identification number
+
+**unregistered FAD buoy** means a FAD buoy that is not registered on the PNA FAD Buoy Register.
+
 (2) In these regulations, unless the context otherwise requires, **court**, **exclusive economic zone** and **zone**, **fish**, **fishing**, **fishing craft**, **foreign fishing craft**, **master**, **owner**, **take**, and **territorial sea** have the meanings given to them by [section 2](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20064) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 heading: amended, on 28 March 2019, by [regulation 4(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **access charge**: amended, on 28 March 2019, by [regulation 4(3)(a)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **activated**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 3(1) **agency**: replaced, on 28 March 2019, by [regulation 4(4)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **buffer zone of Tokelau**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **deactivated**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **deployed**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **FAD** or **fish aggregating device**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **FAD buoy**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **FAD buoy operator**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **FAD buoy service provider**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **FAD Buoy Tracking Arrangement**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 3(1) **fishing activities**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **fishing entity**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **fishing limit** paragraph (c): amended, on 28 March 2019, by [regulation 4(3)(b)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
@@ -162,16 +204,26 @@ These regulations come into force on the 28th day after the date of their notifi
 - Regulation 3(1) **longline**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **Longline VDS**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **longline vessel**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Nauru Agreement**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **New Zealand Government ship**: editorial changes made by the PCO, on 6 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Regulation 3(1) **non-purse seine fishing vessel**: revoked, on 28 March 2019, by [regulation 4(3)(c)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **Palau Arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **party**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **PNA**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **PNA FAD Buoy Register**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **PNA FIMS**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **PNA Office**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 3(1) **Purse Seine VDS**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **regional fishery licence**: replaced, on 28 March 2019, by [regulation 4(6)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **relevant international agreement or arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **subregional pooling arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **switched off**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **switched on**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 3(1) **Tokelau Participation Arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **Tokelau’s party allowable effort** (or **Tokelau’s PAE**): inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 3(1) **Tokelau’s total determined effort** (or **Tokelau’s TDE**): inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **unique identification number**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 3(1) **unregistered FAD buoy**: inserted, on 21 September 2023, by [regulation 4](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878346) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 3(1) **vessel day**: revoked, on 28 March 2019, by [regulation 4(3)(d)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 
 </details>
@@ -464,9 +516,27 @@ A requirement for an application for a licence, a licence, or any associated doc
 - (a) for a period specified in the licence; and
 - (b) subject to any conditions the Administrator thinks fit and specifies in the licence.
 
+(4) The Administrator must not grant a licence under subclause (2) to the owner of a purse seine vessel who has breached the FAD Buoy Tracking Arrangement by—
+
+- (a) deploying an unregistered FAD buoy in any waters covered by the FAD Buoy Tracking Arrangement or in the exclusive economic zone; or
+- (b) using the purse seine vessel to fish on a FAD with an unregistered FAD buoy in any waters covered by the FAD Buoy Tracking Arrangement or in the exclusive economic zone.
+
+(5) However, if the owner of a purse seine vessel who has breached the FAD Buoy Tracking Arrangement in the manner specified in subclause (4) has paid a penalty in relation to the breach, the Administrator is not required to refuse to grant the owner of a purse seine vessel a licence under subclause (4).
+
+(6) The Administrator may rely on information supplied to the Administrator by the PNA Office in relation to whether the owner of a purse seine vessel—
+
+- (a) has breached the FAD Buoy Tracking Arrangement:
+- (b) has paid a penalty in relation to a breach of the FAD Buoy Tracking Arrangement.
+
+(7) Subclauses (4) and (5) do not limit the Administrator’s power to refuse to grant a licence under subclause (2)(b).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 16(2)(a): replaced, on 28 March 2019, by [regulation 13](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157966) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 16(4): inserted, on 21 September 2023, by [regulation 5](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878347) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 16(5): inserted, on 21 September 2023, by [regulation 5](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878347) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 16(6): inserted, on 21 September 2023, by [regulation 5](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878347) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 16(7): inserted, on 21 September 2023, by [regulation 5](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878347) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 
 </details>
 
@@ -507,12 +577,13 @@ A requirement for an application for a licence, a licence, or any associated doc
 
 #### 19 Cancellation of licence for breach of condition
 
-(1) If the Administrator is satisfied that a purse seine vessel for which a licence has been granted under [regulation 16](#DLM4756606) has been used in breach of the condition in [regulation 18](#DLM4756643), the Administrator must without delay cancel the licence by written notice to the owner of the vessel.
+(1) If the Administrator is satisfied that a purse seine vessel for which a licence has been granted under [regulation 16](#DLM4756606) has been used in breach of the condition in [regulation 18](#DLM4756643) or [35C(2)](#LMS908877), the Administrator must without delay cancel the licence by written notice to the owner of the vessel.
 
 (2) The cancellation of the licence takes effect on the date of the notice.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(1): amended, on 21 September 2023, by [regulation 6](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878348) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 - Regulation 19(1): amended, on 28 March 2019, by [regulation 16(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157969) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 19(2): replaced, on 28 March 2019, by [regulation 16(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157969) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 
@@ -889,13 +960,16 @@ The following conditions are implied in every licence granted under [regulation 
 - (a) all conditions implied by [regulation 10](#DLM4756624):
 - (b) all applicable standard conditions determined by the Administrator under [regulation 10A](#LMS177937):
 - (c) the condition implied by [regulation 18](#DLM4756643) or [20E](#LMS178005), as applicable:
+- (ca) the condition implied by [regulation 35C](#LMS908877), if applicable:
 - (d) all conditions imposed by the agency that granted the regional fishery licence.
 
-(2) The conditions referred to in subclause (1)(d) apply only to the extent that they are consistent with the conditions referred to in subclause (1)(a) to (c).
+(2) The conditions referred to in subclause (1)(d) apply only to the extent that they are consistent with the conditions referred to in subclause (1)(a) to (ca).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: replaced, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 28(1)(ca): inserted, on 21 September 2023, by [regulation 7(1)](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878349) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+- Regulation 28(2): amended, on 21 September 2023, by [regulation 7(2)](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878349) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 
 </details>
 
@@ -920,13 +994,14 @@ The owner of a foreign fishing craft to which [regulation 27(1)](#DLM4756609) ap
 
 (1) If the Administrator is satisfied that a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies is being used in contravention of any condition of the licence referred to in [regulation 28(1)(a), (b), or (d)](#DLM4756659), the Administrator may request the agency that granted the regional fishery licence for the craft to suspend or cancel the licence so far as it applies to the exclusive economic zone.
 
-(2) If the Administrator is satisfied that a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies is being used in contravention of any condition of the licence referred to in [regulation 28(1)(c)](#DLM4756659), the Administrator must request the agency that granted the regional fishery licence for the craft to cancel the licence so far as it applies to the exclusive economic zone.
+(2) If the Administrator is satisfied that a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies is being used in contravention of any condition of the licence referred to in [regulation 28(1)(c) or (ca)](#DLM4756659), the Administrator must request the agency that granted the regional fishery licence for the craft to cancel the licence so far as it applies to the exclusive economic zone.
 
 (3) If the agency that granted a regional fishery licence cancels the licence on a request being made under this regulation, any fee that was paid under [regulation 29](#DLM4756631) is forfeited to the Administrator.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29A: inserted, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 29A(2): amended, on 21 September 2023, by [regulation 8](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878350) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
 
 </details>
 
@@ -1078,6 +1153,84 @@ The owner of a foreign fishing craft to which [regulation 27(1)](#DLM4756609) ap
 
 </details>
 
+### FAD buoys
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 September 2023, by [regulation 9](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878356) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS908870"></a>
+
+#### 35A Unregistered FAD buoys prohibited in territorial sea or sea of exclusive economic zone
+
+(1) No unregistered FAD buoy may be in the territorial sea or the sea of the exclusive economic zone.
+
+(2) However, an unregistered FAD buoy may be in the territorial sea if it is attached to an anchored FAD.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35A: inserted, on 21 September 2023, by [regulation 9](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878356) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS908872"></a>
+
+#### 35B Administrator may seize and dispose of unregistered FAD buoys found in territorial sea or sea of exclusive economic zone
+
+(1) The Administrator may seize and dispose of any unregistered FAD buoy (and any FAD attached to it) found in—
+
+- (a) the sea of the exclusive economic zone; or
+- (b) the territorial sea, unless the unregistered FAD buoy is attached to an anchored FAD.
+
+(2) The Administrator is not obliged to identify or locate, or attempt to identify or locate, the owner of an unregistered FAD buoy (and any FAD attached to it) found in the territorial sea or the sea of the exclusive economic zone.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35B: inserted, on 21 September 2023, by [regulation 9](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878356) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS908877"></a>
+
+#### 35C Licence conditions: fishing on unregistered FAD buoys prohibited in exclusive economic zone
+
+(1) The condition in subclause (2) is implied in every licence granted under [regulation 16](#DLM4756606).
+
+(2) The owner of a licensed purse seine vessel must ensure that the vessel is not used to fish in the exclusive economic zone on a FAD with a FAD buoy, unless the FAD buoy is registered on the PNA FAD Buoy Register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35C: inserted, on 21 September 2023, by [regulation 9](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878356) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS908881"></a>
+
+#### 35D Duties of FAD buoy operators
+
+A FAD buoy operator must ensure that, in relation to any FAD buoy that is deployed in the exclusive economic zone,—
+
+- (a) the FAD buoy is registered on the PNA FAD Buoy Register before it is deployed; and
+- (b) the FAD buoy is activated, switched on, and transmitting information automatically in near real time to the PNA FIMS at least once in every 12-hour period; and
+- (c) the information that is transmitted by the FAD buoy is—
+  - (i) the unique identification number of the FAD buoy; and
+  - (ii) the position fix (latitude and longitude) of the FAD buoy; and
+  - (iii) the date and time of fixing of the position of the FAD buoy expressed in Universal Time Constant; and
+- (d) the PNA FIMS is advised within 24 hours if the FAD buoy—
+  - (i) is being switched off after removal from the sea; or
+  - (ii) is being deactivated; or
+  - (iii) fails to transmit for 72 consecutive hours; or
+  - (iv) is stationary for 72 consecutive hours within 1 nautical mile from land and the FAD buoy operator believes the FAD buoy has drifted onto a reef or beach; and
+- (e) the unique identification number is clearly visible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35D: inserted, on 21 September 2023, by [regulation 9](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878356) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
 ### Offences
 
 <a id="DLM4757014"></a>
@@ -1146,6 +1299,53 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 </details>
 
+<a id="LMS910281"></a>
+
+#### 39A Offence for unregistered FAD buoy to be in territorial sea or exclusive economic zone
+
+(1) If an unregistered FAD buoy that is not attached to an anchored FAD is found in the territorial sea, the owner of the unregistered FAD buoy commits an offence.
+
+(2) If an unregistered FAD buoy is found in the sea of the exclusive economic zone, the owner of the unregistered FAD buoy commits an offence.
+
+(3) Every owner of an unregistered FAD buoy who commits an offence under subclause (1) or (2) is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 21 September 2023, by [regulation 10](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878360) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS910283"></a>
+
+#### 39B Offence for FAD buoy operator
+
+(1) A FAD buoy operator who breaches any of the requirements of [regulation 35D](#LMS908881) commits an offence.
+
+(2) Every person who commits an offence under subclause (1) is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39B: inserted, on 21 September 2023, by [regulation 10](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878360) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
+<a id="LMS910285"></a>
+
+#### 39C Further provision relating to offences in regulations 39A and 39B
+
+In proceedings for an offence against [regulation 39A](#LMS910281) or [39B](#LMS910283),—
+
+- (a) it is not necessary for the prosecution to prove that the defendant intended to commit the offence; but
+- (b) it is a defence if the defendant proves that—
+  - (i) the contravention was due to the act or default of another person, an accident, or some other cause beyond the defendant’s control; and
+  - (ii) the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39C: inserted, on 21 September 2023, by [regulation 10](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878360) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023 (SL 2023/206).
+
+</details>
+
 ### Security for release, and forfeiture, of foreign fishing craft, equipment, and fish
 
 <a id="DLM4756679"></a>
@@ -1181,7 +1381,7 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 (1) On application in accordance with [regulation 40](#DLM4756679), the Administrator or the court (as the case may be) must order the release of the foreign fishing craft on the execution, by any suitable person or persons approved by the Administrator or the court, of a bond that—
 
-- (a) is in favour of Her Majesty the Queen; and
+- (a) is in favour of the Sovereign; and
 - (b) is of an amount that is not less than the value of the craft; and
 - (c) is subject to the condition that, upon the forfeiture of the craft in accordance with the Act or these regulations, the person to whom the craft is released must immediately return the craft to the custody of the Administrator unless the Administrator advises the person in writing that the craft does not have to be returned; and
 - (d) is subject to the bond conditions in [regulation 42](#DLM4756676); and
@@ -1189,11 +1389,17 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 (2) However, the bond may be of an amount that is less than the value of the craft if the Administrator or the court (as the case may be) is satisfied that there are special circumstances to justify an order to that effect.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1)(a): editorial change made by the PCO, on 6 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="DLM4756676"></a>
 
 #### 42 When bond has effect
 
-(1) The amount specified in a bond in accordance with [regulation 41](#DLM4756674) is recoverable in full, in any court of competent jurisdiction, as a debt due to Her Majesty the Queen jointly and severally by the persons by whom the bond is given, unless the persons prove that the bond is of no effect.
+(1) The amount specified in a bond in accordance with [regulation 41](#DLM4756674) is recoverable in full, in any court of competent jurisdiction, as a debt due to the Sovereign jointly and severally by the persons by whom the bond is given, unless the persons prove that the bond is of no effect.
 
 (2) A bond is of no effect if—
 
@@ -1206,6 +1412,7 @@ A person who wilfully obstructs or hinders a constable or an authorised officer,
 
 <details><summary>Amendment history</summary>
 
+- Regulation 42(1): editorial change made by the PCO, on 6 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Regulation 42(2)(a): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
 - Regulation 42(2)(b): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
 - Regulation 42(2)(c): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
@@ -1609,25 +1816,29 @@ In [regulation 51(5)](#DLM4757026), delete “summary”.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2023](../2023/206-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2023.md#LMS878305) (SL 2023/206)
 
 [Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157897) (LI 2019/26)
 
