@@ -10,9 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 21 September 2023
 
 Patsy Reddy, Governor-General
 
@@ -52,9 +52,20 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190)
 
+**activate**, in relation to a vaping device, means to turn on the vaping device so that it can be used to vape
+
+**areas of community interest** means kōhanga reo, early childhood education and care centres, registered schools listed on the Ministry of Education’s Internet site, and marae listed on the Ministry of Māori Development—Te Puni Kōkiri Internet site
+
+**battery**, in relation to a vaping device, includes 1 or more batteries or battery packs used at the same time to power a vaping device
+
 **brand name**, in relation to a particular regulated product, means the primary name by which the product is marketed
 
 **carton** means a package comprising 2 or more packs
+
+**child safety mechanism** means, in relation to a vaping device, a mechanism or combination of mechanisms that—
+
+- (a) requires at least 2 simultaneous or 5 sequential operations before the vaping device is activated; and
+- (b) automatically deactivates the device within a period of no more than 10 minutes after vaping has stopped
 
 **cigar** means a tobacco product that—
 
@@ -72,6 +83,8 @@ In these regulations, unless the context otherwise requires,—
 
 **cylindrical** means having a circular or elliptical cross-section
 
+**deactivate** means, in relation to a vaping device, to turn off a vaping device so that it cannot be used to vape
+
 **displayed**, in relation to any package, face, or flap, means displayed on the outside of the package, face, or flap
 
 **face**, in relation to a package, means a more or less flat area of the surface of the package that is bounded by the edges of the package
@@ -80,12 +93,18 @@ In these regulations, unless the context otherwise requires,—
 
 **graphic** means a colour graphic set out in the fifth column of [Part 1](#LMS525201) of Schedule 2 or the fourth column of [Part 2](#LMS525208) of that schedule
 
+**IEC** means the International Electrotechnical Commission
+
 **insert** means any thing that is placed inside a package, other than—
 
 - (a) a regulated product; or
 - (b) the lining of a pack of cigarettes that complies with [regulation 52](#LMS525118)
 
+**ISO** means the International Organization for Standardization
+
 **loose tobacco** means tobacco prepared for smoking in hand-rolled cigarettes
+
+**NZBN** means New Zealand Business Number
 
 **pack** means a package of regulated products intended for sale as a single unit, but does not include a carton
 
@@ -97,11 +116,19 @@ In these regulations, unless the context otherwise requires,—
 
 **rectangular** includes square
 
+**refilling**, in relation to a vaping device, means adding a vaping substance or heated tobacco product to a device so that it can be vaped, whether adding it directly or by using a pod, cartridge, or similar storage container
+
+**removable battery** means a battery that can be inspected, removed, and replaced, without damaging the battery or the device, by a person using no more than a screwdriver
+
 **required message** means the message required to be displayed on a tobacco package by [subpart 1](#LMS525061) of Part 1
 
 **reserved area** means, in relation to a surface of a package, an area no less than 32% of the total area of that surface, calculated when the package is closed
 
+**reusable vaping device** means a vaping device other than a single-use vaping device
+
 **sides**, in relation to a pack of cigarettes, means the surfaces of the pack, except the front and back faces, that are vertical when it is held so that the axis of the cigarettes within it is vertical
+
+**single-use vaping device** means a vaping device that is pre-filled with a vaping substance or heated tobacco product and that is not designed to be refilled once used
 
 **smokeless tobacco package** means a tobacco package containing a smokeless tobacco product or smokeless tobacco products
 
@@ -120,6 +147,23 @@ In these regulations, unless the context otherwise requires,—
 **wrapper** means a wrapping containing 1 pack or 1 carton
 
 **you can quit statement** means the statement “You *can* quit smoking”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **activate**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **areas of community interest**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **battery**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **child safety mechanism**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **deactivate**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **IEC**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **ISO**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **NZBN**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **refilling**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **removable battery**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **reusable vaping device**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Regulation 3 **single-use vaping device**: inserted, on 21 September 2023, by [regulation 4](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878850) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525043"></a>
 
@@ -602,14 +646,13 @@ LI 2017/123[r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 32 Smell of tobacco
 
-(1) A tobacco product may, subject to subclause (2), smell only of manufactured tobacco.
+A tobacco product may smell only of manufactured tobacco or menthol.
 
-(2) The smell of manufactured tobacco may include the smell of an additive or a flavouring that—
+<details><summary>Amendment history</summary>
 
-- (a) is of a kind that was added or used to flavour tobacco products for sale in New Zealand on or before 31 May 2016; and
-- (b) has been declared in a return filed under [section 35(1)(a)(i)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM224377) of the Act as at 31 May 2016 for sales on or before that date.
+- Regulation 32: replaced, on 21 September 2023, by [regulation 5](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878852) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 
-LI 2017/123 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+</details>
 
 <a id="LMS525096"></a>
 
@@ -1141,6 +1184,120 @@ A manufacturer or an importer of smokeless tobacco products may, for the purpose
 - (b) the consequences of incorrect use of the product; and
 - (c) handling precautions to take before and during use of the product.
 
+<a id="LMS908780"></a>
+
+### Subpart 2A Limits on constituents of smoked tobacco products
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908779"></a>
+
+#### 61A Limits on constituents of smoked tobacco products
+
+(1) A smoked tobacco product must not contain any synthetic or naturally occurring chemical or ingredient that is structurally analogous or has functional similarity to nicotine or synthetic nicotine.
+
+(2) Nicotine, or any other addictive substance or substances (including psychoactive substances) that could maintain an addiction, must not be present in any constituent of an individual smoked tobacco product, other than tobacco leaf or filler.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61A: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908790"></a>
+
+### Subpart 2B Product safety requirements for smoked tobacco products
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2B: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908789"></a>
+
+#### 61B Product safety requirements for smoked tobacco products
+
+It is a product safety requirement for a smoked tobacco product that there are systems in place that enable the following activities in relation to the product:
+
+- (a) investigating and resolving any complaints about the product; and
+- (b) recalling the product from sale, supply, or distribution; and
+- (c) informing the Ministry of Health of any recall of the product, the extent to which the product is recalled, and the outcome of the recall.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61B: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908792"></a>
+
+### Subpart 2C Product information
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2C: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908791"></a>
+
+#### 61C Information that manufacturer and importer must provide with application for approval for sale, import, or manufacture of smoked tobacco product
+
+(1) Except as provided in subclauses (2) and (3) (which relate to applications for temporary approval), a manufacturer or an importer must provide the following with its application for approval for sale, import, or manufacture of a smoked tobacco product:
+
+- (a) a description of the product type, brand, variant, and unique product code; and
+- (b) a summary of test results for nicotine content and any other constituents of at least 3 batches of the full-scale manufactured product; and
+- (c) a full list of ingredients, including any additives; and
+- (d) an appendix containing a record that includes full test reports for at least 3 batches of the full-scale manufactured product, information on the testing methodology used, product and packaging images, and any relevant documentation.
+
+(2) A manufacturer or an importer must provide the following with its application for temporary approval for import of a smoked tobacco product for the purposes of research or testing, or both:
+
+- (a) a description of the product type, brand, variant, and unique product code (if available); and
+- (b) a description of, and statement of the purpose of, the proposed research or testing, or both, including an explanation for requiring the import of a non-compliant product; and
+- (c) the volume of the product proposed to be imported or manufactured for research or testing, or both, including an explanation of how that relates to the research or testing; and
+- (d) evidence that the product meets the requirements of [section 57C(3)(b)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809290) of the Act.
+
+(3) A manufacturer or an importer must provide the following with its application for temporary approval for sale, import, or manufacture of a niche smoked tobacco product:
+
+- (a) a description of the product type, brand, variant, and unique product code; and
+- (b) evidence that the product meets the requirements of [section 57C(3)(a)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809290) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61C: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908798"></a>
+
+### Subpart 2D Product notification
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2D: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908799"></a>
+
+#### 61D Notification requirements for distributor of smoked tobacco products
+
+A distributor of smoked tobacco products must provide the following information when making a notification (including a renewal of a notification) as required by [section 20S](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809023) of the Act:
+
+- (a) its contact details (including name, business name, company number, NZBN, address, phone numbers, and email addresses); and
+- (b) a declaration that it meets the requirements of the Act and that the details provided are correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61D: inserted, on 21 September 2023, by [regulation 6](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878861) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
 <a id="LMS525136"></a>
 
 ### Subpart 3 Testing of manufactured cigarettes
@@ -1178,6 +1335,75 @@ LI 2017/123 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 63: amended, on 1 January 2023, by [section 65](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708322) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+
+</details>
+
+<a id="LMS908814"></a>
+
+### Subpart 4 Analytical testing methods to determine nicotine levels in smoked tobacco products
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 21 September 2023, by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908810"></a>
+
+#### 63A Smoked tobacco products for sale or import to be tested
+
+A manufacturer or an importer of a smoked tobacco product must ensure that the analytical testing methods set out in [regulation 63B](#LMS908811) are used to determine nicotine levels in the smoked tobacco product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63A: inserted, on 21 September 2023, by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908811"></a>
+
+#### 63B Analytical testing methods
+
+Tests for nicotine levels in a smoked tobacco product must—
+
+- (a) be carried out in a laboratory that is accredited to the most recent version of ISO/IEC 17025 and for which the test is included in the scope of accreditation for that laboratory; and
+- (b) be independent from the manufacturer or importer of the smoked tobacco product; and
+- (c) be carried out—
+  - (i) using an appropriate chromatography-based analytical test that uses a gas chromatographic method that is demonstrated as suitable to test the nicotine content of the product and any constituents; and
+  - (ii) using appropriate instrumentation for the method selected, and in appropriate laboratory conditions; and
+  - (iii) using a method that has been shown to be appropriately validated for assessment and measurement of nicotine content at the accredited laboratory, including for accuracy, precision, specificity, limits of detection, quantification of results, and range.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63B: inserted, on 21 September 2023, by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908812"></a>
+
+#### 63C Review of details of test methodology
+
+(1) A manufacturer or an importer of smoked tobacco products must submit full details of its proposed test methodology to the Director-General for review.
+
+(2) The submission must include evidence of the proposed test methodology's validity and the accreditation of the laboratory where the testing was carried out.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63C: inserted, on 21 September 2023, by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908813"></a>
+
+#### 63D Testing methods and compliance
+
+(1) A testing methodology must be designed to ensure that each smoked tobacco product will comply with these regulations and the Act.
+
+(2) When developing a test methodology, a manufacturer of smoked tobacco products must test a representative range of samples and account for any variance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63D: inserted, on 21 September 2023, by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 
 </details>
 
@@ -1240,6 +1466,7 @@ Ka patu tēnei mea i tō hauora, ka whakawara i a koe”.
 - (a) is information about the nicotine, tar, or carbon dioxide content of the product; or
 - (b) refers to additives or the absence of additives; or
 - (c) resembles a food or a cosmetic product; or
+- (ca) depicts a cartoon or toy; or
 - (d) suggests that a smokeless tobacco product (whether specifically or generally)—
   - (i) is less harmful than other regulated products; or
   - (ii) *\[Revoked\]*
@@ -1250,6 +1477,7 @@ Ka patu tēnei mea i tō hauora, ka whakawara i a koe”.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 66(1)(ca): inserted, on 21 September 2023, by [regulation 9](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878869) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
 - Regulation 66(1)(d)(ii): revoked, on 1 January 2023, by [section 66](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708323) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
 </details>
@@ -1306,6 +1534,30 @@ The outside of a container of vaping substance must display all of the following
 - (c) “Contact 0800 POISON (0800 764 766) for advice if this substance is swallowed.”:
 - (d) “Seek medical advice if you feel unwell after contact with this substance or use of this product.”.
 
+<a id="LMS908848"></a>
+
+### Subpart 1A Flavour description
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 21 September 2023, by [regulation 10](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878872) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908847"></a>
+
+#### 69A Flavour description
+
+(1) A variant name on a vaping product must describe the actual flavour of the vaping product using only 1 or 2 flavour names listed in [Schedule 4A](#LMS909234).
+
+(2) The package of a vaping product must describe the actual flavour of the vaping product using only 1 or 2 flavour names listed in [Schedule 4A](#LMS909234).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69A: inserted, on 21 September 2023, by [regulation 10](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878872) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
 <a id="LMS525151"></a>
 
 ### Subpart 2 Prohibited features
@@ -1318,12 +1570,19 @@ The outside of a container of vaping substance must display all of the following
 
 - (a) refers to additives other than flavours or the absence of additives; or
 - (b) resembles a food or a cosmetic product; or
+- (ba) depicts a cartoon or toy; or
 - (c) suggests that the product (whether specifically or generally)—
   - (i) is less harmful than other regulated products; or
   - (ii) has vitalising, energising, healing, rejuvenating, natural, or organic properties; or
   - (iii) has other health or lifestyle benefits.
 
 (2) A feature referred to in subclause (1) includes but is not limited to text, symbols, names, trademarks, or figurative or other types of signs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70(1)(ba): inserted, on 21 September 2023, by [regulation 11](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878873) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525156"></a>
 
@@ -1447,6 +1706,21 @@ A manufacturer or an importer of vaping products may, for the purpose of the exe
 
 (3) The declaration required by [section 63(1)(c)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428688) of the Act must be made for each product that is being notified.
 
+<a id="LMS908855"></a>
+
+#### 76A Notification requirements for general retailer of notifiable products
+
+A general retailer of notifiable products must provide the following information when making a notification (including a renewal of a notification) as required by [section 20R](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809022) of the Act:
+
+- (a) its contact details (including name, business name, company number, NZBN, address, phone numbers, and email addresses); and
+- (b) a declaration that it meets the requirements of the Act and that the details provided are correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76A: inserted, on 21 September 2023, by [regulation 12](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878875) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
 <a id="LMS525165"></a>
 
 #### 77 Product information
@@ -1517,6 +1791,186 @@ It is a product safety requirement for a smokeless tobacco product that, if an a
 - (c) on the product, to the extent that the information’s appearance is consistent with these regulations.
 
 (3) Other product safety requirements for vaping products are set out in [Schedule 5](#LMS525256).
+
+<a id="LMS908867"></a>
+
+## Part 6A Requirements for approval as smoked tobacco retailer
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908859"></a>
+
+### Subpart 1 Fit and proper person
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908858"></a>
+
+#### 80A Criteria for fit and proper person
+
+(1) In determining whether an applicant for approval as a smoked tobacco retailer is a fit and proper person, the Director-General must be satisfied that—
+
+- (a) the applicant is over the age of 18 years; and
+- (b) the applicant has not had a conviction in the previous 7 years for any of the following offences:
+  - (i) an offence under the Act:
+  - (ii) an offence under [Part 6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039807) of the Customs and Excise Act 2018:
+  - (iii) an offence under the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
+  - (iv) a crime involving dishonesty (as defined in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961).
+
+(2) The Director-General may also have regard to any other matters the Director-General thinks relevant, including, but not limited to, any evidence of previous non-compliance with the Act.
+
+(3) Before deciding that an applicant is a fit and proper person, the Director-General must consult the chief executive of the Ministry of Justice to ascertain whether the applicant has a relevant conviction for an offence under subclause (1)(b).
+
+(4) This regulation applies to—
+
+- (a) an applicant who is an individual; and
+- (b) in the case of an application by an entity, each responsible person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80A: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908862"></a>
+
+### Subpart 2 Security measures
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908861"></a>
+
+#### 80B Retail premises security measures
+
+An applicant for approval as a smoked tobacco retailer must demonstrate that the retail premises specified in the application (the **specified retail premises**) have, or will have, the following security measures in place:
+
+- (a) an alarm system suitable for the specified retail premises; and
+- (b) security cameras with recording facilities suitable for the specified retail premises; and
+- (c) secure product storage suitable for the specified retail premises; and
+- (d) external protection to protect the premises from theft suitable for the specified retail premises; and
+- (e) a fog cannon system suitable for the specified retail premises.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80B: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908864"></a>
+
+### Subpart 3 Business systems
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908863"></a>
+
+#### 80C Business system requirements
+
+(1) An applicant for approval as a smoked tobacco retailer must demonstrate the following:
+
+**Training requirements**
+
+- (a) that every person (whether paid, unpaid, or contracted) working at the specified retail premises is, or will be, given appropriate training to understand and carry out the retailer’s obligations under the Act:
+- (b) that training includes a component about preventing sales to minors and to persons born on or after 1 January 2009:
+- (c) that appropriate records of training, including effectiveness of training, will be kept:
+
+**Sales: general**
+
+- (d) that accurate records of all smoked tobacco products will be kept:
+- (e) that records will include the type, brand, quantity, and price of the products sold:
+- (f) that systems will be in place to prevent sales to minors or to persons born on or after 1 January 2009:
+
+**Delivery**
+
+- (g) that systems will be in place to ensure that smoked tobacco products are not delivered to minors or to persons born on or after 1 January 2009.
+
+(2) In the case of an application for approval as a smoked tobacco retailer for a specified Internet site, the applicant must demonstrate systems are in place to ensure that—
+
+- (a) the criteria in [section 20I(1)(d)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809010) of the Act (relating to the operation of an Internet site and the identified geographic area and population that a smoked tobacco retailer may sell within) will be met; and
+- (b) smoked tobacco products will not be delivered to minors or to persons born on or after 1 January 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80C: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908866"></a>
+
+### Subpart 4 Additional assessment criteria for application process
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS908865"></a>
+
+#### 80D Additional assessment criteria for application process
+
+(1) When determining an application, the Director-General must consider the following matters:
+
+- (a) the proximity of the retail premises to 1 or more areas of community interest:
+- (b) the type of business the applicant operates:
+- (c) any security measures in place in addition to those required by [regulation 80B](#LMS908861):
+- (d) any business systems in place in addition to those required by [regulation 80C](#LMS908863):
+- (e) whether the requirements in [regulations 80B](#LMS908861) and [80C](#LMS908863) are met, or will be met, when [section 20G](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809008) of the Act comes into force.
+
+(2) Further details of the matters referred to in subclause (1) are set out in the application process published on the Internet site maintained by, or on behalf of, the Ministry.
+
+(3) Subclause (1)(a) applies only to areas of community interest that exist on the date on which the application process is published.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80D: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909111"></a>
+
+## Part 6B Requirements for approval as specialist vape retailer
+
+<details><summary>Amendment history</summary>
+
+- Part 6B: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909116"></a>
+
+#### 80E Requirements for approval as specialist vape retailer
+
+(1) In determining whether to grant an application for approval as a specialist vape retailer, the Director-General must be satisfied that—
+
+- (a) the applicant understands its obligations under the Act (including in regard to sales to minors); and
+- (b) the retail premises are—
+  - (i) at least 300 metres from the location point of a registered school listed on the Ministry of Education Internet site; and
+  - (ii) at least 300 metres from a marae listed on the Ministry of Māori Development—Te Puni Kōkiri Internet site.
+
+(2) Subclause (1) applies only to a registered school or marae that is listed on the relevant Internet site on the date on which an application for approval as a specialist vape retailer is received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80E: inserted, on 21 September 2023, by [regulation 13](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878888) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525177"></a>
 
@@ -1639,6 +2093,145 @@ The [Smoke-free Environments Regulations 2017](https://github.com/joshmcarthur/n
 #### 5 Annual return for smokeless tobacco products
 
 The annual return required under [regulation 84](#LMS525175) from a manufacturer or importer of smokeless tobacco products for the 2021 calendar year, must, despite [regulation 84(1)(d)](#LMS525175), be in [form 1](#LMS525263) of Schedule 9.
+
+<a id="LMS909138"></a>
+
+## Part 2 Transitional provisions relating to Smokefree Environments and Regulated Products Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909128"></a>
+
+#### 6 Interpretation
+
+In this Part,—
+
+**amendment regulations** means the [Smokefree Environments and Regulated Products Amendment Regulations 2023](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878818)
+
+**new product safety requirements** means the amendments to [Schedule 5](#LMS525256) (product safety requirements for vaping products) in [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909129"></a>
+
+#### 7 Transitional provision relating to regulations 63A to 63D (analytical testing methods)
+
+[Regulations 63A to 63D](#LMS908810), as inserted by [regulation 8](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878868) of the amendment regulations, apply to—
+
+- (a) an application for approval of a smoked tobacco product received on and from 21 September 2023; and
+- (b) all smoked tobacco products on and from 1 April 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909130"></a>
+
+#### 8 Transitional provision relating to regulation 66 (prohibited features of smokeless tobacco package)
+
+[Regulation 66](#LMS525142), as amended by [regulation 9](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878869) of the amendment regulations, applies to the sale of a smokeless tobacco product, its packaging, and any insert in the package, by a retailer on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909131"></a>
+
+#### 9 Prohibition on sale of smokeless tobacco packages that do not meet new requirement of regulation 66 (prohibited features of smokeless tobacco package)
+
+Smokeless tobacco products that do not meet the new requirement in [regulation 66](#LMS525142), as amended by [regulation 9](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878869) of the amendment regulations, must not be sold on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909132"></a>
+
+#### 10 Transitional provision relating to regulation 69A (flavour description)
+
+[Regulation 69A](#LMS908847), as inserted by [regulation 10](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878872) of the amendment regulations, applies to new vaping product notifications on and from 21 October 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909133"></a>
+
+#### 11 Prohibition on sale of vaping products that do not meet requirements of regulation 69A (flavour description)
+
+Vaping products that do not meet the new flavour requirements in [regulation 69A](#LMS908847), as inserted by [regulation 10](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878872) of the amendment regulations, must not be sold on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909134"></a>
+
+#### 12 Transitional provision relating to regulation 70 (prohibited features of vaping product)
+
+[Regulation 70](#LMS525150), as amended by [regulation 11](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878873) of the amendment regulations, applies to the sale of a vaping product, its packaging, and any insert in the package, by a retailer on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909135"></a>
+
+#### 13 Prohibition on sale of vaping products that do not meet new requirement of regulation 70 (prohibited features of vaping product)
+
+Vaping products that do not meet the new requirement in [regulation 70](#LMS525150), as amended by [regulation 11](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878873) of the amendment regulations, must not be sold on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909136"></a>
+
+#### 14 Transitional provision relating to Schedule 5 (product safety requirements for vaping products)
+
+[Schedule 5](#LMS525256), as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, applies on and from 21 October 2023 to all new product notifications for single-use and resuable vaping devices.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+<a id="LMS909137"></a>
+
+#### 15 Prohibition on sale of vaping products that do not meet new product safety requirements of Schedule 5 (product safety requirements for vaping products)
+
+(1) Single-use vaping products that do not meet the product safety requirements, as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, must not be sold on and from 21 December 2023.
+
+(2) Reusable vaping products that do not meet the product safety requirements, as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, must not be sold on and from 21 March 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525211"></a>
 
@@ -1877,6 +2470,78 @@ The annual return required under [regulation 84](#LMS525175) from a manufacturer
 
 ![Back layout 2](204-smokefree-environments-and-regulated-products-regulations-2021/smoenvsch4pt2g5v1.jpg)
 
+<a id="LMS909234"></a>
+
+## Schedule 4A Flavour names
+
+[r 69A](#LMS908847)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 21 September 2023, by [regulation 15](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878890) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
+| **Category** |  | **Flavour name** |
+| --- | --- | --- |
+| Tobacco |  | Tobacco |
+| Mint |  | Menthol |
+|  | Mint |  |
+|  | Peppermint |  |
+|  | Spearmint |  |
+| Nuts and grains |  | Almond |
+|  | Hazelnut |  |
+|  | Nut |  |
+|  | Oat |  |
+|  | Peanut |  |
+|  | Pecan |  |
+| Spice |  | Cinnamon |
+|  | Clove |  |
+|  | Licorice |  |
+|  | Nutmeg |  |
+|  | Pepper |  |
+|  | Spice |  |
+| Coffee/tea |  | Cappuccino |
+|  | Coffee |  |
+|  | Espresso |  |
+|  | Latte |  |
+|  | Tea |  |
+| Fruit |  | Apple |
+|  | Banana |  |
+|  | Berry |  |
+|  | Blackberry |  |
+|  | Blueberry |  |
+|  | Cherry |  |
+|  | Citrus |  |
+|  | Coconut |  |
+|  | Grape |  |
+|  | Guava |  |
+|  | Kiwifruit |  |
+|  | Lemon |  |
+|  | Lime |  |
+|  | Lychee |  |
+|  | Mango |  |
+|  | Orange |  |
+|  | Passionfruit |  |
+|  | Peach |  |
+|  | Pear |  |
+|  | Pineapple |  |
+|  | Plum |  |
+|  | Pomegranate |  |
+|  | Raspberry |  |
+|  | Strawberry |  |
+|  | Tropical |  |
+|  | Watermelon |  |
+| Sweet and sour |  | Caramel |
+|  | Chocolate |  |
+|  | Cream |  |
+|  | Custard |  |
+|  | Honey |  |
+|  | Sour |  |
+|  | Sweet |  |
+|  | Vanilla |  |
+| None |  | Unflavoured |
+
 <a id="LMS525256"></a>
 
 ## Schedule 5 Product safety requirements for vaping products
@@ -1902,6 +2567,7 @@ The annual return required under [regulation 84](#LMS525175) from a manufacturer
   - (h) for substances containing more than 3% alcohol, the words “contains alcohol”:
   - (i) for substances containing nicotine, nicotine concentration in mg/mL:
   - (j) for substances not containing nicotine, the words “non-nicotine” or “zero nicotine”.
+- (1A) Clause 1 applies to a single-use vaping device if the device is also the container, except for the requirement in clause 1(a) that a label of vaping substances contains safety of use instructions in relation to refilling.
 
 <a id="LMS525247"></a>
 
@@ -2011,8 +2677,8 @@ The annual return required under [regulation 84](#LMS525175) from a manufacturer
 
 ##### Nicotine
 
-- (14) The strength of free-base nicotine in a vaping substance must not exceed 20 mg/mL.
-- (15) The strength of nicotine salt in a vaping substance must not exceed 50 mg/mL.
+- (14) For a vaping substance that contains nicotine only in salt form and is intended for use in a reusable vaping device, the concentration of nicotine must not exceed 28.5 mg/mL.
+- (15) For all other vaping substances, the concentration of nicotine must not exceed 20 mg/mL.
 - (16) The total nicotine content in a container of vaping substance sold at retail must not exceed 1,800 mg, whether it is present as free-base nicotine or nicotine salts.
 
 <a id="LMS525252"></a>
@@ -2026,10 +2692,21 @@ The annual return required under [regulation 84](#LMS525175) from a manufacturer
   - (iii) have child-resistant closures and tamper-evident measures unless the container is sealed and intended to be opened only within a vaping device.
 - (19) A container of vaping substance sold at retail must not exceed 120 mL capacity unless the vaping substance contains zero nicotine.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1A: inserted, on 21 September 2023, by [regulation 16(1)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 14: replaced, on 21 September 2023, by [regulation 16(2)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 15: replaced, on 21 September 2023, by [regulation 16(2)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
+
 <a id="LMS525254"></a>
 
 ### Part 2 Vaping devices
 
+- (19A) A vaping device must have—
+  - (a) a child safety mechanism to prevent the vaping device from being activated or accidentally operated by a child; and
+  - (b) a removable battery.
 - (20) A vaping device must—
   - (a) be safe and fit for purpose under normal use and conditions; and
   - (b) comply with all relevant New Zealand legislation, including the [Electricity (Safety) Regulations 2010](../2010/36-electricity-safety-regulations-2010.md#DLM2763500).
@@ -2041,10 +2718,19 @@ The annual return required under [regulation 84](#LMS525175) from a manufacturer
   - (b) being discharged faster than the battery can sustain safely.
 - (23) A vaping device with an on-board charger must have circuitry to monitor the battery voltage and charging current, and limit these to safe levels. If multiple battery cells are in series, the cells must be monitored individually.
 - (24) A vaping device must be able to deliver a dose of nicotine at consistent levels under normal conditions of use.
-- (25) A vaping device must have a serial or batch number that allows the device to be traced to the time and place of its manufacture. However, single-use devices may have the serial or batch number displayed on the package instead of on the device.
+- (24A) A single-use vaping device must display overall nicotine strength on its product label in mg/mL.
+- (25) A vaping device must have a serial or batch number that allows the device to be traced to the time and place of its manufacture.
 - (26) If a vaping device uses a wick that is silica-based,—
   - (a) its emissions must be examined to ensure that needles or other dangerous small particles are not being generated; and
   - (b) if needles or other dangerous small particles are identified in emissions, the wicking material grade must be changed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 19A: inserted, on 21 September 2023, by [regulation 16(3)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 24A: inserted, on 21 September 2023, by [regulation 16(4)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 5 clause 25: amended, on 21 September 2023, by [regulation 16(5)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525255"></a>
 
@@ -2335,7 +3021,17 @@ If there is anything in this statement you do not understand, you should consult
 | Applicant to be a specialist vape retailer | For each specified retail premises to which the application relates | On application | 600 |
 | Applicant to be a specialist vape retailer | For each specified Internet site to which the application relates | On application | 600 |
 | Specialist vape retailer applying for additional retail premises or Internet site to be included in approval | For each retail premises or specified Internet site sought to be included in approval | When applying for additional specified retail premises to be included or for specified Internet site to be included | 600 |
+| Applicant to be an approved smoked tobacco retailer | Assessment fee for each application to be an approved smoked tobacco retailer | On application, per application | 1,475 |
+| Applicant for approval of a smoked tobacco product | Assessment fee for smoked tobacco product application | On application, per product | 13,450 |
+| Applicant for temporary approval of a smoked tobacco product that cannot meet product requirements | Assessment fee for smoked tobacco product application | On application, per product | 2,650 |
+| Smoked tobacco distributors, general vape retailers, and retailers of other notifiable products | Notification fee | When notifying, and every anniversary of that notification | 80 |
 |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 21 September 2023, by [regulation 17](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878893) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+
+</details>
 
 <a id="LMS525267"></a>
 
@@ -2744,5 +3440,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Smokefree Environments and Regulated Products Amendment Regulations 2023](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878818) (SL 2023/201)
 
 Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79): Part 2 [subpart 2](../../../act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708325)
