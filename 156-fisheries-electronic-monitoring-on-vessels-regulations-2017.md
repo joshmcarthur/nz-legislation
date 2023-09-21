@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 21 September 2023
 
 Patsy Reddy, Governor-General
 
@@ -640,11 +640,16 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 | **Regulations apply on and from this date** | **to monitored fishing that is done using this fishing method** | **if the fishing starts in this area** |
 | --- | --- | --- |
 | 30 November 2022 | Set netting or trawling | West Coast North Island |
-| 14 June 2023 | Set netting or trawling | North, East, and South Coast South Island |
-| 29 November 2023 | Surface longlining | Any area |
-| 29 November 2023 | Bottom longlining | Fishery management area 1—Auckland (East) |
-| 5 June 2024 | Bottom longlining or trawling | Any area |
-| 27 November 2024 | Set netting, purse seining, or Danish seining | Any area |
+| 31 October 2023 | Set netting or trawling | North, East, and South Coast South Island |
+| 16 January 2024 | Surface longlining | Any area |
+| 26 June 2024 | Bottom longlining | Fishery management area 1—Auckland (East) |
+| 3 December 2024 | Bottom longlining or trawling | Any area |
+| 28 February 2025 | Set netting, purse seining, or Danish seining | Any area |
+
+(1A) Despite subclause (1), the requirements of these regulations that relate to monitored fishing using set netting or trawling in the North, East, and South Coast of the South Island, as in force immediately before the close of 20 September 2023, continue to apply in relation to a person or vessel if the person or vessel—
+
+- (a) was required to comply with those requirements at that time; and
+- (b) was not exempted from those requirements or was only exempted from those requirements due to equipment failure.
 
 (2) For the purposes of subclause (1), bottom longlining, set netting, and trawling start at the same location as must be recorded under the [Fisheries (Reporting) Regulations 2017](154-fisheries-reporting-regulations-2017.md#DLM7324100) as the location at which the fishing starts.
 
@@ -707,6 +712,12 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1: replaced, on 30 November 2022, by [regulation 16](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700953) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
+- Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(1)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(2)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(3)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(4)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(1): amended, on 21 September 2023, by [regulation 4(5)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
+- Schedule 1 clause 1(1A): inserted, on 21 September 2023, by [regulation 4(6)](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874719) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023 (SL 2023/207).
 
 </details>
 
@@ -754,6 +765,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874713) (SL 2023/207)
 
 Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) (as amended by [Fisheries Amendment Act 2022](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675022) (2022 No 56))
 
