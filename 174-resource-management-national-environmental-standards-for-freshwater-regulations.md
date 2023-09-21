@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 21 September 2023
 
 Patsy Reddy, Governor-General
 
@@ -1775,7 +1775,8 @@ Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
 
 - (a) the activity is for the purpose of maintaining or operating specified infrastructure or other infrastructure; and
 - (b) there is a hydrological connection between the taking, use, damming, diversion, or discharge and the wetland; and
-- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland.
+- (c) the taking, use, damming, diversion, or discharge will change, or is likely to change, the water level range or hydrological function of the wetland; and
+- (d) the activity complies with the conditions.
 
 **Conditions**
 
@@ -1799,6 +1800,7 @@ Subclauses (8), (9), and (10) revoked on 8 December 2027; see r 45C(10).
 - Regulation 46(1): amended, on 5 January 2023, by [regulation 21(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 46(2): amended, on 5 January 2023, by [regulation 21(1)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 46(3): replaced, on 5 January 2023, by [regulation 21(2)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
+- Regulation 46(3)(d): inserted, on 21 September 2023, by [regulation 4](../2023/204-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS875349) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2023 (SL 2023/204).
 - Regulation 46(4)(a): replaced, on 5 January 2023, by [regulation 21(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 46(4)(b): replaced, on 5 January 2023, by [regulation 21(3)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
 - Regulation 46(4)(d): amended, on 5 January 2023, by [regulation 21(4)](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786474) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022 (SL 2022/320).
@@ -2984,6 +2986,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2023](../2023/204-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS875343) (SL 2023/204)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations (No 2) 2022](../2022/320-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS786419) (SL 2022/320)
 
