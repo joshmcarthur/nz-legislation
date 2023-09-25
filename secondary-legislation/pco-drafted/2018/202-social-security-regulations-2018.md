@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2023
+**Version as at:** 25 September 2023
 
 Patsy Reddy, Governor-General
 
@@ -1290,19 +1290,27 @@ In this subpart, unless the context otherwise requires,—
 
 **non-beneficiary** means a person who is not a beneficiary
 
-**North Island weather events** means either or both of the following weather events:
+**qualifying tenancy**, in relation to a person, means a tenancy granted by a tenancy agreement—
 
-- (a) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
-- (b) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
-
-**North Island weather events-related temporary accommodation costs**, for a person, means any temporary accommodation costs of the person if—
-
-- (a) the person is eligible for assistance under the North Island Weather Events TAA Programme; and
-- (b) the person is granted (or the person has applied for, and MSD has not yet declined to grant them) assistance under that programme
-
-**North Island Weather Events TAA Programme** means the Temporary Accommodation Assistance (North Island Weather Events) Programme approved and established by the Minister under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act
+- (a) that the person has entered into—
+  - (i) as a tenant; and
+  - (ii) with or without any other tenant or tenants under the tenancy agreement; and
+- (b) to which the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) applies
 
 **revolving credit contract** has the meaning given to it by [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
+
+**severe weather events** means all or any of the following weather events:
+
+- (a) heavy rainfall commencing on 17 August 2022 and ending on 20 August 2022 in the Nelson, Tasman, and Marlborough districts:
+- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**severe weather events-related temporary accommodation costs**, of a person, means any temporary accommodation costs of the person if—
+
+- (a) the person is eligible for assistance under the Severe Weather Events TAA Programme; and
+- (b) the person is granted (or the person has applied for, and MSD has not yet declined to grant them) assistance under that programme
+
+**Severe Weather Events TAA Programme** means the Temporary Accommodation Assistance (Severe Weather Events) Programme approved and established by the Minister under [section 101(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act
 
 **specified benefits** means the following:
 
@@ -1314,10 +1322,10 @@ In this subpart, unless the context otherwise requires,—
 
 **standard tax** has the meaning given to it by [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001 or by [section 170](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538034) of the Veterans’ Support Act 2014, whichever is applicable
 
-**temporary accommodation costs**, of a person, means rent payable by the person in relation to a tenancy agreement under the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) in respect of premises—
+**temporary accommodation costs**, of a person, means rent payable by the person in respect of a qualifying tenancy in respect of premises—
 
 - (a) occupied by the person and by any members of the person’s family who usually reside with the person; and
-- (b) occupied by them because premises owned by the person, and that the person usually occupied as their home at the time of the North Island weather events, were made uninhabitable by those events
+- (b) occupied by the person because premises owned by the person, and that the person usually occupied as their home at the time of the severe weather events, were made uninhabitable by those events
 
 **temporary additional support** means support of that kind under [section 96](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act
 
@@ -1330,10 +1338,14 @@ SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 57 **Canterbury earthquake**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury earthquake-related temporary accommodation costs**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 57 **Canterbury Earthquake TAA Programme**: revoked, on 4 September 2023, by [regulation 4(1)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
-- Regulation 57 **North Island weather events**: inserted, on 4 September 2023, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
-- Regulation 57 **North Island weather events-related temporary accommodation costs**: inserted, on 4 September 2023, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
-- Regulation 57 **North Island Weather Events TAA Programme**: inserted, on 4 September 2023, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
-- Regulation 57 **temporary accommodation costs**: inserted, on 4 September 2023, by [regulation 4(2)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882108) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
+- Regulation 57 **North Island weather events**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **North Island weather events-related temporary accommodation costs**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **North Island Weather Events TAA Programme**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **qualifying tenancy**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **severe weather events**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **severe weather events-related temporary accommodation costs**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **Severe Weather Events TAA Programme**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **temporary accommodation costs**: replaced, on 25 September 2023, by [regulation 4(3)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 
 </details>
 
@@ -1777,7 +1789,7 @@ SR 2005/334 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (h) the Income Support Package (Transitional Assistance) Programme:
 - (i) the Abatement Threshold Increase (Transitional Assistance) Programme 2021:
 - (j) the Benefit Rate Increase (Transitional Assistance) Programme 2021:
-- (k) the North Island Weather Events TAA Programme.
+- (k) the Severe Weather Events TAA Programme.
 
 (6) In calculating the amount of a person’s chargeable income, MSD must disregard any deduction or reduction of the amount of any item of that income made or imposed by or under any statutory power, or under any deduction notice or attachment order or otherwise, on account of any debt, liability, sanction, penalty, child support payment, or student loan repayment.
 
@@ -1796,6 +1808,7 @@ SR 2005/334 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 69(5)(i): inserted, on 1 April 2021, by [regulation 5](../2021/17-social-security-amendment-regulations-2021.md#LMS452791) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Regulation 69(5)(j): inserted, on 1 July 2021, by [regulation 7](../2021/121-social-security-amendment-regulations-no-2-2021.md#LMS486931) of the Social Security Amendment Regulations (No 2) 2021 (LI 2021/121).
 - Regulation 69(5)(k): inserted, on 4 September 2023, by [regulation 5(3)](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882109) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
+- Regulation 69(5)(k): amended, on 25 September 2023, by [regulation 5](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904688) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 
 </details>
 
@@ -1876,7 +1889,7 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 - (a) do not include the following costs:
   - (i) any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act; and
-  - (ii) any North Island weather events-related temporary accommodation costs of the person (even if those costs exceed the rate of, or are paid or incurred after the end of, or are otherwise not met or not to be met by, assistance under the North Island Weather Events TAA Programme that has been or may be granted to the person); and
+  - (ii) any severe weather events-related temporary accommodation costs of the person (even if those costs exceed the rate of, or are paid or incurred after the end of, or are otherwise not met or not to be met by, assistance under the Severe Weather Events TAA Programme that has been or may be granted to the person); and
 - (iii) *\[Revoked\]*
 - (b) include arrears except any that were incurred while the person or the person’s spouse or partner was in receipt of—
   - (i) an accommodation benefit under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350); or
@@ -1928,6 +1941,8 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 71(3)(i): amended, on 1 April 2023, by [regulation 5(4)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
 - Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 71(5)(a)(ii): replaced, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
+- Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(b)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 71(5)(a)(iii): revoked, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
@@ -7081,6 +7096,37 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS911794"></a>
+
+## Part 11 Provisions relating to Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 11: inserted, on 25 September 2023, by [regulation 7(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904690) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+
+</details>
+
+<a id="LMS911793"></a>
+
+#### 17 Application of amendments
+
+(1) In this clause,—
+
+**amendment regulations** means the [Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904667)
+
+**amendments** means the amendments made to these regulations by the amendment regulations.
+
+(2) The amendments apply only to—
+
+- (a) temporary additional support granted before, and payable on or after, the commencement of the amendment regulations (for example, after a recalculation under [regulation 65](#LMS96415) of the amount of support); and
+- (b) temporary additional support granted after the commencement of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, on 25 September 2023, by [regulation 7(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904690) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -8705,6 +8751,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904667) (SL 2023/255)
 
 [Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882091) (SL 2023/208)
 
