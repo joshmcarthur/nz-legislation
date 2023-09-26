@@ -10,9 +10,9 @@ gazetted: "2023-06-08"
 
 # Severe Weather Emergency Recovery (Local Government) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2023-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2023-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2023
+**Version as at:** 26 September 2023
 
 Cindy Kiro, Governor-General
 
@@ -79,7 +79,16 @@ The rest of the order is revoked
 
 **affected local authority** means Central Hawke's Bay District Council, Gisborne District Council, Hastings District Council, Thames-Coromandel District Council, Wairoa District Council, and Hawke's Bay Regional Council.
 
-(2) The modification of legislation by this order does not affect the text of the legislation, but requires it to be read as if amended in the manner indicated in [clauses 5 to 8](#LMS852088), [10](#LMS852093), and [11](#LMS852095).
+**Cyclone Gabrielle** means the cyclone that crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+(2) The modification of legislation by this order does not affect the text of the legislation, but requires it to be read as if amended in the manner indicated in [clauses 5 to 8A](#LMS852088), [10](#LMS852093), and [11](#LMS852095).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **Cyclone Gabrielle**: inserted, on 26 September 2023, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+- Clause 4(2): amended, on 26 September 2023, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+
+</details>
 
 ### Modifications of and exemptions from provisions of Local Government Act 2002
 
@@ -119,17 +128,54 @@ The rest of the order is revoked
 
 #### 8 Modification of restriction on making certain decisions unless provided for in long-term plan
 
-(1) Despite [section 97(1)(a) and (2)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172350) of the Act, an affected local authority may make a decision to alter significantly the intended level of service provision for any significant activity undertaken by or on behalf of the authority, including a decision to commence or cease any such activity, without having provided for that decision in a previous long-term plan if the authority’s decision relates to responding to, or recovering from, Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
+(1) Despite [section 97(1)(a) and (2)](../../../act/public/2002/84-local-government-act-2002.md#DLM172350) of the Act, an affected local authority may make a decision to alter significantly the intended level of service provision for any significant activity undertaken by or on behalf of the authority, including a decision to commence or cease any such activity, without having provided for that decision in its long-term plan if the authority’s decision relates to responding to, or recovering from, Cyclone Gabrielle.
 
-(2) Subclause (1) applies for the duration of the annual plan adopted by the authority for the 2023/2024 financial year.
+(1A) To avoid doubt, **responding to, or recovering from, Cyclone Gabrielle** includes buying properties affected by the cyclone.
+
+(2) This clause applies for the duration of the annual plan adopted by the authority for the 2023/2024 financial year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(1): amended, on 26 September 2023, by [clause 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+- Clause 8(1): amended, on 26 September 2023, by [clause 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+- Clause 8(1): amended, on 26 September 2023, by [clause 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+- Clause 8(1A): inserted, on 26 September 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+- Clause 8(2): amended, on 26 September 2023, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+
+</details>
+
+<a id="LMS912122"></a>
+
+#### 8A Auckland Council- and Napier City Council-specific modification of restriction on making certain decisions unless provided for in long-term plan
+
+(1) Despite [section 97(1)(a) and (2)](../../../act/public/2002/84-local-government-act-2002.md#DLM172350) of the Act, Auckland Council or Napier City Council may make a decision to do any of the following things without having provided for the decision in its long-term plan:
+
+- (a) buy properties affected by 1 or more severe weather events (a **decision to buy affected properties**):
+- (b) alter significantly the intended level of service provision for any significant activity undertaken by or on behalf of the council (a **decision to alter service level**), including a decision to commence or cease any such activity, but only if—
+  - (i) the council has made a decision to buy affected properties; and
+  - (ii) the decision to alter service level relates to the decision to buy affected properties.
+
+(2) This clause applies for the duration of the annual plans adopted by each council for the 2023/2024 financial year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, on 26 September 2023, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+
+</details>
 
 <a id="LMS852092"></a>
 
 #### 9 Exemption from provision of Act concerning financial management
 
-(1) An affected local authority is exempt from [section 101(3)](../../../act/public/2002/84-local-government-act-2002.md#DLM172358) of the Act in respect of the funding needs of the local authority in relation to actions taken to respond to, or recover from, Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
+(1) An affected local authority is exempt from [section 101(3)](../../../act/public/2002/84-local-government-act-2002.md#DLM172358) of the Act in respect of the funding needs of the local authority in relation to actions taken to respond to, or recover from, Cyclone Gabrielle.
 
 (2) The exemption applies for the duration of the annual plan adopted by the authority for the 2023/2024 financial year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(1): amended, on 26 September 2023, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+
+</details>
 
 <a id="LMS852093"></a>
 
@@ -145,11 +191,17 @@ The rest of the order is revoked
 
 #### 11 Modification of requirement for rates to be set in accordance with provisions of long-term plan
 
-(1) Despite [section 23(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132238) of the Local Government (Rating) Act 2002, an affected local authority may set rates that are not in accordance with the relevant provisions of the authority’s long-term plan in order to respond to, or recover from, Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
+(1) Despite [section 23(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132238) of the Local Government (Rating) Act 2002, an affected local authority may set rates that are not in accordance with the relevant provisions of the authority’s long-term plan in order to respond to, or recover from, Cyclone Gabrielle.
 
 (2) Subclause (1) applies for the duration of the annual plan adopted by the local authority for the 2023/2024 financial year.
 
 (3) To avoid doubt, subclause (1) does not affect the requirement under [section 23(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132238) of that Act for the rates set by the local authority to be set in accordance with the funding impact statement for the relevant financial year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(1): amended, on 26 September 2023, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) of the Severe Weather Emergency Recovery (Local Government) Amendment Order 2023 (SL 2023/260).
+
+</details>
 
 ### Exemptions from provisions of Local Government (Financial Reporting and Prudence) Regulations 2014: 2023/2024 annual plan
 
@@ -177,6 +229,10 @@ Rachel Hayward,<br>Clerk of the Executive Council.
 <a id="LMS912075"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Severe Weather Emergency Recovery (Local Government) Amendment Order 2023
 
 *This statement of the Minister’s reasons for recommending the making of this order is published in accordance with [section 10](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825646) of the Severe Weather Emergency Recovery Legislation Act 2023 (the SWERL Act).*
 
@@ -208,6 +264,10 @@ The engagement process described in [section 9](../../../act/public/2023/17-seve
 
 A draft of this order was reviewed by the Severe Weather Events Recovery Review Panel. A copy was also provided to the Regulations Review Committee. The Minister of Local Government had regard to the recommendations and comments provided by them.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- Severe Weather Emergency Recovery (Local Government) Amendment Order 2023
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 June 2023.
@@ -229,5 +289,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Severe Weather Emergency Recovery (Local Government) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) (SL 2023/260)
 
 Severe Weather Emergency Recovery (Local Government) Order 2023 (SL 2023/120): [clause 3(1)](#LMS852080)
