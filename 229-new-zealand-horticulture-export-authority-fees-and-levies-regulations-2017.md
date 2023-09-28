@@ -10,7 +10,9 @@ gazetted: "2017-08-17"
 
 # New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/229/en/2017-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/229/en/2023-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2023
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 14th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 62](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118175), [62A](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070874), and [62D](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070891) of the New Zealand Horticulture Export Authority Act 1987—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 62](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118175), [62A](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070874), and [62D](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070891) of the [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries made after complying with [sections 62](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118175) and [62A](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070874) of that Act.
@@ -82,7 +90,7 @@ In these regulations, all dollar values exclude goods and services tax.
 
 (3) For a category of fee specified in column 2 as B, C, D, or E (a **category B to E fee**), the fee must be set as follows:
 
-f<sub>s</sub> = a × p
+f<sub>s</sub> = (a × p) × d
 
 where—
 
@@ -90,7 +98,15 @@ where—
 
 *a* is the category A fee set for the same matter (in $)
 
-*p* is the proportion specified in column 3.
+*p* is the proportion specified in column 3
+
+*d* is the proportion specified in accordance with subclause (3A) or (3C).
+
+(3A) In relation to a fee to be set, the Authority may specify the value of item d of the formula in subclause (3) as any value between (and including) 0.85 and 1.15.
+
+(3B) If the Authority specifies the value of item d, that value is the specified value of item d in relation to all category B to E fees.
+
+(3C) If the Authority does not specify the value of item d, its specified value is 1 in relation to all category B to E fees.
 
 (4) However, the fee actually payable for an application for an export licence is determined under regulation 10.
 
@@ -114,6 +130,15 @@ where—
 |  | D |  | 0.25 |  |
 |  | E |  | 0.15 |  |
 | Application for exemption from—<br>- requirement for export licence; or<br>- requirement to comply with export marketing strategy |  | A to E |  | $400 |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): replaced, on 28 September 2023, by [regulation 4](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS861196) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+- Regulation 6(3A): inserted, on 28 September 2023, by [regulation 4](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS861196) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+- Regulation 6(3B): inserted, on 28 September 2023, by [regulation 4](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS861196) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+- Regulation 6(3C): inserted, on 28 September 2023, by [regulation 4](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS861196) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+
+</details>
 
 <a id="DLM7395615"></a>
 
@@ -348,13 +373,20 @@ where—
 
 <a id="DLM7395691"></a>
 
-#### 20 Minister reviews levy every 4 years
+#### 20 Minister reviews levy every 5 years
 
 (1) The Minister must review the levy payable under these regulations.
 
 (2) The Minister must start the first review as soon as practicable after 1 October 2021.
 
-(3) The Minister must then start subsequent reviews no later than 4 years after the start of the previous review.
+(3) The Minister must then start subsequent reviews no later than 5 years after the start of the previous review.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20 heading: amended, on 28 September 2023, by [regulation 5(1)](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856957) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+- Regulation 20(3): amended, on 28 September 2023, by [regulation 5(2)](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856957) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+
+</details>
 
 <a id="DLM7395692"></a>
 
@@ -448,51 +480,58 @@ The [New Zealand Horticulture Export Authority (Fees) Regulations 2002](https://
 | Tamarillos | 305.68 |
 | Truffles | 250.00 |
 
+<a id="LMS913359"></a>
+
+## Part 2 Provision relating to New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 28 September 2023, by [regulation 6(a)](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856958) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+
+</details>
+
+<a id="LMS913361"></a>
+
+#### 4 Amendments to timing of levy reviews do not have effect until 2029
+
+(1) This clause applies on and from the commencement of the 2023 amendment regulations.
+
+(2) [Regulation 20](#DLM7395691) must be treated as if it had not been amended by the 2023 amendment regulations until the date on which the Minister starts a levy review in 2029.
+
+(3) In this clause,—
+
+**2023 amendment regulations** means the [New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856951)
+
+**levy review** means a review by the Minister under [regulation 20(1)](#DLM7395691).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 28 September 2023, by [regulation 6(a)](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856958) of the New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023 (SL 2023/229).
+
+</details>
+
 Michael Webster,<br> Clerk of the Executive Council.
 
-<a id="DLM7395801"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2017, provide for—
-
-- fees payable to the New Zealand Horticulture Export Authority (the **Authority**) by exporters, or people who want to be exporters, of prescribed products under the [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371) (the **Act**); and
-- a levy payable to the Authority by the recognised products groups that represent the exporters and producers of those products.
-
-### Fees payable by exporters
-
-The fees payable are—
-
-- an application fee for export licences; and
-- an annual fee for the activities carried out by the Authority to monitor compliance by exporters with the Act’s requirements; and
-- an application fee for exemptions from requirements to hold an export licence or comply with an export marketing strategy.
-
-These regulations provide for the Authority to set the fees (within limits) and to charge different fees to different people based, in part, on which of 5 categories of fee (categories A to E) applies to them. The Authority determines which category of fee applies by considering the tier of licence applied for or held by a person in terms of—
-
-- the complexity of the relevant export marketing strategy in relation to the tier of licence; and
-- the value of the tier of licence relative to the highest tier available for the product that the person is exporting or wants to export.
-
-These regulations also provide for discounted fees for people applying for a new export licence if they have recent experience of exporting horticultural or other primary products.
-
-### Levy payable by recognised product groups
-
-The levy payable by recognised product groups is based on the amount earned from the export of a prescribed product averaged over the last 2 years (ending on 30 June). If the information needed to calculate the levy is not available because the product has not yet been exported for 2 full years, these regulations enable the Authority to determine the levy based on the Authority’s estimate of average export earnings.
-
-These regulations smooth changes in the amount of levy payable by existing recognised product groups for the first 2 financial years after these regulations come into force.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 3 August 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact statement can be found at—
-
-- https://mpi.govt.nz/document-vault/19361
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 August 2017.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023](../2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md#LMS856951) (SL 2023/229)
