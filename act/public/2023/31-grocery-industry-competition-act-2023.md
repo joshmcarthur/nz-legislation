@@ -9,11 +9,19 @@ assent: "2023-06-26"
 
 # Grocery Industry Competition Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/31-grocery-industry-competition-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/31-grocery-industry-competition-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/31-grocery-industry-competition-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/31/en/2023-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/31-grocery-industry-competition-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/31-grocery-industry-competition-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/31-grocery-industry-competition-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/31/en/2023-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2023
 
 **Assent:** 26 June 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,6 +53,12 @@ This Act is the Grocery Industry Competition Act 2023.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): section 19 brought into force, on 28 September 2023, by [clause 2](../../../secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md#LMS880979) of the Grocery Industry Competition Act Commencement Order 2023 (SL 2023/219).
+
+</details>
 
 <a id="LMS743592"></a>
 
@@ -3805,9 +3819,11 @@ For the purposes of [section 107](#LMS743702), the Commission is not required to
 
 (3) The Commission must notify the Chief Parliamentary Counsel as soon as practicable after the Commission first makes a determination under [section 12(1)(a)](#LMS834580).
 
-Comes into force as soon as a determination made by the Commission under section 12(1)(a) comes into force (disregarding the commencement of the determination’s Title and commencement provision)
+2026-05-01
 
 [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/220-grocery-industry-competition-grocery-supply-code-amendment-regulations-2023.md)
+
+Grocery Supply Code 2025 (made under s 12(1)(a)) is to come into force on the later of the following dates:(a) the date on which regulation 9 or 10 of the Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023 is first revoked or amended; and(b) 1 May 2026.Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2026 (PCO-28757) is to revoke Part 2 (which includes reg 9 and 10) on 1 May 2026.
 
 <a id="LMS753237"></a>
 
@@ -4153,20 +4169,22 @@ If regulations are made under [clause 19](#LMS753719), the provider of the regul
 >
 > **relevant insurance agreement** has the same meaning as in clause 1 of this schedule.
 
-**Legislative history**
+**Notes**
 
-2022-11-21 Introduction (Bill 191–1)
+### 1 General
 
-2022-11-22 First reading and referral to Economic Development, Science and Innovation Committee
+This is a consolidation of the Grocery Industry Competition Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-03-22 Reported from Economic Development, Science and Innovation Committee (Bill 191–2)
+### 2 Legal status
 
-2023-05-02 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-06-20 Committee of the whole House (Bill 191–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-06-21 Third reading
+### 3 Editorial and format changes
 
-2023-06-26 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+[Grocery Industry Competition Act Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md#LMS880975) (SL 2023/219)
