@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2023-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 30 September 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -174,7 +174,7 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 30 September 2022, by [clause 5](../2022/264-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS757691) (and see [clause 3](../2022/264-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS757689) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2022 (SL 2022/264).
+- Schedule 1: replaced, on 30 September 2023, by [clause 5](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904827) (and see [clause 3](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904825) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2023 (SL 2023/271).
 
 </details>
 
@@ -354,7 +354,7 @@ See cl 9(2)
 | GLM7A | 1,548 | 1,500 | 0.11 | 0.12 | None |
 | GLM7B | 23 | 10 | 0.11 | 0.12 | None |
 | GLM8 | 43 | 0 | 0.11 | 0.12 | None |
-| GLM9 | 233 | 135 | 9.00 | 10.00 | Special |
+| GLM9 | 140.5 | 67.5 | 9.00 | 10.00 | Special |
 | GLM10 | 0 | 0 | 0.11 | 0.12 | None |
 | **Grey mullet** |  |  |  |  |  |
 | GMU1 | 1,125 | 925 | 1.35 | 1.50 | Standard |
@@ -388,7 +388,7 @@ See cl 9(2)
 | **Red gurnard** |  |  |  |  |  |
 | GUR1 | 996 | 800 | 1.53 | 1.70 | Standard |
 | GUR2 |  | 610 | 1.53 | 1.70 | Standard |
-| GUR3 | 1,695 | 1,575 | 1.53 | 1.70 | Standard |
+| GUR3 | 1,779 | 1,654 | 1.53 | 1.70 | Standard |
 |  |  |  | \*0.54 | \*0.60 | Standard |
 | GUR7 | 1,582 | 1,450 | 1.53 | 1.70 | Standard |
 | GUR8 |  | 510 | 1.53 | 1.70 | Standard |
@@ -544,7 +544,7 @@ See cl 9(2)
 | ORH2A | 512 | 488 | 4.50 | 5.00 | Standard |
 | ORH2B | 63 | 60 | 4.50 | 5.00 | Standard |
 | ORH3A | 186 | 177 | 4.50 | 5.00 | Standard |
-| ORH3B | 8,355 | 7,967 | 4.50 | 5.00 | Special |
+| ORH3B | 4,995 | 4,752 | 4.50 | 5.00 | Special |
 | ORH7A | 2,163 | 2,058 | 4.50 | 5.00 | Special |
 | ORH7B | 1 | 1 | 2.88 | 3.20 | Special |
 | ORH10 |  | 10 | 4.50 | 5.00 | Standard |
@@ -554,7 +554,7 @@ See cl 9(2)
 | OYS3 | 7 | 2 | 7.20 | 8.00 | Standard |
 | OYS4 | 50 | 43.5 | 7.20 | 8.00 | Standard |
 | OYS5A | 8 | 3 | 7.20 | 8.00 | Standard |
-| OYS7 |  | *See* [section 368A(4)](../../../act/public/1996/88-fisheries-act-1996.md#DLM400740) of the Fisheries Act 1996 | 7.20 | 8.00 | Standard |
+| OYS7 |  | *See* [section 368(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM400739) of the Fisheries Act 1996 | 7.20 | 8.00 | Standard |
 | OYS7A | 4 | 1 | 7.20 | 8.00 | Standard |
 | OYS7B | 4 | 1 | 7.20 | 8.00 | Standard |
 | OYS7C | 72 | 63 | 7.20 | 8.00 | Standard |
@@ -580,7 +580,7 @@ See cl 9(2)
 | PAR10 | 0 | 0 | 0.31 | 0.34 | None |
 | **Paua** |  |  |  |  |  |
 | PAU1 |  | 1 | 59.40 | 66.00 | Standard |
-| PAU2 |  | 100 | 59.40 | 66.00 | Standard |
+| PAU2 | 192.188 | 121.188 | 59.40 | 66.00 | Standard |
 | PAU3A | 40.5 | 23 | 59.40 | 66.00 | Standard |
 | PAU3B | 80 | 46 | 59.40 | 66.00 | Standard |
 | PAU4 | 334 | 326 | 59.40 | 66.00 | Standard |
@@ -749,7 +749,7 @@ See cl 9(2)
 | SCH3 | 502 | 387 | 3.20 | 3.60 | Standard |
 | SCH4 |  | 200 | 0.95 | 1.05 | Standard |
 |  |  |  | \*0.72 | \*0.80 | Standard\* |
-| SCH5 | 558 | 520 | 1.13 | 1.25 | Standard |
+| SCH5 | 558 | 520 | 3.24 | 3.60 | Standard |
 | SCH7 | 789 | 641 | 1.56 | 1.73 | Standard |
 | SCH8 | 597 | 529 | 1.58 | 1.75 | Standard |
 | SCH10 |  | 10 | 1.78 | 1.98 | Standard |
@@ -778,8 +778,8 @@ See cl 9(2)
 | SFE22 | 121 | 94 | 7.20 | 8.00 | Standard |
 | SFE23 | 36 | 23 | 7.20 | 8.00 | Standard |
 | **Gemfish** |  |  |  |  |  |
-| SKI1 | 307 | 252 | 1.35 | 1.50 | Standard |
-| SKI2 | 325 | 288 | 0.90 | 1.00 | Special |
+| SKI1 | 418 | 353 | 1.35 | 1.50 | Standard |
+| SKI2 | 451 | 403 | 0.90 | 1.00 | Special |
 | SKI3 | 1,103 | 1,091 | 0.65 | 0.72 | Standard |
 | SKI7 | 1,103 | 1,091 | 0.65 | 0.72 | Standard |
 | SKI10 |  | 10 | 1.35 | 1.50 | Standard |
@@ -787,8 +787,8 @@ See cl 9(2)
 | SNA1 | 8,050 | 4,500 | 7.20 | 8.00 | Special |
 | SNA2 | 450 | 315 | 4.03 | 4.48 | Standard |
 | SNA3 |  | 30 | 5.40 | 6.00 | Standard |
-| SNA7 | 768 | 450 | 5.40 | 6.00 | Special |
-| SNA8 | 3,065 | 1,600 | 4.03 | 4.48 | Standard |
+| SNA7 | 768 | 450 | 4.68 | 5.20 | Standard |
+| SNA8 | 3,065 | 1,600 | 4.68 | 5.20 | Standard |
 | SNA10 |  | 10 | 7.20 | 8.00 | Special |
 | **Spiny dogfish** |  |  |  |  |  |
 | SPD1 | 413 | 331 | 0.09 | 0.10 | None |
@@ -839,14 +839,14 @@ See cl 9(2)
 | STA3 | 904.6 | 901.6 | 0.90 | 1.00 | Standard |
 | STA4 |  | 2,013.8 | 0.90 | 1.00 | Standard |
 | STA5 | 1,264 | 1,264 | 0.90 | 1.00 | Standard |
-| STA7 | 1,271 | 1,208 | 0.90 | 1.00 | Standard |
+| STA7 | 1,017 | 966 | 0.90 | 1.00 | Standard |
 | STA8 | 22 | 22 | 0.90 | 1.00 | Standard |
 | STA10 |  | 10 | 0.61 | 0.68 | Standard |
 | **Southern bluefin tuna** |  |  |  |  |  |
 | STN1 | 1,102 | 1,046 | 42.23 | 46.92 | Standard |
 | **Sea urchin, kina, sea egg** |  |  |  |  |  |
-| SUR1A | 172 | 40 | 1.53 | 1.70 | Standard |
-| SUR1B | 324 | 140 | 1.53 | 1.70 | Standard |
+| SUR1A | 247 | 80 | 1.53 | 1.70 | Standard |
+| SUR1B | 509 | 280 | 1.53 | 1.70 | Standard |
 | SUR2A | 204 | 80 | 1.53 | 1.70 | Standard |
 | SUR2B | 102 | 30 | 1.53 | 1.70 | Standard |
 | SUR3 | 42 | 21 | 1.75 | 1.94 | Standard |
@@ -860,7 +860,7 @@ See cl 9(2)
 | SUR10 | 0 | 0 | 1.53 | 1.70 | Standard |
 | **Silver warehou** |  |  |  |  |  |
 | SWA1 | 3,003 | 3,000 | 1.10 | 1.22 | Special |
-| SWA3 | 3,646 | 3,610 | 0.63 | 0.70 | Special |
+| SWA3 | 4,040 | 4,000 | 0.63 | 0.70 | Special |
 | SWA4 | 4,545 | 4,500 | 0.63 | 0.70 | Special |
 | SWA10 |  | 10 | 1.10 | 1.22 | Standard |
 | **Swordfish** |  |  |  |  |  |
@@ -879,7 +879,7 @@ See cl 9(2)
 | TOR1 | 145 | 116 | 24.98 | 27.75 | Standard |
 | **Trevally** |  |  |  |  |  |
 | TRE1 |  | 1,210 | 1.35 | 1.50 | Special |
-| TRE2 | 349.263 | 241.263 | 1.13 | 1.25 | Standard |
+| TRE2 | 387 | 260 | 1.13 | 1.25 | Standard |
 | TRE3 |  | 20 | 0.51 | 0.57 | Standard |
 | TRE7 |  | 1,800 | 0.69 | 0.77 | Standard |
 | TRE10 |  | 10 | 0.99 | 1.10 | Standard |
@@ -935,12 +935,6 @@ See cl 9(2)
 | YEM10 | 0 | 0 | 0.30 | 0.33 | None |
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 6.07 | 6.74 | Standard |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1: amended, on 31 March 2023, by [clause 5](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824305) (and see [clause 3](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824302) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2023 (SL 2023/46).
-
-</details>
 
 <a id="DLM6581961"></a>
 
@@ -1142,15 +1136,6 @@ See cl 9(2)
 |  | \>40% and ≤50% |  | 18.00 |  |
 |  | \>50% and ≤60% |  | 20.00 |  |
 |  | \>60% |  | 22.00 |  |
-| SNA7 |  | ≤10% |  | Basic annual DVR |
-|  | \>10% and ≤20% |  | 6.75 |  |
-|  | \>20% and ≤30% |  | 7.50 |  |
-|  | \>30% and ≤40% |  | 8.25 |  |
-|  | \>40% and ≤50% |  | 9.00 |  |
-|  | \>50% and ≤60% |  | 9.75 |  |
-|  | \>60% and ≤70% |  | 10.50 |  |
-|  | \>70% and ≤80% |  | 11.25 |  |
-|  | \>80% |  | 12.00 |  |
 | **Rig** |  |  |  |  |
 | SPO2 |  | ≤5% |  | Basic annual DVR |
 |  | \>5% and ≤10% |  | 3.30 |  |
@@ -1188,6 +1173,12 @@ See cl 9(2)
 | **White warehou** |  |  |  |  |
 | WWA3, WWA4, WWA5B WWA7 |  | ≤10% |  | Basic annual DVR |
 |  | \>10% |  | 2.00 |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 30 September 2023, by [clause 6](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904828) (and see [clause 3](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904825) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2023 (SL 2023/271).
+
+</details>
 
 <a id="DLM6581963"></a>
 
@@ -1227,7 +1218,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2023](../2023/46-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS824297) (SL 2023/46)
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2023](../2023/271-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS904820) (SL 2023/271)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2022](../2022/264-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS757684) (SL 2022/264)
 
