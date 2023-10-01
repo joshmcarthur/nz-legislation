@@ -9,9 +9,9 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2022
+**Version as at:** 1 October 2023
 
 **Assent:** 15 May 2020
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020: repealed, on the close of 30 September 2023, by [section 43(2)](#LMS344977).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1099,4 +1105,4 @@ COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Sched
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43(1),(1A)](#LMS344977)
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020 (2020 No 14): [section 43](#LMS344977)
