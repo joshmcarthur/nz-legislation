@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 1 October 2023
 
 **Assent:** 22 September 2009
 
@@ -2435,10 +2435,6 @@ A director of a substantive council-controlled organisation who is elected to be
 
 #### 96A Timing of public meeting for shareholder feedback on 2023/2024 statement of intent
 
-(1) The meeting otherwise required to be held under [section 96(2)(a)](#DLM3338681) before 30 June 2023 to consider the 2023/2024 draft statement of intent may instead be held on any date before 30 September 2023.
-
-(2) This section is repealed on the close of 30 September 2023.
-
 2023-10-01
 
 [Local Government (Auckland Council) Act 2009](#DLM2044900)
@@ -2447,9 +2443,11 @@ see s 96A(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 96A: inserted, on 13 April 2023, by [section 29](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825686) of the Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17).
+- Section 96A: repealed, on the close of 30 September 2023, by section 96A(2).
 
 </details>
+
+*\[Repealed\]*
 
 ### Disputes between local boards and governing body
 
@@ -3400,8 +3398,6 @@ Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcar
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
-Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): [section 29](../2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825686)
-
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
@@ -3431,3 +3427,5 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 [Local Government (Auckland Council) Amendment Act 2010](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016016) (2010 No 36)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 24): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
+
+Local Government (Auckland Council) Act 2009 (2009 No 32): [section 96A(2)](#LMS834952)
