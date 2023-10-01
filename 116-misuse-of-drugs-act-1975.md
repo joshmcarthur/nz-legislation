@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 October 2023
 
 **Assent:** 10 October 1975
 
@@ -3967,11 +3967,14 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 **Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in [clause 5A](#DLM436760) of Part 5.
 
+**Tramadol**
+
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 2 **Dihydrocodeine**: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 3 Part 2 **Dihydrocodeine** amended, on 15 November 2000, by [section 10](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73876) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Schedule 3 Part 2 **Propoxyphene**: replaced, on 20 December 1984, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+- Schedule 3 Part 2 **Tramadol**: inserted, on 1 October 2023, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643105) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 
 </details>
 
