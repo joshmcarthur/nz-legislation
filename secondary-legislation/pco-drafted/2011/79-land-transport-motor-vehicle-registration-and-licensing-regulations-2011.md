@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 February 2022
+**Version as at:** 1 October 2023
 
 Anand Satyanand, Governor-General
 
@@ -58,11 +58,21 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
+**agent** means a person who—
+
+- (a) provides specified services on behalf of the Registrar; and
+- (b) is recognised as an agent by the Registrar because they hold a delegation from the Registrar to deliver the specified services
+
 **all-terrain vehicle** has the meaning given in Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002
 
 **continuous licensing requirement** means the requirement under [section 242(2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act and, in relation to a particular motor vehicle, means the requirement as it relates to that motor vehicle
 
 **current licence**, in relation to a motor vehicle, means a licence that is issued for the motor vehicle under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Act and is in force
+
+**Direct Connect** means a service offered by the Registrar to a transport operator that authorises the transport operator to complete specified motor vehicle registration and licensing activities—
+
+- (a) under an applicable delegation from the Registrar to the transport operator; and
+- (b) in respect of motor vehicles owned or leased by the transport operator
 
 **exclusive right to personalised plates** means the exclusive right to 1 or more letters or numbers, or a combination of both, allocated under [section 259](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701468) of the Act for use on personalised plates
 
@@ -78,6 +88,20 @@ In these regulations, unless the context otherwise requires,—
 - (b) includes an off-road dump truck; but
 - (c) excludes any motor vehicle designed primarily for carrying passengers or goods or any motor vehicle designed for carrying passengers or goods to which machinery has been added
 
+**motor vehicle industry agent** means a person who—
+
+- (a) holds a delegation from the Registrar to deliver services for which the Registrar has responsibility, including, without limit, motor vehicle registration and licensing activities; and
+- (b) provides those services on behalf of the Registrar to the person’s customers
+
+**online service** means a service provided—
+
+- (a) by, or on behalf of, the Agency or the Registrar; and
+- (b) for the purpose of enabling persons to make requests for information from the register of motor vehicles
+
+**register of motor vehicles** means the register continued and maintained by the Registrar under [section 234](../../../act/public/1998/110-land-transport-act-1998.md#DLM3703808) of the Act
+
+**Registrar** has the meaning given in [section 233(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214228) of the Act
+
 **unique identifier** means—
 
 - (a) a combination of letters or numbers, or of both; or
@@ -92,9 +116,15 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **agent**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **Direct Connect**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **logging trailer**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **logging truck**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **mobile machinery**: replaced, on 1 October 2012, by [regulation 4(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 3 **motor vehicle industry agent**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **online service**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **register of motor vehicles**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **Registrar**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **vintage motor vehicle** paragraph (b): amended, on 1 October 2012, by [regulation 4(2)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 
 </details>
@@ -370,7 +400,7 @@ If the address of a registered person changes, the person must, without delay, n
 - (b) [Part 2](#DLM3612734) of Schedule 2 are exempt from the requirement to pay registration fees and licensing fees.
 - (c) *\[Expired\]*
 
-(2) Motor vehicles used on a private road are exempt from the requirement to be registered and licensed.
+(2) Motor vehicles used only on a private road are exempt from the requirement to be registered and licensed.
 
 (3) For the purposes of subclause (2), **private road** means a road, place, or arcade laid out or formed on private land by the owner of that land.
 
@@ -379,6 +409,7 @@ SR 1994/244 [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 19(1)(c): expired, on 2 August 2011, by [regulation 99](#DLM3612738).
+- Regulation 19(2): amended, on 1 October 2023, by [regulation 5](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881187) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -415,7 +446,7 @@ SR 1994/244 [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (11) However, if the application for an exemption is lodged with the Registrar more than 60 days after the date of expiry of the latest licence or exemption issued for the motor vehicle, the registered person is liable to pay an amount equal to the sum of—
 
-- (a) the licence application administration fee specified in [Part 4](#DLM4782220) of Schedule 5; and
+- (a) the licence application administration fee specified in [Part 4](#LMS915536) of Schedule 5; and
 - (b) the part of the other fees payable for licensing the motor vehicle that relates to the period commencing on the day after the date of expiry of that licence or exemption and ending with the day immediately preceding the date on which the application is lodged.
 
 SR 1994/244 [r 3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)
@@ -991,10 +1022,13 @@ SR 1995/136 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) For the purposes of subclause (1)(g), different requirements may be imposed for different cases or for different classes of motor vehicles.
 
-(3) The notification required by [section 247(1)(b) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act must be accompanied by—
+(3) The notification required by [section 247(1)(b) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701446) of the Act must be accompanied by the certificate of registration of the motor vehicle, if production of it is required by the Registrar.
 
-- (a) the prescribed fee; and
-- (b) the certificate of registration of the motor vehicle, if production of it is required by the Registrar.
+<details><summary>Amendment history</summary>
+
+- Regulation 48(3): replaced, on 1 October 2023, by [regulation 6](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881188) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 <a id="DLM2938384"></a>
 
@@ -1031,7 +1065,13 @@ SR 1995/198 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) provide the Registrar with evidence acceptable to the Registrar of the deceased person's death; and
   - (iii) provide the particulars specified in [regulation 48](#DLM2938383).
 
-(3) On payment of the prescribed fee and receipt of the particulars referred to in subclause (2), the Registrar must issue a new certificate of registration that sets out the particulars of the new registered person, and forward the new certificate to the new registered person.
+(3) On receipt of the particulars referred to in subclause (2), the Registrar must issue a new certificate of registration that sets out the particulars of the new registered person, and forward the new certificate to the new registered person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(3): amended, on 1 October 2023, by [regulation 7](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881189) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 <a id="DLM2938386"></a>
 
@@ -1063,11 +1103,17 @@ In this Part, unless the context otherwise requires,—
 
 #### 53 Application under section 241(3)(a) and (4) of Act
 
-(1) Subject to [regulation 68](#DLM2938417), an applicant must send the applicant's answers to the questions that are specified in [regulation 57](#DLM2938403) to the Secretary in writing or electronically.
+(1) An applicant must send the applicant's answers to the questions that are specified in [regulation 57](#DLM2938403) to the Secretary in writing or electronically.
 
 (2) An applicant may send the Secretary, in writing or electronically, any other information that the applicant considers the Secretary may need to decide whether to approve the application.
 
 (3) The Secretary may ask an applicant, in writing or electronically, for any other information that the Secretary considers he or she may need to decide whether to approve the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 1 October 2023, by [regulation 8](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881190) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 <a id="DLM2938400"></a>
 
@@ -1203,11 +1249,13 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 62 Reflectorised registration plates
 
-(1) If a registered person wishes to replace the motor vehicle’s existing registration plates (being plates specified in [regulation 33(4)(a)](#DLM2938362)) with reflectorised registration plates, the person may apply to the Registrar for the issue of reflectorised plates.
+<details><summary>Amendment history</summary>
 
-(2) [Regulation 60(1) and (2)](#DLM2938407) apply to an application under subclause (1) as they apply to an application under [section 264(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3705513) of the Act.
+- Regulation 62: revoked, on 1 October 2023, by [regulation 9](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881191) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
-(3) The Registrar must issue the reflectorised plates to the registered person on surrender of the existing plates.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM2938410"></a>
 
@@ -1219,15 +1267,23 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 63 Registration and licensing fees
 
-(1) The fees payable for the registration or cancellation of registration of a motor vehicle are specified in [Parts 1](#DLM2938473) and [1A](#DLM4687655) of Schedule 5.
+(1) The fees payable for the registration or cancellation of registration of a motor vehicle are specified in [Parts 1](#DLM2938473) and [1A](#LMS914924) of Schedule 5.
 
-(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475), [2A](#DLM4782218), [3](#DLM2938477), and [4](#DLM4782220) of Schedule 5.
+(1A) The fees specified in [Part 1A](#LMS914924) of Schedule 5 are in addition to the fees specified in [Parts 1](#DLM2938473) and [5](#LMS915546) of Schedule 5.
 
-(3) The fees specified in [Parts 1](#DLM2938473), [2](#DLM2938475), and [3](#DLM2938477) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the Goods and Services Tax Act 1985) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
+(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938333) and [4](#DLM2938348) of Schedule 5.
+
+(2A) The fees specified in [Part 4](#LMS915536) of Schedule 5 are in addition to the fees specified in [Part 2](#DLM2938475) of Schedule 5.
+
+(3) The fees specified in [Parts 1](#DLM2938321) and [2](#DLM2938333) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63: replaced, on 1 October 2012, by [regulation 7](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687639) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (2012/227).
+- Regulation 63(1A): inserted, on 1 October 2023, by [regulation 10(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 63(2): amended, on 1 October 2023, by [regulation 10(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 63(2A): inserted, on 1 October 2023, by [regulation 10(3)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 63(3): amended, on 1 October 2023, by [regulation 10(4)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881192) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -1235,17 +1291,18 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 64 Fees for registration plates
 
-(1) The fees payable for the issue of a registration plate are specified in [Parts 5](#DLM2938481) and [5A](#DLM4782222) of Schedule 5.
+(1) The fees payable for the production and issue of a registration plate (including plates for use on official motor vehicles allocated to New Zealand Government Ministers of the Crown) are specified in [Part 5](#LMS915546) of Schedule 5.
 
 (2) That fee is payable as follows:
 
 - (a) in the case of ordinary plates, the fee must accompany the application for registration of the motor vehicle or other relevant application:
-- (b) in the case of personalised plates, the fee must accompany the request for the issue of the plates:
+- (b) in the case of personalised plates, the fee must accompany the request for the production and issue of the plates:
 - (c) in the case of trade plates or supplementary plates, the fee must accompany the application for the plate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 64(1): replaced, on 1 October 2012, by [regulation 8](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687641) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 64(1): replaced, on 1 October 2023, by [regulation 11(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881193) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 64(2)(b): replaced, on 1 October 2023, by [regulation 11(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881193) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -1265,31 +1322,35 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 64B Additional fee for certain RUC vehicles
 
-(1) The additional fee payable under [section 269A](../../../act/public/1998/110-land-transport-act-1998.md#DLM6087601) of the Act in respect of certain classes of RUC vehicles is specified in [Part 2AC](#DLM6746292) of Schedule 5.
+(1) The additional fee payable under [section 269A](../../../act/public/1998/110-land-transport-act-1998.md#DLM6087601) of the Act in respect of certain classes of RUC vehicles is specified in [Part 3](#DLM6746292) of Schedule 5.
 
 (2) The additional fee is payable at the same time as the fee payable in respect of an application for a licence for a motor vehicle or for the issue of trade plates (as the case may be).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 64B: inserted, on 26 February 2016, by [regulation 4](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727406) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016 (LI 2016/25).
+- Regulation 64B(1): amended, on 1 October 2023, by [regulation 12](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881194) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
 <a id="DLM2938414"></a>
 
-#### 65 Fees for replacement certificates and licences, and duplicate and replacement plates
+#### 65 Fees for replacement certificates and licence labels, and duplicate and replacement plates
 
-(1) The fee payable for the issue of a replacement certificate or licence or a duplicate registration plate is specified in [Part 6](#DLM2938484) of Schedule 5.
+(1) The fees payable for the issue of a replacement certificate or licence label or a duplicate registration plate are specified in [Parts 1A](#LMS914924), [4](#LMS915536), and [5](#LMS915546) of Schedule 5.
 
-(2) The fee payable for the issue of a replacement registration plate under [regulation 60](#DLM2938407) is the same as the fee specified in [Part 5](#DLM2938481) of Schedule 5 for the issue of a registration plate.
+(2) The fee payable for the issue of a replacement registration plate under [regulation 60](#DLM2938407) is the same as the fee specified in [Part 5](#LMS915546) of Schedule 5 for the issue of a registration plate.
 
-(3) The fee payable for the issue of replacement reflectorised plates under [regulation 62](#DLM2938409) is the same as the fee specified in [Part 5](#DLM2938481) of Schedule 5 for the issue of ordinary plates.
+(3) *\[Revoked\]*
 
-(4) The administration fees payable for the issue of duplicates and replacements are specified in [Part 6A](#DLM4782224) of Schedule 5.
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 65(4): inserted, on 1 October 2012, by [regulation 9](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687642) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 65 heading: replaced, on 1 October 2023, by [regulation 13(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881195) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 65(1): replaced, on 1 October 2023, by [regulation 13(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881195) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 65(3): revoked, on 1 October 2023, by [regulation 13(3)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881195) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 65(4): revoked, on 1 October 2023, by [regulation 13(3)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881195) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -1322,47 +1383,83 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 66 Fees for information from register
 
-(1) The fees (if any) payable for any request for information under [section 236(1)(a)(ii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act are the reasonable cost of deciding whether to grant the request and, if granted, making the information available, having regard to the cost of labour and materials involved.
+(1) The fee payable for each request for information under [section 236(1)(a)(ii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act is the fee specified in [Part 6](#DLM2938387) of Schedule 5.
 
-(2) The fees payable for information that is supplied about a specified motor vehicle under [section 237(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701412) of the Act or under an authorisation granted under [section 241](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214272) of the Act are specified in [Part 7](#DLM3223900) of Schedule 5.
+(2) The fees payable for information that is supplied about a specified motor vehicle under [section 237(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701412) of the Act or under an authorisation granted under [section 241](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214272) of the Act are specified in [Part 6](#LMS915548) of Schedule 5.
 
 (3) The Registrar may—
 
 - (a) waive any fee payable under subclause (1) or (2); or
 - (b) rebate any fee paid under subclause (1) or (2).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 66(1): replaced, on 1 October 2023, by [regulation 14(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881196) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 66(2): amended, on 1 October 2023, by [regulation 14(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881196) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
 <a id="DLM2938416"></a>
 
 #### 67 Fee for change of registered person
 
-(1) The fee payable for endorsement on the register of motor vehicles of a change of registered person is specified in [Part 8](#DLM4782226) of Schedule 5.
-
-(2) The fee is payable by the person—
-
-- (a) who is to be registered in respect of the motor vehicle; or
-- (b) who is registered and, owing to a change from joint to sole registered person, remains registered in respect of the motor vehicle.
-
-(3) The Registrar may discount the fee specified in item 2 of [Part 8](#DLM4782226) of Schedule 5 if the person liable to pay the fee, while not being a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103), is a person who is otherwise engaged in trading motor vehicles.
-
-(4) The Registrar may waive the fee if the person liable to pay the fee is the survivor or one of the survivors of a jointly registered person who is giving notice under [regulation 50(2)(b)](#DLM2938385).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 67(3): replaced, on 1 October 2012, by [regulation 11](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687645) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 67: revoked, on 1 October 2023, by [regulation 15](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881197) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2938417"></a>
 
 #### 68 Application processing fee under section 241(3)(b) of Act
 
-(1) At the same time as an applicant sends the answers to the questions to the Secretary in accordance with Part 6, the applicant must pay the Secretary the application processing fee specified for the applicant in [Part 9](#DLM2938490) of Schedule 5.
+<details><summary>Amendment history</summary>
 
-(2) The Secretary may remit or refund the whole or part of a fee paid under this regulation on any of the following grounds:
+- Regulation 68: revoked, on 1 October 2023, by [regulation 16](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881198) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
-- (a) that the application that the fee accompanied has been withdrawn:
-- (b) that the application that the fee accompanied required work and expense of such a degree or amount that payment of the fee, or the full fee, is not justified:
-- (c) that in all the circumstances of the case it would be inappropriate to require the fee, or the full fee, to be paid.
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS914821"></a>
+
+#### 68A Fee for electronic connection
+
+(1) The fee payable for creating, providing, or modifying an electronic connection to enable a person to obtain or access information held by the Agency or the Registrar through an online service is the actual and reasonable costs incurred by the Agency or the Registrar in creating, providing, or modifying the electronic connection.
+
+(2) Without limiting subclause (1), the **actual and reasonable costs** referred to in subclause (1) may include the cost of services carried out by third parties on behalf of the Agency or the Registrar in relation to the creation, provision, or modification of the electronic connection.
+
+(3) For the purposes of this regulation, the **electronic connection** must be—
+
+- (a) between the electronic systems of—
+  - (i) the Agency or the Registrar; and
+  - (ii) a person who wishes to obtain or access, through an online service, information held by the Agency or the Registrar; and
+- (b) necessary to enable the person to obtain or access the information through an online service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68A: inserted, on 1 October 2023, by [regulation 17](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881202) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
+<a id="LMS914823"></a>
+
+#### 68B Miscellaneous fees
+
+The fees payable for the following are specified in [Part 7](#LMS915550) of Schedule 5:
+
+- (a) application to relicense a fleet of motor vehicles:
+- (b) application by an overseas visitor to import a motor vehicle on a temporary basis:
+- (c) issue of a motor vehicle licence invoice for outstanding licensing fees:
+- (d) set-up of direct debit facilities for Direct Connect customers and motor vehicle industry agents.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68B: inserted, on 1 October 2023, by [regulation 17](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881202) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 <a id="DLM2938418"></a>
 
@@ -1378,8 +1475,8 @@ The fees specified in [Schedule 5](#DLM2938471) are exclusive of any goods and s
 
 (1) If a person becomes registered in respect of, or becomes the owner of, a motor vehicle of which the licence has expired,—
 
-- (a) the person is liable to pay only that part of the annual licence fee, the additional annual licence fee, and the accident insurance levy that the Registrar determines relates to the period commencing on the day after the date on which the person became the owner of the motor vehicle; and
-- (b) any person previously registered in respect of the motor vehicle is liable to pay that part of the annual licence fee, the additional annual licence fee, and the accident insurance levy that the Registrar determines relates to the period during which the person was the owner of the motor vehicle.
+- (a) the person is liable to pay only that part of the annual licence fee and the accident insurance levy that the Registrar determines relates to the period commencing on the day after the date on which the person became the owner of the motor vehicle; and
+- (b) any person previously registered in respect of the motor vehicle is liable to pay that part of the annual licence fee and the accident insurance levy that the Registrar determines relates to the period during which the person was the owner of the motor vehicle.
 
 (2) For the purposes of subclause (1), **the date on which the person became the owner** means the date—
 
@@ -1389,6 +1486,8 @@ The fees specified in [Schedule 5](#DLM2938471) are exclusive of any goods and s
 <details><summary>Amendment history</summary>
 
 - Regulation 70(1): amended, on 1 October 2012, by [regulation 12](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687646) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Regulation 70(1)(a): amended, on 1 October 2023, by [regulation 18](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881203) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 70(1)(b): amended, on 1 October 2023, by [regulation 18](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881203) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -1396,7 +1495,13 @@ The fees specified in [Schedule 5](#DLM2938471) are exclusive of any goods and s
 
 #### 71 Abatement of licence fees and accident insurance levies
 
-In the case of a licence to be issued for a period of less than a year, the annual licence fee, the additional annual licence fee, and the accident insurance levy must be reduced by one three-hundred-sixty-fifth for each day by which the period is less than 1 year.
+In the case of a licence to be issued for a period of less than a year, the annual licence fee and the accident insurance levy must be reduced by one three-hundred-sixty-fifth for each day by which the period is less than 1 year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71: amended, on 1 October 2023, by [regulation 19](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881204) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 <a id="DLM2938423"></a>
 
@@ -1949,7 +2054,13 @@ r 37
 
 ## Schedule 5 Fees
 
-[rr 3](#DLM2938306), [20](#DLM2938344), [63–69](#DLM4782213)
+[rr 3](#DLM2938306), [63−66](#DLM4782213), [68B](#LMS914823), [69](#DLM2938418)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 1 October 2023, by [regulation 20(1)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
 
 In this schedule, **total piston displacement**, in relation to the motor of a motor vehicle, means—
 
@@ -1978,20 +2089,30 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | 7 | For an all-terrain vehicle | 47.00 |
 | 8 | For a motor vehicle not falling within any of the previous categories | 92.00 |
 
-<a id="DLM4687655"></a>
+<a id="LMS914924"></a>
 
-### Part 1A Administration fees for registration and cancellation of registration
+### Part 1A Administration fees for registration, replacement of certificate of registration, or cancellation of registration
 
 |  |  |
 | --- | --- |
-| For each application for registration | $6.43 |
-| For application for cancellation of registration | $7.91 |
-| For application for cancellation of registration of new vehicle by motor vehicle trader registered under the Motor Vehicle Sales Act 2003 or a person who is otherwise engaged in trading motor vehicles | $50.00 |
-| These fees are in addition to any fee prescribed in Part 1 of this Schedule. |  |
+|  | **Fee ($)** |
+| **Registering motor vehicle** |  |
+| For each application to register motor vehicle with vehicle identification number through Registrar or agent | 12.50 |
+| For each application to register motor vehicle without vehicle identification number through Registrar or agent | 12.78 |
+| For each application to register motor vehicle with vehicle identification number through motor vehicle industry agent | 7.51 |
+| For each application to register motor vehicle without vehicle identification number through motor vehicle industry agent | 5.98 |
+| Additional fee for application for first registration of motor vehicle | 7.48 |
+| For each application to reregister motor vehicle where registration previously cancelled | 5.50 |
+| For each application to cancel registration of new motor vehicle where application made, and registration applied for, by motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) or person who is otherwise engaged in trading motor vehicles | 17.50 |
+| **Replacing certificate of registration** |  |
+| For each application to replace certificate of registration made by post, telephone, or in electronic form | 12.97 |
+| **Cancelling motor vehicle registration** |  |
+| For each application to cancel motor vehicle registration made through agent | 8.71 |
+| For each application to cancel motor vehicle registration made by post or in electronic form | 9.62 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 1A: inserted, on 1 October 2012, by [regulation 19(1)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 1A: replaced, on 1 October 2023, by [regulation 20(2)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -2024,15 +2145,13 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 ### Part 2A Licence label fee
 
-|  |  |
-| --- | --- |
-| For issue of licence label | $0.17 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2A: inserted, on 1 October 2012, by [regulation 19(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 2A: revoked, on 1 October 2023, by [regulation 20(3)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6440749"></a>
 
@@ -2046,11 +2165,12 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 <a id="DLM6746292"></a>
 
-### Part 2AC Additional fee payable in respect of certain classes of RUC vehicles
+### Part 3 Additional fee payable in respect of certain classes of RUC vehicles
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2AC: inserted, on 26 February 2016, by [regulation 5](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727410) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016 (LI 2016/25).
+- Schedule 5 Part 3: inserted, as Part 2AC, on 26 February 2016, by [regulation 5](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727410) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016 (LI 2016/25).
+- Schedule 5 Part 3 Part number: replaced, on 1 October 2023, by [regulation 20(4)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
@@ -2059,174 +2179,154 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 | 1 | Additional fee payable in respect of a tractor operated at a speed that exceeds 40 km per hour | 367.00 |
 | 2 | Additional fee for trade plates for use on heavy RUC vehicles within the meaning of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) | 201.50 |
 
-<a id="DLM2938477"></a>
+<a id="LMS915536"></a>
 
-### Part 3 Additional annual licence fee to fund safety standards
-
-| **Vehicle type** | **Fee**<br>**($)** |
-| --- | --- |
-| For a motor vehicle other than—<br>- (a) a trailer that is designed to be used for human habitation:<br>- (b) a trailer under 3.5 tonnes:<br>- (c) a moped:<br>- (d) a tractor:<br>- (e) a motor vehicle to which [Part 2](#DLM3612734) or [3](#DLM3612736) of Schedule 2 applies:<br>- (f) a motor vehicle that is an exempted vehicle within the meaning of the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) | 1.64 |
-
-<a id="DLM4782220"></a>
-
-### Part 4 Administration fees for licences
-
-|  |  |
-| --- | --- |
-| Administration fee for each application for a licence— |  |
-| - (a) if application made over the counter to Registrar or agent of Registrar authorised to take applications from the public generally | $6.26 |
-| - (b) if application made to motor vehicle industry agent of Registrar | $2.43 |
-| - (c) if application made to Registrar over the Internet | $3.57 |
-| This fee is in addition to any fee prescribed in [Part 2](#DLM2938475) or [Part 3](#DLM2938477) of this schedule. |  |
+### Part 4 Administration fees for applications for licences and replacement of licence labels
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 4: replaced, on 1 October 2012, by regulation 19(4) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 4: replaced, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
-<a id="DLM2938481"></a>
+|  |  |
+| --- | --- |
+|  | **Fee ($)** |
+| **Application for motor vehicle licence** |  |
+| Administration fee for each application for licence— |  |
+| - (a) if application made through agent: | 10.43 |
+| - (b) if application made through motor vehicle industry agent: | 6.90 |
+| - (c) if application made by email or post: | 12.32 |
+| - (d) if application made online | 7.53 |
+| **Replacing licence label** |  |
+| Administration fee for each application for replacement of licence label— |  |
+| - (a) if application made through agent: | 12.22 |
+| - (b) if application made by post, telephone, or in electronic form: | 13.59 |
+| - (c) if application made online or through Direct Connect: | 6.90 |
+| - (d) if application made through motor vehicle industry agent | 6.90 |
 
-### Part 5 Registration plates fees
+<a id="LMS915546"></a>
 
-|  | **Plate type** | **Fee**<br> |
+### Part 5 Fees for registration plates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 5: replaced, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
+|  | **Plate type** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | For ordinary plates embossed and coloured black against a reflective background consisting of white retro-reflective sheeting— |  |
-|  | - (a) for use on motorcycles, mopeds, and tractors: | $7.60 each plate |
-|  | - (b) for use on trailers: | $8.22 each plate |
-|  | - (c) for use on other motor vehicles | $12.62 each pair of plates |
-| 2 | For personalised plates consisting solely of distinguishing marks coloured black against a reflective background of white retro-reflective sheeting (**standard-issue personalised plates**) | $18.22 each pair of plates |
-| 3 | For personalised plates that are not standard-issue personalised plates | Reasonable cost of manufacturing and distributing each pair of plates |
-| 4 | For supplementary plates | Reasonable cost of manufacturing and distributing each plate |
-| 5 | For trade plates for use on motorcycles, mopeds, tractors, and trailers | $5.33 each plate |
-| 6 | For trade plates for use on other motor vehicles | $5.33 each plate |
-| 7 | For adhesive plates | Reasonable cost of manufacturing and distributing each plate |
+| 1 | For ordinary plates embossed and coloured black against reflective background consisting of white retro-reflective sheeting— |  |
+|  | - (a) for use on motorcycles, mopeds, tractors, and trailers: | 12.18 each plate |
+|  | - (b) for use on other motor vehicles | 15.87 each pair of plates |
+| 2 | For plates for use on official motor vehicles allocated to New Zealand Government Ministers of the Crown | 31.58 each plate<br> or pair of plates |
+| 3 | For personalised plates consisting solely of distinguishing marks coloured black against reflective background of white retro-reflective sheeting (**standard-issue personalised plates**)— |  |
+|  | - (a) for use on motorcycles, mopeds, tractors, and trailers: | 26.71 each plate |
+|  | - (b) for use on other motor vehicles | 30.40 each pair of plates |
+| 4 | For personalised plates that are not standard-issue personalised plates | Reasonable cost of manufacturing and distributing each<br> pair of plates |
+| 5 | For trade plates | 10.54 each plate |
+| 6 | For renewal of trade plates | 10.36 each plate |
+| 7 | For supplementary plates (other than personalised plates that are not standard-issue personalised plates) | 17.84 each plate |
+| 8 | For supplementary personalised plates that are not standard-issue personalised plates | Reasonable cost of manufacturing and distributing each plate |
+| 9 | For replacement plates (other than personalised plates that are not trade plates or standard-issue personalised plates) | 25.31 each pair of plates<br> or 21.62 each plate |
+| 10 | Administration fee for assignment of plates in applicant’s possession to motor vehicle for which applicant is registered person (other than where personalised plate is being assigned to motor vehicle that currently has personalised plate) | 5.48 |
+| 11 | For replacement trade plates | 16.05 each plate |
+| 12 | For replacement personalised plates that are not standard-issue personalised plates | Reasonable cost of manufacturing and distributing each plate |
+| 13 | For duplicate plates (other than personalised plates that are not standard-issue personalised plates) | 14.99 each plate<br> or pair of plates |
+| 14 | For duplicate personalised plates that are not standard-issue personalised plates | Reasonable cost of manufacturing and distributing each plate |
 
 <a id="DLM4782222"></a>
 
 ### Part 5A Administration fees for registration plates
 
-|  |  |
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 5A: revoked, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS915548"></a>
+
+### Part 6 Fees for information from register of motor vehicles
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 6: replaced, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
+|  | **Fee per record ($)** |
 | --- | --- |
-| For issue of supplementary plates | $1.91 |
-| For issue of trade plates | $28.09 |
-| These fees are in addition to any fee prescribed in Part 5 of this schedule. |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 Part 5A: inserted, on 1 October 2012, by [regulation 19(5)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
-
-</details>
-
-<a id="DLM2938484"></a>
-
-### Part 6 Duplicates and replacements fees
-
-|  |  | **Fee** |
-| --- | --- | --- |
-| 1 | For duplicate or replacement licences | $0.22 |
-| 2 | For replacement certificates of registration | $7.91 |
-| 3 | For duplicate registration plates for use on— |  |
-|  | - (a) motorcycles, mopeds, and tractors: | $18.22 each plate |
-|  | - (b) trailers: | $18.22 each plate |
-|  | - (c) other motor vehicles | $18.22 each plate or pair of plates (as the case may be) |
-| 4 | For personalised plates that are not standard issue personalised plates | Reasonable cost of manufacturing and distributing each plate |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 Part 6 item 2: amended, on 1 October 2012, by [regulation 19(6)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
-
-</details>
+| Request for information from register of motor vehicles using an online service provided by or on behalf of Registrar | 0.16 |
 
 <a id="DLM4782224"></a>
 
 ### Part 6A Administration fees for duplicates and replacements
 
-|  |  |
-| --- | --- |
-| For issue of replacement registration plate under regulation 60 | $4.09 |
-| For issue of duplicate registration plates (ordinary or personalised) | $1.91 |
-| For issue of replacement licence label | $3.57 |
-| These fees are in addition to any fee prescribed in any other Part of this schedule. |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 6A: inserted, on 1 October 2012, by [regulation 19(7)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 6A: revoked, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
 
-<a id="DLM3223900"></a>
+*\[Revoked\]*
 
-### Part 7 Information from register charges
+<a id="LMS915550"></a>
 
-| **Request type** | **Charge per record**<br>**($)** |
-| --- | --- |
-| *Request for immediate response made using online service* |  |
-| Current details | 0.16 |
-| Registered person as at a specified date | 0.16 |
-| Registered person history | 0.20 |
-| Vehicle details | 0.16 |
-| Vehicle usage history | 0.16 |
-| *Request for overnight (delayed) response made using online service* |  |
-| Current details or registered person as at a specified date | 0.02 |
-| Registered person history | 0.02 |
-| Vehicle details | 0.02 |
-| Vehicle usage history | 0.02 |
-| *Request other than by using online service* |  |
-| Current details | 13.04 |
-| Registered person history | 13.04 |
-| In this schedule, **online service** means a service provided by or on behalf of the Registrar for the making of requests by means of the Internet for information from the register. |  |
+### Part 7 Miscellaneous fees
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(8)(a)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
-- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(8)(b)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
-- Schedule 5 Part 7: amended, on 1 October 2012, by [regulation 19(9)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 7: replaced, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
+
+|  | **Fee ($)** |
+| --- | --- |
+| Fees for— |  |
+| - (a) application to relicense fleet of motor vehicles: | 25.07 |
+| - (b) application by overseas visitor to import motor vehicle on temporary basis: | 33.20 |
+| - (c) issue of a motor vehicle licence invoice for outstanding licensing fees: | 12.22 |
+| - (d) set-up of direct debit facilities for Direct Connect customer or motor vehicle industry agent | 18.94 |
 
 <a id="DLM4782226"></a>
 
 ### Part 8 Recording change of registered person
 
-|  |  |  |
-| --- | --- | --- |
-| 1 | The fee payable under [regulation 49](#DLM2938384) or [50](#DLM2938385) for recording a change of registered person if the person liable to pay the fee is a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | $0.78 |
-| 2 | The fee payable under [regulation 49](#DLM2938384) or [50](#DLM2938385) for recording a change of registered person if the person liable to pay the fee is not a motor vehicle trader registered under the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103) | $7.83 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 8: replaced, on 1 October 2012, by [regulation 19(10)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 8: revoked, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2938490"></a>
 
 ### Part 9 Authorised access application processing fees
 
-| **Applicant** | **Fee** <br>**($)** |
-| --- | --- |
-| Individual (not being a sole trader) | 540.40 |
-| Business that is not a representative body or a member of a representative body (including a sole trader) | 743.10 |
-| Representative body with disciplinary power | 1,013.30 |
-| Representative body with no disciplinary power | 1,148.40 |
-| Any other person | 1,013.30 |
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 9: revoked, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4782228"></a>
 
 ### Part 10 Administration fee for application for exemption
 
-|  |  |
-| --- | --- |
-| Administration fee for application under regulation 20 for exemption— |  |
-| - (a) if application made over the counter to agent of Registrar authorised to take applications from the public generally or to motor vehicle industry agent of Registrar | $4.78 |
-| - (b) if application made to Registrar | $9.04 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 10: inserted, on 1 October 2012, by [regulation 19(11)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687654) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
+- Schedule 5 Part 10: revoked, on 1 October 2023, by [regulation 20(5)](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881205) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2938492"></a>
 
@@ -2351,6 +2451,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881168) (SL 2023/213)
+
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [section 29](../../../act/public/2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536409)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 125](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509253), [126](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473442)
@@ -2374,7 +2476,5 @@ Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012
 Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulations 23E](#DLM6455308), [99](#DLM3612738)
 
 Land Transport Act 1998 (1998 No 110): [section 270(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214276)
