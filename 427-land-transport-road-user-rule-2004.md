@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2022-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2022
+**Version as at:** 1 October 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -149,6 +149,8 @@ In this rule, unless the context otherwise requires,—
 - (b) prevents a door in the vehicle being opened from inside the vehicle
 
 **civil defence emergency vehicle** means a vehicle operated under the instructions of a controller appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 in an emergency as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act
+
+**clearway** has the same meaning as in Part 2 of Land Transport Rule: Traffic Control Devices 2004
 
 **controlled intersection** means any intersection where the traffic is for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a manually controlled stop sign, a roundabout, or traffic signals
 
@@ -593,6 +595,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **bus lane** paragraph (c): inserted, on 1 September 2017, by [clause 6(3)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **clearway**: inserted, on 1 October 2023, by [clause 6](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881944) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
 - Clause 1.6 **controlled intersection**: amended, on 1 June 2019, by [clause 6(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **defence fire brigade**: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -950,7 +953,7 @@ SR 1976/227 [r 8(5), (5A)](../1976/227-traffic-regulations-1976.md#DLM50840)
 
 (1) A driver must not enter a motorway except at an opportunity and at a speed that will place the driver correctly in the stream of traffic without danger to any other user of the motorway.
 
-(2) A driver must not stop or park on a motorway except in an area set aside and indicated by a traffic sign as a parking area.
+(2) A driver must not stop, stand, or park a vehicle on a motorway except in an area set aside and indicated by a traffic sign as a parking area.
 
 (3) A driver must not drive in an emergency stopping lane unless—
 
@@ -961,6 +964,12 @@ SR 1976/227 [r 8(5), (5A)](../1976/227-traffic-regulations-1976.md#DLM50840)
 (4) A driver must not reverse or make a U-turn on a motorway.
 
 SR 1976/227 [r 3A(1)–(3)](../1976/227-traffic-regulations-1976.md#DLM50827)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.12(2): amended, on 1 October 2023, by [clause 7](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881945) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
+
+</details>
 
 ### Footpaths
 
@@ -1664,7 +1673,12 @@ SR 1976/227 [r 35(2)(a), (d)](../1976/227-traffic-regulations-1976.md#DLM51084)
 - (a) the driver or any passenger is disabled; and
 - (b) an approved disabled person’s parking permit is prominently displayed in the vehicle.
 
-(1B) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any parking area reserved for the charging of electric vehicles unless the vehicle is an electric vehicle.
+(1B) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any parking area reserved for the charging of electric vehicles unless—
+
+- (a) the vehicle is an electric vehicle; and
+- (b) the person is using the area for charging the vehicle.
+
+(1C) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in an area that is designated as a clearway or no stopping area.
 
 (2) A sign that imposes a parking restriction and incorporates the symbol “P” or “P$” on the top of the sign, or relates to a loading zone, applies between the hours of 8 am and 6 pm on days other than public holidays, unless otherwise specified on the sign or on a supplementary sign. All other signs apply at all hours of the day and night, unless a time period is specified on the sign.
 
@@ -1678,7 +1692,8 @@ SR 1976/227 [rr 35(2)(d), (e)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 - Clause 6.4(1): substituted, on 1 November 2009, by [clause 20](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255786) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
-- Clause 6.4(1B): inserted, on 1 June 2019, by [clause 12](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136249) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 6.4(1B): replaced, on 1 October 2023, by [clause 8(1)](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881946) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
+- Clause 6.4(1C): inserted, on 1 October 2023, by [clause 8(2)](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881946) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
 - Clause 6.4(2): amended, on 1 October 2011, by [clause 13](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972772) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
@@ -1881,11 +1896,17 @@ SR 1976/227 [r 35(3)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 #### 6.19 Parking trailers on roadway
 
-(1) Except with the written permission of the road controlling authority given for a specified trailer, and in compliance with any conditions imposed by the road controlling authority in giving that permission, a person must not park a trailer on a roadway for a period exceeding 7 days.
+(1) Except with the written permission of the road controlling authority given for a specified trailer, and in compliance with any conditions imposed by the road controlling authority in giving that permission, a person must not park a trailer on a roadway for a period exceeding 5 days.
 
 (2) Subclause (1) does not derogate from any of the provisions of [clauses 6.1 to 6.18](#DLM303097).
 
 SR 1976/227 [r 35(4)](../1976/227-traffic-regulations-1976.md#DLM51084)
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.19(1): amended, on 1 October 2023, by [clause 9](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881947) of the Land Transport (Road User) Amendment Rule 2023 (SL 2023/268).
+
+</details>
 
 <a id="DLM303617"></a>
 
@@ -3236,6 +3257,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Road User) Amendment Rule 2023](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881934) (SL 2023/268)
 
 [Land Transport (Road User) Amendment Rule 2022](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675717) (SL 2022/123)
 
