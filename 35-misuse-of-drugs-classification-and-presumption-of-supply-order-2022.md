@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # Misuse of Drugs (Classification and Presumption of Supply) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/35/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/35/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 October 2023
 
 Cindy Kiro, Governor-General
 
@@ -51,6 +51,7 @@ This order comes into force on a date appointed by the Governor-General by Order
 
 - Clause 2: clauses 1–4, 5(1) (except to the extent that it relates to fentanyl only) and (2), 6(1), and 7–8 brought into force, on 15 December 2022, by [clause 2(1)](292-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2022.md#LMS768363) of the Misuse of Drugs (Classification and Presumption of Supply) Commencement Order 2022 (SL 2022/292).
 - Clause 2: clauses 5(1) (to the extent that it relates to fentanyl only) and (3), and 6(3) brought into force, on 1 July 2023, by [clause 2(2)](292-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2022.md#LMS768363) of the Misuse of Drugs (Classification and Presumption of Supply) Commencement Order 2022 (SL 2022/292).
+- Clause 2: clause 6(2) brought into force, on 1 October 2023, by [clause 2(3)](292-misuse-of-drugs-classification-and-presumption-of-supply-commencement-order-2022.md#LMS768363) of the Misuse of Drugs (Classification and Presumption of Supply) Commencement Order 2022 (SL 2022/292).
 
 </details>
 
