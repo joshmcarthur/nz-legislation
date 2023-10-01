@@ -10,17 +10,31 @@ gazetted: "2007-08-23"
 
 # Transport Services Licensing Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/233/en/2007-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/233-transport-services-licensing-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/233/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Transport.
+**Version as at:** 1 October 2023
 
-<a id="DLM445715"></a>
+Anand Satyanand, Governor-General
 
-## Preamble
+**Order in Council**
 
 At Wellington this 20th day of August 2007
 
-Pursuant to section [168(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Transport Services Licensing Amendment Regulations 2007: revoked, on 1 October 2023, pursuant to [regulation 32(c)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495) of the Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212).
+
+</details>
+
+Pursuant to [section 168(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM445718"></a>
 
@@ -44,13 +58,13 @@ These regulations amend the [Transport Services Licensing Regulations 1989](http
 
 #### 4 Fees
 
-(1) Regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “the Schedule to these regulations” and substituting “Schedule 1”.
+(1) [Regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “the Schedule to these regulations” and substituting “Schedule 1”.
 
 2007-10-01
 
 [Regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) Transport Services Licensing Regulations 1989
 
-(2) Regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “the Transport (Driver Licensing) Regulations 1987\*” and substituting “regulation 8 of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999”.
+(2) [Regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “the Transport (Driver Licensing) Regulations 1987\*” and substituting “regulation 8 of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999”.
 
 2007-10-01
 
@@ -60,19 +74,19 @@ These regulations amend the [Transport Services Licensing Regulations 1989](http
 
 #### 5 Annual licence fee
 
-(1) Regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “\$24” and substituting “\$55”.
+(1) [Regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “\$24” and substituting “\$55”.
 
 2007-10-01
 
 [Regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) Transport Services Licensing Regulations 1989
 
-(2) Regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “heavy trailer (as defined in regulation 2 of the Transport (Drivers Licensing) Regulations 1987\*)” and substituting “trailer, other than a light trailer,”.
+(2) [Regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by omitting “heavy trailer (as defined in regulation 2 of the Transport (Drivers Licensing) Regulations 1987\*)” and substituting “trailer, other than a light trailer,”.
 
 2007-10-01
 
 [Regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) Transport Services Licensing Regulations 1989
 
-(3) Regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by adding the following subclause:
+(3) [Regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is amended by adding the following subclause:
 
 > (4) For the purposes of this regulation,—
 >
@@ -88,7 +102,7 @@ These regulations amend the [Transport Services Licensing Regulations 1989](http
 
 #### 6 Revocations
 
-Regulations [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), and [9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) are revoked.
+[Regulations 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), and [9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) are revoked.
 
 2007-10-01
 
@@ -98,7 +112,7 @@ Regulations [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 7 New Schedule 1 substituted
 
-Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is revoked and the Schedule 1 set out in the Schedule of these regulations substituted.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) is revoked and the Schedule 1 set out in the Schedule of these regulations substituted.
 
 2007-10-01
 
@@ -108,7 +122,7 @@ Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary
 
 ## Schedule New Schedule 1 substituted
 
-r [7](#DLM445728)
+[r 7](#DLM445728)
 
 > ## Schedule 1 Fees
 >
@@ -141,6 +155,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 October 2007, amend the [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) to give effect to a new fees regime for operator licensing.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 August 2007.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Transport Services Licensing Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212): [regulation 32(c)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495)
