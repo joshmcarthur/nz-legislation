@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2023
+**Version as at:** 1 October 2023
 
 Michael Hardie Boys, Governor General
 
@@ -414,8 +414,8 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 
 (2) The inward cargo transaction fee is,—
 
-- (a) if the report or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $520; or
-- (b) if the report or document described in subclause (1) relates to cargo or goods carried on an air-craft, $77.
+- (a) if the report or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $606.66; or
+- (b) if the report or document described in subclause (1) relates to cargo or goods carried on an air-craft, $89.84.
 
 (3) The inward cargo transaction fee is payable to Customs to assist in meeting costs and expenses incurred by Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -442,9 +442,9 @@ The deadline for an inward cargo report required by [section 14](../../../act/pu
 - Regulation 13A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 13A(1)(a): amended, on 24 June 2014, by [regulation 9(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(1)(b): replaced, on 1 July 2021, by [regulation 5(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
-- Regulation 13A(2)(a): amended, on 1 July 2021, by [regulation 5(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 13A(2)(a): amended, on 1 October 2023, by [regulation 4(1)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878213) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
 - Regulation 13A(2)(a): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 13A(2)(b): amended, on 1 July 2021, by [regulation 5(4)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 13A(2)(b): amended, on 1 October 2023, by [regulation 4(2)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878213) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
 - Regulation 13A(2)(b): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(3): amended, on 1 July 2021, by [regulation 5(5)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476417) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 13A(3)(a): amended, on 24 June 2014, by [regulation 9(3)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
@@ -803,11 +803,11 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 #### 24A Import entry transaction fee
 
-(1) An import entry transaction fee of $33.03 must be paid in relation to goods that have a Customs value of more than $1,000 by every person—
+(1) An import entry transaction fee of $38.53 must be paid in relation to goods that have a Customs value of more than $1,000 by every person—
 
-- (a) who makes (whether voluntarily or in compliance with the Act) an import entry for the goods under [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (a) who makes (whether voluntarily or in compliance with the Act) an import entry for the goods under [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act:
 - (b) in respect of whom a requirement under [regulation 25(1)(i)(iv)](#DLM220503) to lodge a document for the goods is complied with:
-- (c) who gives security for the goods because the chief executive is satisfied that the goods have been temporarily imported in accordance with [section 136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+- (c) who gives security for the goods because the chief executive is satisfied that the goods have been temporarily imported in accordance with [section 136(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -842,7 +842,7 @@ An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-an
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): replaced, on 1 December 2019, by [regulation 5](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264667) of the Customs and Excise Amendment Regulations (No 2) 2019 (LI 2019/250).
-- Regulation 24A(1): amended, on 1 July 2021, by [regulation 6(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 24A(1): amended, on 1 October 2023, by [regulation 5](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878214) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
 - Regulation 24A(1)(b): amended, on 1 July 2021, by [regulation 6(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 24A(2)(d): inserted, on 1 July 2021, by [regulation 6(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476418) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
@@ -1041,8 +1041,8 @@ The deadline before which an entry of goods to which [section 89(1)](../../../ac
 
 (1) Every person who makes an export entry under [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act must,—
 
-- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $3.27; or
-- (b) in any other case, pay an export entry transaction fee of $6.82.
+- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $3.81; or
+- (b) in any other case, pay an export entry transaction fee of $7.96.
 
 (2) The export entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -1066,8 +1066,8 @@ The deadline before which an entry of goods to which [section 89(1)](../../../ac
 
 - Regulation 28A: inserted, on 1 December 2004, by [regulation 5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 28A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 28A(1)(a): amended, on 1 July 2021, by [regulation 9(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
-- Regulation 28A(1)(b): amended, on 1 July 2021, by [regulation 9(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 28A(1)(a): amended, on 1 October 2023, by [regulation 6(1)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878215) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
+- Regulation 28A(1)(b): amended, on 1 October 2023, by [regulation 6(2)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878215) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
 - Regulation 28A(2)(d): inserted, on 1 July 2021, by [regulation 9(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476421) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 28A(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
@@ -1157,11 +1157,11 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 (3) The outward cargo transaction fee is,—
 
 - (a) for a document described in subclause (2)(a) that relates to cargo carried on—
-  - (i) a ship or boat, $18.58; or
-  - (ii) an aircraft, $14.35; or
+  - (i) a ship or boat, $21.68; or
+  - (ii) an aircraft, $16.74; or
 - (b) for a document described in subclause (2)(b) that relates to cargo carried on—
-  - (i) a ship or boat, $5.57; or
-  - (ii) an aircraft, $40.00.
+  - (i) a ship or boat, $6.49; or
+  - (ii) an aircraft, $46.66.
 
 (4) The outward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -1188,6 +1188,10 @@ An entry of goods for export under [section 89(1)](../../../act/public/2018/4-cu
 - Regulation 29A(2)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29A(2)(b): amended, on 1 July 2021, by [regulation 11(1)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 - Regulation 29A(3): replaced, on 1 July 2021, by [regulation 11(2)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
+- Regulation 29A(3)(a)(i): amended, on 1 October 2023, by [regulation 7(1)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878216) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
+- Regulation 29A(3)(a)(ii): amended, on 1 October 2023, by [regulation 7(2)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878216) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
+- Regulation 29A(3)(b)(i): amended, on 1 October 2023, by [regulation 7(3)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878216) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
+- Regulation 29A(3)(b)(ii): amended, on 1 October 2023, by [regulation 7(4)](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878216) of the Customs and Excise (Fees) Amendment Regulations 2023 (SL 2023/230).
 - Regulation 29A(4)(d): inserted, on 1 July 2021, by [regulation 11(3)](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476423) of the Customs and Excise Amendment Regulations 2021 (LI 2021/90).
 
 </details>
@@ -6881,6 +6885,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Fees) Amendment Regulations 2023](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878207) (SL 2023/230)
 
 [Customs and Excise (Arrival Information) Amendment Regulations 2023](../2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md#LMS841187) (SL 2023/87)
 
