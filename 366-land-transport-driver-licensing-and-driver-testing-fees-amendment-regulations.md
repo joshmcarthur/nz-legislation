@@ -2,6 +2,7 @@
 title: "Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/366"
 number: "SR 2001/366"
+made: "2001-11-26"
 gazetted: "2001-11-29"
 ---
 
@@ -9,11 +10,31 @@ gazetted: "2001-11-29"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/366/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/366-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/366/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2023
+
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 26th day of November 2001
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These regulations are administered in the Ministry of Transport.
 
-Pursuant to sections [167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001: revoked, on 1 October 2023, pursuant to [regulation 32(b)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495) of the Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212).
+
+</details>
+
+Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM94575"></a>
 
@@ -35,15 +56,15 @@ These regulations come into force on 31 December 2001.
 
 The Schedule of the principal regulations is amended by—
 
-- (a) revoking Parts [1 to 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting Parts [1 to 4](#DLM94580) as set out in Schedule [1](#DLM94579) of these regulations:
-- (b) revoking Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting Part [7](#DLM94589) as set out in Schedule [2](#DLM94588) of these regulations:
-- (c) revoking Parts [9 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting Parts [9 to 11](#DLM94592) as set out in Schedule [3](#DLM94591) of these regulations.
+- (a) revoking [Parts 1 to 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting [Parts 1 to 4](#DLM94580) as set out in Schedule [1](#DLM94579) of these regulations:
+- (b) revoking [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting [Part 7](#DLM94589) as set out in [Schedule 2](#DLM94588) of these regulations:
+- (c) revoking [Parts 9 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting [Parts 9 to 11](#DLM94592) as set out in [Schedule 3](#DLM94591) of these regulations.
 
 <a id="DLM94579"></a>
 
 ## Schedule 1 Parts 1 to 4 substituted in Schedule of principal regulations
 
-r [3(A)](#DLM94578)
+[r 3(A)](#DLM94578)
 
 <a id="DLM94580"></a>
 
@@ -124,7 +145,7 @@ r [3(A)](#DLM94578)
 
 ## Schedule 2 Part 7 substituted in Schedule of principal regulations
 
-r [3(b)](#DLM94578)
+[r 3(b)](#DLM94578)
 
 <a id="DLM94589"></a>
 
@@ -143,7 +164,7 @@ r [3(b)](#DLM94578)
 
 ## Schedule 3 Parts 9 to 11 substituted in Schedule of principal regulations
 
-r [3(c)](#DLM94578)
+[r 3(c)](#DLM94578)
 
 <a id="DLM94592"></a>
 
@@ -193,6 +214,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 31 December 2001, amend the [Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md). The amendments revise the fees for various classes of driver licensing and driver testing.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 November 2001.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212): [regulation 32(b)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495)
