@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Welfare (Cost Recovery) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 October 2023
 
 Jerry Mateparae, Governor-General
 
@@ -133,12 +133,16 @@ The [Animal Welfare Export Certificate Regulations 1999](https://github.com/josh
 | --- | --- | --- | --- |
 | **Matter for which fee or charge payable** |  | **Fee or charge\*** | **Fee or charge payable by** |
 | 1 | Application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act for an animal welfare export certificate | $46.58 per application<br>Plus assessment charge—<br>- (a) on hourly basis after the first 15 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The applicant |
+| 1A | Veterinarians employed or engaged by the Ministry being on call, outside standard working hours, (at the request of an exporter) to perform specialist functions and activities necessary for the export of live animals | $45 per on-call shift for each veterinarian (in addition to call-out charges, if any) | The exporter |
+| 1B | Veterinarians undertaking, outside standard working hours, specialist functions and activities necessary for the export of live animals | Minimum charge for 3 hours (plus any applicable daily rate), as specified in [subpart 2](#LMS719518) of Part 2 | The exporter |
 | 2 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations; and<br>- (b) not prescribed elsewhere in these regulations. | $67.50<br>Plus assessment charge—<br>- (a) on hourly basis after the first 30 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6465940) or [4](#DLM6465944) |  |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 1 item 1: amended, on 1 July 2022, by [regulation 5(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 1 item 1A: inserted, on 1 October 2023, by [regulation 4(1)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 1 item 1B: inserted, on 1 October 2023, by [regulation 4(1)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
 - Schedule Part 1 item 2: amended, on 1 July 2022, by [regulation 5(2)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
 </details>
@@ -168,10 +172,17 @@ Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on a
 |  |  |  |
 | --- | --- | --- |
 | **Category** |  | **Fee** |
-| (a) | for each hour (excluding final part-hour) during standard working hours spent by a person employed by the Ministry under item 1 in Part 1 of this schedule | $186.30 |
+| (a) | for each hour (excluding final part-hour) during standard working hours spent by a person employed or engaged by the Ministry under item 1 in [Part 1](#DLM6465936) of this schedule | $186.30 |
 | (b) | for each 15-minute block in final part-hour spent under paragraph (a) | $46.58 |
-| (c) | for each hour (excluding final part-hour) during standard working hours spent by a person (whether or not employed by the Ministry) under item 2 in Part 1 of this schedule | $135.00 |
+| (c) | for each hour (excluding final part-hour) during standard working hours spent by a person employed or engaged by the Ministry under item 2 in [Part 1](#DLM6465936) of this schedule | $135.00 |
 | (d) | for each 15-minute block in final part-hour spent under paragraph (c) | $33.75 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 subpart 1 item (a): amended, on 1 October 2023, by [regulation 4(2)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 1 item (c): amended, on 1 October 2023, by [regulation 4(2)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+
+</details>
 
 <a id="LMS719518"></a>
 
@@ -187,9 +198,20 @@ Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on a
 
 | **Category** |  | **Fee** |
 | --- | --- | --- |
-| (a) | for time spent at time and a half by a person employed by the Ministry under item 1 in Part 1 of this schedule | $252.17 per hour or part-hour |
-| (b) | for time spent at double time by a person employed by the Ministry under item 1 in Part 1 of this schedule | $318.04 per hour or part-hour |
-| (c) | for time spent on a public holiday by a person employed by the Ministry under item 1 in Part 1 of this schedule | $845.13 per day or part-day, plus $211.28 per hour or part-hour |
+| (a) | for time spent at time and a half by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $252.17 per hour or part-hour |
+| (b) | for time spent at double time by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $318.04 per hour or part-hour |
+| (c) | for time spent on a public holiday by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $845.13 per day or part-day, plus $211.28 per hour or part-hour |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 subpart 2 item (a): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 2 item (a): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 2 item (b): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 2 item (b): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 2 item (c): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 2 item (c): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+
+</details>
 
 <a id="DLM6465940"></a>
 
@@ -245,5 +267,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Welfare (Cost Recovery) Amendment Regulations 2023](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879429) (SL 2023/228)
 
 [Animal Welfare (Cost Recovery) Amendment Regulations 2022](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692378) (SL 2022/162)
