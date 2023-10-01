@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (Costs) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 October 2023
 
 Anand Satyanand, Governor-General
 
@@ -173,6 +173,11 @@ Costs payable under these regulations are exclusive of goods and services tax.
 - (b) waiting time, under [regulation 9](#DLM3000558):
 - (c) call-outs, under [regulation 10](#DLM3000559).
 
+(2A) Costs are only payable under these regulations at the specified veterinary inspector rates—
+
+- (a) if a veterinary inspector’s expertise is required to undertake the relevant activities; and
+- (b) for associated travel, waiting time, on-call charges, and call-out costs.
+
 (3) The Director-General may require that,—
 
 - (a) for any activities specified in any item in the [Schedule](#DLM3000565) where the costs are either hourly charges or actual and reasonable costs,—
@@ -184,6 +189,7 @@ Costs payable under these regulations are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2A): inserted, on 1 October 2023, by [regulation 4](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879875) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Regulation 6(3): replaced, on 1 July 2015, by [regulation 6](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467213) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 
 </details>
@@ -285,9 +291,11 @@ Costs payable under these regulations are exclusive of goods and services tax.
 
 <a id="DLM3000559"></a>
 
-#### 10 Call-out costs
+#### 10 On-call charges and call-out costs
 
-(1) Call-out costs are payable for an inspector or a biosecurity adviser who, having left his or her place of work, has been recalled to duty for the purpose of carrying out an activity.
+(1) An on-call charge of $45 per on-call shift is payable for a veterinary inspector who is on call to undertake, outside standard working hours, specialist functions and activities necessary for the import of live animals or germplasm.
+
+(1A) Call-out costs are payable for an inspector or a biosecurity adviser who, having left his or her place of work, has been recalled to duty for the purpose of carrying out an activity.
 
 (2) Call-out costs are payable,—
 
@@ -309,19 +317,26 @@ Costs payable under these regulations are exclusive of goods and services tax.
 - (a) $337.97 per day, in addition to the applicable hourly rate in subclause (3)(a) or (b), for a general inspector or a biosecurity adviser:
 - (b) $845.13 per day, in addition to the applicable hourly rate in subclause (4)(a) or (b), for a veterinary inspector.
 
-(5) Call-out costs are payable—
+(4B) If veterinary inspectors employed or engaged by the Ministry undertake specialist functions and activities necessary for the import of live animals or germplasm, a minimum charge of 3 hours is payable at the applicable hourly rate set out in subclause (4), plus the daily rate in subclause (4A), if applicable.
+
+(5) On-call charges and call-out costs are payable—
 
 - (a) by the person, specified in the fourth column of the [Schedule](#DLM3000565), responsible for paying the costs of the activity; and
 - (b) in addition to any other costs required to be paid under these regulations.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10 heading: replaced, on 1 October 2023, by [regulation 5(1)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Regulation 10(1): replaced, on 1 October 2023, by [regulation 5(2)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Regulation 10(1A): inserted, on 1 October 2023, by [regulation 5(2)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Regulation 10(3): replaced, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 - Regulation 10(3)(a): amended, on 1 July 2023, by [regulation 6(1)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841078) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Regulation 10(3)(b): amended, on 1 July 2023, by [regulation 6(2)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841078) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Regulation 10(4): replaced, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 - Regulation 10(4A): inserted, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
 - Regulation 10(4A)(a): amended, on 1 July 2023, by [regulation 6(3)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841078) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Regulation 10(4B): inserted, on 1 October 2023, by [regulation 5(3)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Regulation 10(5): amended, on 1 October 2023, by [regulation 5(4)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879876) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 
 </details>
 
@@ -469,9 +484,10 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | *Permits issued under import health standards* |  |  |  |  |
 | 17 | Processing an application for a permit, or amendment to a permit, under import health standards |  | $233.25 for each application processed, plus $155.50 per hour for each biosecurity adviser for processing beyond the first 1.5 hours. | Applicant |
 | *Transitional and containment facilities* |  |  |  |  |
-| 18 | Processing an application for approval of a transitional or containment facility, or a facility operator |  | $1,244.00 for each application processed, plus $155.50 per hour for each inspector or biosecurity adviser for processing beyond the first 8 hours | Applicant |
-| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $155.50 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
-| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $155.50 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
+| 18 | Processing an application for approval of a transitional or containment facility, or a facility operator |  | $1,244.00 for each application processed, plus $155.50 per hour for each general inspector or biosecurity adviser for processing beyond the first 8 hours | Applicant |
+| 18A | Processing an application under item 18 for which a veterinary inspector’s expertise is required. |  | $931.50 for each application processed, plus $186.30 per hour for each veterinary inspector for processing beyond the first 5 hours | Applicant |
+| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $186.30 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
+| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $155.50 per hour for each general inspector or biosecurity adviser involved, and $186.30 per hour for each veterinary inspector involved | Applicant or facility operator (as the case may be) |
 | 21 | Assessing results obtained from inspection and compliance auditing of a transitional or containment facility, determining whether to confirm that the facility can continue to be approved under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act and, if appropriate, issuing confirmation documentation<br>Development and maintenance of facility and operator administrative systems and processes, including legal and finance (invoicing) systems<br>Development and maintenance of databases and registers<br>Dealing with general and technical enquiries, including time spent in sourcing requested information and undertaking required research |  | $453.18 per annum for each registered facility | Facility operator |
 | *Auditing a ruminant protein control programme* |  |  |  |  |
 | 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $186.30 per hour for each inspector or authorised person involved who is employed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or who is an agent of, or contracted to, the Ministry | Operator |
@@ -502,7 +518,11 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 - Schedule item 17: amended, on 1 July 2023, by [regulation 7(14)(a)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 17: amended, on 1 July 2023, by [regulation 7(14)(b)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 18: replaced, on 1 July 2023, by [regulation 7(15)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 18: amended, on 1 October 2023, by [regulation 6(1)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Schedule item 18A: inserted, on 1 October 2023, by [regulation 6(2)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
+- Schedule item 19: amended, on 1 October 2023, by [regulation 6(3)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Schedule item 19: amended, on 1 July 2023, by [regulation 7(16)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
+- Schedule item 20: amended, on 1 October 2023, by [regulation 6(4)](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879878) of the Biosecurity (Costs) Amendment Regulations (No 2) 2023 (SL 2023/225).
 - Schedule item 20: amended, on 1 July 2023, by [regulation 7(17)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 21: amended, on 1 July 2023, by [regulation 7(18)](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841081) of the Biosecurity (Costs) Amendment Regulations 2023 (SL 2023/99).
 - Schedule item 22: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -535,6 +555,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Biosecurity (Costs) Amendment Regulations (No 2) 2023](../2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md#LMS879869) (SL 2023/225)
 
 [Biosecurity (Costs) Amendment Regulations 2023](../2023/99-biosecurity-costs-amendment-regulations-2023.md#LMS841070) (SL 2023/99)
 
