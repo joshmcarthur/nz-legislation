@@ -2,6 +2,7 @@
 title: "Transport Services Licensing Amendment Regulations (No 2) 1997"
 work: "secondary-legislation/pco-drafted/1997/365"
 number: "SR 1997/365"
+made: "1997-12-15"
 gazetted: "1997-12-18"
 ---
 
@@ -9,11 +10,31 @@ gazetted: "1997-12-18"
 
 # Transport Services Licensing Amendment Regulations (No 2) 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/365/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/365-transport-services-licensing-amendment-regulations-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/365/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2023
+
+Michael Hardie Boys, Governor-General
+
+**Order in Council**
+
+At Wellington this 15th day of December 1997
+
+His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These regulations are administered in the Ministry of Transport.
 
+<details><summary>Amendment history</summary>
+
+- Transport Services Licensing Amendment Regulations (No 2) 1997: revoked, on 1 October 2023, pursuant to [regulation 32(c)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495) of the Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212).
+
+</details>
+
 PURSUANT to section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM244294"></a>
 
@@ -129,6 +150,20 @@ These are—
 - (d) A fee of $468 for application for appointment as a rail safety auditor:
 - (e) A fee of $468 (payable by the operator) for every proposal for the appointment of a rail safety auditor specified by an operator.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 December 1997.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Transport Services Licensing Amendment Regulations (No 2) 1997 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212): [regulation 32(c)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495)
