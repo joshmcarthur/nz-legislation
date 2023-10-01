@@ -2,6 +2,7 @@
 title: "Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/278"
 number: "SR 1999/278"
+made: "1999-08-23"
 gazetted: "1999-08-26"
 ---
 
@@ -9,11 +10,31 @@ gazetted: "1999-08-26"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/278/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/278-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/278/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2023
+
+Michael Hardie Boys, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of August 1999
+
+His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These regulations are administered in the Ministry of Transport.
 
-PURSUANT to sections [167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999: revoked, on 1 October 2023, pursuant to [regulation 32(b)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495) of the Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212).
+
+</details>
+
+Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM291477"></a>
 
@@ -27,7 +48,7 @@ PURSUANT to sections [167](../../../act/public/1998/110-land-transport-act-1998.
 
 #### 2 Interpretation
 
-Regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by inserting, in their appropriate alphabetical order, the following definitions:
+[Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **Large passenger service vehicle** has the same meaning as it has in section 2(1) of the Transport Services Licensing Act 1989
 >
@@ -37,7 +58,7 @@ Regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 3 Application for endorsement of driver licences
 
-Regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by revoking paragraphs [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the following paragraph:
+[Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by revoking paragraphs (c) and (d), and substituting the following paragraph:
 
 > - (c) The appropriate fit and proper person checking fee, if any, described in regulation 6.
 
@@ -45,7 +66,7 @@ Regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seconda
 
 #### 4 Applications for renewal of endorsements
 
-The principal regulations are amended by revoking regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the following regulation:
+The principal regulations are amended by revoking [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the following regulation:
 
 > #### 5
 >
@@ -60,7 +81,7 @@ The principal regulations are amended by revoking regulation [5](https://github.
 
 #### 5 Other fees payable by applicant for or holder of endorsement
 
-The principal regulations are amended by revoking regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the following regulation:
+The principal regulations are amended by revoking [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the following regulation:
 
 > #### 6
 >
@@ -78,7 +99,7 @@ The principal regulations are amended by revoking regulation [6](https://github.
 
 #### 6 Refunds
 
-Regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by inserting, after subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), the following subclause:
+[Regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the principal regulations is amended by inserting, after subclause (1), the following subclause:
 
 > (1A) Despite subclause (1), an applicant for the issue or renewal of 2 or more endorsements of Type I, O, P, or V—
 >
@@ -89,7 +110,7 @@ Regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 #### 7 New regulations inserted
 
-The principal regulations are amended by inserting, after regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), the following regulations:
+The principal regulations are amended by inserting, after [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), the following regulations:
 
 > #### 15A Refund on conversion of endorsement
 >
@@ -125,17 +146,17 @@ The principal regulations are amended by inserting, after regulation [15](https:
 
 The Schedule of the principal regulations is amended by—
 
-- (a) Revoking Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part [2](#DLM291494) set out in Schedule [1](#DLM291494) of these regulations:
-- (b) Revoking Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part [3](#DLM291497) set out in Schedule [2](#DLM291497) of these regulations:
-- (c) Revoking Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part [5](#DLM291900) set out in Schedule [3](#DLM291900) of these regulations:
+- (a) Revoking Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part 2 set out in [Schedule 1](#DLM291494) of these regulations:
+- (b) Revoking Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part 3 set out in [Schedule 2](#DLM291497) of these regulations:
+- (c) Revoking Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part 5 set out in [Schedule 3](#DLM291900) of these regulations:
 - (d) Revoking Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md):
-- (e) Revoking Part [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part [11](#DLM291903) set out in Schedule 4 of these regulations.
+- (e) Revoking Part [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md), and substituting the Part 11 set out in [Schedule 4](#DLM291903) of these regulations.
 
 <a id="DLM291494"></a>
 
-## Schedule 1 New Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of Schedule of [principal regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md)
+## Schedule 1 New Part 2 of Schedule of principal regulations
 
-Reg [8(a)](#DLM291493)
+[Reg 8(a)](#DLM291493)
 
 > ### 2 Applications for endorsement of driver licence
 >
@@ -156,9 +177,9 @@ Reg [8(a)](#DLM291493)
 
 <a id="DLM291497"></a>
 
-## Schedule 2 New Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of Schedule of [principal regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md)
+## Schedule 2 New Part 3 of Schedule of principal regulations
 
-Reg [8(b)](#DLM291493)
+[Reg 8(b)](#DLM291493)
 
 > ### 3 Applications for renewal of endorsements
 >
@@ -179,9 +200,9 @@ Reg [8(b)](#DLM291493)
 
 <a id="DLM291900"></a>
 
-## Schedule 3 New Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of Schedule of [principal regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md)
+## Schedule 3 New Part 5 of Schedule of principal regulations
 
-Reg [8(c)](#DLM291493)
+[Reg 8(c)](#DLM291493)
 
 > ### 5 Fit and proper person checking fee
 >
@@ -201,9 +222,9 @@ Reg [8(c)](#DLM291493)
 
 <a id="DLM291903"></a>
 
-## Schedule 4 New Part [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of Schedule of [principal regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md)
+## Schedule 4 New Part 11 of Schedule of principal regulations
 
-Reg [8(e)](#DLM291493)
+[Reg 8(e)](#DLM291493)
 
 > ### 11 Refunds
 >
@@ -249,6 +270,20 @@ These regulations, which come into force on 4 October 1999, make a number of cha
 
 A number of related amendments are made to the principal regulations dealing with fit and proper person checking fees and refunds. Provision is made for refunds on the conversion of 5-year endorsements to 1-year endorsements, and also for existing holders of 2 or more endorsements of Type I, O, P, or V.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 August 1999.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Regulatory Fees) Regulations 2023 (SL 2023/212): [regulation 32(b)](../2023/212-land-transport-regulatory-fees-regulations-2023.md#LMS882495)
