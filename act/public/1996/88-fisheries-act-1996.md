@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 1 October 2023
 
 **Assent:** 13 August 1996
 
@@ -276,7 +276,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **fishing year** means,—
 
-- (a) in relation to rock lobster, southern scallops, Northland scallops, southern blue whiting, or any other stock declared under a notice made under [section 18](#DLM395538) to have a fishing year commencing on 1 April in any year, a period of 12 months commencing on each 1 April:
+- (a) in relation to green-lipped mussel in quota management area 9, rock lobster, southern scallops, Northland scallops, southern blue whiting, or any stock declared under a notice made under [section 18](#DLM395538) to have a fishing year commencing on 1 April in any year, a period of 12 months commencing on each 1 April:
 - (aa) in relation to freshwater eel subject to an Order in Council under [section 369L(1)](#DLM400774), a period of 12 months commencing on each 1 February:
 - (b) in relation to any other quota management stock, a period of 12 months commencing on each 1 October:
 - (c) in relation to any stock not subject to the quota management system, a period of 12 months commencing on each 1 October, unless otherwise prescribed
@@ -680,7 +680,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **fisheries services** paragraph (d): amended, on 8 August 2014, by [section 10](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794441) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **fisheries services** paragraph (e): inserted, on 1 November 2022, by [section 4(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675040) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) **fisheries services** paragraph (f): inserted, on 1 November 2022, by [section 4(1)](../2022/56-fisheries-amendment-act-2022.md#LMS675040) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Section 2(1) **fishing year** paragraph (a): amended, on 23 June 1998, by [section 2(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427235) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) **fishing year** paragraph (a): replaced, on the close of 30 September 2023, by [section 4(2)](../2022/56-fisheries-amendment-act-2022.md#LMS675040) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Section 2(1) **fishing year** paragraph (aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) **foreign-owned New Zealand fishing vessel**: amended, on 1 May 2016, by [section 7](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794422) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
@@ -3717,16 +3717,6 @@ the Minister may determine how the additional annual catch entitlement is to be 
 | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -15872,7 +15862,7 @@ If a commercial fisher has quota allocated to the fisher under [section 369C](#D
 
 (1) On 1 October 2004 green-lipped mussel in quota management area 9 become subject to the quota management system under [Part 4](#DLM395527).
 
-(2) The fishing year for green-lipped mussel in quota management area 9 is the 12-month period commencing on 1 October.
+(2) The fishing year for green-lipped mussel in quota management area 9 is the 12-month period commencing on 1 April.
 
 (3) The total allowable commercial catch and annual catch entitlement for green-lipped mussel in quota management area 9 are to be expressed in greenweight.
 
@@ -15883,6 +15873,7 @@ If a commercial fisher has quota allocated to the fisher under [section 369C](#D
 <details><summary>Amendment history</summary>
 
 - Section 369S: inserted, on 6 September 2004, by [section 59(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310938) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 369S(2): amended, on the close of 30 September 2023, by [section 19](../2022/56-fisheries-amendment-act-2022.md#LMS761992) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -16030,11 +16021,11 @@ In this Part,—
 
 #### 4 2023–24 fishing year for green-lipped mussel in quota management area 9
 
-\[*Not in force*\]
+Despite the definition of fishing year in [section 2(1)](#DLM394199), and [section 369S(2)](#DLM400794), the fishing year for green-lipped mussel in quota management area 9 for 2023–24 is the 6-month period commencing on 1 October 2023 and ending at the close of 31 March 2024.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 4: to be inserted on the close of 30 September 2023. See [section 2(4)(c)](../2022/56-fisheries-amendment-act-2022.md#LMS675035) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Schedule 1AA clause 4: inserted, on the close of 30 September 2023, by [section 20(a)](../2022/56-fisheries-amendment-act-2022.md#LMS675092) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
 
@@ -20407,9 +20398,9 @@ see section 2
 
 - (a) the definition of individual catch entitlement in section 2(1) of that Act had not been repealed by section 3(5) of this Act:
 - (b) section 31 of the principal Act had not been repealed by section 8 of this Act, and section 29A of that Act (as inserted by section 7 of this Act) did not apply:
-- (c) section 32(1) of the principal Ac had not been amended in the manner set out in section 10(1) of this Act:
+- (c) section 32(1) of the principal Act had not been amended in the manner set out in section 10(1) of this Act:
 - (d) sections 39 to 41 of the principal Act had not been repealed by section 15 of this Act:
-- (e) section 51 of the principal Act had not been amended in the manner set out in section 24of this Act:
+- (e) section 51 of the principal Act had not been amended in the manner set out in section 24 of this Act:
 - (f) section 92(1A)(a)(i) of the principal Act (as substituted by section 37 of this Act) read as if it referred to quantities, as well as to areas or methods.
 
 (4) The fishstock codes used in subsection (1) have the same meanings as in Parts 1 and 2 of Schedule 3 of the Fisheries (Reporting) Regulations 2001.
@@ -20434,9 +20425,12 @@ This Act is the [Overseas Investment Act 2005](../2005/82-overseas-investment-ac
 
 (2) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
+(3) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Section 2: Overseas Investment Act 2005 brought into force, on 25 August 2005, by the [Overseas Investment Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341357) (SR 2005/219).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
