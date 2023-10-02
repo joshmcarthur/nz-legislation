@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2022-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2023-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2022
+**Version as at:** 2 October 2023
 
 Jerry Mateparae, Governor-General
 
@@ -7640,6 +7640,67 @@ For the purposes of [section 453(b)(ii)](../../../act/public/2013/69-financial-m
 
 - (a) is an FMC reporting entity as a result of [regulation 251](#DLM6293687); or
 - (b) will be an FMC reporting entity as a result of [regulation 251](#DLM6293687) immediately after the issue or transfer of voting products under the offer.
+
+<a id="LMS913439"></a>
+
+## Part 7A Climate-related disclosures for certain FMC reporting entities with higher level of public accountability
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 2 October 2023, by [regulation 4](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880953) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
+
+<a id="LMS913434"></a>
+
+#### 252A CRD records must be readily identifiable and comprehensible
+
+For the purposes of [section 461W](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775172) of the Act, a climate reporting entity must keep its CRD records in a way that—
+
+- (a) ensures that they can be identified and made available for inspection within the time required by [regulation 252C](#LMS913438); and
+- (b) reasonably enables a person inspecting the records in accordance with [section 461Y](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775176) of the Act to ascertain whether the records comply with [section 461V](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775170) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252A: inserted, on 2 October 2023, by [regulation 4](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880953) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
+
+<a id="LMS913435"></a>
+
+#### 252B CRD records must be kept in English or te reo Māori
+
+For the purposes of [section 461W](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775172) of the Act, a climate reporting entity must keep its CRD records—
+
+- (a) in written form in English or te reo Māori; or
+- (b) in a form or manner in which they are easily accessible and convertible into written form in English or te reo Māori.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252B: inserted, on 2 October 2023, by [regulation 4](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880953) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
+
+<a id="LMS913438"></a>
+
+#### 252C Manner in which CRD records must be made available for inspection
+
+(1) For the purposes of [section 461Y](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775176) of the Act, a climate reporting entity that receives a written notice of intention to inspect its CRD records from a person specified in that section must make the records available for inspection by the person by sending the records to the person’s electronic address as soon as practicable but, in any event, within 5 working days after it receives the notice.
+
+(2) Despite subclause (1), a climate reporting entity and a person specified in [section 461Y](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775176) of the Act may agree another time within which, or another manner in which, the CRD records are to be made available for inspection by the person, in which case the records must be made available in accordance with the agreement.
+
+(3) In this regulation, **electronic address**, of a person (**A**), means—
+
+- (a) the electronic address specified by A for the relevant purpose; or
+- (b) the actual or last known electronic address for A, if—
+  - (i) paragraph (a) does not apply; or
+  - (ii) the climate reporting entity knows that the address referred to in paragraph (a) is not correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252C: inserted, on 2 October 2023, by [regulation 4](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880953) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
 
 <a id="DLM6293693"></a>
 
@@ -22974,7 +23035,17 @@ LI 2017/169 [cl 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 | [s 457](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702250) | Accounting records to be in English | 7,500 |
 | [s 459](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702252) | Inspection of accounting records | 12,500 |
 | [s 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) | Lodgement of financial statements | 7,500 |
+| [s 461W](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775172) | Manner in which CRD records to be kept | 7,500 |
+| [s 461Y](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775176) | Inspection of CRD records | 12,500 |
+| [s 461ZI](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) | Lodgement of climate statements | 7,500 |
+| [s 461ZJ](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775443) | Information about climate statements of climate reporting entities to be made available in annual report | 5,000 |
 | Schedule 4, [cl 30](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702411) | Issuer must send notification to security holders | 5,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 22: amended, on 2 October 2023, by [regulation 5](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880955) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
 
 <a id="DLM6294946"></a>
 
@@ -24168,6 +24239,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880941) (SL 2023/222)
 
 [Financial Markets Conduct (Disclosure Requirements for Bank Perpetual Preference Shares and Other Matters) Amendment Regulations 2022](../2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md#LMS706464) (SL 2022/204)
 
