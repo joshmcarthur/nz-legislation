@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 4 October 2023
 
 **Assent:** 4 October 2021
 
@@ -2986,6 +2986,53 @@ An enforceable undertaking takes effect and becomes enforceable when the chief e
 
 - (a) review its final risk management plan every 5 years; and
 - (b) provide the updated plan to Taumata Arowai as soon as practicable following the review.
+
+<a id="LMS914659"></a>
+
+### Subpart 7A Provisions relating to stormwater networks
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7A: inserted, on 4 October 2023, by [section 245](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
+
+<a id="LMS914658"></a>
+
+#### 139A Stormwater environmental performance standards
+
+(1) Taumata Arowai may, after carrying out consultation under [section 53](#LMS374733) with each stormwater network operator, regional council, mana whenua, and any other person it considers appropriate, make stormwater environmental performance standards, including (without limitation) standards relating to—
+
+- (a) the environmental performance of the stormwater network, including the quality and quantity of stormwater:
+- (b) inundation of people and property as a result of the performance of the stormwater networks:
+- (c) discharges to air, water, or land.
+
+(2) Stormwater environmental performance standards may include (without limitation) requirements, limits, conditions, or prohibitions.
+
+(3) Stormwater environmental performance standards—
+
+- (a) may apply—
+  - (i) to all stormwater networks and their operators; or
+  - (ii) to classes of stormwater network and their operators; but
+- (b) must not apply to an individual stormwater network or stormwater network operator.
+
+(4) Stormwater environmental performance standards made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* and publish it on an Internet site maintained by, or on behalf of, Taumata Arowai | LA19 [s 73](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 4 October 2023, by [section 245](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+
+</details>
 
 <a id="LMS374858"></a>
 
