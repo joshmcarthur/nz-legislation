@@ -10,9 +10,9 @@ gazetted: "1990-08-30"
 
 # Fisheries (Recordkeeping) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 October 2023
 
 Paul Reeves, Governor-General
 
@@ -160,7 +160,12 @@ Every commercial fisher shall keep in accordance with the requirements of these 
 - (d) a record of all fish held or stored in the possession or under the control of the commercial fisher, which record shall be in sufficient detail to allow the fish and the owner of the fish to be identified, and shall include the following information:
   - (i) the date of deposit and removal of the fish:
   - (ii) the species, processed state, and greenweight in kilograms of the fish:
-  - (iii) the name of the owner of the fish, where the owner is not the commercial fisher.
+  - (iii) the name of the owner of the fish, where the owner is not the commercial fisher:
+- (e) a record of all fish disposed of through an alternative method of disposal approved under [Part 5A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#LMS915814) of the Fisheries (Commercial Fishing) Regulations 2001, including the following information:
+  - (i) the approved alternative method of disposal used to dispose of the fish:
+  - (ii) the date on which the fish were disposed of:
+  - (iii) the name and address of the place at which the fish were disposed of, and any receipts received in respect of that disposal (if applicable):
+  - (iv) the greenweight of fish disposed of.
 
 <details><summary>Amendment history</summary>
 
@@ -176,6 +181,7 @@ Every commercial fisher shall keep in accordance with the requirements of these 
 - Regulation 4(c)(iv): amended, on 1 October 2001, by [regulation 5(5)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(d): amended, on 1 October 2001, by [regulation 5(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(d)(iii): amended, on 1 October 2001, by [regulation 5(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 4(e): inserted, on 5 October 2023, by [regulation 9](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892261) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
 
 </details>
 
@@ -928,6 +934,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [regulation 9](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892261)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 47](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509168), [48](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473428)
 
