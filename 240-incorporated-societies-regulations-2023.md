@@ -10,7 +10,9 @@ gazetted: "2023-09-07"
 
 # Incorporated Societies Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2023-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/240/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 October 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 4th day of September 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 254](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101158), [255](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101159), and [256](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS265381) of the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807)—
 
@@ -51,9 +59,9 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807)
 
-**entity’s Act**, in relation to a specified entity, has the meaning given in [clause 1 of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of the Act
+**entity’s Act**, in relation to a specified entity, has the meaning given in [clause 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of Schedule 3 of the Act
 
-**specified entity** has the meaning given in [clause 1 of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of the Act.
+**specified entity** has the meaning given in [clause 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324044) of Schedule 3 of the Act.
 
 <a id="LMS891524"></a>
 
@@ -188,9 +196,16 @@ For the purposes of [section 84(4)](../../../act/public/2022/12-incorporated-soc
 (2) The criteria are that—
 
 - (a) the society is not a charitable entity; and
-- (b) in each of the 2 preceding accounting periods of the society, the total operating payments of the society and all entities it controls (if any) are $3 million or more.
+- (b) in each of the 2 preceding accounting periods of the society, the total operating expenditure of the society and all entities it controls (if any) is $3 million or more.
 
-(3) A financial reporting standard (within the meaning of the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)), or a part of such a standard, that is expressed as applying for the purposes of subclause (2)(b) must be applied in determining whether the criterion in subclause (2)(b) is met (for example, the standard may define operating payments or control).
+(3) A financial reporting standard (within the meaning of the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)), or a part of such a standard, that is expressed as applying for the purposes of subclause (2)(b) must be applied in determining whether the criterion in subclause (2)(b) is met (for example, the standard may define operating expenditure or control).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(b): amended, on 5 October 2023, by [regulation 4(1)](273-incorporated-societies-amendment-regulations-2023.md#LMS912310) of the Incorporated Societies Amendment Regulations 2023 (SL 2023/273).
+- Regulation 16(3): amended, on 5 October 2023, by [regulation 4(2)](273-incorporated-societies-amendment-regulations-2023.md#LMS912310) of the Incorporated Societies Amendment Regulations 2023 (SL 2023/273).
+
+</details>
 
 ### Annual return
 
@@ -377,13 +392,13 @@ For the purposes of [section 237(2)(e)](../../../act/public/2022/12-incorporated
 
 #### 29 Descriptions in Schedule 2 are indications only
 
-The descriptions in the second column of [Schedule 2](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101242) are an indication of the content of the provisions they describe and are not intended to be used in the interpretation of those provisions.
+The descriptions in the second column of [Schedule 2](#LMS891633) are an indication of the content of the provisions they describe and are not intended to be used in the interpretation of those provisions.
 
 <a id="LMS891570"></a>
 
 #### 30 Fees for infringement offences
 
-The fees for an infringement offence in the Act are the fees specified for that infringement offence in the third column of [Schedule 2](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101242).
+The fees for an infringement offence in the Act are the fees specified for that infringement offence in the third column of [Schedule 2](#LMS891633).
 
 ### Infringement notice and reminder notice
 
@@ -408,7 +423,7 @@ A reminder notice for the purposes of [section 167](../../../act/public/2022/12-
 (1) A person must pay the amount set out in subclause (2) to the Registrar if they fail to meet a requirement under one of the following provisions of the Act to deliver the document specified in that provision to the Registrar within the time required under that provision:
 
 - (a) [section 107](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS241544) (requirement to provide auditor’s report and the financial statements to which it relates):
-- (b) [clause 9(5) of Schedule 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS155267) (requirement to provide documents relating to an amendment to an existing society's constitution).
+- (b) [clause 9(5)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS155267) of Schedule 1 (requirement to provide documents relating to an amendment to an existing society's constitution).
 
 (2) The amount is as follows:
 
@@ -623,7 +638,7 @@ The following Acts are specified for the purposes of [section 257](../../../act/
 
 #### 51 Application for reregistration of specified entity as incorporated society: prescribed information
 
-For the purposes of [clause 3(b) of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of the Act, an application from a specified entity for reregistration as a society under the Act must contain, or be accompanied by, the following information in respect of the entity (in addition to the information required by [clause 3(a) and (c) to (e) of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of the Act):
+For the purposes of [clause 3(b)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of Schedule 3 of the Act, an application from a specified entity for reregistration as a society under the Act must contain, or be accompanied by, the following information in respect of the entity (in addition to the information required by [clause 3(a) and (c)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) to (e) of Schedule 3 of the Act):
 
 - (a) the entity’s New Zealand Business Number (if any):
 - (b) the Title of the entity’s Act and of any secondary legislation in force under that Act:
@@ -654,7 +669,7 @@ For the purposes of [clause 3(b) of Schedule 3](../../../act/public/2022/12-inco
 
 (2) For the purposes of [section 254(1)(v)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101158) of the Act, the Association must meet the precondition in subclause (3) in order to be reregistered as a society under the Act.
 
-(3) The precondition is that the Association’s proposed constitution that accompanies its application for reregistration under [clause 3(e) of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of the Act must provide for any local authority that has established, or has power to establish, a public library to become a member of the Association.
+(3) The precondition is that the Association’s proposed constitution that accompanies its application for reregistration under [clause 3(e)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324046) of Schedule 3 of the Act must provide for any local authority that has established, or has power to establish, a public library to become a member of the Association.
 
 <a id="LMS891609"></a>
 
@@ -662,7 +677,7 @@ For the purposes of [clause 3(b) of Schedule 3](../../../act/public/2022/12-inco
 
 (1) This regulation applies to the New Zealand Library Association (Incorporated) (the **Association**).
 
-(2) For the purposes of [section 254(1)(w)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101158) and [clause 4 of Schedule 3](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324047) of the Act, the Association must comply with the condition set out in subclause (3) after it has reregistered as a society under the Act.
+(2) For the purposes of [section 254(1)(w)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101158) and [clause 4](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS324047) of Schedule 3 of the Act, the Association must comply with the condition set out in subclause (3) after it has reregistered as a society under the Act.
 
 (3) The Association must provide in its constitution for the matter described in [regulation 53(3)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100926).
 
@@ -674,7 +689,7 @@ For the purposes of [clause 3(b) of Schedule 3](../../../act/public/2022/12-inco
 
 #### 55 Notice of branch or group of branches of society incorporated under Incorporated Societies Amendment Act 1920 seeking certain sections of that Act to cease to apply: prescribed manner
 
-(1) A notice under [clause 17 of Schedule 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101233) of the Act for [sections 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920 to cease to apply to a branch or group of branches of a society must be given on an Internet site maintained by or on behalf of the Registrar for that purpose.
+(1) A notice under [clause 17](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101233) of Schedule 1 of the Act for [sections 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) of the Incorporated Societies Amendment Act 1920 to cease to apply to a branch or group of branches of a society must be given on an Internet site maintained by or on behalf of the Registrar for that purpose.
 
 (2) However, the Registrar may allow notice to be given in another manner if the Registrar is satisfied that it is not reasonably practicable for the society to comply with subclause (1).
 
@@ -1094,71 +1109,26 @@ If there is anything in this statement you do not understand, you should consult
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS891639"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 5 October 2023, prescribe matters under the [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100807) (the **Act**).
-
-*[Part 1](#LMS891525)* sets out preliminary provisions.
-
-*[Part 2](#LMS891530)* relates to applications for incorporation of new societies. It provides for—
-
-- the information an application must contain (*[regulation 5](#LMS891526)*); and
-- the manner in which an application must be made (*[regulation 6](#LMS891527)*); and
-- the application fee payable (*[regulation 7](#LMS891528)*); and
-- the manner in which another body may consent to a society using an identical name (*[regulation 8](#LMS891529)*).
-
-*[Part 3](#LMS891567)* relates to the administration of incorporated societies, including—
-
-- disqualification of officers and changes relating to officers (*[regulations 9 to 12](#LMS891532)*); and
-- information that must be contained in the society’s register of members (*[regulation 13](#LMS891537)*); and
-- when a society may restrict members’ attendance at annual general meetings (*[regulation 14](#LMS891538)*); and
-- requirements relating to financial reporting (*[regulations 15](#LMS891547) and [16](#LMS891548)*); and
-- requirements relating to annual returns (*[regulations 17](#LMS891550) and [18](#LMS891551)*); and
-- changes in relation to a society’s registered office, contact person, and name (*[regulations 19 to 21](#LMS891553)*); and
-- service of documents on a society or officer (*[regulations 22 to 26](#LMS891559)*); and
-- provisions relating to the register of incorporated societies (*[regulations 27](#LMS891565) and [28](#LMS891566)*).
-
-*[Part 4](#LMS891576)* relates to enforcement, including—
-
-- setting infringement fees (*[regulations 29](#LMS891569) and [30](#LMS891570)* and *[Schedule 2](#LMS891633)*); and
-- prescribing the forms for infringement and reminder notices (*[regulations 31](#LMS891572) and [32](#LMS891573)* and *[Schedules 3](#LMS891635) and [4](#LMS891637)*); and
-- setting penalties for failure to deliver documents to the Registrar by the required time (*[regulation 33](#LMS891575)*).
-
-*[Part 5](#LMS891601)* relates to removal of societies from the register of incorporated societies, restoration to the register, and the amalgamation and liquidation of societies. It provides for—
-
-- the manner in which a request for removal from the register must be made, the Registrar’s notice requirements in relation to removal, and the time frame for objecting to removal (*[regulations 34 to 37](#LMS891578)*); and
-- who can apply to the Registrar or a court for a society to be restored to the register, the manner in which an application to the Registrar must be made and the application fee payable, the Registrar’s notice requirements in relation to restoration, and the time frame for objecting to restoration (*[regulations 38 to 43](#LMS891583)*); and
-- the information that must be included in an amalgamation proposal, the manner of notifying an amalgamation proposal, and the information that must be provided to the Registrar in respect of the amalgamation (*[regulations 44 to 46](#LMS891590)*); and
-- who may request that the Registrar direct distribution of a society’s surplus assets and how the request must be made (*[regulations 47](#LMS891594) and [48](#LMS891595)*); and
-- how an application to the Registrar-General of Land to alter the register of land must be made (*[regulation 49](#LMS891600)*).
-
-*[Part 6](#LMS891614)* deals with miscellaneous matters, including—
-
-- matters relating to conversion of entities incorporated under other prescribed Acts into societies under the Act (*[regulations 50 to 54](#LMS891603)*); and
-- a matter relating to branches of a society incorporated under the [Incorporated Societies Amendment Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) (*[regulation 55](#LMS891611)*).
-
-*[Part 1](#LMS891630) of Schedule 1* relates to transitional, savings, and related provisions in respect of the 5-year transitional period that ends on the close of 5 October 2028. It sets out,—
-
-- for existing societies applying to reregister under [Schedule 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101235) of the Act, the information the application must contain and the manner in which the application must be made (*[clauses 3](#LMS891623) and [4](#LMS891624) of Schedule 1*); and
-- the manner in which an existing society that has failed to reregister in time may apply for restoration to the register under [Schedule 1](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS101235) of the Act (*[clause 5](#LMS891626) of Schedule 1*); and
-- a transitional period for phasing in the requirement in [section 45(3)](../../../act/public/2022/12-incorporated-societies-act-2022.md#LMS100913) of the Act that the majority of a society’s officers be members of the society or representatives of bodies corporate that are members of the society (*[clause 6](#LMS891628) of Schedule 1*); and
-- a transitional period for existing societies that have reregistered under the Act to comply with the requirement relating to members’ attendance at annual general meetings (*[clause 7](#LMS891629) of Schedule 1*).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 13 April 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/assets/incorporated-societies-act-2022-proposed-regulations.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 September 2023.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Incorporated Societies Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Incorporated Societies Amendment Regulations 2023](273-incorporated-societies-amendment-regulations-2023.md#LMS912304) (SL 2023/273)
