@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 5 October 2023
 
 Denis Blundell, Governor-General
 
@@ -628,7 +628,7 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19(1)(b): amended, on 18 September 2004, by section 175(3) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 19(1)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 19(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -703,14 +703,16 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 (5B) No nurse practitioner may (within the authority given by [regulation 12A(1)(d)](#DLM55345)) issue a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the nurse practitioner’s care; and
-- (b) in any quantity greater than the quantity reasonably required for the treatment of the patient for—
-  - (i) a period of 1 month, in the case of a Class A controlled drug; or
-  - (ii) a period of 1 month, in the case of a Class B controlled drug; or
-  - (iii) a period of 3 months, in the case of a Class C controlled drug.
+- (b) in the case of a Class A controlled drug, in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 1 month.
 
 (5C) No veterinarian may issue a prescription for the supply of a controlled drug otherwise than for administration to an animal under the veterinarian’s care.
 
-(5D) Despite subclauses (4), (5), and (5B), if a designated prescriber nurse, designated prescriber pharmacist, or nurse practitioner issues an electronic prescription for a Class B controlled drug using an approved system under [regulation 29](#DLM55901), the supply must not be for any quantity greater than is reasonably required for the treatment of the patient for 3 months (*see* [regulation 31A(6B)](#DLM6198227)).
+(5D) Despite subclauses (3), (4), (5), and (5B), within the authority conferred by [regulation 12A(1)](#DLM55345) a medical practitioner, nurse practitioner, designated prescriber nurse, designated prescriber pharmacist, midwife, or dentist may issue—
+
+- (a) a prescription for the supply of an opioid Class A, Class B, or Class C controlled drug in any quantity not greater than the quantity reasonably required for the treatment of the patient for 1 month:
+- (b) a prescription for the supply of a non-opioid Class B or Class C controlled drug in any quantity not greater than the quantity reasonably required for the treatment of the patient for 3 months.
+
+(5E) Despite subclause (5D)(a), a specified medical practitioner, or a prescriber authorised by a specified medical practitioner or by a medical practitioner authorised by a specified medical practitioner, may issue a prescription for the supply of any opioid Class A, Class B, or Class C controlled drug in any quantity not greater than the quantity reasonably required for the treatment of the patient for 3 months for the purposes of [section 24A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS9604) of the Act.
 
 (6) [Section 8(1)(c)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act does not apply where the person for whose benefit the controlled drug is supplied or prescribed is in the course of being supplied with the same controlled drug for the same purpose by another practitioner, or pursuant to a prescription issued by another practitioner, and does not disclose that fact to the practitioner referred to in that paragraph before the supply of the controlled drug, or the issuing of the prescription, by that practitioner.
 
@@ -733,9 +735,11 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 - Regulation 21(5A): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(5B): inserted, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(5B): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(5B)(b): replaced, on 5 October 2023, by [regulation 4(1)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891816) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 - Regulation 21(5C): inserted, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(5C): amended, on 22 December 2022, by [regulation 7(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 21(5D): inserted, on 22 December 2022, by [regulation 7(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 21(5D): replaced, on 5 October 2023, by [regulation 4(2)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891816) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 21(5E): inserted, on 5 October 2023, by [regulation 4(2)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891816) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 - Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 21(6): amended, on 22 December 2022, by [regulation 7(4)(c)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784029) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
@@ -1139,13 +1143,13 @@ provided that a room shall be deemed to be attended—
 
 (2) The following regulations do not apply to the extent that they are inconsistent with the terms of the licence in respect of anything done for the purpose of enabling compliance with the condition imposed on the licence:
 
-- (a) [regulation 21(2) to (5D)](#DLM55366):
+- (a) [regulation 21(2) to (5E)](#DLM55366):
 - (b) [regulation 29(4)(e), (f), (g), (h), (i), (m), and (n)](#DLM55901).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: replaced, on 1 July 2014, by [regulation 10](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156062) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
-- Regulation 30(2)(a): amended, on 22 December 2022, by [regulation 10](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784032) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 30(2)(a): amended, on 5 October 2023, by [regulation 5](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891817) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 
 </details>
 
@@ -1197,20 +1201,20 @@ provided that a room shall be deemed to be attended—
 
 #### 31A Exceptions to restrictions in regulation 31(1)
 
-**Medical or nurse practitioners: prescriptions for Class A or Class B controlled drugs**
+**Medical or nurse practitioners: prescriptions for Class A controlled drugs**
 
-(1) A medical practitioner or nurse practitioner who issues a prescription for a Class A controlled drug or a Class B controlled drug may direct in the prescription that the drug be supplied on 2 occasions at a specified interval, with—
+(1) A medical practitioner or nurse practitioner who issues a prescription for a Class A controlled drug may direct in the prescription that the drug be supplied on 2 occasions at a specified interval, with—
 
 - (a) the first occasion being not more than 7 days after the date of prescription; and
 - (b) the second occasion being not more than 7 days after the termination of that interval.
 
 (2) In the case of a controlled drug supplied pursuant to a direction under subclause (1), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 1 month.
 
-**Medical or nurse practitioners: prescriptions for Class C controlled drugs**
+**Prescriptions for Class B or Class C controlled drugs**
 
-(3) A medical practitioner or nurse practitioner who issues a prescription for a Class C controlled drug may direct in the prescription that the drug be supplied on not more than 3 occasions, which, unless specified otherwise, are to be at monthly intervals.
+(3) A medical practitioner, nurse practitioner, designated prescriber nurse, designated prescriber pharmacist, midwife, or dentist who issues a prescription for a non-opioid Class B or Class C controlled drug may direct in the prescription that the drug be supplied on 3 or more occasions, which must be at monthly or shorter intervals.
 
-(4) In the case of a controlled drug supplied pursuant to a direction under subclause (3), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 3 months.
+(4) In the case of a non-opioid controlled drug supplied under a direction under subclause (3), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner, nurse practitioner, designated prescriber nurse, designated prescriber pharmacist, midwife, or dentist, must not be greater than a quantity sufficient for use for a period of 3 months.
 
 **Midwives: prescriptions for controlled drugs in Schedule 1C**
 
@@ -1221,11 +1225,9 @@ provided that a room shall be deemed to be attended—
 
 (6) In the case of a controlled drug supplied pursuant to a direction under subclause (5), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the midwife, must not be greater than a quantity sufficient for use for a period of 1 month.
 
-**Certain controlled drug prescribers: electronic prescriptions for Class B controlled drugs**
+(6A) *\[Revoked\]*
 
-(6A) Despite subclauses (1), (2), (5), and (6), if a controlled drug prescriber (other than a dentist or veterinarian) issues an electronic prescription for a Class B controlled drug using an approved system under [regulation 29](#DLM55901), they may direct in the prescription that the drug be supplied on 3 or more occasions, which must be at monthly or shorter intervals.
-
-(6B) The controlled drug covered by the direction must not be supplied in a total quantity greater than is sufficient for 3 months of use, having regard to the amount and frequency of the dose or the direction.
+(6B) *\[Revoked\]*
 
 **Certain controlled drug prescribers: prescriptions to protect patients or limit quantities in possession**
 
@@ -1239,18 +1241,20 @@ provided that a room shall be deemed to be attended—
 
 - Regulation 31A: inserted, on 1 July 2014, by [regulation 11](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156064) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 31A(1) heading: inserted, on 22 December 2022, by [regulation 12(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(1) heading: amended, on 5 October 2023, by [regulation 6(1)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 31A(1): amended, on 5 October 2023, by [regulation 6(2)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 - Regulation 31A(1): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(1): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(2): amended, on 18 December 2018, by [section 12(7)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
-- Regulation 31A(3) heading: inserted, on 22 December 2022, by [regulation 12(3)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 31A(3): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 31A(3): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(3) heading: replaced, on 5 October 2023, by [regulation 6(3)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 31A(3): replaced, on 5 October 2023, by [regulation 6(3)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 31A(4): replaced, on 5 October 2023, by [regulation 6(3)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 - Regulation 31A(5) heading: inserted, on 22 December 2022, by [regulation 12(4)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(5): amended, on 22 December 2022, by [regulation 12(2)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(5): amended, on 22 December 2022, by [regulation 12(2)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 31A(6A) heading: inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 31A(6A): inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 31A(6B): inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
+- Regulation 31A(6A) heading: revoked, on 5 October 2023, by [regulation 6(4)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 31A(6A): revoked, on 5 October 2023, by [regulation 6(4)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
+- Regulation 31A(6B): revoked, on 5 October 2023, by [regulation 6(4)](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891818) of the Misuse of Drugs Amendment Regulations (No 2) 2023 (SL 2023/231).
 - Regulation 31A(7) heading: inserted, on 22 December 2022, by [regulation 12(5)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(7): amended, on 22 December 2022, by [regulation 12(6)(a)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 31A(7): amended, on 22 December 2022, by [regulation 12(6)(b)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784034) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
@@ -1983,6 +1987,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs Amendment Regulations (No 2) 2023](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891810) (SL 2023/231)
 
 [Misuse of Drugs Amendment Regulations 2023](../2023/129-misuse-of-drugs-amendment-regulations-2023.md#LMS852121) (SL 2023/129)
 
