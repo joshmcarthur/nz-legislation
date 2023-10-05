@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 5 October 2023
 
 **Assent:** 26 November 2002
 
@@ -392,6 +392,14 @@ This Act does not apply to—
 
 </details>
 
+### Transitional, savings, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2023, by [section 13](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS494685) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
 <a id="DLM6675838"></a>
 
 #### 11A Application of this Act: savings provisions relating to Construction Contracts Amendment Act 2015
@@ -416,6 +424,18 @@ This Act does not apply to—
 - Section 11A: inserted, on 1 December 2015, by [section 10](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560041) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 11A(2): inserted, on 1 September 2016, by [section 11](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560043) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 11A(3): inserted, on 31 March 2017, by [section 146](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971893) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="LMS915786"></a>
+
+#### 11B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS915788) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 11B: inserted, on 5 October 2023, by [section 14](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484039) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -576,62 +596,136 @@ A payment (as that term is defined in [section 19](#DLM163290)) under a construc
 
 #### 18A Interpretation
 
-In this subpart, unless the context otherwise requires, **retention money** means an amount withheld by a party to a construction contract (**party A**) from an amount payable to another party to the contract (**party B**) as security for the performance of party B’s obligations under the contract.
+In this subpart,—
+
+**complying instrument** has the meaning set out in [section 18FB](#DLM7202443)
+
+**party A** and **party B** have the meanings set out in [section 18B(1) or (5)](#DLM7202406)
+
+**protected amount**, in relation to a complying instrument, means the amount of retention money held by party A for party B that is protected by the instrument
+
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
+
+**retention money** has the meaning set out in [section 18B(2) or (6)(a)](#DLM7202406)
+
+**retention money trust** means a trust created by [section 18C](#DLM7202407) under which party A (or a replacement trustee) holds retention money for party B.
 
 <details><summary>Amendment history</summary>
 
-- Section 18A: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18A: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202406"></a>
 
-#### 18B Application of this subpart
+#### 18B Application of subpart and meaning of retention money
 
-(1) This subpart applies to commercial construction contracts where the amount of retention money is more than the de minimis amount.
+(1) This subpart applies if a commercial construction contract allows one party to the contract (**party A**) to withhold payment of an amount (a **retainable amount**) that would otherwise be payable to another party (**party B**) as security for the performance of party B’s obligations under the contract.
 
-(2) Regulations may prescribe the de minimis amount for the purpose of subsection (1).
+(2) A retainable amount becomes **retention money** at the time at which the construction contract allows party A to withhold payment of the amount from party B.
+
+(3) The retainable amount becomes retention money in accordance with subsection (2) whether or not party A—
+
+- (a) has withheld any amount from party B:
+- (b) has complied with [section 18D](#DLM7202408):
+- (c) has calculated the retainable amount (as long as it is capable of being calculated):
+- (d) has prepared, or given to party B, a payment schedule or other record of an amount being withheld:
+- (e) has paid any amount owing to party B under the contract.
+
+(4) Despite subsection (2), a retainable amount does not become retention money if—
+
+- (a) party A chooses not to retain the amount and has paid it to party B; or
+- (b) the total retainable amount under the contract is less than the de minimis amount prescribed in regulations.
+
+(5) This subpart also applies if one party to a commercial construction contract (**party A**) withholds payment of an amount that would otherwise be payable to another party (**party B**) as security for the performance of party B’s obligations under the contract even though the contract does not provide for that.
+
+(6) In that case,—
+
+- (a) the withheld amount referred to in subsection (5) becomes **retention money** when it is withheld; and
+- (b) a reference in this subpart to retention money retained under a contract includes retention money retained in connection with the contract referred to in that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 18B: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18B: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202407"></a>
 
-#### 18C Default arrangement: trust over retention money
+#### 18C Retention money is held on trust
 
-(1) All retention money must be held on trust by party A, as trustee, for the benefit of party B.
+(1) Retention money is trust property, held on trust by party A for party B, and party A must deal with it in accordance with this subpart.
 
-(1A) However, *see* [section 18D](#DLM7202408) (which allows for an alternative arrangement, involving a complying instrument, to protect payment to party B if party A fails to pay).
+(2) The trust is created, by operation of this section, when the amount becomes retention money under [section 18B(2) or (6)(a)](#DLM7202406).
 
-(2) Retention money held on trust may be held in the form of cash or other liquid assets that are readily converted into cash.
+(3) Retention money ceases to be trust property when 1 or more of the following applies to it:
 
-(3) A trust over retention money ends when—
+- (a) it is paid to party B:
+- (b) party B, in writing, gives up any claim to it:
+- (c) it is used to remedy defects in the performance of party B’s obligations under the construction contract, but only if—
+  - (i) the use of the money for that purpose is permitted by the contract; and
+  - (ii) any provisions of the contract relating to the use of the retention money are complied with; and
+  - (iii) at least 10 working days before using the money for that purpose, party A gives party B written notice setting out—
+    - (A) party A’s intention to use the retention money for that purpose; and
+    - (B) details of the defects to be remedied:
+- (d) it otherwise ceases to be payable to party B.
 
-- (a) the money is paid to party B; or
-- (b) party B, in writing, agrees to give up any claim to the money; or
-- (c) the money ceases to be payable to party B under the contract or otherwise by operation of law.
+(4) To avoid doubt,—
+
+- (a) if party A holds retention money for 2 or more persons (each being party B), the retention money held for each of them is the subject of a separate trust; and
+- (b) the retention money is trust property whether or not party A complies with this subpart; and
+- (c) all of the rules of the common law and equity relating to trusts apply to the trust, party A as trustee, the retention money as trust property, and any other person dealing with the trust property (except to the extent that this subpart provides otherwise).
 
 <details><summary>Amendment history</summary>
 
-- Section 18C: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
-- Section 18C heading: amended, on 31 March 2017, by [section 147(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18C(1A): inserted, on 31 March 2017, by [section 147(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18C(2): amended, on 31 March 2017, by [section 147(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18C: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202408"></a>
 
-#### 18D Alternative arrangement: complying instrument protects payment of retention money
+#### 18D How retention money must be kept and used
 
-Party A does not need to hold an amount of retention money on trust if and for so long as there is an instrument that complies with [section 18FB](#DLM7202443) in respect of the payment to party B of that amount.
+(1) Party A must deposit retention money into a bank account that complies with [section 18E](#DLM7202409) as soon as practicable after it becomes retention money under [section 18B(2) or (6)(a)](#DLM7202406).
+
+(2) Party A must keep the retention money in a bank account that complies with [section 18E](#DLM7202409) until it ceases to be trust property under [section 18C(3)](#DLM7202407).
+
+(3) Despite subsections (1) and (2), party A is not required to deposit retention money into a bank account, or keep it in a bank account, to the extent that there is a complying instrument in force in relation to the payment of an equivalent amount to party B.
+
+(4) If retention money ceases to be trust property under [section 18C(3)(b), (c), or (d)](#DLM7202407), party A may pay the money to any person who is lawfully entitled to it.
+
+(5) Interest earned on retention money is not part of the retention money and is the property of party A (unless the construction contract provides otherwise or [section 18G](#DLM7202411) applies).
 
 <details><summary>Amendment history</summary>
 
-- Section 18D: replaced, on 31 March 2017, by [section 148](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138522) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18D: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915596"></a>
+
+#### 18DA Failure to keep retention money as required
+
+(1) If party A fails to comply with [section 18D](#DLM7202408),—
+
+- (a) party A commits an offence and is liable on conviction to a fine not exceeding $200,000 for each offence; and
+- (b) if party A is a body corporate, each of its directors also commits an offence and is liable on conviction to a fine not exceeding $50,000 for each offence.
+
+(2) It is a defence to a charge under subsection (1) if the defendant proves—
+
+- (a) that party A took all reasonable steps to ensure that party A complied with [section 18D](#DLM7202408); or
+- (b) if the defendant is a director, that they took all reasonable steps to ensure that party A complied with that provision.
+
+(3) It is a defence to a charge under subsection (1) of using retention money in contravention of [section 18D(2)](#DLM7202408) if the defendant proves that they acted in good faith and honestly and reasonably believed that the use of the money was permitted by [section 18C(3)(c)](#DLM7202407).
+
+(4) In this section, **director** means a person who is a director (as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013), but not—
+
+- (a) a member (as defined in [section 5(1)](84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002); or
+- (b) a receiver or liquidator who is a new trustee under [section 18K](#LMS915654).
+
+<details><summary>Amendment history</summary>
+
+- Section 18DA: inserted, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -639,46 +733,98 @@ Party A does not need to hold an amount of retention money on trust if and for s
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 31 March 2017, by [section 149](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138524) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Heading: repealed, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202409"></a>
 
-#### 18E Use of retention money
+#### 18E Bank account
 
-(1) Party A must not appropriate any retention money held on trust to a use other than to remedy defects in the performance of party B’s obligations under the contract.
+(1) A bank account for the purposes of [section 18D(1)](#DLM7202408) must—
 
-(2) Retention money held in trust by party A—
+- (a) be at a registered bank in New Zealand; and
+- (b) comply with subsection (2) or (3).
 
-- (a) does not need to be paid into a separate trust account; and
-- (b) may be commingled with other moneys.
+(2) A bank account complies with this subsection if—
+
+- (a) the account holder is party A in their capacity as trustee of the retention money; and
+- (b) the account is used solely for the purpose of holding retention money (and any interest earned on it even though, under [section 18D(5)](#DLM7202408), it is not retention money) that is held by party A—
+  - (i) for party B under a particular construction contract; or
+  - (ii) for party B under 2 or more construction contracts; or
+  - (iii) for 2 or more persons (each being a party B) for whom party A holds retention money under 1 or more construction contracts; and
+- (c) party A has informed the bank that the account is for the purpose of holding retention money that party A holds on trust under this Act.
+
+(3) A bank account complies with this subsection if—
+
+- (a) it is a bank account ordinarily used to hold trust money; and
+- (b) the account holder is—
+  - (i) a practitioner or an incorporated firm (both as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006); or
+  - (ii) the Public Trust (as defined in [section 4](../2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001); or
+  - (iii) a trustee company (as defined in [section 2](../1967/35-trustee-companies-act-1967.md#DLM381185) of the Trustee Companies Act 1967); or
+  - (iv) a chartered accountant (as defined in [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the New Zealand Institute of Chartered Accountants Act 1996); or
+  - (v) a person holding a licence under the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) or a registered audit firm (as defined in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of that Act); or
+  - (vi) in a case where party A is a council-controlled organisation (as defined in [section 6](84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002), a local authority that holds shares in, controls, or has a right to appoint directors of that organisation; or
+  - (vii) a person of a kind prescribed by regulations; and
+- (c) party A informs the account holder that the money to be held in the account is retention money that party A holds on trust under this Act.
+
+(4) If subsection (2)(b)(ii) or (iii) or (3) applies, the records required by [section 18FC](#DLM7202449) must include separate ledger records for each party B, and in relation to each construction contract, for which money is held in the account.
+
+(5) Each ledger record must identify the party B and construction contract to which it relates.
+
+(6) Each payment into or out of the bank account must be recorded in the ledger record for the party B and construction contract to which the payment relates.
 
 <details><summary>Amendment history</summary>
 
-- Section 18E: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
-- Section 18E(1): amended, on 31 March 2017, by [section 150](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138526) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18E: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915601"></a>
+
+#### 18EA Treatment of unallocated withdrawals or deposits
+
+(1) This section applies if retention money held by party A for 2 or more party Bs is (or is recorded in the ledger records as being) kept in the same bank account.
+
+(2) If—
+
+- (a) retention money is withdrawn from the bank account; and
+- (b) the ledger records do not record which party B the withdrawal is attributable to; and
+- (c) it is not otherwise clear from the circumstances which party B the withdrawal is attributable to,—
+
+the amount withdrawn is to be apportioned between the party Bs in proportion to their respective balances in the ledger records at the time the withdrawal is made.
+
+(3) If—
+
+- (a) there is a deficiency in the amount of retention money held in the bank account for 1 or more of the party Bs; and
+- (b) an amount is deposited into the bank account; and
+- (c) the ledger records do not record which of those party Bs the deposit is attributable to; and
+- (d) it is not otherwise clear from the circumstances which party B the deposit is attributable to,—
+
+the amount deposited is to be apportioned between the party Bs referred to in paragraph (a) in proportion to their respective balances in the ledger records at the time the deposit is made.
+
+(4) If the ledger records have not been kept as required by [section 18E](#DLM7202409), the references in subsections (2) and (3) to the balances in those records are taken to be references to what those balances would have been had the ledger records been correctly kept until the withdrawal or deposit in question was made.
+
+(5) In this section, **ledger records** means the ledger records that party A is required by [section 18E(4)](#DLM7202409) to keep in relation to the bank account.
+
+<details><summary>Amendment history</summary>
+
+- Section 18EA: inserted, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202410"></a>
 
-#### 18F Investment of retention money
+#### 18F Public Finance Act 1989 applies if party A is the Crown
 
-(1) Retention money held on trust may be invested by party A in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
+If party A is the Crown,—
 
-(2) If, upon the realisation of any investment, the amount received is—
-
-- (a) less than the amount invested, party A must make up the difference between the amount invested and the amount realised:
-- (b) more than the amount invested, party A may retain the benefit of the amount that exceeds the amount invested.
-
-(3) Party A may retain the benefit of any interest earned on retention money on or before the date on which it is payable under the contract.
+- (a) the retention money must be held and dealt with in accordance with [Part 7](../1989/44-public-finance-act-1989.md#DLM162980) of the Public Finance Act 1989 (which deals with trust money); and
+- (b) [sections 18D(1), (2), and (3)](#DLM7202408), [18E](#DLM7202409), and [18FB](#DLM7202443) do not apply.
 
 <details><summary>Amendment history</summary>
 
-- Section 18F: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
-- Section 18F(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
-- Section 18F(1): amended, on 31 March 2017, by [section 151](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138527) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18F: replaced, on 5 October 2023, by [section 4](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484020) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -686,7 +832,7 @@ Party A does not need to hold an amount of retention money on trust if and for s
 
 #### 18FA Protection of retention money
 
-Retention money held on trust—
+Without limiting [section 18C(4)(b)](#DLM7202407), retention money—
 
 - (a) is not available for the payment of debts of any creditor of party A (other than party B):
 - (b) is not liable to be attached or taken in execution under the order or process of any court at the instance of any creditor of party A (other than party B).
@@ -696,6 +842,7 @@ Retention money held on trust—
 <details><summary>Amendment history</summary>
 
 - Section 18FA: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18FA: amended, on 5 October 2023, by [section 5](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484021) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -703,7 +850,7 @@ Retention money held on trust—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Heading: repealed, on 5 October 2023, by [section 6](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484022) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -721,7 +868,10 @@ Retention money held on trust—
 
 (3) The instrument must—
 
-- (a) be issued in favour of party B or endorsed with party B’s interest; and
+- (a) be issued in favour of, or endorsed with the interests of,—
+  - (i) party B; or
+  - (ii) party B and 1 or more other persons (each being a party B under a construction contract); or
+  - (iii) a class of persons (all being party Bs under construction contracts) of which party B is a member; and
 - (b) require the issuer to pay the retention money to party B if party A fails to pay that money on the date on which it is payable under the construction contract; and
 - (c) enable party B to enforce that promise against the issuer; and
 - (d) comply with any requirements that are prescribed in regulations and that apply in respect of the instrument.
@@ -740,14 +890,13 @@ Retention money held on trust—
 
 (8) In this section,—
 
-**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
-
-**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010.
 
 <details><summary>Amendment history</summary>
 
 - Section 18FB: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18FB(8) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 18FB(3)(a): replaced, on 5 October 2023, by [section 7(1)](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484025) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+- Section 18FB(8) **registered bank**: repealed, on 5 October 2023, by [section 7(2)](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484025) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -755,42 +904,99 @@ Retention money held on trust—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Heading: repealed, on 5 October 2023, by [section 8](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484026) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
 <a id="DLM7202449"></a>
 
-#### 18FC Accounting and records
+#### 18FC Accounts and records
 
-(1) Party A must keep proper accounting records of all retention money that—
+(1) Party A must keep accounting and other records of all retention money held for party B.
 
-- (a) correctly record—
-  - (i) all retention money held on trust; and
-  - (ii) all amounts of retention money protected by instruments issued for the purpose of this subpart; and
-  - (iii) all dealings and transactions in relation to retention money or instruments; and
-- (b) comply with generally accepted accounting practice; and
-- (c) are readily and properly auditable.
+(2) The records must—
 
-(2) Party A must keep proper and readily verifiable records of all instruments issued for the purpose of this subpart, including—
+- (a) include details of—
+  - (i) all bank accounts in which retention money is held for party B (*see* subsection (3)); and
+  - (ii) if party A relies on [section 18D(3)](#DLM7202408), all complying instruments that relate to party B (*see* subsection (4)); and
+- (b) be appropriate, having regard to the amount of retention money and the circumstances of the case; and
+- (c) include any other information required by regulations; and
+- (d) be kept in a way that complies with any requirements specified in regulations.
 
-- (a) a copy of all instruments; and
+(3) If party A keeps any of the retention money in a bank account, the records must—
+
+- (a) identify the bank account as an account in which retention money is held for party B; and
+- (b) identify the construction contracts under which that money is retained; and
+- (c) include details of all payments into and out of the account; and
+- (d) if the bank account holds retention money for any other party B, record that fact; and
+- (e) comply with [section 18E(4) to (6)](#DLM7202409) (if applicable).
+
+(4) If party A relies on [section 18D(3)](#DLM7202408), the records must include—
+
+- (a) a copy of all complying instruments that relate to party B; and
 - (b) for each instrument,—
-  - (i) a record of party B’s interest in the instrument, including the amount of retention money protected by the instrument; and
-  - (ii) all amounts of retention money protected by the instrument; and
-  - (iii) if the issuer’s liability under the instrument is limited to an amount, that amount; and
-  - (iv) evidence that the premium or other money that is payable, or that may become payable, to the issuer for the instrument has been fully paid by party A; and
-  - (v) any failure to comply with the terms and conditions of the instrument.
+  - (i) a record of party B’s interest in the instrument, including the protected amount; and
+  - (ii) if the instrument also relates to 1 or more other persons (as permitted by [section 18FB(3)(a)(ii) and (iii)](#DLM7202443)),—
+    - (A) for each of those persons, the information specified in subparagraph (i); and
+    - (B) the total of all protected amounts under the instrument; and
+  - (iii) if the issuer’s liability under the instrument is limited, details of that limitation; and
+  - (iv) evidence that the premium or other money that is, or that may become, payable to the issuer for the instrument has been fully paid by party A; and
+  - (v) a record of any failure to comply with the terms and conditions of the instrument.
 
-(3) Subsection (2) does not limit subsection (1).
+(5) Party A must make the accounting and other records required by this section in relation to retention money held for party B available for inspection by party B at all reasonable times and without charge.
 
-(4) Party A must make the accounting and other records available for inspection by party B at all reasonable times and without charge.
-
-(5) Regulations may prescribe further methods of accounting for retention money or requirements for records.
+(6) If party A fails to comply with this section, party A commits an offence and is liable on conviction to a fine not exceeding $50,000 for each offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 18FC: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18FC: replaced, on 5 October 2023, by [section 9](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484027) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915643"></a>
+
+#### 18FD Party A must report on retention money
+
+(1) Party A must give the information required by subsection (2) to party B—
+
+- (a) as soon as practicable after an amount becomes retention money; and
+- (b) at least once in every 3 months until the retention money trust ends under [section 18C(3)](#DLM7202407).
+
+(2) The required information is—
+
+- (a) each amount retained, the construction contract under which it is retained, and the date of its retention; and
+- (b) the total amount of retention money held by party A for party B under each construction contract between party A and party B; and
+- (c) the account details for any bank account in which any of the retention money is held; and
+- (d) if party A relies on [section 18D(3)](#DLM7202408), the instrument details for each complying instrument that relates to party B; and
+- (e) a statement that party B may inspect the accounts and records that party A is required by [section 18FC](#DLM7202449) to keep in relation to retention money held for party B; and
+- (f) any other information specified in regulations.
+
+(3) The **account details** for a bank account are,—
+
+- (a) if the account holder is party A,—
+  - (i) the name of the bank and the branch at which the account is held; and
+  - (ii) the name of the account; and
+- (b) if the account holder is not party A,—
+  - (i) the name of the account holder; and
+  - (ii) the category of account holder under [section 18E(3)(b)](#DLM7202409) that the account holder belongs to; and
+- (c) the balance in the bank account that is held for party B; and
+- (d) if separate ledger records are required under [section 18E(4)](#DLM7202409), the name of each ledger record relating to party B and the balance in that ledger record.
+
+(4) The **instrument details** for a complying instrument are the following:
+
+- (a) the name of the issuer:
+- (b) sufficient information to identify the instrument (such as a policy number or other unique identifier):
+- (c) the protected amount.
+
+(5) Party A must also give any other information specified in regulations to party B at other times specified in the regulations.
+
+(6) Party A must not give information under this section that is false or misleading.
+
+(7) If party A fails to comply with this section, party A commits an offence and is liable on conviction to a fine not exceeding $50,000 for each offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 18FD: inserted, on 5 October 2023, by [section 9](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484027) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -800,17 +1006,13 @@ Retention money held on trust—
 
 (1) Interest on retention money is payable to party B from the date on which it is payable under the construction contract until the date on which it is paid.
 
-(2) The interest referred to in subsection (1) is payable—
-
-- (a) at the rate agreed under the construction contract; or
-- (b) if the parties have not agreed a rate under the construction contract, at the rate or rates prescribed in regulations.
+(2) The interest referred to in subsection (1) accrues at the rate prescribed in regulations or any higher rate specified in the construction contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 18G: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 18G(1): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18G(2)(a): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 18(2)(b): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18G(2): replaced, on 5 October 2023, by [section 10](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS553168) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -834,14 +1036,222 @@ Retention money held on trust—
 
 - (a) make the payment of retention money conditional on anything other than the performance of party B’s obligations under the contract; or
 - (b) make the date on which payment of retention money is payable later than the date on which party B has performed all of its obligations under the contract to the standard agreed under the contract; or
-- (c) require party B to pay any fees or costs for administering a trust or an instrument under this subpart.
+- (c) require party B to pay any fees or costs for administering retention money or any bank account or instrument held for the purposes of this subpart.
 
 (2) Any provision in a construction contract is void if the purpose, or one of the purposes, of the provision is to avoid the application of any of the provisions of this subpart.
 
 <details><summary>Amendment history</summary>
 
 - Section 18I: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
-- Section 18I(1)(c): amended, on 31 March 2017, by [section 155](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138540) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18I(1)(c): amended, on 5 October 2023, by [section 11](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS487061) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915652"></a>
+
+#### 18J Effect of receivership or liquidation of party A
+
+(1) This section applies if—
+
+- (a) a receiver (as defined in [section 2(1)](../1993/122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993) is appointed in respect of all or substantially all of the assets and undertaking of party A; or
+- (b) a liquidator is appointed under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) for party A.
+
+(2) When the receiver or liquidator is appointed,—
+
+- (a) party A ceases to be trustee of the retention money trust; and
+- (b) the receiver or liquidator (or each of them if there is more than 1) becomes trustee of the retention money trust.
+
+(3) However, this section does not apply if party A has already been replaced as trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 18J: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915654"></a>
+
+#### 18K Receiver or liquidator as trustee
+
+(1) A person who becomes trustee of a retention money trust under [section 18J](#LMS915652) or [18L](#LMS915746) (the **new trustee**) must collect, manage, and disburse the retention money in the same way as party A is required by this Act to do.
+
+(2) For the purpose of doing so, the new trustee has (in addition to their powers and duties as a trustee),—
+
+- (a) if they are a receiver, all of the powers and duties that they have in their capacity as receiver; or
+- (b) if they are a liquidator, all of the powers and duties of a liquidator under [Schedule 6](../1993/105-companies-act-1993.md#DLM323543) of the Companies Act 1993.
+
+(3) The new trustee is entitled to have their reasonable fees and costs met from the retention money trust.
+
+(4) The High Court may, on application by party B or the new trustee, review or fix the new trustee’s fees and costs and make such orders in relation to them as the court considers appropriate.
+
+(5) The new trustee must—
+
+- (a) notify party B of their appointment within 10 working days of becoming trustee; and
+- (b) give to party B all of the information that the person, in their capacity as receiver or liquidator, gives to unsecured creditors of party A when it is given to those creditors.
+
+(6) The new trustee is not liable for any unlawful or improper action taken by party A or any other person in their capacity as trustee of the retention money trust before the new trustee became trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 18K: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915746"></a>
+
+#### 18L Change of trustee
+
+(1) The High Court may, on application, remove or replace a receiver or liquidator as trustee of the retention money trust if it considers it appropriate to do so.
+
+(2) An application may be made by a receiver or liquidator who is a trustee of the retention money trust or by party B.
+
+(3) If a receiver or liquidator is the only trustee of the trust and is not willing or able to continue as trustee, they must apply to the court for the appointment of a replacement.
+
+(4) If a receiver or liquidator who is a trustee of the retention money trust is replaced as receiver or liquidator by another person, that other person becomes trustee of the retention money trust in place of the previous receiver or liquidator.
+
+<details><summary>Amendment history</summary>
+
+- Section 18L: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+### Enforcement of retention money provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915751"></a>
+
+#### 18M Functions of chief executive
+
+The chief executive has the following functions in relation to this subpart:
+
+- (a) to disseminate information and provide educational programmes on matters relating to this subpart:
+- (b) to publish guidance information on the requirements of this subpart:
+- (c) to monitor compliance with this subpart:
+- (d) to take enforcement action (including taking proceedings for offences) if the chief executive considers that it is desirable to do so—
+  - (i) to enforce compliance with this subpart; or
+  - (ii) to establish or clarify any matter of principle relating to this subpart or the interpretation of any provision of this subpart:
+- (e) to provide advice to the Minister in relation to this subpart and to matters relating to retention money generally:
+- (f) to carry out any other functions and duties specified in this subpart:
+- (g) to take all necessary steps for the implementation and administration of this subpart:
+- (h) to carry out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (g).
+
+<details><summary>Amendment history</summary>
+
+- Section 18M: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915753"></a>
+
+#### 18N Power to require information
+
+(1) The chief executive may require any person to provide any information or document that the chief executive considers is reasonably necessary for the purposes of monitoring, investigating, or enforcing compliance with this subpart.
+
+(2) The chief executive must give written notice to the person that specifies—
+
+- (a) the information or document that must be provided; and
+- (b) how the information or document must be provided; and
+- (c) a reasonable deadline by which the information or document must be provided.
+
+(3) The chief executive may copy or retain any information or document provided.
+
+(4) The recipient of a notice has the same privileges in relation to things required by the notice as a witness has in proceedings before a court.
+
+**Example**
+
+**Guidance note**
+
+The privileges of a witness include the privilege against self-incrimination and the other privileges set out in [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 18N: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915755"></a>
+
+#### 18O Offences relating to information and documents
+
+(1) A person given a notice under [section 18N](#LMS915753) must provide the information or document as required by the notice.
+
+(2) A person who intentionally fails to comply with subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $200,000.
+
+(3) A person given a notice under [section 18N](#LMS915753) must not provide information or a document if the person knows that—
+
+- (a) the information or document is false or misleading in a material particular; or
+- (b) there is a material omission from the information or document.
+
+(4) A person who fails to comply with subsection (3)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 18O: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915766"></a>
+
+#### 18P Power of entry
+
+(1) The chief executive or a person authorised by the chief executive may apply for a search warrant in respect of any place.
+
+(2) The application must be made in accordance with [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
+
+(3) An issuing officer may issue a search warrant in respect of the place if satisfied that there are reasonable grounds—
+
+- (a) to suspect that an offence against this subpart has been, is being, or will be committed; and
+- (b) to believe that there is evidential material in the place.
+
+(4) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
+(5) In this section, **evidential material** and **issuing officer** have the same meanings as in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 18P: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915770"></a>
+
+#### 18Q Hindering chief executive
+
+(1) A person must not obstruct, hinder, or resist the chief executive or a person authorised under [section 18P](#LMS915766) in the execution of their powers under this subpart.
+
+(2) However, the person has the same privileges in relation to things required by the notice as a witness has in proceedings before a court.
+
+**Example**
+
+**Guidance note**
+
+The privileges of a witness include the privilege against self-incrimination and the other privileges set out in [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006.
+
+(3) A person who intentionally contravenes subsection (1)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction,—
+  - (i) in the case of an individual, to a fine not exceeding $50,000:
+  - (ii) in the case of a body corporate, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 18Q: inserted, on 5 October 2023, by [section 12](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484034) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 
 </details>
 
@@ -2396,6 +2806,47 @@ Any notice or any other document required to be served on, or given to, any pers
 
 </details>
 
+<a id="LMS915788"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 11B](#LMS915786)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 5 October 2023, by [section 15](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484040) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915791"></a>
+
+## Part 1 Provisions relating to Construction Contracts (Retention Money) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 5 October 2023, by [section 15](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484040) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
+<a id="LMS915790"></a>
+
+#### 1 Transitional matters
+
+(1) This Act, as amended by the [Construction Contracts (Retention Money) Amendment Act 2023](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS483991) (the **2023 Act**), applies in relation to a commercial construction contract that—
+
+- (a) is entered into after the 2023 Act commenced; or
+- (b) was entered into before the 2023 Act commenced and is renewed afterwards.
+
+(2) This Act, as in force before the 2023 Act commenced, continues to apply in relation to any other commercial construction contract that was entered into before that Act commenced.
+
+(3) However, [sections 18J to 18L](#LMS915652) apply in relation to a receivership or liquidation that commences after the 2023 Act commenced (regardless of when the construction contract was entered into or when the retention money was withheld).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 5 October 2023, by [section 15](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS484040) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -2414,15 +2865,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+[Construction Contracts (Retention Money) Amendment Act 2023](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS483991) (2023 No 12)
 
-Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
-
-Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971890)
 
