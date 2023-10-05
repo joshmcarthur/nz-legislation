@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2021
+**Version as at:** 5 October 2023
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of June 2004
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -419,6 +419,8 @@ Pentachlorobenzene
 
 Pentachlorophenol and its salts and esters
 
+Perfluorohexane sulfonic acid (PFHxS; CAS No: 355-46-4), including any of its branched isomers, its salts, and any substance that contains the chemical moiety C<sub>6</sub>F<sub>13</sub>SO<sub>2</sub>- as one of its structural elements and that potentially degrades to PFHxS
+
 Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, where X = halide, amide, esters, and other derivatives including polymers
 
 Perfluorooctanoic acid (PFOA; CAS No: 335-67-1), including any of its branched isomers, its salts, and PFOA-related compounds, which include any substances having a linear or branched perfluoroheptyl group with moiety (C<sub>7</sub>F<sub>15</sub>)C as one of the structural elements
@@ -441,6 +443,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 5 October 2023, by [clause 4](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880026) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 1: amended, on 3 December 2020, by [clause 4](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426285) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020 (LI 2020/289).
 - Schedule 1: amended, on 18 December 2018, by [clause 6(1)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Schedule 1: amended, on 18 December 2018, by [clause 6(2)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
@@ -482,6 +485,7 @@ Toxaphene
 | Commercial pentabromodiphenyl ether, including tetrabromodiphenyl ether and pentabromodiphenyl ether |
 | Crocidolite asbestos |
 | DDT |
+| Decabromodiphenyl ether |
 | Dieldrin |
 | Dinitro-ortho-cresol (DNOC) and its salts (including ammonium salt, potassium salt, and sodium salt) |
 | Dinoseb and its salts and esters |
@@ -502,6 +506,7 @@ Toxaphene
 | Parathion |
 | Pentachlorophenol and its salts and esters |
 | Perfluorooctane sulfonic acid, perfluorooctane sulfonates, perfluorooctane sulfonamides, and perfluorooctane sulfonyls, including—<br>- perfluorooctane sulfonic acid<br>- potassium perfluorooctane sulfonate<br>- lithium perfluorooctane sulfonate<br>- ammonium perfluorooctane sulfonate<br>- diethanolammonium perfluorooctane sulfonate<br>- tetraethylammonium perfluorooctane sulfonate<br>- didecyldimethylammonium perfluorooctane sulfonate<br>- N-ethylperfluorooctane sulfonamide<br>- N-methylperfluorooctane sulfonamide<br>- N-ethyl-N-(2-hydroxyethyl) perfluorooctane sulfonamide<br>- N-(2-hydroxyethyl)-Nmethylperfluorooctane sulfonamide<br>- perfluorooctane sulfonyl fluoride |
+| Perfluorooctanoic acid (PFOA; CAS No: 335-67-1),—<br>including—<br>- its salts<br>- any related substance (including its salts and polymers) having a linear or branched perfluoroheptyl group with the formula C<sub>7</sub>F<sub>15</sub>- directly attached to another carbon atom as one of the structural elements<br>- any related substance (including its salts and polymers) having a linear or branched perfluorooctyl group with the formula C<sub>8</sub>F<sub>17</sub>- as one of the structural elements<br>but not including—<br>- C<sub>8</sub>F<sub>17</sub>-X, where X = F, Cl, Br<br>- C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-Xʹ or C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-Xʹ (where Xʹ = any group, including salts)<br>- perfluorooctane sulfonic acid (PFOS) and its derivatives (C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, metal salt (O-M+), halide, amide, and other derivatives including polymers)) |
 | Phorate |
 | Phosphamidon (soluble liquid formulations of the substance that exceed 1000 g active ingredient/ℓ) |
 | Polybrominated biphenyls (PBB) |
@@ -518,6 +523,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 5 October 2023, by [clause 5](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880027) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 2: amended, on 21 November 2019, by [clause 4](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254115) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019 (LI 2019/251).
 - Schedule 2: amended, on 18 December 2018, by [clause 7](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133876) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 
@@ -942,7 +948,7 @@ Methods of disposal that may lead to resource recovery, recycling, reclamation, 
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 July 2004.
 
@@ -992,21 +998,25 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 15 August 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880020) (SL 2023/234)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428305) (LI 2020/295)
 
