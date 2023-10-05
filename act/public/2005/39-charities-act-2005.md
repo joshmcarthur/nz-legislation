@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2023
+**Version as at:** 5 October 2023
 
 **Assent:** 20 April 2005
 
@@ -121,13 +121,14 @@ The purpose of this Act is—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**officer**—
+**officer**, in relation to a charitable entity,—
 
-- (a) means, in relation to the trustees of a trust, any of those trustees; and
-- (b) means, in relation to any other entity,—
-  - (i) a member of the board or governing body of the entity if it has a board or governing body; and
-  - (ii) a person occupying a position in the entity that allows the person to exercise significant influence over the management or administration of the entity (for example, a treasurer or a chief executive); and
-- (c) includes any class or classes of persons that are declared by regulations to be officers for the purposes of this Act; but
+- (a) means a person occupying a position in the entity who is able to exercise significant influence over substantial decisions of the entity including, but not limited to,—
+  - (i) in relation to a trust, the trustees of the trust; and
+  - (ii) in relation to any other entity, a member of the board or governing body of the entity (if it has a board or governing body); and
+  - (iii) a person occupying any other position (for example, a chief executive or treasurer) if that position enables them to exercise such influence:
+- (b) includes a person who has powers conferred on them to make decisions that would otherwise fall on the trustees, the board, or the governing body of the entity (regardless of whether the person holds a position in the entity):
+- (c) includes any class or classes of persons declared by regulations to be officers for the purposes of this Act:
 - (d) excludes any class or classes of persons that are declared by regulations not to be officers for the purposes of this Act
 
 **parent entity** has the meaning set out in [section 44](#DLM345069)
@@ -145,10 +146,12 @@ The purpose of this Act is—
 
 - (a) an unlawful or a corrupt use of the funds or resources of the entity; or
 - (b) an act, omission, or course of conduct that constitutes a serious risk to the public interest in the orderly and appropriate conduct of the affairs of the entity; or
-- (c) an act, omission, or course of conduct that constitutes an offence; or
+- (c) an act, omission, or course of conduct that constitutes an offence punishable by imprisonment for a term of 2 years or more or imprisonment for life; or
 - (d) an act, omission, or course of conduct by a person that is oppressive, improperly discriminatory, or grossly negligent, or that constitutes gross mismanagement
 
-**single entity** has the meaning set out in [section 44](#DLM345069).
+**single entity** has the meaning set out in [section 44](#DLM345069)
+
+**Taxation and Charities Review Authority**, or **Authority**, means an Authority established or deemed to be established under the [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443).
 
 (2) In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, include carrying out duties.
 
@@ -163,8 +166,9 @@ The purpose of this Act is—
 - Section 4(1) **chief executive**: inserted, on 1 July 2012, by [section 6(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 4(1) **Commission**: repealed, on 1 July 2012, by [section 6(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 4(1) **department**: inserted, on 1 July 2012, by [section 6(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484622) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 4(1) **officer** paragraph (b)(i): amended, on 25 February 2012, by [section 4(2)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
-- Section 4(1) **officer** paragraph (b)(ii): amended, on 25 February 2012, by [section 4(3)](../2012/4-charities-amendment-act-2012.md#DLM4013607) of the Charities Amendment Act 2012 (2012 No 4).
+- Section 4(1) **officer**: replaced, on 5 October 2023, by [section 4(1)](../2023/34-charities-amendment-act-2023.md#LMS757432) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 4(1) **serious wrongdoing** paragraph (c): replaced, on 5 October 2023, by [section 4(2)](../2023/34-charities-amendment-act-2023.md#LMS757432) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 4(1) **Taxation and Charities Review Authority**, or **Authority**: inserted, on 5 October 2023, by [section 4(3)](../2023/34-charities-amendment-act-2023.md#LMS757432) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -395,6 +399,18 @@ The functions of the chief executive are—
 
 </details>
 
+<a id="LMS916477"></a>
+
+#### 12A Chief executive to consult on significant guidelines or recommendations
+
+The chief executive must consult persons or representatives of persons that the chief executive considers reasonable to consult before issuing significant guidelines or recommendations on the best practice to be observed by charities, officers, and persons concerned with the management or administration of charities.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 5 October 2023, by [section 6](../2023/34-charities-amendment-act-2023.md#LMS757435) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
 <a id="DLM345020"></a>
 
 ## Part 2 Charitable entities
@@ -416,7 +432,8 @@ The functions of the chief executive are—
   - (i) is established and maintained exclusively for charitable purposes; and
   - (ii) is not carried on for the private pecuniary profit of any individual; and
 - (c) the entity has a name that complies with [section 15](#DLM345025); and
-- (d) all of the officers of the entity are qualified to be officers of a charitable entity under [section 16](#DLM345026).
+- (d) all of the officers of the entity are qualified to be officers of a charitable entity under [section 36B](#LMS916495); and
+- (e) at any time, at least 1 officer of the entity is 18 years of age or older.
 
 (2) The trustees of a trust must be treated as complying with subsection (1)(a) if,—
 
@@ -440,6 +457,8 @@ The functions of the chief executive are—
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1)(d): replaced, on 5 October 2023, by [section 7](../2023/34-charities-amendment-act-2023.md#LMS757436) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 13(1)(e): inserted, on 5 October 2023, by [section 7](../2023/34-charities-amendment-act-2023.md#LMS757436) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 13(2)(a)(i): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 13(2)(a)(ii): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 13(3): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -447,6 +466,27 @@ The functions of the chief executive are—
 - Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13(5)(b): amended, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 13(5)(b): amended, on 20 November 2007, by [section 46(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
+
+<a id="LMS916481"></a>
+
+#### 13A Charitable entity to remain qualified for registration
+
+(1) Every charitable entity must remain qualified for registration as a charitable entity at all times.
+
+(2) To remain qualified for registration, a charitable entity must,—
+
+- (a) in the case of the trustees of a trust, remain of a kind in relation to which an amount of income is derived by the trustees in trust for charitable purposes:
+- (b) in the case of a society or an institution,—
+  - (i) be maintained exclusively for charitable purposes; and
+  - (ii) not be carried on for the private pecuniary profit of any individual:
+- (c) have as its officers only persons qualified to be officers of a charitable entity under [section 36B](#LMS916495):
+- (d) have and maintain rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 5 October 2023, by [section 8](../2023/34-charities-amendment-act-2023.md#LMS757438) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -506,48 +546,13 @@ The name of an entity complies with this section if—
 
 #### 16 Qualifications of officers of charitable entities
 
-(1) A person who is not disqualified by this section is qualified to be an officer of a charitable entity.
-
-(2) The following persons are disqualified from being officers of charitable entities:
-
-- (a) an individual who is an undischarged bankrupt:
-- (b) an individual who is under the age of 16 years:
-- (c) an individual who, or a body corporate that, has been convicted of either of the following and has been sentenced for the offence within the last 7 years:
-  - (i) a crime involving dishonesty (within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961):
-  - (ii) an offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994:
-- (d) an individual who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
-- (e) an individual who, or a body corporate that, is disqualified from being an officer of a charitable entity under [section 31(4)](#DLM345049):
-- (f) an individual who is subject to a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
-- (g) a body corporate that is being wound up, is in liquidation or receivership, or is subject to statutory management under the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
-- (h) in relation to any particular entity, an individual who, or a body corporate that, does not comply with any qualifications for officers contained in the rules of that entity.
-
-(3) Subsection (2) does not apply to an officer of an entity if that officer was appointed, under an Act, by the Governor-General, by the Governor-General in Council, or by a Minister.
-
-(4) The Board may waive the application of any of the disqualifying factors set out in subsection (2)(a) to (g) in relation to an officer of that entity.
-
-(5) If the Board waives the application of a disqualifying factor set out in subsection (2)(a) to (g), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
-
-(6) The waiver may be granted on any terms or conditions that the Board thinks fit.
-
-(7) The Board may vary a waiver in the same way as a waiver may be granted under this section.
-
-(8) The Board may revoke a waiver granted under this section.
-
-(9) If the Board decides to exercise a power under subsection (4), (7), or (8), it must direct the chief executive to give the entity written notice of the decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 16(2)(c): replaced, on 14 February 2017, by [section 4](../2017/1-charities-amendment-act-2017.md#DLM6873208) of the Charities Amendment Act 2017 (2017 No 1).
-- Section 16(2)(d): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 16(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 16(4): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 16(5): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 16(6): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 16(7): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 16(8): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 16(9): inserted, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 16: repealed, on 5 October 2023, by [section 10](../2023/34-charities-amendment-act-2023.md#LMS757440) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 ### Applications for registration
 
@@ -595,11 +600,11 @@ The name of an entity complies with this section if—
 - (b) observe the rules of natural justice; and
 - (c) give the applicant—
   - (i) notice of any matter that might result in its application being declined; and
-  - (ii) 20 working days after the date of that notice to make submissions to the chief executive on the matter.
+  - (ii) 2 months after the date of that notice to make submissions to the chief executive on the matter.
 
 (3A) An application is to be treated as withdrawn if an applicant fails to adequately respond to a request under subsection (2) or to make submissions to the chief executive on a matter in a notice given under subsection (3)(c) within—
 
-- (a) 20 working days after the date of the request or notice; or
+- (a) 2 months after the date of the request or notice; or
 - (b) a longer period that the chief executive allows at the request of the applicant.
 
 (4) Despite subsection (1), the chief executive is not required to consider an application that has been made in breach of [section 31(4)](#DLM345049).
@@ -611,9 +616,11 @@ The name of an entity complies with this section if—
 - Section 18(2): amended, on 14 February 2017, by [section 5(1)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 18(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 18(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(3)(c)(ii): amended, on 5 October 2023, by [section 11(1)](../2023/34-charities-amendment-act-2023.md#LMS757441) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 18(3)(c)(ii): amended, on 14 February 2017, by [section 5(2)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 18(3)(c)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 18(3A): inserted, on 14 February 2017, by [section 5(3)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
+- Section 18(3A)(a): amended, on 5 October 2023, by [section 11(2)](../2023/34-charities-amendment-act-2023.md#LMS757441) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 18(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
@@ -632,13 +639,18 @@ The name of an entity complies with this section if—
 
 (3) The Board is not required to follow a formal process when it acts under subsection (2).
 
-(4) If, after considering an application, the Board is not satisfied that an entity is qualified to be registered as a charitable entity, the Board must give the chief executive the reasons for its decision and direct the chief executive to notify the entity of the Board's decision and the reasons for it.
+(4) *\[Repealed\]*
 
-(5) Before acting under subsection (4) in any case, the Board must be satisfied that the chief executive has complied with [section 18(3)](#DLM345030) in that case.
+(5) Before declining an application under this section in any case, the Board must be satisfied that the chief executive has complied with [section 18(3)](#DLM345030) in that case.
+
+(6) If the Board declines an application under this section, it must, as soon as practicable, publish its decision and the reasons for it on a publicly accessible Internet site maintained by or on behalf of the Board.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 19(4): repealed, on 5 October 2023, by [section 12(1)](../2023/34-charities-amendment-act-2023.md#LMS757442) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 19(5): amended, on 5 October 2023, by [section 12(2)](../2023/34-charities-amendment-act-2023.md#LMS757442) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 19(6): inserted, on 5 October 2023, by [section 12(3)](../2023/34-charities-amendment-act-2023.md#LMS757442) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -895,6 +907,8 @@ The chief executive may supply a copy of the application for registration of the
 
 (1) An entity is deregistered as a charitable entity if it is removed from the register.
 
+(1A) The chief executive may recommend to the Board that an entity be deregistered as a charitable entity if the chief executive is satisfied that there are grounds under [section 32](#DLM345050) for the charity to be removed from the register.
+
 (2) An entity is removed from the register if the Board directs that a notice be registered in the register that—
 
 - (a) states that the entity is removed from the register; and
@@ -902,15 +916,20 @@ The chief executive may supply a copy of the application for registration of the
 
 (3) The entity ceases to be a charitable entity on the date referred to in subsection (2)(b).
 
-(4) The Board may, if it has removed an entity from the register, make either or both of the following orders:
+(4) The Board may, if it has removed an entity from the register, make an order that an application for the re-registration of the entity as a charitable entity must not be made before the expiry of a specified period.
 
-- (a) an order that an application for the re-registration of the entity as a charitable entity must not be made before the expiry of a specified period:
-- (b) an order disqualifying an officer of the entity from being an officer of a charitable entity for a specified period that does not exceed 5 years.
+(5) If the Board directs a notice under subsection (2) to be registered, it must, as soon as practicable, publish the following on a publicly accessible Internet site maintained by or on behalf of the Board:
+
+- (a) the notice; and
+- (b) the reasons for the notice; and
+- (c) any order made under subsection (4).
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1A): inserted, on 5 October 2023, by [section 16(1)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
 - Section 31(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 31(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 31(4): replaced, on 5 October 2023, by [section 16(2)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 31(5): inserted, on 5 October 2023, by [section 16(3)](../2023/34-charities-amendment-act-2023.md#LMS757445) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -1024,6 +1043,100 @@ The entity and any officer of the entity may send or deliver to the chief execut
 
 </details>
 
+<a id="LMS916493"></a>
+
+### Subpart 1A Officers of charitable entities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 5 October 2023, by [section 18](../2023/34-charities-amendment-act-2023.md#LMS757453) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS916494"></a>
+
+#### 36A Role of officer of charitable entity
+
+The role of an officer of a charitable entity includes assisting the entity to—
+
+- (a) deliver its charitable purpose; and
+- (b) comply with its obligations under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 5 October 2023, by [section 18](../2023/34-charities-amendment-act-2023.md#LMS757453) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS916495"></a>
+
+#### 36B Qualifications of officers of charitable entities
+
+(1) A person who is not disqualified by this section or [section 36C](#LMS916497) is qualified to be an officer of a charitable entity.
+
+(2) The following persons are disqualified from being officers of charitable entities:
+
+- (a) an individual who is an undischarged bankrupt:
+- (b) an individual who is under the age of 16 years:
+- (c) an individual who, or a body corporate that, has been convicted of either of the following and has been sentenced for the offence within the last 7 years:
+  - (i) a crime involving dishonesty (within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961):
+  - (ii) an offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994:
+- (d) an individual who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (e) an individual who is subject to a banning order under [subpart 7](../2022/12-incorporated-societies-act-2022.md#LMS101064) of Part 4 of the Incorporated Societies Act 2022:
+- (f) an individual who is subject to a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
+- (g) a body corporate that is being wound up, is in liquidation or receivership, or is subject to statutory management under the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
+- (h) an individual who has been convicted of an offence relating to the financing of terrorism under the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490), whether in New Zealand or elsewhere:
+- (i) in relation to any particular entity, an individual who, or a body corporate that, does not comply with any qualifications for officers contained in the rules of that entity.
+
+(3) Subsection (2) does not apply to an officer of an entity if that officer was appointed, under an Act, by the Governor-General, by the Governor-General in Council, or by a Minister.
+
+(4) The Board may waive the application of any of the disqualifying factors set out in subsection (2)(a) to (h) in relation to an officer of that entity.
+
+(5) The waiver may be granted on any terms or conditions that the Board thinks fit.
+
+(6) If the Board waives the application of a disqualifying factor set out in subsection (2)(a) to (h), the officer to whom the waiver relates must not be treated as being disqualified from being an officer of a charitable entity in relation to the entity by reason of the application of that disqualifying factor.
+
+(7) If the Board decides to exercise a power under subsection (4), it must direct the chief executive to give the charitable entity written notice of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 36B: inserted, on 5 October 2023, by [section 18](../2023/34-charities-amendment-act-2023.md#LMS757453) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS916497"></a>
+
+#### 36C Board may disqualify officer
+
+(1) The Board may, by notice, disqualify an officer of a charitable entity for a specified period that does not exceed 5 years if—
+
+- (a) the officer has engaged in serious wrongdoing in connection with the entity; or
+- (b) the officer has failed significantly or persistently to meet their obligations under this Act or any other enactment.
+
+(2) As soon as practicable after issuing a notice under this section, the Board must publish the notice on a publicly accessible Internet site maintained by or on behalf of the Board.
+
+(3) In this section and [section 36D](#LMS916498), an **officer of a charitable entity** includes a person who was an officer of an entity that has been deregistered as a charitable entity under [section 31](#DLM345049).
+
+<details><summary>Amendment history</summary>
+
+- Section 36C: inserted, on 5 October 2023, by [section 18](../2023/34-charities-amendment-act-2023.md#LMS757453) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS916498"></a>
+
+#### 36D Effect of disqualification of officer
+
+(1) A person disqualified from being an officer of a charitable entity under [section 36B](#LMS916495) or [36C](#LMS916497) may not be an officer of any charitable entity while they are disqualified.
+
+(2) Disqualification of an officer of a charitable entity under [section 36B](#LMS916495) or [36C](#LMS916497) does not, unless otherwise provided for, affect the disqualified officer’s role or functions under any other Act or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 36D: inserted, on 5 October 2023, by [section 18](../2023/34-charities-amendment-act-2023.md#LMS757453) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
 <a id="DLM345055"></a>
 
 ### Subpart 2 Duties, inquiries, appeals, and other miscellaneous matters relating to charitable entities
@@ -1067,9 +1180,16 @@ The entity and any officer of the entity may send or deliver to the chief execut
 
 <a id="DLM345060"></a>
 
-#### 39 Duty of telephone and Internet collectors to disclose registration number on request
+#### 39 Duty of collectors to disclose registration number on request
 
-If a collector who acts on behalf of a charitable entity is requesting funds, canvassing for subscriptions, selling raffle or lottery tickets, or appealing for donations, by means of the telephone or the Internet, the collector must disclose the registration number of the entity if requested to do so by a member of the public.
+If a collector who acts on behalf of a charitable entity is requesting funds, canvassing for subscriptions, selling raffle or lottery tickets, or appealing for donations, the collector must disclose the registration number of the entity if requested to do so by a member of the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 39 heading: amended, on 5 October 2023, by [section 19(1)](../2023/34-charities-amendment-act-2023.md#LMS827720) of the Charities Amendment Act 2023 (2023 No 34).
+- Section 39: amended, on 5 October 2023, by [section 19(2)](../2023/34-charities-amendment-act-2023.md#LMS827720) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
 
 ### Duty to notify changes
 
@@ -1348,6 +1468,32 @@ If a charitable entity fails to comply with [section 42C](#DLM6439439), the char
 <details><summary>Amendment history</summary>
 
 - Section 42F: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
+
+</details>
+
+### Duty to review governance procedures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2023, by [section 22](../2023/34-charities-amendment-act-2023.md#LMS757464) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
+
+<a id="LMS916528"></a>
+
+#### 42G Duty to review governance procedures
+
+(1) A charitable entity must review its governance procedures (whether those are set out in its rules or elsewhere) at least every 3 years.
+
+(2) When conducting a review under subsection (1), the charitable entity must consider whether its governance procedures—
+
+- (a) are fit for purpose; and
+- (b) assist the charitable entity to achieve its charitable purpose; and
+- (c) assist the charitable entity to comply with the requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42G: inserted, on 5 October 2023, by [section 22](../2023/34-charities-amendment-act-2023.md#LMS757464) of the Charities Amendment Act 2023 (2023 No 34).
 
 </details>
 
@@ -2939,8 +3085,6 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 19–21](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739948)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
 [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613) (2012 No 43)
 
 [Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602) (2012 No 4)
@@ -2950,7 +3094,5 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 46](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
 [Charities Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410920) (SR 2006/300)
