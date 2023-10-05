@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 October 2023
 
 Patsy Reddy, Governor-General
 
@@ -378,6 +378,7 @@ The kinds of reports provided for by these regulations are—
 
 - (a) the types of fish or fish product landed; and
 - (aa) the greenweight of the fish or fish product that is conveyed or sold to a licensed fish receiver; and
+- (ab) the greenweight of the fish or fish product that is disposed of through an alternative method of disposal approved under [Part 5A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#LMS915814) of the Fisheries (Commercial Fishing) Regulations 2001; and
 - (b) the date of the landing; and
 - (c) the destination type code; and
 - (d) any additional information specified in a circular.
@@ -386,6 +387,7 @@ The kinds of reports provided for by these regulations are—
 
 - (a) record the information referred to in subclause (2)(a), (b), (c), and (d) immediately after the landing is finished; and
 - (b) record the information referred to in subclause (2)(aa) (if applicable) not later than 15 days after the landing is finished; and
+- (ba) record the information referred to in subclause (2)(ab) (if applicable) not later than 15 days after disposal is completed; and
 - (c) provide to the chief executive the information referred to in subclause (2) by the close of the day on which it must be recorded.
 
 (4) This regulation does not apply to a landing that is also a disposal for the purposes of [regulation 10](#DLM7324150).
@@ -394,7 +396,9 @@ The kinds of reports provided for by these regulations are—
 
 - Regulation 11(2)(a): replaced, on 10 January 2019, by [regulation 12(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 - Regulation 11(2)(aa): inserted, on 10 January 2019, by [regulation 12(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 11(2)(ab): inserted, on 5 October 2023, by [regulation 7(1)](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892258) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
 - Regulation 11(3): replaced, on 10 January 2019, by [regulation 12(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 11(3)(ba): inserted, on 5 October 2023, by [regulation 7(2)](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892258) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
 
 </details>
 
@@ -2682,6 +2686,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [regulation 7](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892258)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 50–53](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509169)
 
