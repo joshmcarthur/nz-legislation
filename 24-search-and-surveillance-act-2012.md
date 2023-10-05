@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 5 October 2023
 
 **Assent:** 5 April 2012
 
@@ -7333,6 +7333,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | [19(1)](../1990/127-commodity-levies-act-1990.md#DLM227348) | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) | [40(1) and (5)](../1987/65-conservation-act-1987.md#DLM106658) | Warranted officer may seize various things held in contravention of [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and exercise other powers; constable or warranted officer may seize thing in respect of which it is believed offence is being committed under Conservation Act 1987 | All (except [subpart 3](#DLM2136781)) |
 | [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) | [122](../2006/38-coroners-act-2006.md#DLM377876) | Members of the Police may search specified place, craft, or vehicle if warrant issued | [Section 110](#DLM2136804) |
+| [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) | [18P](../2002/46-construction-contracts-act-2002.md#LMS915766) | Power to enter premises to investigate offences | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) | [113(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213500) | Powers of Commerce Commission to search and seize under [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) of Commerce Act 1986 are applied to [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (with any necessary modifications) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) | [59](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451196) | Court may declare nature, extent, and value of person's interest in property specified in civil forfeiture order, and give directions | All (except [subpart 6](#DLM2136860)) |
 |  | [71](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451211) | Court may declare nature, extent, and value of person's interest in property specified in instrument forfeiture order, and give directions | All (except [subpart 6](#DLM2136860)) |
@@ -7529,6 +7530,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 5 October 2023, by [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 - Schedule: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule: amended, on 6 April 2023, by [section 165(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456122) of the Organic Products and Production Act 2023 (2023 No 14).
 - Schedule: amended, on 7 September 2022, by [section 101](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310563) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
@@ -7592,6 +7594,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Organic Products and Production Act 2023 (2023 No 14): [section 165](../2023/14-organic-products-and-production-act-2023.md#LMS456122)
+
+Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12): [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 4](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754028), [Part 3](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754077), [Part 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754111)
 
