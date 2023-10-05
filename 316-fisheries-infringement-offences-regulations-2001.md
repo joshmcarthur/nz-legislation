@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 5 October 2023
 
 Silvia Cartwright, Governor-General
 
@@ -60,7 +60,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) A person commits an infringement offence for the purposes of [sections 260A to 260C](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Act if—
 
-- (a) the person commits an offence against any of the regulations; and
+- (a) the person commits an offence against the Act or any of the regulations; and
 - (b) the offence involves a contravention of, or failure to comply with, a provision listed in the first column of [Schedule 1](#DLM88657).
 
 (2) The various infringement offences are described in the second column of [Schedule 1](#DLM88657). In some cases, separate offences are prescribed in relation to the same provision.
@@ -68,6 +68,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1): amended, on 10 January 2019, by [regulation 4(1)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141026) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Regulation 4(1)(a): amended, on 5 October 2023, by [regulation 4](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882632) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
 - Regulation 4(1)(a): amended, on 10 January 2019, by [regulation 4(2)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141026) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
 
 </details>
@@ -171,6 +172,24 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991: revoked, on 1 February 2014, by [regulation 161(2)](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM3630427) of the Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482).
+
+</details>
+
+<a id="LMS916564"></a>
+
+##### Fisheries Act 1996
+
+|  |  |  |
+| --- | --- | --- |
+| **Provision** | **Description of offence** | **Fee ($)** |
+| [s 72(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) | In any 24-hour period, returns or abandons 50 or fewer fish or other animals that are aquatic life that are not listed in an instrument made under [section 72A(2)(c)](../../../act/public/1996/88-fisheries-act-1996.md#LMS777158) | 400 |
+| [s 72(2)(a)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) | In any 24-hour period, fails to return or abandon 50 or fewer fish or other animals that are aquatic life that are required by an instrument made under [section 72A(2)(c)](../../../act/public/1996/88-fisheries-act-1996.md#LMS777158) to be returned or abandoned | 400 |
+| [s 72(2)(b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) | In any 24-hour period, fails to comply with conditions or requirements specified in an instrument made under [section 72A(2)(c)](../../../act/public/1996/88-fisheries-act-1996.md#LMS777158) in respect of the return of 50 or fewer fish or other animals that are aquatic life | 400 |
+| [s 72(3)(b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) | In any 24-hour period, fails to comply with conditions or requirements specified in an instrument made under [section 72A(2)(a) or (b)](../../../act/public/1996/88-fisheries-act-1996.md#LMS777158) in respect of the return of 50 or fewer fish or other animals that are aquatic life | 400 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Fisheries Act 1996: inserted, on 5 October 2023, by [regulation 5](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882635) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
 
 </details>
 
@@ -390,7 +409,8 @@ If there is anything in this statement you do not understand, you should consult
 ###### Defences
 
 - (7) You have a complete defence against proceedings for the alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice before, or within 28 days after, a reminder notice for the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
-- (8) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you believe you have a defence, you should refer to that Act.
+- (8) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996 (the **Act**). If you believe you have a defence, you should refer to the Act.
+- (8A) Apart from the defence in [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Act, you may also have a defence under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act against any proceedings for infringement offences under section 72(4) of the Act for failing to comply with section 72(1), (2)(a), (b) or (3)(b) of the Act. If you believe you have a defence, you should refer to the Act.
 
 ###### Further action you may take
 
@@ -401,15 +421,29 @@ If there is anything in this statement you do not understand, you should consult
 - (10) To take an action listed in paragraph 9, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
 - (11) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 9, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
 
-  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
+  **Note 1**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
 
+  **Note 2**: [Section 252(3A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398820) of the Act applies if, within any 3-year period, the court finds you guilty (whether in the same or separate proceedings) of 2 or more offences against [section 72(4)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act for failing to comply with section 72(1), (2)(a), (b), or (3)(b) of the Act. This means the court may, but is not required to, impose a fine of up to $250,000 for the second offence, and any subsequent offence within those 3 years. (*See also Notes 3 and 4 below for further consequences if section 252(3A) applies.*)
+
+  **Note 3**: Under [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011 and [section 257(1A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399312) of the Act, the court may, but is not required to, also make an order that you forfeit any licence, approval, permission, or fishing permit obtained under the Act and that you are prohibited for a period of 3 years from—
+
+  - holding the same:
+  - engaging in fishing, or any activity associated with the taking of fish, aquatic life, or seaweed:
+  - deriving any beneficial income from activities associated with the taking of fish, aquatic life, or seaweed.
+
+  **Note 4**: Further, under [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011 and [section 255C(1)(aa) and (3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398874) of the Act, the court may, but is not required to, order forfeiture of the following:
+
+  - any fish, and proceeds from the sale of such fish:
+  - any illegal fishing gear in respect of which the offence was committed:
+  - any property used in the commission of the offence:
+  - any quota or associated quota.
 - (12) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
   - (a) request a hearing; and
   - (b) admit liability for the offence; and
   - (c) set out the submissions you wish the court to consider.
 - (13) If you take the action in paragraph 12, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
 
-  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence. (*See also notes 2, 3, and 4 in paragraph 11*.)
 
 - (14) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 9(b) and (c) and 10 to 13 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
 
@@ -425,6 +459,17 @@ If there is anything in this statement you do not understand, you should consult
 ###### Further details of your rights and obligations
 
 - (16) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1 paragraph 8: amended, on 5 October 2023, by [regulation 6(1)(a)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 1 form 1 paragraph 8: amended, on 5 October 2023, by [regulation 6(1)(b)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 1 form 1 paragraph 8A: inserted, on 5 October 2023, by [regulation 6(2)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 1 form 1 paragraph 11: amended, on 5 October 2023, by [regulation 6(3)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 1 form 1 paragraph 11: amended, on 5 October 2023, by [regulation 6(4)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 1 form 1 paragraph 13: amended, on 5 October 2023, by [regulation 6(5)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882636) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+
+</details>
 
 <a id="DLM89514"></a>
 
@@ -534,7 +579,8 @@ If there is anything in this statement you do not understand, you should consult
 ###### Defences
 
 - (5) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice before, or within 28 days after, this reminder notice is served on you. Late payment or payment made in any other manner is not a defence.
-- (6) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you believe you have a defence, you should refer to that Act.
+- (6) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996 (the **Act**). If you believe you have a defence, you should refer to the Act.
+- (6A) Apart from the defence in [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Act, you may also have a defence under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act against any proceedings for infringement offences under section 72(4) of the Act for failing to comply with section 72(1), (2)(a), (b), or (3)(b) of the Act. If you believe you have a defence, you should refer to the Act.
 
 ###### Further action you may take
 
@@ -545,15 +591,29 @@ If there is anything in this statement you do not understand, you should consult
 - (8) To take an action listed in paragraph 7, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
 - (9) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 8, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
 
-  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
+  **Note 1**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
 
+  **Note 2**: [Section 252(3A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398820) of the Act applies if, within any 3-year period, the court finds you guilty (whether in the same or separate proceedings) of 2 or more offences against [section 72(4)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act for failing to comply with section 72(1), (2)(a), (b), or (3)(b) of the Act. This means the court may, but is not required to, impose a fine of up to $250,000 for the second offence, and any subsequent offence within those 3 years. (*See also notes 3 and 4 below for further consequences if section 252(3A) applies*.)
+
+  **Note 3**: Under [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, and [section 257(1A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399312) of the Act, the court may, but is not required to, also make an order that you forfeit any licence, approval, permission, or fishing permit obtained under the Act, and that you are prohibited for a period of 3 years from—
+
+  - holding the same:
+  - engaging in fishing, or any activity associated with the taking of fish, aquatic life, or seaweed:
+  - deriving any beneficial income from activities associated with the taking of fish, aquatic life, or seaweed.
+
+  **Note 4**: Further, under [section 375](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011 and [section 255C(1)(aa) and (3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398874) of the Act, the court may, but is not required to, order forfeiture of the following:
+
+  - any fish, and proceeds from the sale of such fish:
+  - any illegal fishing gear in respect of which the offence was committed:
+  - any property used in the commission of the offence:
+  - any quota or associated quota.
 - (10) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
   - (a) request a hearing; and
   - (b) admit liability for the offence; and
   - (c) set out the submissions you wish the court to consider.
 - (11) If you take the action in paragraph 10, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
 
-  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence. (*See also notes 2, 3, and 4 in paragraph 9*.)
 
 - (12) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 7(b) and (c) and 8 to 11 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
 
@@ -569,6 +629,17 @@ If there is anything in this statement you do not understand, you should consult
 ###### Further details of your rights and obligations
 
 - (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 paragraph 6: amended, on 5 October 2023, by [regulation 7(1)(a)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 3 paragraph 6: amended, on 5 October 2023, by [regulation 7(1)(b)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 3 paragraph 6A: inserted, on 5 October 2023, by [regulation 7(2)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 3 paragraph 9: amended, on 5 October 2023, by [regulation 7(3)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 3 paragraph 9: amended, on 5 October 2023, by [regulation 7(4)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+- Schedule 3 paragraph 11: amended, on 5 October 2023, by [regulation 7(5)](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882637) of the Fisheries (Infringement Offences) Amendment Regulations 2023 (SL 2023/241).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -593,6 +664,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Infringement Offences) Amendment Regulations 2023](../2023/241-fisheries-infringement-offences-amendment-regulations-2023.md#LMS882626) (SL 2023/241)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2022](../2022/41-fisheries-infringement-offences-amendment-regulations-2022.md#LMS642809) (SL 2022/41)
 
