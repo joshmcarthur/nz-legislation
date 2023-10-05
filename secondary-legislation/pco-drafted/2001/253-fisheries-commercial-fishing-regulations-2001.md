@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 5 October 2023
 
 Silvia Cartwright, Governor-General
 
@@ -2283,6 +2283,117 @@ Commercial fishers who are surface longlining in New Zealand fisheries waters mu
 
 *\[Revoked\]*
 
+<a id="LMS915814"></a>
+
+## Part 5A Alternative methods of disposal
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
+<a id="LMS915809"></a>
+
+#### 81A Chief executive may approve alternative method of disposal
+
+The chief executive may approve an alternative method of disposal for the purposes of [section 191(1)(c)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act only after having taken into account the following matters:
+
+- (a) whether there is a need for a method of disposal other than those specified in [section 191(1)(a) and (b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act:
+- (b) the extent to which the proposed alternative method of disposal—
+  - (i) provides a practical alternative to sale or disposal under [section 191(1)(a) and (b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act; and
+  - (ii) is administratively simple and efficient to operate; and
+  - (iii) is cost-effective for commercial fishers to use:
+- (c) whether the proposed alternative method of disposal supports recordkeeping, reporting, monitoring, and enforcement under the Act in respect of disposal of fish by commercial fishers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81A: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
+<a id="LMS915810"></a>
+
+#### 81B Use of alternative method of disposal
+
+(1) A commercial fisher may dispose of fish using an alternative method of disposal only if—
+
+- (a) the alternative method of disposal is approved under [regulation 81A](#LMS915809); and
+- (b) they are approved under [regulation 81C](#LMS915811) to do so; and
+- (c) they comply with any technical specifications set out in a circular issued under [regulation 81D](#LMS915812).
+
+(2) A commercial fisher may apply, in accordance with a circular issued under [regulation 81D](#LMS915812), to the chief executive for approval to use an alternative method of disposal approved under [regulation 81A](#LMS915809).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81B: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
+<a id="LMS915811"></a>
+
+#### 81C Chief executive may approve use of alternative method of disposal
+
+(1) The chief executive may approve a person to use an alternative method of disposal approved under [regulation 81A](#LMS915809) if the chief executive is satisfied that the person—
+
+- (a) holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924); and
+- (b) is not a licensed fish receiver.
+
+(2) The chief executive may revoke an approval issued under subclause (1) if the chief executive is satisfied that the holder no longer satisfies the requirements in subclause (1)(a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81C: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
+<a id="LMS915812"></a>
+
+#### 81D Circulars in relation to alternative methods of disposal
+
+(1) The chief executive may issue, amend, or revoke a circular that does 1 or more of the following:
+
+- (a) lists the alternative methods of disposal that have been approved under [regulation 81A](#LMS915809):
+- (b) sets out technical specifications relating to, or relating to the use of, an alternative method of disposal approved under [regulation 81A](#LMS915809):
+- (c) sets out an application process for the purposes of [regulation 81B(2)](#LMS915810).
+
+(2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to have an interest in the circular.
+
+(3) A circular issued under subclause (1) is secondary legislation (see [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81D: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
+<a id="LMS915813"></a>
+
+#### 81E Chief executive to review approval of alternative method of disposal
+
+(1) If the chief executive approves an alternative method of disposal under [regulation 81A](#LMS915809), the chief executive must, within 5 years of the date of the approval, complete a review of that approval, taking into account—
+
+- (a) the matters described in [regulation 81A](#LMS915809); and
+- (b) any other matters that the chief executive considers relevant.
+
+(2) The chief executive may revoke an approval of an alternative method of disposal if the chief executive is satisfied, after completing a review under subclause (1), that it is appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81E: inserted, on 5 October 2023, by [regulation 4](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892254) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
+
+</details>
+
 <a id="DLM78063"></a>
 
 ## Part 6 Fees, offences, and penalties
@@ -2333,7 +2444,7 @@ SR 1986/215 r 56A
 
 (2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), [80A](#DLM6700827), or [80B](#LMS877375).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), [79A](#DLM2117328), or [81B(1)(a), (b), or (c)](#LMS915810).
 
 <details><summary>Amendment history</summary>
 
@@ -2347,6 +2458,7 @@ SR 1986/215 r 56A
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 5 October 2023, by [regulation 5](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892255) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
 - Regulation 84(3): amended, on 5 January 2022, by [regulation 5](../2021/398-commercial-fishing-sea-lion-exclusion-device-amendment-regulations-2021.md#LMS602136) of the Commercial Fishing (Sea Lion Exclusion Device) Amendment Regulations 2021 (SL 2021/398).
 - Regulation 84(3): amended, on 1 October 2020, by [regulation 37](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382990) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 84(3): amended, on 20 December 2015, by [regulation 8(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
@@ -3015,6 +3127,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [Part 1](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892256)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
