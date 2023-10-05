@@ -9,11 +9,19 @@ assent: "2022-04-05"
 
 # Incorporated Societies Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/12-incorporated-societies-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/12/en/2022-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/12-incorporated-societies-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/12-incorporated-societies-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/12/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 October 2023
 
 **Assent:** 5 April 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -100,7 +108,7 @@ The purposes of this Act are to—
 
 **contact details** has the meaning set out in subsection (2)
 
-**contact person** means a person holding the position of contact person of the society for the purposes of [sections 112](#LMS100919) to [116](#LMS100922)
+**contact person** means a person holding the position of contact person of the society for the purposes of [sections 112 to 116](#LMS100919)
 
 **court** means, in relation to any matter, the court by or before which the matter falls to be determined (*see* [subpart 2](#LMS101157) of [Part 6](#LMS101192), which relates to the jurisdiction of the High Court and the District Court)
 
@@ -831,7 +839,7 @@ The other 2 officers are independent officers.
 - (a) a person who is under 16 years of age:
 - (b) a person who is an undischarged bankrupt:
 - (c) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
-- (d) a person who is disqualified from being an officer of a charitable entity under [section 31(4)(b)](../2005/39-charities-act-2005.md#DLM345049) of the Charities Act 2005:
+- (d) a person who is disqualified from being an officer of a charitable entity under [section 36C](../2005/39-charities-act-2005.md#LMS916497) of the Charities Act 2005:
 - (e) a person who has been convicted of any of the following, and has been sentenced for the offence, within the last 7 years:
   - (i) an offence under [subpart 6](#LMS101058) of Part 4:
   - (ii) a crime involving dishonesty (within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961):
@@ -850,6 +858,12 @@ The other 2 officers are independent officers.
 (4) A natural person who is disqualified from being an officer but who acts as an officer is an officer for the purposes of a provision of this Act that imposes a duty or an obligation on an officer.
 
 1993 No 105 [s 151](../1993/105-companies-act-1993.md#DLM320690)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3)(d): amended, on 5 October 2023, by [section 38](../2023/34-charities-amendment-act-2023.md#LMS757521) of the Charities Amendment Act 2023 (2023 No 34).
+
+</details>
 
 <a id="LMS100916"></a>
 
@@ -1501,7 +1515,7 @@ The society must, within 5 working days after a resolution is passed under [sect
 
 **officer** includes a former officer.
 
-2013 No 69 ss 526, 530
+2013 No 69 [ss 526](../2013/69-financial-markets-conduct-act-2013.md#DLM4091772), [530](../2013/69-financial-markets-conduct-act-2013.md#DLM4091775)
 
 <a id="LMS254704"></a>
 
@@ -3239,7 +3253,7 @@ The High Court may put a society into liquidation by the appointment as liquidat
 - (c) if a resolution has been approved under [subpart 6](#LMS101120) for the purposes of this paragraph, the assets must be distributed to 1 or more not-for-profit entities in the manner specified in that resolution:
 - (d) the assets must be distributed as the Registrar directs (after the Registrar has had regard to the matters provided for in the society’s constitution under [section 26(1)(l)](#LMS100892)) if the Registrar is satisfied that—
   - (i) subsection (2) applies; and
-  - (ii) an effective resolution has not been approved under subpart 6 for the purposes of paragraph (c).
+  - (ii) an effective resolution has not been approved under [subpart 6](#LMS101120) for the purposes of paragraph (c).
 
 (2) This subsection applies if the Registrar is satisfied that—
 
@@ -4376,10 +4390,10 @@ A proposed constitution that an existing society provides under [clause 5(3)(d)]
 
 (4) The consequences of subclauses (2)(b) and (3)(c) and (d) include the following:
 
-- (a) the existing society may be restored to the register under [sections 184](#LMS101083) to [190](#LMS101082):
+- (a) the existing society may be restored to the register under [sections 184 to 190](#LMS101083):
 - (b) [subpart 5](#LMS101115) of Part 5 applies.
 
-(5) However, if an existing society to which subclause (2)(b) or subclause (3)(c) and (d) applies is a racing club within the meaning of section 5(1) of the Racing Industry Act 2020, section 24 of the Racing Industry Act 2020 applies instead of [sections 215 to 224](#LMS258507) of this Act.
+(5) However, if an existing society to which subclause (2)(b) or subclause (3)(c) and (d) applies is a racing club within the meaning of [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020, [section 24](../2020/28-racing-industry-act-2020.md#LMS292068) of the Racing Industry Act 2020 applies instead of [sections 215 to 224](#LMS258507) of this Act.
 
 (6) In addition to the grounds for restoration under [section 185](#LMS101078), the Registrar may, on the application made in the manner prescribed by the regulations, also restore an existing society to the register under [sections 184 to 190](#LMS101083) if the Registrar is satisfied that there is a proper reason for the society to continue to exist.
 
@@ -4719,11 +4733,11 @@ The entity’s Act ceases to apply to the specified entity on its reregistration
 
 #### Arms Act 1983 (1983 No 44)
 
-In section 38B(2), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
+In [section 38B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
 
-In section 38C(2), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
+In [section 38C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
 
-In section 38J(1)(b), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
+In [section 38J(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
 
 <a id="LMS653978"></a>
 
@@ -5081,20 +5095,22 @@ In Schedule 3, [clause 14](../../../secondary-legislation/pco-drafted/2018/203-r
 
 In Schedule 8, [clause 13](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS97048), definition of **specified other entity**, paragraph (c), after “Incorporated Societies Act 1908”, insert “or the Incorporated Societies Act 2022”.
 
-**Legislative history**
+**Notes**
 
-2021-03-17 Introduction (Bill 15–1)
+### 1 General
 
-2021-04-06 First reading and referral to Economic Development, Science and Innovation Committee
+This is a consolidation of the Incorporated Societies Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-11-03 Reported from Economic Development, Science and Innovation Committee (Bill 15–2)
+### 2 Legal status
 
-2021-11-17 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-03-08 Committee of the whole House (Bill 15–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-03-31 Third reading
+### 3 Editorial and format changes
 
-2022-04-05 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+Charities Amendment Act 2023 (2023 No 34): [section 38](../2023/34-charities-amendment-act-2023.md#LMS757521)
