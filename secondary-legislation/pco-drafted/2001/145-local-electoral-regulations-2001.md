@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 5 October 2023
 
 Silvia Cartwright, Governor-General
 
@@ -2622,6 +2622,65 @@ The amount of the deposit that must accompany a petition under [section 93](../.
 
 </details>
 
+### Population transfer limits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 October 2023, by [regulation 7](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884101) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
+
+</details>
+
+<a id="LMS915626"></a>
+
+#### 141 Population transfer limits for new proposed boundaries of local board areas
+
+(1) For the purposes of [section 19JAA](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906745) of the Act, the population transfer limit in respect of a resolution determining new proposed boundaries is,—
+
+- (a) for any transfer or transfers of an area or areas between 2 local board areas as a result of the new proposed boundaries, population equal to the lower of the following:
+  - (i) 2.5% of the population of the existing local board area that has the smaller population:
+  - (ii) 2,000 residents.
+- (b) for any other transfer or transfers of an area or areas into or out of a local board area as a result of the new proposed boundaries, population equal to the lower of the following:
+  - (i) 2.5% of the population of the existing local board area:
+  - (ii) 2,000 residents.
+
+(2) In this regulation, **population** means ordinarily resident population and the population of a local board area is its ordinarily resident population as set out in a certificate of the Government Statistician (*see* [section 19X](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93910) of the Act).
+
+**Example**
+
+**Example 1**
+
+**One-way transfers of areas from one local board area to another**
+
+A unitary authority proposes to make local board area A smaller by moving the boundaries of neighbouring local board areas B and C into area A. Existing area A has 40,000 residents, existing area B has 50,000 residents, and existing area C has 30,000 residents. The new proposed boundaries would transfer 500 residents from area A to area B and 750 residents from area A to area C.
+
+Both of the areas proposed to be transferred are within existing local board areas so the population transfer limit in subclause (1)(a) applies. The 500 residents proposed to be transferred to area B equate to 1.25% of the smaller existing population as between areas A and B (500 ÷ 40,000 = 1.25%). The 750 residents proposed to be transferred to area C equate to 2.5% of the smaller existing population as between areas A and C (750 ÷ 30,000 = 2.5%). 1.25% and 2.5% are each less than or equal to 2.5%, and 500 and 750 are each less than or equal to 2,000, so the population affected by the new proposed boundaries does not exceed the population transfer limit.
+
+**Example**
+
+**Example 2**
+
+**Exchange of areas between 2 local board areas**
+
+A unitary authority wants to adjust the boundary between local board areas D and E. Existing area D has 16,000 residents and existing area E has 12,000 residents. The boundary adjustment would transfer 225 residents from area D to area E and 150 residents from area E to area D.
+
+Both of the areas proposed to be transferred are within existing local board areas so the population transfer limit in subclause (1)(a) applies. The total number of residents proposed to be transferred is 375 (225 + 150), which equates to 3.125% of the population of the existing local board area with the smaller population (375 ÷ 12,000 = 3.125%). Although 375 is less than 2,000, 3.125% is greater than 2.5% so the population affected by the new proposed boundary exceeds the population transfer limit and the new proposed boundary cannot be included in a determination under [section 19JAA](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906745) of the Act.
+
+**Example**
+
+**Example 3**
+
+**Enlargement of local board area to include an area not previously within any local board area**
+
+A unitary authority proposes to enlarge local board area F southwards using a determination under [section 19JAA](../../../act/public/2001/35-local-electoral-act-2001.md#LMS906745) of the Act. Existing area F has 20,000 residents and does not adjoin any other local board area.
+
+The area proposed to be transferred is not within an existing local board area so the population transfer limit in subclause (1)(b) applies. The determination can include a new proposed southern boundary bringing up to 500 additional residents into area F (2.5% x 20,000 = 500).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 141: inserted, on 5 October 2023, by [regulation 7](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884101) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
+
+</details>
+
 ### Transitional arrangements for ratepayer electors for Auckland Council
 
 <details><summary>Amendment history</summary>
@@ -3425,6 +3484,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Electoral Amendment Regulations 2023](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884082) (SL 2023/236)
 
 Local Government Electoral Legislation Act 2023 (2023 No 57): [section 38](../../../act/public/2023/57-local-government-electoral-legislation-act-2023.md#LMS721818)
 
