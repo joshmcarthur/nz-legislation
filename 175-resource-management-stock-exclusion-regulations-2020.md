@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (Stock Exclusion) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2023-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 January 2023
+**Version as at:** 5 October 2023
 
 Patsy Reddy, Governor-General
 
@@ -83,6 +83,18 @@ These regulations come into force on 3 September 2020.
 - (a) the commencement date in relation to stock in a new pastoral system; and
 - (b) 1 July 2025 in any other case.
 
+<a id="LMS917363"></a>
+
+#### 3A Geographic application
+
+[Regulations 14 to 18](#LMS379919) do not apply in relation to the Upper Taieri Scroll Plain.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 5 October 2023, by [regulation 4](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892693) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+
+</details>
+
 <a id="LMS379905"></a>
 
 #### 4 Interpretation
@@ -103,6 +115,8 @@ In these regulations, unless the context otherwise requires,—
   - (ii) where the stock are moved regularly
 
 **commencement date** means 3 September 2020
+
+**Commissioner** has the meaning given in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998
 
 **dairy cattle**—
 
@@ -128,7 +142,14 @@ In these regulations, unless the context otherwise requires,—
 - (b) grazing on annual forage crops; or
 - (c) grazing on pasture that has been irrigated with water in the previous 12 months
 
-**low slope land** means land identified as low slope land in https://www.mfe.govt.nz/fresh-water/freshwater-acts-and-regulations/stock-exclusion
+**low slope land** means the land identified as low slope land in https://www.mfe.govt.nz/fresh-water/freshwater-acts-and-regulations/stock-exclusion, but does not include any land—
+
+- (a) where the slope of the land exceeds 10 degrees measured over any 20-metre distance of the land; or
+- (b) that is subject to 1 or more of the following arrangements (or a renewal of that arrangement), if that arrangement or those arrangements limit the number of stock that can be used for grazing that land:
+  - (i) a concession granted under [Part 3B](../../../act/public/1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987:
+  - (ii) a pastoral lease, occupation licence, or special lease as defined in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998:
+  - (iii) a discretionary pastoral activity as defined in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998:
+  - (iv) an exemption granted or varied by the Commissioner under the [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426893) from any stock limitation
 
 **National Policy Statement for Freshwater Management** means the National Policy Statement for Freshwater Management whose approval under [section 52](../../../act/public/1991/69-resource-management-act-1991.md#DLM233367) of the Act was notified in August 2020 (as amended or replaced from time to time)
 
@@ -143,14 +164,22 @@ In these regulations, unless the context otherwise requires,—
 - (a) means beef cattle, dairy cattle, dairy support cattle, deer, or pigs; and
 - (b) to avoid doubt, does not include any feral animal
 
+**stock limitation** has the meaning given in [section 2](../../../act/public/1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998
+
+**Upper Taieri Scroll Plain** means the land identified as the Upper Taieri Scroll Plain in https://www.mfe.govt.nz/fresh-water/freshwater-acts-and-regulations/stock-exclusion
+
 **wide river** means a river (as defined in the Act) with a bed that is wider than 1 metre anywhere in a land parcel.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4 **annual forage crop**: replaced, on 5 January 2023, by [regulation 4(3)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **Commissioner**: inserted, on 5 October 2023, by [regulation 5(2)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
 - Regulation 4 **improved pasture**: revoked, on 5 January 2023, by [regulation 4(1)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **low slope land**: replaced, on 5 October 2023, by [regulation 5(1)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
 - Regulation 4 **National Policy Statement for Freshwater Management**: inserted, on 5 January 2023, by [regulation 4(2)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
 - Regulation 4 **natural wetland**: replaced, on 5 January 2023, by [regulation 4(4)](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786390) of the Resource Management (Stock Exclusion) Amendment Regulations 2022 (SL 2022/322).
+- Regulation 4 **stock limitation**: inserted, on 5 October 2023, by [regulation 5(2)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+- Regulation 4 **Upper Taieri Scroll Plain**: inserted, on 5 October 2023, by [regulation 5(2)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892703) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
 
 </details>
 
@@ -339,6 +368,31 @@ Despite [section 68(2)](../../../act/public/1991/69-resource-management-act-1991
 - (b) an electric fence with at least 2 electrified wires and driven or dug fence posts; or
 - (c) a deer fence.
 
+<a id="LMS917449"></a>
+
+## Part 2 Provision relating to Resource Management (Stock Exclusion) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 5 October 2023, by [regulation 6(a)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892704) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+
+</details>
+
+<a id="LMS917448"></a>
+
+#### 2 Application of 3-metre setback rule on and from 5 October 2023 to lakes and wide rivers with existing permanent fencing or riparian vegetation on that date
+
+[Regulation 8(1)](#LMS379913) does not apply in relation to all or part of a lake or wide river if there is, on 5 October 2023, an existing permanent fence or riparian vegetation that effectively excludes stock from the bed—
+
+- (a) of the lake or wide river; or
+- (b) of that part of the lake or wide river.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 5 October 2023, by [regulation 6(a)](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892704) of the Resource Management (Stock Exclusion) Amendment Regulations 2023 (SL 2023/235).
+
+</details>
+
 <a id="LMS379936"></a>
 
 ## Schedule 2 New Schedule 1A inserted
@@ -392,5 +446,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Stock Exclusion) Amendment Regulations 2023](../2023/235-resource-management-stock-exclusion-amendment-regulations-2023.md#LMS892686) (SL 2023/235)
 
 [Resource Management (Stock Exclusion) Amendment Regulations 2022](../2022/322-resource-management-stock-exclusion-amendment-regulations-2022.md#LMS786374) (SL 2022/322)
