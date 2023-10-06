@@ -10,9 +10,9 @@ gazetted: "2006-11-16"
 
 # Te Arawa Lakes (Fisheries) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/340/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/340/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 October 2023
 
 Anand Satyanand, Governor-General
 
@@ -76,7 +76,13 @@ These regulations come into force on 15 December 2006.
 
 **rehita whakamana** means the register of authorisations required by [regulation 21](#DLM415657).
 
-(2) A team or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+(2) A term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2): editorial change made by the PCO, on 1 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Komiti whakahaere
 
@@ -259,7 +265,13 @@ No person may take or possess an included species for customary food gathering f
 
 (2) A puka whakamana may only be issued if it is consistent with, and promotes the purposes of, the mahire whakahaere.
 
-(3) A puka whakamana may be issued for any period not exceeding 48 hours from the commencement of the puka whakamana.
+(3) A puka whakamana may be issued for any period specified in the puka whakamana.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3): amended, on 6 October 2023, by [regulation 4](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892672) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
 
 <a id="DLM415651"></a>
 
@@ -292,6 +304,7 @@ No person may take or possess an included species for customary food gathering f
   - (iv) the method by which an included species may be taken; and
   - (v) the part of the Te Arawa fisheries area to which the puka whakamana applies; and
   - (vi) where the catch may be used; and
+  - (via) reporting requirements that support the management objectives of the mahire whakahaere; and
   - (vii) any other matters relating to customary food-gathering that the person issuing the puka whakamana may reasonably specify.
 
 (3) As soon as is reasonably practicable after receiving a request for a puka whakamana, a poutiriao must—
@@ -299,14 +312,20 @@ No person may take or possess an included species for customary food gathering f
 - (a) make a decision on the request; and
 - (b) if the request is declined, notify the applicant of that fact.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2)(b)(via): inserted, on 6 October 2023, by [regulation 5](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892673) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
+
 <a id="DLM415653"></a>
 
 #### 18 Form and contents of puka whakamana
 
 (1) A poutiriao may issue a puka whakamana—
 
-- (a) in writing in [form 2](#DLM415679) of the Schedule, as provided by the Minister for the purpose; or
-- (b) if it is impracticable to do so in writing, orally, as by telephone, for example.
+- (a) in writing or by or in any electronic medium in [form 2](#DLM415679) of the Schedule, as provided by the Minister for the purpose; or
+- (b) if it is impracticable to do so in writing or by or in any electronic medium, orally, as by telephone, for example.
 
 (2) A puka whakamana must include a record of—
 
@@ -321,16 +340,32 @@ No person may take or possess an included species for customary food gathering f
 - (e) where the catch may be used; and
 - (f) any conditions imposed under [regulation 17(2)(b)](#DLM415652).
 
-(3) In every case the poutiriao must complete 3 copies of the puka whakamana in [form 2](#DLM415679) of the Schedule.
+(3) If a puka whakamana is issued in writing or orally, the poutiriao must complete 3 copies of the puka whakamana in [form 2](#DLM415679) of the Schedule.
 
 (4) If a puka whakamana is issued in writing, the poutiriao must provide 1 copy of the puka whakamana to the person authorised.
+
+(4A) If a puka whakamana is issued by or in any electronic medium, the poutiriao must—
+
+- (a) note on the puka whakamana that it is issued electonically; and
+- (b) retain an electronic copy, as required for the purpose of [regulation 22(1)](#DLM415658); and
+- (c) provide an electronic copy of the puka whakamana to the person authorised.
 
 (5) If a puka whakamana is issued orally, the poutiriao must—
 
 - (a) complete the puka whakamana by recording, in [form 2](#DLM415679) of the Schedule, the information required by subclause (2) and noting on it that the puka whakamana is issued orally; and
 - (b) retain all the copies, as required for the purpose of [regulation 22(1)](#DLM415658).
 
-(6) A puka whakamana must not be issued by or in any electronic medium.
+(6) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1)(a): amended, on 6 October 2023, by [regulation 6(1)](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892674) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+- Regulation 18(1)(b): amended, on 6 October 2023, by [regulation 6(1)](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892674) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+- Regulation 18(3): amended, on 6 October 2023, by [regulation 6(2)](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892674) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+- Regulation 18(4A): inserted, on 6 October 2023, by [regulation 6(3)](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892674) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+- Regulation 18(6): revoked, on 6 October 2023, by [regulation 6(4)](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892674) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
 
 <a id="DLM415654"></a>
 
@@ -341,7 +376,16 @@ The person to whom a puka whakamana is issued must—
 - (a) in the case of a written puka whakamana,—
   - (i) ensure that the copy of the puka whakamana provided under [regulation 18(4)](#DLM415653) is on his or her person at all times while gathering included species; and
   - (ii) produce the copy of the puka whakamana, upon request, to a fishery officer; or
+- (aa) in the case of a puka whakamana issued by or in any electronic medium, if requested by a fishery officer,—
+  - (i) provide an electronic copy of the puka whakamana to the officer; or
+  - (ii) advise the officer orally of the number and other particulars of the puka whakamana issued to that person; or
 - (b) in the case of a puka whakamana issued orally, if requested by a fishery officer, advise the officer orally of the number and other particulars of the puka whakamana issued to that person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(aa): inserted, on 6 October 2023, by [regulation 7](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892675) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
 
 <a id="DLM415655"></a>
 
@@ -350,12 +394,19 @@ The person to whom a puka whakamana is issued must—
 (1) A person to whom a puka whakamana is issued must complete [form 2](#DLM415679) of the Schedule and, not later than 48 hours after the expiry of the puka whakamana—
 
 - (a) if issued in writing, return the completed [form 2](#DLM415679) to the poutiriao who issued the puka whakamana; or
-- (b) if issued orally, report to that poutiriao orally on—
+- (b) if issued by or in any electronic medium or orally, report to that poutiriao orally on—
   - (i) the quantity and kinds of included species taken; and
   - (ii) the part of the Te Arawa fisheries area from which the species were taken; and
   - (iii) where the catch was used.
 
-(2) In the case of a puka whakamana issued orally, the poutiriao must complete the puka whakamana by recording the information received under subclause (1)(b) on the copies of the puka whakamana retained by the poutiriao.
+(2) In the case of a puka whakamana issued by or in any electronic medium or orally, the poutiriao must complete the puka whakamana by recording the information received under subclause (1)(b) on the copies of the puka whakamana retained by the poutiriao.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1)(b): amended, on 6 October 2023, by [regulation 8](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892676) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+- Regulation 20(2): amended, on 6 October 2023, by [regulation 8](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892676) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
 
 ### Recordkeeping and reporting
 
@@ -701,7 +752,11 @@ Signature:
 
 Date signed:
 
-**Note:** This form must not be transmitted electronically.
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: amended, on 6 October 2023, by [regulation 9](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892677) of the Te Arawa Lakes (Fisheries) Amendment Regulations 2023 (SL 2023/245).
+
+</details>
 
 <a id="DLM415682"></a>
 
@@ -755,6 +810,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Te Arawa Lakes (Fisheries) Amendment Regulations 2023](../2023/245-te-arawa-lakes-fisheries-amendment-regulations-2023.md#LMS892666) (SL 2023/245)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 65](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509496), [66](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506580)
 
