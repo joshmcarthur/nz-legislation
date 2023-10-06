@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 18 December 1991
 
@@ -5173,6 +5173,8 @@ The Supreme Court, the Court of Appeal, the High Court, the District Court, and 
 
 (5) For the purposes of subsection (4)(a), a person shall not be taken to have assumed responsibility for the maintenance of a child by reason only of meeting the child maintenance liabilities of another person who is wholly or partially maintained by him or her.
 
+(5A) If an application made under subsection (1) or (2) is undefended, a Family Court Associate may exercise the jurisdiction of the Family Court under this section and grant a declaration.
+
 (6) When the Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
 
 <details><summary>Amendment history</summary>
@@ -5183,6 +5185,7 @@ The Supreme Court, the Court of Appeal, the High Court, the District Court, and 
 - Section 99(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(3): replaced, on 25 February 2016, by [section 37(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)(d): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 99(5A): inserted, on 6 October 2023, by [section 34](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716066) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 99(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -5287,7 +5290,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (2) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination or decision is made; or
-- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that a Family Court Judge or Family Court Associate may allow on application made before or after the expiration of that period.
 
 (3) The parties to an appeal are—
 
@@ -5301,7 +5304,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 - Section 103A: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 103A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 103A(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103A(2)(b): amended, on 6 October 2023, by [section 35](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716067) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -5316,7 +5319,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (3) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination is made; or
-- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that a Family Court Judge or Family Court Associate may allow on application made before or after the expiration of that period.
 
 (4) The parties to an appeal are, subject to [section 125](#DLM256006),—
 
@@ -5331,7 +5334,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 - Section 103B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103B(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 103B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 103B(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103B(3)(b): amended, on 6 October 2023, by [section 36](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716068) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 103B(4)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -5345,7 +5348,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (2) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination is made; or
-- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that a Family Court Judge or Family Court Associate may allow on application made before or after the expiration of that period.
 
 (3) The parties to an appeal are—
 
@@ -5360,7 +5363,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 - Section 103C: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 103C(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103C(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 103C(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103C(2)(b): amended, on 6 October 2023, by [section 37](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716069) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 103C(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -5436,7 +5439,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
   - (i) the Commissioner has made a determination under [Part 6A](#DLM255138) in relation to the matter and the person who applies under this section is the person who applied for that determination; or
   - (ii) the Commissioner has refused to make a determination under [Part 6A](#DLM255138) in relation to the matter; or
   - (iia) the Commissioner has refused to make a determination under [Part 6B](#DLM255179) in relation to the matter after having commenced proceedings under that Part; or
-  - (iii) the receiving carer or the liable parent are parties to another application pending in the Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
+  - (iii) the receiving carer or the liable parent are parties to another application pending in the Family Court and a Family Court Judge or Family Court Associate is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
   - (iv) the application relates, wholly or in part, to child support payable in the child support year ending on 31 March 1994 or any earlier child support year.
 
 (3) Subject to [section 125](#DLM256006), the parties to the application are the liable parent and the receiving carer.
@@ -5456,6 +5459,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 - Section 104(2)(b)(i): amended, on 26 September 2006, by [section 26(1)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(ii): amended, on 26 September 2006, by [section 26(2)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(iia): inserted, on 26 September 2006, by [section 26(3)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)(b)(iii): amended, on 6 October 2023, by [section 38](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716070) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 104(2)(b)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 104(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5534,6 +5538,8 @@ the court may make the order.
 
 (6) The court may have regard to other matters beyond those specified in subsections (4) and (5).
 
+(7) The jurisdiction of the Family Court under this section may be exercised by a Family Court Judge or Family Court Associate, and for the purposes of this section a Family Court Associate has the same powers as a Family Court Judge.
+
 Child Support (Assessment) Act 1989 s 117 (Aust)
 
 <details><summary>Amendment history</summary>
@@ -5560,6 +5566,7 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 - Section 105(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)(f): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)(g)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(7): inserted, on 6 October 2023, by [section 39](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716071) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -5567,7 +5574,7 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 
 #### 106 Orders that may be made
 
-(1) In determining an application made under [section 104](#DLM255345), a court may make any of the following orders:
+(1) In determining an application made under [section 104](#DLM255345), a Family Court Judge or Family Court Associate exercising the jurisdiction of the Family Court may make any of the following orders:
 
 - (a) an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
   - (i) a person's adjusted income:
@@ -5591,6 +5598,7 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 106(1): replaced, on 1 April 2015, by [section 26](../2013/12-child-support-amendment-act-2013.md#DLM4071843) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 106(1): amended, on 6 October 2023, by [section 40](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716072) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 106(1)(a)(i): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
@@ -5628,7 +5636,7 @@ The amount that an order under [section 106](#DLM255352) on the ground in [secti
 
 #### 107 Implementation of orders
 
-(1) When a decision of a court making an order in determination of an application under [section 104](#DLM255345) becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise).
+(1) When an order determining an application under [section 104](#DLM255345) becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision in relation to any formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise).
 
 (2) Subject to subsection (3), in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, the Commissioner shall act on the basis of the provisions of this Act as modified by the order.
 
@@ -5643,6 +5651,7 @@ Child Support (Assessment) Act 1989 s 119 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 107(1): amended, on 6 October 2023, by [section 41](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716073) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 107(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5956,11 +5965,17 @@ Child Support (Assessment) Act 1989 s 135 (Aust)
 
 (5) An application under this section may be made and dealt with *ex parte* if the court is satisfied that the delay that would result if service on the payee or on the Commissioner were required would cause hardship to the party instituting the proceeding.
 
+(6) The jurisdiction of the Family Court under this section may be exercised by—
+
+- (a) a Family Court Judge; or
+- (b) a Family Court Associate having the same powers as a Family Court Judge.
+
 Child Support (Assessment) Act 1989 s 140 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 117(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 117(6): inserted, on 6 October 2023, by [section 42](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716074) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -7952,13 +7967,13 @@ provided that if any person in actual occupation of the premises requires the ba
 
 #### 184 Charging orders
 
-(1) Where a person has a liability to pay financial support under this Act, the Family Court or the District Court may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
+(1) Where a person has a liability to pay financial support under this Act, a Family Court Judge, Family Court Associate, or District Court Judge may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
 
 (2) Subject in the case of any real property to registration under subsection (6), the property shall become subject to a charge accordingly in favour of the person to whom for the time being and from time to time the money is or becomes payable.
 
 (3) A charging order shall specify, in such a manner as to identify it, the property on which the charge is imposed.
 
-(4) A charging order may at any time be varied or discharged by the court.
+(4) A charging order may at any time be varied or discharged by a Family Court Judge, Family Court Associate, or District Court Judge.
 
 (5) Nothing in section 131 of the Workers' Compensation Act 1956 or in section 89 of the Accident Compensation Act 1982 shall apply to any charge constituted under this section.
 
@@ -7972,7 +7987,8 @@ provided that if any person in actual occupation of the premises requires the ba
 
 <details><summary>Amendment history</summary>
 
-- Section 184(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 184(1): amended, on 6 October 2023, by [section 43(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716075) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 184(4): amended, on 6 October 2023, by [section 43(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716075) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 184(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -7981,9 +7997,15 @@ provided that if any person in actual occupation of the premises requires the ba
 
 #### 185 Charging orders on life insurance policies
 
-The authority conferred on the court by [section 184](#DLM257033) to make a charging order shall apply with respect to policies of life insurance.
+The authority conferred by [section 184](#DLM257033) to make a charging order shall apply with respect to policies of life insurance.
 
 1980 No 94 [s 119](../1980/94-family-proceedings-act-1980.md#DLM41283)
+
+<details><summary>Amendment history</summary>
+
+- Section 185: amended, on 6 October 2023, by [section 44](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716076) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM257035"></a>
 
@@ -11210,6 +11232,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825291)
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 3](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716077)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
