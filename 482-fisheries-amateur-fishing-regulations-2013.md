@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2023-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2023
+**Version as at:** 6 October 2023
 
 Jerry Mateparae, Governor-General
 
@@ -159,6 +159,8 @@ An instrument made by the Minister under [regulation 5A](#LMS790995) applies to 
 
 **FMA** means fisheries management area or areas (as the case may be)
 
+**gutted**, in relation to the body of a fish, means the internal organs of the abdominal cavity have been removed, whether or not the gills and organs of the thoracic cavity have been removed
+
 **length**,—
 
 - (a) in relation to a finfish, means its length from the tip of the nose to the posterior end of the middle ray of the tail fin:
@@ -178,6 +180,12 @@ An instrument made by the Minister under [regulation 5A](#LMS790995) applies to 
 **traditional non-commercial fishing use** does not include a hui or tangi.
 
 (2) Terms or expressions used but not defined in these regulations, but defined in the Act, have the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1) **gutted**: inserted, on 6 October 2023, by [regulation 4](../2023/243-fisheries-amendment-regulations-2023.md#LMS891918) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM5789919"></a>
 
@@ -566,7 +574,7 @@ In these regulations, unless the context otherwise requires,—
 **line** means a line—
 
 - (a) to which hooks, whether baited or not, are attached (whether the line is held in the hand or otherwise); and
-- (b) that is set, moored, or placed; and
+- (b) that is set, moored, or placed, or capable of being set, moored, or placed; and
 - (c) that is capable of taking fish
 
 **longline** means any line to which more than 7 hooks (whether baited or not) are attached
@@ -623,6 +631,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 9 **drift net** paragraph (b): replaced, on 1 October 2020, by [regulation 4(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 9 **drift net** paragraph (c): replaced, on 1 October 2020, by [regulation 4(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 9 **line** paragraph (b): replaced, on 6 October 2023, by [regulation 5](../2023/243-fisheries-amendment-regulations-2023.md#LMS891920) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 9 **ring net**: inserted, on 1 October 2020, by [regulation 4(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 9 **set net**: amended, on 1 October 2020, by [regulation 4(3)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
@@ -825,6 +834,8 @@ SR 1986/221 [r 19A(3)–(3B)](https://github.com/joshmcarthur/nz-legislation/blo
 - (b) exceeded the daily limit specified for a species of paua in an instrument made by the Minister under [regulation 12](#DLM3630142); and
 - (c) established the defence set out in [regulation 157(1)](#DLM5790107).
 
+(1A) However, this regulation does not apply to a person if the person has taken paua in fishery management area 4—South East (Chatham Rise) as defined in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act.
+
 (2) The person may, on any day, possess the daily accumulation limit or amount for paua specified in an instrument made by the Minister (the **accumulation limit for paua**).
 
 (3) A person contravenes this subclause if the person, on any day, possesses more than the accumulation limit for paua, but not more than 3 times that daily limit.
@@ -841,6 +852,7 @@ SR 1986/221 [r 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Regulation 16(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 16(1A): inserted, on 6 October 2023, by [regulation 6](../2023/243-fisheries-amendment-regulations-2023.md#LMS891921) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 16(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 
 </details>
@@ -957,6 +969,8 @@ The combined daily limits for finfish that are set by these regulations do not a
 - (b) exceeded the daily limit specified for that species of fish, aquatic life, or seaweed in an instrument made by the Minister; and
 - (c) established the defence set out in [regulation 157(1)](#DLM5790107).
 
+(1A) However, this regulation does not apply to a person if the person has taken fish, aquatic life, or seaweed in fishery management area 4—South East (Chatham Rise) as defined in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act.
+
 (2) The person may, on any day, possess the daily accumulation limit or amount for a species of fish, aquatic life, or seaweed specified in an instrument made by the Minister (the **general accumulation limit for a species of fish, aquatic life, or seaweed**).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the general accumulation limit for a species of fish, aquatic life, or seaweed, but not more than 3 times that limit.
@@ -971,6 +985,7 @@ The combined daily limits for finfish that are set by these regulations do not a
 <details><summary>Amendment history</summary>
 
 - Regulation 17D: inserted, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 17D(1A): inserted, on 6 October 2023, by [regulation 7](../2023/243-fisheries-amendment-regulations-2023.md#LMS891922) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1035,13 +1050,20 @@ SR 1986/221 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not possess any blue cod in New Zealand fisheries waters unless it is in a whole or gutted state.
 
-(2) However, a person may possess blue cod in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
+(2) However, a person may possess blue cod—
+
+- (a) that has been bled; or
+- (b) in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
 
 (3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(4) In this regulation, **bled** means causing rapid blood loss after capture, but must not involve severing of the spine or the fleshy bridge (throat) on the underside of the head directly under the gills.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 July 2020, by [regulation 7](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311486) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 20A(2): replaced, on 6 October 2023, by [regulation 8(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891924) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 20A(4): inserted, on 6 October 2023, by [regulation 8(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891924) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1221,17 +1243,35 @@ SR 1986/221 [rr 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (a) that is carrying external eggs or whose external eggs have been removed by artificial means:
 - (b) that has had an egg-bearing appendage or pleopod (or part of an egg-bearing appendage or pleopod) removed from it or whose tail is in such a state that the sex of the rock lobster cannot be determined:
 - (c) that is in the soft-shell stage:
-- (d) if the calcified bar or any part of the exoskeleton of the first abdominal segment of the tail is fractured:
-- (e) that is in such a state that its tail cannot be properly measured:
-- (f) in the case of a spiny rock lobster, if—
-  - (i) the calcified bar or any part of the exoskeleton of the second abdominal segment of the tail is fractured; or
-  - (ii) a part of any primary pleural spine of the second abdominal segment is broken.
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
+- (f) if the calcified bar or any part of the exoskeleton of the second abdominal segment of the tail is fractured:
+- (g) if a part of any primary pleural spine of the second abdominal segment is broken.
+
+(1A) However, subclause (1)(f) and (g) does not apply to a person taking or possessing any of the following:
+
+- (a) spiny rock lobsters that—
+  - (i) weigh 600 g or more; or
+  - (ii) have a carapace length of 110 mm or more:
+- (b) packhorse rock lobsters that—
+  - (i) weigh 2 kg or more; or
+  - (ii) have a tail length of 216 mm or more.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) In subclause (1), **exoskeleton** means the outer shell of the tail.
 
 SR 1986/221 [r 25(1)(c)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1)(d): revoked, on 6 October 2023, by [regulation 9(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891925) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 31(1)(e): revoked, on 6 October 2023, by [regulation 9(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891925) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 31(1)(f): replaced, on 6 October 2023, by [regulation 9(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891925) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 31(1)(g): inserted, on 6 October 2023, by [regulation 9(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891925) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 31(1A): inserted, on 6 October 2023, by [regulation 9(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891925) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM3630192"></a>
 
@@ -1400,17 +1440,30 @@ SR 1986/221 [r 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not use or possess on board a vessel in or adjacent to New Zealand fisheries waters any line unless all the surface floats attached to it are legibly and permanently marked with the person's initials and surname.
 
-(2) A person must not use or possess on board a vessel in or adjacent to New Zealand fisheries any line that has more than 25 hooks attached to it.
+(1A) A person must not deploy from a vessel in New Zealand fisheries waters any line that is set, moored, placed, or otherwise not attached to the vessel unless at least 1 surface float is attached to it.
 
-(3) A person must not use, set from, or possess on board a vessel in or adjacent to New Zealand fisheries any line if more than 2 lines are being used or set from or possessed on board the vessel.
+(2) A person must not use or possess  in or adjacent to New Zealand fisheries waters any line that has more than 25 hooks attached to it.
+
+(3) A person must not use, set from, or possess on board a vessel in or adjacent to New Zealand fisheries waters any line if more than 2 lines are being used or set from or possessed on board the vessel.
 
 (4) A person must not use or possess in or adjacent to New Zealand fisheries waters more than 1 line.
 
-(5) Subclauses (3) and (4) do not apply to the use or possession of a rod and reel line or hand line.
+(5) Subclauses (1A), (3) and (4) do not apply to the use or possession of a rod and reel line or hand line.
 
-(6) A person who contravenes subclause (1), (2), (3), or (4) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(6) A person who contravenes subclause (1), (1A), (2), (3), or (4) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/221 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1A): inserted, on 6 October 2023, by [regulation 10(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 42(2): amended, on 6 October 2023, by [regulation 10(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 42(2): amended, on 6 October 2023, by [regulation 10(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 42(3): amended, on 6 October 2023, by [regulation 10(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 42(5): amended, on 6 October 2023, by [regulation 10(4)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 42(6): amended, on 6 October 2023, by [regulation 10(5)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891926) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 ### Pots
 
@@ -2631,35 +2684,13 @@ SR 1986/224[r 2B(1), (2), (3B), (4), (6)–(9)](https://github.com/joshmcarthur/
 
 #### 95A Daily limit for blue cod in Challenger (East) area
 
-(1) A person must not, on any day,—
-
-- (a) take from the Challenger (East) area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
-- (b) possess more than the daily limit for blue cod in that area; or
-- (c) possess more than the daily limit for blue cod taken from within that area.
-
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
-
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-(5) It is a defence to a charge of contravening subclause (2) or (3) by doing anything described in subclause (1)(b) or (c) if the defendant satisfies the court that—
-
-- (a) the defendant possessed no more than the number of blue cod specified for this subclause in an instrument issued by the Minister; and
-- (b) the blue cod were not taken in breach of the regulations.
-
-SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 95A: inserted, on 5 May 2022, by [regulation 15](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666388) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
-- Regulation 95A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 95A(5)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 95A: revoked, on 6 October 2023, by [regulation 11](../2023/243-fisheries-amendment-regulations-2023.md#LMS891927) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5790028"></a>
 
@@ -3220,7 +3251,7 @@ SR 1986/225 [r 3A(1)–(3), (4)–(7)](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 5 May 2022, by [regulation 18](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666399) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+- Heading: revoked, on 6 October 2023, by [regulation 12](../2023/243-fisheries-amendment-regulations-2023.md#LMS891928) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -3228,29 +3259,13 @@ SR 1986/225 [r 3A(1)–(3), (4)–(7)](https://github.com/joshmcarthur/nz-legisl
 
 #### 119A Daily limit for blue cod in Kaikoura–North Canterbury area
 
-(1) A person must not, on any day,—
-
-- (a) take from the Kaikoura–North Canterbury area more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
-- (b) possess more than the daily limit for blue cod in that area; or
-- (c) possess more than the daily limit for blue cod taken from within that area.
-
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
-
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/225 [r 3A(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 119A: inserted, on 5 May 2022, by [regulation 18](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666399) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
-- Regulation 119A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 119A: revoked, on 6 October 2023, by [regulation 12](../2023/243-fisheries-amendment-regulations-2023.md#LMS891928) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 ### East Otago taiapure
 
@@ -3612,13 +3627,13 @@ SR 1986/225 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM3630394"></a>
 
-#### 129 Restriction on taking rock lobster from Chatham Islands rock lobster fishery during closed season
+#### 129 Restriction on taking rock lobster from quota management area CRA6 during closed season
 
 (1) A person must not, during the closed season,—
 
-- (a) take any rock lobster from the Chatham Islands rock lobster fishery; or
-- (b) fish using any rock lobster pot in the Chatham Islands rock lobster fishery; or
-- (c) possess any rock lobster taken from within the Chatham Islands rock lobster fishery.
+- (a) take any rock lobster from the quota management area CRA6; or
+- (b) fish using any rock lobster pot in the quota management area CRA6; or
+- (c) possess any rock lobster taken from within the quota management area CRA6.
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses any rock lobsters in contravention of subclause (1), but not more than 6 rock lobsters.
 
@@ -3632,6 +3647,15 @@ SR 1986/225 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (5) In subclause (1), **closed season** means the period beginning on 1 March in each year and ending with the close of 30 April in that year.
 
 SR 1986/225 [r 7B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 129 heading: amended, on 6 October 2023, by [regulation 13(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891929) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 129(1)(a): amended, on 6 October 2023, by [regulation 13(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891929) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 129(1)(b): amended, on 6 October 2023, by [regulation 13(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891929) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 129(1)(c): amended, on 6 October 2023, by [regulation 13(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891929) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="LMS295432"></a>
 
@@ -4751,13 +4775,17 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 - (a) Te Taumanu o Te Waka a Māui taiapure; or
 - (b) Oaro-Haumuri taiapure; or
+- (ba) Canterbury (Hurunui River to Rakaia River) blue cod management area; or
 - (c) Akaroa Harbour taiapure; or
+- (ca) North Otago (Rakaia River to Taiaroa Head) blue cod management area; or
 - (d) East Otago taiapure; or
 - (e) the internal waters of Fiordland and Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 158A: inserted, on 1 July 2020, by [regulation 17](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311533) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 158A(2)(ba): inserted, on 6 October 2023, by [regulation 14(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891930) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 158A(2)(ca): inserted, on 6 October 2023, by [regulation 14(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891930) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -4783,7 +4811,7 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 - (a) the defendant possessed no more than the number of spiny rock lobsters specified for this subclause in an instrument made by the Minister; and
 - (b) the daily limit for spiny rock lobsters specified under [regulation 13(1)](#DLM3630149) was not exceeded; and
-- (c) in the case of spiny rock lobsters held on board or landed from a vessel, the spiny rock lobsters were held in containers or bags that comply with subclause (3).
+- (c) the spiny rock lobsters were held in containers or bags that comply with subclause (3).
 
 (3) For the purposes of subclause (2)(c), the containers or bags must—
 
@@ -4799,6 +4827,7 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 - Regulation 159A heading: amended, on 1 July 2020, by [regulation 19(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 159A(1): amended, on 1 July 2020, by [regulation 19(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311535) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 159A(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 159A(2)(c): amended, on 6 October 2023, by [regulation 15](../2023/243-fisheries-amendment-regulations-2023.md#LMS891931) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -5556,17 +5585,9 @@ In [Part 3](#DLM5789965), unless the context otherwise requires,—
 - (k) proceeding in a straight line in a north-easterly direction to a trig point named Conical Peak (north-west of Matakana, Warkworth, at NZMS 260, R09, 603408); then
 - (l) proceeding in a straight line in an easterly direction to the point of commencement
 
-**Auckland (East) FMA**—
+**Auckland (East) FMA** means the area of New Zealand fisheries waters described as fishery management area 1—Auckland (East) in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act
 
-- (a) means all New Zealand fisheries waters within that portion of the Auckland Fishery Management Area enclosed by a line—
-  - (i) commencing at Cape Runaway on the east coast of the North Island (at 37°32′S and 177°59.4′E); then
-  - (ii) proceeding due north to a point 33°25′S and 177°59.4′E on the outer boundary of the exclusive economic zone; then
-  - (iii) proceeding in a generally north-westerly direction along the outer boundary of the exclusive economic zone to a point 30°52.5′S and 173°02.5′E on the outer boundary of the exclusive economic zone; then
-  - (iv) proceeding due south to North Cape on the north coast of the North Island (at 34°24′S and 173°02.5′E); then
-  - (v) proceeding in a generally south-easterly direction along the mean high-water mark to the point of commencement; and
-- (b) includes all inland waters lying north of a line drawn from Cape Runaway on the east coast of the North Island (at 37°32′S and 177°59.4′E) to Tirua Point on the west coast of the North Island (at 38°23′S and 174°38.5′E)
-
-**Auckland (West) FMA** means the area of New Zealand fisheries waters described as fishery management area 9—Auckland (West) in Part 1 of Schedule 1 of the Act
+**Auckland (West) FMA** means the area of New Zealand fisheries waters described as fishery management area 9—Auckland (West) in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act
 
 **Bay of Islands set net and set line closure area** means all those waters of the Bay of Islands enclosed by a line—
 
@@ -5634,6 +5655,12 @@ In [Part 3](#DLM5789965), unless the context otherwise requires,—
 **waters near Motu River** means the waters adjacent to the Motu River in the Bay of Plenty lying within a radius of 6 nautical miles of the Okatoa Rocks (at 37°53.70′S and 177°32.70′E).
 
 SR 1986/222 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [3AB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6B(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6CA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [6F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md), [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 1 **Auckland (East) FMA**: replaced, on 6 October 2023, by [regulation 17](../2023/243-fisheries-amendment-regulations-2023.md#LMS891937) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM5790162"></a>
 
@@ -6282,14 +6309,6 @@ In [Part 6](#DLM5790050), unless the context otherwise requires,—
 
 **Catlins Lake** means all those waters of the Catlins Lake and tributaries running into the Catlins Lake that lie upstream of the main road bridge on Hina Hina Road, commencing at a point at 46°28.50′S and 169°45.60′E and then proceeding in a southerly direction to 46°28.60′S and 169°45.60′E
 
-**Chatham Islands rock lobster fishery** means the rock lobster fishery within all that area of New Zealand fisheries waters enclosed by a line—
-
-- (a) commencing at the point 40° 25′S and 178°W on the outer limits of the exclusive economic zone; then
-- (b) proceeding along the outer limits of the zone to the point 51°50′S and 174°35′E; then
-- (c) proceeding in a straight line to the point 50°55′S and 173°50′E; then
-- (d) proceeding along the outer limits of the zone to the point 48°15′S and 174°E; then
-- (e) proceeding in a straight line to the point of commencement
-
 **East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) of the Fisheries (East Otago Taiapure) Order 1999
 
 **estuary of the Heathcote and Avon (Ōtākaro) Rivers Ihutai** means all those waters extending landward of a straight line between—
@@ -6379,6 +6398,7 @@ SR 1986/225 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Schedule 17 clause 1 **Chatham Islands rock lobster fishery**: revoked, on 6 October 2023, by [regulation 18](../2023/243-fisheries-amendment-regulations-2023.md#LMS891939) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule 17 clause 1 **Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area**: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 
 </details>
@@ -6876,8 +6896,6 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
 | [r 92(4)](#DLM5790017) | Taking or possessing more than the daily limit for a species of finfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
 | [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 95A(2)](#LMS691417) | Taking or possessing more than the daily limit for blue cod from or in Challenger (East) area, but not more than 2 times that daily limit | 250 |
-| [r 95A(2)](#LMS691417) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Challenger (East) area, but not more than 3 times that daily limit | 500 |
 | [r 96(2)](#DLM5790028) | Taking or possessing more than the daily limit for snapper in Marlborough Sounds area, but not more than 2 times that daily limit | 250 |
 | [r 96(2)](#DLM5790028) | Taking or possessing more than 2 times the daily limit for snapper in Marlborough Sounds area, but not more than 3 times that daily limit | 500 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than the daily limit for scallops, but not more than 2 times that daily limit | 250 |
@@ -6897,6 +6915,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 4: amended, on 6 October 2023, by [regulation 19(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891940) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule 19 Part 4: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 4: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 4: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
@@ -6937,8 +6956,6 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
 | [r 117(4)](#DLM5790052) | Taking or possessing more than the daily limit for a species of finfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
 | [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for a species of finfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
-| [r 119A(2)](#LMS691550) | Taking or possessing more than the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 2 times that daily limit | 250 |
-| [r 119A(2)](#LMS691550) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 3 times that daily limit | 500 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than the daily limit for shellfish in East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than 2 times the daily limit for shellfish in East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 121(3)](#DLM5790062) | Taking or possessing more than the daily limit for kina in East Otago taiapure, but not more than 2 times that daily limit | 250 |
@@ -6963,7 +6980,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 125(1)](#DLM3630378) | Taking or possessing undersize quinnat salmon from Otago Harbour | 250 |
 | [r 125A(2)](#DLM6241530) | Taking or possessing undersize sea perch from or in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area | 250 |
 | [r 126(1)](#DLM5790075) | Using or possessing a set net with undersized net mesh | 250 |
-| [r 129](#DLM3630394) | Taking or possessing rock lobsters from Chatham Islands rock lobster fishery during closed season | 250 |
+| [r 129](#DLM3630394) | Taking or possessing rock lobsters from quota management area CRA6 during closed season | 250 |
 | [r 129A(1)](#LMS295432) | Taking or possessing paua from, or possessing paua in, East Otago taiapure | 250 |
 | [r 129B(1)](#LMS295524) | Possessing finfish in the East Otago taiapure except in a whole or gutted state | 250 |
 | [r 129C(1)](#LMS295525) | Taking prohibited species of kelp from East Otago taiapure | 250 |
@@ -6981,6 +6998,8 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 6 October 2023, by [regulation 19(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891940) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 19 Part 5: amended, on 6 October 2023, by [regulation 19(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891940) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule 19 Part 5: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 5: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(4)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
@@ -7371,6 +7390,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 1](../2023/243-fisheries-amendment-regulations-2023.md#LMS891941)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2023](../2023/26-fisheries-amateur-fishing-amendment-regulations-2023.md#LMS820020) (SL 2023/26)
 
