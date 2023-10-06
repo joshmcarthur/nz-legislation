@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 October 2023
 
 Patsy Reddy, Governor-General
 
@@ -437,7 +437,11 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 #### 16 Trusts may prepare proposed bylaws
 
-(1) A Trust may prepare proposed bylaws to restrict or prohibit the taking of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) from the Upper Waikato fisheries area.
+(1) A Trust may prepare proposed bylaws in respect of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) to restrict or prohibit—
+
+- (a) the taking of fisheries resources from the Upper Waikato fisheries area; or
+- (b) the possession of fisheries resources in the Upper Waikato fisheries area; or
+- (c) the possession of fisheries resources taken from the Upper Waikato fisheries area.
 
 (2) The restrictions or prohibitions may apply to the whole of the Upper Waikato fisheries area or to a part of it as specified in the bylaws.
 
@@ -457,17 +461,27 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 (5) The restrictions or prohibitions may relate to any matter on which restrictions or prohibitions are considered necessary by a Trust for sustainable utilisation or cultural reasons, including—
 
-- (a) the types or species of fisheries resources that may be taken:
-- (b) the quantity of fisheries resources that may be taken:
-- (c) the size limits on the fisheries resources that may be taken:
+- (a) the types or species of fisheries resources that may be taken or possessed:
+- (b) the quantity of fisheries resources that may be taken or possessed:
+- (c) the size limits on the fisheries resources that may be taken or possessed:
 - (d) the method by which fisheries resources may be taken:
-- (e) the dates, time, or season when fisheries resources may be taken.
+- (e) the dates, time, or season when fisheries resources may be taken or possessed.
 
 (6) In subclause (4)(a),—
 
 **sustainable** has the same meaning as given to ensuring sustainability in [section 8(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM395389) of the Fisheries Act 1996
 
 **utilisation** has the meaning given in [section 8(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM395389) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): replaced, on 6 October 2023, by [regulation 4(1)](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884158) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+- Regulation 16(5)(a): amended, on 6 October 2023, by [regulation 4(2)](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884158) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+- Regulation 16(5)(b): amended, on 6 October 2023, by [regulation 4(2)](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884158) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+- Regulation 16(5)(c): amended, on 6 October 2023, by [regulation 4(2)](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884158) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+- Regulation 16(5)(e): amended, on 6 October 2023, by [regulation 4(2)](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884158) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+
+</details>
 
 <a id="DLM7292775"></a>
 
@@ -559,9 +573,19 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 #### 18 Procedure for making bylaws for sub-catchment
 
-(1) In the case of the sub-catchment, the Raukawa Settlement Trust and the Maniapoto Maori Trust Board (the **contributing parties**), may co-operate to prepare proposed joint bylaws to restrict or prohibit the taking of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) in the sub-catchment.
+(1) In the case of the sub-catchment, the Raukawa Settlement Trust and the Maniapoto Maori Trust Board (the **contributing parties**), may co-operate to prepare proposed joint bylaws in respect of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) to restrict or prohibit—
+
+- (a) the taking of fisheries resources from the sub-catchment; or
+- (b) the possession of fisheries resources in the sub-catchment; or
+- (c) the possession of fisheries resources taken from the sub-catchment.
 
 (2) The procedure for making the bylaws, and the effect of the bylaws, is provided for in [sections 142](../../../act/public/2014/7-raukawa-claims-settlement-act-2014.md#DLM5323830) and [143](../../../act/public/2014/7-raukawa-claims-settlement-act-2014.md#DLM5323831) of the Raukawa Claims Settlement Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): replaced, on 6 October 2023, by [regulation 5](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884160) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+
+</details>
 
 <a id="DLM7292783"></a>
 
@@ -625,6 +649,13 @@ A person commits an offence against these regulations if the person—
   - (i) took the fisheries resources as an inevitable consequence of the lawful taking of sports fish; and
   - (ii) took reasonable precautions and exercised due diligence to avoid the taking; and
   - (iii) immediately returned the fisheries resources to the water.
+- (d) the defence that the defendant proves that the fisheries resources to which the charge relates were lawfully taken from outside the area specified in the bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2)(d): inserted, on 6 October 2023, by [regulation 6](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884161) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023 (SL 2023/244).
+
+</details>
 
 <a id="DLM7292788"></a>
 
@@ -706,5 +737,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023](../2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md#LMS884152) (SL 2023/244)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 44](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509174), [45](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473703)
