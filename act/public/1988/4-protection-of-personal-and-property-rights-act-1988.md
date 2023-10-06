@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 6 October 2023
 
 **Assent:** 12 March 1988
 
@@ -357,7 +357,14 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 
 #### 15 Orders by consent
 
-On an application for the exercise of a court's jurisdiction under this Part, the court may make any order under [section 10](#DLM126583) or [section 11](#DLM126585) or [section 12](#DLM126587) or [section 14](#DLM126590) with the consent of each party to the proceedings, if the court is satisfied that the person in respect of whom the application is made understands the nature and foresees the consequences of the order and consents to it.
+On an application for the exercise of a court's jurisdiction under this Part, a Family Court Judge or Family Court Associate may make any order under [section 10](#DLM126583) or [section 11](#DLM126585) or [section 12](#DLM126587) or [section 14](#DLM126590) with the consent of each party to the proceedings, if the Judge or Family Court Associate is satisfied that the person in respect of whom the application is made understands the nature and foresees the consequences of the order and consents to it.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 6 October 2023, by [section 86(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716130) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 15: amended, on 6 October 2023, by [section 86(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716130) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM126592"></a>
 
@@ -1015,7 +1022,7 @@ Any person may, by leave of the court or of the Registrar, inspect or make a cop
 
 #### 48 Enforcement of manager's duty to prepare and file statements
 
-(1) Where a manager fails to file a statement in a court when required to do so by [section 45(2)](#DLM127046), the Registrar of the court shall draw the matter to the attention of a Judge, who must, unless the Judge considers it inappropriate to do so, make an order directing the manager to remedy the default within such time as may be specified in the order.
+(1) Where a manager fails to file a statement in a court when required to do so by [section 45(2)](#DLM127046), the Registrar of the court shall draw the matter to the attention of a Judge or Family Court Associate, who must, unless the Judge or Family Court Associate considers it inappropriate to do so, make an order directing the manager to remedy the default within such time as may be specified in the order.
 
 (2) An order made under subsection (1) may provide that all costs of and incidental to the application shall be borne by the manager.
 
@@ -1023,6 +1030,7 @@ Any person may, by leave of the court or of the Registrar, inspect or make a cop
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 6 October 2023, by [section 87](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716131) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 48(1): amended, on 14 November 2018, by [section 156](../2018/50-courts-matters-act-2018.md#DLM7371879) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
@@ -1446,12 +1454,18 @@ In any proceedings under this Act, a court may—
 - (c) any barrister or solicitor appointed pursuant to [section 65(1)](#DLM127087) to represent that person:
 - (d) any other person upon whom a copy of the application has been served in accordance with [section 63](#DLM127084).
 
-(2) When an application for the exercise of the court's jurisdiction under this Act has been filed in a court, any Family Court Judge may direct the Registrar to convene a pre-hearing conference.
+(2) When an application for the exercise of the court's jurisdiction under this Act has been filed in a court, a Family Court Judge or Family Court Associate may direct the Registrar to convene a pre-hearing conference.
 
 (3) On receiving a request under subsection (1) or a direction under subsection (2), the Registrar shall—
 
 - (a) appoint a time and place for the holding of a pre-hearing conference, being as soon as reasonably practicable after the receipt of the request or direction; and
 - (b) give notice to each of the persons referred to in paragraphs (a) to (d) of subsection (1) of the time and place of the pre-hearing conference, and request each of those persons to attend the conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): amended, on 6 October 2023, by [section 88](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716132) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM127094"></a>
 
@@ -1466,45 +1480,66 @@ The objectives of a pre-hearing conference shall be—
 
 #### 68 Procedure at pre-hearing conference
 
-(1) Every pre-hearing conference shall be presided over by a Family Court Judge.
+(1) Every pre-hearing conference shall be presided over by a Family Court Judge or Family Court Associate (the **presiding officer**).
 
 (2) The barrister or solicitor representing the person in respect of whom the application is made shall be present at the pre-hearing conference to assist and advise that person (if that person is present) or to represent that person (if that person is not present).
 
-(3) Subject to any direction by the presiding Judge to the contrary, any barrister or solicitor representing any other party to the application may be present at the pre-hearing conference to assist and advise that party.
+(3) Subject to any direction by the presiding officer to the contrary, any barrister or solicitor representing any other party to the application may be present at the pre-hearing conference to assist and advise that party.
 
-(4) Subject to any direction by the presiding Judge to the contrary, every pre-hearing conference shall be held in private.
+(4) Subject to any direction by the presiding officer to the contrary, every pre-hearing conference shall be held in private.
 
-(5) The presiding Judge may from time to time adjourn a pre-hearing conference to such time and place as the Judge may determine.
+(5) The presiding officer may from time to time adjourn the pre-hearing conference to another time and place.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 6 October 2023, by [section 89(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716134) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 68(3): amended, on 6 October 2023, by [section 89(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716134) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 68(4): amended, on 6 October 2023, by [section 89(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716134) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 68(5): replaced, on 6 October 2023, by [section 89(3)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716134) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM127096"></a>
 
 #### 69 Identification of issues
 
-(1) If the parties at a pre-hearing conference agree on the nature of the problem for which an order of the court is sought, and on the solution for that problem, the presiding Judge shall record in writing the terms of the agreement.
+(1) If the parties at a pre-hearing conference agree on the nature of the problem for which an order of the court is sought, and on the solution for that problem, the presiding officer shall record in writing the terms of the agreement.
 
-(2) Where agreement is not reached on all matters, the presiding Judge shall record in writing those matters on which there is agreement and those matters on which there is no agreement.
+(2) Where agreement is not reached on all matters, the presiding officer shall record in writing those matters on which there is agreement and those matters on which there is no agreement.
 
-(3) In every case, the presiding Judge shall state in the record whether or not—
+(3) In every case, the presiding officer shall state in the record whether or not—
 
 - (a) the person in respect of whom the application is made was present during the pre-hearing conference; and
 - (b) the person was able to understand the nature and purpose of the proceedings; and
 - (c) the person agreed to any matter referred to in subsection (1).
 
-(4) The record made by the presiding Judge under subsection (1) or subsection (2) shall be filed in the District Court in which the relevant application is filed.
+(4) The record made by the presiding officer under subsection (1) or subsection (2) shall be filed in the District Court in which the relevant application is filed.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 6 October 2023, by [section 90](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716135) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 69(2): amended, on 6 October 2023, by [section 90](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716135) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 69(3): amended, on 6 October 2023, by [section 90](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716135) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 69(4): amended, on 6 October 2023, by [section 90](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716135) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM127097"></a>
 
-#### 70 Power of presiding Judge to make consent orders
+#### 70 Power of presiding officer to make consent orders
 
-(1) Subject to subsection (2), at a pre-hearing conference the presiding Judge may, by consent of the parties, make any orders that could have been made by the Family Court exercising jurisdiction under this Act.
+(1) Subject to subsection (2), at a pre-hearing conference the presiding officer may, by consent of the parties, make any orders that could have been made by the Family Court exercising jurisdiction under this Act.
 
-(2) The presiding Judge shall not make an order under subsection (1) unless the Judge is satisfied that the person in respect of whom the application is made understands the nature and foresees the consequences of the order and consents to the order.
+(2) The presiding officer shall not make an order under subsection (1) unless the officer is satisfied that the person in respect of whom the application is made understands the nature and foresees the consequences of the order and consents to the order.
 
 (3) An order made under this section shall for all purposes have the same effect as if it were made by consent in proceedings before the Family Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 70 heading: amended, on 6 October 2023, by [section 91(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716136) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 70(1): amended, on 6 October 2023, by [section 91(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716136) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 70(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 70(2): amended, on 6 October 2023, by [section 91(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716136) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 70(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1529,7 +1564,13 @@ The objectives of a pre-hearing conference shall be—
 
 (1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made in the course of a pre-hearing conference.
 
-(2) Nothing in subsection (1) shall apply to a record made by a Family Court Judge under [section 69](#DLM127096), or to any consent order made under [section 70](#DLM127097), or to any proceedings for the review of such an order.
+(2) Nothing in subsection (1) shall apply to a record made by a presiding officer under [section 69](#DLM127096), or to any consent order made under [section 70](#DLM127097), or to any proceedings for the review of such an order.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2): amended, on 6 October 2023, by [section 92](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716137) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM127500"></a>
 
@@ -3587,6 +3628,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [subpart 11](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716138)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
