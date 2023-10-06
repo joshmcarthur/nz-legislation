@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 October 2023
 
 **Former title:** Family Courts Act 1980
 
@@ -211,6 +211,37 @@ A Family Court Associate is appointed for a term of not more than 7 years and ma
 
 </details>
 
+<a id="LMS915966"></a>
+
+#### 7C Jurisdiction and powers of Family Court Associates
+
+A Family Court Associate has the jurisdiction and powers specified in [Schedule 2](#LMS915983).
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 6 October 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915968"></a>
+
+#### 7D Transfer of proceeding to Family Court Judge
+
+(1) A Family Court Associate may, on the application of a party to a proceeding before the Family Court Associate or on the Family Court Associate’s own initiative, refer the proceeding or a matter in the proceeding to a Family Court Judge if the Family Court Associate is satisfied that because of the complexity of the proceeding or matter it is desirable to do so.
+
+(2) A Family Court Judge may, on the application of a party to a proceeding that is being, or is to be, dealt with by a Family Court Associate, order that the proceeding or a matter in the proceeding be transferred to and dealt with by a Family Court Judge if the Judge making the order is satisfied that it is desirable to do so.
+
+(3) A Family Court Judge to whom a proceeding or matter has been referred to under subsection (1) or (2) may—
+
+- (a) dispose of the proceeding; or
+- (b) refer the proceeding or matter back to the Family Court Associate with any directions the Family Court Judge thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 7D: inserted, on 6 October 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
 <a id="LMS855079"></a>
 
 #### 7E Remuneration of Family Court Associates
@@ -258,6 +289,18 @@ A Family Court Associate must not—
 
 </details>
 
+<a id="LMS915971"></a>
+
+#### 7H Immunity for Family Court Associates
+
+A Family Court Associate has the same immunities as a Family Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 7H: inserted, on 6 October 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
 <a id="LMS855093"></a>
 
 #### 7I Resignation of Family Court Associates
@@ -284,6 +327,28 @@ A Family Court Associate may at any time resign by written notice to the Attorne
 <details><summary>Amendment history</summary>
 
 - Section 7J: inserted, on 6 June 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915974"></a>
+
+#### 7K Report relating to Family Court Associates
+
+(1) The Ministry of Justice must—
+
+- (a) review whether the appointment of Family Court Associates has reduced delays in the Family Court; and
+- (b) consider whether any amendments to this Act or any other enactments are necessary or desirable in relation to—
+  - (i) the appointment of Family Court Associates; and
+  - (ii) the functions, duties, and powers of Family Court Associates; and
+- (c) report to the Minister of Justice on the outcome of—
+  - (i) the review under paragraph (a); and
+  - (ii) the consideration under paragraph (b).
+
+(2) The review under subsection (1)(a) must commence no later than 5 years after the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 7K: inserted, on 6 October 2023, by [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -716,11 +781,13 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 (2) Those provisions apply to proceedings of the Family Court as if—
 
 - (a) references to a court include the Family Court; and
-- (b) references to a judicial officer or to a Judge include Judges of the Family Court.
+- (b) references to a judicial officer or to a Judge include Judges of the Family Court; and
+- (c) references to a judicial officer in [sections 10](../2019/44-contempt-of-court-act-2019.md#LMS24806), [11(2)](../2019/44-contempt-of-court-act-2019.md#LMS24807), and [25(2)](../2019/44-contempt-of-court-act-2019.md#LMS24835) include a Family Court Associate.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 15A(2)(c): inserted, on 6 October 2023, by [section 5](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716032) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1023,12 +1090,13 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 
 #### 17 Certain enactments amended
 
-(1) The enactments specified in the [Schedule](#DLM43503) are hereby consequentially amended in the manner specified in that schedule.
+(1) The enactments specified in [Schedule 1](#DLM43503) are hereby consequentially amended in the manner specified in that schedule.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 6 October 2023, by [section 6](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS838684) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 17(2): repealed, on 31 March 2014, by [section 8](../2013/78-family-courts-amendment-act-2013.md#DLM5616619) of the Family Courts Amendment Act 2013 (2013 No 78).
 
 </details>
@@ -1067,7 +1135,7 @@ The following provisions are repealed:
 
 <a id="DLM43503"></a>
 
-## Schedule Enactments amended
+## Schedule 1 Enactments amended
 
 [s 17](#DLM43501)
 
@@ -1113,6 +1181,126 @@ The following provisions are repealed:
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
 
+<a id="LMS915983"></a>
+
+## Schedule 2 Jurisdiction and powers of Family Court Associates
+
+[s 7C](#LMS915966)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 6 October 2023, by [section 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716033) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915979"></a>
+
+#### 1 Jurisdiction and powers: appointment of lawyers and obtaining reports
+
+A Family Court Associate has the jurisdiction and powers of a Family Court Judge to—
+
+- (a) appoint, under any of the following provisions, a lawyer to represent a child who is the subject of, or who is a party to, proceedings:
+  - (i) [section 7](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
+  - (ii) [section 226](../1991/142-child-support-act-1991.md#DLM257338) of the Child Support Act 1991:
+  - (iii) [section 162](94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
+- (b) appoint, under [section 166(1)(b), (c), or (d)](../2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018, a lawyer to represent a child, or a person lacking in capacity to whom [section 67](../2018/46-family-violence-act-2018.md#LMS113115) of that Act applies:
+- (c) appoint, under [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976, a lawyer to represent any minor or dependent children in proceedings under that Act:
+- (d) appoint, under any of the following provisions, a lawyer to represent an applicant:
+  - (i) [section 20(1)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (ii) [section 19(1)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955:
+- (e) appoint, under [section 124(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225972) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, a lawyer to represent a care recipient:
+- (f) appoint, under [section 95(5)(b)](../2006/69-evidence-act-2006.md#DLM393926) of the Evidence Act 2006, a lawyer to put to a witness a party’s questions if the party fails or refuses to engage a lawyer and is precluded by an order made under [section 95(2)](../2006/69-evidence-act-2006.md#DLM393926) of that Act from personally cross-examining a witness:
+- (g) appoint, under any of the following provisions, a lawyer to assist the court:
+  - (i) [section 130(a)](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
+  - (ii) [section 226A(a)](../1991/142-child-support-act-1991.md#DLM6026506) of the Child Support Act 1991:
+  - (iii) [section 20(2)(a)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (iv) [section 162A(a)](94-family-proceedings-act-1980.md#DLM6029205) of the Family Proceedings Act 1980:
+  - (v) [section 166(1)(a)](../2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018:
+  - (vi) [section 19(2)(a)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955:
+  - (vii) [section 65A(a)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988:
+- (h) direct a Registrar of the court to appoint, under any of the following provisions, a lawyer to assist the court:
+  - (i) [section 130(b)](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
+  - (ii) [section 226A(b)](../1991/142-child-support-act-1991.md#DLM6026506) of the Child Support Act 1991:
+  - (iii) [section 20(2)(b)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (iv) [section 162A(b)](94-family-proceedings-act-1980.md#DLM6029205) of the Family Proceedings Act 1980:
+  - (v) [section 19(2)(b)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955:
+  - (vi) [section 65A(b)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988:
+- (i) review, under any of the following provisions, a decision of a Registrar relating to the invoice of a lawyer for fees and expenses:
+  - (i) [section 131(3)](../2004/90-care-of-children-act-2004.md#DLM317961) of the Care of Children Act 2004:
+  - (ii) [section 226B(3)](../1991/142-child-support-act-1991.md#DLM6026507) of the Child Support Act 1991:
+  - (iii) [section 20(5)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (iv) [section 162B(3)](94-family-proceedings-act-1980.md#DLM6029206) of the Family Proceedings Act 1980:
+  - (v) [section 167(4) and (5)](../2018/46-family-violence-act-2018.md#LMS113242) of the Family Violence Act 2018:
+  - (vi) [section 124(6)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225972) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
+  - (vii) [section 19(5)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955:
+  - (viii) [sections 65(7)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127087) and [65B(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027519) of the Protection of Personal and Property Rights Act 1988:
+- (j) order, under any of the following provisions, the parties to reimburse the Crown an amount in respect of the fees and expenses of a lawyer appointed by the court:
+  - (i) [sections 131(4)](../2004/90-care-of-children-act-2004.md#DLM317961) and [135A](../2004/90-care-of-children-act-2004.md#DLM6028012) of the Care of Children Act 2004:
+  - (ii) [sections 226B(4)](../1991/142-child-support-act-1991.md#DLM6026507) and [226C](../1991/142-child-support-act-1991.md#DLM6026508) of the Child Support Act 1991:
+  - (iii) [sections 162B(4)](94-family-proceedings-act-1980.md#DLM6029206) and [162C](94-family-proceedings-act-1980.md#DLM6029207) of the Family Proceedings Act 1980:
+  - (iv) [sections 65(8)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127087) and [65B(4)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027519) of the Protection of Personal and Property Rights Act 1988:
+- (k) obtain any of the following reports:
+  - (i) a cultural, medical, psychiatric, or psychological report under [section 133](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+  - (ii) a cultural report under [section 20A](../2004/102-civil-union-act-2004.md#LMS74347) of the Civil Union Act 2004:
+  - (iii) a cultural report under [section 20](../1955/92-marriage-act-1955.md#DLM292304) of the Marriage Act 1955:
+  - (iv) a medical, psychiatric, or psychological, or other report under [section 76](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127504) of the Protection of Personal and Property Rights Act 1988:
+- (l) order, under [sections 135(2)](../2004/90-care-of-children-act-2004.md#DLM317966) and [135A](../2004/90-care-of-children-act-2004.md#DLM6028012) of the Care of Children Act 2004, the parties to reimburse the Crown an amount in respect of the fees and expenses incurred in relation to a report prepared under [section 133](../2004/90-care-of-children-act-2004.md#DLM317963) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, on 6 October 2023, by [section 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716033) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915980"></a>
+
+#### 2 Jurisdiction and powers: under specific enactments
+
+A Family Court Associate has jurisdiction under the following enactments and, unless otherwise provided, has the powers of a Family Court Judge to exercise that jurisdiction:
+
+- (a) [sections 7(8)(a)](../1955/93-adoption-act-1955.md#DLM293138), [8](../1955/93-adoption-act-1955.md#DLM293149), [23](../1955/93-adoption-act-1955.md#DLM293315), and [23A](../1955/93-adoption-act-1955.md#DLM293320) of the Adoption Act 1955:
+- (b) [sections 46E](../2004/90-care-of-children-act-2004.md#DLM6027370), [46F](../2004/90-care-of-children-act-2004.md#DLM6027371), [46G](../2004/90-care-of-children-act-2004.md#DLM6027380), [46O](../2004/90-care-of-children-act-2004.md#DLM6027390), [46Q](../2004/90-care-of-children-act-2004.md#DLM6027393), [47](../2004/90-care-of-children-act-2004.md#DLM317606), [49A(3)](../2004/90-care-of-children-act-2004.md#DLM6027830), [59(4)](../2004/90-care-of-children-act-2004.md#DLM317638), [77](../2004/90-care-of-children-act-2004.md#DLM317665), [77B(1)](../2004/90-care-of-children-act-2004.md#DLM4169378), [132](../2004/90-care-of-children-act-2004.md#DLM317962), [134](../2004/90-care-of-children-act-2004.md#DLM317964), [137](../2004/90-care-of-children-act-2004.md#DLM317968), [139A](../2004/90-care-of-children-act-2004.md#DLM6028038), and [141(2)](../2004/90-care-of-children-act-2004.md#DLM317973) of the Care of Children Act 2004:
+- (c) [sections 99](../1991/142-child-support-act-1991.md#DLM255325) (if an application is undefended), [103A](../1991/142-child-support-act-1991.md#DLM255334), [103B](../1991/142-child-support-act-1991.md#DLM255336), and [103C](../1991/142-child-support-act-1991.md#DLM255338) (in respect of the latter 3 preceding provisions, extending the time for lodging an appeal), [104](../1991/142-child-support-act-1991.md#DLM255345), [105](../1991/142-child-support-act-1991.md#DLM255350), [106](../1991/142-child-support-act-1991.md#DLM255352), [117](../1991/142-child-support-act-1991.md#DLM255382), and [184](../1991/142-child-support-act-1991.md#DLM257033) of the Child Support Act 1991:
+- (d) [sections 51](94-family-proceedings-act-1980.md#DLM40448) (if an application is undefended), [54](94-family-proceedings-act-1980.md#DLM40455) and [55](94-family-proceedings-act-1980.md#DLM40458) (in respect of both provisions, only on the application of a party), [56](94-family-proceedings-act-1980.md#DLM40464), [91](94-family-proceedings-act-1980.md#DLM41209), and [145F](94-family-proceedings-act-1980.md#DLM41479) (if the respondent consents to the orders being made) of the Family Proceedings Act 1980:
+- (e) [Part 7](../2018/46-family-violence-act-2018.md#LMS112995) of the Family Violence Act 2018 (except section 188):
+- (f) [sections 26](../1955/92-marriage-act-1955.md#DLM292315) and [27](../1955/92-marriage-act-1955.md#DLM292319) of the Marriage Act 1955:
+- (g) [sections 39](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002) and [40](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) of the Oranga Tamariki Act 1989 (in respect of both provisions, if no District Court Judge is available):
+- (h) [sections 25](../1976/166-matrimonial-property-act-1976.md#DLM441455) (only with the consent of the parties), [37](../1976/166-matrimonial-property-act-1976.md#DLM441682), [40](../1976/166-matrimonial-property-act-1976.md#DLM441715), [42](../1976/166-matrimonial-property-act-1976.md#DLM441723), and [43](../1976/166-matrimonial-property-act-1976.md#DLM441731) (only on the application of a party) of the Property (Relationships) Act 1976:
+- (i) [sections 15](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126591), [48](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127053), [66(2)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093), [68](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127095), [69](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127096), and [70](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127097) of the Protection of Personal and Property Rights Act 1988:
+- (j) [section 10(2) and (3)](../1969/18-status-of-children-act-1969.md#DLM391022) (in respect of undefended applications) of the Status of Children Act 1969.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: inserted, on 6 October 2023, by [section 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716033) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915981"></a>
+
+#### 3 Jurisdiction and powers: generally
+
+A Family Court Associate has the powers of a Family Court Judge to deal with any matter in respect of which a Family Court Associate is conferred jurisdiction by any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 6 October 2023, by [section 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716033) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
+<a id="LMS915982"></a>
+
+#### 4 Powers of Registrars
+
+(1) A Family Court Associate has the jurisdiction and may exercise the powers conferred on a Registrar of the Family Court by or under any enactment.
+
+(2) A Family Court Associate has the jurisdiction and may exercise the powers conferred on a Registrar of the District Court under [sections 77](../2004/90-care-of-children-act-2004.md#DLM317665), [117](../2004/90-care-of-children-act-2004.md#DLM317942), and [118](../2004/90-care-of-children-act-2004.md#DLM317943) of the Care of Children Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: inserted, on 6 October 2023, by [section 7](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716033) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -1131,7 +1319,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [section 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716031)
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): [Part 1](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716034)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
