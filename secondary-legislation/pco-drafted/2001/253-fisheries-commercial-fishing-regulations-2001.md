@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 6 October 2023
 
 Silvia Cartwright, Governor-General
 
@@ -139,6 +139,8 @@ In these regulations, unless the context otherwise requires,—
 
 **fishing method** means the way in which fishing gear is used to take fish or any other practice that may reasonably be expected to result in fish being taken
 
+**flapper** or **flappers** means a panel or panels of netting inserted inside the trawl net or Danish seine net in such a way that it allows fish to pass from the front to the rear of the net but limits their return
+
 **flatfishes** include the following species:
 
 - (a) *Rhombosolea plebia* (sand flounder, also known as dab, white, diamond, or square flounder):
@@ -200,6 +202,8 @@ In these regulations, unless the context otherwise requires,—
 - (a) *Tetrapturus audax* (striped marlin):
 - (b) *Makaira nigricans* (blue marlin):
 - (c) *Makaira indica* (black marlin)
+
+**method of strengthening** means a method by which a cod-end, and other parts of the net, can be strengthened by attaching ropes lengthwise to prevent stretching or around the circumference to restrict the diameter under the pressure of accumulated catch
 
 **mullet** includes a fish of the species *Mugil cephalus* (also known as the grey mullet) and *Upeneichthys lineatus* (also known as the goatfish or red mullet); but does not include yellow-eyed mullet
 
@@ -309,6 +313,13 @@ In these regulations, unless the context otherwise requires,—
 
 **skipjack tuna** means a fish of the species *Katsuwonus pelamis*
 
+**sleeves**—
+
+- (a) means material—
+  - (i) that is attached externally to the net; and
+  - (ii) that acts to lower the effective mesh size of a net; but
+- (b) does not include a chafer or chafing gear that is attached to the net
+
 **soft shell stage** means the state of a rock lobster following moulting where the exoskeleton has not reached full hardness
 
 **snapper** means a fish of the species *Pagrus auratus* (formerly known as *Chrysophrys auratus*)
@@ -380,8 +391,10 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **brown bullhead catfish**: substituted, on 1 April 2007, by [regulation 4](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426793) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 3 **catch landing return**: revoked, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 3 **deepwater clam**: inserted, on 1 October 2006, by [regulation 4](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404518) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
+- Regulation 3 **flapper**: inserted, on 6 October 2023, by [regulation 66](../2023/243-fisheries-amendment-regulations-2023.md#LMS892008) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **geospatial position reporting device**: inserted, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
 - Regulation 3 **landing report**: inserted, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+- Regulation 3 **method of strengthening**: inserted, on 6 October 2023, by [regulation 66](../2023/243-fisheries-amendment-regulations-2023.md#LMS892008) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **naturally attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
@@ -393,6 +406,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark line**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 3 **sleeves**: inserted, on 6 October 2023, by [regulation 66](../2023/243-fisheries-amendment-regulations-2023.md#LMS892008) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **surface longlining**: inserted, on 3 August 2023, by [regulation 4](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860849) of the Fisheries (Commercial Fishing) Amendment Regulations 2023 (SL 2023/171).
 - Regulation 3 **trawl net**: amended, on 1 October 2017, by [regulation 4(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 3 **trawl net** paragraph (a): amended, on 1 October 2017, by [regulation 4(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
@@ -740,7 +754,13 @@ Observers must be provided with on-board facilities that comply with the require
 (2) Vessels of the kind referred to in subclause (1) must not—
 
 - (a) fish in the New Zealand territorial sea at any time:
-- (b) fish in the Auckland Fisheries Management Area between 1 October of any year and 31 May of the following year.
+- (b) fish in fishery management areas 1 and 9 between 1 October of any year and 31 May of the following year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(2)(b): amended, on 6 October 2023, by [regulation 67](../2023/243-fisheries-amendment-regulations-2023.md#LMS892009) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM77049"></a>
 
@@ -750,8 +770,14 @@ The operator, notified user, or master of a vessel used for tuna longline fishin
 
 - (a) first tag and then release—
   - (i) marlin taken alive in New Zealand fisheries waters; and
-  - (ii) sailfish and spearfish taken alive in the Auckland Fisheries Management Area; and
+  - (ii) sailfish and spearfish taken alive in fishery management areas 1 and 9; and
 - (b) provide information on tagged and dead billfish to the chief executive in accordance with the Ministry's tagging programme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(a)(ii): amended, on 6 October 2023, by [regulation 68](../2023/243-fisheries-amendment-regulations-2023.md#LMS892010) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM77050"></a>
 
@@ -842,11 +868,13 @@ SR 1986/215 r 20A
 
 (1) Commercial fishers must not use or possess nets whose net mesh size is smaller than that specified for each species in the table in subclause (6).
 
-(2) The restriction in subclause (1) does not apply if purse seine or lampara nets are used by commercial fishers to take albacore, anchovy, blue mackerel, jack mackerel, garfish, kahawai, koheru, pilchard, saury, skipjack tuna, trevally, or yellowfin tuna.
+(1A) The minimum set net mesh size in the table in subclause (6) applies only when the relevant species of fish is the target species.
+
+(2) The restriction in subclause (1) does not apply if purse seine or lampara nets are used by commercial fishers to target albacore, anchovy, blue mackerel, jack mackerel, garfish, kahawai, koheru, pilchard, saury, skipjack tuna, trevally, or yellowfin tuna.
 
 (2A) The restriction in subclause (1) does not apply to trawl nets (*see* [regulation 71](#DLM78038)).
 
-(3) Despite subclause (1), commercial fishers may take koi or brown bullhead catfish with fyke nets, so long as the mesh of the nets is not less than 12 mm.
+(3) Despite subclause (1), commercial fishers may target koi or brown bullhead catfish with fyke nets, so long as the net mesh size is not less than 12 mm.
 
 (4) *\[Revoked\]*
 
@@ -885,7 +913,10 @@ SR 1986/215 r 21
 - Regulation 31 heading: amended, on 20 December 2015, by [regulation 5(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(1): amended, on 1 October 2017, by [regulation 5(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 31(1): amended, on 1 October 2017, by [regulation 5(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 31(1A): inserted, on 6 October 2023, by [regulation 69(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892011) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 31(2): amended, on 6 October 2023, by [regulation 69(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892011) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 31(2A): inserted, on 1 October 2017, by [regulation 5(3)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 31(3): replaced, on 6 October 2023, by [regulation 69(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892011) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 31(4): revoked, on 20 December 2015, by [regulation 5(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(5): amended, on 20 December 2015, by [regulation 5(3)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(6) table Eels: revoked, on 1 October 2004, by [regulation 4(2)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284689) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
@@ -1055,15 +1086,35 @@ SR 1986/215 r 28(3), (4)
 - (b) external eggs have been removed from that rock lobster by artificial means; or
 - (c) an egg-bearing appendage or pleopod or a part of it has been removed from that rock lobster or the tail is in such a state that the sex of the rock lobster cannot be determined; or
 - (d) that rock lobster is in the soft-shell stage; or
-- (e) the calcified bar or a part of the exoskeleton (the outer shell of the tail) of the first abdominal segment of the tail is fractured; or
-- (f) that rock lobster is in such a state that its tail cannot be properly measured as required under these regulations; or
-- (g) in the case of a spiny rock lobster, the calcified bar or a part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured or a part of a primary pleural spine of the second abdominal segment is broken.
+- (e) *\[Revoked\]*
+- (f) *\[Revoked\]*
+- (g) the calcified bar or a part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the tail is fractured; or
+- (h) a part of a primary pleural spine of the second abdominal segment is broken.
+
+(1A) However, subclause (1)(g) and (h) does not apply to—
+
+- (a) a spiny rock lobster that—
+  - (i) weighs 600 g or more; or
+  - (ii) has a carapace length of 110 mm or more; or
+- (b) a packhorse rock lobster that—
+  - (i) weighs 2 kg or more; or
+  - (ii) has a tail length of 216 mm or more.
 
 (2) Commercial fishers must not take or possess rock lobsters to which this regulation applies.
 
 (3) No person may sell, possess for sale, or process for sale rock lobsters to which this regulation applies.
 
 SR 1986/215 r 29
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(1)(e): revoked, on 6 October 2023, by [regulation 74(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892019) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 41(1)(f): revoked, on 6 October 2023, by [regulation 74(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892019) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 41(1)(g): replaced, on 6 October 2023, by [regulation 74(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892019) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 41(1)(h): inserted, on 6 October 2023, by [regulation 74(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892019) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 41(1A): inserted, on 6 October 2023, by [regulation 74(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892019) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM77081"></a>
 
@@ -1280,7 +1331,7 @@ No person may sell live brown bullhead catfish.
 
 (3) Despite subclause (2), commercial fishers may—
 
-- (a) land any blue shark with its fins artificially attached:
+- (a) land any species of shark approved by the chief executive as being able to be landed with its fins artificially attached:
 - (b) land any species of shark approved by the chief executive as being able to be landed with its fins separate from its body if the ratio of the weight of the landed fins to the greenweight of the shark does not exceed the ratio approved by the chief executive.
 
 (4) If subclause (3)(b) applies, the fins must—
@@ -1291,6 +1342,7 @@ No person may sell live brown bullhead catfish.
 <details><summary>Amendment history</summary>
 
 - Regulation 52B: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 52B(3)(a): replaced, on 6 October 2023, by [regulation 75](../2023/243-fisheries-amendment-regulations-2023.md#LMS892020) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1300,9 +1352,12 @@ No person may sell live brown bullhead catfish.
 
 (1) The chief executive may issue, amend, or revoke a circular that—
 
-- (a) specifies the species of shark for which fins may be landed separately from the body of the shark; and
-- (b) sets the fin to greenweight ratio for the landing of fins and bodies for each species of shark specified under paragraph (a); and
-- (c) specifies the primary fins associated with each species of shark specified under paragraph (a).
+- (a) specifies the species of shark for which—
+  - (i) fins may be landed separately from the body of the shark; or
+  - (ii) fins may be landed artificially attached to the body of the shark; and
+- (b) for a circular issued under paragraph (a)(i),—
+  - (i) sets the fin to greenweight ratio for the landing of fins and bodies for each species of shark; and
+  - (ii) specifies the primary fins associated with each species of shark.
 
 (2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to have an interest in the circular.
 
@@ -1321,7 +1376,7 @@ No person may sell live brown bullhead catfish.
 <details><summary>Amendment history</summary>
 
 - Regulation 52C: inserted, on 1 October 2014, by [regulation 5](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241112) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
-- Regulation 52C(1): amended, on 28 October 2021, by [regulation 29(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509162) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 52C(1): replaced, on 6 October 2023, by [regulation 76](../2023/243-fisheries-amendment-regulations-2023.md#LMS892021) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 52C(3): inserted, on 28 October 2021, by [regulation 29(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509162) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
@@ -1421,21 +1476,34 @@ SR 1986/215 r 32
 
 #### 54 Longlines, static fishing gear, and set nets
 
-(1) Commercial fishers must not use for fishing, or have on board a fishing vessel, longlines, set nets, or other static fishing gear without surface floats at each end.
+(1) Commercial fishers must not use for fishing, or have on board a fishing vessel, longlines, set nets, pots attached to a backbone, or other static fishing gear without surface floats at each end.
 
 (2) Each surface float must be clearly, permanently, and legibly marked with the registration number of the fishing vessel from which it was or will be set, or is being transported.
 
 (3) Despite subclause (1), trot lines, droplines, and dahn lines may be marked at one end only.
 
+(4) This regulation does not apply to fyke nets.
+
 SR 1986/215 r 33
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1): amended, on 6 October 2023, by [regulation 77(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892022) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 54(4): inserted, on 6 October 2023, by [regulation 77(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892022) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78008"></a>
 
 #### 55 Fyke nets
 
-Commercial fishers must not use for fishing, or have on board a fishing vessel, fyke nets unless surface floats are securely attached that are clearly, permanently, and legibly marked with the registration number of the vessel from which it is set or transported.
+Commercial fishers must not use for fishing, or have on board a fishing vessel, a fyke net unless a surface float is securely attached that is clearly, permanently, and legibly marked with the registration number of the vessel from which it is set or transported.
 
-SR 1986/215 r 34
+<details><summary>Amendment history</summary>
+
+- Regulation 55: replaced, on 6 October 2023, by [regulation 78](../2023/243-fisheries-amendment-regulations-2023.md#LMS892024) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78009"></a>
 
@@ -1445,9 +1513,12 @@ SR 1986/215 r 34
 
 (2) Each pot and surface buoy or float must be clearly, permanently, and legibly marked with the registration number of the vessel from which it is set or transported.
 
+(3) This regulation does not apply to pots attached to a backbone.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 1 June 2009, by [regulation 6](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943309) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Regulation 56(3): inserted, on 6 October 2023, by [regulation 79](../2023/243-fisheries-amendment-regulations-2023.md#LMS892025) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1650,9 +1721,18 @@ SR 1986/215 r 37
 
 (3) For the purposes of subclause (1), the width of a channel, river, or stream is the distance between the bank of the channel, river, or stream, measured at right angles at that place and at that time.
 
-(4) For the purposes of subclause (2), the width of an arm of the sea, including an estuary, inlet, bay, or sound, is the distance between a point on the water's edge and a point on the opposing water's edge that at some point intersects the net, or a wing, leader, or other item attached to the net.
+(4) For the purposes of subclause (2), **width of an arm of the sea**—
+
+- (a) means the shortest line of any straight lines that may be drawn between any point on the water’s edge and any point on the opposing water’s edge, being a line that at some point intersects the net, or a wing, leader, or other item attached to the net; and
+- (b) includes an estuary, inlet, bay, or sound.
 
 SR 1986/215 r 38
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(4): replaced, on 6 October 2023, by [regulation 80](../2023/243-fisheries-amendment-regulations-2023.md#LMS892027) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78022"></a>
 
@@ -1720,7 +1800,7 @@ SR 1986/215 r 41A
 
 (7) Before issuing an authorisation under subclause (5), the chief executive must be satisfied that the commercial fisher has previously used a set net or a combination of set nets, whether attached together or otherwise, whose total length was not less than 3 000 m.
 
-(8) Commercial fishers must not use or possess set nets with a total length of more than 500 m if, when the nets are set, they have part of their upper edge more than 2 m from the surface of the water unless the nets have surface floats attached at intervals of 500 m or less.
+(8) *\[Revoked\]*
 
 (9) Commercial fishers must not, in rivers, streams, lakes, lagoons, or estuaries,—
 
@@ -1728,6 +1808,12 @@ SR 1986/215 r 41A
 - (b) set a set net within 60 m of another set net.
 
 SR 1986/215 r 42
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(8): revoked, on 6 October 2023, by [regulation 81](../2023/243-fisheries-amendment-regulations-2023.md#LMS892028) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78030"></a>
 
@@ -1770,9 +1856,18 @@ SR 1986/215 r 44
 - (a) is less than 125 mm in the cod-end; or
 - (b) has more than 1 layer of mesh; or
 - (c) has liners, sleeves, or flappers of any material; or
-- (d) has a form of strengthening with centres less than 1 m.
+- (d) has a method of strengthening with centres less than 1 m.
+
+(3) In this regulation, **liner** means any material that is attached to any part of the inside of a Danish seine net in a way that means it acts to reduce the ability of fish to escape the net.
 
 SR 1986/215 r 45
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(2)(d): amended, on 6 October 2023, by [regulation 82(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892030) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 69(3): inserted, on 6 October 2023, by [regulation 82(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892030) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78036"></a>
 
@@ -1814,6 +1909,8 @@ SR 1986/215 r 46
 - (a) is fishing for or intends to fish for scampi or prawn killer; and
 - (b) has notified the chief executive in writing of the fisher's intention to fish for scampi or prawn killer in that fishing year.
 
+(6) In this regulation, **liner** means any material that is attached to any part of the inside of a trawl net in a way that means it acts to reduce the ability of fish to escape the net.
+
 SR 1986/215 r 47
 
 <details><summary>Amendment history</summary>
@@ -1823,6 +1920,7 @@ SR 1986/215 r 47
 - Regulation 71(5): added, on 1 October 2004, by [regulation 3](../2004/329-fisheries-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290808) of the Fisheries (Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/329).
 - Regulation 71(5)(a): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 - Regulation 71(5)(b): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+- Regulation 71(6): inserted, on 6 October 2023, by [regulation 83](../2023/243-fisheries-amendment-regulations-2023.md#LMS892032) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1858,7 +1956,7 @@ SR 1986/215 r 47
 
 (6) A person who uses a trawl net that has been approved under this regulation must comply with the terms and conditions of its approval (as varied from time to time).
 
-(7) If a person fails to comply with the terms and conditions of an approval, the approval ceases to have effect in respect of that person.
+(7) *\[Revoked\]*
 
 (8) *See* [clause 13A](#DLM7459358) of Schedule 2 for the fee that must be paid in relation to an application.
 
@@ -1869,7 +1967,7 @@ SR 1986/215 r 47
 - Regulation 71A(4): replaced, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 - Regulation 71A(5): replaced, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 - Regulation 71A(6): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
-- Regulation 71A(7): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(7): revoked, on 6 October 2023, by [regulation 84](../2023/243-fisheries-amendment-regulations-2023.md#LMS892033) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 71A(8): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 
 </details>
@@ -2170,12 +2268,15 @@ SR 1986/215 r 54
 
 (2) Commercial fishers must not use or have on board a fishing vessel any pot used to take octopus unless the entrance to the pot is covered and secured by a latch or similar device so that an octopus must force its way into the pot.
 
+(3) The requirements in subclauses (1) and (2) only apply when the specified species in that subclause is the target species.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 79A: inserted, on 1 June 2009, by [regulation 10](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943315) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 79A(1): replaced, on 1 July 2020, by [regulation 4(1)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
 - Regulation 79A(1A): revoked, on 1 July 2020, by [regulation 4(2)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
 - Regulation 79A(1B): revoked, on 1 July 2020, by [regulation 4(2)](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311243) of the Fisheries (Commercial Fishing) Amendment Regulations 2020 (LI 2020/85).
+- Regulation 79A(3): inserted, on 6 October 2023, by [regulation 85](../2023/243-fisheries-amendment-regulations-2023.md#LMS892034) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -2444,7 +2545,7 @@ SR 1986/215 r 56A
 
 (2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), [80A](#DLM6700827), or [80B](#LMS877375).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), [79A](#DLM2117328), or [81B(1)(a), (b), or (c)](#LMS915810).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58C(1) and (2)](#LMS643211), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), [79A](#DLM2117328), or [81B(1)(a), (b), or (c)](#LMS915810).
 
 <details><summary>Amendment history</summary>
 
@@ -2458,6 +2559,7 @@ SR 1986/215 r 56A
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 6 October 2023, by [regulation 86](../2023/243-fisheries-amendment-regulations-2023.md#LMS892035) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 84(3): amended, on 5 October 2023, by [regulation 5](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892255) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242).
 - Regulation 84(3): amended, on 5 January 2022, by [regulation 5](../2021/398-commercial-fishing-sea-lion-exclusion-device-amendment-regulations-2021.md#LMS602136) of the Commercial Fishing (Sea Lion Exclusion Device) Amendment Regulations 2021 (SL 2021/398).
 - Regulation 84(3): amended, on 1 October 2020, by [regulation 37](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382990) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
@@ -2638,45 +2740,71 @@ The fees payable in respect of an application for a special permit under [sectio
 
 ### Part 3 Controlled fisheries fees
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM1821220"></a>
 
 ##### Application fees
+
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78607"></a>
 
 #### 9 Application fees under section 29 of 1983 Act
 
-The fees payable on an application under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act are as follows:
+<details><summary>Amendment history</summary>
 
-| **Type of application** |  | **$** |
-| --- | --- | --- |
-| (a) | to inspect the Register of Controlled Fishery Licences | 3 |
-| (b) | to obtain a copy of a specified entry in the Register of Controlled Fishery Licences— |  |
-|  | - (i) if the fee under paragraph (a) has been paid | 5 |
-|  | - (ii) if the fee under paragraph (b) has not been paid | 8 |
-| (c) | for a licence under [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act | 75 |
-| (d) | for the renewal of a permit under [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act | 75 |
-| (e) | for a temporary licence issued by the chief executive under [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act | 75 |
-| (f) | another application under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act that is made to the chief executive | 75 |
+- Schedule 2 Part 3 clause 9: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM78609"></a>
 
 ##### Boat authority fees
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM78610"></a>
 
 #### 10 Annual licence fee
 
-The holder of a licence granted under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act must pay, in respect of every boat authority issued for the vessel specified in the licence, a fee of $200 for every year or part of a year for which the licence is current.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 clause 10: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM78611"></a>
 
 #### 11 No extra fee payable if new boat authority issued for contiguous fishery
 
-No further fee is payable for the cancellation of the original boat authority or the issue of an appropriate new boat authority if—
+<details><summary>Amendment history</summary>
 
-- (a) the holder of a licence granted under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the 1983 Act is also granted a licence under that Part to fish in another controlled fishery contiguous to the first for the same species of fish; and
-- (b) a vessel for which a boat authority has been issued is to be used in both controlled fisheries by the licensee.
+- Schedule 2 Part 3 clause 11: revoked, on 6 October 2023, by [regulation 88](../2023/243-fisheries-amendment-regulations-2023.md#LMS892038) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM78612"></a>
 
@@ -3127,6 +3255,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 5](../2023/243-fisheries-amendment-regulations-2023.md#LMS892039)
 
 Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [Part 1](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892256)
 
