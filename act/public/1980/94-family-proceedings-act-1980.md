@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 21 January 1981
 
@@ -1224,11 +1224,14 @@ An application for a paternity order in respect of a child (whether it is born, 
 
 (2) For the purposes of proceedings under [section 74](#DLM40856), a paternity order in respect of a child shall be conclusive evidence that the person against whom it is made is the father of the child.
 
+(3) If an application made under [section 47](#DLM40439) is undefended, a Family Court Associate or Family Court Judge may make an order under this section.
+
 1968 No 62 ss 51, 52
 
 <details><summary>Amendment history</summary>
 
 - Section 51(1): replaced, on 1 July 2005, by [section 17](../2004/91-status-of-children-amendment-act-2004.md#DLM319235) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 51(3): inserted, on 6 October 2023, by [section 46](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716079) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1289,6 +1292,8 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - (a) parentage tests may be carried out by any person or persons who are qualified to do so, whether or not any of them is the person by whom the report is compiled; and
 - (b) the consent of a minor who has attained the age of 16 years to submit to parentage tests shall have the same effect as the consent of a person of full age.
 
+(3) A Family Court Associate has the jurisdiction and powers of a Family Court Judge under subsection (1) in respect of an application made by a party to the proceedings.
+
 1968 No 62 s 50(1)
 
 <details><summary>Amendment history</summary>
@@ -1298,6 +1303,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Section 54(1)(b): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 54(2)(a): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 54(2)(b): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 54(3): inserted, on 6 October 2023, by [section 47](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716080) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1318,7 +1324,10 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 (2) Where parentage tests carried out on a person do not show that the person is not a natural parent of the child, the report may contain an evaluation of the significance of the results of the parentage tests in determining whether that person is a natural parent of the child.
 
-(3) Where a report on parentage tests has been submitted to a court under this section the court may, of its own motion or on the application of a party, obtain from the person by whom the report was compiled a written statement explaining or amplifying any matter in the report.
+(3) Where a report on parentage tests has been submitted to a court under this section, the person who made the report must provide a written statement explaining or amplifying any matter in the report if required to do so by—
+
+- (a) a Judge, on the Judge’s own initiative or on the application of a party to the proceedings; or
+- (b) a Family Court Associate, on the application of a party to the proceedings.
 
 (4) A written statement so obtained shall be deemed to form part of the report.
 
@@ -1333,7 +1342,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Section 55(1)(e): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 55(1)(f): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 55(2): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 55(3): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 55(3): replaced, on 6 October 2023, by [section 48](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716081) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1341,17 +1350,20 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 56 Right of examination
 
-Where a report on parentage tests is submitted to a court, the court may on the application of any party summon as a witness in the proceedings—
+(1) Where a report on parentage tests is submitted to a court, the court may on the application of any party summon as a witness in the proceedings—
 
 - (a) the person who has compiled the report; and
 - (b) any other person who has done anything necessary for the carrying out of the parentage tests or for the preparation of the report.
+
+(2) A Family Court Associate has the jurisdiction and powers of a Family Court Judge under subsection (1).
 
 1968 No 62 s 50(6)
 
 <details><summary>Amendment history</summary>
 
-- Section 56: amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
-- Section 56(b): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 56(1): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 56(1)(b): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 56(2): inserted, on 6 October 2023, by [section 49](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716082) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1359,7 +1371,7 @@ Where a report on parentage tests is submitted to a court, the court may on the 
 
 #### 57 Refusal of parentage tests
 
-(1) In any civil proceedings in which the natural parentage of a child is in issue, whether or not the court has recommended under [section 54(1)](#DLM40455) that parentage tests should be carried out on a person, evidence may be given to the court as to the refusal of that person to consent (or, where the person is under 16 years of age, as to the refusal to consent to such parentage tests of the person who is competent to do so on that person's behalf).
+(1) In any civil proceedings in which the natural parentage of a child is in issue, whether or not a recommendation has been made under [section 54(1)](#DLM40455) that parentage tests should be carried out on a person, evidence may be given to the court as to the refusal of that person to consent (or, where the person is under 16 years of age, as to the refusal to consent to such parentage tests of the person who is competent to do so on that person's behalf).
 
 (2) Subject to the right of the person who refuses to consent to the parentage tests to explain the reasons for that person's refusal, and to cross-examine witnesses and call evidence, the court may draw such inferences (if any) from the fact of refusal as appear to it to be proper in the circumstances.
 
@@ -1368,6 +1380,7 @@ Where a report on parentage tests is submitted to a court, the court may on the 
 <details><summary>Amendment history</summary>
 
 - Section 57 heading: amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 57(1): amended, on 6 October 2023, by [section 50](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716083) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 57(1): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 57(2): amended, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 
@@ -2187,12 +2200,15 @@ make an order directing the respondent to pay to the applicant, for such period 
 
 (5) At the request of the court, the officer making the report shall appear as a witness in respect of any matter referred to in or arising out of the report.
 
+(6) A Family Court Associate has the jurisdiction and powers of a Family Court Judge under subsections (1) and (5).
+
 1968 No 62 s 8(2)–(4)
 
 <details><summary>Amendment history</summary>
 
 - Section 91(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 91(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 91(6): inserted, on 6 October 2023, by [section 51](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716084) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -3475,12 +3491,21 @@ An application for a maintenance order in respect of a child may be made only—
 
 #### 145F Power of court to make maintenance orders in respect of children
 
-Every application under [section 145A(b)](#DLM41462) shall be heard and determined in the Family Court.
+(1) An application referred to in [section 145A(b)](#DLM41462) must be heard and determined by a Family Court Judge.
+
+(2) However, if the respondent consents to the orders sought in the application no hearing is required and the orders sought may be made by—
+
+- (a) a Family Court Judge; or
+- (b) a Family Court Associate exercising the powers of a Family Court Judge.
+
+(3) Before making any orders under subsection (2), the Family Court Judge or Family Court Associate must—
+
+- (a) advise the respondent to obtain legal advice; and
+- (b) afford the respondent the opportunity to obtain that advice.
 
 <details><summary>Amendment history</summary>
 
-- Section 145F: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
-- Section 145F: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 145F: replaced, on 6 October 2023, by [section 52](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716086) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -5011,6 +5036,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 4](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716087)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
