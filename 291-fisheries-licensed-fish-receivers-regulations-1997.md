@@ -10,9 +10,9 @@ gazetted: "1997-11-06"
 
 # Fisheries (Licensed Fish Receivers) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2022-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2022
+**Version as at:** 6 October 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -57,7 +57,7 @@ In these regulations, unless the context otherwise requires,—
 
 **premises** means any premises or location at which—
 
-- (a) fish is received from commercial fishers or processed or distributed; and
+- (a) fish is received from commercial fishers or processed or distributed; or
 - (b) any prescribed source document or other record required by the [Fisheries (Recordkeeping) Regulations 1990](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM139497) (SR 1990/219) is kept or required to be kept by the licensed fish receiver
 
 **prescribed source document** has the meaning given in [regulation 11](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) of the Fisheries (Recordkeeping) Regulations 1990 (SR 1990/219)
@@ -72,6 +72,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **fish receiving**: replaced, on 1 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 2 **key internal controls**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79662) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 2 **licensed fish receiver**: substituted, on 1 October 2001, by [regulation 3(3)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79662) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+- Regulation 2 **premises** paragraph (a): amended, on 6 October 2023, by [regulation 100](../2023/243-fisheries-amendment-regulations-2023.md#LMS892056) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2 **related party**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79662) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 2 **species**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79662) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 2 **state**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79662) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
@@ -510,6 +511,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 9](../2023/243-fisheries-amendment-regulations-2023.md#LMS892057)
 
 Fisheries Amendment Act 2022 (2022 No 56): [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096)
 
