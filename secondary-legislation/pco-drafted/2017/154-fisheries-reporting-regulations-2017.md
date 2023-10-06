@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 6 October 2023
 
 Patsy Reddy, Governor-General
 
@@ -31,7 +31,7 @@ These regulations are administered by the Ministry for Primary Industries.
 These regulations are made under [sections 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [304](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the Fisheries Act 1996.
+- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
 
 **Regulations**
 
@@ -78,13 +78,13 @@ In these regulations, unless the context otherwise requires,—
     - (A) leaves any place at which the vessel is moored or berthed or launched; or
     - (B) enters the exclusive economic zone through its seaward boundary; and
   - (ii) ends when the vessel—
-    - (A) returns to a place at which the permit holder using the vessel is permitted to land fish and any fish is removed from the vessel or the vessel with fish on board is removed from the water; or
+    - (A) returns to a place at which the permit holder using the vessel is permitted to land fish and any fish is removed from the vessel or the vessel is removed from the water; or
+    - (AA) returns to a place at which the vessel is moored or berthed after fish have been placed in a holding container in the water and there are no fish remaining on board, unless fishing is intended to resume on the following day and 1 or more persons remain on board the vessel; or
+    - (AB) for a trip involving setting only, returns to a place at which the vessel is moored or berthed; or
     - (B) having been granted approval under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act, leaves the exclusive economic zone by its seaward boundary:
 - (b) if the permit holder does not use a vessel,—
   - (i) starts when the permit holder begins fishing; and
-  - (ii) ends when the permit holder returns to a place where the permit holder may—
-    - (A) land the fish in accordance with the conditions of their permit; or
-    - (B) hold the fish in a holding container
+  - (ii) ends when the permit holder stops fishing for the day
 
 **holding container**—
 
@@ -123,6 +123,10 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **fishing trip** paragraph (a)(ii)(A): amended, on 6 October 2023, by [regulation 104(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 3 **fishing trip** paragraph (a)(ii)(AA): inserted, on 6 October 2023, by [regulation 104(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 3 **fishing trip** paragraph (a)(ii)(AB): inserted, on 6 October 2023, by [regulation 104(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 3 **fishing trip** paragraph (b)(ii): replaced, on 6 October 2023, by [regulation 104(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892070) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 3 **permit holder** paragraph (b): replaced, on 10 January 2019, by [regulation 4](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140448) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 
 </details>
@@ -1201,7 +1205,13 @@ A person who commits an offence against—
 
 - (a) [regulation 48(a)](#DLM7324208) is liable on conviction to a fine not exceeding $10,000:
 - (b) any of paragraphs (b) to (f) of [regulation 48](#DLM7324208) is liable on conviction to a fine not exceeding $20,000:
-- (c) any of paragraphs (g) to (k) of [regulation 48](#DLM7324208) is liable on conviction to a fine not exceeding $100,000.
+- (c) any of paragraphs (g) to (l) of [regulation 48](#DLM7324208) is liable on conviction to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(c): amended, on 6 October 2023, by [regulation 105](../2023/243-fisheries-amendment-regulations-2023.md#LMS892071) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM7324210"></a>
 
@@ -2686,6 +2696,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 11](../2023/243-fisheries-amendment-regulations-2023.md#LMS892072)
 
 Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [regulation 7](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892258)
 
