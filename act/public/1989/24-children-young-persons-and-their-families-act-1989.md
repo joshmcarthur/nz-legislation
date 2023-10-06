@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 6 October 2023
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -1851,7 +1851,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 39 Place of safety warrants
 
-(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
+(1) Any District Court Judge or, if no District Court Judge is available, a Family Court Associate or any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
 
 (1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
 
@@ -1870,6 +1870,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 6 October 2023, by [section 77](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716114) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 39(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 39(1): amended, on 1 October 2012, by [section 207(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 39(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -1885,7 +1886,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 40 Warrant to remove child or young person
 
-(1) Where an application for a care or protection order has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, where there are reasonable grounds for believing that the child or young person is—
+(1) Where an application for a care or protection order has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, a Family Court Associate or any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, where there are reasonable grounds for believing that the child or young person is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
@@ -1913,6 +1914,7 @@ issue a warrant authorising any constable, either by name or generally, or the c
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 6 October 2023, by [section 78](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716115) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 40(1): amended, on 1 July 2019, by [section 36](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064586) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 40(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 40(1): amended, on 1 October 2012, by [section 207(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -15933,6 +15935,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 9](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716120)
 
 [Oranga Tamariki Amendment Act 2022](../2022/81-oranga-tamariki-amendment-act-2022.md#LMS597593) (2022 No 81)
 
