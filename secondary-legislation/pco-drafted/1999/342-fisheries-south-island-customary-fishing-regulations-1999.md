@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Fisheries (South Island Customary Fishing) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 6 October 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -73,7 +73,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - (a) in relation to a particular area, means the hapū or iwi that hold mana whenua and mana moana over that area and are represented by 1 of the following bodies or trusts, or the bodies or trusts that replace them:
   - (i) Te Rūnanga o Ngāi Tahu:
-  - (ii) Ngāti Apa ki te Rā Tō Post-Settlement Trust:
+  - (ii) Ngāti Apa ki te Rā Tō Trust:
   - (iii) Te Pātaka a Ngāti Kōata:
   - (iv) Ngāti Rārua Iwi Trust:
   - (v) Ngāti Tama ki Te Waipounamu Trust:
@@ -101,6 +101,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 2(1) **mātaitai reserve**: amended, on 1 January 2020, by [regulation 4(2)(b)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **Tangata Tiaki/Kaitiaki**: replaced, on 1 January 2020, by [regulation 4(3)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **tāngata whenua**: replaced, on 1 January 2020, by [regulation 4(4)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
+- Regulation 2(1) **tāngata whenua** paragraph (a)(ii): replaced, on 6 October 2023, by [regulation 124](../2023/243-fisheries-amendment-regulations-2023.md#LMS892097) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Regulation 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Regulation 2(2): amended, on 1 January 2020, by [regulation 4(5)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
@@ -746,15 +747,19 @@ A Tangata Tiaki/Kaitiaki for a customary food gathering area/rohe moana may prov
 
 #### 25 Power to restrict or prohibit fishing in mātaitai reserves
 
-(1) The Tāngata Tiaki/Kaitiaki of a mātaitai reserve may make bylaws restricting or prohibiting the taking of fish, aquatic life, or seaweed from within the whole or any part of the mātaitai reserve for any purpose that the Tāngata Tiaki/Kaitiaki consider necessary for the sustainable management of the fish, aquatic life, and seaweed in that mātaitai reserve.
+(1) The Tāngata Tiaki/Kaitiaki of a mātaitai reserve may make bylaws in respect of the whole or any part of a mātaitai reserve for any purpose that the Tāngata Tiaki/Kaitiaki consider necessary for the sustainable management of the fisheries resources in that mātaitai reserve that restrict or prohibit—
+
+- (a) the taking of fisheries resources from the mātaitai reserve; or
+- (b) the possession of fisheries resources in the mātaitai reserve; or
+- (c) the possession of fisheries resources taken from within the mātaitai reserve.
 
 (2) Bylaws made under this regulation may impose restrictions or prohibitions relating to all or any of the following matters:
 
-- (a) the species of fish, aquatic life, and seaweed that may be taken:
-- (b) the quantity of each species that may be taken:
-- (c) size limits relating to each species to be taken:
+- (a) the species of fish, aquatic life, and seaweed that may be taken or possessed:
+- (b) the quantity of each species that may be taken or possessed:
+- (c) size limits relating to each species to be taken or possessed:
 - (d) the method by which each species may be taken:
-- (e) the area or areas in which each species may be taken:
+- (e) the area or areas in which each species may be taken or possessed:
 - (f) any other matters the Tāngata Tiaki/Kaitiaki consider necessary for the sustainable management of fisheries resources, including (without limitation) customary food gathering purposes, in the mātaitai reserve.
 
 (3) Bylaws made under this regulation apply generally to all persons fishing in the mātaitai reserve.
@@ -773,8 +778,11 @@ A Tangata Tiaki/Kaitiaki for a customary food gathering area/rohe moana may prov
 <details><summary>Amendment history</summary>
 
 - Regulation 25 heading: amended, on 1 January 2020, by [regulation 26(1)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
-- Regulation 25(1): amended, on 1 January 2020, by [regulation 26(2)(a)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
-- Regulation 25(1): amended, on 1 January 2020, by [regulation 26(2)(b)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
+- Regulation 25(1): replaced, on 6 October 2023, by [regulation 125(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892098) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 25(2)(a): amended, on 6 October 2023, by [regulation 125(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892098) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 25(2)(b): amended, on 6 October 2023, by [regulation 125(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892098) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 25(2)(c): amended, on 6 October 2023, by [regulation 125(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892098) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 25(2)(e): amended, on 6 October 2023, by [regulation 125(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892098) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 25(2)(f): amended, on 1 January 2020, by [regulation 26(3)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 25(4): replaced, on 1 January 2020, by [regulation 26(4)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 25(6): amended, on 1 January 2020, by [regulation 26(5)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203629) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
@@ -785,7 +793,7 @@ A Tangata Tiaki/Kaitiaki for a customary food gathering area/rohe moana may prov
 
 #### 26 Notification of restriction or prohibition
 
-(1) On the making of a bylaw under [regulation 25](#DLM297649) restricting or prohibiting the taking of fish, aquatic life, or seaweed within a mātaitai reserve,—
+(1) On the making of a bylaw under [regulation 25](#DLM297649) restricting or prohibiting the taking or possession of fish, aquatic life, or seaweed within a mātaitai reserve,—
 
 - (a) the Tāngata Tiaki/Kaitiaki must notify the Minister of the bylaw; and
 - (b) the notification must be accompanied by a copy of the bylaw and a statement of the reasons why the Tāngata Tiaki/Kaitiaki consider the proposed restriction or prohibition necessary or desirable for the sustainable management of the fish, aquatic life, or seaweed in that mātaitai reserve.
@@ -815,6 +823,7 @@ A Tangata Tiaki/Kaitiaki for a customary food gathering area/rohe moana may prov
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1): amended, on 6 October 2023, by [regulation 126](../2023/243-fisheries-amendment-regulations-2023.md#LMS892099) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 26(1)(a): amended, on 1 January 2020, by [regulation 27(1)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203630) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 26(1)(b): amended, on 1 January 2020, by [regulation 27(2)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS203630) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 26(4): amended, on 28 October 2021, by [regulation 55(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473702) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
@@ -1166,6 +1175,18 @@ A person commits an offence against these regulations if, otherwise than in acco
 
 A person commits an offence against these regulations if the person breaches any bylaw notified under [regulation 26](#DLM297650).
 
+<a id="LMS916813"></a>
+
+#### 43A Defence available if fisheries resources taken from outside mātaitai reserve
+
+A person charged with an offence of possessing fisheries resources contrary to [regulation 43](#DLM297670) has a defence to those proceedings if the person can show that the fisheries resources to which the charge relates were lawfully taken from outside the mātaitai reserve.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 6 October 2023, by [regulation 127](../2023/243-fisheries-amendment-regulations-2023.md#LMS892101) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM297671"></a>
 
 #### 44 Penalties
@@ -1460,6 +1481,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 13](../2023/243-fisheries-amendment-regulations-2023.md#LMS892102)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
