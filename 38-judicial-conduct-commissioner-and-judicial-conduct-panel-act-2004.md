@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 19 May 2004
 
@@ -110,7 +110,8 @@ In this Act, unless the context otherwise requires,—
 - (f) in relation to the District Court, the Chief District Court Judge:
 - (g) in relation to the Environment Court, the Chief Environment Court Judge:
 - (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
-- (i) in relation to a coroner or an associate coroner, the chief coroner
+- (i) in relation to a coroner or an associate coroner, the chief coroner:
+- (j) in relation to a Family Court Associate, the Principal Family Court Judge
 
 **Judge**—
 
@@ -124,14 +125,15 @@ In this Act, unless the context otherwise requires,—
   - (vi) a District Court Judge; or
   - (vii) a Judge of the Environment Court; or
   - (viii) a Judge of the Maori Land Court; or
-  - (ix) a coroner or an associate coroner; and
+  - (ix) a coroner or an associate coroner; or
+  - (x) a Family Court Associate; and
 - (b) includes a person who holds office as an acting Judge, or an acting Associate Judge; but
 - (c) does not include a retired Judge or a former Judge
 
 **Judicial Conduct Commissioner** or **Commissioner**—
 
 - (a) means a Judicial Conduct Commissioner appointed under [section 7](#DLM293587); and
-- (b) in [sections 11 to 20](#DLM293592) and [34](#DLM293717), and clauses 7, 9, and 10 of [Schedule 2](#DLM293721), includes a Deputy Judicial Conduct Commissioner appointed under [section 8A](#DLM2840427) and carrying out his or her function under [section 8B](#DLM2840428)
+- (b) in [sections 11 to 20](#DLM293592) and [34](#DLM293717), and [clauses 7](#DLM293729), [9](#DLM293731), and [10](#DLM293732) of Schedule 2, includes a Deputy Judicial Conduct Commissioner appointed under [section 8A](#DLM2840427) and carrying out his or her function under [section 8B](#DLM2840428)
 
 **Judicial Conduct Panel** or **Panel** means a Judicial Conduct Panel appointed under [section 21(1)](#DLM293704).
 
@@ -150,10 +152,12 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Head of Bench** paragraph (g): amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 5 **Head of Bench** paragraph (h): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Head of Bench** paragraph (i): replaced, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **Head of Bench** paragraph (j): inserted, on 6 October 2023, by [section 71(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS781244) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 5 **Judge** paragraph (a)(iva): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 5 **Judge** paragraph (a)(v): amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 **Judge** paragraph (a)(viii): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Judge** paragraph (a)(ix): replaced, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **Judge** paragraph (a)(x): inserted, on 6 October 2023, by [section 71(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS781244) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 5 **Judge** paragraph (b): replaced, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 **Judicial Conduct Commissioner** or **Commissioner**: substituted, on 23 March 2010, by [section 4(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216612) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 
@@ -1117,6 +1121,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 6](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS781242)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
