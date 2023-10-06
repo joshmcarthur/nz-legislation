@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 6 October 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -429,7 +429,7 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 #### 25 Notification of mātaitai reserve and Tangata Kaitiaki/Tiaki
 
-(1) As soon as reasonably practicable, and in any case no later than 20 working days after the appointment of a Tangata Kaitiaki/Tiaki for a mātaitai reserve under [regulation 23](#DLM268651), the chief executive must cause to be published in a newspaper circulating in the locality of the mātaitai reserve, and in the *Gazette*, a notice—
+(1) As soon as reasonably practicable, and in any case no later than 20 working days after the appointment of a Tangata Kaitiaki/Tiaki for a mātaitai reserve under [regulation 24](#DLM268652), the chief executive must cause to be published in a newspaper circulating in the locality of the mātaitai reserve, and in the *Gazette*, a notice—
 
 - (a) stating that the mātaitai reserve has been declared under [regulation 23](#DLM268651); and
 - (b) describing the boundaries of the reserve; and
@@ -437,6 +437,12 @@ As soon as practicable after submissions have been made in accordance with [regu
 - (d) specifying conditions agreed for the mātaitai reserve.
 
 (2) The declaration of a mātaitai reserve under [regulation 23](#DLM268651) and appointment of Tangata Kaitiaki/Tiaki under [regulation 24](#DLM268652) take effect from a date to be specified in the *Gazette* notice under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 6 October 2023, by [regulation 95](../2023/243-fisheries-amendment-regulations-2023.md#LMS892048) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM268654"></a>
 
@@ -476,15 +482,19 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 #### 28 Power to restrict or prohibit fishing in mātaitai reserve
 
-(1) The Tangata Kaitiaki/Tiaki of a mātaitai reserve may make bylaws restricting or prohibiting the taking of fisheries resources from within the whole or any part of a mātaitai reserve for any purpose that the Tangata Kaitiaki/Tiaki considers necessary for the sustainable utilisation of the fisheries resources in that mātaitai reserve.
+(1) The Tangata Kaitiaki/Tiaki of a mātaitai reserve may make bylaws in respect of the whole or any part of a mātaitai reserve for any purpose that the Tangata Kaitiaki/Tiaki considers necessary for the sustainable utilisation of the fisheries resources in that mātaitai reserve that restrict or prohibit—
+
+- (a) the taking of fisheries resources from the mātaitai reserve; or
+- (b) the possession of fisheries resources in the mātaitai reserve; or
+- (c) the possession of fisheries resources taken from within the mātaitai reserve.
 
 (2) Bylaws made under this regulation may impose restrictions or prohibitions relating to all or any of the following matters:
 
-- (a) the species of fish, aquatic life, or seaweed that may be taken:
-- (b) the quantity of each species that may be taken:
-- (c) size limits relating to each species to be taken:
+- (a) the species of fish, aquatic life, or seaweed that may be taken or possessed:
+- (b) the quantity of each species that may be taken or possessed:
+- (c) size limits relating to each species to be taken or possessed:
 - (d) the method by which each species may be taken:
-- (e) the area or areas in which each species may be taken:
+- (e) the area or areas in which each species may be taken or possessed:
 - (f) any other matters the Tangata Kaitiaki/Tiaki considers necessary for the sustainable utilisation of fisheries resources in that mātaitai reserve.
 
 (3) Bylaws made under this regulation apply generally to all persons fishing in the mātaitai reserve.
@@ -497,11 +507,21 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 (7) A Tangata Kaitiaki/Tiaki may amend any bylaw deposited with the Ministry under subclause (4), in light of any submission received, and need not deposit the amended bylaw with the Ministry before notifying the Minister of that restriction or prohibition under [regulation 29](#DLM268658).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): replaced, on 6 October 2023, by [regulation 96(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892049) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 28(2)(a): amended, on 6 October 2023, by [regulation 96(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892049) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 28(2)(b): amended, on 6 October 2023, by [regulation 96(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892049) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 28(2)(c): amended, on 6 October 2023, by [regulation 96(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892049) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 28(2)(e): amended, on 6 October 2023, by [regulation 96(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892049) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM268658"></a>
 
 #### 29 Notification of restriction or prohibition
 
-(1) On the making of a bylaw under [regulation 28](#DLM268657) restricting or prohibiting the taking of fisheries resources within a mātaitai reserve, and after amending the bylaw under regulation 28(7) (if required), the Tangata Kaitiaki/Tiaki must notify the Minister of the proposed bylaw by sending to the Minister a copy of that bylaw and—
+(1) On the making of a bylaw under [regulation 28](#DLM268657) restricting or prohibiting the taking or possession of fisheries resources within a mātaitai reserve, and after amending the bylaw under regulation 28(7) (if required), the Tangata Kaitiaki/Tiaki must notify the Minister of the proposed bylaw by sending to the Minister a copy of that bylaw and—
 
 - (a) a statement of the reasons why the Tangata Kaitiaki/Tiaki considers the proposed restriction or prohibition necessary or desirable for the sustainable utilisation of fisheries resources in that mātaitai reserve; and
 - (b) a statement that the proposed bylaw has been deposited with the Ministry in accordance with [regulation 28](#DLM268657); and
@@ -532,6 +552,7 @@ As soon as practicable after submissions have been made in accordance with [regu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29(1): amended, on 6 October 2023, by [regulation 97](../2023/243-fisheries-amendment-regulations-2023.md#LMS892050) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 29(4): amended, on 28 October 2021, by [regulation 41(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509172) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 29(6): replaced, on 28 October 2021, by [regulation 41(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509172) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
@@ -708,6 +729,18 @@ A person commits an offence against these regulations if, otherwise than in acco
 #### 44 Breach of bylaws an offence
 
 A person commits an offence against these regulations if the person breaches any bylaw notified under [regulation 29](#DLM268658).
+
+<a id="LMS917245"></a>
+
+#### 44A Defence available if fisheries resources taken from outside mātaitai reserve
+
+It is a defence in any proceedings where any person possessed fisheries resources contrary to [regulation 44](#DLM268676), if the person can show that the fisheries resources to which the charge relates were lawfully taken from outside the mātaitai reserve.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44A: inserted, on 6 October 2023, by [regulation 98](../2023/243-fisheries-amendment-regulations-2023.md#LMS892052) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM268677"></a>
 
@@ -967,6 +1000,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 8](../2023/243-fisheries-amendment-regulations-2023.md#LMS892053)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
