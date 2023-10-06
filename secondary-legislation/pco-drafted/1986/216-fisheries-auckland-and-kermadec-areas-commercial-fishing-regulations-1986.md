@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 6 October 2023
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -51,8 +51,6 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 **anchovy** means a fish of the species *Engraulis australis*
 
 **Auckland fisheries area** means any or all of those waters described as such in [Schedule 1](#DLM106524)
-
-**Auckland fishery management area** means the fishery management area described as the Auckland fishery management area in the Schedule of the Notice Declaring Fishery Management Areas that was published in the *Gazette* on 5 February 1986 at page 412
 
 **banded wrasse** means a fish of the species *Notolabrus fucicola*
 
@@ -93,8 +91,6 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (c) any person who has a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 entitling the person to take any species or class of fish, aquatic life, or seaweed
 
 **conveyance** means any vehicle, vessel, aircraft, hovercraft, animal, or other thing of whatever size which is capable of being used to carry or transport any fish or fishing gear
-
-**Coromandel scallop fishery** means the scallop fisheries within quota management area 1, enclosed by a line running due north from Town Point (at 37°44.520′S and 176°28.070′E) in the Bay of Plenty to latitude 36°03.120′S and 176°28.070′E, and thence due west to the northernmost point of Great Barrier Island (at 36°03.120′S and 175°23.820′E) and thence to Cape Rodney (at 36°16.675′S and 174°49.281′E)
 
 **Danish seine net** means any net or part of a net (including any warp, rope, chain, material, or device used in conjunction with or attached to the net) that—
 
@@ -144,8 +140,6 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **kelpfish** means a fish of the species *Chironemus marmoratus* (also known as hiwihiwi)
 
-**Kermadec fishery management area** means the fishery management area described as the Kermadec fishery management area in the Schedule of the Notice Declaring Fishery Management Areas that was published in the *Gazette* on 5 February 1986 at page 412
-
 **kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephenas rodgersii*
 
 **lampara net** means any net that is operated from a vessel to encircle fish so that when the wings of the net are brought together fish are enclosed in the central bunt of the net; but does not include a net that has purse lines
@@ -183,6 +177,8 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 **pipi** means the shellfish *Paphies australis*
 
 **purse seine net** means any net that is operated from a vessel to encircle fish and is drawn together at the bottom by means of purse lines to enclose the fish
+
+**quota management area SCACS** means the area defined as quota management area SCACS—Coromandel scallop fishery in [Schedule 4](../2001/318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89593) of the Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 2001
 
 **red moki** means a fish of the species *Cheilodactylus specabilis*
 
@@ -264,13 +260,14 @@ but does not include a Danish seine net
 
 **yellowbelly flounder** means a fish of the species *Rhombosolea leporina*.
 
-(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986.
+(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as declared by or under the Act to be a quota management area.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 26 September 1991, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
 - Regulation 2(1) **Act**: amended, on 15 July 1999, by [regulation 2](../1999/178-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM287120) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 1999 (SR 1999/178).
 - Regulation 2(1) **albacore tuna**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 2(1) **Auckland fishery management area**: revoked, on 6 October 2023, by [regulation 21(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891948) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **banded wrasse**: inserted, on 30 September 1993, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
 - Regulation 2(1) **bigeye tuna**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **black angelfish**: inserted, on 30 September 1993, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
@@ -289,8 +286,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **conger eel**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **Cooks turban**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
-- Regulation 2(1) **Coromandel scallop fishery**: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 2(1) **Coromandel scallop fishery**: amended, on 30 September 1993, by regulation 2(2) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
+- Regulation 2(1) **Coromandel scallop fishery**: revoked, on 6 October 2023, by [regulation 21(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891948) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **dog cockle**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **dredge oyster**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **drift net**: revoked, on 1 October 2020, by [regulation 18(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382947) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
@@ -311,6 +307,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **inner Hauraki Gulf**: substituted, on 20 November 1997, by [regulation 2](../1997/305-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM242287) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1997 (SR 1997/305).
 - Regulation 2(1) **inner Hauraki Gulf**: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2(1) **kelpfish**: inserted, on 30 September 1993, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
+- Regulation 2(1) **Kermadec fishery management area**: revoked, on 6 October 2023, by [regulation 21(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891948) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **king clam**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **kingfish**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **koheru**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
@@ -334,6 +331,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **porphyra**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **prawn**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 2(1) **quota management area SCACS**: inserted, on 6 October 2023, by [regulation 21(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891948) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **Ray's bream**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **red mullet**: inserted, on 30 September 1993, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
 - Regulation 2(1) **red pigfish**: inserted, on 30 September 1993, by regulation 2(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
@@ -369,6 +367,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **yellowbelly flounder**: inserted, on 13 October 1995, by regulation 2 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1995/214).
 - Regulation 2(1) **yellowfin tuna**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2(1) **zostera**: revoked, on 1 October 2001, by [regulation 3(1)](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82174) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 2(2): replaced, on 6 October 2023, by [regulation 21(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891948) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -378,8 +377,8 @@ but does not include a Danish seine net
 
 No commercial fisher shall use any New Zealand fishing vessel over 46 m in overall length for trawling at any time—
 
-- (a) in those waters of the Auckland fishery management area lying east of a line commencing at North Cape at a point 34°24.741′S and 173°02.833′E; then proceeding due north to a point on the outer limits of the exclusive economic zone at 30°52.439′S and 173°02.833′E:
-- (b) in those waters enclosed by a line commencing at a point 36°24.1′S and 173°46.995′E; then proceeding directly in a westerly direction to a point 36°24.1′S and 173°37.018′E; then proceeding in a southerly direction along a line every point of which is 8 nautical miles seawards of the outer limits of the territorial sea to the boundary of the Auckland fishery management area; then proceeding in a generally easterly direction to the boundary of the territorial sea; then proceeding in a north-easterly direction along the outer limits of the territorial sea to the point of commencement:
+- (a) in those waters of fishery management areas 1 and 9 lying east of a line commencing at North Cape at a point 34°24.741′S and 173°02.833′E; then proceeding due north to a point on the outer limits of the exclusive economic zone at 30°52.439′S and 173°02.833′E:
+- (b) in those waters enclosed by a line commencing at a point 36°24.1′S and 173°46.995′E; then proceeding directly in a westerly direction to a point 36°24.1′S and 173°37.018′E; then proceeding in a southerly direction along a line every point of which is 8 nautical miles seawards of the outer limits of the territorial sea to the boundary of fishery management areas 1 and 9; then proceeding in a generally easterly direction to the boundary of the territorial sea; then proceeding in a north-easterly direction along the outer limits of the territorial sea to the point of commencement:
 - (c) in those waters enclosed by a line commencing at a point 35°18.262′S and 172°51.026′E; then proceeding directly in a north-westerly direction to a point 34°20.944′S and 171°53.335′E; then proceeding in a south-easterly direction along the outer limits of the territorial sea to a point 34°16.205′S and 172°21.709′E; then proceeding directly in a south-easterly direction to a point 34°19.347′S and 172°27.895′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
 
 <details><summary>Amendment history</summary>
@@ -388,8 +387,10 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 2A heading: amended, on 5 November 1998, by [regulation 2](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261598) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/297).
 - Regulation 2A: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 2A: amended, on 5 November 1998, by [regulation 2](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261598) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/297).
+- Regulation 2A(a): amended, on 6 October 2023, by [regulation 22](../2023/243-fisheries-amendment-regulations-2023.md#LMS891949) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2A(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2A(a): amended, on 26 September 1991, by regulation 3(a) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
+- Regulation 2A(b): amended, on 6 October 2023, by [regulation 22](../2023/243-fisheries-amendment-regulations-2023.md#LMS891949) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2A(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2A(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
@@ -403,22 +404,22 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 (2) In this regulation, **closed seamount area** means all waters within the following areas:
 
-- (a) the area located in fisheries management area 1 that is bounded by—
+- (a) the area located in fishery management area 1 that is bounded by—
   - (i) the latitudes 31°50′S and 32°08′S; and
   - (ii) the longitudes 174°05′E and 174°30′E:
-- (b) the area located in fisheries management area 1 that is bounded by—
+- (b) the area located in fishery management area 1 that is bounded by—
   - (i) the latitudes 33°55′S and 34°20′S; and
   - (ii) the longitudes 173°50′E and 174°15′E:
-- (c) the area located in fisheries management area 9 that is bounded by—
+- (c) the area located in fishery management area 9 that is bounded by—
   - (i) the latitudes 31°35′S and 32°00′S; and
   - (ii) the longitudes 170°45′E and 171°10′E:
-- (d) the area located in fisheries management area 9 that is bounded by—
+- (d) the area located in fishery management area 9 that is bounded by—
   - (i) the latitudes 37°20′S and 37°45′S; and
   - (ii) the longitudes 171°50′E and 172°35′E:
-- (e) the area located in fisheries management area 9 that is bounded by—
+- (e) the area located in fishery management area 9 that is bounded by—
   - (i) the latitudes 36°52′S and 37°02′S; and
   - (ii) the longitudes 170°33′E and 170°46′E:
-- (f) the area located in fisheries management area 9 that is bounded by—
+- (f) the area located in fishery management area 9 that is bounded by—
   - (i) the latitudes 34°44′S and 34°54′S; and
   - (ii) the longitudes 169°12′E and 169°30′E.
 
@@ -426,7 +427,13 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 - Regulation 2B: inserted, on 10 May 2001, by [regulation 3](../2001/65-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM24196) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/65).
 - Regulation 2B(2)(a): substituted, on 15 November 2007, by [regulation 4(1)](../2007/311-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM974040) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
+- Regulation 2B(2)(a): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2B(2)(b): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2B(2)(c): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2B(2)(d): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2B(2)(e): substituted, on 15 November 2007, by [regulation 4(2)](../2007/311-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM974040) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
+- Regulation 2B(2)(e): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2B(2)(f): amended, on 6 October 2023, by [regulation 23](../2023/243-fisheries-amendment-regulations-2023.md#LMS891950) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -609,11 +616,12 @@ No commercial fisher shall use for taking fish a trawl net or a Danish seine net
 
 #### 4E Taking of kina prohibited in certain areas
 
-No commercial fisher shall take any kina or be in possession of any kina taken from those waters inside quota management area 1 between Pokahinu Point, Omaio (at 37°48.474′S and 177°37.162′E) and Cape Runaway (at 37°32.300′S and 177°59.000′E).
+No commercial fisher shall take any kina or be in possession of any kina taken from those waters inside fishery management area 1 between Pokahinu Point, Omaio (at 37°48.474′S and 177°37.162′E) and Cape Runaway (at 37°32.300′S and 177°59.000′E).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4E: inserted, on 1 November 1989, by regulation 3 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1989/291).
+- Regulation 4E: amended, on 6 October 2023, by [regulation 24](../2023/243-fisheries-amendment-regulations-2023.md#LMS891951) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 4E: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4E: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 4E: amended, on 26 September 1991, by regulation 6 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
@@ -664,11 +672,11 @@ No person may take from, or be in possession of any shellfish taken from, that a
 
 #### 5 Restriction on mesh size of trawl nets
 
-(1) Notwithstanding [regulation 71](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the Act relating to trawl net mesh sizes, no commercial fisher shall, at any time, use for the taking of fish within those waters of the Auckland fishery management area specified in subclause (1A) a trawl net with a mesh size of less than 125 mm in the cod end, unless authorised to do so by a current fishing permit.
+(1) Notwithstanding [regulation 71](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the Act relating to trawl net mesh sizes, no commercial fisher shall, at any time, use for the taking of fish within those waters of fishery management areas 1 and 9 specified in subclause (1A) a trawl net with a mesh size of less than 125 mm in the cod end, unless authorised to do so by a current fishing permit.
 
 (1AA) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
-(1A) Subclause (1) applies to those waters within the Auckland fishery management area that are enclosed by a line commencing at Tirua Point on the west coast of the North Island (at 38°23.222′S and 174°38.048′E); then proceeding along a straight line to the 100-metre contour line (at 38°16.812′S and 174°01.358′E); then proceeding in a generally northerly direction along the 100-metre contour line (as shown on Chart NZ23) to a point (at 34°03.195′S and 172°40.779′E) due north of Cape Reinga; then proceeding in a generally southerly direction along the the 100-metre contour line (as shown on Chart NZ23) to a point (at 37°31.144′S and 177°59.000′E); then proceeding due south to Cape Runaway on the east coast of the North Island (at 37°32.300′S and 177°59.000′E); then proceeding in a generally north-westerly and south-easterly direction along the line of the mean high-water mark of the coast of the North Island to the point of commencement.
+(1A) Subclause (1) applies to those waters within fishery management areas 1 and 9 that are enclosed by a line commencing at Tirua Point on the west coast of the North Island (at 38°23.222′S and 174°38.048′E); then proceeding along a straight line to the 100-metre contour line (at 38°16.812′S and 174°01.358′E); then proceeding in a generally northerly direction along the 100-metre contour line (as shown on Chart NZ23) to a point (at 34°03.195′S and 172°40.779′E) due north of Cape Reinga; then proceeding in a generally southerly direction along the the 100-metre contour line (as shown on Chart NZ23) to a point (at 37°31.144′S and 177°59.000′E); then proceeding due south to Cape Runaway on the east coast of the North Island (at 37°32.300′S and 177°59.000′E); then proceeding in a generally north-westerly and south-easterly direction along the line of the mean high-water mark of the coast of the North Island to the point of commencement.
 
 (2) Nothing in subclause (1) shall apply in respect of any trawl net that is on board any vessel but stowed in such a manner that is not readily available for fishing.
 
@@ -679,10 +687,12 @@ No person may take from, or be in possession of any shellfish taken from, that a
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1): substituted, on 13 October 1995, by regulation 4(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1995/214).
+- Regulation 5(1): amended, on 6 October 2023, by [regulation 25](../2023/243-fisheries-amendment-regulations-2023.md#LMS891952) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5(1): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 5(1): amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 5(1AA): inserted, on 1 October 2017, by [regulation 10](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331923) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 5(1A): inserted, on 13 October 1995, by regulation 4(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1995/214).
+- Regulation 5(1A): amended, on 6 October 2023, by [regulation 25](../2023/243-fisheries-amendment-regulations-2023.md#LMS891952) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5(1A): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5(3): revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
 - Regulation 5(4): revoked, on 13 October 1995, by regulation 4(2) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1995/214).
@@ -717,11 +727,12 @@ No person may take from, or be in possession of any shellfish taken from, that a
 
 #### 5C Certain species may be taken by use of nets
 
-Despite [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, a commercial fisher may take anchovy, pilchard, or saury from the waters of quota management area 1 or quota management area 9 by means of a net (not being a purse seine or lampara net) no mesh of which is less than 25 mm.
+Despite [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, a commercial fisher may take anchovy, pilchard, or saury from the waters of fishery management area 1 or fishery management area 9 by means of a net (not being a purse seine or lampara net) no mesh of which is less than 25 mm.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5C: substituted, on 5 November 1998, by [regulation 3](../1998/297-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM261599) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 2) 1998 (SR 1998/297).
+- Regulation 5C: amended, on 6 October 2023, by [regulation 26](../2023/243-fisheries-amendment-regulations-2023.md#LMS891953) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 5C: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 5C: amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
@@ -755,7 +766,7 @@ Despite [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-
 
 #### 5F Minimum set net mesh size
 
-Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Auckland fishery management area shall not be less than the appropriate size specified in the following table:
+(1) Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in fishery management areas 1 and 9 shall not be less than the appropriate size specified in the following table:
 
 | **Species of fish** | **Minimum set net mesh size**<br> **(mm)** |
 | --- | --- |
@@ -771,11 +782,15 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 | Snapper | 125 |
 | Trevally | 125 |
 
+(2) The minimum set net mesh size in the table in subclause (1) applies only when the relevant species of fish is the target species.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 5F: inserted, on 30 September 1993, by regulation 6 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
-- Regulation 5F: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
-- Regulation 5F: amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 5F(1): amended, on 6 October 2023, by [regulation 27(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891954) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 5F(1): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 5F(1): amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 5F(2): inserted, on 6 October 2023, by [regulation 27(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891954) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -979,7 +994,7 @@ No commercial fisher shall use any Danish seine net, including any warp, rope, o
   - (xii) then proceeds in a southerly direction by the mean high-water mark to Tauratahi Point (at 38°04.985′S and 174°47.043′E); and
   - (xiii) then proceeds in a straight line to Urawitiki Point (at 38°05.370′S and 174°46.220′E); and
   - (xiv) then proceeds in a southerly direction by the mean high-water mark to Tirua Point (at 38°23.222′S and 174°38.048′E); and
-  - (xv) then proceeds in a north-westerly direction along the fishery management area 9—Auckland (West) boundary to a point (at 38°22.354′S and 174°33.078′E); and
+  - (xv) then proceeds in a north-westerly direction along the fishery management area 9 boundary to a point (at 38°22.354′S and 174°33.078′E); and
   - (xvi) then proceeds in a generally northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 36°31.230′S and 174°05.578′E); and
   - (xvii) then proceeds in a straight line to a point (at 36°27.300′S and 174°00.857′E); and
   - (xviii) then proceeds in a generally northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 35°45.540′S and 173°27.572′E); and
@@ -990,6 +1005,7 @@ No commercial fisher shall use any Danish seine net, including any warp, rope, o
 <details><summary>Amendment history</summary>
 
 - Regulation 10B: replaced, on 1 October 2020, by [regulation 19](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382949) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 10B(1)(b)(xv): amended, on 6 October 2023, by [regulation 28](../2023/243-fisheries-amendment-regulations-2023.md#LMS891955) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1084,10 +1100,11 @@ No commercial fisher shall use a drag net at any time in the following waters:
 
 #### 13 Drag net mesh size for snapper
 
-Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the Act relating to net mesh sizes, no commercial fisher shall use for taking snapper in the Auckland fishery management area any drag net with a mesh size of less than 125 mm.
+Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the Act relating to net mesh sizes, no commercial fisher shall use for taking snapper in fishery management areas 1 and 9 any drag net with a mesh size of less than 125 mm.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13: amended, on 6 October 2023, by [regulation 29](../2023/243-fisheries-amendment-regulations-2023.md#LMS891956) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 13: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 13: amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
@@ -1109,10 +1126,11 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 #### 15 Set netting for snapper, trevally, or rig
 
-No commercial fisher shall fish for or take any snapper, trevally, or rig within the Auckland fishery management area by means of any set net which has mesh of a size less than 125 mm.
+No commercial fisher shall fish for or take any snapper, trevally, or rig within fishery management areas 1 and 9 by means of any set net which has mesh of a size less than 125 mm.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15: amended, on 6 October 2023, by [regulation 30](../2023/243-fisheries-amendment-regulations-2023.md#LMS891957) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
@@ -1181,7 +1199,7 @@ No commercial fisher shall fish for or take any snapper, trevally, or rig within
     - (P) then proceeds in a southerly direction by the mean high-water mark to Kawhia Harbour at Tauratahi Point (at 38°04.985′S and 174°47.043′E); and
     - (Q) then proceeds by a straight line to Urawitiki Point (at 38°05.370′S and 174°46.220′E); and
     - (R) then proceeds in a southerly direction by the mean high-water mark to Tirua Point (at 38°23.222′S and 174°38.048′E); and
-    - (S) then proceeds in a north-westerly direction along the Auckland (West) fishery management area boundary to a point (at 38°20.619′S and 174°23.144′E); and
+    - (S) then proceeds in a north-westerly direction along the fishery management area 9 boundary to a point (at 38°20.619′S and 174°23.144′E); and
     - (T) then proceeds in a generally northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 35°45.540′S and 173°14.610′E); and
     - (U) then proceeds due east to the starting point at Maunganui Bluff (at 35°45.540′S and 173°33.304′E).
 - (m) *Tairua/Pauanui*: the waters inside an area defined by a line beginning at the mean high-water mark at the northernmost point of Storm Beach (at 37°02.690′S and 175°53.186′E); then in a straight line in a generally easterly direction to a position at the southernmost point of Home Bay (at 37°02.977′S and 175°56.082′E); then in a straight line in a generally northerly direction to Big King Rock (at 36°59.809′S and 175°55.367′E); then by a straight line in a generally north-westerly direction to the mean high-water mark at the northern end of Te Karo Bay (36°57.646′S and 175°50.647′E); then following the mean high-water mark in a southerly direction to the southernmost point of land near Te Huruhuru Point (at 37°00.298′S and 175°52.073′E); then in a straight line across the Tairua Harbour entrance in a south-westerly direction to the northernmost point of land of the southern harbour headland (at 37°00.340′S and 175°51.769′E); then following the mean high-water mark in a generally southerly direction to the point of commencement.
@@ -1208,6 +1226,7 @@ No commercial fisher shall fish for or take any snapper, trevally, or rig within
 - Regulation 15A(1)(j)(vi): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 15A(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 15A(1)(l): replaced, on 1 October 2020, by [regulation 21](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382951) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 15A(1)(l)(iii)(S): amended, on 6 October 2023, by [regulation 31](../2023/243-fisheries-amendment-regulations-2023.md#LMS891958) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15A(1)(m): added, on 30 November 1995, by regulation 4(2) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1995/230).
 - Regulation 15A(1)(m): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 15A(1)(n): added, on 24 October 1996, by regulation 3 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1996/279).
@@ -1305,15 +1324,17 @@ No commercial fisher shall take by any method or be in possession of any finfish
 
 <a id="DLM105943"></a>
 
-#### 18A Fishing in Kermadec fisheries management area prohibited
+#### 18A Fishing in fishery management area 10 prohibited
 
-(1) No commercial fisher shall at any time take any fish, aquatic life, or seaweed from the waters of quota management area 10, or be in possession of any fish, aquatic life, or seaweed taken from those waters.
+(1) No commercial fisher shall at any time take any fish, aquatic life, or seaweed from the waters of fishery management area 10, or be in possession of any fish, aquatic life, or seaweed taken from those waters.
 
 (2) Nothing in subclause (1) shall apply to any fish of a species or class subject to the quota management system, or tuna, that are lawfully taken by a commercial fisher, or to any other fish taken as an inevitable consequence of the taking of such fish or tuna.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18A: inserted, on 1 November 1989, by regulation 5 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1989/291).
+- Regulation 18A heading: amended, on 6 October 2023, by [regulation 32(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891959) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 18A(1): amended, on 6 October 2023, by [regulation 32(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891959) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 18A(1): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 18A(2): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
@@ -1378,32 +1399,35 @@ No commercial fisher shall use for fishing a set net or longline within 1 nautic
 
 #### 20 Taking of spotted black groper prohibited
 
-No commercial fisher shall take or be in possession of any spotted black groper taken from the Auckland fishery management area or the Kermadec fishery management area.
+No commercial fisher shall take or be in possession of any spotted black groper taken from fishery management areas 1 and 9 or fishery management area 10.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20: amended, on 6 October 2023, by [regulation 33](../2023/243-fisheries-amendment-regulations-2023.md#LMS891960) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 20: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
 
 <a id="DLM105957"></a>
 
-#### 20A Taking of squid from Kermadec area prohibited
+#### 20A Taking of squid from fishery management area 10 prohibited
 
-No commercial fisher shall take, or be in possession of any squid taken, from the Kermadec fishery management area.
+No commercial fisher shall take, or be in possession of any squid taken, from fishery management area 10.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 October 1986, by regulation 4 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/251).
+- Regulation 20A heading: amended, on 6 October 2023, by [regulation 34(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891961) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 20A: amended, on 6 October 2023, by [regulation 34(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891961) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 20A: amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
 
 <a id="DLM105961"></a>
 
-#### 20B Taking of shortbill spearfish and sailfish prohibited in Auckland fishery management area
+#### 20B Taking of shortbill spearfish and sailfish prohibited in fishery management areas 1 and 9
 
-(1) No commercial fisher shall take any shortbill spearfish or sailfish by any fishing method from the Auckland fishery management area or be in possession of any such fish taken from within that area.
+(1) No commercial fisher shall take any shortbill spearfish or sailfish by any fishing method from fishery management areas 1 and 9 or be in possession of any such fish taken from within that area.
 
 (2) It is a defence to a charge under subclause (1) if the fisher proves that, immediately upon taking or coming into possession of the shortbill spearfish or sailfish,—
 
@@ -1413,6 +1437,8 @@ No commercial fisher shall take, or be in possession of any squid taken, from th
 <details><summary>Amendment history</summary>
 
 - Regulation 20B: substituted, on 1 April 1995, by regulation 4(1) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1995/33).
+- Regulation 20B heading: amended, on 6 October 2023, by [regulation 35(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891962) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 20B(1): amended, on 6 October 2023, by [regulation 35(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891962) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 20B(1): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 20B(2): amended, on 1 October 2001, pursuant to [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 20B(2)(a): amended, on 1 October 2001, pursuant to [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
@@ -1449,7 +1475,7 @@ No commercial fisher shall take, or be in possession of any squid taken, from th
 
 #### 20E Sale of reef fish
 
-No person shall sell or possess for sale any species of fish taken from the Auckland fishery management area that is specified in the following table:
+No person shall sell or possess for sale any species of fish taken from fishery management areas 1 and 9 that is specified in the following table:
 
 |  |  |
 | --- | --- |
@@ -1467,6 +1493,7 @@ No person shall sell or possess for sale any species of fish taken from the Auck
 <details><summary>Amendment history</summary>
 
 - Regulation 20E: inserted, on 30 September 1993, by regulation 14 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1993/279).
+- Regulation 20E: amended, on 6 October 2023, by [regulation 36](../2023/243-fisheries-amendment-regulations-2023.md#LMS891963) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1527,13 +1554,13 @@ No commercial fisher shall take any rock lobster from those waters lying to the 
 - (zk) *Mount Maunganui–Papamoa*: the waters lying within 1 nautical mile of the mean high-water mark on that part of the shore of the Bay of Plenty that commences at the northernmost point of Mount Maunganui (at 37°37.486′S and 176°10.347′E); then in a straight line due north to a point 1 nautical mile directly out to sea; then in a generally south-easterly direction by a line, every point of which is 1 nautical mile from the mean high-water mark, to a point 1 nautical mile due north of the northernmost point of Okurei Point (Town Point) (at 37°44.448′S and 176°28.07′E); then following the mean high-water mark in a generally westerly direction back to the point of commencement:
 - (zl) *Spirits Bay*–*Tom Bowling Bay*: the waters within the area defined by a line commencing at the point at 34°22.0′S and 172°40.0′E; then proceeding by a straight line in a northerly direction to the point at 34°18.5′S and 172°40.0′E; then proceeding by a straight line in an easterly direction to the point at intersection with the 100-metre depth contour line (as shown on Chart NZ41) at 34°18.5′S and 172°53.962′E; then proceeding in a generally south-easterly direction along the 100-metre depth contour line (as shown on Chart NZ41) to the point at 34°22.123′S and 173°2.7′E; then proceeding by a straight line in a southerly direction to the point at intersection with the 50-metre depth contour line (as shown on Chart NZ41) at 34°23.463′S and 173°2.7′E; then proceeding in a generally westerly direction along the 50-metre depth contour line (as shown on Chart NZ41) to the point at 34°22.858′S and 172°53.6′E; then proceeding by a straight line in a northerly direction to the point at 34°22.7′S and 172°53.6′E; then proceeding by a straight line in a westerly direction to the point at 34°22.7′S and 172°45.3′E; then proceeding by a straight line in a northerly direction to the point at 34°22.0′S and 172°45.3′E; then proceeding by a straight line in a westerly direction to the point of commencement.
 
-(2) Subject to subclause (3), no commercial fisher shall take any scallops from the fishery known as the Coromandel scallop fishery except during those daylight hours of any day commencing 1 hour before sunrise and ending 1 hour after sunset.
+(2) Subject to subclause (3), no commercial fisher shall take any scallops from the fishery known as quota management area SCACS except during those daylight hours of any day commencing 1 hour before sunrise and ending 1 hour after sunset.
 
-(3) No commercial fisher shall take any scallops from the Coromandel scallop fishery during the period commencing 1 hour after sunset on any Thursday and ending 1 hour before sunrise on the following Sunday.
+(3) No commercial fisher shall take any scallops from quota management area SCACS during the period commencing 1 hour after sunset on any Thursday and ending 1 hour before sunrise on the following Sunday.
 
-(4) No commercial fisher shall take any scallops from the Coromandel scallop fishery except during the open season for that fishery; and, for the purposes of this subclause, the open season for that fishery shall in any year commence 1 hour before sunrise on 15 July and end 1 hour after sunset on 21 December.
+(4) No commercial fisher shall take any scallops from quota management area SCACS except during the open season for that fishery; and, for the purposes of this subclause, the open season for that fishery shall in any year commence 1 hour before sunrise on 15 July and end 1 hour after sunset on 21 December.
 
-(5) No commercial fisher shall take any scallops from any waters of quota management area 1 or quota management area 9 that are not waters within the Coromandel scallop fishery other than between the hours of 6 am and 6 pm on any day.
+(5) No commercial fisher shall take any scallops from any waters of fishery management area 1 or fishery management area 9 that are not waters within quota management area SCACS other than between the hours of 6 am and 6 pm on any day.
 
 <details><summary>Amendment history</summary>
 
@@ -1590,10 +1617,15 @@ No commercial fisher shall take any rock lobster from those waters lying to the 
 - Regulation 22(1)(zk): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 22(1)(zl): added, on 11 November 1999, by [regulation 3](../1999/343-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM297694) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 1999 (SR 1999/343).
 - Regulation 22(1)(zl): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 22(2): amended, on 6 October 2023, by [regulation 37(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891964) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22(2): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 22(3): amended, on 6 October 2023, by [regulation 37(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891964) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22(3): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 22(4): amended, on 6 October 2023, by [regulation 37(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891964) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22(4): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 - Regulation 22(4): amended, on 26 September 1991, by regulation 12 of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1991/161).
+- Regulation 22(5): amended, on 6 October 2023, by [regulation 37(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891964) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 22(5): amended, on 6 October 2023, by [regulation 37(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891964) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22(5): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
@@ -1612,21 +1644,25 @@ No commercial fisher shall take any rock lobster from those waters lying to the 
 
 <a id="DLM106503"></a>
 
-#### 22B Size limit on scallops taken from Coromandel scallop fishery
+#### 22B Size limit on scallops taken from quota management area SCACS
 
 (1) No commercial fisher shall—
 
-- (a) take from the Coromandel scallop fishery any scallop the shell of which, whether entire, chipped, or broken, is less than 90 mm in length; or
-- (b) be in possession of any scallop which has been taken from the Coromandel scallop fishery and which has a shell that, whether entire, chipped, or broken, is less than 90 mm in length.
+- (a) take from quota management area SCACS any scallop the shell of which, whether entire, chipped, or broken, is less than 90 mm in length; or
+- (b) be in possession of any scallop which has been taken from quota management area SCACS and which has a shell that, whether entire, chipped, or broken, is less than 90 mm in length.
 
 (2) For the purposes of subclause (1), the greatest diameter of the shell of a scallop is its length.
 
-(3) Nothing in [regulation 32(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) of the Fisheries (Commercial Fishing) Regulations 2001 shall apply in relation to any scallop taken from the Coromandel scallop fishery.
+(3) Nothing in [regulation 32(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77067) of the Fisheries (Commercial Fishing) Regulations 2001 shall apply in relation to any scallop taken from quota management area SCACS.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22B: inserted, on 11 August 1995, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1995/158).
+- Regulation 22B heading: amended, on 6 October 2023, by [regulation 38(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891965) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22B(1): amended, on 1 October 2001, by [regulation 4](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82177) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
+- Regulation 22B(1)(a): amended, on 6 October 2023, by [regulation 38(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891965) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 22B(1)(b): amended, on 6 October 2023, by [regulation 38(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891965) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 22B(3): amended, on 6 October 2023, by [regulation 38(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891965) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 22B(3): amended, on 1 October 2001, by [regulation 9](../2001/264-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM82183) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/264).
 
 </details>
@@ -1816,25 +1852,29 @@ The Motu River catchment comprises the waters of the Motu River catchment enclos
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 2](../2023/243-fisheries-amendment-regulations-2023.md#LMS891966)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 2](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382955)
 
