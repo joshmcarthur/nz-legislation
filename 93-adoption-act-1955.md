@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 27 October 1955
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) An adoption order shall not be made in respect of a child who is a female in favour of a sole applicant who is a male unless the court is satisfied that the applicant is the father of the child or that there are special circumstances which justify the making of an adoption order.
 
-(3) Except as provided in subsection (2) of section 3, an adoption order shall not be made providing for the adoption of a child by more than 1 person.
+(3) Except as provided in subsection (2) of [section 3](#DLM293128), an adoption order shall not be made providing for the adoption of a child by more than 1 person.
 
 (4) Any adoption order made in contravention of this section shall be valid, but may be discharged by the court under [section 20](#DLM293308).
 
@@ -234,7 +234,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 
 (8) Except where it is given by the chief executive, a document signifying consent to an adoption shall not be admissible unless,—
 
-- (a) if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
+- (a) if given in New Zealand, it is witnessed by a District Court Judge, a Family Court Judge, a Family Court Associate, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
 - (aa) if given in the Cook Islands or Niue, it is witnessed by—
   - (i) the New Zealand Representative; or
   - (ii) a Judge, Registrar, or Deputy Registrar, of the High Court of the Cook Islands or the High Court of Niue (as the case requires); or
@@ -258,6 +258,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 - Section 7(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(8): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(8)(a): amended, on 6 October 2023, by [section 9](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716036) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 7(8)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(8)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(8)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -284,13 +285,15 @@ provided also that nothing in this subsection shall relieve the parent from any 
 
 (5) In any case where a mentally disordered person is a parent or guardian of a child in respect of whom an application for an adoption order has been made, service of notice of the application on the manager or administrator of the estate of the parent or guardian, or on the person with whom the parent or guardian resides or under whose care he is, shall (unless the court otherwise orders) be sufficient service thereof for the purposes of this section.
 
-(5A) In any case where the District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
+(5A) In any case where the District Court or Family Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
 
 (6) Any person whose consent is dispensed with under this section may, on notice to every applicant for an adoption order in respect of the child and within 1 month after the making of the order dispensing with consent, make application for the revocation of that order and of any consequential interim order to the High Court; and the court to which the application is so made may in its discretion revoke any such order.
 
 (7) In any case where the court has made an adoption order within 1 month after making the order dispensing with consent, any person whose consent is dispensed with under this section may, on notice to every adoptive parent and within 1 month after the making of the order dispensing with consent, make application for the revocation of that order and the discharge of the adoption order to the High Court; and the court to which the application is so made may in its discretion discharge any such order. All the provisions of [section 20](#DLM293308), so far as they are applicable and with the necessary modifications, shall apply in connection with any such discharge of an adoption order.
 
 (8) In any case where the High Court revokes any interim order or discharges any adoption order in accordance with this section, that court may include in its order an order for the refund by some person specified in the order of money spent by any adopter or proposed adopter for the child's benefit. Any such order for the refund of money shall be enforceable as a judgment of the court which made the order in favour of the person to whom the money has to be repaid.
+
+(9) In subsections (1) to (5), the jurisdiction of the Family Court may be exercised by a Family Court Judge or Family Court Associate.
 
 1908 No 86 s 23; 1941 No 26 s 36; 1951 No 81 [s 15](../1951/81-statutes-amendment-act-1951.md#DLM265568); Adoption Act 1950 s 3 (UK).
 
@@ -300,6 +303,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5A): inserted, on 24 September 1965, by section 3 of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 8(5A): amended, on 6 October 2023, by [section 10(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716037) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 8(5A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(5A): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -308,6 +312,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 - Section 8(7): amended, on 1 April 1963, by [section 4(2)](../1962/134-adoption-amendment-act-1962.md#DLM341184) of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 8(8): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(8): amended, on 1 April 1963, by [section 4(3)](../1962/134-adoption-amendment-act-1962.md#DLM341184) of the Adoption Amendment Act 1962 (1962 No 134).
+- Section 8(9): inserted, on 6 October 2023, by [section 10(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716037) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -780,7 +785,7 @@ An adoption order may be made under this Act on the application of any person, w
 (3) Adoption records shall not be available for production or open to inspection except—
 
 - (a) to the extent authorised by subsections (1), (2), or (2A) of this section or by [section 11(4)(b)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the Adult Adoption Information Act 1985; or
-- (b) on the order of the Family Court, the District Court, or the High Court, made—
+- (b) on the order of a Family Court Associate, a Family Court Judge, the District Court, or the High Court, made—
   - (i) for the purposes of a prosecution for making a false statement; or
   - (ii) in the event of any question as to the validity or effect of any interim order or adoption order; or
   - (iii) on any other special ground.
@@ -792,6 +797,7 @@ An adoption order may be made under this Act on the application of any person, w
 - Section 23(2)(a): amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 - Section 23(2A): inserted, on 15 November 2000, by [section 3(1)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)(a): amended, on 15 November 2000, by [section 3(2)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
+- Section 23(3)(b): amended, on 6 October 2023, by [section 11](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716038) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 23(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -807,9 +813,12 @@ An adoption order may be made under this Act on the application of any person, w
 - (a) may consider any information obtained for the purpose, including information in the adoption records concerned and the application for the order; but
 - (b) may not consider information relating to any party to the adoption or application that was obtained by the department before the application was made.
 
+(3) In subsection (1), the jurisdiction of the Family Court may be exercised by a Family Court Judge or Family Court Associate.
+
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 15 November 2000, by [section 4](../2000/49-adoption-amendment-act-2000.md#DLM75090) of the Adoption Amendment Act 2000 (2000 No 49).
+- Section 23A(3): inserted, on 6 October 2023, by [section 12](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716039) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1191,6 +1200,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 1](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716040)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
