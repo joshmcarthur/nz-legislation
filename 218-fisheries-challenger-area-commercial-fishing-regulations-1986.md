@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 6 October 2023
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -56,16 +56,9 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **cardinal fish** means a fish of the genus *Epigonus*
 
-**Challenger Fisheries Management Area** means all that area of New Zealand fisheries waters enclosed by a line that—
+**COC7A** means the quota management area described as COC7A in [Schedule 3](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123221) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002
 
-- (a) commences on the mean high-water mark of the west coast of the South Island at the westernmost point of Awarua Point (at 44°15.526′S and 168°03.175′E); and
-- (b) then proceeds west along the line of this latitude to the exclusive economic zone boundary (longitude 162°13.237′E); and
-- (c) then proceeds in a generally north-easterly direction along the exclusive economic zone boundary to the easternmost point of the exclusive economic zone boundary nearest (at 37°35.191′S and 170°04.447′E); and
-- (d) then proceeds in a generally south-easterly direction directly to a point (at 40°32.00′S and 174°20.00′E); and
-- (e) then proceeds in a generally southerly direction directly to the Brothers Island light (at 41°06.199′S and 174°26.502′E); and
-- (f) then proceeds in a generally southerly direction directly to a point (at 42°10.00′S and 174°42.00′E); and
-- (g) then proceeds west along the 42°10.00′S line of latitude to the mean high-water mark of the South Island near Clarence Point (longitude 173°56.50′E); and
-- (h) then proceeds along the mean high-water mark of the South Island in a generally northerly, westerly, and south-westerly direction to the point of commencement
+**COC7B** means the quota management area described as COC7B in [Schedule 3](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123221) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002
 
 **cockle** means the shellfish of the species *Chione (Austrovenus) stutchburyi*
 
@@ -207,7 +200,7 @@ but does not include a Danish seine net
 
 **yellow-eyed mullet** means a fish of the species *Aldichetta forsteri*.
 
-(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
+(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as declared by or under the Act to be a quota management area.
 
 <details><summary>Amendment history</summary>
 
@@ -224,11 +217,9 @@ but does not include a Danish seine net
 - Regulation 2(1) **butterfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **butterfly tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **catseye**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2(1) **Challenger Fisheries Management Area**: substituted, on 1 October 2008, by [regulation 4(1)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563507) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 2(1) **Challenger Fisheries Management Area** paragraph (e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2(1) **Challenger Fisheries Management Area**: revoked, on 6 October 2023, by [regulation 53(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891987) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2(1) **COC7A**: inserted, on 6 October 2023, by [regulation 53(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891987) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2(1) **COC7B**: inserted, on 6 October 2023, by [regulation 53(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891987) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **cockle**: substituted, on 1 October 2002, by [regulation 3](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156364) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 2(1) **commercial fisher**: inserted, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(3)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -299,6 +290,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **yellowfin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **yellowtailed kingfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **zostera**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(2): replaced, on 6 October 2023, by [regulation 53(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891987) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -306,7 +298,7 @@ but does not include a Danish seine net
 
 #### 2A Minimum set net mesh size
 
-Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Challenger Fishery Management Area shall not be less than the appropriate size specified in the following table:
+(1) Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in fishery management area 7 shall not be less than the appropriate size specified in the following table:
 
 | **Species of fish** | **Minimum set net mesh size**<br>**(mm)** |
 | --- | --- |
@@ -317,11 +309,15 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 | Grey mullet | 100 |
 | School shark | 150 |
 
+(2) The minimum set net mesh size in the table in subclause (1) applies only when the relevant species of fish is the target species.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2A: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
-- Regulation 2A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
-- Regulation 2A: amended, on 1 October 2001, by[regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2A(1): amended, on 6 October 2023, by [regulation 54(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891988) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 2A(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2A(1): amended, on 1 October 2001, by[regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2A(2): inserted, on 6 October 2023, by [regulation 54(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891988) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -389,7 +385,7 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 #### 2BA Set netting prohibited in shallow waters
 
-Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78028) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall use or possess in the waters of the Challenger Fishery Management Area a set net having a total length exceeding 500 metres unless—
+Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78028) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall use or possess in the waters of fishery management area 7 a set net having a total length exceeding 500 metres unless—
 
 - (a) the net is set in waters 30 metres or more in depth, and no part of the upper surface of the net, when set, is 2 metres or less from the surface of the water; or
 - (b) in any case where—
@@ -401,6 +397,7 @@ Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-
 <details><summary>Amendment history</summary>
 
 - Regulation 2BA: inserted, on 24 October 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
+- Regulation 2BA: amended, on 6 October 2023, by [regulation 55](../2023/243-fisheries-amendment-regulations-2023.md#LMS891989) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BA: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2BA: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
@@ -410,11 +407,12 @@ Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-
 
 #### 2BB Set net soak time
 
-Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78030) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall leave any set net in the waters of the Challenger Fishery Management Area for more than 24 hours without underrunning the net and removing any fish that have been caught.
+Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78030) of the Fisheries (Commercial Fishing) Regulations 2001, no commercial fisher shall leave any set net in the waters of fishery management area 7 for more than 24 hours without underrunning the net and removing any fish that have been caught.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2BB: inserted, on 24 October 1996, by regulation 2 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/277).
+- Regulation 2BB: amended, on 6 October 2023, by [regulation 56](../2023/243-fisheries-amendment-regulations-2023.md#LMS891990) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BB: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2BB: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
@@ -427,9 +425,9 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 (1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
 
 - (a) commences at the mean high-water mark at Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (b) then proceeds due east 4 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 42°10.00′S and 174°01.775′E); and
-- (c) then proceeds in a northerly direction in a line 4 nautical miles from the mean high-water mark to a point on the Challenger Fisheries Management Area boundary (at 41°11.364′S and 174°27.748′E); and
-- (d) then proceeds in a straight line to a point on the Challenger Fisheries Management Area boundary (at 41°01.842′S and 174°25.671′E); and
+- (b) then proceeds due east 4 nautical miles to a point on the fishery management area 7 boundary (at 42°10.00′S and 174°01.775′E); and
+- (c) then proceeds in a northerly direction in a line 4 nautical miles from the mean high-water mark to a point on the fishery management area 7 boundary (at 41°11.364′S and 174°27.748′E); and
+- (d) then proceeds in a straight line to a point on the fishery management area 7 boundary (at 41°01.842′S and 174°25.671′E); and
 - (e) then proceeds in a line 4 nautical miles from the mean high-water mark to a point 4 nautical miles due north of Cape Jackson light (at 40°55.606′S and 174°18.80′E); and
 - (f) then proceeds due south to Cape Jackson light (at 40°59.70′S and 174°18.80′E); and
 - (g) then proceeds in a southerly direction along the mean high-water mark to the west bank of the Wairau River (at 41°30.02′S and 174°03.65′E); and
@@ -476,9 +474,12 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 - Regulation 2BC: inserted, on 1 October 2008, by [regulation 6](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563514) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
 - Regulation 2BC(1)(b): substituted, on 20 November 2008, by [regulation 4(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BC(1)(b): amended, on 6 October 2023, by [regulation 57](../2023/243-fisheries-amendment-regulations-2023.md#LMS891991) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BC(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BC(1)(c): substituted, on 20 November 2008, by [regulation 4(1)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BC(1)(c): amended, on 6 October 2023, by [regulation 57](../2023/243-fisheries-amendment-regulations-2023.md#LMS891991) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BC(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 2BC(1)(d): amended, on 6 October 2023, by [regulation 57](../2023/243-fisheries-amendment-regulations-2023.md#LMS891991) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BC(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BC(1)(e): substituted, on 20 November 2008, by [regulation 4(2)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689407) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BC(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -515,7 +516,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - (r) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Kakapotahi River (at 42°57.511′S and 170°39.515′E); and
 - (s) then proceeds in a straight line to the Kakapotahi River south bank (at 42°57.685′S and 170°39.183′E); and
 - (t) then follows a line in a generally southerly direction by the mean high-water mark to the westernmost point of Awarua Point (at 44°15.526′S and 168°03.175′E); and
-- (u) then proceeds due west 2 nautical miles to a point on the Challenger Fisheries Management Area boundary (at 44°15.526′S and 168°00.390′E); and
+- (u) then proceeds due west 2 nautical miles to a point on the fishery management area 7 boundary (at 44°15.526′S and 168°00.390′E); and
 - (v) then proceeds in a northerly direction in a line 2 nautical miles from the mean high-water mark to a point 2 nautical miles north of Farewell Spit Lighthouse (at 40°30.175′S and 173°00.564′E); and
 - (w) then proceeds due south to Farewell Spit Lighthouse to the point of commencement (at 40°32.765′S and 173°00.564′E).
 
@@ -543,6 +544,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - Regulation 2BD(1)(t): substituted, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(t): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(u): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
+- Regulation 2BD(1)(u): amended, on 6 October 2023, by [regulation 58](../2023/243-fisheries-amendment-regulations-2023.md#LMS891992) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2BD(1)(u): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(v): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(v): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -888,7 +890,7 @@ No commercial fisher shall use a trawl net or surrounding net in the following w
 
 No commercial fisher shall use any New Zealand fishing vessel over 46 m in overall length for trawling at any time—
 
-- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42°10′S; then in an easterly direction to a point 42°10′S and 174°33.846′E; then proceeding in a generally north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of the Challenger Fishery Management Area (as defined in a notice published in the *Gazette* of 1986 at page 412); then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement:
+- (a) in those waters enclosed by a line commencing on the outer limits of the territorial sea at latitude 42°10′S; then in an easterly direction to a point 42°10′S and 174°33.846′E; then proceeding in a generally north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to its intersection with the boundary of fishery management area 7; then proceeding in a generally northerly direction along that boundary to its intersection with the outer limits of the territorial sea on the south coast of the North Island; then proceeding in a generally south-westerly direction along the outer limits of the territorial sea to the point of commencement:
 - (b) in those waters enclosed by a line commencing at a point 43°45.150′S and 168°37.35′E; then proceeding directly in a northerly direction to a point 43°29.305′S and 168°37.35′E; then proceeding in a north-easterly direction along a line every point of which is 13 nautical miles seawards of the outer limits of the territorial sea to a point 41°44.9′S and 170°53.506′E; then proceeding directly in an easterly direction to a point 41°44.9′S and 171°10.916′E; then proceeding in a southerly direction along the outer limits of the territorial sea to the point of commencement:
 - (c) in those waters enclosed by a line commencing at a point 40°19.437′S and 173°00.875′E; then proceeding directly in a south-easterly direction to a point 40°27.645′S and 174°00′E; then proceeding in a south-westerly direction along the outer limits of the territorial sea to the point of commencement.
 
@@ -898,6 +900,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - Regulation 7A heading: substituted, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 7A: amended, on 5 November 1998, by [regulation 2](../1998/304-fisheries-challenger-area-commercial-fishing-amendment-regulations-1998.md#DLM262398) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 1998 (SR 1998/304).
+- Regulation 7A(a): amended, on 6 October 2023, by [regulation 59](../2023/243-fisheries-amendment-regulations-2023.md#LMS891993) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 7A(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 7A(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 7A(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
@@ -1205,7 +1208,7 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 #### 12C Restrictions on taking cockle
 
-(1) A commercial fisher must not take cockle, or possess cockle taken, from quota management area 7A, except from the waters of Tapu Bay, Ferry Point, or Pakawau Beach.
+(1) A commercial fisher must not take cockle, or possess cockle taken, from COC7A, except from the waters of Tapu Bay, Ferry Point, or Pakawau Beach.
 
 (2) In this section,—
 
@@ -1215,14 +1218,16 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 (3) A commercial fisher must not take cockle, or possess cockle taken, from within 150 metres of the mean high-water mark of Outer (Goat) Island in Tapu Bay.
 
-(4) A commercial fisher must not take cockle, or possess cockle taken, from quota management area 7B.
+(4) A commercial fisher must not take cockle, or possess cockle taken, from COC7B.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12C: inserted, on 1 October 2002, by [regulation 4](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156369) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 12C(1): amended, on 6 October 2023, by [regulation 60(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891994) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 12C(2)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12C(2)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 12C(2)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 12C(4): amended, on 6 October 2023, by [regulation 60(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891994) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1254,11 +1259,12 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 #### 13B Pacific oyster
 
-Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the Fisheries (Commercial Fishing) Regulations 2001, any commercial fisher may take pacific oysters from the waters of the Challenger Fishery Management Area at any time on any day.
+Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the Fisheries (Commercial Fishing) Regulations 2001, any commercial fisher may take pacific oysters from the waters of fishery management area 7 at any time on any day.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13B: inserted, on 1 October 1994, by regulation 4 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/177).
+- Regulation 13B: amended, on 6 October 2023, by [regulation 61](../2023/243-fisheries-amendment-regulations-2023.md#LMS891995) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 13B: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 13B: amended, on 1 October 2001, by [regulation 11](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83227) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
@@ -1350,11 +1356,12 @@ Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fis
 
 #### 14E Taking of certain paddle crabs prohibited
 
-No commercial fisher shall take from the waters of quota management area 7 any paddle crab that is carrying any external eggs or from which any of the external eggs have been removed by artificial means, or be in possession of any such paddle crab if it has been taken from those waters.
+No commercial fisher shall take from the waters of fishery management area 7 any paddle crab that is carrying any external eggs or from which any of the external eggs have been removed by artificial means, or be in possession of any such paddle crab if it has been taken from those waters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14E: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 14E: amended, on 6 October 2023, by [regulation 62](../2023/243-fisheries-amendment-regulations-2023.md#LMS891996) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 14E: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -1363,7 +1370,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 #### 14F Restriction on method of taking of octopus or hagfish
 
-(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any octopus or hagfish in the waters of quota management area 7.
+(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any octopus or hagfish in the waters of fishery management area 7.
 
 (2) Nothing in subclause (1) shall apply to any commercial fisher who is lawfully fishing for any rock lobster in those waters.
 
@@ -1373,6 +1380,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 - Regulation 14F: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
 - Regulation 14F heading: amended, on 1 October 2002, by [regulation 6(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
+- Regulation 14F(1): amended, on 6 October 2023, by [regulation 63](../2023/243-fisheries-amendment-regulations-2023.md#LMS891997) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 14F(1): amended, on 1 October 2002, by [regulation 6(2)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156375) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 14F(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 14F(2): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -1409,13 +1417,14 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 #### 14I Restriction on method of taking seaweed
 
-(1) No commercial fisher shall take any seaweed from the waters of quota management area 7 by any method other than hand-gathering.
+(1) No commercial fisher shall take any seaweed from the waters of fishery management area 7 by any method other than hand-gathering.
 
 (2) Nothing in subclause (1) shall apply to the taking of seaweed of the class *Rhodophyceae* that is floating free and unattached, or that has been cast ashore.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14I: inserted, on 1 November 1989, by regulation 7 of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/293).
+- Regulation 14I(1): amended, on 6 October 2023, by [regulation 64](../2023/243-fisheries-amendment-regulations-2023.md#LMS891998) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 14I(1): amended, on 24 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 
 </details>
@@ -1485,25 +1494,29 @@ The Fisheries (Nelson Commercial Fishing) Regulations 1985 (SR 1985/210) are her
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 4](../2023/243-fisheries-amendment-regulations-2023.md#LMS891999)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 4](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382974)
 
