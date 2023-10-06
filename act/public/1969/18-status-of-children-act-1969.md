@@ -9,9 +9,9 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2023-10-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 22 August 1969
 
@@ -156,16 +156,18 @@ The purpose of [sections 3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 (3) Where subsection (1)(a) applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the Status of Children Act 1969 as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
 
-(4) Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629) or the Code of Civil Procedure or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
+(4) Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
 
-(5) This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of [section 2](52-administration-act-1969.md#DLM392635) of the Administration Act 1969, either alone or jointly with another person; and nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629), the Code of Civil Procedure, or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
+(5) This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of [section 2](52-administration-act-1969.md#DLM392635) of the Administration Act 1969, either alone or jointly with another person; and nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629), the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
 
 (6) In this section **applicant** includes a person acting on behalf of the applicant, with the applicant's express or implied authority, for the purposes of obtaining the grant.
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 5A(4): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5A(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 5A(5): editorial change made by the PCO, on 29 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5A(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -431,11 +433,14 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (6) Every question of fact that arises in applying any of subsections (2) to (4) must be decided on a balance of probabilities.
 
+(7) If an application made under subsection (2) or (3) is undefended, a Family Court Associate may exercise the jurisdiction of the Family Court in respect of that application and make a declaration.
+
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 1 July 2005, by [section 12](../2004/91-status-of-children-amendment-act-2004.md#DLM318356) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(7): inserted, on 6 October 2023, by [section 96](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716144) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1021,6 +1026,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 13](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716145)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
