@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2023-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 April 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 24 October 1957
 
@@ -323,9 +323,15 @@ Every witness in any civil or criminal proceeding, or in any inquiry or examinat
 
 The oath in this Act referred to as the oath of allegiance shall be in the form following, that is to say:
 
-I, \[*specify*\], swear that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*specify the name of the reigning Sovereign, as thus*: Queen Elizabeth the Second\], Her \[*or* His\] heirs and successors, according to law. So help me God.
+I, \[*specify*\], swear that I will be faithful and bear true allegiance to His \[*or* Her\] Majesty \[*specify the name of the reigning Sovereign, as thus*: King Charles the Third\], His \[*or* Her\] heirs and successors, according to law. So help me God.
 
 1908 No 151 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 17: editorial changes made by the PCO, on 13 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d) and (q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM316133"></a>
 
@@ -333,9 +339,15 @@ I, \[*specify*\], swear that I will be faithful and bear true allegiance to Her 
 
 The oath in this Act referred to as the judicial oath shall be in the form following, that is to say:
 
-I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majesty \[*specify as above*\], Her \[*or* His\] heirs and successors, according to law, in the office of \[*specify*\]; and I will do right to all manner of people after the laws and usages of New Zealand, without fear or favour, affection or ill will. So help me God.
+I, \[*specify*\], swear that I will well and truly serve His \[*or* Her\] Majesty \[*specify as above*\], His \[*or* Her\] heirs and successors, according to law, in the office of \[*specify*\]; and I will do right to all manner of people after the laws and usages of New Zealand, without fear or favour, affection or ill will. So help me God.
 
 1908 No 151 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 18: editorial changes made by the PCO, on 13 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM316134"></a>
 
@@ -361,9 +373,15 @@ I, \[*specify*\], being chosen and admitted of the Executive Council of New Zeal
 
 The oath in this Act referred to as the Parliamentary Under-Secretary's oath shall be in the form following, that is to say:
 
-I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majesty \[*specify as above*\], Her \[*or* His\] heirs and successors, according to law, in the office of Parliamentary Under-Secretary. So help me God.
+I, \[*specify*\], swear that I will well and truly serve His \[*or* Her\] Majesty \[*specify as above*\], His \[*or* Her\] heirs and successors, according to law, in the office of Parliamentary Under-Secretary. So help me God.
 
 1950 No 99 s 15(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 20: editorial changes made by the PCO, on 13 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM316137"></a>
 
@@ -371,9 +389,15 @@ I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majest
 
 The oath in this Act referred to as the official oath shall be in the form following, that is to say:
 
-I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majesty \[*specify as above*\], Her \[*or* His\] heirs and successors, according to law, in the office of \[*specify*\]. So help me God.
+I, \[*specify*\], swear that I will well and truly serve His \[*or* Her\] Majesty \[*specify as above*\], His \[*or* Her\] heirs and successors, according to law, in the office of \[*specify*\]. So help me God.
 
 1908 No 151 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 21: editorial changes made by the PCO, on 13 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(q)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Persons to make and administer oaths
 
@@ -600,6 +624,8 @@ Justices of the Peace
 
 Community Magistrates
 
+Family Court Associates
+
 Coroners
 
 Associate coroners
@@ -610,6 +636,7 @@ Referees of the Disputes Tribunal established under the [Disputes Tribunal Act 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 6 October 2023, by [section 75](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS838686) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Schedule 2: amended, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Schedule 2: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 2: amended, on 17 December 2016, by [section 73](../2016/104-statutes-amendment-act-2016.md#DLM6623852) of the Statutes Amendment Act 2016 (2016 No 104).
@@ -622,8 +649,6 @@ Referees of the Disputes Tribunal established under the [Disputes Tribunal Act 1
 - Schedule 2: amended, on 4 December 1982, by [section 5(6)(b)](../1982/124-maori-purposes-act-1982.md#DLM63926) of the Maori Purposes Act 1982 (1982 No 124).
 - Schedule 2: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Schedule 2: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Schedule 2: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Schedule 2: amended, on 8 March 1974, by section 234(1) of the Industrial Relations Act 1973 (1973 No 19).
 - Schedule 2: amended, on 1 April 1969, by section 15 of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 
 </details>
@@ -807,6 +832,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 8](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS838687)
+
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 27](../2022/75-statutes-amendment-act-2022.md#LMS600201)
@@ -863,11 +890,7 @@ District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
-Industrial Relations Amendment Act 1977 (1977 No 108): section 6(2)
-
 Citizenship Act 1977 (1977 No 61): [section 30(1)](../1977/61-citizenship-act-1977.md#DLM444037)
-
-Industrial Relations Act 1973 (1973 No 19): section 234(1)
 
 Defence Act 1971 (1971 No 52): section 89(1)
 
