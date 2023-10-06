@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2023
+**Version as at:** 6 October 2023
 
 Patsy Reddy, Governor-General
 
@@ -187,13 +187,14 @@ These regulations do not apply in relation to a vessel that is a tender used onl
 
 #### 7 Video recording and associated information must be provided to chief executive
 
-For each fishing trip on which monitored fishing is done using a vessel, the permit holder under whose permit the monitored fishing is done must provide to the chief executive the video and associated information recorded under [regulation 9(1)](#DLM7328415)—
+For each fishing trip on which monitored fishing is done using a vessel, the permit holder under whose permit the monitored fishing is done must provide to the chief executive or a person authorised by the chief executive the video and associated information recorded under [regulation 9(1)](#DLM7328415)—
 
 - (a) no later than the 15th day of the month after the month in which the fishing trip ends; and
 - (b) in accordance with any requirements specified in a circular.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7: amended, on 6 October 2023, by [regulation 92](../2023/243-fisheries-amendment-regulations-2023.md#LMS892044) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 7: amended, on 30 November 2022, by [regulation 8](../2022/187-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2022.md#LMS700945) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2022 (SL 2022/187).
 
 </details>
@@ -255,9 +256,15 @@ The following persons must ensure that the obligations set out in [regulations 9
 
 #### 11 Chief executive must be notified of technical failure, etc
 
-(1) As soon as practicable after a person becomes aware that the person is unable to comply with a requirement under any of [regulations 7](#DLM7328901), [9](#DLM7328415), and [10](#DLM7328904) due to a mechanical or technical failure of electronic monitoring equipment, the person must notify the chief executive that the person is unable to comply with the requirement and of the reason.
+(1) As soon as practicable after a person becomes aware that the person is unable to comply with a requirement under any of [regulations 7](#DLM7328901), [9](#DLM7328415), and [10](#DLM7328904) due to a mechanical or technical failure of electronic monitoring equipment, the person must notify the chief executive or a person authorised by the chief executive that the person is unable to comply with the requirement and of the reason.
 
 (2) The notice must be given in accordance with any requirements specified in a circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 6 October 2023, by [regulation 93](../2023/243-fisheries-amendment-regulations-2023.md#LMS892045) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 ### General obligation
 
@@ -765,6 +772,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 7](../2023/243-fisheries-amendment-regulations-2023.md#LMS892046)
 
 [Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2023](../2023/207-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2023.md#LMS874713) (SL 2023/207)
 
