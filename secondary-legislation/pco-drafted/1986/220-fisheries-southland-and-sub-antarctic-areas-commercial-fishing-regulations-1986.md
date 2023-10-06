@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 6 October 2023
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -34,11 +34,17 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM111067"></a>
 
-#### 1 Title, commencement, and application
+#### 1 Title and commencement
 
 (1) These regulations may be cited as the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986.
 
 (2) These regulations shall come into force on the 14th day after the date of their notification in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1 heading: replaced, on 6 October 2023, by [regulation 130](../2023/243-fisheries-amendment-regulations-2023.md#LMS892106) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM111068"></a>
 
@@ -109,16 +115,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **Fiordland (Te Moana o Atawhenua) Marine Area** means the area established by [section 6(1)](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341252) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
-**fishing trip** means any period, during which fish are taken aboard or transferred to a vessel, that—
-
-- (a) commences when the vessel—
-  - (i) leaves any place at which that vessel is moored or berthed or launched; or
-  - (ii) enters the exclusive economic zone through the seaward boundary; and
-- (b) ends when the vessel—
-  - (i) returns from the sea to a place at which the permit holder using the vessel is permitted to land fish and any fish are removed from the vessel or the vessel with the fish on board is removed from the water; or
-  - (ii) having been granted permission under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act, leaves the exclusive economic zone by its seaward boundary;—
-
-and in relation to any permit holder during the period when the permit holder is not using or does not have the use of a vessel, or operates otherwise than from a vessel, means any period that commences when the permit holder begins to take fish under a permit and ends when the permit holder returns to a point of landing
+**fishing trip** has the meaning given by [regulation 3](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324106) of the Fisheries (Reporting) Regulations 2017
 
 **Foveaux Strait Dredge Oyster Fishery** means the oyster fishery in Foveaux Strait within New Zealand fisheries waters, bounded—
 
@@ -220,8 +217,6 @@ and in relation to any permit holder during the period when the permit holder is
 
 **set net** includes a gill net, ring net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
-**Southland and Sub-Antarctic fishery management areas** means the fishery management areas described as fishery management area 5—Southland and fishery management area 6—Sub-Antarctic in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
-
 **Southland Region** means the Southland Region as constituted by the Local Government (Southland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2430)
 
 **spiny dogfish** means a fish of the species *Squalus acanthias*
@@ -259,7 +254,7 @@ but does not include a Danish seine net
 
 **whitebait net** means any net, contrivance, instrument, or device used or capable of being used to take the fish commonly called whitebait.
 
-(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
+(2) In these regulations, a reference to a named quota management area is a reference to the area of that name as declared by or under the Act to be a quota management area.
 
 (3) *\[Revoked\]*
 
@@ -286,8 +281,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **durvillea**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **ecklonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **Fiordland (Te Moana o Atawhenua) Marine Area**: inserted, on 30 June 2005, by [regulation 3](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331316) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
-- Regulation 2(1) **fishing trip**: inserted, on 1 October 1995, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
-- Regulation 2(1) **fishing trip** paragraph (b)(ii): amended, on 1 October 2001, by [regulation 3(4)(a)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 2(1) **fishing trip**: replaced, on 6 October 2023, by [regulation 131(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892111) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **flying fish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
@@ -341,7 +335,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **slender tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **southern blue whiting**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **southern bluefin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 2(1) **Southland and Sub-Antarctic fishery management areas**: substituted, on 1 June 2009, by [regulation 4(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Southland and Sub-Antarctic fishery management areas**: revoked, on 6 October 2023, by [regulation 131(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892111) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(1) **Southland concession area**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 2(1) **Southland concession pack**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 2(1) **Southland Region**: inserted, on 1 April 2004, by [regulation 3(3)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
@@ -357,13 +351,20 @@ but does not include a Danish seine net
 - Regulation 2(1) **yellowfin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **yellowtail kingfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **zostera**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 2(2): replaced, on 6 October 2023, by [regulation 131(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892111) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 2(3): revoked, on 1 October 2013, by [regulation 4(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 
 </details>
 
 <a id="DLM112237"></a>
 
-## Part 1 Southland area
+## Part 1 Fishery management area 5—Southland
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 6 October 2023, by [regulation 132](../2023/243-fisheries-amendment-regulations-2023.md#LMS892113) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 ### Total prohibition
 
@@ -509,7 +510,7 @@ but does not include a Danish seine net
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
+- Heading: revoked, on 6 October 2023, by [regulation 133](../2023/243-fisheries-amendment-regulations-2023.md#LMS892114) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -517,50 +518,31 @@ but does not include a Danish seine net
 
 #### 3B Minimum set net mesh size
 
-Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in the Southland and Sub-Antarctic fishery management areas shall not be less than the appropriate size specified in the following table:
-
-| **Species of fish** | **Minimum set net mesh size**<br> **(mm)** |
-| --- | --- |
-| Blue moki | 114 |
-| Bluenose | 160 |
-| Grey mullet | 90 |
-| Hapuku/bass | 160 |
-| Kahawai | 90 |
-| School shark | 150 |
-| Snapper | 125 |
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3B: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
-- Regulation 3B: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 3B: amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 3B table: amended, on 31 March 1994, by regulation 3(1) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1994/29).
-- Regulation 3B table: amended, on 31 March 1994, by regulation 3(2) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1994/29).
+- Regulation 3B: revoked, on 6 October 2023, by [regulation 133](../2023/243-fisheries-amendment-regulations-2023.md#LMS892114) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM112256"></a>
 
 #### 3BA Minimum net mesh for queen scallop trawling
 
-(1) A commercial fisher must not use or possess a trawl net for taking queen scallop in the Southland and Sub-Antarctic fishery management area with net mesh less than 50 mm.
-
-(1A) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
-
-(2) [Regulation 4](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77022) of the Fisheries (Commercial Fishing) Regulations 2001 ensures that subclause (1) overrides [regulation 71](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of those regulations.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3BA: inserted, on 1 October 2002, by [regulation 3](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157504) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278).
-- Regulation 3BA(1A): inserted, on 1 October 2017, by [regulation 16](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331935) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 3BA: revoked, on 6 October 2023, by [regulation 133](../2023/243-fisheries-amendment-regulations-2023.md#LMS892114) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 ### Set net soak times
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
+- Heading: revoked, on 6 October 2023, by [regulation 134](../2023/243-fisheries-amendment-regulations-2023.md#LMS892115) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -568,61 +550,37 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 #### 3C Set net soak times
 
-No commercial fisher shall leave any set net within the Southland and Sub-Antarctic fishery management areas for more than 24 hours without underrunning the net and removing any fish that have been caught.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3C: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
-- Regulation 3C: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 3C: revoked, on 6 October 2023, by [regulation 134](../2023/243-fisheries-amendment-regulations-2023.md#LMS892115) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM112262"></a>
 
 #### 3D Restrictions on fishing in paua quota management areas
 
-(1) No commercial fisher may take paua from more than 1 of the following quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996 during the course of any fishing trip:
-
-- (a) quota management area PAU5A—Fiordland:
-- (b) quota management area PAU5B—Stewart Island:
-- (c) quota management area PAU5D—Southland and Otago.
-
-(2) No commercial fisher shall be in possession of paua taken in contravention of subclause (1).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3D: inserted, on 1 October 1995, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
-- Regulation 3D(1): substituted, on 1 June 2009, by [regulation 7](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944817) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 3D(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 3D: revoked, on 6 October 2023, by [regulation 134](../2023/243-fisheries-amendment-regulations-2023.md#LMS892115) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM112265"></a>
 
 #### 3E Labelling of containers for paua taken in any PAU 5 quota management area
 
-(1) Every master of a fishing vessel shall ensure that all paua—
-
-- (a) taken from the waters of any quota management area referred to in [regulation 3D](#DLM112262); and
-- (b) either—
-  - (i) held on board the vessel; or
-  - (ii) landed from the vessel; or
-  - (iii) transferred from the vessel to any other vessel—
-
-are held in a container that complies with subclause (2).
-
-(2) The label shall clearly and legibly state—
-
-- (a) the name and registered number of the vessel from which the paua were taken; and
-- (b) the date on which the paua were taken; and
-- (c) the quota management area from which the paua were taken; and
-- (d) the signature of the master of the vessel from which the paua were taken.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3E: inserted, on 1 October 1995, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+- Regulation 3E: revoked, on 6 October 2023, by [regulation 134](../2023/243-fisheries-amendment-regulations-2023.md#LMS892115) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM112267"></a>
 
@@ -655,7 +613,7 @@ are held in a container that complies with subclause (2).
 - (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
 - (j) then proceeds in a generally northerly direction following a line by the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
 - (k) then proceeds in a straight line in a south-easterly direction to a point (at 46°17.314′S and 167°19.491′E); and
-- (l) then proceeds easterly at a distance of 2 nautical miles from the mean high-water mark to a point along the Southland and Sub-Antarctic fishery management area boundary (at 46°42.318′S and 169°01.738′E); and
+- (l) then proceeds easterly at a distance of 2 nautical miles from the mean high-water mark to a point along the fishery management area 5 boundary (at 46°42.318′S and 169°01.738′E); and
 - (m) then proceeds in a generally northerly direction to Slope Point (at 46°40.525′S and 169°00.107′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
@@ -674,6 +632,7 @@ are held in a container that complies with subclause (2).
 - Regulation 4(1)(h): replaced, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(1)(i): replaced, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 4(1)(l): amended, on 6 October 2023, by [regulation 135](../2023/243-fisheries-amendment-regulations-2023.md#LMS892116) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 4(1)(l): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(1)(m): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 
@@ -683,7 +642,7 @@ are held in a container that complies with subclause (2).
 
 #### 4A Use of 60 mm mesh trawl net permitted south of 48°S at certain times
 
-(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes, any commercial fisher entitled to use a trawl net in the Southland fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that part of the area south of latitude 48°S (excluding the territorial sea) during the period commencing with 1 January in any year and ending with the close of 31 May in that year.
+(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes, any commercial fisher entitled to use a trawl net in fishery management area 5 may use a trawl net with a mesh size of not less than 60 mm in that part of the area south of latitude 48°S (excluding the territorial sea) during the period commencing with 1 January in any year and ending with the close of 31 May in that year.
 
 (1A) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
@@ -692,6 +651,7 @@ are held in a container that complies with subclause (2).
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 October 1986, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/255).
+- Regulation 4A(1): amended, on 6 October 2023, by [regulation 136](../2023/243-fisheries-amendment-regulations-2023.md#LMS892117) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 4A(1): amended, on 1 October 2017, by [regulation 17(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331936) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 4A(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 4A(1): amended, on 1 October 2001, by [regulation 5](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83288) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -956,16 +916,18 @@ No commercial fisher shall take any oyster or have in his or her possession any 
 
 #### 10 Oyster dredges
 
-(1) Notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredges, any commercial fisher may have or permit to be on board any fishing vessel used by the fisher and licensed to fish in the Foveaux Strait dredge oyster fishery not more than 2 dredges at any one time, and each dredge may have a bar or bit not exceeding 3.35 m in length.
+(1) Notwithstanding [regulation 78](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78053) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to shellfish dredges, any commercial fisher may have or permit to be on board any fishing vessel used by the fisher and licensed to fish in quota management area OYU5 not more than 2 dredges at any one time, and each dredge may have a bar or bit not exceeding 3.35 m in length.
 
-(2) No commercial fisher shall carry any dredge or permit any dredge to be carried on board any fishing vessel during any period closed to the taking of oysters in the Foveaux Strait dredge oyster fishery without the prior approval of a fishery officer.
+(2) No commercial fisher shall carry any dredge or permit any dredge to be carried on board any fishing vessel during any period closed to the taking of oysters in quota management area OYU5 without the prior approval of a fishery officer.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 6 October 2023, by [regulation 137](../2023/243-fisheries-amendment-regulations-2023.md#LMS892118) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 10(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 10(1): amended, on 1 October 2001, pursuant to [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 10(1): amended, on 1 October 2001, by [regulation 9](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83292) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 10(1): amended, on 1 October 2001, by [regulation 15](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77036) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 10(1): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 10(2): amended, on 6 October 2023, by [regulation 137](../2023/243-fisheries-amendment-regulations-2023.md#LMS892118) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 10(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 
 </details>
@@ -989,7 +951,13 @@ Every commercial fisher shall ensure that—
 
 #### 12 Opening oysters
 
-No person on board or engaged on any vessel licensed to take oysters from the Foveaux Strait dredge oyster fishery shall open any oyster while the vessel is at sea.
+No person on board or engaged on any vessel licensed to take oysters from quota management area OYU5 shall open any oyster while the vessel is at sea.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 6 October 2023, by [regulation 138](../2023/243-fisheries-amendment-regulations-2023.md#LMS892119) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM112447"></a>
 
@@ -1110,9 +1078,58 @@ A commercial fisher must not—
 
 </details>
 
+<a id="LMS916272"></a>
+
+#### 14D Restrictions on fishing in paua quota management areas
+
+(1) No commercial fisher may take paua from more than 1 of the following quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996 during the course of any fishing trip:
+
+- (a) quota management area PAU5A—Fiordland:
+- (b) quota management area PAU5B—Stewart Island:
+- (c) quota management area PAU5D—Southland and Otago.
+
+(2) No commercial fisher shall be in possession of paua taken in contravention of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14D: inserted, on 6 October 2023, by [regulation 139](../2023/243-fisheries-amendment-regulations-2023.md#LMS892122) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+<a id="LMS916358"></a>
+
+#### 14E Labelling of containers for paua taken in any PAU5 quota management area
+
+(1) Every master of a fishing vessel must ensure that all paua are held in a container that complies with subclause (2) if they are—
+
+- (a) taken from the waters of any quota management area referred to in [regulation 14D](#LMS916272); and
+- (b) either—
+  - (i) held on board the vessel; or
+  - (ii) landed from the vessel; or
+  - (iii) transferred from the vessel to any other vessel.
+
+(2) The label of the container must clearly and legibly state—
+
+- (a) the name and registered number of the vessel from which the paua were taken; and
+- (b) the date on which the paua were taken; and
+- (c) the quota management area from which the paua were taken; and
+- (d) the signature of the master of the vessel that took the paua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14E: inserted, on 6 October 2023, by [regulation 139](../2023/243-fisheries-amendment-regulations-2023.md#LMS892122) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM112461"></a>
 
-## Part 2 Sub-Antarctic area
+## Part 2 Fishery management area 6—Sub-Antarctic
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, on 6 October 2023, by [regulation 140](../2023/243-fisheries-amendment-regulations-2023.md#LMS892124) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 ### Auckland Islands prohibitions
 
@@ -1171,7 +1188,7 @@ No commercial fisher shall take, or be in possession of any fish or aquatic life
 
 #### 15A Use of 60 mm mesh trawl net permitted
 
-(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes any commercial fisher entitled to use a trawl net in the Sub-Antarctic fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that area at any time.
+(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes any commercial fisher entitled to use a trawl net in fishery management area 6 may use a trawl net with a mesh size of not less than 60 mm in that area at any time.
 
 (1A) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
@@ -1180,6 +1197,7 @@ No commercial fisher shall take, or be in possession of any fish or aquatic life
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 1 October 1986, by regulation 4 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/255).
+- Regulation 15A(1): amended, on 6 October 2023, by [regulation 141](../2023/243-fisheries-amendment-regulations-2023.md#LMS892125) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15A(1): amended, on 1 October 2017, by [regulation 18(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331937) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 15A(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15A(1): amended, on 1 October 2001, by [regulation 10](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83293) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -1223,11 +1241,12 @@ No commercial fisher shall take, or be in possession of any fish or aquatic life
 
 #### 15C Totally prohibited species
 
-No commercial fisher shall take any black coral or any red coral from the waters of quota management area 5 or quota management area 6, or be in possession of any such coral if it has been taken from any of those waters.
+No commercial fisher shall take any black coral or any red coral from the waters of fishery management area 5 or fishery management area 6, or be in possession of any such coral if it has been taken from any of those waters.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15C: substituted, on 26 September 1991, by regulation 5 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
+- Regulation 15C: amended, on 6 October 2023, by [regulation 142](../2023/243-fisheries-amendment-regulations-2023.md#LMS892126) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15C: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 
 </details>
@@ -1366,7 +1385,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (2) *\[Revoked\]*
 
-(3) No commercial fisher shall set any net in the waters of quota management area 5 or quota management area 6 if the upper edge of the net is within 2 metres of the surface, unless the distance from the top of the net to its bottom is no more than 50 times greater than the relevant net mesh size and that fisher remains within 100 metres of the net while it is set.
+(3) No commercial fisher shall set any net in the waters of fishery management area 5 or fishery management area 6 if the upper edge of the net is within 2 metres of the surface, unless the distance from the top of the net to its bottom is no more than 50 times greater than the relevant net mesh size and that fisher remains within 100 metres of the net while it is set.
 
 (4) For the purpose of subclause (3), **relevant net mesh size** means the minimum legally permitted mesh size for the fish the commercial fisher is fishing for.
 
@@ -1375,6 +1394,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - Regulation 15J: inserted, on 1 December 1989, by regulation 6 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/323).
 - Regulation 15J(1): revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
 - Regulation 15J(2): revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
+- Regulation 15J(3): amended, on 6 October 2023, by [regulation 143](../2023/243-fisheries-amendment-regulations-2023.md#LMS892127) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15J(3): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15J(3): amended, on 1 October 2001, pursuant to [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15J(4): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -1389,25 +1409,82 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (2) In this regulation, **closed seamount area** means all waters within the following areas:
 
-- (a) the area located in fisheries management area 5 that is bounded by—
+- (a) the area located in fishery management area 5 that is bounded by—
   - (i) the latitudes 48°00′S and 48°45′S; and
   - (ii) the longitudes 162°10′E and 162°50′E:
-- (b) the area located in fisheries management area 6 that is bounded by—
+- (b) the area located in fishery management area 6 that is bounded by—
   - (i) the latitudes 48°30′S and 51°00′S; and
   - (ii) the longitudes 175°00′W and 179°00′W:
-- (c) the area located in fisheries management area 6 that is bounded by—
+- (c) the area located in fishery management area 6 that is bounded by—
   - (i) the latitudes 50°30′S and 51°25′S; and
   - (ii) the longitudes 163°35′E and 165°00′E:
 - (d) *\[Revoked\]*
-- (e) the area located in fisheries management area 6 that is bounded by—
+- (e) the area located in fishery management area 6 that is bounded by—
   - (i) the latitudes 54°57′S and 55°06′S; and
   - (ii) the longitudes 169°00′E and 169°20′E.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15JA: inserted, on 10 May 2001, by [regulation 3](../2001/68-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM24835) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/68).
+- Regulation 15JA(2)(a): amended, on 6 October 2023, by [regulation 144](../2023/243-fisheries-amendment-regulations-2023.md#LMS892128) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 15JA(2)(b): amended, on 6 October 2023, by [regulation 144](../2023/243-fisheries-amendment-regulations-2023.md#LMS892128) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15JA(2)(c): substituted, on 15 November 2007, by [regulation 4(1)](../2007/310-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM974028) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310).
+- Regulation 15JA(2)(c): amended, on 6 October 2023, by [regulation 144](../2023/243-fisheries-amendment-regulations-2023.md#LMS892128) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15JA(2)(d): revoked, on 15 November 2007, by [regulation 4(2)](../2007/310-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM974028) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310).
+- Regulation 15JA(2)(e): amended, on 6 October 2023, by [regulation 144](../2023/243-fisheries-amendment-regulations-2023.md#LMS892128) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+<a id="LMS916314"></a>
+
+#### 15JB Minimum set net mesh size
+
+(1) Despite [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001, the mesh size of any set net used or possessed by any commercial fisher in fishery management areas 5 and 6 must not be less than the appropriate size specified in the following table:
+
+|  |  |
+| --- | --- |
+| **Species of fish** | **Minimum set net mesh size (mm)** |
+| Blue moki | 114 |
+| Bluenose | 160 |
+| Grey mullet | 90 |
+| Hapuku/bass | 160 |
+| Kahawai | 90 |
+| School shark | 150 |
+| Snapper | 125 |
+
+(2) The minimum set net mesh size in the table in subclause (1) applies only when the relevant species of fish is the target species.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15JB: inserted, on 6 October 2023, by [regulation 145](../2023/243-fisheries-amendment-regulations-2023.md#LMS892133) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+<a id="LMS916359"></a>
+
+#### 15JC Minimum net mesh for queen scallop trawling
+
+(1) A commercial fisher must not use or possess a trawl net for taking queen scallop in fishery management areas 5 and 6 with net mesh less than 50 mm.
+
+(2) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
+
+(3) [Regulation 4](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77022) of the Fisheries (Commercial Fishing) Regulations 2001 ensures that subclause (1) overrides [regulation 71](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15JC: inserted, on 6 October 2023, by [regulation 145](../2023/243-fisheries-amendment-regulations-2023.md#LMS892133) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+<a id="LMS916360"></a>
+
+#### 15JD Set net soak times
+
+A commercial fisher must not leave any set net within fishery management areas 5 and 6 for more than 24 hours without underrunning the net and removing any fish that have been caught.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15JD: inserted, on 6 October 2023, by [regulation 145](../2023/243-fisheries-amendment-regulations-2023.md#LMS892133) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
@@ -1415,13 +1492,14 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 #### 15K Taking eels from waters of national parks restricted
 
-(1) No commercial fisher shall use a fyke net to take any eel from the waters of any national park within quota management area 5 or quota management area 6.
+(1) No commercial fisher shall use a fyke net to take any eel from the waters of any national park within fishery management area 5 or fishery management area 6.
 
 (2) For the purposes of this regulation, **national park** means any area declared to be a national park pursuant to the provisions of the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15K: inserted, on 1 December 1989, by regulation 6 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/323).
+- Regulation 15K(1): amended, on 6 October 2023, by [regulation 146](../2023/243-fisheries-amendment-regulations-2023.md#LMS892134) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 15K(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 
 </details>
@@ -1434,26 +1512,17 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), or [15A(2)](#DLM112466).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15JD](#LMS916360).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [14](#DLM112453), [14B](#DLM6533710), [14C](#DLM6533712), [15](#DLM112463), [15AA](#DLM5974701), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [14](#DLM112453), [14B](#DLM6533710), [14C](#DLM6533712), [14D](#LMS916272), [14E](#LMS916358), [15](#DLM112463), [15AA](#DLM5974701), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), [15J](#DLM112635), [15JA](#DLM112639), [15JB](#LMS916314), [15JC](#LMS916359), or [15K](#DLM112642).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: substituted, on 1 October 2001, by [regulation 14](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83297) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 16(1): amended, on 9 July 2015, by [regulation 8(1)](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485935) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+- Regulation 16(1): amended, on 6 October 2023, by [regulation 147(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892135) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 16(1): amended, on 1 June 2009, by [regulation 14](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944824) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 16(1): amended, on 11 July 2002, by [regulation 4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158).
-- Regulation 16(2): amended, on 9 July 2015, by [regulation 8(2)](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485935) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
-- Regulation 16(2): amended, on 2 March 2014, by [regulation 5](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933511) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014 (LI 2014/45).
+- Regulation 16(2): amended, on 6 October 2023, by [regulation 147(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892135) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Regulation 16(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
-- Regulation 16(2): amended, on 21 October 2004, by [regulation 5(a)](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290874) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
-- Regulation 16(2): amended, on 21 October 2004, by [regulation 5(b)](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290874) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
-- Regulation 16(2): amended, on 2 October 2003, by [regulation 4](../2003/227-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM208887) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/227).
-- Regulation 16(2): amended, on 1 October 2002, by [regulation 8(b)](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157510) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278).
-- Regulation 16(2): amended, on 11 July 2002, by [regulation 4(b)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158).
 
 </details>
 
@@ -1887,25 +1956,29 @@ The following areas are closed for paua:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 15](../2023/243-fisheries-amendment-regulations-2023.md#LMS892136)
 
 Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 7](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS383006)
 
@@ -1958,8 +2031,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/22)
 
 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 20 (SR 1995/238)
-
-Fisheries Amendment Act 1995 (1995 No 51): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md)
 
 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1994/176)
 
