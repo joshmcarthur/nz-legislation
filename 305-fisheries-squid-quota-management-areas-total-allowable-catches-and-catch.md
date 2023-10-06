@@ -10,17 +10,17 @@ gazetted: "1987-10-01"
 
 # Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/305/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/305/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2015
+**Version as at:** 6 October 2023
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, the Minister of Fisheries, acting after consultation with the Fishing Industry Board, and after allowing for the matters specified in section 28C, hereby gives the following notice.
+Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the Minister of Fisheries, acting after consultation with the Fishing Industry Board, and after allowing for the matters specified in section 28C, hereby gives the following notice.
 
 **Notice**
 
@@ -42,19 +42,15 @@ Pursuant to [sections 28B](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **jigging** means any fishing method for taking squid by means of a line rather than a net
 
-**Kermadec Area** means all New Zealand fisheries waters within the Kermadec Fishery Management Area, including all inland waters of any island within that area
-
-**Southern Islands Area** means all New Zealand fisheries waters—
-
-- (a) enclosed by a line commencing at a point 49°30′S and 165°E; then proceeding due east to a point 49°30′S and 168°E; then proceeding due south to a point 51°30′S and 168°E; then proceeding due west to a point 51°30′S and 165°E; then proceeding due north to the point of commencement; or
-- (b) enclosed by a line commencing at a point 51°30′S and 168°E; then proceeding due east to a point 51°30′S and 171°E; then proceeding due south to a point 53°30′S and 171°E; then proceeding due west to a point 53°30′S and 168°E; then proceeding due north to the point of commencement
-
 **squid** means the fish of which the scientific name is *Nototodarus sloani* or *Nototodarus gouldi*, commonly known as arrow squid.
 
-(2) In this notice a reference to a named fishery management area is a reference to the area of that name as defined in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996.
+(2) In this notice a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996.
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1) **Kermadec Area**: revoked, on 6 October 2023, by [regulation 149(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892140) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Clause 2(1) **Southern Islands Area**: revoked, on 6 October 2023, by [regulation 149(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892140) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Clause 2(2): amended, on 6 October 2023, by [regulation 149(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892140) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Clause 2(2): amended, on 1 October 2001, by [section 321(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399983) of the Fisheries Act 1996 (1996 No 88).
 
 </details>
@@ -97,14 +93,17 @@ The period to be used under [section 28E(1)](https://github.com/joshmcarthur/nz-
 
 | **Quota management areas** | **Method of fishing** |
 | --- | --- |
-| Kermadec Area | All methods |
-| Southern Islands Area | All methods |
-| All New Zealand fisheries waters other than—<br>- (a) Kermadec Area; and<br>- (b) Southern Islands Area; and<br>- (c) any waters, being part of the territorial sea of New Zealand or of the internal waters of New Zealand that—<br>- (i) are within the Auckland Fishery Management Area; and<br>- (ii) lie to the north of 36°S. | Jigging |
-| All New Zealand fisheries waters other than—<br>- (a) Kermadec Area; and<br>- (b) Southern Islands Area; and<br>- (c) any waters, being part of the territorial sea of New Zealand or of the internal waters of New Zealand that—<br>- (i) are within the Auckland Fishery Management Area; and<br>- (ii) lie to the north of 36°S. | All methods |
+| SQU10 | All methods |
+| SQU6 | All methods |
+| All New Zealand fisheries waters other than—<br>- (a) SQU10; and<br>- (b) SQU6; and<br>- (c) any waters, being part of the territorial sea of New Zealand or of the internal waters of New Zealand that—<br>- (i) are within the SQU1; and<br>- (ii) lie to the north of 36°S. | Jigging |
+| All New Zealand fisheries waters other than—<br>- (a) SQU10; and<br>- (b) SQU6; and<br>- (c) any waters, being part of the territorial sea of New Zealand or of the internal waters of New Zealand that—<br>- (i) are within the SQU1; and<br>- (ii) lie to the north of 36°S. | All methods |
 
 <details><summary>Amendment history</summary>
 
 - Schedule heading: amended, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+- Schedule: amended, on 6 October 2023, by [regulation 150(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892141) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule: amended, on 6 October 2023, by [regulation 150(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892141) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule: amended, on 6 October 2023, by [regulation 150(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892141) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule: amended, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
 
 </details>
@@ -113,25 +112,29 @@ Dated this 1st day of October 1987.
 
 Colin Moyle,<br>Minister of Fisheries.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 1987.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+This is a consolidation of the Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 16](../2023/243-fisheries-amendment-regulations-2023.md#LMS892142)
 
 Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
 
