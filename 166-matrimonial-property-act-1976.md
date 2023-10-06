@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 October 2023
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -2570,6 +2570,11 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 (4) To avoid any doubt, but without limiting subsection (3), if proceedings under this Act are pending, the court, if it considers it appropriate in the circumstances, may make an interim order under that subsection for the sale of any relationship property, and may give any directions it thinks fit with respect to the proceeds.
 
+(4A) If proceedings under this Act are pending, a Family Court Associate has the jurisdiction and powers of a Family Court Judge under subsection (4) if—
+
+- (a) the Family Court Associate considers it appropriate in the circumstances to make an interim order of the kind referred to in that subsection; and
+- (b) the parties to the proceedings consent to the making of the order and the giving of directions by the Family Court Associate with respect to the proceeds.
+
 (5) This section is subject to the other provisions of this Act.
 
 (6) In proceedings commenced after the death of one of the spouses or partners, this section is modified by [section 91](#DLM442094).
@@ -2585,6 +2590,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 - Section 25(2)(a)(ii): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(2)(c): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(2)(d): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 25(4A): inserted, on 6 October 2023, by [section 80](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716122) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 25(6): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3081,7 +3087,7 @@ Where application is made to the court for any order under any provision of this
 
 #### 37 Persons entitled to be heard
 
-(1) Before any order is made under this Act, such notice as the court directs shall be given to any person having an interest in the property which would be affected by the order, and any such person shall be entitled to appear and to be heard in the matter as a party to the application.
+(1) Before any order is made under this Act, such notice as a Family Court Judge or Family Court Associate directs must be given to any person having an interest in the property which would be affected by the order, and any such person shall be entitled to appear and to be heard in the matter as a party to the application.
 
 (2) In proceedings commenced after the death of one of the spouses or partners, this section is modified by [section 92](#DLM442098).
 
@@ -3089,6 +3095,7 @@ Where application is made to the court for any order under any provision of this
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1): amended, on 6 October 2023, by [section 81](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716123) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 37(2): inserted, on 1 February 2002, by [section 40](../2001/5-property-relationships-amendment-act-2001.md#DLM87258) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 37(2): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -3264,7 +3271,15 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 #### 40 Costs
 
-Subject to any rules of procedure made for the purposes of this Act, in any proceedings under this Act the court may make such order as to costs as it thinks fit.
+(1) In any proceedings under this Act, a Family Court Judge or Family Court Associate may make any order as to costs that they think fit.
+
+(2) Subsection (1) is subject to any rules of procedure made for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: replaced, on 6 October 2023, by [section 82](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716125) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 ### Registration of orders
 
@@ -3320,7 +3335,8 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 (3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017 and the provisions of that Act, except [section 141](../2017/30-land-transfer-act-2017.md#DLM6731319), shall apply subject to the following modifications:
 
-- (a) any application under [section 142](../2017/30-land-transfer-act-2017.md#DLM6731320) or [143](../2017/30-land-transfer-act-2017.md#DLM6731321) of that Act in respect of any notice under this section may be made to the Family Court or the District Court or the High Court; and
+- (a) any application under [section 142](../2017/30-land-transfer-act-2017.md#DLM6731320) of that Act in respect of any notice lodged under subsection (2) may be made to, and determined by, the Family Court, District Court, or High Court; and
+- (aa) any application that may be made to a court under [section 143](../2017/30-land-transfer-act-2017.md#DLM6731321) of that Act in respect of any notice lodged under subsection (2), may be made to and determined by a Family Court Associate, a Family Court Judge, the District Court, or the High Court; and
 - (b) an order under [section 146](../2017/30-land-transfer-act-2017.md#DLM6731324) of that Act authorising the receipt of a second notice under this section may be made by the Family Court or the District Court or the High Court.
 
 (4) In the case of land that is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), notice of a claim to an interest pursuant to this Act may be registered in the manner in which deeds and other instruments affecting the land may be registered.
@@ -3335,9 +3351,8 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - Section 42(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 42(3): amended, on 4 November 1982, by section 3 of the Land Transfer Amendment Act 1982 (1982 No 22).
-- Section 42(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 42(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 42(3)(a): amended, on 1 February 2002, by [section 48(2)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 42(3)(a): replaced, on 6 October 2023, by [section 83](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716126) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 42(3)(aa): inserted, on 6 October 2023, by [section 83](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716126) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 42(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(3)(b): amended, on 1 February 2002, by [section 48(2)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
@@ -3353,6 +3368,8 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 (1A) The court may make an order under this section on the application of party B, or (in any proceedings under this Act or otherwise) on its own initiative.
 
+(1B) A Family Court Associate has the jurisdiction and powers of a Family Court Judge under subsection (1) to make an order on the application of party B.
+
 (2) Any disposition made after an order of the court under subsection (1) restraining the making of the disposition has been served on or come to the notice of the person disposing of the property, or any auctioneer, agent, or lawyer acting in connection with the disposition, shall be void, and the court may consider any claim of any person interested and may make such order as it thinks just.
 
 1963 No 71 s 80
@@ -3364,6 +3381,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - Section 43(1): amended, on 1 February 2002, by [section 49(1)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87274) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 43(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
 - Section 43(1A): inserted, on 1 February 2002, by [section 49(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87274) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 43(1B): inserted, on 6 October 2023, by [section 84](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716127) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 43(2): amended, on 1 February 2002, by [section 49(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM87274) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
@@ -5190,6 +5208,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 10](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716128)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
