@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2023
+**Version as at:** 6 October 2023
 
 **Assent:** 21 November 2004
 
@@ -1366,7 +1366,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 
 (5) A Registrar may refuse to accept for filing an application that is accompanied by an affidavit of the kind referred to in subsection (4)(f) if the affidavit does not provide sufficient evidence of either of the matters set out in subparagraphs (i) and (ii) of that paragraph.
 
-(6) A Registrar who is unsure, under subsection (5), whether to refuse to accept an application for filing may refer that application and accompanying affidavit to a Judge, and the Judge must determine whether the affidavit provides sufficient evidence of either of the matters set out in subsection (4)(f).
+(6) A Registrar who is unsure, under subsection (5), whether to refuse to accept an application for filing may refer the application and accompanying affidavit to a Family Court Associate or Family Court Judge, and the Family Court Associate or Judge must determine whether the affidavit provides sufficient evidence of either of the matters set out in subsection (4)(f).
 
 <details><summary>Amendment history</summary>
 
@@ -1374,6 +1374,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - Section 46E(4)(d): repealed, on 14 November 2018, by [section 103](../2018/50-courts-matters-act-2018.md#DLM7371811) of the Courts Matters Act 2018 (2018 No 50).
 - Section 46E(4)(e): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 46E(4)(f)(ii): amended, on 1 July 2019, by [section 18](../2018/47-family-violence-amendments-act-2018.md#LMS113468) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 46E(6): replaced, on 6 October 2023, by [section 14](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716042) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1386,11 +1387,11 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - (a) a direction under [section 46R](#DLM6027395); or
 - (b) a parenting order under [section 48](#DLM317610).
 
-(2) At any time before the application is finally determined, a Family Court Judge may direct the parties to attend family dispute resolution.
+(2) At any time before the application is finally determined, a Family Court Associate or Family Court Judge may direct the parties to attend family dispute resolution.
 
-(3) A direction under subsection (2) may only be made by a Judge if—
+(3) A direction under subsection (2) may only be made by a Family Court Associate or Judge if—
 
-- (a) the Judge considers that there is a reasonable prospect that family dispute resolution will assist the parties in reaching an agreement on the resolution of the matters in dispute; and
+- (a) the Family Court Associate or Judge considers that there is a reasonable prospect that family dispute resolution will assist the parties in reaching an agreement on the resolution of the matters in dispute; and
 - (b) the parties—
   - (i) have not participated in family dispute resolution in the preceding 12 months; or
   - (ii) have participated in family dispute resolution in the preceding 12 months but consent to the direction being made.
@@ -1401,6 +1402,9 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 
 - Section 46F: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 46F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46F(2): amended, on 6 October 2023, by [section 15(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716043) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46F(3): amended, on 6 October 2023, by [section 15(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716043) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46F(3)(a): amended, on 6 October 2023, by [section 15(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716043) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1421,16 +1425,16 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - (a) a direction under [section 46R](#DLM6027395); or
 - (b) a parenting order under [section 48](#DLM317610).
 
-(2) A Family Court Judge may direct the Registrar of the court to refer the parties to the application to counselling services for either or both of the following purposes:
+(2) A Family Court Judge may direct the Registrar of the court to refer the parties to the application to counselling services, or a Family Court Associate may refer the parties to the application to counselling services, for either or both of the following purposes:
 
 - (a) to improve the relationship between the parties:
 - (b) to encourage compliance with any direction or order made by the court.
 
-(3) A direction under subsection (2) may only be made by a Family Court Judge if the Judge considers that the provision of counselling services is the best means of assisting the parties with their relationship or the implementation of any decision of the court, or both of those matters.
+(3) A direction or referral under subsection (2) may only be made if the Family Court Judge or Family Court Associate considers that the provision of counselling services is the best means of assisting the parties with their relationship or the implementation of any decision of the court, or with both of those matters.
 
-(4) A Family Court Judge may make a direction under subsection (2)—
+(4) A direction or referral under subsection (2) may be made—
 
-- (a) at any stage of the proceedings, including when making a final order; but
+- (a) at any stage of the proceedings, including by the Family Court Judge when making a final order; but
 - (b) once only.
 
 (5) On receipt of a direction under subsection (2), the Registrar must—
@@ -1442,6 +1446,9 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 
 - Section 46G: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 46G(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46G(2): replaced, on 6 October 2023, by [section 16](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716044) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46G(3): replaced, on 6 October 2023, by [section 16](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716044) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46G(4): replaced, on 6 October 2023, by [section 16](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716044) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1557,15 +1564,15 @@ Fees in respect of counselling carried out under [section 46G](#DLM6027380), and
 
 <a id="DLM6027390"></a>
 
-#### 46O Judge may direct party to undertake parenting information programme
+#### 46O Party may be directed to undertake parenting information programme
 
-(1) At any time after an application has been made to the court for a parenting order under [section 48](#DLM317610), a Family Court Judge may direct 1 or more parties to the application to attend a parenting information programme.
+(1) At any time after an application has been made to the court for a parenting order under [section 48](#DLM317610), a Family Court Associate or Family Court Judge may direct 1 or more parties to the application to attend a parenting information programme.
 
-(2) However, the Family Court Judge may not make a direction under subsection (1) in respect of a party if that party has undertaken a parenting information programme within the preceding 2 years.
+(2) However, a direction may not be made under subsection (1) in respect of a party if that party has undertaken a parenting information programme within the preceding 2 years.
 
 <details><summary>Amendment history</summary>
 
-- Section 46O: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46O: replaced, on 6 October 2023, by [section 17](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716046) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1581,7 +1588,7 @@ Fees in respect of counselling carried out under [section 46G](#DLM6027380), and
 
 #### 46P Purpose of settlement conferences
 
-The purpose of a settlement conference is to enable a Family Court Judge to—
+The purpose of a settlement conference is to enable a Family Court Associate or Family Court Judge to—
 
 - (a) ascertain whether any or all of the issues in dispute between the parties can be settled; and
 - (b) settle those issues.
@@ -1589,6 +1596,7 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 <details><summary>Amendment history</summary>
 
 - Section 46P: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46P: amended, on 6 October 2023, by [section 18](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716047) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1596,17 +1604,23 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 
 #### 46Q Settlement conferences
 
-(1) A Family Court Judge may, before the hearing of a proceeding, direct the Registrar to convene a settlement conference.
+(1) At any time before the hearing of a proceeding,—
+
+- (a) a Family Court Associate may convene a settlement conference; or
+- (b) a Family Court Judge or Family Court Associate may direct the Registrar of the court to convene a settlement conference.
 
 (2) However, a settlement conference may be convened under subsection (1) on 1 occasion only, but may be adjourned at any time and to any place.
 
-(3) At a settlement conference, a Family Court Judge may, with the consent of the parties, make an order settling some or all of the issues in dispute between the parties.
+(3) At a settlement conference, a Family Court Associate or Family Court Judge may, with the consent of the parties, make an order settling some or all of the issues in dispute between the parties.
 
-(4) Before a party consents to the making of an order, a Family Court Judge may advise that party to obtain legal advice.
+(4) Before a party consents to the making of an order, a Family Court Associate or Family Court Judge may advise that party to obtain legal advice.
 
 <details><summary>Amendment history</summary>
 
 - Section 46Q: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46Q(1): replaced, on 6 October 2023, by [section 19(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716048) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46Q(3): amended, on 6 October 2023, by [section 19(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716048) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 46Q(4): amended, on 6 October 2023, by [section 19(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716048) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1652,8 +1666,8 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - (a) a parent of the child:
 - (b) a guardian of the child:
 - (c) a spouse or partner of a parent of the child:
-- (d) any other person who is a member of the child’s family, whānau, or other culturally recognised family group, and who is granted leave to apply by the court:
-- (e) any other person granted leave to apply by the court.
+- (d) any other person who is a member of the child’s family, whānau, or other culturally recognised family group, and who is granted leave to apply by a Family Court Associate or Family Court Judge:
+- (e) any other person granted leave to apply by a Family Court Associate or Family Court Judge.
 
 (2) However, if a parent of a child has died or has been refused contact with the child by a court, or if a parent entitled to have contact with a child is making no attempt to have that contact, then each of the following persons is, for the purposes of an application for an order under [section 48(1)](#DLM317610) determining who may have contact with the child, also an **eligible person** in relation to the child:
 
@@ -1666,6 +1680,8 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 <details><summary>Amendment history</summary>
 
 - Section 47(1)(c): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 47(1)(d): amended, on 6 October 2023, by [section 20](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716049) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 47(1)(e): amended, on 6 October 2023, by [section 20](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716049) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -1788,12 +1804,12 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - (a) as soon as practicable; and
 - (b) not more than 42 days after the notice is received, unless there are special circumstances.
 
-(3) In any other case, the court must assign a hearing date that is—
+(3) In any other case, a Family Court Associate or Family Court Judge must assign a hearing date that is—
 
 - (a) as soon as practicable; and
 - (b) not more than 3 months after the date on which the interim parenting order was made.
 
-(4) At the hearing on the date assigned under subsection (2) or (3), the court may replace the interim order with—
+(4) At the hearing on the date assigned under subsection (2) or (3), a Family Court Judge may replace the interim order with—
 
 - (a) a further interim order; or
 - (b) a final parenting order.
@@ -1803,7 +1819,9 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - Section 49A: inserted, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 49A(2): replaced, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
 - Section 49A(3): inserted, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
+- Section 49A(3): amended, on 6 October 2023, by [section 21(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716050) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 49A(4): inserted, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
+- Section 49A(4): amended, on 6 October 2023, by [section 21(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716050) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -2067,21 +2085,33 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 <a id="DLM317638"></a>
 
-#### 59 Court may order supervised contact
+#### 59 Order for supervised contact
 
-(1) This section applies if the court—
+(1) Subsection (2) applies if a Family Court Judge—
 
-- (a) is making or varying a parenting order determining the time or times when a person may have contact with a child; and
+- (a) is making or varying a parenting order (whether interim or final) determining the time or times when a person may have contact with a child; and
 - (b) is not satisfied that the child will be safe with that person.
 
-(2) The court may make an order for supervised contact between the child and that person, and, if it does so, the court must specify in the order whether the supervised contact is to occur—
+(2) The Family Court Judge may make an order for supervised contact between the child and that person, and, if the Judge does so, the Judge must specify in the order whether the supervised contact is to occur—
 
 - (a) under the supervision of an approved provider; or
-- (b) in the immediate presence of a person approved by the court (for example, a relative, a friend of the family of the child, or any other person whom the court considers suitable).
+- (b) in the immediate presence of a person approved by the Judge (for example, a relative, a friend of the family of the child, or any other person whom the Judge considers suitable).
+
+(3) Subsection (4) applies if—
+
+- (a) an interim parenting order has been made; and
+- (b) the parents of the child in respect of whom the interim order is made are parties to the order; and
+- (c) under the interim parenting order one of the parents (**A**) has neither the role of providing day-to-day care for, nor contact with, the child; and
+- (d) the other parent (**B**) is not satisfied that the child will be safe with A.
+
+(4) A Family Court Associate may vary the interim parenting order to provide that A have contact with the child under the supervision of an approved provider—
+
+- (a) on an application made by A and B jointly; or
+- (b) on an application made by the lawyer appointed to represent the child that is undefended.
 
 <details><summary>Amendment history</summary>
 
-- Section 59: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 59: replaced, on 6 October 2023, by [section 22](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716052) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -2429,7 +2459,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 #### 77 Preventing removal of child from New Zealand
 
-(1) In this section and [section 76](#DLM317664), **authority** means a High Court Judge or District Court Judge or Family Court Judge or, if no High Court Judge or District Court Judge or Family Court Judge is available, any Registrar of the High Court or of the District Court (not being a constable).
+(1) In this section and [sections 76](#DLM317664) and [77A](#DLM4169377), **authority** means a High Court Judge, District Court Judge, or Family Court Judge or, if no High Court Judge, District Court Judge, or Family Court Judge is available, a Family Court Associate or any Registrar of the High Court or District Court (not being a constable).
 
 (2) An authority may, on an application for the purpose by any person, exercise the powers stated in subsection (3) if the authority believes on reasonable grounds that a person may take a child out of New Zealand with intent to, or in circumstances where the taking of the child out of New Zealand would be likely to,—
 
@@ -2459,8 +2489,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 77(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 77(1): replaced, on 6 October 2023, by [section 23](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716054) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 77(2): amended, on 16 November 2011, by [section 13(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 77(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 77(3)(c): replaced, on 16 November 2011, by [section 13(2)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
@@ -2474,11 +2503,12 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 (1) An order under [section 77(3)(c)](#DLM317665) must not be made in respect of a child of or over the age of 16 years unless there are special circumstances.
 
-(2) An order under [section 77(3)(c)](#DLM317665) made in respect of a child under the age of 16 years expires when the child attains that age unless the court in special circumstances orders otherwise on or after making the order.
+(2) An order under [section 77(3)(c)](#DLM317665) made in respect of a child under the age of 16 years expires when the child attains that age unless the authority in special circumstances orders otherwise on or after making the order.
 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 16 November 2011, by [section 14](../2011/59-care-of-children-amendment-act-2011.md#DLM3315025) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 77A(2): amended, on 6 October 2023, by [section 24](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716055) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -2486,7 +2516,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 #### 77B Orders under section 77(3)(c) may be suspended for specified period
 
-(1) On an application for the purpose by any person, a High Court Judge, a District Court Judge, or a Family Court Judge may suspend an order made under [section 77(3)(c)](#DLM317665).
+(1) On an application for the purpose by any person, a High Court Judge, a District Court Judge, a Family Court Judge, or a Family Court Associate may suspend an order made under [section 77(3)(c)](#DLM317665).
 
 (2) On an application for the purpose, a Registrar of the High Court, or of the District Court, may suspend an order made under [section 77(3)(c)](#DLM317665) if—
 
@@ -2501,6 +2531,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 <details><summary>Amendment history</summary>
 
 - Section 77B: inserted, on 16 November 2011, by [section 14](../2011/59-care-of-children-amendment-act-2011.md#DLM3315025) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 77B(1): amended, on 6 October 2023, by [section 25](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716056) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 77B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3219,7 +3250,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (2) The warrant referred to in subsection (1) is a warrant that authorises a constable or social worker, either by name or generally, to take possession of the child, and to place the child in the care of some suitable person pending the order or further order of the court having jurisdiction in the case.
 
-(3) A Registrar of the District Court (not being a constable) may exercise the power given to a District Court Judge or Family Court Judge by this section (which applies with all necessary modifications), but only if no District Court Judge or Family Court Judge is available.
+(3) A Family Court Associate or Registrar of the District Court (not being a constable) may exercise the power given to a District Court Judge or Family Court Judge by this section (which applies with all necessary modifications), but only if no District Court Judge or Family Court Judge is available.
 
 (4) [Sections 75](#DLM317663), [76](#DLM317664), and [79](#DLM317669) apply, so far as applicable and with all necessary modifications, to every warrant issued under subsection (1) as if every warrant of that kind were a warrant issued under [section 72](#DLM317658).
 
@@ -3228,6 +3259,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 <details><summary>Amendment history</summary>
 
 - Section 117(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 117(3): amended, on 6 October 2023, by [section 26](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716057) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 117(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 117(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -3250,7 +3282,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (3) If a power referred to in subsection (2)(a) or (b) or (c) is exercised, [sections 77(4) and (5)](#DLM317665), [77A](#DLM4169377), and [77B](#DLM4169378), so far as applicable and with all necessary modifications, apply accordingly.
 
-(4) A Registrar of the High Court or of the District Court (not being a constable) may exercise the power given by this section (which applies with all necessary modifications), but only if no High Court Judge or District Court Judge or Family Court Judge is available.
+(4) A Family Court Associate or Registrar of the High Court or of the District Court (not being a constable) may exercise the power given by this section (which applies with all necessary modifications), but only if no High Court Judge or District Court Judge or Family Court Judge is available.
 
 1991 No 19 s 25
 
@@ -3258,6 +3290,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 - Section 118(3): amended, on 16 November 2011, by [section 15(a)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 118(3): amended, on 16 November 2011, by [section 15(b)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 118(4): amended, on 6 October 2023, by [section 27](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716058) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 118(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 118(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -3616,11 +3649,17 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 132 Reports from chief executive or social worker
 
-(1) A copy of an application for guardianship or a parenting order (other than an interim parenting order) must be supplied to the chief executive if the court so directs.
+(1) A copy of an application for guardianship or a parenting order (other than an interim parenting order) must be supplied to the chief executive if a Family Court Associate or Family Court Judge so directs.
 
 (2) The chief executive or a social worker must report on the application, and may appear on the application personally or by a lawyer.
 
 1968 No 63 s 29(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 132(1): amended, on 6 October 2023, by [section 28](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716059) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+
+</details>
 
 <a id="DLM317963"></a>
 
@@ -3775,26 +3814,32 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - (a) to the lawyer acting for each party to the proceedings or, subject to subsection (3), if a party has no lawyer acting for that party, to that party; and
 - (b) to a lawyer appointed to act for a child who is the subject of the proceedings.
 
-(2) If the court orders a lawyer referred to in subsection (1)(a) not to give or show the report to the person for whom the lawyer is acting, the lawyer must comply with the order.
+(2) If a Family Court Judge or Family Court Associate orders a lawyer referred to in subsection (1)(a) not to give or show the report to the person for whom the lawyer is acting, the lawyer must comply with the order.
 
-(3) If a party has no lawyer acting for that party and the court is satisfied that information in the report would, if provided directly to that party, place the child concerned or another person at risk of physical abuse, sexual abuse, or psychological abuse, the court may—
+(3) If a party has no lawyer acting for that party and a Family Court Judge or Family Court Associate is satisfied that information in the report would, if provided directly to that party, place the child concerned or another person at risk of physical abuse, sexual abuse, or psychological abuse, the Judge or Family Court Associate may—
 
 - (a) order that the report not be copied to that party under subsection (1)(a); and
 - (b) appoint counsel to assist the court under [section 130](#DLM317960) for the purpose of explaining the contents of the report to that party.
 
-(4) Before the report is copied to a lawyer under subsection (1)(b), the court must consider whether the report may be given or shown to the child for whom the lawyer is acting.
+(4) Before the report is copied to a lawyer under subsection (1)(b), a Family Court Judge or Family Court Associate must consider whether the report may be given or shown to the child for whom the lawyer is acting.
 
-(5) A lawyer referred to in subsection (1)(b) may give or show the report to the child for whom the lawyer is acting only if the court so orders, but in every case the lawyer must explain to the child the purpose and contents of the report, unless the lawyer considers that to do so would be contrary to the welfare and best interests of the child.
+(5) A lawyer referred to in subsection (1)(b) may give or show the report to the child for whom the lawyer is acting only if a Family Court Judge or Family Court Associate so orders, but in every case the lawyer must explain to the child the purpose and contents of the report, unless the lawyer considers that to do so would be contrary to the welfare and best interests of the child.
 
 (6) A party to the proceedings, or a lawyer appointed to act for a child who is the subject of the proceedings, may present evidence on any matter referred to in the report.
 
-(7) The court may, if it thinks fit, call as a witness the person who made or prepared the report.
+(7) A Judge or Family Court Associate may, if the Judge or Family Court Associate thinks fit, call as a witness the person who made or prepared the report.
 
 1968 No 63 ss 29(3)–(7), 29A(3)–(5), (7), (8)
 
 <details><summary>Amendment history</summary>
 
+- Section 134(2): amended, on 6 October 2023, by [section 29(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 134(3): amended, on 6 October 2023, by [section 29(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 134(3): amended, on 6 October 2023, by [section 29(3)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 134(3)(b): amended, on 31 March 2014, by [section 29](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897366) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 134(4): amended, on 6 October 2023, by [section 29(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 134(5): amended, on 6 October 2023, by [section 29(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 134(7): replaced, on 6 October 2023, by [section 29(4)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716060) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -3907,10 +3952,10 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - (e) persons the court agrees to hear under [section 136](#DLM317967):
 - (f) *\[Repealed\]*
 - (g) accredited news media reporters:
-- (h) persons whom the Judge permits to be present as support persons for a party on a request by that party:
+- (h) persons whom the Judge or a Family Court Associate permits to be present as support persons for a party on a request by that party:
 - (i) any other persons whom the Judge permits to be present.
 
-(2) The Judge must agree to a request under subsection (1)(h) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
+(2) The Judge or Family Court Associate must agree to a request under subsection (1)(h) unless the Judge or Family Court Associate considers there is a good reason why the named support persons should not be permitted to be present.
 
 (3) No support persons for a party for whom no lawyer is acting may help the party conduct his or her case.
 
@@ -3920,7 +3965,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - (b) a person the court agrees to hear under [section 136](#DLM317967):
 - (c) *\[Repealed\]*
 - (d) an accredited news media reporter:
-- (e) a support person whom the Judge permits to be present under subsection (1)(h).
+- (e) a support person whom the Judge or a Family Court Associate permits to be present under subsection (1)(h).
 
 (5) *\[Repealed\]*
 
@@ -3938,7 +3983,10 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - Section 137(1)(ba): inserted, on 31 March 2014, by [section 31(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 137(1)(c): replaced, on 31 March 2014, by [section 31(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 137(1)(f): repealed, on 31 March 2014, by [section 31(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(1)(h): amended, on 6 October 2023, by [section 30(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716061) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 137(2): amended, on 6 October 2023, by [section 30(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716061) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 137(4)(c): repealed, on 31 March 2014, by [section 31(4)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 137(4)(e): amended, on 6 October 2023, by [section 30(3)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716061) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 137(5): repealed, on 31 March 2014, by [section 31(5)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897378) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 137(6)(ab): inserted, on 18 May 2009, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
 
@@ -3977,12 +4025,12 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 139A Leave required in certain cases to commence substantially similar proceedings
 
-(1) A proceeding (a **new proceeding**) may not be commenced under [section 46R](#DLM6027395), [48](#DLM317610), or [56](#DLM317622) without the leave of the court if that new proceeding—
+(1) A proceeding (a **new proceeding**) may not be commenced under [section 46R](#DLM6027395), [48](#DLM317610), or [56](#DLM317622) without the leave of a Family Court Associate or Family Court Judge if that new proceeding—
 
 - (a) is substantially similar to a proceeding previously filed in the Family Court by any person (a **previous proceeding**); and
 - (b) is to be commenced less than 2 years after the final direction or order was given in the previous proceeding.
 
-(2) The leave of the court may only be given under subsection (1) if, since the final direction or order was given in the previous proceeding, there has been a material change in the circumstances of—
+(2) Leave may only be given under subsection (1) if, since the final direction or order was given in the previous proceeding, there has been a material change in the circumstances of—
 
 - (a) any party to the previous proceeding:
 - (b) any child who was the subject of the previous proceeding.
@@ -4001,7 +4049,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 31 March 2014, by [section 33](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897380) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 139A(1): amended, on 6 October 2023, by [section 31(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716062) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 139A(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 139A(2): amended, on 6 October 2023, by [section 31(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716062) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 
 </details>
 
@@ -4020,14 +4070,14 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 #### 141 Power to restrict commencement of proceedings if vexatious proceedings previously instituted
 
-(1) This section applies to a court if, and only if, the court—
+(1) This section applies if, and only if, a Family Court Judge—
 
 - (a) is satisfied that a person has persistently instituted vexatious proceedings under this Act or under any former Act (whether those proceedings were in respect of the same person or matter or different persons or matters); and
 - (b) has given the person a reasonable opportunity to be heard.
 
-(2) The court may order that the person may commence either of the following only with the leave of the court:
+(2) A Family Court Judge may order that the person may commence either of the following only with the leave of a Family Court Judge or Family Court Associate:
 
-- (a) proceedings under this Act of any kind; or
+- (a) proceedings under this Act of any kind:
 - (b) proceedings under this Act of any specified kind or in respect of any specified person or matter.
 
 (3) Nothing in this section limits [sections 166 to 169](../2016/48-senior-courts-act-2016.md#DLM5759526) of the Senior Courts Act 2016 (which empowers the High Court to make orders restricting the institution or continuation of vexatious proceedings).
@@ -4037,6 +4087,8 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 <details><summary>Amendment history</summary>
 
 - Section 141 heading: amended, on 31 March 2014, by [section 34](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897382) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 141(1): amended, on 6 October 2023, by [section 32(1)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716063) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
+- Section 141(2): replaced, on 6 October 2023, by [section 32(2)](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716063) of the Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25).
 - Section 141(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -5145,6 +5197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 2](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716064)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 7](../2022/75-statutes-amendment-act-2022.md#LMS600070)
 
