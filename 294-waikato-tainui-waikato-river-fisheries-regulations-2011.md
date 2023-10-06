@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Waikato-Tainui (Waikato River Fisheries) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 October 2023
 
 Anand Satyanand, Governor-General
 
@@ -553,7 +553,11 @@ In these regulations, unless the context requires another meaning,—
 
 #### 22 Trust may prepare proposed bylaws
 
-(1) The Trust may prepare proposed bylaws to restrict or prohibit the taking of fisheries resources from fisheries managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) in the Waikato-Tainui fisheries area.
+(1) The Trust may prepare proposed bylaws in respect of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) to restrict or prohibit—
+
+- (a) the taking of fisheries resources from the Waikato-Tainui fisheries area; or
+- (b) the possession of fisheries resources in the Waikato-Tainui fisheries area; or
+- (c) the possession of fisheries resources taken from the Waikato-Tainui fisheries area.
 
 (2) The restrictions or prohibitions may apply to the whole of the Waikato-Tainui fisheries area or a part of it specified in the bylaws.
 
@@ -570,10 +574,19 @@ In these regulations, unless the context requires another meaning,—
 
 (5) The restrictions or prohibitions may relate to any matter on which restrictions or prohibitions are considered necessary by the Trust for sustainable utilisation or cultural reasons, including—
 
-- (a) the species of fisheries resources that may be taken:
-- (b) the quantity of fisheries resources that may be taken:
-- (c) the size limits on the fisheries resources that may be taken:
+- (a) the species of fisheries resources that may be taken or possessed:
+- (b) the quantity of fisheries resources that may be taken or possessed:
+- (c) the size limits on the fisheries resources that may be taken or possessed:
 - (d) the method by which fisheries resources may be taken.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): replaced, on 6 October 2023, by [regulation 4(1)](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884137) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023 (SL 2023/246).
+- Regulation 22(5)(a): amended, on 6 October 2023, by [regulation 4(2)](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884137) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023 (SL 2023/246).
+- Regulation 22(5)(b): amended, on 6 October 2023, by [regulation 4(2)](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884137) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023 (SL 2023/246).
+- Regulation 22(5)(c): amended, on 6 October 2023, by [regulation 4(2)](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884137) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023 (SL 2023/246).
+
+</details>
 
 <a id="DLM3930970"></a>
 
@@ -694,7 +707,14 @@ A whakaaetanga kohikohia issued by the Trust for the purpose in [regulation 7(4)
 - (c) the defence that the defendant—
   - (i) took the fisheries resources as an inevitable consequence of the lawful taking of sports fish; and
   - (ii) took reasonable precautions and exercised due diligence to avoid the taking; and
-  - (iii) immediately returned the fisheries resources to the water.
+  - (iii) immediately returned the fisheries resources to the water:
+- (d) the defence that the defendant proves that the fisheries resources to which the charge relates were lawfully taken from outside the area specified in the bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2)(d): inserted, on 6 October 2023, by [regulation 5](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884138) of the Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023 (SL 2023/246).
+
+</details>
 
 <a id="DLM3931052"></a>
 
@@ -761,6 +781,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Waikato-Tainui (Waikato River Fisheries) Amendment Regulations 2023](../2023/246-waikato-tainui-waikato-river-fisheries-amendment-regulations-2023.md#LMS884131) (SL 2023/246)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 68](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473705)
 
