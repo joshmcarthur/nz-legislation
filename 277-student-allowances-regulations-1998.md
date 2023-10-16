@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2023
+**Version as at:** 16 October 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -777,7 +777,8 @@ SR 1991/295 rr 34, 36
   - (v) satisfies the chief executive that the student is a person who holds a residence class visa that is a Christchurch response visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
   - (vi) satisfies the chief executive that the student is a person who—
     - (A) holds a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
-    - (B) would have been eligible for a Christchurch response visa if the student did not hold a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+    - (B) would have been eligible for a Christchurch response visa if the student did not hold a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
+  - (via) satisfies the chief executive that the student holds a residence class visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) that was issued at any time during the period beginning on 15 March 2019 and ending with the close of 31 December 2024 and is a relative of an affected person described in subclause (4B); or
   - (vii) satisfies the chief executive that the student holds a temporary entry class visa and—
     - (A) has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a person who is a refugee or protected person; or
     - (B) is residing in New Zealand, is a specified family member of a person who has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person, and is eligible to transition to a residence class visa with that person; or
@@ -807,7 +808,34 @@ SR 1991/295 rr 34, 36
 - (a) [regulation 47B](#DLM5575628) (which relates to the effect of the 1 September 2013 changes to residence-related eligibility periods); and
 - (b) [regulation 47C](#DLM5575629) (which contains an exception to the ineligibility ground introduced on 1 September 2013).
 
-(5) In subsection (1)(a)(vii)(B),—
+(4A) In subclause (1)(a)(via), a student is a **relative of an affected person** (**A**) if the student is—
+
+- (a) A’s spouse, civil union partner, or de facto partner:
+- (b) A’s child or step-child (of any age), son-in-law, or daughter-in-law:
+- (c) A’s parent (whether or not by a step relationship) or parent-in-law:
+- (d) A’s sibling (whether or not by a step relationship) or sibling-in-law:
+- (e) A’s grandparent:
+- (f) A’s grandchild:
+- (g) A’s aunt or uncle:
+- (h) A’s nephew or niece:
+- (i) A’s first cousin.
+
+(4B) An **affected person** referred to in subclauses (1)(a)(via) and (4A) is a person (not being a deceased person) who is—
+
+- (a) the holder of a Christchurch response visa residing in or outside New Zealand; or
+- (b) a New Zealand citizen residing in or outside New Zealand, and who—
+  - (i) was a resident visa holder under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) on 15 March 2019 and eligible for a Christchurch response visa; or
+  - (ii) would have been eligible for a Christchurch response visa had they not been the holder of a permanent resident visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) on 15 March 2019; or
+  - (iii) would have been eligible for a Christchurch response visa had they not been a New Zealand citizen on 15 March 2019; or
+  - (iv) was granted New Zealand citizenship after holding a Christchurch response visa; or
+- (c) the holder of a permanent resident visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) residing in or outside New Zealand, and who—
+  - (i) was a resident visa holder under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) on 15 March 2019 and eligible for a Christchurch response visa; or
+  - (ii) would have been eligible for a Christchurch response visa had they not been the holder of a permanent resident visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) on 15 March 2019; or
+- (d) the holder, under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300), of a resident visa that they held on 15 March 2019, and who—
+  - (i) is residing in or outside New Zealand; and
+  - (ii) was eligible for a Christchurch response visa.
+
+(5) In subclause (1)(a)(vii)(B),—
 
 **specified family member**, in relation to a person who has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person, means—
 
@@ -830,6 +858,8 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1)(a)(v): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 12(1)(a)(vi): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 12(1)(a)(vi)(B): amended, on 16 October 2023, by [regulation 4(1)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
+- Regulation 12(1)(a)(via): inserted, on 16 October 2023, by [regulation 4(2)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
 - Regulation 12(1)(a)(vii): inserted, on 27 March 2022, by [regulation 5(1)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
 - Regulation 12(1)(a)(viii): inserted, on 27 March 2022, by [regulation 5(1)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
 - Regulation 12(1)(ab): inserted, on 1 September 2013, by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
@@ -842,7 +872,10 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 - Regulation 12(4): inserted, on 1 September 2013, by [regulation 5(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 12(4A): inserted, on 16 October 2023, by [regulation 4(3)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
+- Regulation 12(4B): inserted, on 16 October 2023, by [regulation 4(3)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
 - Regulation 12(5): inserted, on 27 March 2022, by [regulation 5(2)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
+- Regulation 12(5): amended, on 16 October 2023, by [regulation 4(4)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
 
 </details>
 
@@ -1913,6 +1946,32 @@ SR 1991/295 r 52
 
 </details>
 
+<a id="LMS919385"></a>
+
+## Part 7 Provision relating to Student Allowances Amendment Regulations (No 2) 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 16 October 2023, by [regulation 5(a)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869246) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
+
+</details>
+
+<a id="LMS919387"></a>
+
+#### 7 Amendments apply only to study starting on or after 1 January 2024
+
+(1) This clause applies to the amendments made to these regulations by [regulation 4(2) and (3)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869245) of the Student Allowances Amendment Regulations (No 2) 2023.
+
+(2) The amendments apply only to a course of study starting on or after 1 January 2024.
+
+(3) Subclause (2) applies even if enrolment for the course of study was applied for or permitted, or both, before 1 January 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 16 October 2023, by [regulation 5(a)](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869246) of the Student Allowances Amendment Regulations (No 2) 2023 (SL 2023/176).
+
+</details>
+
 <a id="LMS827672"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2292,6 +2351,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances Amendment Regulations (No 2) 2023](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869237) (SL 2023/176)
 
 [Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836862) (SL 2023/64)
 
