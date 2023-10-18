@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2020-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2023-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2020
+**Version as at:** 18 October 2023
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
@@ -296,103 +296,123 @@ The Customs may refuse to grant a certificate of clearance in respect of a craft
 
 ### Ballistic missile-related technology: exportation and importation
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
 <a id="DLM6730373"></a>
 
 #### 13 Exportation restricted
 
-A person must not export, directly or indirectly, ballistic missile-related technology from New Zealand knowing that the technology is to be exported to Iran in restricted circumstances.
+<details><summary>Amendment history</summary>
+
+- Regulation 13: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730374"></a>
 
 #### 14 Loading onto craft restricted
 
-The master or pilot of a craft must not allow ballistic missile-related technology to be loaded onto the craft knowing that the technology is intended to be exported to Iran in restricted circumstances.
+<details><summary>Amendment history</summary>
+
+- Regulation 14: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730375"></a>
 
 #### 15 Customs may refuse certificate of clearance
 
-The Customs may refuse to grant a certificate of clearance in respect of a craft that a Customs officer has reasonable cause to suspect is loaded with ballistic missile-related technology that is intended to be exported to Iran in restricted circumstances.
+<details><summary>Amendment history</summary>
+
+- Regulation 15: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730376"></a>
 
 #### 16 Importation restricted
 
-A person must not knowingly import, directly or indirectly, ballistic missile-related technology into New Zealand from Iran unless the importation has been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730377"></a>
 
 #### 17 Application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [183](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039438), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140) and [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143) of Schedule 5) apply in relation to ballistic missile-related technology that is—
-
-- (a) to be exported to Iran in restricted circumstances, as if the technology were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act:
-- (b) imported to New Zealand from Iran without the importation having been approved in advance by the Security Council, as if the technology were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
-
-(2) The Comptroller of Customs must give any ballistic missile-related technology to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the goods (instead of disposing of the goods under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 17: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
 </details>
 
+*\[Revoked\]*
+
 ### Ballistic missile-related technology: dealing with and carrying
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
 
 <a id="DLM6730379"></a>
 
 #### 18 Dealing restricted
 
-(1) A person must not sell, transfer, or otherwise deal with, any ballistic missile-related technology knowing that the technology is intended to be supplied, sold, or transferred, directly or indirectly,—
+<details><summary>Amendment history</summary>
 
-- (a) to Iran, or for use in or for the benefit of Iran; or
-- (b) to any place from Iran.
+- Regulation 18: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+</details>
 
-(3) Subclause (1) does not apply if the intended supply, sale, or transfer of ballistic missile-related technology has been approved in advance by the Security Council.
+*\[Revoked\]*
 
 <a id="DLM6730380"></a>
 
 #### 19 Carrying on New Zealand craft restricted
 
-(1) A person must not use a New Zealand craft to carry ballistic missile-related technology knowing that—
+<details><summary>Amendment history</summary>
 
-- (a) the craft is carrying ballistic missile-related technology; and
-- (b) the carriage is, or forms part of, the carriage of that technology—
-  - (i) from any place to Iran; or
-  - (ii) to any place from Iran.
+- Regulation 19: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(2) Subclause (1) applies to,—
+</details>
 
-- (a) in the case of a New Zealand registered craft,—
-  - (i) the owner of the craft; and
-  - (ii) the master or pilot in command of the craft:
-- (b) in the case of a New Zealand chartered craft,—
-  - (i) the charterer of the craft; and
-  - (ii) the master or pilot in command of the craft, if the master or pilot is a New Zealand citizen.
-
-(3) Subclause (1) does not apply if the supply, sale, or transfer of the ballistic missile-related technology to which the carriage relates has been approved in advance by the Security Council.
-
-(4) Subclause (1) does not limit [regulations 13 to 18](#DLM6730373).
+*\[Revoked\]*
 
 ### Ballistic missile-related technology: assistance and training
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
 
 <a id="DLM6730382"></a>
 
 #### 20 Assistance and training restricted
 
-(1) This regulation applies to assistance (including technical assistance or any kind of financial assistance) and training relating to—
+<details><summary>Amendment history</summary>
 
-- (a) the supply, sale, transfer, manufacture, or use of ballistic missile-related technology; or
-- (b) any activity related to ballistic missiles that are designed to be capable of delivering nuclear weapons, including launches using such technology.
+- Regulation 20: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(2) A person must not knowingly provide any assistance or training to, or at the request of, any person in Iran unless—
+</details>
 
-- (a) the provision of the assistance or training has been approved in advance by the Security Council; and
-- (b) in the case of the provision of technical assistance or technical training, an end-user guarantee that includes the specified end-use, end-user, and end-use location has been accepted by the Secretary of Foreign Affairs and Trade.
-
-(3) Subclause (2) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+*\[Revoked\]*
 
 ### Specified military equipment and other arms: exportation and importation
 
@@ -516,51 +536,55 @@ A person must not knowingly import, directly or indirectly, ballistic missile-re
 
 ### Property of designated persons: prohibitions
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
+
 <a id="DLM6730395"></a>
 
 #### 29 Prohibition on dealing with property of designated persons
 
-(1) A person must not transfer, sell, assign, dispose of, pay for, or otherwise deal with any property located in New Zealand knowing that the property is owned or controlled, directly or indirectly, by—
+<details><summary>Amendment history</summary>
 
-- (a) a designated person; or
-- (b) an agent of a designated person.
+- Regulation 29: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(2) Subclause (1) does not apply if the Minister has consented to the dealing in accordance with [regulation 31](#DLM6730398).
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730396"></a>
 
 #### 30 Prohibition on sending property to designated persons
 
-(1) A person must not send, transfer, or deliver any property, or cause any property to be sent, transferred, or delivered, directly or indirectly, knowing that the property is to be sent, transferred, or delivered—
+<details><summary>Amendment history</summary>
 
-- (a) to a designated person; or
-- (b) for the benefit of a designated person.
+- Regulation 30: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+</details>
 
-(3) Subclause (1) does not apply if the Minister has consented to the sending, transfer, or delivery of the property in accordance with [regulation 31](#DLM6730398).
+*\[Revoked\]*
 
 ### Property of designated persons: exceptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
+
+</details>
 
 <a id="DLM6730398"></a>
 
 #### 31 Minister may consent to activity prohibited by regulation 29 or 30
 
-(1) If the Minister consents to an activity under this regulation, the prohibitions in [regulations 29(1)](#DLM6730395) and [30(1)](#DLM6730396) do not apply to the activity.
+<details><summary>Amendment history</summary>
 
-(2) In deciding whether to consent to an activity under this regulation, the Minister must have regard to paragraphs 6(c) and (d) of Annex B.
+- Regulation 31: revoked, on 18 October 2023, by [regulation 3(2)](#DLM6730306).
 
-(3) The Minister may consent to an activity prohibited by [regulation 29(1)](#DLM6730395) or [30(1)](#DLM6730396) if the Minister is satisfied that—
+</details>
 
-- (a) the activity is necessary for any of the purposes described in paragraph 6(d)(i) to (v) of Annex B; and
-- (b) all notifications and decisions required by paragraph 6(d)(i) to (v) of Annex B for those purposes have been given and made in accordance with that paragraph.
-
-(4) The Minister may consent to the following being added to an account:
-
-- (a) interest or other earnings due on the account:
-- (b) payments due under any contract, agreement, or obligation of a designated person that arose before the date of the person’s designation.
-
-(5) The prohibitions in [regulations 29(1)](#DLM6730395) and [30(1)](#DLM6730396) apply to interest and other earnings and payments added to an account under subclause (4).
+*\[Revoked\]*
 
 ### Entry and transit of designated persons
 
@@ -611,25 +635,27 @@ The [United Nations Sanctions (Iran) Regulations 2010](https://github.com/joshmc
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 (LI 2016/9): [regulation 3](#DLM6730306)
 
