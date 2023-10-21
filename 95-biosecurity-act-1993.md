@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2023-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 21 October 2023
 
 **Assent:** 26 August 1993
 
@@ -1293,6 +1293,42 @@ An importer of risk goods must—
 - Section 17: replaced, on 18 September 2012, by [section 18](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388210) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 17(5) heading: amended, on 24 June 2014, by [section 5(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 17(5A): inserted, on 24 June 2014, by [section 5(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965812) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
+<a id="LMS920164"></a>
+
+#### 17AA Information about biosecurity law for passengers on certain incoming craft
+
+(1) This section applies to a large commercial craft that is en route to New Zealand territory from a point outside New Zealand territory on a flight or voyage that is intended to include arrival in New Zealand.
+
+(2) Before the craft arrives in New Zealand, the person in charge of the craft must—
+
+- (a) provide information to the craft’s passengers about the biosecurity law relevant to arrival in New Zealand, as required by regulations made under this Act; and
+- (b) give the Director-General notice that the information has been provided, as required by the regulations (if at all).
+
+(3) Regulations may do any of the following:
+
+- (a) require the information to include specified content or details:
+- (b) require the information to be provided in a specified—
+  - (i) form or manner (for example, with translations); or
+  - (ii) medium (for example, written, audiovisual, or electronic):
+- (c) specify criteria that a record of the information in any particular medium (for example, an audiovisual recording) must satisfy:
+- (d) authorise the Director-General to provide a record of the information in any particular medium for use by any person under subsection (2)(a):
+- (e) authorise the Director-General to approve a person’s record of the information in any particular medium for use by the person under subsection (2)(a), or to revoke an approval:
+- (f) specify how long before a craft’s arrival in New Zealand the information must be provided:
+- (g) require notice to be given under subsection (2)(b), and specify its content, the form or manner in which it must be given, and when it must be given.
+
+(4) In this section, **large commercial craft** means a craft that—
+
+- (a) is a commercial craft as defined by [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009; and
+- (b) has 20 or more passengers (which excludes crew) on board.
+
+Biosecurity Act 2015 s 220 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 17AA: inserted, on 21 October 2023, by [section 4](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS605625) of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 
 </details>
 
@@ -6338,12 +6374,6 @@ The purpose of this Part is to provide a framework that enables the government a
 - (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
-2024-07-01
-
-[Biosecurity (Response—Arable Crops Levy) Order 2023](../../../secondary-legislation/pco-drafted/2023/78-biosecurity-responsearable-crops-levy-order-2023.md#LMS840965)
-
-This order must be confirmed by an Act of Parliament before the close of 30 June 2024. If it is not confirmed, it will be revoked on the close of that date.
-
 **Example**
 
 |  |  |  |
@@ -7995,12 +8025,6 @@ A declaration of a restricted place or a controlled area shall remain in force u
 - (b) it is imposed on a sector that is not specified in a *Gazette* notice under [section 100ZA](#DLM4758147).
 
 1967 No 50 s 107
-
-2024-07-01
-
-[Biosecurity (System Entry Levy) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/98-biosecurity-system-entry-levy-amendment-order-2023.md)
-
-This order is deemed revoked on the close of 30 June 2024 unless confirmed prior to that date. (Order made on 22 May 2023.)
 
 **Example**
 
@@ -9785,6 +9809,13 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
   - (i) to answer the question within a reasonable time of its being asked; or
   - (ii) to answer the question completely within a reasonable time of its being asked.
 
+**Penalty: section 157(6A)**
+
+(20A) A person commits an offence against this Act who fails to comply with—
+
+- (a) [section 17AA](#LMS920164); or
+- (b) regulations made under [section 165(1AA)](#DLM316753).
+
 **Penalty: section 157(7)**
 
 (21) A person commits an offence against this Act who erroneously declares that he or she is not in possession of any or all of the goods specified in a declaration that the person is required to make about the goods.
@@ -9795,6 +9826,8 @@ In proceedings under [section 154H](#DLM4759450), the court may, instead of or i
 - Section 154N(12)(a): amended, on 24 June 2014, by [section 11](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965833) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 154N(15): amended, on 28 May 2015, by [section 10](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477622) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 154N(16): amended, on 28 May 2015, by [section 10](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477622) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 154N(20A) heading: inserted, on 21 October 2023, by [section 5](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS605627) of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
+- Section 154N(20A): inserted, on 21 October 2023, by [section 5](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS605627) of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 
 </details>
 
@@ -9988,6 +10021,11 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - (a) in the case of an individual person, to a fine not exceeding $5,000:
 - (b) in the case of a corporation, to a fine not exceeding $15,000.
 
+(6A) Every person who commits an offence against [section 154N(20A)](#DLM4759461) is liable on conviction,—
+
+- (a) in the case of an individual person, to a fine not exceeding $1,000:
+- (b) in the case of a corporation, to a fine not exceeding $5,000.
+
 (7) Every person who commits an offence against [section 154N(21)](#DLM4759461) is liable on conviction to a fine not exceeding $1,000.
 
 (8) Every person who commits an offence against [section 154NA(2)](#DLM6174905), and in doing so under section 154NA(2)(a) ought reasonably to have known that the information had become erroneous or misleading in a material particular, is liable on conviction,—
@@ -10013,6 +10051,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 157(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(5): amended, on 18 September 2012, by [section 67(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 157(6A): inserted, on 21 October 2023, by [section 6](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS605628) of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 - Section 157(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 157(7): amended, on 18 September 2012, by [section 67(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388482) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 157(7): amended, on 22 April 2010, by [section 5](../2009/66-biosecurity-amendment-act-2009.md#DLM2307015) of the Biosecurity Amendment Act 2009 (2009 No 66).
@@ -10841,6 +10880,8 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of [section 17(11)](#DLM315271).
 
+(1AA) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of [section 17AA(2) and (3)](#LMS920164).
+
 (1A) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of [section 17A(2), (3), (7), and (9)](#DLM6173615).
 
 (2) The Governor-General may from time to time, by Order in Council, make regulations on any or all of the following matters relating to the giving of notice of goods' intended arrival in New Zealand:
@@ -11030,7 +11071,7 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (25)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a) and (b)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -11047,6 +11088,7 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 <details><summary>Amendment history</summary>
 
 - Section 165: replaced, on 18 September 2012, by [section 78](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388523) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 165(1AA): inserted, on 21 October 2023, by [section 7](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS605631) of the Biosecurity (Information for Incoming Passengers) Amendment Act 2022 (2022 No 55).
 - Section 165(1A): inserted, on 24 June 2014, by [section 14](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965837) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 - Section 165(25) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -12321,6 +12363,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 5](../2022/75-statutes-amendment-act-2022.md#LMS600064)
+
+[Biosecurity (Information for Incoming Passengers) Amendment Act 2022](../2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md#LMS470163) (2022 No 55)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
