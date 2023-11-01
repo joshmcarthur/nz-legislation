@@ -10,9 +10,21 @@ gazetted: "1999-02-04"
 
 # Transport (Approved Vehicle Surveillance Equipment) Amendment Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/18/en/1999-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/18-transport-approved-vehicle-surveillance-equipment-amendment-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/18/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) and [218](../../../act/public/1998/110-land-transport-act-1998.md#DLM435661) of the Land Transport Act 1998, the Minister of Police gives the following notice.
+**Version as at:** 1 November 2023
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This notice is administered by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Transport (Approved Vehicle Surveillance Equipment) Amendment Notice 1999: revoked, on 1 November 2023, pursuant to [clause 10(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) of the Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 (SL 2023/270).
+
+</details>
+
+Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) and [218](../../../act/public/1998/110-land-transport-act-1998.md#DLM435661) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister of Police gives the following notice.
 
 **Notice**
 
@@ -28,13 +40,13 @@ Pursuant to [sections 2](../../../act/public/1998/110-land-transport-act-1998.md
 
 #### 2 Approval of AutoPatrol PR-100NZ
 
-[Clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) of the principal notice is amended by omitting the expression “Transport Act 1962”, and substituting the expression “Land Transport Act 1998”.
+[Clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) of the principal notice is amended by omitting the expression “Transport Act 1962”, and substituting the expression “[Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)”.
 
 <a id="DLM274245"></a>
 
 #### 3 Approval of AutoPatrol SP-200
 
-[Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) of the principal notice is amended by omitting the expression “Transport Act 1962”, and substituting the expression “Land Transport Act 1998”.
+[Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) of the principal notice is amended by omitting the expression “Transport Act 1962”, and substituting the expression “[Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)”.
 
 Dated at Wellington this 22nd say of January 1999.
 
@@ -48,8 +60,20 @@ C R Simich,<br>Minister of Police
 
 This notice, which comes into force on 1 March 1999, updates references in the principal notice to take account of the enactment of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in Gazette: 4 February 1999.
 
-This notice is administered by the New Zealand Police.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Transport (Approved Vehicle Surveillance Equipment) Amendment Notice 1999 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 (SL 2023/270): [clause 10(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md)
