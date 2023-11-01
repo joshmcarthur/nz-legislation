@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 1 November 2023
 
 Patsy Reddy, Governor-General
 
@@ -83,7 +83,7 @@ These regulations come into force on 4 January 2021.
 
 **interim clearing price** has the meaning given in [regulation 32(a)](#LMS382209)
 
-**prescribed minimum price**, in relation to an auction, has the meaning given in [regulation 15(a)](#LMS376570)
+**prescribed minimum price**, in relation to an auction, has the meaning given in [regulation 15(1)(a)](#LMS376570)
 
 **registered bidder** means a person who is registered under [regulation 21](#LMS378673) and therefore eligible to submit a bid at an auction
 
@@ -97,7 +97,7 @@ These regulations come into force on 4 January 2021.
 
 **tied bids** means any 2 or more bids at an auction that have the same bid price
 
-**trigger price**, in relation to the auctions in a calendar year, means any trigger price set for the year by [regulation 15(b)](#LMS376570)
+**trigger price**, in relation to the auctions in a calendar year, means any trigger price set for the year by [regulation 15(1)(b)](#LMS376570)
 
 **unit register** means the unit register operated under [section 18](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159540) of the Act.
 
@@ -109,6 +109,8 @@ These regulations come into force on 4 January 2021.
 
 - Regulation 3(1) **auction monitor**: inserted, on 15 March 2021, by [section 7](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438647) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
 - Regulation 3(1) **confidential reserve price**: inserted, on 15 March 2021, by [section 7](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438647) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Regulation 3(1) **prescribed minimum price**: amended, on 1 November 2023, by [regulation 4(1)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893581) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
+- Regulation 3(1) **trigger price**: amended, on 1 November 2023, by [regulation 4(2)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893581) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
 
 </details>
 
@@ -249,10 +251,16 @@ The auction operator must make available for sale, at each auction in a calendar
 
 **reserve volume**, in relation to an auction and a trigger price, means the number of New Zealand units that is calculated by—
 
-- (a) taking the reserve amount of New Zealand units that is set for the trigger price by [regulation 15(c)](#LMS376570); and
+- (a) taking the reserve amount of New Zealand units that is set for the trigger price by [regulation 15(1)(c)](#LMS376570); and
 - (b) subtracting any of that reserve amount that was released for sale and sold at any previous auction in the same calendar year.
 
 (2) To avoid doubt, any New Zealand units that remain unsold after the last auction in a calendar year are not available for sale at any subsequent auction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1) **reserve volume** paragraph (a): amended, on 1 November 2023, by [regulation 5](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893583) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
+
+</details>
 
 ### Limits and price control settings for units
 
@@ -980,33 +988,33 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 [rr 14](#LMS376564), [15](#LMS376570)
 
-<a id="LMS382579"></a>
+<a id="LMS921906"></a>
 
 ##### Limits
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2023 | 25.9 | 0.0 | 32.3 |
-| 2024 | 24.8 | 0.0 | 31.1 |
-| 2025 | 22.5 | 0.0 | 28.8 |
-| 2026 | 20.0 | 0.0 | 26.2 |
-| 2027 | 17.6 | 0.0 | 23.7 |
+| 2023 | 23.0 | 0.0 | 29.2 |
+| 2024 | 21.8 | 0.0 | 27.9 |
+| 2025 | 19.7 | 0.0 | 25.8 |
+| 2026 | 17.2 | 0.0 | 23.2 |
+| 2027 | 15.0 | 0.0 | 20.9 |
 
-<a id="LMS382581"></a>
+<a id="LMS921944"></a>
 
 ##### Price control settings
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2023 | 33.06 | 80.64 | 8.0 |
-| 2024 | 35.90 | 91.61 | 7.7 |
-| 2025 | 38.67 | 103.24 | 7.2 |
-| 2026 | 41.45 | 115.84 | 6.5 |
-| 2027 | 44.35 | 129.97 | 5.9 |
+| 2023 | 60 | 173<br>216 | 2.9<br>5.1 |
+| 2024 | 64 | 184<br>230 | 2.8<br> 4.9 |
+| 2025 | 68 | 194<br> 243 | 2.6<br> 4.5 |
+| 2026 | 72 | 205<br> 256 | 2.3<br> 4.2 |
+| 2027 | 75 | 215<br> 269 | 2.1<br> 3.8 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 January 2023, by [regulation 4](../2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS792133) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2022 (SL 2022/338).
+- Schedule 3: amended, on 1 November 2023, by [regulation 6(1)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893584) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
 
 </details>
 
@@ -1034,6 +1042,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2022](../2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS792127) (SL 2022/338)
+[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893573) (SL 2023/238)
 
 Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 2](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438663)
