@@ -10,9 +10,23 @@ gazetted: "2008-12-18"
 
 # Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/447/en/2008-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/447-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/447/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998, the Minister of Police gives the following notice.
+**Version as at:** 1 November 2023
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2008: revoked, on 1 November 2023, by [clause 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) of the Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 (SL 2023/270).
+
+</details>
+
+Pursuant to [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister of Police gives the following notice.
 
 **Notice**
 
@@ -58,8 +72,26 @@ Judith Collins,<br>Minister of Police.
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette*, is given under, and approves vehicle surveillance equipment for the purposes of, the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 December 2008.
 
-This notice is administered by the New Zealand Police.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 (SL 2023/270): [clause 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md)
