@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 1 November 2023
 
 Anand Satyanand, Governor-General
 
@@ -328,7 +328,6 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 33 | Application to renew listing of a hunter under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $135 per application |
 | 34 | Application to list a further petfood processor as required under [Part 7](../2021/400-animal-products-regulations-2021.md#LMS521280) of the Animal Products Regulations 2021 | $135 per application |
 | 35 | Application to renew listing of a further petfood processor under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $67.50 per application |
-| 35A | Application to list an animal product business as required of a chicken producer under [clause 19](../2021/400-animal-products-regulations-2021.md#LMS768484) of Schedule 1 of the Animal Products Regulations 2021 | $135 per application |
 | 36 | Notification of change of a recognised agency on a risk management programme under [sections 16(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34325) and [19(g)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34341) | $67.50 per notification |
 | 37 | Application to list as an approved halal premises under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
 | 38 | Application to list as an approved halal organisation under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
@@ -361,7 +360,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 - Schedule 1 Part 1 item 33: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 34: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 35: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
-- Schedule 1 Part 1 item 35A: inserted, on 6 October 2022, by [regulation 20(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
+- Schedule 1 Part 1 item 35A: revoked, on 1 November 2023, by [regulation 20(2)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550) of the Animal Products Amendment Regulations 2022 (SL 2022/252).
 - Schedule 1 Part 1 item 41A: inserted, on 1 October 2023, by [regulation 4(3)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
 - Schedule 1 Part 1 item 44: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 45: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
@@ -902,7 +901,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879375) (SL 2023/227)
 
-Animal Products Amendment Regulations 2022 (SL 2022/252): [regulations 20(1)](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550), [21](../2022/252-animal-products-amendment-regulations-2022.md#LMS744561)
+Animal Products Amendment Regulations 2022 (SL 2022/252): [regulations 20](../2022/252-animal-products-amendment-regulations-2022.md#LMS744550), [21](../2022/252-animal-products-amendment-regulations-2022.md#LMS744561)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692345) (SL 2022/158)
 
