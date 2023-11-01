@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 1 November 2023
 
 **Assent:** 8 December 1998
 
@@ -10304,17 +10304,18 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 
 #### 145 Evidence of approved vehicle surveillance equipment
 
-(1) In proceedings for a moving vehicle offence or a special vehicle lane offence, an image produced by means of an exposure taken by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
+(1) In proceedings for a moving vehicle offence or a special vehicle lane offence, data (including electronic images or a sequence of electronic images) produced by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
 
-(2) The production, in proceedings for a moving vehicle offence or a special vehicle lane offence, of an image purporting to be an image referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the image was produced by means of an exposure taken by approved vehicle surveillance equipment.
+(2) The production, in proceedings for a moving vehicle offence or a special vehicle lane offence, of data purporting to be data referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the data was produced by approved vehicle surveillance equipment.
 
 1962 No 135 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1): amended, on 1 November 2023, by [section 29(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 145(1): amended, on 1 July 2017, by [section 19(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244902) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 145(1): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 145(2): amended, on 1 July 2017, by [section 19(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244902) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 145(2): replaced, on 1 November 2023, by [section 29(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -11508,12 +11509,6 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 (4) Regulations that identify fees or charges as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1962 No 135 [ss 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
-
-2024-07-01
-
-[Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md)
-
-This order is deemed revoked on the close of 30 June 2024 unless confirmed prior to that date.
 
 **Example**
 
@@ -16892,6 +16887,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 29](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887)
+
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754037)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 21](../2022/75-statutes-amendment-act-2022.md#LMS600156)
@@ -16974,9 +16971,9 @@ Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges
 
 Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 8(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825715)
-
 [Land Transport Amendment Act 2011](../2011/31-land-transport-amendment-act-2011.md#DLM3556200) (2011 No 31)
+
+Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): [clause 8(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825715)
 
 [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231100) (2011 No 13)
 
@@ -16992,7 +16989,7 @@ Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://githu
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [124](../2008/72-policing-act-2008.md#DLM1102363), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), [Schedule 2 clause 40(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313640)
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), Schedule 2 [clause 40(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313731)
 
 [Land Transport Amendment Act 2007](../2007/66-land-transport-amendment-act-2007.md#DLM968368) (2007 No 66)
 
@@ -17008,9 +17005,9 @@ Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DL
 
 Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md#DLM343101)
 
-[Land Transport (Commencement of Repeals) Order 2004](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306183) (SR 2004/452)
-
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+[Land Transport (Commencement of Repeals) Order 2004](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306183) (SR 2004/452)
 
 [Land Transport Amendment Act 2004](../2004/96-land-transport-amendment-act-2004.md#DLM321253) (2004 No 96)
 
