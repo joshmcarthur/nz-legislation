@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 November 2023
 
 **Assent:** 30 June 2020
 
@@ -4942,6 +4942,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 | Transport services licensing register | A national register of all transport service licences | Police |
 | Demerit points | The recording of demerit points in relation to traffic offences | Police |
 | Rail licensing register | A national register of all licences under the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) | Police |
+| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | Police (access is limited to obtaining information for the purposes of—<br>- (a) conducting road policing activities and enforcing the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (including any rules and regulations made under that Act):<br>- (b) preventing or lessening a serious threat to public health or public safety, or the life or health of an individual, where a motor vehicle is or is likely to be involved:<br>- (c) helping to locate vehicles that were involved, or were likely to be involved, in the commission of offences)<br>Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 
 <a id="LMS23744"></a>
 
@@ -4971,6 +4972,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 *New Zealand Transport Agency records*: amended, on 1 November 2023, by [section 55](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865562) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 4 *Police records*: amended, on 15 November 2022, by [section 16](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618392) of the Firearms Prohibition Orders Legislation Act 2022 (2022 No 41).
 - Schedule 4 *Police records*: amended, on 1 April 2021, by [section 175(1)](48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 4 *Registrar of Motor Vehicles records*: amended, on 1 April 2021, by [section 175(1)](48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -5206,6 +5208,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 55](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865562)
 
 Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80): [clause 12(2)](../../../secondary-legislation/pco-drafted/2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836506)
 
