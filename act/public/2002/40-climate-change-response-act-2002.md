@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2023-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2023-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2023
+**Version as at:** 2 November 2023
 
 **Assent:** 18 November 2002
 
@@ -21332,6 +21332,7 @@ Farming, raising, growing, or keeping ruminant animals, pigs, horses, or poultry
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 5 subpart 4: 1 January 2026 appointed as later date for the purposes of this subpart, on 2 November 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md) of the Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282).
 - Schedule 3 Part 5 subpart 4: amended, on 23 June 2020, by [section 200(9)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257498) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -21565,6 +21566,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change (Animals–Farmer Activities) Order 2023 (SL 2023/282): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/282-climate-change-animalsfarmer-activities-order-2023.md)
 
 [Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS775230) (2023 No 49)
 
