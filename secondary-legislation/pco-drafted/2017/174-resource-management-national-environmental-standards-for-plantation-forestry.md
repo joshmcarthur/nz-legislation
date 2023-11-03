@@ -1,5 +1,5 @@
 ---
-title: "Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017"
+title: "Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017"
 work: "secondary-legislation/pco-drafted/2017/174"
 number: "LI 2017/174"
 made: "2017-07-31"
@@ -8,11 +8,13 @@ gazetted: "2017-08-03"
 
 <a id="DLM7373516"></a>
 
-# Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
+# Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2023-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2018
+**Version as at:** 3 November 2023
+
+**Former title:** Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
 Patsy Reddy, Governor-General
 
@@ -22,11 +24,17 @@ At Wellington this 31st day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 3 November 2023, by [regulation 4](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912700) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -39,7 +47,13 @@ These regulations are made under [sections 43](../../../act/public/1991/69-resou
 
 #### 1 Title
 
-These regulations are the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017.
+These regulations are the Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 3 November 2023, by [regulation 4](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912700) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373521"></a>
 
@@ -65,12 +79,14 @@ These regulations come into force on 1 May 2018.
 
 **afforestation**—
 
-- (a) means planting and growing plantation forestry trees on land where there is no plantation forestry and where plantation forestry harvesting has not occurred within the last 5 years; but
+- (a) means planting and growing commercial forestry trees on land where there is no commercial forestry and where commercial forestry harvesting has not occurred within the last 5 years; but
 - (b) does not include vegetation clearance from the land before planting
 
 **apron** means a hard (generally concrete) surface layer constructed at the entrance or outlet of a river crossing structure
 
 **bankfull channel width** means the distance across a river channel formed by the dominant channel-forming flow with a recurrence interval seldom outside a 1 to 2-year range (measured at a right angle to the channel flow)
+
+**basal area** means the cross-sectional area of the stem of a tree measured over bark at a point that is 1.4 metres from ground level on the uphill side of the tree and expressed in square metres
 
 **batters** means constructed slopes of uniform gradient
 
@@ -79,6 +95,10 @@ These regulations come into force on 1 May 2018.
 **bed invert gradient** means the slope measured in metres of rise or fall per metre of horizontal distance of a river channel
 
 **butt suspension** means suspending the sawn base of the tree being harvested above the ground or surface of a water body while pulling it to a landing
+
+**commercial forest** or **commercial forestry** means exotic continuous-cover forestry or plantation forestry
+
+**commercial forestry activity** means any activity regulated under [subparts 1 to 9](#DLM7371018) of Part 2 of these regulations that is conducted in commercial forestry
 
 **compaction** means applying pressure or vibration to soil or aggregate to strengthen it
 
@@ -89,22 +109,29 @@ These regulations come into force on 1 May 2018.
 - (a) a pipe or box structure that conveys a stormwater flow under a forestry road or forestry track; or
 - (b) the entire structure used to channel a water body under a forestry road or forestry track
 
+**cutover** means the land area that has been harvested, and any adjacent land between the harvested area and any land that would be covered by water during a 5% AEP event, but does not include water bodies or land that would be covered by water during a 5% AEP event
+
 **cuts** includes side cuts and batters
 
 **discing** means breaking up or tilling the soil surface with a series of large saucer-shaped steel blades joined at the centre of an axle
+
+**double culvert** means a river crossing structure that—
+
+- (a) is made by using 2 culverts to carry the water flow; and
+- (b) creates a surface on top of the culverts to cross a water body
 
 **drift deck** means a river crossing structure composed of a series of inverted U-shaped precast concrete elements that is designed to pass low flows through the structure and allow high flows and debris to flow over the top of the entire structure
 
 **dwelling** has the same meaning as that given for dwellinghouse in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act
 
-**earthflow terrain** means land classified in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/), and having the dominant erosion process of earthflows and the terrain grouping as follows:
+**earthflow terrain** means land classified in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/) and having the dominant erosion process of earthflows and the terrain grouping as follows:
 
 - (a) hill country developed on crushed argillite or on tertiary-aged mudstone or sandstone, with moderate earthflow-dominated erosion; or
 - (b) hill country developed on crushed argillite, mudstone, or greywacke, with severe earthflow-dominated erosion
 
 **earthworks**—
 
-- (a) means disturbance of the surface of the land by the movement, deposition, or removal of earth (or any other matter constituting the land, such as soil, clay, sand, or rock) in relation to plantation forestry; and
+- (a) means disturbance of the surface of the land by the movement, deposition, or removal of earth (or any other matter constituting the land, such as soil, clay, sand, or rock) in relation to commercial forestry; and
 - (b) includes the construction of forestry roads, forestry tracks, landings and river crossing approaches, cut and fill operations, maintenance and upgrade of existing earthworks, and forestry road widening and realignment; but
 - (c) does not include soil disturbance by machinery passes, forestry quarrying, or mechanical land preparation
 
@@ -113,7 +140,7 @@ These regulations come into force on 1 May 2018.
 **erosion susceptibility classification** means the system that determines the risk of erosion on land across New Zealand based on environmental characteristics, including rock type and slope, and that—
 
 - (a) classifies land into the following 4 categories of erosion susceptibility according to level of risk: low (green), moderate (yellow), high (orange), and very high (red); and
-- (b) is provided in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
+- (b) is provided in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/)
 
 **existing river crossing**—
 
@@ -121,7 +148,25 @@ These regulations come into force on 1 May 2018.
 - (b) includes a river crossing described in paragraph (a) that is used and maintained; but
 - (c) does not include a river crossing—
   - (i) that is described in paragraph (a) that is upgraded, removed, or replaced in accordance with these regulations; or
-  - (ii) that is a ford or a temporary river crossing
+  - (ii) that is a temporary river crossing
+
+**exotic continuous-cover forest** or **exotic continuous-cover forestry**—
+
+- (a) means a forest that is deliberately established for commercial purposes, being at least 1 ha of continuous forest cover of exotic forest species that has been planted and—
+  - (i) will not be harvested or replanted; or
+  - (ii) is intended to be used for low-intensity harvesting or replanted; and
+- (b) includes all associated forestry infrastructure; but
+- (c) does not include—
+  - (i) a shelter belt of forest species, where the tree crown cover has, or is likely to have, an average width of less than 30 m; or
+  - (ii) forest species in urban areas; or
+  - (iii) nurseries and seed orchards; or
+  - (iv) trees grown for fruit or nuts; or
+  - (v) long-term ecological restoration planting of indigenous forest species; or
+  - (vi) willows and poplars space planted for soil conservation purposes
+
+**exotic forest** means a forest that consists of 50% or more exotic forest species by basal area
+
+**exotic forest species** means a forest species that is not an indigenous forest species
 
 **fill** means soil or aggregate, placed to raise the land surface, normally under a strict compaction regime
 
@@ -129,15 +174,17 @@ These regulations come into force on 1 May 2018.
 
 **ford** means a hard surface on the bed of a river (that is permanently or frequently overtopped by water) that allows the crossing of a river by machinery or vehicles
 
+**forest planning requirements** mean the requirements set out in [Schedules 3](#DLM7372012), [4](#DLM7372092), [5](#LMS923797), and [6](#LMS923858)
+
 **forest species** means a tree species capable of reaching at least 5 m in height at maturity where it is located
 
 **forestry infrastructure** means structures and facilities that are required for the operation of the forest, including forestry roads, forestry tracks, river crossings, landings, fire breaks, stormwater and sediment control structures, and water run-off controls
 
 **forestry quarrying**—
 
-- (a) means the extraction of rock, sand, or gravel for the formation of forestry roads and construction of other plantation forestry infrastructure, including landings, river crossing approaches, abutments, and forestry tracks,—
-  - (i) within a plantation forest; or
-  - (ii) required for the operation of a plantation forest on adjacent land owned or managed by the owner of the plantation forest; and
+- (a) means the extraction of rock, sand, or gravel for the formation of forestry roads and construction of other commercial forestry infrastructure, including landings, river crossing approaches, abutments, and forestry tracks,—
+  - (i) within a commercial forest; or
+  - (ii) required for the operation of a commercial forest on adjacent land owned or managed by the owner of the commercial forest; and
 - (b) includes the extraction of alluvial gravels outside the bed of a river, extraction of minerals from borrow pits, and the processing and stockpiling of material at the forest quarry site; but
 - (c) does not include earthworks, mechanical land preparation, or gravel extraction from the bed of a river, lake, or other water body
 
@@ -153,24 +200,32 @@ These regulations come into force on 1 May 2018.
 
 **fuel** includes, but is not limited to, oil, hydraulic fluids, petrol, and diesel
 
-**green zone** means the land mapped and classified with an erosion susceptibility rating of low in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
+**GIS** means geographic information system
+
+**green zone** means the land mapped and classified with an erosion susceptibility rating of low in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/)
 
 **harvesting**—
 
 - (a) means felling trees, extracting trees, thinning tree stems and extraction for sale or use (production thinning), processing trees into logs, or loading logs onto trucks for delivery to processing plants; but
 - (b) does not include—
   - (i) milling activities or processing of timber; or
-  - (ii) clearance of vegetation that is not plantation forest trees
+  - (ii) clearance of vegetation that is not commercial forest trees
 
 **heading up** means a hydraulic head of water above the culvert inlet at times when the culvert’s nominal capacity is exceeded
+
+**indigenous forest** means a forest that consists of more than 50% indigenous forest species by basal area
+
+**indigenous forest species** means a forest species that occurs naturally in New Zealand or has arrived in New Zealand without human assistance
 
 **indigenous vegetation** means vegetation that is predominantly vegetation that occurs naturally in New Zealand or that arrived in New Zealand without human assistance
 
 **infrastructure** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act, and includes flow recorder sites
 
-**Land Use Capability Class 8e** means land defined as Land Use Capability Class 8e in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/) as having severe to extreme erosion limitations or hazards that make the land unsuitable for arable, pastoral, or commercial forestry use
+**Land Use Capability Class 8e** means land defined as Land Use Capability Class 8e in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/) as having severe to extreme erosion limitations or hazards that make the land unsuitable for arable, pastoral, or commercial forestry use
 
-**landing** means an area of land where logs or tree lengths extracted from a plantation forest are accumulated, processed, and loaded for removal
+**landing** means an area of land where logs or tree lengths extracted from a commercial forest are accumulated, processed, and loaded for removal
+
+**low-intensity harvesting** means harvesting where a minimum of 75% canopy cover is maintained at all times for any given hectare of forest land
 
 **maintenance and upgrade of existing earthworks**—
 
@@ -189,7 +244,7 @@ These regulations come into force on 1 May 2018.
 
 **National Policy Statement for Freshwater Management** includes the *National Policy Statement for Freshwater Management 2011*, the *National Policy Statement for Freshwater Management 2014*, and any current edition of the *National Policy Statement for Freshwater Management* that has legal effect when the edition is being used
 
-**orange zone** means the land mapped and classified with an erosion susceptibility rating of high in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
+**orange zone** means the land mapped and classified with an erosion susceptibility rating of high in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/)
 
 **outstanding freshwater body** means a freshwater body that—
 
@@ -219,13 +274,16 @@ These regulations come into force on 1 May 2018.
   - (v) long-term ecological restoration planting of forest species; or
   - (vi) willows and poplars space planted for soil conservation purposes
 
-**plantation forestry activity** means any activity regulated under [subparts 1 to 9](#DLM7371018) of Part 2 of these regulations that is conducted in plantation forestry
+**pruning and thinning to waste** means pruning commercial forest trees and thinning to waste involving the selective felling of commercial forest trees within a stand where the felled trees remain on site
 
-**pruning and thinning to waste** means pruning plantation forest trees and thinning to waste involving the selective felling of plantation forest trees within a stand where the felled trees remain on site
+**red zone** means the land mapped and classified with an erosion susceptibility rating of very high in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/)
 
-**red zone** means the land mapped and classified with an erosion susceptibility rating of very high in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
+**removable in-stream structure** means a removable river crossing that—
 
-**replanting** means the planting and growing of plantation forestry trees on land less than 5 years after plantation forestry harvesting has occurred
+- (a) has been designed with the structural integrity to withstand its intended loading without failure due to fracture, deformation, or fatigue for at least 2 years in its location; and
+- (b) is designed to pass low flows through the structure and allow high flows and debris to flow over the top of the entire structure
+
+**replanting** means the planting and growing of commercial forestry trees on land less than 5 years after commercial forestry harvesting has occurred
 
 **riparian zone** means that margin and bank of a water body, including the area where direct interaction occurs between land and water systems, that is important for the management of water quality and ecological values
 
@@ -235,7 +293,9 @@ These regulations come into force on 1 May 2018.
 
 **river crossing**—
 
-- (a) means a structure that is required for the operation of a plantation forest and provides for vehicles or machinery to cross over a water body; and
+- (a) means—
+  - (i) a structure that is required for the operation of a commercial forest and provides for vehicles or machinery to cross over a water body:
+  - (ii) a ford; and
 - (b) includes an apron and other structures and materials necessary to complete a river crossing; but
 - (c) does not include a stormwater culvert or a culvert under a forestry road or forestry track
 
@@ -248,7 +308,11 @@ These regulations come into force on 1 May 2018.
 - (a) is mineral or is mineral and organic; and
 - (b) is in suspension, is being transported, or has been moved from the site of origin by air, water, gravity, or ice and has come to rest on the earth’s surface, either above or below water
 
-**sediment control measures** means structures or measures to slow or stop water with sediment in it, so that the sediment will drop out of suspension before the water from the site reaches a water body
+**sediment control measures** means measures or structures that do 1 or more of the following:
+
+- (a) stop sediment from being washed away from its source:
+- (b) slow or stop water with sediment in it so that the sediment drops out of suspension before the water reaches a water body:
+- (c) divert the flow of water so that it does not become contaminated with sediment
 
 **setback** means the distance measured horizontally from a feature or boundary that creates a buffer within which certain activities cannot take place
 
@@ -265,7 +329,7 @@ These regulations come into force on 1 May 2018.
 
 **single culvert** means a river crossing structure made by using 1 culvert to carry the water flow and creating a surface on top of the culvert to cross a water body
 
-**slash** means any tree waste left behind after plantation forestry activities
+**slash** means any tree waste left behind after commercial forestry activities
 
 **slash trap** means a structure set in a river, on the bed of a river, or on land to trap slash mobilised by water
 
@@ -277,7 +341,7 @@ These regulations come into force on 1 May 2018.
 
 **stormwater culvert** means the culvert below the road profile that cross-drains water from the stormwater drain (the water table) at the inner edge of a forestry road or forestry track to its outer edge
 
-**stump line** means points measured from the centre of the outer stumps of the plantation forestry trees previously harvested
+**stump line** means points measured from the centre of the outer stumps of the commercial forestry trees previously harvested
 
 **subsoil** means the layer of soil with low organic matter content—
 
@@ -299,8 +363,8 @@ These regulations come into force on 1 May 2018.
 
 **vegetation clearance**—
 
-- (a) means the disturbance, cutting, burning, clearing, damaging, destruction, or removal of vegetation that is not a plantation forest tree; but
-- (b) does not include any activity undertaken in relation to a plantation forest tree
+- (a) means the disturbance, cutting, burning, clearing, damaging, destruction, or removal of vegetation that is not a commercial forest tree; but
+- (b) does not include any activity undertaken in relation to a commercial forest tree
 
 **visual amenity landscape** means a landscape or landscape feature that—
 
@@ -313,13 +377,13 @@ These regulations come into force on 1 May 2018.
 
 **wetland** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Act
 
-**wilding conifer** means a self-established conifer species tree resulting from seed spread from plantation forestry, shelter belts, amenity planting, or an already established wilding conifer species tree population
+**wilding conifer** means a self-established conifer species tree resulting from seed spread from commercial forestry, shelter belts, amenity planting, or an already established wilding conifer species tree population
 
 **wilding tree risk calculator** means the document DSS 1, *“Calculating Wilding Spread Risk From New Plantings”* in Appendix One of the document referred to in item 2 of [Schedule 2](#DLM7371007) (*Guidelines for the use of the Decision Support System “Calculating Wilding Spread Risk From New Plantings”*), as used in conjunction with those guidelines
 
 **wilding tree risk guidelines** means the guidelines in the document referred to in item 2 of [Schedule 2](#DLM7371007) (*Guidelines for the use of the Decision Support System “Calculating Wilding Spread Risk From New Plantings”*)
 
-**yellow zone** means the land mapped and classified with an erosion susceptibility rating of moderate in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/).
+**yellow zone** means the land mapped and classified with an erosion susceptibility rating of moderate in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/).
 
 (2) In these regulations,—
 
@@ -334,8 +398,47 @@ These regulations come into force on 1 May 2018.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **afforestation** paragraph (a): amended, on 3 November 2023, by [regulation 5(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **basal area**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **commercial forest** or **commercial forestry**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **commercial forestry activity**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **cutover**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **double culvert**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **earthflow terrain**: amended, on 3 November 2023, by [regulation 5(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **earthworks** paragraph (a): amended, on 3 November 2023, by [regulation 5(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **erosion susceptibility classification** paragraph (b): amended, on 3 November 2023, by [regulation 5(5)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 3(1) **existing river crossing**: inserted, on 1 May 2018, by [regulation 4(2)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38446) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 3(1) **existing river crossing** paragraph (c)(ii): amended, on 3 November 2023, by [regulation 5(6)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **exotic continuous-cover forest** or **exotic continuous-cover forestry**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **exotic forest**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **exotic forest species**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **forest planning requirements**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **forestry quarrying** paragraph (a): amended, on 3 November 2023, by [regulation 5(7)(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **forestry quarrying** paragraph (a)(i): amended, on 3 November 2023, by [regulation 5(7)(b)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **forestry quarrying** paragraph (a)(ii): amended, on 3 November 2023, by [regulation 5(7)(b)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **GIS**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **green zone**: amended, on 3 November 2023, by [regulation 5(8)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **harvesting** paragraph (b)(ii): amended, on 3 November 2023, by [regulation 5(9)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **indigenous forest**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **indigenous forest species**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **Land Use Capability Class 8e**: amended, on 3 November 2023, by [regulation 5(10)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **landing**: amended, on 3 November 2023, by [regulation 5(11)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **low-intensity harvesting**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **orange zone**: amended, on 3 November 2023, by [regulation 5(12)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 3(1) **papakāinga**: amended, on 1 May 2018, by [regulation 4(1)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38446) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 3(1) **plantation forestry activity**: revoked, on 3 November 2023, by [regulation 5(13)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **pruning and thinning to waste**: amended, on 3 November 2023, by [regulation 5(14)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **red zone**: amended, on 3 November 2023, by [regulation 5(15)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **removable in-stream structure**: inserted, on 3 November 2023, by [regulation 5(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **replanting**: amended, on 3 November 2023, by [regulation 5(16)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **river crossing**: replaced, on 3 November 2023, by [regulation 5(17)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **sediment control measures**: replaced, on 3 November 2023, by [regulation 5(18)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **slash**: amended, on 3 November 2023, by [regulation 5(19)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **stump line**: amended, on 3 November 2023, by [regulation 5(20)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **vegetation clearance** paragraph (a): amended, on 3 November 2023, by [regulation 5(21)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **vegetation clearance** paragraph (b): amended, on 3 November 2023, by [regulation 5(21)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **wilding conifer**: amended, on 3 November 2023, by [regulation 5(22)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 3(1) **yellow zone**: amended, on 3 November 2023, by [regulation 5(23)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912757) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
 </details>
 
@@ -349,7 +452,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Application
 
-(1) These regulations apply to—
+(1) These regulations apply, in respect of commercial forests, to—
 
 - (a) afforestation:
 - (b) pruning and thinning to waste:
@@ -362,7 +465,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (i) ancillary activities relating to slash traps and indigenous and non-indigenous vegetation clearance:
 - (j) discharges, disturbances, diversions, noise, dust, indigenous bird nesting, and fuel storage and refuelling, which are referred to in the general provisions and conditions in [subpart 10](#DLM7371036) of Part 2.
 
-(2) The general provisions and conditions in [subpart 10](#DLM7371036) of Part 2 must be complied with in addition to the requirements and conditions in these regulations that apply to the associated plantation forestry activity.
+(2) The general provisions and conditions in [subpart 10](#DLM7371036) of Part 2 must be complied with in addition to the requirements and conditions in these regulations that apply to the associated commercial forestry activity.
 
 (3) These regulations do not apply to—
 
@@ -371,9 +474,19 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (4) If these regulations do not apply to a particular activity, there may be rules in regional or district plans that apply to that activity.
 
+(5) Without limiting the generality of regulation 5(4), there may be rules in regional or district plans for afforestation in relation to effects of commercial forests to which [subpart 1](#DLM7371018) of Part 2 does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 3 November 2023, by [regulation 6(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912758) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 5(2): amended, on 3 November 2023, by [regulation 6(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912758) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 5(5): inserted, on 3 November 2023, by [regulation 6(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912758) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7373512"></a>
 
-#### 6 Plan rules may be more stringent than these regulations
+#### 6 Relationship between rules and these regulations
 
 **National instruments**
 
@@ -403,6 +516,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (a) may be identified in a policy statement or plan by any form of description; and
 - (b) include only areas and geology where the location is identified in the policy statement or plan by a map, a schedule, or a description of the area or geology.
 
+**Afforestation**
+
+(4A) A rule in a plan may be more stringent or lenient than [subpart 1](#DLM7371018) of Part 2 of these regulations.
+
+**Definitions**
+
 (5) In this regulation,—
 
 **geothermal area** means an area that has surface expressions of geothermal processes or discharges, including steam-fed features and geothermal water-fed features
@@ -425,7 +544,11 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6 heading: replaced, on 3 November 2023, by [regulation 7(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912759) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 6(1)(a): amended, on 1 May 2018, by [regulation 5](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38447) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 6(4A) heading: inserted, on 3 November 2023, by [regulation 7(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912759) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 6(4A): inserted, on 3 November 2023, by [regulation 7(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912759) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 6(5) heading: inserted, on 3 November 2023, by [regulation 7(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912759) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
 </details>
 
@@ -435,9 +558,27 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 [Schedule 2](#DLM7371007) lists the documents and electronic tools incorporated by reference in these regulations and their URLs (where available).
 
+<a id="LMS922786"></a>
+
+#### 7A Joint notice permitted
+
+If notice is required to be given under these regulations for more than 1 commercial forestry activity at the same time, a joint notice covering all the proposed activities is permitted.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 3 November 2023, by [regulation 8](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912761) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7372478"></a>
 
-## Part 2 Regulation of plantation forestry activities
+## Part 2 Regulation of commercial forestry activities
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 3 November 2023, by [regulation 9](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912762) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371018"></a>
 
@@ -479,7 +620,33 @@ The functions of regional councils and territorial authorities under [sections 3
 - (a) the location where the afforestation will occur and the proposed setbacks (including a description of how these were calculated); and
 - (b) the dates on which the afforestation is planned to begin and end.
 
-(2) Notice under subclause (1) must be given at least 20 and no more than 60 working days before the date on which the afforestation is planned to begin.
+(2) Notice under subclause (1) must be given at least 20 working days and no more than 8 months before the date on which the afforestation is planned to begin.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2): amended, on 3 November 2023, by [regulation 11](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912764) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS922792"></a>
+
+#### 10A Permitted activity conditions: afforestation management plan
+
+(1) An afforestation management plan is required for all afforestation activities.
+
+(2) An afforestation management plan must be provided to the relevant council on written request.
+
+(3) An afforestation management plan must include all forest planning requirements that apply to the afforestation activity.
+
+(4) Amendments to the afforestation management plan must be documented and dated, and the relevant council must be advised that an amendment has been made. The amended plan must be made available to the relevant council on request.
+
+(5) Afforestation activities must be carried out in accordance with the afforestation management plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 3 November 2023, by [regulation 12](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912766) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371044"></a>
 
@@ -491,7 +658,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 - (a) applied to any land on which afforestation of a conifer species is proposed; and
 - (b) calculated in accordance with the wilding tree risk guidelines by a suitably competent person; and
-- (c) completed no more than 6 months before notice is given under regulation 10.
+- (c) completed no more than 8 months before notice is given under regulation 10.
 
 (2) In subclause (1), **suitably competent person** means a person with—
 
@@ -500,7 +667,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 (3) Afforestation of a conifer species must not be carried out in an area with a wilding tree risk calculator score of 12 or more.
 
-(4) The relevant regional council and territorial authority must be given a copy of the wilding tree risk calculator calculation sheet and score required under subclause (1) at the same time as notice is given under regulation 10.
+(4) The relevant regional council and territorial authority must be given a copy of the wilding tree risk calculator calculation sheet and score required under subclause (1) at the same time as notice is given under [regulation 10](#DLM7371042).
 
 **Control measures**
 
@@ -511,6 +678,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1)(c): amended, on 3 November 2023, by [regulation 13(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912767) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 11(5): amended, on 1 May 2018, by [regulation 6](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38448) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
@@ -525,7 +693,13 @@ Afforestation must not occur within a significant natural area or an outstanding
 
 #### 13 Permitted activity condition: visual amenity landscapes
 
-Afforestation must not occur within a visual amenity landscape if rules in the relevant plan restrict plantation forestry activities within that landscape.
+Afforestation must not occur within a visual amenity landscape if rules in the relevant plan restrict commercial forestry activities within that landscape.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: amended, on 3 November 2023, by [regulation 14](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912768) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371054"></a>
 
@@ -535,14 +709,14 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
 
 (1) Afforestation must not occur—
 
-- (a) within 10 m of the boundary of an adjoining property that is not owned by the owner of the plantation forest or the land it is located on (unless that adjoining property is also plantation forest); or
-- (b) except in the case of a dwelling located on the same property as the proposed plantation forestry to be afforested, within the greater of—
+- (a) within 10 m of the boundary of an adjoining property that is not owned by the owner of the commercial forest or the land it is located on (unless that adjoining property is also commercial forest); or
+- (b) except in the case of a dwelling located on the same property as the proposed commercial forestry to be afforested, within the greater of—
   - (i) 40 m of a dwelling; and
   - (ii) a distance where the forest species when fully grown would shade a dwelling between 10 am and 2 pm on the shortest day of the year, except where topography already causes shading; or
 - (c) within 30 m of the boundary of land zoned in a district plan as a papakāinga or an urban area; or
 - (d) within 10 m of a significant natural area.
 
-(2) Afforestation must not occur where a plantation forest tree, when fully grown, could shade a paved public road between 10 am and 2 pm on the shortest day of the year, except where the topography already causes shading.
+(2) Afforestation must not occur where a commercial forest tree, when fully grown, could shade a paved public road between 10 am and 2 pm on the shortest day of the year, except where the topography already causes shading.
 
 **Regional council**
 
@@ -559,6 +733,14 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
   - (v) a significant natural area; or
 - (c) within 30 m of the coastal marine area.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(a): amended, on 3 November 2023, by [regulation 15(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912769) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 14(1)(b): amended, on 3 November 2023, by [regulation 15(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912769) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 14(2): amended, on 3 November 2023, by [regulation 15(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912769) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7371056"></a>
 
 #### 15 Controlled activity
@@ -571,7 +753,7 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
 
 (3) Afforestation is a controlled activity if [regulation 13](#DLM7371052) is not complied with.
 
-(4) For the purpose of subclause (3), control is reserved over the effects on the visual amenity values of the visual amenity landscape, including any future effects from plantation forestry activities.
+(4) For the purpose of subclause (3), control is reserved over the effects on the visual amenity values of the visual amenity landscape, including any future effects from commercial forestry activities.
 
 **Regional council**
 
@@ -581,6 +763,12 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
 - (b) red zone where the land proposed for afforestation is 2 ha or less in any calendar year.
 
 (6) For the purpose of subclause (5), control is reserved over the information on the activity required to be given in the notice under [regulation 10(1)](#DLM7371042).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(4): amended, on 3 November 2023, by [regulation 16](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912770) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371058"></a>
 
@@ -638,19 +826,38 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
 
 - (a) the effects on ecosystems, fresh water, and the coastal environment:
 - (b) the effects on the values of the significant natural area:
-- (c) the information and monitoring requirements.
+- (c) the information and monitoring requirements:
+- (d) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
 
 (4) If afforestation is a restricted discretionary activity under [regulation 16(2)(b) or (c)](#DLM7371058), discretion is restricted to—
 
 - (a) the erosion and sedimentation effects, including effects on ecosystems, fresh water, and the coastal environment:
 - (b) measures to avoid, remedy, or mitigate erosion, including—
-  - (i) the planting location and species:
+  - (i) *\[Revoked\]*
   - (ii) requirements to address geotechnical and slope stability effects of infrastructure location:
   - (iii) sequencing of harvesting:
   - (iv) requirements to re-establish effective vegetation cover post-harvest through replanting or other means:
   - (v) provision of slash traps and downstream debris retention structures:
-  - (vi) future harvesting and earthworks effects:
-- (c) the information and monitoring requirements.
+  - (vi) *\[Revoked\]*
+- (c) the information and monitoring requirements:
+- (d) the planting location and species, including planting density and establishment practice:
+- (e) future harvesting and earthworks effects:
+- (f) the level of risk to communities and infrastructure that may be adversely affected by slash or sediment:
+- (g) the forest type (plantation or exotic continuous-cover):
+- (h) management requirements to avoid adverse effects on ecosystems, fresh water, the coastal marine area, communities, and infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(3)(d): inserted, on 3 November 2023, by [regulation 17(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(b)(i): revoked, on 3 November 2023, by [regulation 17(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(b)(vi): revoked, on 3 November 2023, by [regulation 17(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(d): inserted, on 3 November 2023, by [regulation 17(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(e): inserted, on 3 November 2023, by [regulation 17(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(f): inserted, on 3 November 2023, by [regulation 17(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(g): inserted, on 3 November 2023, by [regulation 17(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 17(4)(h): inserted, on 3 November 2023, by [regulation 17(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912771) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373802"></a>
 
@@ -778,13 +985,15 @@ Earthworks are a permitted activity.
 (2) Notice under subclause (1) must be given—
 
 - (a) at least 20 and no more than 60 working days before the date on which the earthworks or road widening and realignment are planned to begin; or
-- (b) a minimum of 2 days before the date on which any earthworks that are required for salvage operations are planned to begin; or
-- (c) annually, in the case of ongoing earthworks.
+- (b) for earthworks or road widening and realignment in green or yellow erosion susceptibility zones, at least 10 and no more than 60 working days before the date on which the activity is planned to begin; or
+- (c) for earthworks that are required for salvage operations, a minimum of 2 days before the date on which the earthworks are planned to begin; or
+- (d) in the case of ongoing earthworks, annually.
 
 (3) The council may request a copy of the forestry earthworks management plan and a copy must be given within 5 working days of the date by which the plan must be in place in accordance with [regulation 27(2)(c) or (d)](#DLM7372128).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 25(2): replaced, on 3 November 2023, by [regulation 18](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912772) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 25(3): replaced, on 1 May 2018, by [regulation 9](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38451) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
@@ -808,7 +1017,7 @@ Sediment originating from earthworks must be managed to ensure that after reason
 (2) A forestry earthworks management plan must—
 
 - (a) identify the environmental risks associated with the earthworks and provide measures to avoid, remedy, or mitigate the adverse effects of the activity on the environment; and
-- (b) contain the details required by [Schedule 3](#DLM7372012), but, if earthworks are to be undertaken without harvesting activities, there is no need to include the details required by [clause 5](#DLM7372014) of that schedule or [regulation 66](#DLM7372016); and
+- (b) contain the details required by [Schedule 4](#DLM7372092); and
 - (c) be in place at least 20 working days before the earthworks begin; and
 - (d) if the earthworks are required for a salvage operation, be in place 2 days before the earthworks begin.
 
@@ -819,6 +1028,12 @@ Sediment originating from earthworks must be managed to ensure that after reason
 (5) In subclause (4), **material amendment** means any significant change to the location of forestry roads, forestry tracks, or landings, or changes to the matters required by subclause (2)(a) that would significantly change the methods used to manage environment effects.
 
 (6) If a forestry earthworks management plan is required under subclause (1), earthworks must be carried out in accordance with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(2)(b): replaced, on 3 November 2023, by [regulation 19](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912773) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373807"></a>
 
@@ -949,13 +1164,15 @@ Sediment originating from earthworks must be managed to ensure that after reason
 - (g) the methods used to minimise erosion:
 - (h) the placement and management of cuts, fill, or spoil likely to cause slope instability:
 - (i) the preparation and content of the forestry earthworks management plan:
-- (j) the information and monitoring requirements.
+- (j) the information and monitoring requirements:
+- (k) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 35(2)(c): replaced, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 - Regulation 35(2)(d): inserted, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 - Regulation 35(2)(e): inserted, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 35(3)(k): inserted, on 3 November 2023, by [regulation 20](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912774) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
 </details>
 
@@ -977,13 +1194,14 @@ The functions of regional councils under [section 30](../../../act/public/1991/6
 
 #### 37 Permitted activity: regional council
 
-(1) Constructing, using, maintaining, or removing a river crossing that is a single or battery culvert, drift deck, single-span bridge, or ford is a permitted activity if [regulations 38 to 45](#DLM7372033) are complied with and—
+(1) Constructing, using, maintaining, or removing a river crossing that is a single, double, or battery culvert, drift deck, single-span bridge, removable in-stream structure, or ford is a permitted activity if [regulations 38 to 45](#DLM7372033) are complied with and—
 
-- (a) a single culvert complies with [regulation 46(1)](#DLM7372029):
+- (a) a single or double culvert complies with [regulation 46(1)](#DLM7372029):
 - (b) a battery culvert complies with [regulation 46(2)](#DLM7372029):
 - (c) a drift deck complies with [regulation 46(3)](#DLM7372029):
 - (d) a ford complies with [regulation 46(4)](#DLM7372029):
-- (e) a single-span bridge complies with [regulation 46(5)](#DLM7372029).
+- (e) a single-span bridge complies with [regulation 46(5)](#DLM7372029):
+- (f) a removable in-stream structure complies with [regulation 46(8)](#DLM7372029).
 
 (2) Constructing, using, maintaining, or removing a temporary river crossing or temporary single-span bridge is a permitted activity if [regulations 38 to 41](#DLM7372033) and [43 to 45](#DLM7372035) are complied with and—
 
@@ -994,6 +1212,10 @@ The functions of regional councils under [section 30](../../../act/public/1991/6
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 3 November 2023, by [regulation 21(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912775) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 37(1): amended, on 3 November 2023, by [regulation 21(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912775) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 37(1)(a): amended, on 3 November 2023, by [regulation 21(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912775) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 37(1)(f): inserted, on 3 November 2023, by [regulation 21(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912775) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 37(3): inserted, on 1 May 2018, by [regulation 11](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38453) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
@@ -1019,15 +1241,30 @@ A river crossing must not—
 
 - (a) alter the natural alignment or gradient of the river; or
 - (b) compromise the structural integrity or use of any other lawfully established structure or activity in the bed of the river or lake; or
-- (c) dam or divert water in a way that causes flooding or ponding on any property owned or occupied by a person other than the owner of the plantation forest.
+- (c) dam or divert water in a way that causes flooding or ponding on any property owned or occupied by a person other than the owner of the commercial forest.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(c): amended, on 3 November 2023, by [regulation 22](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912776) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373819"></a>
 
 #### 40 Permitted activity condition: passage of fish
 
-(1) River crossings must provide for the upstream and downstream passage of fish in rivers, except where the relevant statutory fisheries manager advises the relevant regional council in writing that to provide for the passage of fish would have an adverse effect on the fish population upstream of the river crossing.
+(1) River crossings must provide for the upstream and downstream passage of fish, unless—
+
+- (a) the relevant statutory fisheries manager advises the relevant regional council in writing that to provide for the passage of fish would have an adverse effect on the fish population upstream of the river crossing; or
+- (b) the relevant regional council has determined that fish passage must be restricted.
 
 (2) River crossings must provide for fish passage by maintaining river bed material in any structure that would be in place of the river bed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): replaced, on 3 November 2023, by [regulation 23](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912777) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373820"></a>
 
@@ -1081,7 +1318,7 @@ If a river crossing is being constructed, maintained, or removed,—
 
 (1) Flood flow estimations must be calculated for all river crossings, except fords, using 1 or more of the following:
 
-- (a) the document referred to in item 3 of [Schedule 2](#DLM7371007) (*Flood Estimation – A Revised Design Procedure*):
+- (a) the document referred to in item 3 of [Schedule 2](#DLM7371007) (*Regional Flood Estimation Tool for New Zealand Part 2*):
 - (b) the document referred to in item 4 of [Schedule 2](#DLM7371007) (*Technical Memorandum Number 61*):
 - (c) the document referred to in item 5 of [Schedule 2](#DLM7371007) (*Comparison of a regional method for estimating design floods with two rainfall-based methods*).
 
@@ -1089,6 +1326,7 @@ If a river crossing is being constructed, maintained, or removed,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 45(1)(a): replaced, on 3 November 2023, by [regulation 24](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912778) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 45(1)(c): amended, on 1 May 2018, by [regulation 12](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38454) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
@@ -1097,16 +1335,16 @@ If a river crossing is being constructed, maintained, or removed,—
 
 #### 46 Permitted activity conditions specific to various classes of river crossings
 
-**Single culverts**
+**Single and double culverts**
 
-(1) The following conditions apply to single culverts:
+(1) The following conditions apply to single and double culverts:
 
-- (a) the calculated 5% AEP storm flow from the catchment above the river crossing point must be no greater than 5.5 m<sup>3</sup> per second:
+- (a) the calculated 5% AEP storm flow from the catchment above the river crossing point must be no greater than 5.5 m<sup>3</sup> per second for a single culvert and 7.5 m<sup>3</sup> per second for a double culvert:
 - (b) the culvert must be designed to pass a 5% AEP flood event without heading up:
-- (c) the culvert diameter must be at least 450 mm:
+- (c) the culvert must have an internal diameter of at least 450 mm:
 - (d) the highest point of the river crossing, measured at the inlet end, must be no greater than 3.5 m above the river bed:
 - (e) the fill depth and construction must comply with the culvert manufacturer’s specifications:
-- (f) at installation, the culvert invert must be located so that at least 20% of the culvert’s diameter is below the river bed level:
+- (f) at installation, the culvert invert must be located so that at least 25% of the culvert’s external diameter is below the river bed level, unless it is not possible to achieve 25% embedment, in which case best endeavours must be made to comply with this condition:
 - (g) where the bankfull channel width is 3 m or more, the bed invert gradient must be no greater than 6%, measured 50 m upstream and downstream of the river crossing:
 - (h) the culvert inlet (entry point) and outlet (exit point) must be protected from erosion:
 - (i) culvert approaches and fill must be constructed using successively compacted layers of clean fill that is free of organic matter.
@@ -1164,13 +1402,36 @@ If a river crossing is being constructed, maintained, or removed,—
 - (a) bridges must be constructed to pass the flood flow from a 5% AEP event under the bridge soffit; and
 - (b) bridges must be constructed to enable the passage of bed material.
 
+**Removable in-stream structures**
+
+(8) The following conditions apply to removable in-stream structures:
+
+- (a) the structure may be in a location for a period not exceeding 2 years:
+- (b) the contributing catchment must be less than 500 ha:
+- (c) the bed gradient, measured 50 m upstream and downstream of the river crossing, must be less than 10%:
+- (d) the approaches and outlets must be protected from erosion:
+- (e) the structure must be anchored:
+- (f) the structure must be maintained so as to avoid debris build-up and blockage:
+- (g) the structure must be constructed so as to allow flows to pass over it without structural failure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(1) heading: amended, on 3 November 2023, by [regulation 25(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 46(1)(a): amended, on 3 November 2023, by [regulation 25(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 46(1)(c): amended, on 3 November 2023, by [regulation 25(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 46(1)(f): replaced, on 3 November 2023, by [regulation 25(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 46(8) heading: inserted, on 3 November 2023, by [regulation 25(5)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 46(8): inserted, on 3 November 2023, by [regulation 25(5)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912779) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7373822"></a>
 
 #### 47 Controlled activity: regional council
 
 **Controlled activity**
 
-(1) Constructing, using, maintaining, or removing a single or battery culvert is a controlled activity if [regulation 45](#DLM7372044) or [46(1) or (2)](#DLM7372029), as the case requires, is not complied with and—
+(1) Constructing, using, maintaining, or removing a single, double, or battery culvert is a controlled activity if [regulation 45](#DLM7372044) or [46(1) or (2)](#DLM7372029), as the case requires, is not complied with and—
 
 - (a) the culvert will pass a 5% AEP flood event; and
 - (b) the highest point of the river crossing, measured at the inlet end, is no more than 4 m above the river bed; and
@@ -1178,7 +1439,7 @@ If a river crossing is being constructed, maintained, or removed,—
 
 (2) Constructing, using, maintaining, or removing a single-span bridge is a controlled activity if [regulation 45](#DLM7372044) or [46(5)](#DLM7372029) is not complied with and the contributing catchment is less than 5 000 ha.
 
-(3) Constructing, using, maintaining, or removing any river crossing (including a single or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing) is a controlled activity if [regulation 38](#DLM7372033) is not complied with.
+(3) Constructing, using, maintaining, or removing any river crossing (including a single, double, or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing) is a controlled activity if [regulation 38](#DLM7372033) is not complied with.
 
 **Matters over which control is reserved**
 
@@ -1187,7 +1448,7 @@ If a river crossing is being constructed, maintained, or removed,—
 - (a) the timing of any bed disturbance in relation to adverse effects on aquatic ecosystems:
 - (b) measures to minimise the duration and extent of bed disturbance:
 - (c) measures to avoid, remedy, or mitigate the adverse effects of the structure on—
-  - (i) property owned or occupied by a person other than the owner of the plantation forest, including flooding or ponding; and
+  - (i) property owned or occupied by a person other than the owner of the commercial forest, including flooding or ponding; and
   - (ii) natural water flow and flood flows:
 - (d) measures to avoid or mitigate the risk of soil or debris being discharged into water or onto land in circumstances that may result in it entering the water body:
 - (e) engineering design relating to—
@@ -1222,13 +1483,21 @@ If a river crossing is being constructed, maintained, or removed,—
 
 (6) For the purpose of subclause (3), control is reserved over the information on the activity required by the notice under [regulation 38(1)](#DLM7372033).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 3 November 2023, by [regulation 26(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912780) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 47(3): amended, on 3 November 2023, by [regulation 26(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912780) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 47(4)(c)(i): amended, on 3 November 2023, by [regulation 26(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912780) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7373823"></a>
 
 #### 48 Restricted discretionary activity: regional council
 
 **Restricted discretionary activity**
 
-(1) Constructing, using, maintaining, or removing any single or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing is a restricted discretionary activity if any provision of [regulations 38 to 46](#DLM7372033) is not complied with and the activity is not classified as a controlled activity.
+(1) Constructing, using, maintaining, or removing any single, double, or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing is a restricted discretionary activity if any provision of [regulations 38 to 46](#DLM7372033) is not complied with and the activity is not classified as a controlled activity.
 
 (1A) Using or maintaining an existing river crossing is a restricted discretionary activity if any provision of [regulations 39 to 42](#DLM7373818) is not complied with.
 
@@ -1237,7 +1506,7 @@ If a river crossing is being constructed, maintained, or removed,—
 (2) Discretion is restricted to—
 
 - (a) aspects of engineering relating to characteristics of the site, design, and construction of the river crossing, to—
-  - (i) avoid causing flooding or ponding on any property owned or occupied by a person other than the owner of the plantation forest:
+  - (i) avoid causing flooding or ponding on any property owned or occupied by a person other than the owner of the commercial forest:
   - (ii) avoid altering the natural course of the river:
   - (iii) avoid causing or inducing erosion of the bed or instability of the banks:
   - (iv) avoid instability of the structure and approaches, and obstructions to the passage of debris and bed sediment, in an event exceeding the capacity of the river crossing design, including—
@@ -1260,11 +1529,15 @@ If a river crossing is being constructed, maintained, or removed,—
   - (v) maintain the structure, including removal of accumulated debris:
 - (c) cumulative effects of multiple river crossings within a catchment:
 - (d) alternative roading and river crossing routes:
-- (e) the information and monitoring requirements.
+- (e) the information and monitoring requirements:
+- (f) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 48(1): amended, on 3 November 2023, by [regulation 27(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912781) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 48(1A): inserted, on 1 May 2018, by [regulation 13](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38455) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 48(2)(a)(i): amended, on 3 November 2023, by [regulation 27(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912781) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 48(2)(f): inserted, on 3 November 2023, by [regulation 27(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912781) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
 </details>
 
@@ -1272,7 +1545,13 @@ If a river crossing is being constructed, maintained, or removed,—
 
 #### 49 Discretionary activity: regional council
 
-Constructing, using, maintaining, or removing a river crossing is a discretionary activity where it is a river crossing that is not within the following classes: a single or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing.
+Constructing, using, maintaining, or removing a river crossing is a discretionary activity where it is a river crossing that is not within the following classes: a single, double, or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: amended, on 3 November 2023, by [regulation 28](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912782) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373825"></a>
 
@@ -1313,10 +1592,11 @@ The functions of regional councils and territorial authorities under [sections 3
 - (a) the place where the forestry quarrying is to be carried out and the proposed setbacks (including a description of how they were calculated); and
 - (b) the dates on which the forestry quarrying is planned to begin and end.
 
-(2) Notice under subclause (1) must occur—
+(2) Notice under subclause (1) must be given—
 
-- (a) at least 20 and no more than 60 working days before the date on which the forestry quarrying is planned to begin; or
-- (b) annually, in the case of ongoing forestry quarrying.
+- (a) at least 20 and no more than 60 working days before the date on which the forest quarrying is planned to begin; or
+- (b) for forest quarrying in green or yellow erosion susceptibility zones, at least 10 and no more than 60 working days before the date on which the activity is planned to begin; or
+- (c) in the case of ongoing forest quarrying, annually.
 
 **Regional council**
 
@@ -1324,6 +1604,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 52(2): replaced, on 3 November 2023, by [regulation 29](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912783) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 52(3): replaced, on 1 May 2018, by [regulation 14](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38456) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
@@ -1406,14 +1687,13 @@ A forest quarry that is within 2 km of a dwelling under different ownership or m
 
 #### 57 Permitted activity conditions: traffic management
 
-Forestry quarry material must not be transported on a public road unless—
+<details><summary>Amendment history</summary>
 
-- (a) quarry material is being transported to a property under the same ownership or management as that of the plantation forest; and
-- (b) debris and soil is removed from wheels of vehicles transporting quarry material before vehicles exit the property on which the quarry is located; and
-- (c) the material is transported 2 km or less; and
-- (d) vehicles carrying quarry material do not travel through any area zoned in a district plan or proposed district plan as—
-  - (i) an urban area; or
-  - (ii) primarily for rural residential or country living activities (however described).
+- Regulation 57: revoked, on 3 November 2023, by [regulation 30](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912784) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7372073"></a>
 
@@ -1440,7 +1720,7 @@ Forestry quarry material must not be transported on a public road unless—
 
 #### 59 Permitted activity conditions: quarry erosion and sediment management plan
 
-(1) A quarry erosion and sediment management plan that contains the details required by [Schedule 4](#DLM7372092) must be prepared for any forest quarry if the volume extracted exceeds 200 m<sup>3</sup> in any calendar year.
+(1) A quarry erosion and sediment management plan that contains the details required by [Schedule 5](#LMS923797) must be prepared for any forest quarry if the volume extracted exceeds 200 m<sup>3</sup> in any calendar year.
 
 (2) The quarry erosion and sediment management plan must identify the environmental risks associated with the quarrying activities and provide measures to avoid, remedy, or mitigate the adverse effects of the activity on the environment.
 
@@ -1453,6 +1733,12 @@ Forestry quarry material must not be transported on a public road unless—
 (6) In subclause (5), **material amendment** means any significant change, such as the relocation of quarry roads, or changes to the matters required by subclause (2) that would significantly change the methods used to manage environmental effects.
 
 (7) If a quarry erosion and sediment management plan is required under subclause (1), any quarrying activities must be undertaken in accordance with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1): amended, on 3 November 2023, by [regulation 31](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912785) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372062"></a>
 
@@ -1545,9 +1831,37 @@ The functions of regional councils and territorial authorities under [sections 3
 
 | **Provision** | **Local authority with functions in relation to activity concerned** |
 | --- | --- |
-| [Regulation 64(1) and (2)](#DLM7372108) | Regional council and territorial authority |
+| [Regulations 64(1) and (2)](#DLM7372108), [71A](#LMS923105), and [71B](#LMS923107) | Regional council and territorial authority |
 | [Regulations 63(1)](#DLM7372110) and [70(1) and (2)](#DLM7372112) | Territorial authority |
-| [Regulations 63(2) and (3)](#DLM7372110), [64(3)](#DLM7372108), [65 to 69](#DLM7372116), [70(3) and (4)](#DLM7372112), and [71](#DLM7372119) | Regional council |
+| [Regulations 63(2) and (3)](#DLM7372110), [64(3)](#DLM7372108), [65 to 69](#DLM7372116), [70(3) and (4)](#DLM7372112), [71](#DLM7372119), and [71C](#LMS923109) | Regional council |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: replaced, on 3 November 2023, by [regulation 32](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912788) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923087"></a>
+
+#### 62A Application of provisions in this subpart
+
+(1) [Regulations 63 to 71](#DLM7372110) apply in respect of plantation forests.
+
+(2) [Regulations 71A to 71C](#LMS923105) apply in respect of exotic continuous-cover forests.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62A: inserted, on 3 November 2023, by [regulation 33](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912791) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+### Plantation forests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 November 2023, by [regulation 33](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912791) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372110"></a>
 
@@ -1564,7 +1878,13 @@ The functions of regional councils and territorial authorities under [sections 3
 - (a) green, yellow, or orange zone; or
 - (b) red zone that is not of Land Use Capability Class 8e, where it involves no more than 2 ha of harvesting in any 3-month period.
 
-(3) Harvesting where a minimum of 75% canopy cover is maintained at all times for any given hectare of plantation forest land (low-intensity harvesting) is a permitted activity in all erosion susceptibility classification zones if [regulations 64 to 69](#DLM7372108) are complied with.
+(3) Low-intensity harvesting is a permitted activity in all erosion susceptibility classification zones if [regulations 64 to 69](#DLM7372108) are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(3): amended, on 3 November 2023, by [regulation 34](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912792) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372108"></a>
 
@@ -1606,11 +1926,11 @@ Sediment originating from harvesting must be managed to ensure that after reason
 (2) A harvest plan must—
 
 - (a) identify the environmental risks associated with the earthworks and provide operational responses to those risks that avoid, remedy, or mitigate the adverse effects of the activity on the environment; and
-- (b) contain the details required by [Schedule 3](#DLM7372012), but, if harvesting activities are to be undertaken without earthworks, there is no need to include the details required by [clause 4](#DLM7372126) of that schedule or [regulation 27](#DLM7372128); and
+- (b) contain the details required by [Schedule 6](#LMS923858); and
 - (c) be in place at least 20 working days before harvesting begins, except where the harvesting is a salvage operation; and
 - (d) if the harvesting is a salvage operation, be in place before harvesting begins.
 
-(3) In the case of any orange or red zone, a harvest plan must be accompanied by a forestry earthworks management plan that contains the details required by [Schedule 3](#DLM7372012) or a combined plan that contains all the details required by that schedule.
+(3) In the case of any orange or red zone, a harvest plan must be accompanied by a forestry earthworks management plan that contains the details required by [Schedule 4](#DLM7372092) or a combined plan that contains all the details required by [Schedules 4](#DLM7372092) and [6](#LMS923858).
 
 (4) The harvest plan must be provided to the relevant council on written request. The council may request that the harvest plan be provided annually.
 
@@ -1619,6 +1939,13 @@ Sediment originating from harvesting must be managed to ensure that after reason
 (6) In subclause (5), **material amendment** means any significant change in harvest regime, such as changing from ground-based to hauler, or changes to the matters required by subclause (2) that would change the methods used to manage environmental effects.
 
 (7) Any harvesting activities must be undertaken in accordance with the harvest plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(2)(b): replaced, on 3 November 2023, by [regulation 35(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912793) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 66(3): amended, on 3 November 2023, by [regulation 35(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912793) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373842"></a>
 
@@ -1672,9 +1999,12 @@ Sediment originating from harvesting must be managed to ensure that after reason
 
 #### 69 Permitted activity conditions: slash and debris management
 
-(1) Slash from harvesting must be placed onto stable ground.
+(1) Slash from harvesting that is produced at or on a landing must be placed onto stable ground.
 
-(2) Slash from harvesting that is on the edge of landing sites must be managed to avoid the collapse of slash piles.
+(2) Slash from harvesting that is at or on a landing must be managed to avoid the collapse of—
+
+- (a) a slash pile; or
+- (b) the ground under a slash pile.
 
 (3) Slash from harvesting must not be deposited into a water body or onto the land that would be covered by water during a 5% AEP event.
 
@@ -1684,6 +2014,29 @@ Sediment originating from harvesting must be managed to ensure that after reason
 - (b) eroding river banks:
 - (c) significant adverse effects on aquatic life:
 - (d) damaging downstream infrastructure, property, or receiving environments, including the coastal environment.
+
+(5) On orange zone and red zone land (as described in [regulation 63(2)(b)](#DLM7372110)), slash from harvesting that is sound wood must be removed from the cutover, unless it is unsafe to do so, if it has—
+
+- (a) a length of over 2 m; and
+- (b) a large-end diameter of over 10 cm.
+
+(6) However, residual slash may be left on the cutover.
+
+(7) In this regulation,—
+
+**residual slash** means a quantity of the slash required to be removed under subclause (5) not exceeding 15 m<sup>3</sup> per hectare of the cutover
+
+**sound wood** means wood that can be safely lifted using harvesting equipment and transferred to a landing without degrading or breaking up.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(1): amended, on 3 November 2023, by [regulation 36(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912798) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 69(2): replaced, on 3 November 2023, by [regulation 36(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912798) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 69(5): inserted, on 3 November 2023, by [regulation 36(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912798) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 69(6): inserted, on 3 November 2023, by [regulation 36(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912798) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 69(7): inserted, on 3 November 2023, by [regulation 36(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912798) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372112"></a>
 
@@ -1713,8 +2066,14 @@ Sediment originating from harvesting must be managed to ensure that after reason
 - (c) the timing, location, and duration of harvesting (including in relation to fish spawning):
 - (d) measures to address effects of harvesting on water quality, vegetation in the riparian zone, wetlands, and the coastal marine area:
 - (e) measures to minimise soil erosion during and after harvesting:
-- (f) measures to contain and remove slash:
+- (f) measures to contain and remove slash, including minimum requirements for removal from the cutover:
 - (g) the information and monitoring requirements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70(4)(f): amended, on 3 November 2023, by [regulation 37](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912799) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372119"></a>
 
@@ -1736,8 +2095,77 @@ Sediment originating from harvesting must be managed to ensure that after reason
 - (c) the timing, location, and duration of harvesting (including in relation to fish spawning):
 - (d) measures to address effects of harvesting on water quality, vegetation in the riparian zone, wetlands, and the coastal marine area:
 - (e) measures to minimise soil erosion during and after harvesting:
+- (f) measures to contain and remove slash, including minimum requirements for removal from the cutover:
+- (g) the information and monitoring requirements:
+- (h) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(2)(f): amended, on 3 November 2023, by [regulation 38(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912800) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 71(2)(h): inserted, on 3 November 2023, by [regulation 38(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912800) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+### Exotic continuous-cover forests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 November 2023, by [regulation 39](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912805) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923105"></a>
+
+#### 71A Permitted activity
+
+Low-intensity harvesting is a permitted activity in all erosion susceptibility classification zones if—
+
+- (a) [regulations 64 to 69](#DLM7372108) are complied with; and
+- (b) any relevant forest planning requirement is not complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71A: inserted, on 3 November 2023, by [regulation 39](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912805) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923107"></a>
+
+#### 71B Controlled activity
+
+(1) Low-intensity harvesting is a controlled activity in all erosion susceptibility classification zones if—
+
+- (a) any provision of [regulations 64 to 69](#DLM7372108) is not complied with; or
+- (b) any relevant forest planning requirements are not complied with.
+
+(2) For the purpose of subclause (1), control is reserved over—
+
+- (a) the preparation and content of the harvest plan and the forestry earthworks management plan (if required):
+- (b) the type and method of harvesting:
+- (c) the timing, location, and duration of harvesting (including in relation to fish spawning):
+- (d) measures to address effects of harvesting on water quality, vegetation in the riparian zone, wetlands, and the coastal marine area:
+- (e) measures to minimise soil erosion during and after harvesting:
 - (f) measures to contain and remove slash:
-- (g) the information and monitoring requirements.
+- (g) the information and monitoring requirements:
+- (h) any other forest planning requirements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71B: inserted, on 3 November 2023, by [regulation 39](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912805) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277)
+
+</details>
+
+<a id="LMS923109"></a>
+
+#### 71C Discretionary activity: regional council
+
+Harvesting (other than low-intensity harvesting) in all erosion susceptibility classification zones is a discretionary activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71C: inserted, on 3 November 2023, by [regulation 39](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912805) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373845"></a>
 
@@ -1840,13 +2268,20 @@ The functions of regional councils and territorial authorities under [sections 3
 - (e) the methods of stabilising soil disturbance:
 - (f) the methods of minimising erosion:
 - (g) the methods of sediment retention and run-off management:
-- (h) the information and monitoring requirements.
+- (h) the information and monitoring requirements:
+- (i) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
 
 (3) If the activity is a restricted discretionary activity under subclause (1)(b), discretion is restricted to—
 
 - (a) the matters in subclause (2); and
 - (b) the type of mechanical land preparation and method used; and
 - (c) the effects on hydrological flow.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(2)(i): inserted, on 3 November 2023, by [regulation 40](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912806) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373847"></a>
 
@@ -1870,14 +2305,41 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Territorial authority**
 
-(1) Replanting is a permitted activity if [regulations 78(1)](#DLM7372154) and [79](#DLM7372150) are complied with.
+(1) Replanting is a permitted activity if [regulations 78(1)](#DLM7372154), [78A](#LMS923278), and [79](#DLM7372150) are complied with.
 
 **Regional council**
 
-(2) Replanting is a permitted activity if [regulations 78(2) and (3)](#DLM7372154) and [79](#DLM7372150) are complied with and the replanting is in any—
+(2) Replanting is a permitted activity if [regulations 78(2) and (3)](#DLM7372154), [78A](#LMS923278), and [79](#DLM7372150) are complied with and the replanting is in any—
 
 - (a) green, yellow, or orange zone; or
 - (b) red zone where the land proposed for replanting is 2 ha or less in any calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(1): amended, on 3 November 2023, by [regulation 41(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912807) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 77(2): amended, on 3 November 2023, by [regulation 41(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912807) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923114"></a>
+
+#### 77A Permitted activity conditions: replanting management plan
+
+(1) A replanting management plan is required for all replanting activities.
+
+(2) A replanting management plan must be provided to the relevant council on written request.
+
+(3) A replanting management plan must include all forest planning requirements that are applicable to the replanting activity.
+
+(4) Amendments to the replanting management plan must be documented and dated, and the relevant council must be advised that an amendment has been made. The amended plan must be made available to the relevant council on request.
+
+(5) Replanting activities must be carried out in accordance with the replanting management plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77A: inserted, on 3 November 2023, by [regulation 42](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912809) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372154"></a>
 
@@ -1908,6 +2370,23 @@ The functions of regional councils and territorial authorities under [sections 3
 - (c) lake; or
 - (d) coastal marine area; or
 - (e) significant natural area.
+
+<a id="LMS923278"></a>
+
+#### 78A Permitted activity condition: notice
+
+(1) The relevant regional council and territorial authority must be given written notice of—
+
+- (a) the location where the replanting will occur and the proposed setbacks (including a description of how they were calculated); and
+- (b) the dates on which the replanting is planned to begin and end.
+
+(2) Notice under subclause (1) must be given at least 20 working days and no more than 8 months before the date on which the replanting is planned to begin.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78A: inserted, on 3 November 2023, by [regulation 43](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912811) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372150"></a>
 
@@ -1951,9 +2430,29 @@ The functions of regional councils and territorial authorities under [sections 3
 
 #### 80 Controlled activity: regional council
 
-(1) Replanting is a controlled activity if [regulations 78(2) and (3)](#DLM7372154) and [79](#DLM7372150) are complied with and the activity is in any red zone where the land proposed for replanting is more than 2 ha in any calendar year.
+(1) Replanting is a controlled activity if [regulations 78(2) and (3)](#DLM7372154), [78A](#LMS923278), and [79](#DLM7372150) are complied with and the activity is in any red zone where the land proposed for replanting is more than 2 ha in any calendar year.
 
-(2) Control is reserved over the timing, location, and species.
+(2) For the purpose of subclause (1), control is reserved over the timing, location, and species.
+
+(3) Replanting with a conifer species is a controlled activity if [regulation 79(3)](#DLM7372150) is not complied with.
+
+(4) For the purpose of subclause (3), control is reserved over—
+
+- (a) the level of wilding tree risk:
+- (b) the mitigation proposed to restrict wilding conifer spread, including the species to be planted:
+- (c) the effects on the values of the significant natural area or an outstanding natural feature or landscape:
+- (d) actual wilding conifer spread, including measures to mitigate that spread and proposed measures to mitigate that spread:
+- (e) the information and monitoring requirements:
+- (f) timing, location, and species.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(1): amended, on 3 November 2023, by [regulation 45(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912813) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 80(2): replaced, on 3 November 2023, by [regulation 45(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912813) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 80(3): inserted, on 3 November 2023, by [regulation 45(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912813) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 80(4): inserted, on 3 November 2023, by [regulation 45(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912813) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372156"></a>
 
@@ -1961,20 +2460,20 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Restricted discretionary activity: territorial authority**
 
-(1) Replanting is a restricted discretionary activity if [regulation 78(1)](#DLM7372154) or [79](#DLM7372150) is not complied with.
+(1) Replanting is a restricted discretionary activity if regulation [78(1)](#DLM7372154), [78A](#LMS923278), or [79](#DLM7372150) (other than regulation 79(3)) is not complied with.
 
 **Matters to which discretion is restricted**
 
 (2) For the purpose of subclause (1), discretion is restricted to—
 
 - (a) the timing, location, and species:
-- (b) the effects of replanting and future plantation forestry activities on significant natural areas:
+- (b) the effects of replanting and future commercial forestry activities on significant natural areas:
 - (c) the mitigation actions to restrict wilding conifer spread:
 - (d) the information and monitoring requirements.
 
 **Restricted discretionary activity: regional council**
 
-(3) Replanting is a restricted discretionary activity if [regulation 78(2) or (3)](#DLM7372154) or [79](#DLM7372150) is not complied with.
+(3) Replanting is a restricted discretionary activity if [regulation 78(2) or (3)](#DLM7372154), [78A](#LMS923278), or [79](#DLM7372150) (other than regulation 79(3)) is not complied with.
 
 **Matters to which discretion is restricted**
 
@@ -1982,9 +2481,20 @@ The functions of regional councils and territorial authorities under [sections 3
 
 - (a) the effects on ecosystems, fresh water, and the coastal environment:
 - (b) the timing, location, and species:
-- (c) the effects of replanting and future plantation forestry activities on the adjacent water bodies, the coastal environment, or significant natural areas:
+- (c) the effects of replanting and future commercial forestry activities on the adjacent water bodies, the coastal environment, or significant natural areas:
 - (d) the mitigation actions to restrict wilding conifer spread:
-- (e) the information and monitoring requirements.
+- (e) the information and monitoring requirements:
+- (f) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81(1): amended, on 3 November 2023, by [regulation 46(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912814) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 81(2)(b): amended, on 3 November 2023, by [regulation 46(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912814) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 81(3): amended, on 3 November 2023, by [regulation 46(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912814) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 81(4)(c): amended, on 3 November 2023, by [regulation 46(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912814) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 81(4)(f): inserted, on 3 November 2023, by [regulation 46(5)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912814) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372498"></a>
 
@@ -2131,7 +2641,7 @@ Sediment originating from slash traps must be managed to ensure that after reaso
 
 #### 93 Permitted activity: territorial authority
 
-(1) Vegetation clearance of indigenous vegetation associated with a plantation forestry activity is a permitted activity if subclause (2) or (3) is complied with and the clearance does not occur within a significant natural area, except that a clearance of a forestry track described in subclause (2)(d) may occur in a significant natural area.
+(1) Vegetation clearance of indigenous vegetation associated with a commercial forestry activity is a permitted activity if subclause (2) or (3) is complied with and the clearance does not occur within a significant natural area, except that a clearance of a forestry track described in subclause (2)(d) may occur in a significant natural area.
 
 (2) Vegetation clearance of indigenous vegetation may occur within an area of a plantation forest if the indigenous vegetation—
 
@@ -2159,6 +2669,7 @@ Sediment originating from slash traps must be managed to ensure that after reaso
 
 <details><summary>Amendment history</summary>
 
+- Regulation 93(1): amended, on 3 November 2023, by [regulation 47](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912815) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Regulation 93(1): amended, on 1 May 2018, by [regulation 17(1)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 - Regulation 93(4): replaced, on 1 May 2018, by [regulation 17(2)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 - Regulation 93(5)(a): replaced, on 1 May 2018, by [regulation 17(3)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
@@ -2193,13 +2704,21 @@ Sediment originating from slash traps must be managed to ensure that after reaso
 
 **Territorial authority and regional council**
 
-(1) Vegetation clearance of non-indigenous vegetation associated with a plantation forestry activity is a permitted activity if all permitted activity conditions are met for the associated plantation forestry activity.
+(1) Vegetation clearance of non-indigenous vegetation associated with a commercial forestry activity is a permitted activity if all permitted activity conditions are met for the associated commercial forestry activity.
 
 **General: activity status, matters of control or discretion, and local authority**
 
-(2) If vegetation clearance of non-indigenous vegetation does not comply with subclause (1), it has the activity status that applies to the associated plantation forestry activity.
+(2) If vegetation clearance of non-indigenous vegetation does not comply with subclause (1), it has the activity status that applies to the associated commercial forestry activity.
 
-(3) The matters of control or discretion are those that apply to the associated plantation forestry activity, and consent is required from the local authority that has functions in relation to the associated plantation forestry activity.
+(3) The matters of control or discretion are those that apply to the associated commercial forestry activity, and consent is required from the local authority that has functions in relation to the associated commercial forestry activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95(1): amended, on 3 November 2023, by [regulation 48(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912816) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 95(2): amended, on 3 November 2023, by [regulation 48(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912816) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 95(3): amended, on 3 November 2023, by [regulation 48(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912816) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371036"></a>
 
@@ -2223,7 +2742,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 #### 97 Permitted activity: regional council
 
-(1) Any discharge of sediment into water or to land in circumstances that may result in it entering water, disturbance of the bed or vegetation in the bed of a river or lake, or diversion of water associated with a plantation forestry activity is a permitted activity if subclauses (3) and (4) are complied with and—
+(1) Any discharge of sediment into water or to land in circumstances that may result in it entering water, disturbance of the bed or vegetation in the bed of a river or lake, or diversion of water associated with a commercial forestry activity is a permitted activity if subclauses (3) and (4) are complied with and—
 
 - (a) pruning and thinning to waste complies with [regulations 19(2)](#DLM7371095) and [20](#DLM7371098):
 - (b) earthworks comply with [regulations 24 to 33](#DLM7372008):
@@ -2233,10 +2752,17 @@ The functions of regional councils and territorial authorities under [sections 3
 - (f) mechanical land preparation complies with [regulations 73(2)](#DLM7372136) and [74](#DLM7372139):
 - (g) slash traps comply with [regulations 83(2)](#DLM7372182) and [84 to 91](#DLM7372184).
 
-(2) Disturbance of a wetland (including vegetation or soil disturbance) associated with a plantation forestry activity is a permitted activity if subclause (5) is complied with and—
+(2) Disturbance of a wetland (including vegetation or soil disturbance) associated with a commercial forestry activity is a permitted activity if subclauses (2A) and (5) are complied with and—
 
 - (a) the wetland is greater than 100 m<sup>2</sup> and less than 0.25 ha; or
-- (b) the wetland is greater than 100 m<sup>2</sup> and the associated plantation forestry activity is harvesting.
+- (b) the wetland is greater than 100 m<sup>2</sup> and the associated commercial forestry activity is harvesting.
+
+(2A) Disturbance of a wetland described in subclause (2) through use of machinery, vehicles, equipment, and construction materials may occur only if—
+
+- (a) machinery, vehicles, and equipment used for the activity are cleaned before entering the wetland (to avoid introducing pests, unwanted organisms, or exotic plants); and
+- (b) machinery that is used for the activity sits outside the wetland, unless it is necessary for the machinery to enter it to achieve the purpose of the activity; and
+- (c) machinery or vehicles that enter the wetland are modified or supported to prevent them from damaging the wetland (for example, by widening the tracks of track-driven vehicles or using platforms for machinery to sit on); and
+- (d) the mixing of construction materials, and the refuelling and maintenance of vehicles, machinery, and equipment, is done outside a 10 m setback from the wetland.
 
 **Permitted activity conditions: fish spawning**
 
@@ -2265,7 +2791,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **disturbance of the bed or vegetation in the bed of a perennial river** does not include—
 
-- (a) vehicles using a ford to cross the wetted river bed at a rate of up to 20 axle movements per day:
+- (a) vehicles crossing the wetted river bed at a rate of up to 20 axle movements per day:
 - (b) hauling logs over the bed of a river less than 3 m wide where butt suspension is achieved in the segment of the river marked in the Fish Spawning Indicator, in the relevant spawning period shown in the fish spawning indicator, unless any species listed in Group B in the Fish Spawning Indicator is present:
 - (c) clearing a slash trap
 
@@ -2276,11 +2802,24 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **General: activity status**
 
-(7) A discharge of sediment into water or onto land in circumstances that may result in it entering water, disturbance of a bed or vegetation in the bed of a river or lake, or diversion of water, associated with a plantation forestry activity that does not comply with subclause (1)(a) to (g), has the same activity status that applies if the conditions of the associated plantation forestry activity are not complied with.
+(7) A discharge of sediment into water or onto land in circumstances that may result in it entering water, disturbance of a bed or vegetation in the bed of a river or lake, or diversion of water, associated with a commercial forestry activity that does not comply with subclause (1)(a) to (g), has the same activity status that applies if the conditions of the associated commercial forestry activity are not complied with.
 
-(8) Disturbance of the bed or vegetation in the bed of a perennial river or lake associated with a plantation forestry activity is a discretionary activity if it does not comply with subclauses (3) and (4).
+(8) Disturbance of the bed or vegetation in the bed of a perennial river or lake associated with a commercial forestry activity is a discretionary activity if it does not comply with subclauses (3) and (4).
 
-(9) Disturbance of a wetland associated with a plantation forestry activity and described in subclause (2) is a discretionary activity if it does not comply with subclause (5).
+(9) Disturbance of a wetland associated with a commercial forestry activity and described in subclause (2) is a discretionary activity if it does not comply with subclause (5).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97(1): amended, on 3 November 2023, by [regulation 49(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(2): amended, on 3 November 2023, by [regulation 49(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(2)(b): amended, on 3 November 2023, by [regulation 49(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(2A): inserted, on 3 November 2023, by [regulation 49(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(6) **disturbance of the bed or vegetation in the bed of a perennial river** paragraph (a): amended, on 3 November 2023, by [regulation 49(5)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(7): amended, on 3 November 2023, by [regulation 49(6)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(8): amended, on 3 November 2023, by [regulation 49(7)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 97(9): amended, on 3 November 2023, by [regulation 49(8)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912818) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 ### Noise and vibration
 
@@ -2288,11 +2827,11 @@ The functions of regional councils and territorial authorities under [sections 3
 
 #### 98 Permitted activity: territorial authority
 
-(1) Noise and vibration associated with a plantation forestry activity is a permitted activity if it complies with subclauses (2) to (4).
+(1) Noise and vibration associated with a commercial forestry activity is a permitted activity if it complies with subclauses (2) to (4).
 
 **Permitted activity conditions**
 
-(2) Noise associated with a plantation forestry activity must not exceed the following noise limits at any point within the notional boundary of any occupied building containing a noise-sensitive activity, except in the case of an occupied building located in the plantation forest or on an adjacent property under the same ownership or management as that of the plantation forest:
+(2) Noise associated with a commercial forestry activity must not exceed the following noise limits at any point within the notional boundary of any occupied building containing a noise-sensitive activity, except in the case of an occupied building located in the commercial forest or on an adjacent property under the same ownership or management as that of the commercial forest:
 
 - (a) Monday to Saturday, daytime—75 dB LAeq (15 min) between 7 am and 7 pm, at any assessment point where forestry noise is received for 20 weeks or less in a year:
 - (b) Monday to Saturday, daytime—70 dB LAeq (15 min) between 7 am and 7 pm, at any assessment point where forestry noise is received for more than 20 weeks in a year:
@@ -2301,7 +2840,7 @@ The functions of regional councils and territorial authorities under [sections 3
 - (e) night time—75 dB LAFmax between 7 pm and the following 7 am:
 - (f) 120 dB LZpeak for any blasting.
 
-(3) Vibration associated with a plantation forestry activity must not exceed the guideline values in Tables 1 and 3 of DIN 4150 inside any building, except in the case of a building located in the plantation forest or on an adjacent property under the same ownership or management as that of the plantation forest.
+(3) Vibration associated with a commercial forestry activity must not exceed the guideline values in Tables 1 and 3 of DIN 4150 inside any building, except in the case of a building located in the commercial forest or on an adjacent property under the same ownership or management as that of the commercial forest.
 
 (4) Blasting may be conducted only between 7 am and 7 pm on Monday to Saturday.
 
@@ -2351,11 +2890,21 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **occupied building** means a building that is regularly occupied by 1 or more people.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 98(1): amended, on 3 November 2023, by [regulation 50(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912819) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 98(2): amended, on 3 November 2023, by [regulation 50(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912819) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 98(2): amended, on 3 November 2023, by [regulation 50(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912819) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 98(3): amended, on 3 November 2023, by [regulation 50(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912819) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 98(3): amended, on 3 November 2023, by [regulation 50(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912819) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7372195"></a>
 
 #### 99 Restricted discretionary activity: territorial authority
 
-(1) Noise and vibration associated with a plantation forestry activity is a restricted discretionary activity if it does not comply with [regulation 98(2) to (4)](#DLM7372193).
+(1) Noise and vibration associated with a commercial forestry activity is a restricted discretionary activity if it does not comply with [regulation 98(2) to (4)](#DLM7372193).
 
 **Matters to which discretion is restricted**
 
@@ -2366,6 +2915,12 @@ The functions of regional councils and territorial authorities under [sections 3
 - (c) measures to avoid, remedy, or mitigate the adverse noise and vibration effects:
 - (d) the information and monitoring requirements.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 99(1): amended, on 3 November 2023, by [regulation 51](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912820) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 ### Dust
 
 <a id="DLM7372191"></a>
@@ -2374,13 +2929,20 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Territorial authority and regional council**
 
-(1) The discharge of dust to air associated with a plantation forestry activity is a permitted activity if subclause (2) is complied with.
+(1) The discharge of dust to air associated with a commercial forestry activity is a permitted activity if subclause (2) is complied with.
 
 **Permitted activity condition**
 
 (2) There must be no airborne or deposited dust beyond the boundary of the property from which the dust is sourced that is noxious, dangerous, objectionable, or offensive.
 
-(3) In subclause (2), **boundary of the property** includes the legal boundary of property on which the plantation forestry activity occurs and any other properties adjoining that property under the same ownership or management.
+(3) In subclause (2), **boundary of the property** includes the legal boundary of property on which the commercial forestry activity occurs and any other properties adjoining that property under the same ownership or management.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100(1): amended, on 3 November 2023, by [regulation 52](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912821) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 100(3): amended, on 3 November 2023, by [regulation 52](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912821) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373895"></a>
 
@@ -2388,7 +2950,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Territorial authority and regional council**
 
-(1) The discharge of dust to air associated with a plantation forestry activity is a restricted discretionary activity if it does not comply with [regulation 100(2)](#DLM7372191).
+(1) The discharge of dust to air associated with a commercial forestry activity is a restricted discretionary activity if it does not comply with [regulation 100(2)](#DLM7372191).
 
 **Matters to which discretion is restricted**
 
@@ -2398,6 +2960,12 @@ The functions of regional councils and territorial authorities under [sections 3
 - (b) measures to avoid, remedy, or mitigate the adverse effects of dust:
 - (c) the information and monitoring requirements.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 101(1): amended, on 3 November 2023, by [regulation 53](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912822) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 ### Indigenous bird nesting
 
 <a id="DLM7372438"></a>
@@ -2406,7 +2974,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Territorial authority and regional council**
 
-(1) A plantation forestry activity occurring where nesting of the following indigenous bird species occurs must comply with the procedures required by subclause (2):
+(1) A commercial forestry activity occurring where nesting of the following indigenous bird species occurs must comply with the procedures required by subclause (2):
 
 - (a) any indigenous bird species with a classification of Nationally Critical, Nationally Endangered, or Nationally Vulnerable in the document referred to in item 8 of [Schedule 2](#DLM7371007) (*Conservation status of New Zealand birds*); and
 - (b) any of the following bird species as described in the document referred to in item 8 of [Schedule 2](#DLM7371007) (*Conservation status of New Zealand birds*):
@@ -2421,8 +2989,15 @@ The functions of regional councils and territorial authorities under [sections 3
 
 - (a) confirm and recognise the presence of indigenous bird species identified in subclause (1); and
 - (b) on confirmation of presence, identify affected nest sites; and
-- (c) provide relevant staff with training on recognising the presence of indigenous bird species if encountered during the plantation forestry activity; and
+- (c) provide relevant staff with training on recognising the presence of indigenous bird species if encountered during the commercial forestry activity; and
 - (d) avoid or mitigate adverse effects on affected nest sites and indigenous bird species.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 102(1): amended, on 3 November 2023, by [regulation 54](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912823) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 102(2)(c): amended, on 3 November 2023, by [regulation 54](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912823) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373897"></a>
 
@@ -2430,7 +3005,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Territorial authority and regional council**
 
-(1) A plantation forestry activity is a restricted discretionary activity if [regulation 102](#DLM7372438) is not complied with.
+(1) A commercial forestry activity is a restricted discretionary activity if [regulation 102](#DLM7372438) is not complied with.
 
 **Matters to which discretion is restricted**
 
@@ -2439,13 +3014,19 @@ The functions of regional councils and territorial authorities under [sections 3
 - (a) the effects on indigenous birds and measures to mitigate those effects:
 - (b) the information and monitoring requirements.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 103(1): amended, on 3 November 2023, by [regulation 55](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912824) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 ### Fuel storage and refuelling
 
 <a id="DLM7372199"></a>
 
 #### 104 Permitted activity: regional council
 
-(1) Fuel storage, refuelling, and oil changing associated with a plantation forestry activity are permitted activities if subclauses (2) and (3) are complied with.
+(1) Fuel storage, refuelling, and oil changing associated with a commercial forestry activity are permitted activities if subclauses (2) and (3) are complied with.
 
 **Permitted activity conditions**
 
@@ -2463,11 +3044,17 @@ The functions of regional councils and territorial authorities under [sections 3
 
 (3) Fuel must not be discharged into water, or onto or into the bed of a water body, or onto or into land in circumstances that may result in the fuel entering water.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 104(1): amended, on 3 November 2023, by [regulation 56](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912825) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7372401"></a>
 
 #### 105 Restricted discretionary activity: regional council
 
-(1) Fuel storage, refuelling, and oil changing associated with a plantation forestry activity is a restricted discretionary activity if it does not comply with [regulation 104(2) or (3)](#DLM7372199).
+(1) Fuel storage, refuelling, and oil changing associated with a commercial forestry activity is a restricted discretionary activity if it does not comply with [regulation 104(2) or (3)](#DLM7372199).
 
 **Matters to which discretion is restricted**
 
@@ -2478,7 +3065,15 @@ The functions of regional councils and territorial authorities under [sections 3
 - (c) management and containment:
 - (d) the spill response procedure:
 - (e) the location of fuel storage, refuelling, and oil changing:
-- (f) the information and monitoring requirements.
+- (f) the information and monitoring requirements:
+- (g) the effects on the values of an outstanding freshwater body where a Treaty of Waitangi settlement Act includes a statutory acknowledgement in relation to that outstanding freshwater body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 105(1): amended, on 3 November 2023, by [regulation 57(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912826) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 105(2)(g): inserted, on 3 November 2023, by [regulation 57(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912826) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7373505"></a>
 
@@ -2490,10 +3085,17 @@ The functions of regional councils and territorial authorities under [sections 3
 
 A local authority responsible for monitoring any of the following permitted activities may charge for its monitoring of those activities:
 
+- (aaa) [regulation 9](#DLM7371050) (afforestation):
 - (a) [regulation 24](#DLM7372008) (earthworks):
 - (b) [regulation 37](#DLM7372406) (river crossings):
 - (c) [regulation 51](#DLM7372054) (forestry quarrying):
 - (d) [regulation 63(2)](#DLM7372110) (harvesting).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106(aaa): inserted, on 3 November 2023, by [regulation 58](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912827) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7371034"></a>
 
@@ -2507,6 +3109,121 @@ A local authority responsible for monitoring any of the following permitted acti
 
 There are no transitional, savings, or related provisions relating to these regulations as made.
 
+<a id="LMS923650"></a>
+
+## Part 2 Provisions relating to Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923652"></a>
+
+#### 1 References to previous Title
+
+Every reference in any enactment and in any document to the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017 must, unless the context otherwise provides, be read as a reference to the [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](#DLM7373516).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923654"></a>
+
+#### 2 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**amendment regulations** means the [Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912694)
+
+**commencement date** means the date on which the amendment regulations commence under [regulation 2(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912698) of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923656"></a>
+
+#### 3 Slash provisions
+
+(1) [Regulation 69](#DLM7373844) applies to an existing activity as if it had not been amended by the amendment regulations until the date on which these regulations (as amended by the amendment regulations) require notification of the activity to be submitted to the council.
+
+(2) In this clause, **existing activity** means an activity that is undertaken in accordance with a notice given under [regulation 64](#DLM7372108) or a harvest plan that was made in accordance with these regulations, and that is in effect immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923658"></a>
+
+#### 4 Forestry earthworks management plan
+
+(1) Forestry earthworks activities may be undertaken in accordance with a forestry earthworks management plan that meets the requirements of these regulations as they were immediately before the commencement date—
+
+- (a) if—
+  - (i) the plan was submitted before the commencement date; and
+  - (ii) the expiry of the notice that applied to the activity under [regulation 25(2)](#DLM7372010) is less than 5 months after the commencement date; and
+- (b) until the earlier of the following:
+  - (i) the date on which the activity is completed:
+  - (ii) the expiry of the notice that applied to the activity under [regulation 25(2)](#DLM7372010), or, if renewed under subclause (2), the expiry of the renewed notice.
+
+(2) The notice referred to in subclause (1)(a)(ii) may be renewed once under [regulation 25(2)](#DLM7372010) as if that regulation had not been amended by the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923660"></a>
+
+#### 5 Harvest plan requirements
+
+(1) Harvesting activities may be undertaken in accordance with a harvest plan that meets the requirements of these regulations as they were immediately before the commencement date—
+
+- (a) if—
+  - (i) the plan was submitted before the commencement date; and
+  - (ii) the expiry of the notice that applied to the activity under [regulation 64(2)](#DLM7372108) is less than 5 months after the commencement date; and
+- (b) until the earlier of the following:
+  - (i) the date on which the activity is completed:
+  - (ii) the expiry of the notice that applied to the activity under [regulation 64(2)](#DLM7372108), or, if renewed under subclause (2), the expiry of the renewed notice.
+
+(2) The notice referred to in subclause (1)(a)(ii) may be renewed once under [regulation 64(2)](#DLM7372108).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923662"></a>
+
+#### 6 Quarry erosion and sediment management plan
+
+(1) Forestry quarrying activities may be undertaken in accordance with a quarry erosion and sediment management plan that meets the requirements of these regulations as they were immediately before the commencement date—
+
+- (a) if—
+  - (i) the plan was submitted before the commencement date; and
+  - (ii) the expiry of the notice that applied to the activity under [regulation 52(2)](#DLM7372052) is less than 5 months after the commencement date; and
+- (b) until the earlier of the following:
+  - (i) the date on which the activity is completed:
+  - (ii) the expiry of the notice that applied to the activity under [regulation 52(2)](#DLM7372052), or, if renewed under subclause (2), the expiry of the renewed notice.
+
+(2) The notice referred to in subclause (1)(a)(ii) may be renewed once under [regulation 52(2)](#DLM7372052) as if that regulation had not been amended by the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 3 November 2023, by [regulation 59(a)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912828) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
 <a id="DLM7371007"></a>
 
 ## Schedule 2 References for material incorporated by reference
@@ -2515,9 +3232,9 @@ There are no transitional, savings, or related provisions relating to these regu
 
 |  | **Name of document or electronic tool** | **URL** |
 | --- | --- | --- |
-| 1 | Erosion Susceptibility Classification | http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/ |
+| 1 | Erosion Susceptibility Classification | https://www.mpi.govt.nz/forestry/national-environmental-standards-commercial-forestry/erosion-susceptibility-classification/ |
 | 2 | Guidelines for the use of the Decision Support System “Calculating Wilding Spread Risk From New Plantings”, (Scion, 2015) Scion publication number S0019, T.S.H. Paul | http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/wilding-tree-risk-calculator/ |
-| 3 | Pearson and McKerchar, Flood Estimation - A Revised Design Procedure, Transactions, Vol 16, No2/CE, November 1989 |  |
+| 3 | Henderson R, Collins D, Doyle M, Watson J (2018): *Regional Flood Estimation Tool for New Zealand Part 2*, NIWA Client Report No. 2018177CH | https://niwa.co.nz/sites/niwa.co.nz/files/2018177CH-Flood-Frequency-Final-Report-Part2-NIWA.pdf |
 | 4 | Technical Memorandum 61, A Method of Estimating Design Peak Discharge, MWD, 1980 |  |
 | 5 | “Comparison of a regional method for estimating design floods with two rainfall-based methods”. McKerchar, A. I. and Macky, G. H. 2001. *Journal of Hydrology* (NZ) 40(2): 129–138 |  |
 | 6 | NZS 6801: 2008 Acoustics – Measurement of environmental sound |  |
@@ -2532,21 +3249,23 @@ There are no transitional, savings, or related provisions relating to these regu
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 1: replaced, on 3 November 2023, by [regulation 60(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912831) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Schedule 2 item 3: replaced, on 3 November 2023, by [regulation 60(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912831) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 - Schedule 2 item 5: replaced, on 1 May 2018, by [regulation 18](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38461) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
 
 </details>
 
 <a id="DLM7372012"></a>
 
-## Schedule 3 Forestry earthworks management plan and harvest plan specifications
+## Schedule 3 Afforestation and replanting plan specifications
 
-[rr 27](#DLM7372128), [66](#DLM7372016)
+[r 3](#DLM7373522)
 
-A forestry earthworks management plan must include the information set out in [clauses 1](#DLM7372459), [2](#DLM7372461), [3](#DLM7372463), [4](#DLM7372126), and [6](#DLM7372467).
+<details><summary>Amendment history</summary>
 
-A harvest plan must include the information set out in [clauses 1](#DLM7372459), [2](#DLM7372461), [3](#DLM7372463), [5](#DLM7372014), and [6](#DLM7372467).
+- Schedule 3: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
-A combined forestry earthworks management plan and harvest plan must include all the information set out in this schedule.
+</details>
 
 <a id="DLM7372459"></a>
 
@@ -2554,15 +3273,21 @@ A combined forestry earthworks management plan and harvest plan must include all
 
 The person and property details are—
 
-- (a) the plan date:
+- (a) the plan and notice date:
 - (b) the name of and contact details for the land owner or their agent:
 - (c) the name of and contact details for the forest owner (if different):
-- (d) the name of and contact details for the harvest and earthworks managers (if different):
-- (e) the contact details for service—postal address, email, contact phone(s):
+- (d) the name of and contact details for the forest manager or other manager relevant to the commercial forestry activity (if different):
+- (e) the contact details for service—postal address, email address, phone number(s):
 - (f) the region and district in which the forest is located:
-- (g) the name of the road used for forest access and rural number of entry point:
+- (g) the name of the road used for forest access and the rural number of the entry point:
 - (h) the forest name or property location identifier:
 - (i) the cadastral and map references, or GIS polygon reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372461"></a>
 
@@ -2570,89 +3295,294 @@ The person and property details are—
 
 The plan must include a map or maps that include and show—
 
-- (a) a scale not less than 1:10 000:
-- (b) the computer freehold register, the date, and a north arrow:
-- (c) the harvest area boundary:
-- (d) the external property boundaries within 200 m of the harvest and earthworks area:
-- (e) the contour lines at less than or equal to 20 m intervals:
-- (f) the erosion susceptibility classification (NESPF overlay map):
-- (g) the proposed harvesting method (hauler or ground-base, or other) and arrows showing extraction directions to the skid or landing:
-- (h) the proposed forestry road locations, and landing or skid locations:
-- (i) any on-site risk areas as identified under clause (3).
+- (a) a scale not less than 1:10,000:
+- (b) the record of title, the date, and a north arrow:
+- (c) the external property boundaries within 200 m of the commercial forestry activity area:
+- (d) the contour lines at intervals less than or equal to 20 m:
+- (e) the erosion susceptibility classification (NESCF overlay map):
+- (f) the location of any significant natural areas and vegetation clearance areas:
+- (g) any water body or the coastal marine area, including—
+  - (i) wetlands larger than 0.25 ha and lakes larger than 0.25 ha; and
+  - (ii) rivers to their perennial extent; and
+  - (iii) rivers where the bankfull channel width is 3 m or more; and
+  - (iv) any outstanding freshwater body or water body subject to a water conservation order; and
+  - (v) any setbacks from any identified water body or the coastal marine area:
+- (h) any registered drinking water supply and any drinking water sources for more than 25 people within 1 km downstream of the commercial forestry activity:
+- (i) the location of any forestry infrastructure, including existing and proposed—
+  - (i) roads:
+  - (ii) tracks:
+  - (iii) landings:
+  - (iv) firebreaks:
+  - (v) river crossings (permanent and temporary):
+  - (vi) fuel storage and refuelling sites:
+  - (vii) end-haul deposit sites:
+  - (viii) slash storage areas:
+- (j) the afforestation area boundary and the areas in which afforestation and replanting is occurring:
+- (k) the forest species to be afforested or replanted:
+- (l) the year or season where planting is expected to occur (if afforestation is occurring):
+- (m) the segmentation boundaries within afforestation or replanting areas required by the wilding tree risk guidelines to calculate a wilding tree risk calculator score:
+- (n) spatial information associated with the activity described under [clause 3](#DLM7372463).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372463"></a>
 
-#### 3 Water and on-site areas
+#### 3 Activity
 
-**Water on site**
+The plan must state the commercial forestry activity being undertaken, and include—
 
-(1) The plan must identify the location of and mark on a map—
+- (a) where the activity is taking place; and
+- (b) when the activity will begin and end; and
+- (c) how the activity is to be undertaken.
 
-- (a) wetlands larger than 0.25 ha and lakes larger than 0.25 ha:
-- (b) rivers to their perennial extent:
-- (c) rivers where the bankfull channel width is 3 m or more:
-- (d) any outstanding freshwater body or water body subject to a water conservation order:
-- (e) the coastal marine area:
-- (f) any setbacks.
+<details><summary>Amendment history</summary>
 
-**Downstream risks**
+- Schedule 3 clause 3: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
-(2) The plan must,—
-
-- (a) for sites with a perennial river, identify the risks downstream of the operation, should slash or sediment be mobilised, to any—
-  - (i) public roads and other infrastructure:
-  - (ii) downstream properties and show the location of dwellings:
-  - (iii) downstream river, lake, estuary or sea:
-- (b) identify any registered drinking water supply, including drinking water sources for more than 25 people within 1 km downstream of the activity:
-
-**On-site risks**
-
-(3) The plan must identify the location of and mark on a map any features that are to be protected during the operation, including significant natural areas.
-
-**Forestry infrastructure**
-
-(4) The plan must identify the location of and mark on a map any—
-
-- (a) existing roads, tracks, landings, firebreaks, and river crossings:
-- (b) proposed new roads, tracks, landings, firebreaks, river crossings (permanent and temporary), and fuel storage and refuelling sites:
-- (c) proposed end-haul deposit sites:
-- (d) slash storage areas.
+</details>
 
 <a id="DLM7372126"></a>
 
-#### 4 Forestry earthworks management plan
+#### 4 Management requirements
 
-The plan must—
+**Significant natural areas**
 
-- (a) identify the area to which the plan applies:
-- (b) describe the scope of work covered by the earthworks and whether it is for maintenance, upgrade, road widening, realignment, or new works:
-- (c) indicate the anticipated construction time for forestry earthworks and stabilisation:
-- (d) describe clearly the management practices that will be used to avoid, remedy, or mitigate risks due to forestry earthworks that have been identified on the map, including the proposed erosion and sediment control measures to be used and the situations in which they will be used, in sufficient detail to enable site audit of the management practices to be carried out:
-- (e) include the following for earthworks management:
-  - (i) water run-off control measures:
-  - (ii) sediment control measures during construction and during harvest:
-  - (iii) the method used to manage excess fill for large-scale cut and fill operations, and if end haul, the proposed disposal location:
-  - (iv) methods used to stabilise batters, side cast, and cut and fill:
-  - (v) post-harvest remedial work (timing and methods).
+(1) The plan must describe—
+
+- (a) how any significant natural area identified under [clause 2(f)](#DLM7372461) is to be avoided when undertaking a commercial forestry activity; and
+- (b) the operational restrictions, including restrictions on afforestation or replanting, earthworks operations, or harvesting, as applicable, that will be used to ensure that no commercial forestry activity occurs within the significant natural area.
+
+**Water quality and sediment**
+
+(2) The plan must,—
+
+- (a) for sites with a water body, identify the risks from material that is mobilised, including woody debris, slash, or sediment, to the following if they are located downstream of the commercial forestry activity:
+  - (i) public roads and other infrastructure:
+  - (ii) properties, including dwellings:
+  - (iii) rivers, lakes, estuaries, and the sea:
+  - (iv) drinking water supplies; and
+- (b) include the proposed heavy rainfall contingency and response measures, including—
+  - (i) specific triggers or thresholds for action; and
+  - (ii) maintenance, post-event monitoring, and remedial works in relation to those measures.
+
+**Erosion and sedimentation**
+
+(3) The plan must include a description of—
+
+- (a) the erosion and sedimentation effects of afforestation and replanting, including those effects that arise over the lifecycle of the forest or until a subsequent forest planning requirement is triggered; and
+- (b) the measures to be used to—
+  - (i) monitor the erosion and sedimentation effects of afforestation and replanting; and
+  - (ii) maintain records relating to erosion and sedimentation.
+
+**Wilding trees**
+
+(4) The plan must include—
+
+- (a) the wilding tree risk calculator score and the calculation sheet used to provide that score; and
+- (b) the assessments required by [regulation 11(4)(b)](#DLM7371044); and
+- (c) a description of—
+  - (i) any adjacent properties under the same ownership; and
+  - (ii) the schedule for undertaking wilding conifer inspections; and
+  - (iii) how wilding conifer removals will be undertaken.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372014"></a>
 
-#### 5 Harvest plan
+#### 5 Plan information specification
 
-The plan must include—
+The information required by [clauses 1 to 4](#DLM7372459) must be submitted in a GIS-compatible format if requested by the relevant council.
 
-- (a) the harvesting method, whether ground-based or hauler, or any other method, and the hauler system type:
-- (b) the planned timing, duration, intensity, and any proposed staging of the harvest:
-- (c) the management practices that will be used to avoid, remedy, or mitigate risks due to forest harvesting on features identified under [clause 3(3)](#DLM7372463) and mapped, including the slash management and procedures for—
-  - (i) avoiding instability of slash at landing sites:
-  - (ii) keeping slash away from high-risk areas (no-slash zones):
-  - (iii) slash management in the vicinity of waterways, including identifying any areas where it would be unsafe or impractical to retrieve slash from water bodies:
-  - (iv) measures to ensure that slash is not mobilised in heavy rain events (5% AEP or greater) and contingency measures for such movement, including requirements for slash removal from streams and use of slash traps:
-- (d) any operational restrictions to—
-  - (i) minimise damage to indigenous vegetation:
-  - (ii) avoid damage to downstream and adjacent infrastructure and properties.
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 <a id="DLM7372467"></a>
+
+#### 6 Management practices for maintenance and monitoring
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 6: revoked, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7372092"></a>
+
+## Schedule 4 Forestry earthworks management plan
+
+[rr 3](#DLM7373522), [27](#DLM7372128)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="DLM7373901"></a>
+
+#### 1 Person and property details
+
+The person and property details are—
+
+- (a) the plan and notice date:
+- (b) the name of and contact details for the land owner or their agent:
+- (c) the name of and contact details for the forest owner (if different):
+- (d) the name of and contact details for the forest manager or relevant manager for the commercial forestry activity (if different):
+- (e) the contact details for service—postal address, email address, phone number(s):
+- (f) the region and district in which the forest is located:
+- (g) the name of the road used for forest access and the rural number of the entry point:
+- (h) the forest name or property location identifier:
+- (i) the cadastral and map references, or GIS polygon reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="DLM7373902"></a>
+
+#### 2 Map
+
+The plan must include a map or maps that include and show—
+
+- (a) a scale not less than 1:10,000:
+- (b) the record of title, the date, and a north arrow:
+- (c) the external property boundaries within 200 m of the commercial forestry activity area:
+- (d) the contour lines at intervals less than or equal to 20 m:
+- (e) the erosion susceptibility classification (NESCF overlay map):
+- (f) the location of any significant natural areas and vegetation clearance areas:
+- (g) any water body or the coastal marine area, including—
+  - (i) wetlands larger than 0.25 ha and lakes larger than 0.25 ha; and
+  - (ii) rivers to their perennial extent; and
+  - (iii) rivers where the bankfull channel width is 3 m or more; and
+  - (iv) any outstanding freshwater body or water body subject to a water conservation order; and
+  - (v) any setbacks from any identified water body or the coastal marine area:
+- (h) any registered drinking water supply and any drinking water sources for more than 25 people within 1 km downstream of the commercial forestry activity:
+- (i) the location of any forestry infrastructure, including existing and proposed—
+  - (i) roads:
+  - (ii) tracks:
+  - (iii) landings:
+  - (iv) firebreaks:
+  - (v) river crossings (permanent and temporary):
+  - (vi) fuel storage and refuelling sites:
+  - (vii) end-haul deposit sites:
+  - (viii) slash storage areas:
+- (j) spatial information associated with the activity described in [clause 3](#DLM7373903).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="DLM7373903"></a>
+
+#### 3 Activity
+
+The plan must state—
+
+- (a) the commercial forestry activity being undertaken; and
+- (b) where the activity is taking place; and
+- (c) when the activity will begin and end; and
+- (d) how the activity is to be undertaken; and
+- (e) the scope of work covered by the earthworks (including estimated earthworks cut and fill volumes, by ESC zone if there is more than 1); and
+- (f) whether the earthworks are for maintenance, upgrade, road widening, realignment, or new work; and
+- (g) the anticipated construction time for forestry earthworks and stabilisation; and
+- (h) the design rainfall event size and duration that has been used to design the sediment control measures referred to in [clause 4](#DLM7373904) and the heavy rainfall contingency and response measures referred to in [clause 6](#LMS923681).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="DLM7373904"></a>
+
+#### 4 Management requirements
+
+**Significant natural areas**
+
+(1) The plan must describe—
+
+- (a) how any significant natural area identified under [clause 2(f)](#DLM7373902) is to be avoided when undertaking a commercial forestry activity; and
+- (b) the operational restrictions, including restrictions on afforestation or replanting, earthworks operations, or harvesting, as applicable, that will be used to ensure that no commercial forestry activity occurs within the significant natural area.
+
+**Water quality and sediment**
+
+(2) The plan must identify, for sites with a water body, the risks from material that is mobilised, including woody debris, slash, or sediment, to the following if they are located downstream of the commercial forestry activity:
+
+- (a) public roads and other infrastructure:
+- (b) properties, including dwellings:
+- (c) rivers, lakes, estuaries, and the sea:
+- (d) drinking water supplies.
+
+**Erosion and sedimentation**
+
+(3) The plan must include—
+
+- (a) a description of the management practices that will be used to avoid, remedy, or mitigate risks due to forestry earthworks that have been identified on the map, including, in sufficient detail to enable site audit of the management practices to be carried out,—
+  - (i) the proposed erosion and sediment control measures to be used; and
+  - (ii) the situations in which they will be used; and
+- (b) the following minimum erosion and sediment control measures:
+  - (i) water run-off control measures:
+  - (ii) sediment control measures during construction and during harvest:
+  - (iii) the method to be used to manage excess fill for large-scale cut and fill operations and, if the method is end-haul, the proposed disposal location:
+  - (iv) methods to be used to stabilise batters, side cast, and cut and fill.
+
+**Indigenous birds**
+
+(4) The plan must describe the procedures required by [regulation 102(2)](#DLM7372438), if applicable.
+
+**Fish species**
+
+(5) The plan must include,—
+
+- (a) with reference to the map, a description and the location of any relevant species identified—
+  - (i) using the electronic tool referred to in item 9 of [Schedule 2](#DLM7371007) (Fish Spawning Indicator); or
+  - (ii) by a freshwater fish survey required by [regulation 97(4)(b)](#DLM7372197); and
+- (b) confirmation of areas where and periods when disturbance is not permitted; and
+- (c) procedures to avoid disturbance of a wetland or the bed, or vegetation in the bed, of a perennial river or lake, including sequencing of harvesting and earthworks and operational restrictions.
+
+**Other indigenous species of fauna**
+
+(6) The plan must include procedures to—
+
+- (a) identify any threatened or at-risk species of indigenous fauna present within the forestry earthworks activity areas; and
+- (b) mitigate adverse effects on those species from the forestry earthworks activity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="DLM7373905"></a>
+
+#### 5 Plan information specification
+
+The information required by [clauses 1 to 4](#DLM7373901) must be submitted in a GIS-compatible format if requested by the relevant council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5: replaced, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923681"></a>
 
 #### 6 Management practices for maintenance and monitoring
 
@@ -2664,98 +3594,365 @@ The plan must include—
   - (ii) post-event monitoring and remedial works:
 - (c) the post-harvest monitoring of residual risks, and the corrective action processes.
 
-<a id="DLM7372092"></a>
+<details><summary>Amendment history</summary>
 
-## Schedule 4 Quarry erosion and sediment management plan specifications
+- Schedule 4 clause 6: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
-[r 59](#DLM7372075)
+</details>
 
-<a id="DLM7373901"></a>
+<a id="LMS923797"></a>
+
+## Schedule 5 Quarry erosion and sediment management plan specifications
+
+[rr 3](#DLM7373522), [59](#DLM7372075)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923799"></a>
 
 #### 1 Person and property details
 
 The person and property details are—
 
-- (a) the plan date:
+- (a) the plan and notice date:
 - (b) the name of and contact details for the land owner or their agent:
 - (c) the name of and contact details for the forest owner (if different):
-- (d) the name of and contact details for the quarry manager (if different):
-- (e) the contact details for service—postal address, email, contact phone(s):
-- (f) the region and district in which the quarry is located:
-- (g) the name of the road used for quarry access and rural number of entry point:
-- (h) the property location identifier and the legal title shown on the computer register:
+- (d) the name of and contact details for the forest manager or relevant manager for the commercial forestry activity (if different):
+- (e) the contact details for service—postal address, email address, phone number(s):
+- (f) the region and district in which the forest is located:
+- (g) the name of the road used for forest access and the rural number of the entry point:
+- (h) the forest name or property location identifier and the legal title shown on the record of title:
 - (i) the cadastral and map references, or GIS polygon reference.
 
-<a id="DLM7373902"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923801"></a>
 
 #### 2 Map
 
-The plan must include a map that includes—
+The plan must include a map or maps that include and show—
 
-- (a) a 1:1 000–1:5 000 scale:
+- (a) a 1:1,000–1:5,000 scale:
 - (b) the title, the date, and a north arrow:
-- (c) the external property legal boundaries:
-- (d) the contour lines at less than or equal to 20 m intervals:
-- (e) the erosion susceptibility classification (NESPF overlay map):
+- (c) the external property legal boundaries within 200 m of the commercial forestry activity area:
+- (d) the contour lines at intervals less than or equal to 20 m:
+- (e) the erosion susceptibility classification (NESCF overlay map):
 - (f) the proposed quarry layout:
-- (g) any sight lines to dwellings on adjacent properties within 2 km of the quarry:
-- (h) the boundaries of the plantation forest.
+- (g) any sight-lines to dwellings on adjacent properties within 2 km of the quarry:
+- (h) the boundaries of the commercial forest:
+- (i) the location of any significant natural areas and vegetation clearance areas:
+- (j) any water body or the coastal marine area, including—
+  - (i) wetlands larger than 0.25 ha, and lakes larger than 0.25 ha; and
+  - (ii) rivers to their perennial extent, with arrows showing direction of flow; and
+  - (iii) any water table that the quarry may intercept; and
+  - (iv) rivers where the bankfull channel width is 3 m or more; and
+  - (v) any outstanding freshwater body or water body subject to a water conservation order; and
+  - (vi) any setbacks from any identified water body or the coastal marine area:
+- (k) any registered drinking water supply and any drinking water sources for more than 25 people within 1 km downstream of the commercial forestry activity:
+- (l) the location of any forestry infrastructure, including existing and proposed—
+  - (i) roads:
+  - (ii) tracks:
+  - (iii) landings:
+  - (iv) firebreaks:
+  - (v) river crossings (permanent and temporary):
+  - (vi) fuel storage and refuelling sites:
+  - (vii) end-haul deposit sites:
+  - (viii) slash storage areas:
+- (m) spatial information associated with the activity described under [clause 3](#LMS923803).
 
-<a id="DLM7373903"></a>
+<details><summary>Amendment history</summary>
 
-#### 3 Water and on-site risk areas
+- Schedule 5 clause 2: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
-The plan must identify the location of and mark on a map—
+</details>
 
-- (a) wetlands larger than 0.25 ha, and lakes larger than 0.25 ha:
-- (b) rivers to their perennial extent, with arrows showing direction of flow:
-- (c) any water table that the quarry may intercept:
-- (d) the coastal marine area:
-- (e) any setbacks.
+<a id="LMS923803"></a>
 
-<a id="DLM7373904"></a>
+#### 3 Activity
 
-#### 4 Management practices
+The plan must state—
 
-The plan must document the management practices that will be used to avoid, remedy, or mitigate risks due to quarrying that have been identified on the map, in sufficient detail to enable a site audit of the management practices to be carried out.
+- (a) the commercial forestry activity being undertaken (including the amount of quarrying); and
+- (b) where the activity is taking place; and
+- (c) when the activity will begin and end; and
+- (d) how the activity is to be undertaken.
 
-<a id="DLM7373905"></a>
+<details><summary>Amendment history</summary>
 
-#### 5 Further details
+- Schedule 5 clause 3: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
-The plan must include details of—
+</details>
 
-- (a) the amount, timing, and duration of quarrying:
-- (b) the erosion and sediment control measures to be used, including—
-  - (i) methods used to maintain stability of any cut faces:
-  - (ii) methods used to manage overburden, including stability and erosion of exposed soil:
-  - (iii) methods used to manage sediment and stormwater:
-  - (iv) methods used to avoid effects on riparian margins and water bodies:
-- (c) maintenance and monitoring procedures:
-- (d) heavy rainfall response and contingency measures:
-- (e) restoration of the quarry after quarrying ceases:
-- (f) corrective action processes.
+<a id="LMS923810"></a>
+
+#### 4 Management requirements
+
+**Significant natural areas**
+
+(1) The plan must describe—
+
+- (a) how any significant natural area identified under [clause 2(i)](#LMS923801) is to be avoided when undertaking a commercial forestry activity; and
+- (b) the operational restrictions, including restrictions on afforestation or replanting, earthworks operations, or harvesting, as applicable, that will be used to ensure that no commercial forestry activity occurs within the significant natural area.
+
+**Water quality and sediment**
+
+(2) The plan must,—
+
+- (a) for sites with a water body, identify the risks from material that is mobilised, including woody debris, slash, or sediment, to the following if they are located downstream of the commercial forestry activity:
+  - (i) public roads and other infrastructure:
+  - (ii) properties, including dwellings:
+  - (iii) rivers, lakes, estuaries, and the sea:
+  - (iv) drinking water supplies; and
+- (b) include the proposed heavy rainfall contingency and response measures, including—
+  - (i) specific triggers or thresholds for action; and
+  - (ii) maintenance, post-event monitoring, and remedial works in relation to the measures.
+
+**Erosion and sedimentation**
+
+(3) The plan must include—
+
+- (a) a description of the situations in which the proposed erosion and sediment control measures will be used; and
+- (b) details of the erosion and sediment control measures to be used, including—
+  - (i) methods to maintain stability of any cut faces; and
+  - (ii) methods to manage overburden, including stability and erosion of exposed soil; and
+  - (iii) methods to manage sediment and stormwater; and
+  - (iv) methods to avoid effects on riparian margins and water bodies; and
+  - (v) maintenance and monitoring procedures in relation to the measures; and
+- (c) details of measures for the restoration of the quarry after quarrying ceases; and
+- (d) corrective action processes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923812"></a>
+
+#### 5 Plan information specification
+
+The information required by [clauses 1 to 4](#LMS923799) must be submitted in a GIS-compatible format if requested by the relevant council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923858"></a>
+
+## Schedule 6 Harvest plan
+
+[rr 3](#DLM7373522), [66](#DLM7372016)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923860"></a>
+
+#### 1 Person and property details
+
+The person and property details are—
+
+- (a) the plan and notice date:
+- (b) the name of and contact details for the land owner or their agent:
+- (c) the name of and contact details for the forest owner (if different):
+- (d) the name of and contact details for the forest manager or relevant manager for the commercial forestry activity (if different):
+- (e) the contact details for service—postal address, email address, phone number(s):
+- (f) the region and district in which the forest is located:
+- (g) the name of the road used for forest access and the rural number of the entry point:
+- (h) the forest name or property location identifier:
+- (i) the cadastral and map references, or GIS polygon reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923862"></a>
+
+#### 2 Map
+
+The plan must include a map or maps that include and show—
+
+- (a) a scale not less than 1:10,000:
+- (b) the record of title, the date, and a north arrow:
+- (c) the external property boundaries within 200 m of the commercial forestry activity area:
+- (d) the contour lines at intervals less than or equal to 20 m:
+- (e) the erosion susceptibility classification (NESCF overlay map):
+- (f) the location of any significant natural areas and vegetation clearance areas:
+- (g) any water body or the coastal marine area, including—
+  - (i) wetlands larger than 0.25 ha and lakes larger than 0.25 ha; and
+  - (ii) rivers to their perennial extent; and
+  - (iii) rivers where the bankfull channel width is 3 m or more; and
+  - (iv) any outstanding freshwater body or water body subject to a water conservation order; and
+  - (v) any setbacks from any identified water body or the coastal marine area:
+- (h) any registered drinking water supply and any drinking water sources for more than 25 people within 1 km downstream of the commercial forestry activity:
+- (i) the location of any forestry infrastructure, including existing and proposed—
+  - (i) roads:
+  - (ii) tracks:
+  - (iii) landings:
+  - (iv) firebreaks:
+  - (v) river crossings (permanent and temporary):
+  - (vi) fuel storage and refuelling sites:
+  - (vii) end-haul deposit sites:
+  - (viii) slash storage areas:
+- (j) spatial information associated with the activity described under [clause 3](#LMS923864).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923864"></a>
+
+#### 3 Activity
+
+The plan must state—
+
+- (a) the commercial forestry activity being undertaken; and
+- (b) where the activity is taking place; and
+- (c) when the activity will begin and end; and
+- (d) how the activity is to be undertaken; and
+- (e) the harvesting method, whether ground-based or hauler, or any other method, and the hauler system type; and
+- (f) the planned timing, duration, intensity, and any proposed staging of the harvest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 3: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923877"></a>
+
+#### 4 Management requirements
+
+**Significant natural areas**
+
+(1) The plan must describe—
+
+- (a) how any significant natural area identified under [clause 2(f)](#LMS923862) is to be avoided when undertaking a commercial forestry activity; and
+- (b) the operational restrictions, including restrictions on afforestation or replanting, earthworks operations, or harvesting, as applicable, that will be used to ensure that no commercial forestry activity occurs within the significant natural area.
+
+**Water quality and sediment**
+
+(2) The plan must identify, for sites with a water body, the risks from material that is mobilised, including woody debris, slash, or sediment, to the following if they are located downstream of the commercial forestry activity:
+
+- (a) public roads and other infrastructure:
+- (b) properties, including dwellings:
+- (c) rivers, lakes, estuaries, and the sea:
+- (d) drinking water supplies.
+
+**Erosion and sedimentation**
+
+(3) The plan must include a description of the management practices that will be used to avoid, remedy, or mitigate erosion and sedimentation risks due to commercial forest harvesting. Those risks include risks relating to features that must be protected during the operation, including significant natural areas. The features must be mapped. The description must include, in sufficient detail to enable site audit of the management practices to be carried out,—
+
+- (a) the proposed erosion and sediment control measures to be used; and
+- (b) the situations in which they will be used.
+
+**Slash**
+
+(4) The plan must describe the management practices that will be used to avoid, remedy, or mitigate risks relating to slash. Those risks include risks relating to features that must be protected during the operation, including significant natural areas. The features must be mapped. The management practices must include procedures for—
+
+- (a) avoiding instability of slash and the ground under slash piles at landings:
+- (b) keeping slash away from high-risk areas (no-slash zones):
+- (c) managing slash in the vicinity of waterways, including identifying any areas where it would be unsafe or impracticable to retrieve slash from water bodies:
+- (d) ensuring that slash is not mobilised in heavy rain events (5% AEP or greater) and contingency measures for such movement, including requirements for slash removal from streams and use of slash traps.
+
+**Indigenous birds**
+
+(5) The plan must describe the procedures required by [regulation 102(2)](#DLM7372438), if applicable.
+
+**Fish species**
+
+(6) The plan must include,—
+
+- (a) with reference to the map, a description and the location of any relevant species identified—
+  - (i) using the electronic tool referred to in item 9 of [Schedule 2](#DLM7371007) (Fish Spawning Indicator); or
+  - (ii) by a freshwater fish survey required by [regulation 97(4)(b)](#DLM7372197); and
+- (b) confirmation of areas where and periods when disturbance is not permitted; and
+- (c) procedures to avoid disturbance of a wetland or the bed, or vegetation in the bed, of a perennial river or lake, including sequencing of harvesting and earthworks and operational restrictions.
+
+**Other indigenous species of fauna**
+
+(7) The plan must include procedures to—
+
+- (a) identify any threatened or at-risk species of indigenous fauna present within the harvesting activity areas; and
+- (b) mitigate adverse effects on those species from the harvesting activity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923879"></a>
+
+#### 5 Plan information specification
+
+The information required by [clauses 1 to 4](#LMS923860) must be submitted in a GIS-compatible format if requested by the relevant council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
+
+<a id="LMS923882"></a>
+
+#### 6 Management practices for maintenance and monitoring
+
+The plan must include—
+
+- (a) the proposed routine maintenance and monitoring processes:
+- (b) the proposed heavy rainfall contingency and response measures, including—
+  - (i) specific triggers or thresholds for action; and
+  - (ii) post-event monitoring and remedial works:
+- (c) the post-harvest monitoring of residual risks, and the corrective action processes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 6: inserted, on 3 November 2023, by [regulation 61](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912832) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 August 2017.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912694) (SL 2023/277)
 
 [Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38436) (LI 2018/63)
