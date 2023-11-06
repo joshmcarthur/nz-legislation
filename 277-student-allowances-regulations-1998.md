@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2023-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2023
+**Version as at:** 6 November 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -133,6 +133,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **living with a parent** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
+**local authority** has the meaning given in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **married**—
 
 - (a) means having a spouse; and
@@ -203,7 +205,10 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
 - (g) does not include any Christchurch mosques attack support payment received by the student; and
 - (h) does not include any cost of living payment received by the student; and
-- (i) does not include a Kāinga Ora energy subsidy paid in relation to the student
+- (i) does not include a Kāinga Ora energy subsidy paid in relation to the student; and
+- (j) does not include—
+  - (i) any relevant severe weather event payment made to the student on or after 6 November 2022; and
+  - (ii) any interest derived (directly or indirectly) by the student from the payment during the specified period
 
 **predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -223,6 +228,23 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (ii) by the New Zealand Vice-Chancellors Committee under [section 453](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172303) of the Act; and
 - (b) in relation to a secondary school, a programme determined by the chief executive of the Ministry of Education to be a full-time course of secondary instruction; and
 - (c) in relation to any disabled student, a programme approved by the chief executive of the Ministry of Education
+
+**relevant severe weather event** means any of the following weather events:
+
+- (a) heavy rainfall commencing on 17 August 2022 and ending on 20 August 2022 in the Nelson, Tasman, and Marlborough districts:
+- (b) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (c) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (d) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**relevant severe weather event payment** means any of the following payments:
+
+- (a) an insurance payment made to a person—
+  - (i) to cover the costs of repairing, replacing, or rebuilding any of that person’s real property that was damaged by a relevant severe weather event; or
+  - (ii) to cover the costs of temporary accommodation needed by the person, and any members of the person’s family who usually reside with the person, because of a relevant severe weather event:
+- (b) a donation made to a person because they are affected by a relevant severe weather event:
+- (c) a payment made by a local authority or the Crown to a person—
+  - (i) who has an estate or interest in land that has been affected by a relevant severe weather event; and
+  - (ii) because the local authority or the Crown considers that the land is exposed to an unacceptable risk from future severe weather events that cannot be sufficiently mitigated
 
 **secondary school** means—
 
@@ -245,6 +267,11 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) is receiving or has received, in respect of that student, an unsupported child’s benefit payable under [section 46](../../../act/public/2018/32-social-security-act-2018.md#LMS5963) of that Act
 
 **specified country** means a country specified in [Schedule 3A](#DLM7019752)
+
+**specified period**, in relation to interest derived from a relevant severe weather event payment referred to in the definitions of personal income and spousal or partner’s income, means the period—
+
+- (a) starting on 6 November 2023 or the date on which the relevant severe weather event payment is made, whichever is later; and
+- (b) ending on the date that is 12 months after the date on which that payment is made
 
 **spousal or partner's income**, in relation to any student, means the personal income of the spouse or partner of that student which is derived in New Zealand and overseas, whether or not taxable; and—
 
@@ -276,7 +303,10 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
 - (g) does not include any Christchurch mosques attack support payment received by the spouse or partner; and
 - (h) does not include any cost of living payment received by the spouse or partner; and
-- (i) does not include a Kāinga Ora energy subsidy paid in relation to the spouse or partner
+- (i) does not include a Kāinga Ora energy subsidy paid in relation to the spouse or partner; and
+- (j) does not include—
+  - (i) any relevant severe weather event payment made to the spouse or partner on or after 6 November 2022; and
+  - (ii) any interest derived (directly or indirectly) by the spouse or partner from the payment during the specified period
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -353,6 +383,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **Kāinga Ora energy subsidy**: inserted, on 12 May 2023, by [regulation 4(1)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
 - Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **local authority**: inserted, on 6 November 2023, by [regulation 4(1)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **merit grant**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **overseas campus or delivery site**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
@@ -388,15 +419,19 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(2)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **personal income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(2)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **personal income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(2)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
+- Regulation 2(1) **personal income** paragraph (j): inserted, on 6 November 2023, by [regulation 4(3)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
 - Regulation 2(1) **recognised programme**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2(1) **relevant severe weather event**: inserted, on 6 November 2023, by [regulation 4(1)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
+- Regulation 2(1) **relevant severe weather event payment**: inserted, on 6 November 2023, by [regulation 4(1)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
 - Regulation 2(1) **secondary school**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **single**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **specified caregiver**: inserted, on 13 December 2019, by [regulation 4(3)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **specified country**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+- Regulation 2(1) **specified period**: inserted, on 6 November 2023, by [regulation 4(1)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
 - Regulation 2(1) **spousal or partner's income**: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income**: amended, on 7 October 2004, by [regulation 3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
@@ -421,9 +456,10 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner’s income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(3)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **spousal or partner’s income** paragraph (h): inserted, on 1 August 2022, by [regulation 4(3)](../2022/184-student-allowances-income-exemptionscost-of-living-payment-amendment.md#LMS699292) of the Student Allowances (Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/184).
 - Regulation 2(1) **spousal or partner’s income** paragraph (i): inserted, on 12 May 2023, by [regulation 4(3)](../2023/64-student-allowances-income-exemptionskainga-ora-energy-subsidy-amendment.md#LMS836872) of the Student Allowances (Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/64).
+- Regulation 2(1) **spousal or partner’s income** paragraph (j): inserted, on 6 November 2023, by [regulation 4(5)](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913180) of the Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/276).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
-- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
-- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse** paragraph (a): amended, on 1 January 2009, by [regulation 4(4)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **spouse** paragraph (b): amended, on 1 January 2009, by [regulation 4(4)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **standard tax**: revoked, on 1 September 2005, by [regulation 4(c)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
@@ -2351,6 +2387,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances (Income Exemptions—Severe Weather Events) Amendment Regulations 2023](../2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md#LMS913164) (SL 2023/276)
 
 [Student Allowances Amendment Regulations (No 2) 2023](../2023/176-student-allowances-amendment-regulations-no-2-2023.md#LMS869237) (SL 2023/176)
 
