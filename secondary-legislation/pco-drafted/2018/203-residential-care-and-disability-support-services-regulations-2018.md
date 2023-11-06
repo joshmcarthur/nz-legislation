@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2023-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 6 November 2023
 
 Patsy Reddy, Governor-General
 
@@ -529,11 +529,13 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 21 | Refund of a debt repayment and income to which [clause 35](#LMS193573) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the date the refund is made |
 | 22 | An MSD lump sum payment and income to which [clause 37](#LMS266059) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 23 | A lump sum residential care subsidy refund and any income to which [clause 39](#LMS505659) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the refund is made |
+| 24 | A relevant severe weather event payment and interest to which [clause 41](#LMS922186) applies | Exempt assets of the person or the person’s spouse or partner | Only for the specified period (as defined in [clause 42](#LMS922188)) |
 
 SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 6 November 2023, by [regulation 4(1)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
 - Schedule 3 clause 1 table: amended, on 11 June 2021, by [regulation 5(1)](../2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md#LMS501400) of the Residential Care and Disability Support Services (Income and Cash Assets Exemption) Amendment Regulations 2021 (LI 2021/139).
 - Schedule 3 clause 1 table: amended, on 13 March 2020, by [regulation 4](../2020/33-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS319978) of the Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/33).
 - Schedule 3 clause 1 table: amended, on 17 October 2019, by [regulation 5(1)](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS250400) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
@@ -1353,6 +1355,77 @@ This clause applies to—
 
 </details>
 
+<a id="LMS922189"></a>
+
+## Part 23 Relevant severe weather event payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 23: inserted, on 6 November 2023, by [regulation 4(2)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
+
+</details>
+
+<a id="LMS922185"></a>
+
+#### 40 Interpretation
+
+In this Part,—
+
+**local authority** has the meaning given in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**relevant severe weather event** means any of the following weather events:
+
+- (a) heavy rainfall commencing on 17 August 2022 and ending on 20 August 2022 in the Nelson, Tasman, and Marlborough districts:
+- (b) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (c) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (d) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**relevant severe weather event payment** means any of the following payments:
+
+- (a) an insurance payment made to a person—
+  - (i) to cover the costs of repairing, replacing, or rebuilding any of that person’s real property that was damaged by a relevant severe weather event; or
+  - (ii) to cover the costs of temporary accommodation needed by the person, and any members of the person’s family who usually reside with the person, because of a relevant severe weather event:
+- (b) a donation made to a person because they are affected by a relevant severe weather event:
+- (c) a payment made by a local authority or the Crown to a person—
+  - (i) who has an estate or interest in land that has been affected by a relevant severe weather event; and
+  - (ii) because the local authority or the Crown considers that the land is exposed to an unacceptable risk from future severe weather events that cannot be sufficiently mitigated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 40: inserted, on 6 November 2023, by [regulation 4(2)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
+
+</details>
+
+<a id="LMS922186"></a>
+
+#### 41 Payments and interest
+
+This clause applies to—
+
+- (a) a relevant severe weather event payment made to a person on or after 6 November 2022; and
+- (b) any interest derived (directly or indirectly) by the person from the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 41: inserted, on 6 November 2023, by [regulation 4(2)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
+
+</details>
+
+<a id="LMS922188"></a>
+
+#### 42 Specified period
+
+For a relevant severe weather event payment and interest to which [clause 41](#LMS922186) applies, the **specified period** (as referred to in [clause 1](#LMS95915)) means the period—
+
+- (a) starting on 6 November 2023 or the date on which the relevant severe weather event payment is made, whichever is later; and
+- (b) ending on the date that is 12 months after the date on which that payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 42: inserted, on 6 November 2023, by [regulation 4(2)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1376,6 +1449,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913196) (SL 2023/275)
 
 [Residential Care and Disability Support Services Amendment Regulations (No 2) 2023](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841612) (SL 2023/89)
 
