@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2023
+**Version as at:** 6 November 2023
 
 Patsy Reddy, Governor-General
 
@@ -7320,6 +7320,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 22 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 23 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 24 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 25 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7335,6 +7336,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 - Schedule 8 clause 1 item 22: inserted, on 1 August 2022, by [regulation 4(1)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 - Schedule 8 clause 1 item 23: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 1 item 24: inserted, on 1 July 2023, by [section 58](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825457) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 1 item 25: inserted, on 6 November 2023, by [regulation 4(1)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
 
 </details>
 
@@ -7376,6 +7378,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 23 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 24 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
 | 25 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom it was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 26 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7391,6 +7394,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 - Schedule 8 clause 2 item 23: inserted, on 1 August 2022, by [regulation 4(2)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
 - Schedule 8 clause 2 item 24: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 2 item 25: inserted, on 1 July 2023, by [section 59](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825459) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 2 item 26: inserted, on 6 November 2023, by [regulation 4(2)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
 
 </details>
 
@@ -7418,6 +7422,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 9 | A clothing, holiday, and birthday allowance to which [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act applies | Not chargeable income for the person to whom the payment was made |  |
 | 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 11 | A cost of living payment to which [clause 58](#LMS96394) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 12 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not chargeable income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7430,6 +7435,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 - Schedule 8 clause 3 item 9: inserted, on 1 July 2021, by [section 12](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489678) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 8 clause 3 item 10: inserted, on 11 June 2021, by [regulation 4(3)](../2021/138-social-security-income-and-assets-exemption-amendment-regulations-2021.md#LMS501536) of the Social Security (Income and Assets Exemption) Amendment Regulations 2021 (LI 2021/138).
 - Schedule 8 clause 3 item 11: inserted, on 1 August 2022, by [regulation 4(3)](../2022/185-social-security-cash-assets-and-income-exemptionscost-of-living-payment.md#LMS699317) of the Social Security (Cash Assets and Income Exemptions—Cost of Living Payment) Amendment Regulations 2022 (SL 2022/185).
+- Schedule 8 clause 3 item 12: inserted, on 6 November 2023, by [regulation 4(3)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
 
 </details>
 
@@ -7477,6 +7483,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 29 | A Kāinga Ora energy subsidy to which [clause 60](#LMS96399) applies | Not income for the person in relation to whom the subsidy was paid |  |
 | 30 | An information share child support payment to which [clause 63](#LMS96406) applies | Not income for the person to whom the payment was made |  |
 | 31 | A general provisions child support payment to which [clause 64](#LMS96414) applies | Not income for the person to whom the payment was made |  |
+| 32 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7493,6 +7500,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 - Schedule 8 clause 4 item 29: inserted, on 12 May 2023, by [regulation 4(1)](../2023/63-social-security-cash-assets-and-income-exemptionskainga-ora-energy-subsidy.md#LMS836549) of the Social Security (Cash Assets and Income Exemptions—Kāinga Ora Energy Subsidy) Amendment Regulations 2023 (SL 2023/63).
 - Schedule 8 clause 4 item 30: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 8 clause 4 item 31: inserted, on 1 July 2023, by [section 60](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825461) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
+- Schedule 8 clause 4 item 32: inserted, on 6 November 2023, by [regulation 4(4)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
 
 </details>
 
@@ -8728,6 +8736,77 @@ This clause applies to a general provisions child support payment that is paid t
 
 </details>
 
+<a id="LMS922926"></a>
+
+## Part 38 Relevant severe weather event payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 38: inserted, on 6 November 2023, by [regulation 4(5)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+
+</details>
+
+<a id="LMS922922"></a>
+
+#### 65 Interpretation
+
+In this Part,—
+
+**local authority** has the meaning given in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**relevant severe weather event** means any of the following weather events:
+
+- (a) heavy rainfall commencing on 17 August 2022 and ending on 20 August 2022 in the Nelson, Tasman, and Marlborough districts:
+- (b) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
+- (c) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
+- (d) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023
+
+**relevant severe weather event payment** means any of the following payments:
+
+- (a) an insurance payment made to a person—
+  - (i) to cover the costs of repairing, replacing, or rebuilding any of that person’s real property that was damaged by a relevant severe weather event; or
+  - (ii) to cover the costs of temporary accommodation needed by the person, and any members of the person’s family who usually reside with the person, because of a relevant severe weather event:
+- (b) a donation made to a person because they are affected by a relevant severe weather event:
+- (c) a payment made by a local authority or the Crown to a person—
+  - (i) who has an estate or interest in land that has been affected by a relevant severe weather event; and
+  - (ii) because the local authority or the Crown considers that the land is exposed to an unacceptable risk from future severe weather events that cannot be sufficiently mitigated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 65: inserted, on 6 November 2023, by [regulation 4(5)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+
+</details>
+
+<a id="LMS922923"></a>
+
+#### 66 Payments and interest
+
+This clause applies to—
+
+- (a) a relevant severe weather event payment made to a person on or after 6 November 2022; and
+- (b) any interest derived (directly or indirectly) by the person from the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 66: inserted, on 6 November 2023, by [regulation 4(5)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+
+</details>
+
+<a id="LMS922925"></a>
+
+#### 67 Specified period
+
+For a relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies, the **specified period** (as referred to in [clauses 1 to 4](#LMS96992)) means the period—
+
+- (a) starting on 6 November 2023 or the date on which the relevant severe weather event payment is made, whichever is later; and
+- (b) ending on the date that is 12 months after the date on which that payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 67: inserted, on 6 November 2023, by [regulation 4(5)](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913283) of the Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023 (SL 2023/274).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -8751,6 +8830,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913273) (SL 2023/274)
 
 [Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904667) (SL 2023/255)
 
