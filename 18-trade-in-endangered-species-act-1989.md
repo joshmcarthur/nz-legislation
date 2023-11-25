@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2023-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2023-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2023
+**Version as at:** 25 November 2023
 
 **Assent:** 28 April 1989
 
@@ -1927,6 +1927,7 @@ The entries in the column headed “**Exceptions/limitations**” have the effec
 |  |  |  | *Picathartes oreas* |  | Grey-necked Rockfowl |  |  |
 |  |  | Pittidae—Pittas |  | *Pitta gurneyi* |  | Guerney's Pitta |  |
 |  |  |  |  | *Pitta kochi* |  | Koch's Pitta |  |
+|  |  | Pycnonotidae—Bulbuls |  | *Pycnonotus zeylanicus* |  | Straw-headed Bulbul |  |
 |  |  | Sturnidae—Mynas, starlings |  | *Leucopsar rothschildi* |  | Bali Starling, Rothschild's Myna |  |
 |  |  | Zosteropidae—White-eyes |  | *Zosterops albogularis* |  | Norfolk White-throated White-eye |  |
 | Pelecaniformes |  | Fregatidae—Frigatebirds |  | *Fregata andrewsi* |  | Christmas Island Frigatebird |  |
@@ -2203,6 +2204,12 @@ The entries in the column headed “**Exceptions/limitations**” have the effec
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Stylommatophora |  | Achatinellidae—Agate snails, Oahu tree snails |  | *Achatinella* spp |  | Agate Shells, Tree Snails |  |
 |  | Cepolidae—Helicoid terrestrial snails |  | *Polymita* spp |  | Cuban Land Snails |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 25 November 2023, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+
+</details>
 
 <a id="LMS870087"></a>
 
@@ -2522,7 +2529,6 @@ When a species is included in this schedule, the whole, live or dead, animal or 
 |  |  | Paradisaeidae—Birds of paradise |  | Paradisaeidae spp |  | Birds of Paradise |  |  |
 |  |  | Pittidae—Pittas |  | *Pitta guajana* |  | Blue-tailed Pitta |  |  |
 |  |  |  |  | *Pitta nympha* |  | Fairy Pitta |  |  |
-|  |  | Pycnonotidae—Bulbuls |  | *Pycnonotus zeylanicus* |  | Straw-headed Bulbul |  |  |
 |  |  | Sturnidae—Mynas, starlings |  | *Gracula religiosa* |  | Hill Myna |  |  |
 | Piciformes |  | Ramphastidae—<br>Toucans |  | *Pteroglossus aracari* |  | Black-necked Aracari |  |  |
 |  |  | *Pteroglossus viridis* |  | Green Aracari |  |  |  |  |
@@ -2765,8 +2771,7 @@ When a species is included in this schedule, the whole, live or dead, animal or 
 
 | **Order** | **Family** | **Genus, species, or subspecies** | **Common name** | **Exceptions/limitations** |
 | --- | --- | --- | --- | --- |
-| Carcharhiniformes | Carcharhinidae—Requiem sharks | *Carcharhinus falciformis* | Silky Shark |  |
-|  |  | *Carcharhinus longimanus* | Oceanic Whitetip Shark |  |
+| Carcharhiniformes | Carcharhinidae—Requiem sharks | *Carcharhinidae* spp | Requiem Sharks |  |
 |  | Sphyrnidae—Hammerhead sharks | *Sphyrnidae* spp | Hammerhead Sharks |  |
 | Lamniformes | Alopiidae—Thresher sharks | *Alopias* spp | Thresher Sharks |  |
 |  | Cetorhinidae—Basking sharks | *Cetorhinus maximus* | Basking Shark |  |
@@ -2932,6 +2937,13 @@ When a species is included in this schedule, the whole, live or dead, animal or 
 | --- | --- | --- | --- | --- |
 | Milleporina | Milleporidae—Fire corals | Milleporidae spp | Fire Corals, Yellow Fire Corals, Stinging Corals | Excluding fossils |
 | Stylasterina | Stylasteridae—Lace corals | Stylasteridae spp | Lace Corals | Excluding fossils |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 25 November 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+- Schedule 2 Part 1: amended, on 25 November 2023, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
+
+</details>
 
 <a id="LMS870141"></a>
 
@@ -3468,7 +3480,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Trade in Endangered Species Order 2023 (SL 2023/139): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md)
+[Trade in Endangered Species Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) (SL 2023/139)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
