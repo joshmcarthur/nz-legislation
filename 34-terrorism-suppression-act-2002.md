@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2023
+**Version as at:** 28 November 2023
 
 **Assent:** 17 October 2002
 
@@ -123,7 +123,7 @@ The purpose of this Act is—
 - (a) has the meaning given to it in [section 5A(1)](#LMS564264); but
 - (b) in [section 6A(1)](#DLM1106564), has, despite [section 5A(1)](#LMS564264), only the narrower meaning given to it in section 6A(2)
 
-**classified security information** has the meaning given to it in [section 32(1)](#DLM152767)
+**classified security information** has the meaning given to it in [section 4A](#LMS925315)
 
 **country** includes any State, territory, province, or other part of a country
 
@@ -350,6 +350,7 @@ The purpose of this Act is—
 - Section 4(1) **Al-Qaida entity**: replaced, on 5 October 2021, by [section 5(1)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **basic needs**: inserted, on 5 October 2021, by [section 5(2)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **carried out**: replaced, on 5 October 2021, by [section 5(3)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 4(1) **classified security information**: amended, on 28 November 2023, by [section 63](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782192) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 4(1) **critical infrastructure**: inserted, on 5 October 2021, by [section 5(4)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **deal with**: substituted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **designated terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -393,6 +394,39 @@ The purpose of this Act is—
 - Section 4(1) **United Nations listed terrorist entity**: replaced, on 5 October 2021, by [section 5(10)](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479348) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 4(1) **unmarked**: added, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(3): added, on 18 January 2004, by [section 4(2)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+
+</details>
+
+<a id="LMS925315"></a>
+
+#### 4A Classified security information defined
+
+(1) In this Act, **classified security information** means information—
+
+- (a) that is held by a specified agency; and
+- (b) that the head of the specified agency certifies in writing (in the prescribed form (if any)) cannot be disclosed (except as authorised by or under an Act or other rule of law) because, in the opinion of the head of the specified agency,—
+  - (i) the information is information of a kind specified in subsection (2); and
+  - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
+
+(2) Information falls within subsection (1)(b)(i) if it—
+
+- (a) might lead to the identification of, or provide details of,—
+  - (i) the source of the information; or
+  - (ii) the nature, content, or scope of the information; or
+  - (iii) the nature or type of the assistance or operational methods available to the agency; or
+- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in relation to any of the functions of the specified agency; or
+- (c) has been provided to the specified agency by the Government of another country or by an agency of such a Government or by an international organisation, and is information that cannot be disclosed by the specified agency because the Government, agency, or organisation that provided the information will not consent to the disclosure.
+
+(3) Disclosure of information falls within subsection (1)(b)(ii) if the disclosure would be likely—
+
+- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
+- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences and the right to a fair trial; or
+- (d) to endanger the safety of any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 28 November 2023, by [section 64](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782195) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1283,11 +1317,13 @@ A designation under [section 20](#DLM152750)—
 - (d) must also be notified—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
   - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
-- (e) expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under [section 34](#DLM152771), or by the making of a final designation in respect of the entity concerned, under [section 22](#DLM152753):
-- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 23(b)](#DLM152754) or [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+- (e) expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under [section 29C](#DLM152771), or by the making of a final designation in respect of the entity concerned, under [section 22](#DLM152753):
+- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 23(b)](#DLM152754) or [section 29C](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
 
+- Section 21(e): amended, on 28 November 2023, by [section 65](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782196) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 21(f): amended, on 28 November 2023, by [section 65](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782196) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 21(f): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
@@ -1332,11 +1368,12 @@ A designation under [section 22](#DLM152753)—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
   - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
 - (g) *\[Repealed\]*
-- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771) or [35D](#LMS841360), continues to operate until those proceedings are withdrawn or finally determined.
+- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 29C](#DLM152771) or [35D](#LMS841360), continues to operate until those proceedings are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 23(g): repealed, on 20 November 2007, by [section 16(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 28 November 2023, by [section 66](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782197) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 23(h): amended, on 10 May 2023, by [section 5](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766340) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 23(h): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 23(h): amended, on 20 November 2007, by [section 16(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -1376,14 +1413,19 @@ A notice under [section 21(d)(i)](#DLM152751) or [section 23(f)(i)](#DLM152754) 
 - (a) must state the section under which the designation is made, and whether the entity concerned is designated as a terrorist entity or as an associated entity:
 - (b) may describe the entity concerned by reference to any name or names or associates or other details by which the entity may be identified:
 - (ba) must state that any person who deals with the entity's property may be liable to prosecution for an offence under [section 9](#DLM152713):
-- (c) must state the maximum period for which the designation may have effect or, if it is made under [section 22](#DLM152753), the maximum period for which it may have effect without being renewed under [section 35](#DLM152772):
+- (c) must state the maximum period for which the designation may have effect or, if it is made under [section 22](#DLM152753), the maximum period for which it may have effect without being renewed under [section 29B](#DLM152772):
 - (d) must include general information about how it may be reviewed and revoked:
+- (da) must, if the Prime Minister relied on classified security information in making the designation, state that—
+  - (i) the Prime Minister relied on that kind of information; and
+  - (ii) the entity may request a summary of the classified security information under [section 31](#LMS925595):
 - (e) must include any other information specified for the purposes of this paragraph by regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 26(ba): inserted, on 20 November 2007, by [section 17(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034446) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 26(c): amended, on 28 November 2023, by [section 67(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782198) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 26(c): amended, on 20 November 2007, by [section 17(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034446) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 26(da): inserted, on 28 November 2023, by [section 67(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782198) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1401,13 +1443,14 @@ A notice under [section 21(d)(i)](#DLM152751) or [section 23(f)(i)](#DLM152754) 
 - (a) must state the section under which the designation is made, and whether the entity concerned is designated as a terrorist entity or as an associated entity:
 - (b) may describe the entity concerned by reference to any name or names or associates or other details by which the entity may be identified:
 - (ba) must state that any person who deals with the entity's property may be liable to prosecution for an offence under [section 9](#DLM152713):
-- (c) must state the maximum period for which the designation may have effect or, if it is made under [section 22](#DLM152753), the maximum period for which it may have effect without being renewed under [section 35](#DLM152772):
+- (c) must state the maximum period for which the designation may have effect or, if it is made under [section 22](#DLM152753), the maximum period for which it may have effect without being renewed under [section 29B](#DLM152772):
 - (d) must include any other information specified for the purposes of this paragraph by regulations made under this Act:
 - (e) may include details of all earlier designations under this Act that have not yet expired or been revoked, so as to provide details of all entities currently designated under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 27(2)(ba): inserted, on 20 November 2007, by [section 18(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034447) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 27(2)(c): amended, on 28 November 2023, by [section 68](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782199) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 27(2)(c): amended, on 20 November 2007, by [section 18(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034447) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -1451,85 +1494,52 @@ No designation under [section 20](#DLM152750) or [section 22](#DLM152753) is inv
 
 (3) [Sections 23(e)](#DLM152754) and 23(f) apply to the notice as if it were a designation under [section 22](#DLM152753); and [section 28(2)](#DLM152760) applies accordingly.
 
-(4) The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of [section 35(1)](#DLM152772) to it.
+(4) The stating of the new description does not affect the designation of the entity and (in particular) does not affect the application of [section 29B(1)](#DLM152772) to it.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 17 November 2003, by [section 8](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219470) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 29A(4): amended, on 28 November 2023, by [section 69](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782200) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
-### Material on which designations may be based
-
-<a id="DLM152765"></a>
-
-#### 30 Information available to Prime Minister
-
-In considering whether to make, revoke, or renew a designation under [section 20](#DLM152750), [22](#DLM152753), [34](#DLM152771), [35](#DLM152772), or [35D](#LMS841360), the Prime Minister may take into account any relevant information, including classified security information.
+### Expiry, renewal, and revocation of designations
 
 <details><summary>Amendment history</summary>
 
-- Section 30: amended, on 10 May 2023, by [section 6(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
-- Section 30: amended, on 10 May 2023, by [section 6(b)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Heading: inserted, on 28 November 2023, by [section 70](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782202) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
-<a id="DLM152766"></a>
+<a id="DLM152772"></a>
 
-#### 31 United Nations Security Council information
+#### 29B Designations under section 22 to expire after 3 years unless renewed by Prime Minister
 
-<details><summary>Amendment history</summary>
+(1) A designation under [section 22](#DLM152753) expires 3 years after the date on which it takes effect, unless it is earlier—
 
-- Section 31: repealed, on 20 November 2007, by [section 19](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034448) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- (a) revoked under [section 29C](#DLM152771) or [35D](#LMS841360); or
+- (b) renewed by an order under subsection (2) or (3).
 
-</details>
+(2) The Prime Minister may order that a designation made under [section 22](#DLM152753) remain in force for a further 3 years after the making of the order if the Prime Minister is satisfied that there are still reasonable grounds as set out in section 22 for an entity to be designated under that section.
 
-*\[Repealed\]*
+(3) Before the expiry of an order under subsection (2), the Prime Minister may make another order renewing the designation concerned for a further 3 years.
 
-<a id="DLM152767"></a>
+(4) After making an order under subsection (2) or (3), the Prime Minister must report to the Intelligence and Security Committee on the renewal of the designation.
 
-#### 32 Classified security information defined
-
-(1) In this Act, **classified security information** means information—
-
-- (a) relevant to whether there are or may be grounds for designating an identifiable entity under this Act as a terrorist entity or as an associated entity; and
-- (b) held by a specified agency (as defined in [section 4(1)](#DLM152400)); and
-- (c) that the head of the specified agency certifies in writing (in the prescribed form (if any)) cannot be disclosed except to the extent provided in [section 38](#DLM152775) or [section 39](#DLM152777) because, in the opinion of the head of the specified agency—
-  - (i) the information is information of a kind specified in subsection (2); and
-  - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
-
-(2) Information falls within subsection (1)(c)(i) if it—
-
-- (a) might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the specified agency; or
-- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the specified agency; or
-- (c) has been provided to the specified agency by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the specified agency because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
-
-(3) Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
-
-- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the government of another country or any agency of such a government, or by any international organisation; or
-- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
-- (d) to endanger the safety of any person.
-
-1987 No 74 [s 114B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
-
-### Review, revocation, and expiry of designations
-
-<a id="DLM152770"></a>
-
-#### 33 Judicial review of designations
-
-Nothing in this Act prevents a person from bringing any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
+(5) The Prime Minister may make any number of orders under subsection (3) in respect of the same designation.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 29B: substituted, as section 35, on 20 November 2007, by [section 20](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034449) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 29B: renumbered, on 28 November 2023, by [section 78(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782217) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29B(1)(a): amended, on 28 November 2023, by [section 78(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782217) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29B(1)(a): amended, on 10 May 2023, by [section 7](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766342) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 
 </details>
 
 <a id="DLM152771"></a>
 
-#### 34 Revocation of designations
+#### 29C Revocation of designations
 
 (1) The Prime Minister may at any time revoke a designation made under [section 20](#DLM152750) or [section 22](#DLM152753), either on the Prime Minister's own initiative or on an application in writing for the purpose—
 
@@ -1555,31 +1565,212 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 34(2)(b): amended, on 5 October 2021, by [section 23](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479387) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 29C (former section 34): renumbered, on 28 November 2023, by [section 77](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782216) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29C(2)(b): amended, on 5 October 2021, by [section 23](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479387) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 
 </details>
 
-<a id="DLM152772"></a>
+<a id="LMS925549"></a>
 
-#### 35 Designations under section 22 to expire after 3 years unless renewed by Prime Minister
+#### 29D Notification of decisions about expiry or revocation of designations
 
-(1) A designation under [section 22](#DLM152753) expires 3 years after the date on which it takes effect, unless it is earlier—
+**Expiry or revocation of designation**
 
-- (a) revoked under [section 34](#DLM152771) or [35D](#LMS841360); or
-- (b) renewed by an order under subsection (2) or (3).
+(1) If a designation under this Act expires or is revoked under [section 29B](#DLM152772), [29C](#DLM152771), or [35D](#LMS841360), the Prime Minister must—
 
-(2) The Prime Minister may order that a designation made under [section 22](#DLM152753) remain in force for a further 3 years after the making of the order if the Prime Minister is satisfied that there are still reasonable grounds as set out in section 22 for an entity to be designated under that section.
+- (a) ensure that notice of the expiry or revocation is published in the *Gazette* as soon as practicable; and
+- (b) take all reasonable steps to ensure that notice of the expiry or revocation is given, in the manner and form required by [section 21(d)](#DLM152751) or [23(f)](#DLM152754), to every person and body—
+  - (i) to whom notice of the designation was given under [section 21(d)](#DLM152751) or [23(f)](#DLM152754); and
+  - (ii) who is not already aware of the expiry or revocation.
 
-(3) Before the expiry of an order under subsection (2), the Prime Minister may make another order renewing the designation concerned for a further 3 years.
+**Decision to decline application for revocation of designation**
 
-(4) After making an order under subsection (2) or (3), the Prime Minister must report to the Intelligence and Security Committee on the renewal of the designation.
+(2) If the Prime Minister declines an application for revocation of a designation, the Prime Minister must take all reasonable steps to ensure that notice of the decision is given to the applicant (in the prescribed manner and form (if any)) with all reasonable speed.
 
-(5) The Prime Minister may make any number of orders under subsection (3) in respect of the same designation.
+(3) If the applicant is the designated entity, or a representative of the designated entity, and the Prime Minister relied on classified security information in declining the application, the notice must state that—
+
+- (a) the Prime Minister relied on that kind of information; and
+- (b) the entity may request that a summary of the classified security information be provided to them under [section 31](#LMS925595).
+
+**Decision under section 35D that designation continues to be justified**
+
+(4) If the Prime Minister decides that the result of a review under [section 35D](#LMS841360) is that the designation continues to be justified, the Prime Minister must take all reasonable steps to ensure that notice of the result of the review is given to the designated entity or a representative of the designated entity (in the prescribed manner and form (if any)) with all reasonable speed.
+
+(5) If the Prime Minister relied on classified security information in deciding that the result of a review under [section 35D](#LMS841360) is that the designation continues to be justified, the notice must state that—
+
+- (a) the Prime Minister relied on that kind of information; and
+- (b) the entity may request that a summary of the classified security information be provided to them under [section 31](#LMS925595).
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 20 November 2007, by [section 20](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034449) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 35(1)(a): amended, on 10 May 2023, by [section 7](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766342) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 29D: inserted, on 28 November 2023, by [section 71](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782204) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+### Material on which designations, renewals, or revocations may be based
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 November 2023, by [section 72](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782206) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="DLM152765"></a>
+
+#### 30 Information available to Prime Minister
+
+In considering whether to make, revoke, or renew a designation under [section 20](#DLM152750), [22](#DLM152753), [29B](#DLM152772), [29C](#DLM152771), or [35D](#LMS841360), the Prime Minister may take into account any relevant information, including classified security information.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 28 November 2023, by [section 73](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782207) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 30: amended, on 10 May 2023, by [section 6(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 30: amended, on 10 May 2023, by [section 6(b)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766341) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+### Additional requirements where classified security information used in certain decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2023, by [section 74](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782212) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925595"></a>
+
+#### 31 Provision of summary of classified security information
+
+(1) This section applies if a designated terrorist entity requests a summary (as referred to in [section 26(da)](#DLM152758) or [section 29D(3)(b) or (5)(b)](#LMS925549)) of the classified security information that the Prime Minister relied on in deciding—
+
+- (a) to make a designation under [section 20](#DLM152750) or [22](#DLM152753); or
+- (b) to decline an application for revocation of a designation under [section 29C](#DLM152771); or
+- (c) the result of a review under [section 35D](#LMS841360) is that the designation continues to be justified.
+
+(2) The purpose of the summary is to enable the designated terrorist entity to have a sufficient understanding of the classified security information the Prime Minister relied on in making the decision (without that information being disclosed to the entity).
+
+(3) If the designated terrorist entity requests a summary,—
+
+- (a) the Prime Minister and the head of the specified agency that holds the classified security information must agree on the contents of the summary; and
+- (b) the Prime Minister must provide the agreed summary to the entity with all reasonable speed.
+
+(4) However, the Prime Minister may refuse to provide a summary if the Prime Minister and the head of the specified agency are not satisfied that a summary can be provided that is sufficient to meet its purpose without disclosing classified security information.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: inserted, on 28 November 2023, by [section 74](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782212) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925629"></a>
+
+#### 31A Notification to Inspector-General of Intelligence and Security of provision of classified security information
+
+(1) The Director-General of an intelligence and security agency must notify the Inspector-General of Intelligence and Security if the agency provides classified security information to the Prime Minister or department to assist the Prime Minister to decide whether to—
+
+- (a) make a designation under [section 20](#DLM152750) or [22](#DLM152753) in relation to an entity; or
+- (b) to decline an application for revocation of a designation under [section 29C](#DLM152771); or
+- (c) the result of a review under [section 35D](#LMS841360) is that the designation continues to be justified.
+
+(2) The Director-General must make the notification as soon as practicable after providing the classified security information to assist the Prime Minister.
+
+(3) In this section, **department** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 28 November 2023, by [section 74](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782212) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="DLM152766"></a>
+
+#### 31 United Nations Security Council information
+
+<details><summary>Amendment history</summary>
+
+- Section 31: repealed, on 20 November 2007, by [section 19](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034448) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM152767"></a>
+
+#### 32 Classified security information defined
+
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 28 November 2023, by [section 75](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782213) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+*\[Repealed\]*
+
+### Proceedings arising out of designations, renewals, and revocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 November 2023, by [section 76](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782215) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="DLM152770"></a>
+
+#### 33 Judicial review of designations
+
+Nothing in this Act prevents a person from bringing any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
+
+<a id="LMS925757"></a>
+
+#### 34 Proceedings involving classified security information
+
+(1) This section applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to the administration or enforcement of this Act.
+
+(2) If the Crown proposes to present classified security information in proceedings, the Attorney-General must—
+
+- (a) make an application to an authorised court under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the 2022 Act for a security information order to protect the confidentiality of the information to be given as evidence in the proceedings; and
+- (b) submit to the court the certification described in [section 4A(1)(b)](#LMS925315).
+
+(3) If the classified security information is also national security information, the Crown may submit with the application and certification referred to in subsection (2) an NSI certificate under [section 41](../2022/71-security-information-in-proceedings-act-2022.md#LMS460394) of the 2022 Act and seek a security information order as set out in [section 36(3)](../2022/71-security-information-in-proceedings-act-2022.md#LMS498659) of that Act (under which the types of orders available to the court are limited).
+
+(4) In this section,—
+
+**2022 Act** means the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784)
+
+**authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings given to them in [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the 2022 Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: inserted, on 28 November 2023, by [section 76A](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924917) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="DLM152780"></a>
+
+#### 35 Notification of invalidity of designations
+
+(1) If a designation under this Act is found to have been invalid or by virtue of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court, the Prime Minister must—
+
+- (a) ensure that notice of the invalidity is published in the *Gazette* as soon as practicable; and
+- (b) take all reasonable steps to ensure that notice of the invalidity is given, in the manner and form required by [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754), to every person and body specified in subsection (2) who is not already aware of it.
+
+(2) The persons and bodies referred to in subsection (1)(b) are every person or body to whom notice of the making of the designation was given under [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754).
+
+<details><summary>Amendment history</summary>
+
+- Section 35 (former section 42): renumbered, on 28 November 2023, by [section 81(1AAA)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782228) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 35 heading: amended, on 28 November 2023, by [section 81(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782228) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 35(1): amended, on 28 November 2023, by [section 81(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782228) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 35(1): amended, on 10 May 2023, by [section 9](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766354) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 35(1)(a): amended, on 28 November 2023, by [section 81(3)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782228) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 35(1)(b): amended, on 28 November 2023, by [section 81(3)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782228) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1621,11 +1812,12 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 35B Certain revocation applications stopped
 
-While the entity is imprisoned, no application for revocation of the designation can be made under [section 34(1)(a) or (b)](#DLM152771) on the ground specified in section 34(3)(b).
+While the entity is imprisoned, no application for revocation of the designation can be made under [section 29C(1)(a) or (b)](#DLM152771) on the ground specified in section 29C(3)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 35B: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35B: amended, on 28 November 2023, by [section 78A](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924936) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1633,13 +1825,15 @@ While the entity is imprisoned, no application for revocation of the designation
 
 #### 35C Duration of designation extended (3-year period until expiry paused)
 
-(1) While the entity is imprisoned, any incomplete 3-year period, or further 3-year period, under [section 35](#DLM152772), for expiry of the designation, does not run or end.
+(1) While the entity is imprisoned, any incomplete 3-year period, or further 3-year period, under [section 29B](#DLM152772), for expiry of the designation, does not run or end.
 
-(2) When the entity ceases to be imprisoned, that period, or further period, resumes, and the designation may expire (if it is not renewed under [section 35](#DLM152772)).
+(2) When the entity ceases to be imprisoned, that period, or further period, resumes, and the designation may expire (if it is not renewed under [section 29B](#DLM152772)).
 
 <details><summary>Amendment history</summary>
 
 - Section 35C: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35C(1): amended, on 28 November 2023, by [section 78B](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924996) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 35C(2): amended, on 28 November 2023, by [section 78B](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924996) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1649,11 +1843,12 @@ While the entity is imprisoned, no application for revocation of the designation
 
 (1) The Prime Minister must, at least once every 3 years while the entity is imprisoned, review the designation and decide whether it is no longer justified.
 
-(2) The Prime Minister must revoke under this section a designation that they decide under this section is no longer justified (*see also* [sections 23(h)](#DLM152754) and [42](#DLM152780)).
+(2) The Prime Minister must revoke under this section a designation that they decide under this section is no longer justified (*see also* [sections 23(h)](#DLM152754) and [29D](#LMS925549)).
 
 <details><summary>Amendment history</summary>
 
 - Section 35D: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35D(2): amended, on 28 November 2023, by [section 78C](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924997) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1679,13 +1874,14 @@ For a review under [section 35D](#LMS841360), the Prime Minister—
 
 - (a) must take reasonable steps to allow the following to make available relevant information:
   - (i) the entity; and
-  - (ii) a third party with an interest in the designation that, in the Prime Minister’s opinion after having regard to [section 34(2)](#DLM152771), is an interest apart from any interest in common with the public; and
+  - (ii) a third party with an interest in the designation that, in the Prime Minister’s opinion after having regard to [section 29C(2)](#DLM152771), is an interest apart from any interest in common with the public; and
 - (b) must take into account any relevant information made available in response to those steps; and
 - (c) may take into account any other relevant information, including classified security information (*see also* [section 30](#DLM152765)).
 
 <details><summary>Amendment history</summary>
 
 - Section 35F: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Section 35F(a)(ii): amended, on 28 November 2023, by [section 78D](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924998) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1734,7 +1930,7 @@ For a review under [section 35D](#LMS841360), the Prime Minister—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 10 May 2023, by [section 8](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766353) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+- Heading: repealed, on 28 November 2023, by [section 78E](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924999) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1766,32 +1962,13 @@ For a review under [section 35D](#LMS841360), the Prime Minister—
 
 #### 38 Procedure in proceedings involving classified security information
 
-(1) This section applies to any proceedings in a court arising out of, or relating to, the making of a designation under this Act.
-
-(2) The court must determine the proceedings on the basis of information available to it (whether or not that information has been disclosed to or responded to by all parties to the proceedings).
-
-(3) If information presented, or proposed to be presented, by the Crown includes classified security information,—
-
-- (a) except where proceedings are before the Court of Appeal, the proceedings must be heard and determined by the Chief High Court Judge, or by 1 or more Judges nominated by the Chief High Court Judge, or both; and
-- (b) the court must, on a request for the purpose by the Attorney-General and if satisfied that it is desirable to do so for the protection of (either all or part of) the classified security information, receive or hear (the relevant part or all of) the classified security information in the absence of—
-  - (i) the designated entity concerned; and
-  - (ii) all barristers or solicitors (if any) representing that entity; and
-  - (iii) members of the public.
-
-(4) Without limiting subsection (3), if the designated entity concerned participates in proceedings,—
-
-- (a) the court must approve a summary of the information of the kind referred to in [section 32(2)](#DLM152767) that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in section 32(3); and
-- (b) on being approved by the court a copy of the statement must be given to the entity concerned.
-
-(5) Nothing in this section limits [section 27](../1950/54-crown-proceedings-act-1950.md#DLM261978) of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
-
-(6) Subsections (2) to (5) apply despite any enactment or rule of law to the contrary.
-
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 20 November 2007, by [section 21](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034451) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 38: repealed, on 28 November 2023, by [section 79](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924942) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM152777"></a>
 
@@ -1809,21 +1986,13 @@ For a review under [section 35D](#LMS841360), the Prime Minister—
 
 #### 40 Ancillary general practices and procedures to protect classified security information
 
-(1) Any general practices and procedures that may be necessary to implement the procedures specified in [section 38](#DLM152775) and to ensure that classified security information is protected in all proceedings to which that section relates must be agreed between the Chief Justice and the Attorney-General as soon as practicable after the commencement of this section, and revised from time to time.
-
-(2) Without limiting the generality of subsection (1), general practices and procedures may be agreed under that subsection on the following matters:
-
-- (a) measures relating to the physical protection of the information during all proceedings to which [section 38](#DLM152775) relates:
-- (b) the manner in which the information may be provided to the court:
-- (c) measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
-
 <details><summary>Amendment history</summary>
 
-- Section 40(1): amended, on 20 November 2007, by [section 22(1)(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034453) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 40(1): amended, on 20 November 2007, by [section 22(1)(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034453) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 40(2(a): amended, on 20 November 2007, by [section 22(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034453) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 40: repealed, on 28 November 2023, by [section 80](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782227) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM152779"></a>
 
@@ -1836,24 +2005,6 @@ For a review under [section 35D](#LMS841360), the Prime Minister—
 </details>
 
 *\[Repealed\]*
-
-<a id="DLM152780"></a>
-
-#### 42 Notification of revocation, expiry, or invalidity of designations
-
-(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771), [35](#DLM152772), or [35D](#LMS841360) or by virtue of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court, the Prime Minister must—
-
-- (a) ensure that notice of the revocation or expiry or invalidity is published in the *Gazette* as soon as practicable; and
-- (b) take all reasonable steps to ensure that notice of the revocation or expiry or invalidity is given, in the manner and form required by [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754), to every person and body specified in subsection (2) who is not already aware of it.
-
-(2) The persons and bodies referred to in subsection (1)(b) are every person or body to whom notice of the making of the designation was given under [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754).
-
-<details><summary>Amendment history</summary>
-
-- Section 42(1): amended, on 10 May 2023, by [section 9](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766354) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
-- Section 42(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
-
-</details>
 
 ### Duty to report suspicions relating to property
 
@@ -2411,7 +2562,13 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 (3) Any person who claims an interest in the property is entitled to appear and to adduce evidence at the hearing of the application.
 
-(4) Subsection (3) is subject to [section 38](#DLM152775).
+(4) Subsection (3) is subject to [section 34](#LMS925757).
+
+<details><summary>Amendment history</summary>
+
+- Section 56(4): amended, on 28 November 2023, by [section 81A](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS924948) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM153326"></a>
 
@@ -2441,13 +2598,13 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 (1) A party to an application under [section 55](#DLM153324) may appeal to the Court of Appeal against the decision of the High Court.
 
-(2) Subject to [sections 38](#DLM152775) and [40](#DLM152778), the procedure for the appeal must be in accordance with rules of court.
+(2) Subject to [section 34](#LMS925757), the procedure for the appeal must be in accordance with rules of court.
 
 (3) For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202).
 
 <details><summary>Amendment history</summary>
 
-- Section 58(2): amended, on 20 November 2007, by [section 31](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034462) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 58(2): amended, on 28 November 2023, by [section 82](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782229) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 58(3): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 58(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
@@ -2459,7 +2616,7 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 (1) *\[Repealed\]*
 
-(2) The revocation, under [section 34](#DLM152771) or [35D](#LMS841360), of a designation that has been renewed by an order made under [section 35(2)](#DLM152772), does not discharge any order made under [section 55](#DLM153324) against property of the entity who was the subject of the designation.
+(2) The revocation, under [section 29C](#DLM152771) or [35D](#LMS841360), of a designation that has been renewed by an order made under [section 29B(2)](#DLM152772), does not discharge any order made under [section 55](#DLM153324) against property of the entity who was the subject of the designation.
 
 (3) If an order under [section 55](#DLM153324) in respect of any property is discharged  by a court hearing an appeal, under [section 58](#DLM153327), against the making of the order, the Attorney-General must,—
 
@@ -2481,6 +2638,8 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 - Section 59 heading: amended, on 20 November 2007, by [section 32(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(1): repealed, on 20 November 2007, by [section 32(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 59(2): amended, on 28 November 2023, by [section 83(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782230) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 59(2): amended, on 28 November 2023, by [section 83(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782230) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 59(2): amended, on 10 May 2023, by [section 10](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766355) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
 - Section 59(2): amended, on 20 November 2007, by [section 32(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 59(3): amended, on 20 November 2007, by [section 32(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034463) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -3025,7 +3184,7 @@ The new sections apply, after the commencement, to a designation in force after 
 (4) Subclause (3) applies whether the purported application was made—
 
 - (a) under [section 34(1)(a) or (b)](#DLM152771), on the ground specified in section 34(3)(b), and before the [Security Information in Proceedings (Repeals and Amendments) Act 2022](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782027) comes into force; or
-- (b) under section 29C(1)(a) or (b), on the ground specified in section 29C(3)(b), and when or after the [Security Information in Proceedings (Repeals and Amendments) Act 2022](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782027) comes into force.
+- (b) under [section 29C(1)(a) or (b)](#DLM152771), on the ground specified in section 29C(3)(b), and when or after the [Security Information in Proceedings (Repeals and Amendments) Act 2022](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782027) comes into force.
 
 <details><summary>Amendment history</summary>
 
@@ -3052,6 +3211,70 @@ The new sections apply, after the commencement, to a designation in force after 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 10 May 2023, by [section 11(a)](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766356) of the Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18).
+
+</details>
+
+<a id="LMS925923"></a>
+
+## Part 3 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 28 November 2023, by [section 84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782231) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925925"></a>
+
+#### 7 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 62 to 84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782190) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force
+
+**relevant action** means one of the following:
+
+- (a) a decision of the Prime Minister to make a designation under [section 20 or 22](#DLM152750):
+- (b) the expiry of a designation under [section 29B](#DLM152772) (as renumbered and repositioned by [section 78](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782217) of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
+- (c) a decision of the Prime Minister to renew a designation under [section 29B](#DLM152772) (as renumbered and repositioned by [section 78](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782217) of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
+- (d) a decision of the Prime Minister to revoke a designation or to decline an application to revoke a designation under [section 29C](#DLM152771) (as renumbered and repositioned by [section 77](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782216) of the Security Information in Proceedings (Repeals and Amendments) Act 2022):
+- (e) a decision of the Prime Minister that the result of a review under [section 35D](#LMS841360) is that a designation continues to be justified
+
+**section 34 proceedings** means proceedings to which [section 34](#LMS925757) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 28 November 2023, by [section 84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782231) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925937"></a>
+
+#### 8 Administrative decisions
+
+The amendments made to this Act by the 2022 Act apply only in relation to any relevant action that occurs on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 28 November 2023, by [section 84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782231) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925939"></a>
+
+#### 9 Proceedings involving classified security information
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply to section 34 proceedings commenced on or after the commencement date.
+
+(2) To avoid doubt, subclause (1) applies to section 34 proceedings that commence on or after the commencement date, but that relate to a relevant action that occurred before, on, or after the commencement date.
+
+(3) Proceedings to which section 38 (as in force before the commencement date) applied, and that were not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 28 November 2023, by [section 84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782231) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -5394,36 +5617,6 @@ If the report is made in relation to property controlled or possessed by a  repo
 
 </details>
 
-**Terrorism Suppression Amendment Act 2007**
-
-19 November 2007
-
-see section 2
-
-<a id="DLM1034394_BUG_651273"></a>
-
-#### 1 Title
-
-This Act is the [Terrorism Suppression Amendment Act 2007](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034390).
-
-<a id="DLM1034395_BUG_651273"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="LMS46690"></a>
-
-## Part 1 Amendments to principal Act
-
-<a id="DLM1034474_BUG_651273"></a>
-
-#### 39 Transitional provision relating to entity designated under section 20 or 22
-
-(1) Every designation of an entity under section 20 or 22 of the principal Act before the commencement of this Act is deemed to be revoked under section 34 of the principal Act.
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
 **Notes**
 
 ### 1 General
@@ -5442,7 +5635,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 1](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766334)
+Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 1](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766357)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 63–84](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782192) (as amended by [Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766322) (2023 No 18))
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [Part 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479416)
 
