@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Criminal Disclosure Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 28 November 2023
 
 **Assent:** 25 June 2008
 
@@ -85,6 +85,18 @@ This Act is the Criminal Disclosure Act 2008.
 
 (2) This section is subject to [section 41](#DLM1379002).
 
+<a id="LMS926168"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS926199) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 28 November 2023, by [section 4](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782035) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM1378811"></a>
 
 #### 5 Act binds the Crown
@@ -117,7 +129,7 @@ This Act binds the Crown.
   - (ii) proceedings before the Youth Court where a child or young person is charged with an offence; and
 - (b) includes any appeal against conviction or sentence; but
 - (c) does not include—
-  - (i) any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under [section 79](../2011/81-criminal-procedure-act-2011.md#DLM3360143) or [101](../2011/81-criminal-procedure-act-2011.md#DLM3360164) of the Criminal Procedure Act 2011); or
+  - (i) any matter ancillary to proceedings (for example, an application for bail or an application for name suppression or an application under [section 78](../2011/81-criminal-procedure-act-2011.md#DLM3360141), [101](../2011/81-criminal-procedure-act-2011.md#DLM3360164), or [113A](../2011/81-criminal-procedure-act-2011.md#LMS925686) of the Criminal Procedure Act 2011); or
   - (ii) any proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or any other enactment for any other offence under military law
 
 **evidence in support of an alibi** means evidence tending to show that, by reason of the presence of the defendant at a particular place or in a particular area at a particular time, the defendant was not, or was unlikely to have been, at the place where the offence is alleged to have been committed at the time of its alleged commission
@@ -131,6 +143,8 @@ This Act binds the Crown.
 **international organisation** means any organisation of States or Governments of States or any organisation or agency of any such organisation, and includes the Commonwealth Secretariat
 
 **Judge** has the meaning given to it in [section 7](#DLM1378851)
+
+**national security interests** has the meaning given by [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the Security Information in Proceedings Act 2022
 
 **prosecutor** means the person who is for the time being in charge of the file or files relating to a criminal proceeding; and includes—
 
@@ -164,8 +178,10 @@ This Act binds the Crown.
 
 - Section 6(1) **child**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(1) **criminal proceedings** paragraph (a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 6(1) **criminal proceedings** paragraph (c)(i): amended, on 28 November 2023, by [section 5(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782039) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) **criminal proceedings** paragraph (c)(i): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **defendant**: repealed, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) **national security interests**: inserted, on 28 November 2023, by [section 5(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782039) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) **prosecutor** paragraph (b): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **prosecutor** paragraph (c): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **publicly available publication**: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -416,11 +432,10 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
     - (B) the prosecutor and any adviser to the prosecutor; or
   - (iii) analytical or evaluative material prepared, in connection with an investigation that led to the defendant being charged, by a person employed by a person or agency for another person employed by that person or agency or for the prosecutor; or
 - (d) the information is subject to [sections 108](../2006/69-evidence-act-2006.md#DLM393943) and [109](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (which relates to information about undercover police officers); or
+- (da) the information is subject to [sections 109A](../2006/69-evidence-act-2006.md#LMS924728) and [109B](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006 (which relate to information about the name or address of intelligence officers and intelligence sources); or
 - (e) the information is subject to a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006 or a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006; or
 - (f) the information is subject to [section 16](../2002/39-victims-rights-act-2002.md#DLM157872) of the Victims Rights Act 2002 (which relates to information about witnesses’ addresses); or
-- (g) the disclosure of the information would be likely to prejudice—
-  - (i) the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-  - (ii) the entrusting of information to the Government of New Zealand on a basis of confidence by the government of any other country or any agency of such a government or any international organisation; or
+- (g) disclosure of the information would be likely to prejudice national security interests; or
 - (h) disclosure of the information would be likely to facilitate the commission of another offence; or
 - (i) disclosure of the information would constitute contempt of court or contempt of the House of Representatives; or
 - (j) the information could be withheld under any privilege applicable under the rules of evidence; or
@@ -435,6 +450,13 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 (2) If part only of the information may be withheld, the prosecutor must make the remainder of the information available if it is possible to protect the withheld information by deletion, summary, or otherwise.
 
 (3) If the prosecutor becomes aware that there has ceased to be any justification for withholding all or part of any information that has been withheld under this Act, the prosecutor must, if the criminal proceedings have not yet been completed, disclose that information to the defendant as soon as reasonably practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(da): inserted, on 28 November 2023, by [section 6(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782040) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 16(1)(g): replaced, on 28 November 2023, by [section 6(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782040) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM1378870"></a>
 
@@ -632,6 +654,53 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 
 </details>
 
+<a id="DLM1378884"></a>
+
+#### 26A Procedure if Judge subsequently satisfied that another person holds information sought
+
+(1) If an application for a non-party disclosure hearing is granted under [section 25(a)(i)](#DLM1378881) but at any time before or during the non-party disclosure hearing the Judge is satisfied that all or part of the information sought by the defendant is likely to be held by a person or agency other than the person or agency alleged by the defendant, the Judge may—
+
+- (a) order that a copy of the application be served on that person or agency; and
+- (b) adjourn the proceedings for that purpose.
+
+(2) If the Judge makes an order under subsection (1), [sections 26(3)](#DLM1378882), [27](#DLM1378883), and [29](#DLM1378885) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A (former section 28): renumbered, on 28 November 2023, by [section 8(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782044) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 26A(1): amended, on 28 November 2023, by [section 8(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782044) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS926178"></a>
+
+#### 26B National security interests: notification and hearing when non-party is Crown
+
+(1) This section applies in relation to a non-party disclosure hearing granted under [section 25](#DLM1378881) if the Crown—
+
+- (a) is served with the application for the hearing under [section 26(1) or (2)](#DLM1378882) or [26A](#DLM1378884); and
+- (b) is satisfied that disclosure of all or part of the information sought by the defendant should be refused because its disclosure would be likely to prejudice national security interests.
+
+(2) As soon as practicable after being served with the application, the Crown must notify the court before which the proceedings are being conducted that the Crown—
+
+- (a) has been served with the application; and
+- (b) is satisfied of the matter referred to in subsection (1)(b).
+
+(3) The non-party disclosure hearing must be conducted by the High Court.
+
+(4) The non-party disclosure hearing is a specified proceeding for the purposes of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784) in respect of which the special procedures in [Part 2](../2022/71-security-information-in-proceedings-act-2022.md#LMS417903) of that Act apply.
+
+(5) In this section, **Crown** means a person or an agency, other than the prosecutor, that is or acts on behalf of—
+
+- (a) the Crown (within the meaning of [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the Security Information in Proceedings Act 2022); or
+- (b) a Crown agent (within the meaning of [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004).
+
+<details><summary>Amendment history</summary>
+
+- Section 26B: inserted, on 28 November 2023, by [section 7](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782043) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM1378883"></a>
 
 #### 27 Non-party disclosure hearing
@@ -641,7 +710,7 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 - (a) the prosecutor:
 - (b) the defendant:
 - (c) the person or agency who the defendant alleges holds the information sought by the defendant:
-- (d) any person or agency who has been served with a copy of the application under [section 26(1)](#DLM1378882) or (2):
+- (d) any person or agency who has been served with a copy of the application under [section 26(1) or (2)](#DLM1378882):
 - (e) with the leave of the court, any other person who may be affected by, or have an interest in, any order that the court may make under [section 29](#DLM1378885).
 
 (2) The Judge may, if he or she considers it appropriate to do so, examine the information in the possession of—
@@ -660,17 +729,6 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 - (b) any other person who may be affected by any order that the court may make under [section 29](#DLM1378885).
 
 (5) The hearing conducted under this section must not be open to the public.
-
-<a id="DLM1378884"></a>
-
-#### 28 Procedure if Judge subsequently satisfied that another person holds information sought
-
-(1) If a non-party disclosure hearing is granted under [section 25(a)(i)](#DLM1378881) but at any time before or during the non-party disclosure hearing the Judge is satisfied that all or part of the information sought by the defendant is likely to be held by a person or agency other than the person or agency alleged by the defendant, the Judge may—
-
-- (a) order that a copy of the application be served on that person or agency; and
-- (b) adjourn the proceedings for that purpose.
-
-(2) If the Judge makes an order under subsection (1), [sections 26(3)](#DLM1378882), [27](#DLM1378883), and [29](#DLM1378885) apply with any necessary modifications.
 
 <a id="DLM1378885"></a>
 
@@ -706,9 +764,15 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 
 (6) If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure under [subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
 
+(6A) *See* the following sections of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), which may be relevant if a disclosure would be likely to prejudice national security interests:
+
+- (a) [section 147A](../2011/81-criminal-procedure-act-2011.md#LMS925674), which enables a charge to be dismissed if the court concerned refuses to order disclosure of information because it would be likely to prejudice national security interests and withholding the information creates a real risk of prejudice to a fair trial:
+- (b) [section 146A](../2011/81-criminal-procedure-act-2011.md#LMS925668), which enables a charge to be withdrawn before the trial, without leave of the court concerned, if the disclosure of information is ordered under this section or [section 30](#DLM1378887) and the prosecutor is satisfied the disclosure would be likely to prejudice national security interests.
+
 <details><summary>Amendment history</summary>
 
 - Section 29(6): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 29(6A): inserted, on 28 November 2023, by [section 9](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782045) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -731,6 +795,29 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 (2) If the court is satisfied, on an application made under this section, that the defendant is entitled to the disclosure of any particular item of information or type of information, or that any particular item of information or type of information should be disclosed to the defendant under subsection (1)(b), the court may order that the item or type of information be disclosed to the defendant.
 
 (3) An order made under this section may be made subject to any conditions that the court considers appropriate.
+
+<a id="LMS926197"></a>
+
+#### 30A National security interests: application for order under section 30
+
+(1) This section applies to an application for an order under [section 30](#DLM1378887) that information be disclosed if the prosecutor refused to disclose the information in reliance on [section 16(1)(g)](#DLM1378869).
+
+(2) The defendant may only make the application to the High Court.
+
+(3) The prosecutor must notify the Solicitor-General as soon as practicable after becoming aware that the defendant has made the application.
+
+(4) The non-party disclosure hearing is a specified proceeding for the purposes of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784) in respect of which the special procedures in [Part 2](../2022/71-security-information-in-proceedings-act-2022.md#LMS417903) of that Act apply.
+
+(5) *See* the following sections of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), which may be relevant if the High Court refuses to order disclosure of information under [section 30](#DLM1378887):
+
+- (a) [section 146A](../2011/81-criminal-procedure-act-2011.md#LMS925668), which enables a charge to be withdrawn before the trial, without leave of the court concerned, if the prosecutor is satisfied the disclosure would be likely to prejudice national security interests:
+- (b) [section 147A](../2011/81-criminal-procedure-act-2011.md#LMS925674), which enables a charge to be dismissed if the High Court is satisfied that the disclosure would be likely to prejudice national security interests.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 28 November 2023, by [section 10](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782047) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM1378888"></a>
 
@@ -967,11 +1054,69 @@ OIC SR 2009/130 2009-06-29
 - (b) imposes a prohibition or restriction in relation to the availability of any information; or
 - (c) regulates the manner in which any information may be obtained or made available.
 
-(2) Without limiting subsection (1), nothing in this Act applies in respect of any video record made under the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) or any copy or transcript of such a video record.
+(2) Without limiting subsection (1), nothing in this Act applies in respect of any video record made under the [Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md#LMS672473) or any copy or transcript of such a video record.
 
 <details><summary>Amendment history</summary>
 
 - Section 42(2): replaced, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 42(2): editorial change made by the PCO, on 8 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="LMS926199"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS926168)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 28 November 2023, by [section 11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782048) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS926221"></a>
+
+## Part 1 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 28 November 2023, by [section 11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782048) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS926223"></a>
+
+#### 1 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 3 to 11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782033) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 28 November 2023, by [section 11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782048) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS926225"></a>
+
+#### 2 Proceedings affected by amendments
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply only to proceedings commenced on or after the commencement date.
+
+(2) To avoid doubt, subclause (1) applies to proceedings that relate to the commission or possible commission of an offence if—
+
+- (a) the commission or possible commission occurred before the commencement date; and
+- (b) the proceedings are commenced on or after that date.
+
+(3) Proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if those amendments had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 28 November 2023, by [section 11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782048) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1036,6 +1181,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 4–11](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782035)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
