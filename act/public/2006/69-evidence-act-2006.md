@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2022-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2022
+**Version as at:** 28 November 2023
 
 **Assent:** 4 December 2006
 
@@ -1732,6 +1732,14 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (3) A Judge may give a direction under this section that a communication or information not be disclosed whether or not the communication or information is privileged by another provision of this subpart or would, except for a limitation or restriction imposed by this subpart, be privileged.
 
+(4) This section does not apply if an application may be made under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the Security Information in Proceedings Act 2022 in relation to the communication or information concerned (*see also* [section 33](../2022/71-security-information-in-proceedings-act-2022.md#LMS433758) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 70(4): inserted, on 28 November 2023, by [section 93](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782248) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM393693"></a>
 
 ## Part 3 Trial process
@@ -2293,6 +2301,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 - (a) [sections 106AA to 106B](#LMS805232) (which relate to family violence complainants):
 - (b) [sections 106C to 106J](#LMS805375) (which relate to sexual case complainants or propensity witnesses):
+- (ba) [sections 109A](#LMS924728) and [109B](#LMS924729) (which relate to intelligence officers and intelligence sources):
 - (c) [sections 107AA to 107B](#LMS805439) (which relate to child witnesses in criminal proceedings):
 - (d) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
 - (e) [sections 110 to 118](#DLM393947) (which relate to anonymous witnesses).
@@ -2300,6 +2309,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 <details><summary>Amendment history</summary>
 
 - Section 102: replaced, on 21 December 2022, by [section 12](../2021/60-sexual-violence-legislation-act-2021.md#LMS268272) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 102(ba): inserted, on 28 November 2023, by [section 94](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782249) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -2936,6 +2946,111 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 </details>
 
+### Giving of evidence by intelligence officers and intelligence sources
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2023, by [section 95](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782263) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924728"></a>
+
+#### 109A Certificates relating to intelligence officers and intelligence sources
+
+(1) This section and [section 109B](#LMS924729) apply—
+
+- (a) to a civil proceeding; or
+- (b) to a criminal proceeding for a category 3 or 4 offence.
+
+(2) If a party to the proceeding intends to call an intelligence officer or an intelligence source as a witness, a Director-General of an intelligence and security agency may file in the court in which the proceeding is to be held a certificate, signed by the Director-General, stating that,—
+
+- (a) during the period specified in the certificate, the witness was—
+  - (i) an intelligence officer of the intelligence and security agency or of a foreign intelligence agency; or
+  - (ii) an intelligence source of the intelligence and security agency; and
+- (b) the identity of the witness must not be disclosed because that disclosure would adversely affect the ability of the intelligence and security agency or (if applicable) the foreign intelligence agency to carry out its activities while maintaining the secrecy of its activities; and
+- (c) the witness has not been convicted of any offence or (as the case may require) the witness has not been convicted of any offence other than the offence, or offences, described in the certificate.
+
+(3) The Director-General must file the certificate,—
+
+- (a) in the case of a civil proceeding, in accordance with rules of court; or
+- (b) in the case of a criminal proceeding, as soon as is reasonably practicable after a defendant has pleaded not guilty.
+
+(4) If the Director-General knows that the credibility of the witness in giving evidence in any other proceeding has been the subject of adverse comment by the Judge in that proceeding, the Director-General must also include in the certificate a statement of the relevant particulars.
+
+(5) For the purposes of subsections (2)(c) and (4),—
+
+- (a) it is sufficient that the certificate includes—
+  - (i) a statement of the nature of any offence or comment referred to in the certificate; and
+  - (ii) the year in which the offence was committed or the comment was made; and
+- (b) it is not necessary to include the venue or precise date of the proceeding or any other particulars that might enable the true name or address of the witness to be discovered.
+
+(6) In this section and in [section 109B](#LMS924729),—
+
+**Director-General of an intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**foreign intelligence agency** means an agency that has responsibility for intelligence gathering for a country with which New Zealand has an intelligence sharing arrangement
+
+**intelligence and security agency** has the same meaning as in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**intelligence officer** means—
+
+- (a) an employee of an intelligence and security agency; or
+- (b) an individual employed or engaged in a foreign intelligence agency
+
+**intelligence source** means any individual who has provided intelligence to an intelligence and security agency on a confidential basis.
+
+(7) This section also applies, with any necessary modification, in any case where a person is being, or is to be, proceeded against under—
+
+- (a) the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (b) [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 28 November 2023, by [section 95](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782263) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924729"></a>
+
+#### 109B Effect of certificate under section 109A
+
+**Effect**
+
+(1) In any proceeding in which a Director-General of an intelligence and security agency has filed a certificate under [section 109A(2)](#LMS924728) relating to a party’s witness,—
+
+- (a) if the witness states that, during the period specified in the certificate, the witness acted as an intelligence officer or intelligence source as specified in the certificate, it must be presumed, in the absence of proof to the contrary, that the certificate has been given in respect of that witness; and
+- (b) it is sufficient if the witness is referred to in the way specified by the Director-General in the certificate, and, except if leave is given under subsection (2), the witness must not be required to state the true name or address of the witness or to give any particulars likely to lead to the discovery of that name or address; and
+- (c) except if leave is given under subsection (2), no lawyer, officer of the court, or other person involved in the proceeding may state in court the true name or address of the witness or give any particulars likely to lead to the discovery of that name or address.
+
+**Leave to give evidence or ask question about name or address**
+
+(2) No evidence may be given, and no question may be put to the witness, or to any other witness, that relates directly or indirectly to the true name or address of the witness except by leave of the Judge.
+
+(3) On an application for that leave, the certificate is, in the absence of evidence to the contrary, sufficient evidence of the particulars stated in it.
+
+(4) If there is a jury, the Judge must not grant the leave unless the Judge is satisfied that—
+
+- (a) there is some evidence before the Judge that, if believed by the jury, could call into question the credibility of the party’s witness; and
+- (b) it is necessary in the interests of justice that other parties be enabled to test properly the credibility of the witness; and
+- (c) it would be impracticable for other parties to test properly the credibility of the witness if those parties were not informed of the true name or address of the witness.
+
+(5) An application for leave under subsection (2)—
+
+- (a) may be made from time to time and at any stage of the proceeding; and
+- (b) must, where practicable, be made and dealt with in chambers; and
+- (c) if the application is made during a trial before a jury, must be dealt with and determined by the Judge in the absence of the jury.
+
+**Service of certificate**
+
+(6) If a Director-General of an intelligence and security agency files a certificate under [section 109A(2)](#LMS924728) in respect of any party’s witness, the Director-General must serve a copy of the certificate on the other parties, or on any lawyer acting for another party, at least 14 days before the witness is to give evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 109B: inserted, on 28 November 2023, by [section 95](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782263) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 ### Giving of evidence by anonymous witnesses
 
 <a id="DLM393947"></a>
@@ -3309,15 +3424,27 @@ The matters that a Judge or judicial officer must consider for the purposes of [
 
 <a id="DLM393958"></a>
 
-#### 120 Persons who may sign statements by assumed name
+#### 120 Persons who may sign statements by assumed name or anonymously
 
 (1) A deposition or other written statement of evidence given by an undercover Police officer may be given and signed in the name by which the officer was known during the relevant investigation.
 
-(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under [section 112](#DLM393949), or who is the subject of an anonymity order made under [section 110](#DLM393947) or [112](#DLM393949), may be given and signed by the witness using the term “witness” followed by an initial or mark.
+(1A) A deposition or other written statement of evidence given by an intelligence officer or intelligence source (within the meaning of [section 109A](#LMS924728)) may be given and signed,—
+
+- (a) in the case of an intelligence officer who has acquired an assumed name under [subpart 1](../2017/10-intelligence-and-security-act-2017.md#DLM6920942) of Part 3 of the Intelligence and Security Act 2017, in that name; or
+- (b) in any other case, using the term “witness” followed by an initial or a mark.
+
+(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under [section 112](#DLM393949), or who is the subject of an anonymity order made under [section 110](#DLM393947) or 112, may be given and signed by the witness using the term “witness” followed by an initial or mark.
 
 (3) This section overrides any contrary provision in this Act or any other enactment.
 
 1957 No 87 s 178A
+
+<details><summary>Amendment history</summary>
+
+- Section 120 heading: amended, on 28 November 2023, by [section 96(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782264) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 120(1A): inserted, on 28 November 2023, by [section 96(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782264) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM393959"></a>
 
@@ -5248,6 +5375,48 @@ The enactments specified in [Schedule 2](#DLM394558) are amended in the manner s
 
 </details>
 
+<a id="LMS924766"></a>
+
+## Part 2 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 28 November 2023, by [section 97(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782266) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924764"></a>
+
+#### 2 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 92 to 97](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782245) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 28 November 2023, by [section 97(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782266) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924765"></a>
+
+#### 3 Proceedings involving classified security information
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply to proceedings commenced on or after the commencement date.
+
+(2) To avoid doubt, subclause (1) applies to proceedings that commence on or after the commencement date, but that relate to circumstances, events, or decisions that occurred before, on, or after the commencement date.
+
+(3) Proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 28 November 2023, by [section 97(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782266) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM394553"></a>
 
 ## Schedule 1 Enactments repealed
@@ -5663,6 +5832,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 15](../2022/75-statutes-amendment-act-2022.md#LMS600097)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 93–97](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782248)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [section 14](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618388)
 
