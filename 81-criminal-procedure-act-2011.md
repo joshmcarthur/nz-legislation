@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2022
+**Version as at:** 28 November 2023
 
 **Assent:** 17 October 2011
 
@@ -237,6 +237,8 @@ In this Act, unless the context otherwise requires,—
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
 
+**evidence based on national security information** has the meaning given to it in [section 5A](#LMS274888)
+
 **formal statement** has the meaning given to it in [section 82](#DLM3360149)
 
 **hearing** includes a trial
@@ -259,6 +261,10 @@ In this Act, unless the context otherwise requires,—
 **lawyer** means a person who holds a current practising certificate as a barrister or as a barrister and solicitor under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
 **level of trial court**, in relation to a proceeding, means either the High Court or the District Court as determined under [section 71](#DLM3360135), [72](#DLM3865738), [73](#DLM3360137), or [74](#DLM3360139), as the case may be
+
+**national security information** has the meaning given to it in [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the Security Information in Proceedings Act 2022
+
+**national security interests** has the meaning given to it in [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the Security Information in Proceedings Act 2022
 
 **permanent court record** means the permanent court record referred to in [section 184](#DLM3360317)
 
@@ -305,8 +311,11 @@ and **private prosecutor** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **evidence based on national security information**: inserted, on 28 November 2023, by [section 13](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782057) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 5 **imprisonable offence**: inserted, on 1 July 2013, by [section 4](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785517) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 5 **level of trial court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5 **national security information**: inserted, on 28 November 2023, by [section 13](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782057) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 5 **national security interests**: inserted, on 28 November 2023, by [section 13](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782057) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 5 **rules of court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **rules of court**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -316,13 +325,17 @@ and **private prosecutor** has a corresponding meaning
 
 <a id="LMS274888"></a>
 
-#### 5A Transitional, savings, and related provisions
+#### 5A Interpretation: evidence based on national security information
 
-The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS220076) have effect according to their terms.
+In this Act, evidence is **evidence based on national security information** if it is not itself national security information but is any of the following:
+
+- (a) a document that contains national security information and that has been redacted to the extent necessary to prevent the disclosure of that information:
+- (b) a written summary of national security information that does not disclose that information:
+- (c) an agreed statement of the facts that the whole or part of the national security information establishes that does not disclose that information.
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 29 October 2019, by [section 28](../2018/50-courts-matters-act-2018.md#LMS104262) of the Courts Matters Act 2018 (2018 No 50).
+- Section 5A: replaced, on 28 November 2023, by [section 14](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782060) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1664,23 +1677,48 @@ If, as a result of any decision referred to in [section 134(6)](#DLM3360223), [1
 
 (2) The prosecutor or the defendant may apply to the court for a hearing (a **pre-trial admissibility hearing**) for the purposes of obtaining a pre-trial order to the effect that the evidence is admissible.
 
+(2A) Subsection (2B) applies if—
+
+- (a) the Judge-alone trial is for—
+  - (i) a category 4 offence; or
+  - (ii) a specified category 3 offence; or
+  - (iii) one of the following offences and the High Court grants leave for the application to be made:
+    - (A) a category 3 offence that is not a specified category 3 offence:
+    - (B) an offence against [section 48](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976918) of the Health and Safety at Work Act 2015; and
+- (b) either party asserts that the evidence is evidence based on national security information.
+
+(2B) If this subsection applies,—
+
+- (a) the party must notify the Solicitor-General that it intends to make the application under subsection (2); and
+- (b) the application under subsection (2) must be made to the High Court.
+
 (3) An application under subsection (2) must be made by the time prescribed by rules of court.
 
-(4) The court may grant a pre-trial admissibility hearing if the court is satisfied that—
+(4) The court may grant a pre-trial admissibility hearing if—
 
-- (a) it is more convenient to deal with the issues before the trial and—
+- (a) the court is satisfied that it is more convenient to deal with the issues before the trial and—
   - (i) the evidence raises a complex admissibility issue and the decision about whether it is admissible is likely to make a substantial difference to the overall conduct of the proceeding; or
   - (ii) the outcome of the pre-trial admissibility hearing may obviate the need for a trial; or
-- (b) the complainant or witness is particularly vulnerable and resolving the admissibility issue is in the interests of justice; or
-- (c) the trial is to be in the District Court and the evidence has been obtained under an order made, or warrant issued, by the High Court.
+- (b) the court is satisfied that the complainant or witness is particularly vulnerable and resolving the admissibility issue is in the interests of justice; or
+- (c) the trial is to be in the District Court and the evidence has been obtained under an order made, or warrant issued, by the High Court; or
+- (d) the application is an application to which subsection (2A) applies.
 
 (5) The court may grant a pre-trial admissibility hearing on any terms and subject to any conditions that the court thinks fit, and may make any order permitted under [section 80](#DLM3360144).
 
-(6) If a pre-trial admissibility hearing is granted on the ground in subsection (4)(c), that pre-trial hearing must be in the High Court.
+(6) If a pre-trial admissibility hearing is granted on the ground in subsection (4)(c) or (d), that pre-trial hearing must be in the High Court.
+
+(7) In this section, **specified category 3 offence** means a category 3 offence that—
+
+- (a) is punishable by imprisonment for life or by imprisonment for 7 years or more; or
+- (b) if committed by a body corporate, is punishable only by a fine, but that, if committed by an individual, would be punishable by imprisonment for life or by imprisonment for 7 years or more.
 
 <details><summary>Amendment history</summary>
 
-- Section 78(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 78(2A): inserted, on 28 November 2023, by [section 15(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782062) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 78(2B): inserted, on 28 November 2023, by [section 15(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782062) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 78(4): replaced, on 28 November 2023, by [section 15(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782062) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 78(6): amended, on 28 November 2023, by [section 15(3)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782062) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 78(7): inserted, on 28 November 2023, by [section 15(4)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782062) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1700,6 +1738,27 @@ If, as a result of any decision referred to in [section 134(6)](#DLM3360223), [1
 - (b) the discretion of the court at the trial to allow or exclude any evidence in accordance with any rule of law.
 
 1961 No 43 [s 344A](../1961/43-crimes-act-1961.md#DLM331446)
+
+<a id="LMS925571"></a>
+
+#### 79A Pre-trial admissibility hearing: national security information
+
+(1) This section applies in relation to a pre-trial admissibility hearing under [section 79](#DLM3360143) if the application for the hearing is an application to which [section 78(2A)](#DLM3360141) applies.
+
+(2) The hearing is a specified proceeding for the purposes of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784) in respect of which the special procedures in [Part 2](../2022/71-security-information-in-proceedings-act-2022.md#LMS417903) of that Act apply.
+
+(3) The High Court may make an order under [section 79(2)](#DLM3360143) that evidence based on national security information is admissible only if satisfied that—
+
+- (a) the requirements of [section 79](#DLM3360143) are met; and
+- (b) the national security interests that would be likely to be prejudiced by fully disclosing the national security information will be adequately protected.
+
+(4) Nothing in this section affects the discretion of the court to make any additional orders it thinks fit to protect the confidentiality of national security information (for example, an order under [section 197](#DLM3360340) (power to clear court) or [205](#DLM3360354) (court may suppress evidence and submissions)).
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 28 November 2023, by [section 16](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782064) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM3360144"></a>
 
@@ -1776,12 +1835,19 @@ A formal statement filed under [section 85](#DLM2568006) is to be treated as evi
 
 <a id="DLM2568010"></a>
 
-#### 84 Persons who may give evidence under assumed name
+#### 84 Persons who may give evidence under assumed name or anonymously
 
 (1) An undercover Police officer (within the meaning of [section 108](../2006/69-evidence-act-2006.md#DLM393943) of the Evidence Act 2006)—
 
 - (a) may make a formal statement in the name by which the officer was known during the relevant investigation; and
 - (b) may authenticate that statement, or any record of evidence prepared under [section 99](#DLM2568024), in that name.
+
+(1A) An intelligence officer or intelligence source (as those terms are defined in [section 109A](../2006/69-evidence-act-2006.md#LMS924728) of the Evidence Act 2006)—
+
+- (a) may make a formal statement,—
+  - (i) in the case of an intelligence officer who has acquired an assumed identity under [subpart 1](../2017/10-intelligence-and-security-act-2017.md#DLM6920942) of Part 3 of the Intelligence and Security Act 2017, in the name of their assumed identity; or
+  - (ii) in any other case, using the term “witness” followed by an initial or a mark; and
+- (b) may authenticate that statement, or any record of evidence prepared under [section 99](../2006/69-evidence-act-2006.md#DLM393930), in that name or manner.
 
 (2) A witness who is the subject of an application for an anonymity order made under [section 110](../2006/69-evidence-act-2006.md#DLM393947) or [112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006, or who is the subject of an anonymity order made under either of those sections,—
 
@@ -1791,6 +1857,13 @@ A formal statement filed under [section 85](#DLM2568006) is to be treated as evi
 (3) This section overrides any contrary provision in this subpart.
 
 1957 No 87 [s 173](../1957/87-summary-proceedings-act-1957.md#DLM313574)
+
+<details><summary>Amendment history</summary>
+
+- Section 84 heading: amended, on 28 November 2023, by [section 17(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782065) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 84(1A): inserted, on 28 November 2023, by [section 17(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782065) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM2568006"></a>
 
@@ -1873,20 +1946,34 @@ At the trial callover hearing an unrepresented defendant must, if the matter is 
 
 (2) An application under subsection (1) must be made within the time prescribed by rules of court.
 
-(3) The requirement under subsection (1) to apply to the court is subject to [section 91(b)](#DLM2568013).
+(3) The requirement under subsection (1) to apply to the court is subject to [section 91(3)](#DLM2568013).
 
 1957 No 87 [s 178](../1957/87-summary-proceedings-act-1957.md#DLM313598)
 
+<details><summary>Amendment history</summary>
+
+- Section 90(3): amended, on 28 November 2023, by [section 18](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782066) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM2568013"></a>
 
-#### 91 Application for leave to question undercover Police officer's identity must be dealt with by High Court
+#### 91 Application for leave to question identity of undercover Police officer or intelligence witness to be determined by High Court
 
-If the defendant wishes to apply, under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006, for leave to put any questions relating to the identity of a witness called by the prosecutor who is an undercover Police officer,—
+(1) This section applies if the defendant wishes to apply,—
 
-- (a) that application must be made at the same time as the application is made for an oral evidence order allowing the oral examination of the person to whom those questions are proposed to be put; and
-- (b) both applications must be determined by a High Court Judge.
+- (a) under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006, for leave to put any questions relating to the identity of a witness called by the prosecutor who is an undercover Police officer; or
+- (b) under [section 109B(2)](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006, for leave to put any questions relating to the identity of a witness called by the prosecutor who is an intelligence officer or an intelligence source.
 
-1957 No 87 [s 179](../1957/87-summary-proceedings-act-1957.md#DLM313703)
+(2) The application must be made at the same time as the application is made for an oral evidence order allowing the oral examination of the person to whom those questions are proposed to be put.
+
+(3) Both the application referred to in subsection (1) and the application for an oral evidence order must be determined by a High Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 91: replaced, on 28 November 2023, by [section 19](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782068) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 ### Oral evidence orders
 
@@ -1934,16 +2021,23 @@ If the defendant wishes to apply, under [section 109(1)(d)](../2006/69-evidence-
 
 <a id="DLM2568019"></a>
 
-#### 94 Withdrawal of charge if oral evidence order made for examination of undercover Police officer
+#### 94 Withdrawal of charge if oral evidence order made for examination of undercover Police officer or intelligence witness
 
 (1) Despite [section 146](#DLM3360236), the prosecutor may withdraw a charge without the leave of the court if—
 
 - (a) an oral evidence order is made under [section 92](#DLM2568016) allowing the oral examination of a prosecution witness; and
-- (b) leave is granted to the defendant, on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006, to put any question to that witness relating to the identity of that witness or of another prosecution witness.
+- (b) leave is granted to the defendant, on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) or [109B(2)](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006, to put any question to that witness relating to the identity of that witness or of another prosecution witness.
 
 (2) The withdrawal of a charge is not a bar to any other proceedings in the same matter.
 
 1957 No 87 [s 158](../1957/87-summary-proceedings-act-1957.md#DLM313188)
+
+<details><summary>Amendment history</summary>
+
+- Section 94 heading: amended, on 28 November 2023, by [section 20(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782069) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 94(1)(b): amended, on 28 November 2023, by [section 20(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782069) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 ### Procedure for taking oral evidence
 
@@ -2060,6 +2154,16 @@ If an oral evidence order is made, [subpart 5](../2006/69-evidence-act-2006.md#D
 
 (2) The prosecutor or the defendant may apply to the court for a pre-trial order to the effect that the evidence is admissible.
 
+(2A) Subsection (2B) applies to an application if—
+
+- (a) it relates to a jury trial for—
+  - (i) a category 4 offence; or
+  - (ii) a specified category 3 offence; or
+  - (iii) any other category 3 offence and the High Court grants leave for the application to be made; and
+- (b) either party asserts that evidence to which the application relates is evidence based on national security information.
+
+(2B) If this subsection applies, the party must notify the Solicitor-General that it intends to make the application under subsection (2).
+
 (3) An application under subsection (2) must be made by the time prescribed by rules of court.
 
 (4) The court must give each party an opportunity to be heard in respect of the application before deciding whether or not to make the order.
@@ -2071,9 +2175,47 @@ If an oral evidence order is made, [subpart 5](../2006/69-evidence-act-2006.md#D
 - (a) the right of the prosecutor or the defendant to seek to adduce evidence that he or she claims is admissible during the trial; or
 - (b) the discretion of the court at the trial to allow or exclude any evidence in accordance with any rule of law.
 
-(7) If the evidence has been obtained under an order made, or a warrant issued, by the High Court, the application must be made to the High Court.
+(7) The application must be made to the High Court if—
+
+- (a) the evidence has been obtained under an order made, or a warrant issued, by the High Court; or
+- (b) it is an application to which subsection (2A) applies.
+
+(8) In this section, **specified category 3 offence** means a category 3 offence that—
+
+- (a) is punishable by imprisonment for life or by imprisonment for 7 years or more; or
+- (b) if committed by a body corporate, is punishable only by a fine, but that, if committed by an individual, would be punishable by imprisonment for life or by imprisonment for 7 years or more.
 
 1961 No 43 [s 344A](../1961/43-crimes-act-1961.md#DLM331446)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(2A): inserted, on 28 November 2023, by [section 21(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782071) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 101(2B): inserted, on 28 November 2023, by [section 21(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782071) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 101(7): replaced, on 28 November 2023, by [section 21(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782071) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 101(8): inserted, on 28 November 2023, by [section 21(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782071) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925642"></a>
+
+#### 101A National security information: pre-trial hearing and order
+
+(1) This section applies in relation to a hearing of an application for a pre-trial order if the application is an application referred to in [section 101(2A)(b)](#DLM3360164).
+
+(2) The hearing is a specified proceeding for the purposes of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784) in respect of which the special procedures in [Part 2](../2022/71-security-information-in-proceedings-act-2022.md#LMS417903) of that Act apply.
+
+(3) The High Court may make an order under [section 101(5)](#DLM3360164) that evidence that is based on national security information is admissible only if satisfied that—
+
+- (a) the requirements of [section 101](#DLM3360164) are met; and
+- (b) the national security interests that would be likely to be prejudiced by fully disclosing the national security information will be adequately protected.
+
+(4) Nothing in this section affects the discretion of the court to make any additional orders it thinks fit to protect the confidentiality of national security information (for example, an order under [section 197](#DLM3360340) (power to clear court) or [205](#DLM3360354) (court may suppress evidence and submissions)).
+
+<details><summary>Amendment history</summary>
+
+- Section 101A: inserted, on 28 November 2023, by [section 22](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782073) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 ### Trial before Judge alone may be ordered
 
@@ -2287,11 +2429,17 @@ On a charge of murder, the jury—
 
 #### 112 Court must dismiss charge in certain cases
 
-(1) Where, on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006, leave is granted to the defendant to put any question relating to the identity of a witness called by the prosecutor, the prosecutor may inform the court that the prosecution does not intend to proceed with the charge.
+(1) Where, on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) or [109B(2)](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006, leave is granted to the defendant to put any question relating to the identity of a witness called by the prosecutor, the prosecutor may inform the court that the prosecution does not intend to proceed with the charge.
 
 (2) In a case described in subsection (1), the court must dismiss the charge under [section 147](#DLM3360237).
 
 1961 No 43 [s 369A](../1961/43-crimes-act-1961.md#DLM331754)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1): amended, on 28 November 2023, by [section 23](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782074) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 ### Witnesses
 
@@ -2317,6 +2465,56 @@ On a charge of murder, the jury—
 - (b) if it is of the opinion that it would be in the interests of justice to do so, on the application of the defendant, discharge the jury and postpone the trial.
 
 1961 No 43 [s 368](../1961/43-crimes-act-1961.md#DLM331751)
+
+### Evidence based on national security information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2023, by [section 24](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782078) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925686"></a>
+
+#### 113A National security information: admissibility hearing in course of trial
+
+(1) This section applies if—
+
+- (a) the proceedings are for—
+  - (i) a category 4 offence; or
+  - (ii) a specified category 3 offence; or
+  - (iii) 1 or more of the following offences and the High Court grants leave for the application to be made:
+    - (A) a category 3 offence that is not a specified category 3 offence:
+    - (B) an offence against [section 48](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976918) of the Health and Safety at Work Act 2015; and
+- (b) either party asserts that evidence that it or the other party wishes to adduce, during the trial, is evidence based on national security information.
+
+(2) The party may apply to the High Court for an order to the effect that the evidence is admissible.
+
+(3) The party must notify the Solicitor-General that it intends to make the application before the application is made.
+
+(4) The High Court must give each party an opportunity to be heard in respect of the application before deciding whether to make the order.
+
+(5) The hearing of the application is a specified proceeding for the purposes of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784) in respect of which the special procedures in [Part 2](../2022/71-security-information-in-proceedings-act-2022.md#LMS417903) of that Act apply.
+
+(6) The High Court may order that the evidence based on national security information is admissible if the court is satisfied that—
+
+- (a) the evidence is admissible; and
+- (b) the national security interests that would be likely to be prejudiced by fully disclosing the national security information will be adequately protected.
+
+(7) The court may make an order under this section on any terms and subject to any conditions that the court thinks fit.
+
+(8) Nothing in this section affects the discretion of the court to make any additional orders it thinks fit to protect the confidentiality of national security information (for example, an order under [section 197](#DLM3360340) (power to clear court) or [205](#DLM3360354) (court may suppress evidence and submissions)).
+
+(9) In this section, **specified category 3 offence** means a category 3 offence that—
+
+- (a) is punishable by imprisonment for life or by imprisonment for 7 years or more; or
+- (b) if committed by a body corporate, is punishable only by a fine, but that, if committed by an individual, would be punishable by imprisonment for life or by imprisonment for 7 years or more.
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 28 November 2023, by [section 24](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782078) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM3360198"></a>
 
@@ -2976,7 +3174,7 @@ Every person who is a party to any offence may be convicted either on a charge t
 
 <a id="DLM3360236"></a>
 
-#### 146 Withdrawal of charge
+#### 146 Withdrawal of charge generally
 
 (1) The prosecutor may, with the leave of the court, withdraw a charge before the trial.
 
@@ -2988,13 +3186,33 @@ Every person who is a party to any offence may be convicted either on a charge t
 
 <details><summary>Amendment history</summary>
 
+- Section 146 heading: amended, on 28 November 2023, by [section 25](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782079) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 146(3): inserted, on 1 March 2017, by [section 6](../2016/61-criminal-procedure-amendment-act-2016.md#DLM6944310) of the Criminal Procedure Amendment Act 2016 (2016 No 61).
+
+</details>
+
+<a id="LMS925668"></a>
+
+#### 146A Withdrawal of charge due to risk to national security interests
+
+(1) A prosecutor conducting a public prosecution may withdraw a charge before the trial, without the leave of the court, if—
+
+- (a) the High Court (or, on appeal, the Court of Appeal or the Supreme Court) makes an order under [section 29](../2008/38-criminal-disclosure-act-2008.md#DLM1378885) or [30](../2008/38-criminal-disclosure-act-2008.md#DLM1378887) of the Criminal Disclosure Act 2008 requiring disclosure of information to the defendant in the proceedings; and
+- (b) the prosecutor is satisfied that the disclosure of the information would be likely to prejudice national security interests.
+
+(2) The withdrawal of a charge under this section is not a bar to any other proceeding in the same matter.
+
+(3) Nothing in this section prevents a charge from being withdrawn before the trial under [section 192](#DLM3360325) as an alternative to withdrawal under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 146A: inserted, on 28 November 2023, by [section 26](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782081) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
 <a id="DLM3360237"></a>
 
-#### 147 Dismissal of charge
+#### 147 Dismissal of charge generally
 
 (1) The court may dismiss a charge at any time before or during the trial, but before the defendant is found guilty or not guilty, or enters a plea of guilty.
 
@@ -3015,6 +3233,29 @@ Every person who is a party to any offence may be convicted either on a charge t
 (7) Nothing in this section affects the power of the court to convict and discharge any person.
 
 1961 No 43 [s 347](../1961/43-crimes-act-1961.md#DLM331477)
+
+<details><summary>Amendment history</summary>
+
+- Section 147 heading: amended, on 28 November 2023, by [section 27](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782082) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925674"></a>
+
+#### 147A Dismissal of charge when information withheld due to risk to national security interests
+
+(1) Without limiting [section 147](#DLM3360237), a court may dismiss a charge under that section if—
+
+- (a) the High Court (or, on appeal, the Court of Appeal or Supreme Court) refuses to make a relevant order because it is satisfied that disclosure of the information concerned would prejudice national security interests; and
+- (b) the court is satisfied that withholding the information creates a real risk of prejudice to a fair trial.
+
+(2) In this section, **relevant order** means an order under [section 29](../2008/38-criminal-disclosure-act-2008.md#DLM1378885) or [30](../2008/38-criminal-disclosure-act-2008.md#DLM1378887) of the Criminal Disclosure Act 2008 requiring disclosure of information to a defendant in proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 147A: inserted, on 28 November 2023, by [section 28](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782085) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM3360238"></a>
 
@@ -4744,7 +4985,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - (b) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (which relates to the cross-examination of a complainant):
 - (ba) granting or refusing to grant an application for a direction under [section 106F](../2006/69-evidence-act-2006.md#LMS805382) of the Evidence Act 2006 in respect of a notification under [section 106D](../2006/69-evidence-act-2006.md#LMS805380) of that Act that cross-examination evidence is to be given by video record made before trial:
 - (bb) granting or refusing to grant an application under [section 106H](../2006/69-evidence-act-2006.md#LMS805384) of the Evidence Act 2006 for further cross-examination of a sexual case complainant or propensity witness all of whose evidence has been or is to be given by video record made before trial:
-- (c) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (which relates to the identity of a witness):
+- (c) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) or [109B(2)](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006 (which relates to the identity of a witness):
 - (ca) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (d) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
 
@@ -4755,6 +4996,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - Section 215(1): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 215(2)(ba): inserted, on 21 December 2022, by [section 49](../2021/60-sexual-violence-legislation-act-2021.md#LMS268351) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 215(2)(bb): inserted, on 21 December 2022, by [section 49](../2021/60-sexual-violence-legislation-act-2021.md#LMS268351) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 215(2)(c): amended, on 28 November 2023, by [section 29](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782086) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 215(2)(ca): inserted, on 24 October 2019, by [section 31](../2019/56-statutes-amendment-act-2019.md#LMS58929) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -4791,7 +5033,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - (i) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (relating to the cross-examination of a complainant):
 - (ia) granting or refusing to grant an application for a direction under [section 106F](../2006/69-evidence-act-2006.md#LMS805382) of the Evidence Act 2006 in respect of a notification under [section 106D](../2006/69-evidence-act-2006.md#LMS805380) of that Act that cross-examination evidence is to be given by video record made before trial:
 - (ib) granting or refusing to grant an application under [section 106H](../2006/69-evidence-act-2006.md#LMS805384) of the Evidence Act 2006 for further cross-examination of a sexual case complainant or propensity witness all of whose evidence has been or is to be given by video record made before trial:
-- (j) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (relating to the identity of a witness):
+- (j) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) or [109B(2)](../2006/69-evidence-act-2006.md#LMS924729) of the Evidence Act 2006 (relating to the identity of a witness):
 - (ja) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (k) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
 
@@ -4801,6 +5043,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 
 - Section 217(2)(ia): inserted, on 21 December 2022, by [section 50](../2021/60-sexual-violence-legislation-act-2021.md#LMS268352) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 217(2)(ib): inserted, on 21 December 2022, by [section 50](../2021/60-sexual-violence-legislation-act-2021.md#LMS268352) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 217(2)(j): amended, on 28 November 2023, by [section 30](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782087) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 217(2)(ja): inserted, on 8 January 2017, by [section 38(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488765) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
@@ -8216,11 +8459,12 @@ OIC SR 2013/162 2013-07-01
 
 ## Schedule 1AA Transitional, savings, and related provisions
 
-[ss 5A](#LMS274888), [7A](#LMS220044)
+[s 7A](#LMS220044)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA: inserted, on 1 July 2019, by [section 48](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158726) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule 1AA heading: amended, on 28 November 2023, by [section 31(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782088) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -8341,6 +8585,46 @@ A declaration containing the statement required by [section 82(1)(b)](#DLM336014
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 21 December 2021, by [section 52](../2021/60-sexual-violence-legislation-act-2021.md#LMS268354) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS925814"></a>
+
+## Part 4 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 28 November 2023, by [section 31(2)(b)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782088) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925812"></a>
+
+#### 6 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 12 to 31](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782050) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 28 November 2023, by [section 31(2)(b)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782088) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925813"></a>
+
+#### 7 Proceedings affected by amendments
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply only to proceedings commenced on or after the commencement date.
+
+(2) Proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if those amendments had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 28 November 2023, by [section 31(2)(b)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782088) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -17808,6 +18092,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2023 No 22): [sections 13–31](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371563)
 
 Three Strikes Legislation Repeal Act 2022 (2022 No 40): [section 14](../2022/40-three-strikes-legislation-repeal-act-2022.md#LMS560010)
 
