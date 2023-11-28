@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Outer Space and High-altitude Activities Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 28 November 2023
 
 **Assent:** 10 July 2017
 
@@ -1038,7 +1038,7 @@ A person must not operate a launch facility in New Zealand unless the person has
 - (a) the reasons for the decision (except to the extent that the Prime Minister considers that providing reasons would involve a disclosure of information that would be likely to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand); and
 - (b) the review procedure available in relation to the certificate under [section 56](#DLM6966504).
 
-(5) A certificate issued under subsection (3) is (subject only to [section 56](#DLM6966504)) conclusive evidence of the matters stated in it, and the advice given by an intelligence and security agency to the Minister, a security Minister, or the Prime Minister must not be challenged, reviewed, or called into question in any court.
+(5) *\[Repealed\]*
 
 (6) For the purposes of this section, the **responsible Ministers** are—
 
@@ -1047,6 +1047,12 @@ A person must not operate a launch facility in New Zealand unless the person has
 - (c) the Minister responsible for the administration of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972); and
 - (d) the Minister of Foreign Affairs; and
 - (e) any other Minister that the Prime Minister thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(5): repealed, on 28 November 2023, by [section 102](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782273) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM6966504"></a>
 
@@ -1914,6 +1920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [section 102](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782273)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
