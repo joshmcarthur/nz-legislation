@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2023
+**Version as at:** 28 November 2023
 
 **Assent:** 19 August 2000
 
@@ -7060,12 +7060,18 @@ the whole or any part, as the case may require, of any such wages or other money
 
 (2) Subsection (1) is subject to—
 
-- (a) [sections 177](#DLM60963) and [178](#DLM60965) (which allow for the referral or removal of certain matters to the Employment Court); and
+- (a) [sections 177](#DLM60963), [178](#DLM60965), and [178AA](#LMS925245) (which provide for the referral or removal of certain matters to the Employment Court); and
 - (b) any right to have the matter heard by the court under [section 179](#DLM60967).
 
 (3) Subject to any rights of appeal under this Act, the court has full and exclusive jurisdiction to deal with all actions for the recovery of penalties under this Act for a breach of any other provision of this Act for which a penalty in the court is provided in the particular provision.
 
 1991 No 22 s 51
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2)(a): amended, on 28 November 2023, by [section 88](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782239) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM6803043"></a>
 
@@ -9226,7 +9232,7 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 <a id="DLM60965"></a>
 
-#### 178 Removal to court
+#### 178 Removal to court generally
 
 (1) The Authority may, on its own motion or on the application of a party to a matter, order the removal of the matter, or any part of it, to the court to hear and determine the matter without the Authority investigating it.
 
@@ -9252,9 +9258,22 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 <details><summary>Amendment history</summary>
 
+- Section 178 heading: amended, on 28 November 2023, by [section 89](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782240) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 178(1): substituted, on 1 April 2011, by [section 34(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172559) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 178(3): amended, on 1 April 2011, by [section 34(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172559) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 178(6): added, on 1 December 2004, by [section 58](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316457) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+<a id="LMS925245"></a>
+
+#### 178AA Removal to court of proceeding involving national security information
+
+If the Attorney-General gives written notice to the Authority that the Crown intends to make an SI application (under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the Security Information in Proceedings Act 2022) in connection with proceedings before the Authority, [section 44](../2022/71-security-information-in-proceedings-act-2022.md#LMS417919) of that Act applies as if a reference in that section to the District Court were a reference to the Authority and a reference to the High Court were a reference to the Employment Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 178AA: inserted, on 28 November 2023, by [section 90](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782242) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -9502,7 +9521,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 - (b) to hear and determine actions for the recovery of penalties under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the court):
 - (c) to hear and determine questions of law referred to it by the Authority under [section 177](#DLM60963):
 - (d) to hear and determine applications for leave to have matters before the Authority removed into the court under [section 178(3)](#DLM60965):
-- (e) to hear and determine matters removed into the court under [section 178](#DLM60965):
+- (e) to hear and determine matters removed into the court under [section 178](#DLM60965) or [178AA](#LMS925245):
 - (f) to hear and determine, under [section 6(5)](#DLM58619), any question whether any person is to be declared to be—
   - (i) an employee within the meaning of this Act; or
   - (ii) a worker or employee within the meaning of any of the Acts referred to in [section 223(1)](#DLM61444):
@@ -9524,6 +9543,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 
 <details><summary>Amendment history</summary>
 
+- Section 187(1)(e): amended, on 28 November 2023, by [section 91](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782243) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 187(1)(ga): inserted, on 1 April 2016, by [section 23](../2016/9-employment-relations-amendment-act-2016.md#DLM6774208) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 187(1)(ka): inserted, on 1 March 2017, by [section 5](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944133) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 187(1)(m): amended, on 30 December 2022, by [section 105](../2022/52-screen-industry-workers-act-2022.md#LMS310139) of the Screen Industry Workers Act 2022 (2022 No 52).
@@ -14423,6 +14443,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577468) (2023 No 28)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 88–91](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782239)
 
 Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
