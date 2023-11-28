@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 28 November 2023
 
 **Assent:** 21 June 2005
 
@@ -95,7 +95,7 @@ This Act is the Overseas Investment Act 2005.
 - (c) [Part 3](#LMS358413) contains the management regime for certain risks, such as national security and public order risks, for transactions by overseas persons, and is organised as follows:
   - (i) [subpart 1](#LMS358449) provides for the review of call-in transactions:
   - (ii) [subpart 2](#LMS358763) sets out the details of the risk management actions that may be taken to manage certain risks: direction orders, prohibition orders, disposal orders, and statutory management:
-  - (iii) [subpart 3](#LMS359056) deals with the protection of classified information:
+  - (iii) [subpart 3](#LMS359056) deals with the protection of classified security information:
   - (iv) [subpart 4](#LMS359906) relates to regulations and other miscellaneous matters.
 
 (2) This Act replaces the Overseas Investment Act 1973 and the Overseas Investment Regulations 1995.
@@ -107,6 +107,7 @@ This Act is the Overseas Investment Act 2005.
 - Section 4(1)(b)(iv): amended, on 22 October 2018, by [section 7(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512925) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 4(1)(b)(vii): amended, on 22 October 2018, by [section 7(2)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512925) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 4(1)(c): inserted, on 16 June 2020, by [section 5](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342296) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 4(1)(c)(iii): amended, on 28 November 2023, by [section 33](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782092) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -147,6 +148,8 @@ This Act is the Overseas Investment Act 2005.
 - (a) an overseas investment in sensitive land:
 - (b) an overseas investment in significant business assets:
 - (c) an overseas investment in fishing quota
+
+**classified security information** has the meaning set out in [section 114](#LMS359060)
 
 **Commission** means the Overseas Investment Commission
 
@@ -566,6 +569,7 @@ and references to other ownership or control interests (for example, of 10% or m
 - Section 6(1) **25% or more subsidiary**: repealed, on 16 June 2020, by [section 6(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **benefit to New Zealand test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **call-in transaction**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 6(1) **classified security information**: inserted, on 28 November 2023, by [section 34](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782095) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 6(1) **commitment to reside in New Zealand test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **control rights**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **conveyancing services**: inserted, on 22 October 2018, by [section 8(2)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
@@ -4891,68 +4895,69 @@ The Minister may only make a disposal order or a recommendation that a person be
 
 <a id="LMS359056"></a>
 
-### Subpart 3 Protection of classified information
+### Subpart 3 Protection of classified security information
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Subpart 3: replaced, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
 <a id="LMS359058"></a>
 
-#### 113 Application of subpart
+#### 113 Proceedings involving classified security information
 
-This subpart applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to the administration or enforcement of this Act.
+(1) This section applies to any civil proceedings (including public law and judicial review proceedings) in a court relating to the administration or enforcement of this Act.
+
+(2) If the Crown proposes to present classified security information in proceedings, the Attorney-General must—
+
+- (a) make an application to an authorised court under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the 2022 Act for a security information order to protect the confidentiality of the information to be given as evidence in the proceedings; and
+- (b) submit to the court the certification described in [section 114(1)(b)](#LMS359060).
+
+(3) If the classified security information is also national security information, the Crown may submit with the application and certification referred to in subsection (2) an NSI certificate under [section 41](../2022/71-security-information-in-proceedings-act-2022.md#LMS460394) of the 2022 Act and seek a security information order as set out in [section 36(3)](../2022/71-security-information-in-proceedings-act-2022.md#LMS498659) of that Act (under which the types of orders available to the court are limited).
+
+(4) In this section,—
+
+**2022 Act** means the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784)
+
+**authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings set out in [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the 2022 Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 113: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 113: replaced, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
 <a id="LMS359060"></a>
 
-#### 114 Classified security information and other terms defined
+#### 114 Meaning of classified security information
 
-(1) In this subpart, **classified security information** means information—
+(1) In this Act, **classified security information** means information—
 
-- (a) that is relevant to any proceedings in a court that relate to the administration or enforcement of this Act (or to any intended proceedings); and
-- (b) that is held by an agency listed in [section 126(2)](#LMS359908); and
-- (c) that the head of the agency, in the case of information held by an intelligence or security agency, or the Attorney-General, in the case of information held by any other agency, certifies in writing cannot be disclosed except to the extent provided in this subpart because, in the opinion of the head of the agency or the Attorney-General (as applicable),—
+- (a) that is held by an agency listed in [section 126(2)](#LMS359908); and
+- (b) that the head of the agency (in the case of information held by an intelligence or security agency) or the Attorney-General (in the case of information held by any other agency) certifies in writing cannot be disclosed (except as authorised by or under an Act or other rule of law) because, in the opinion of the head of the agency or the Attorney-General (as applicable),—
   - (i) the information is information of a kind specified in subsection (2); and
   - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
 
-(2) Information falls within subsection (1)(c)(i) if it—
+(2) Information falls within subsection (1)(b)(i) if it—
 
-- (a) might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency; or
+- (a) might lead to the identification of, or provide details of,—
+  - (i) the source of the information; or
+  - (ii) the nature, content, or scope of the information; or
+  - (iii) the nature or type of the assistance or operational methods available to the agency; or
 - (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in relation to any of the functions of the agency; or
-- (c) has been provided to the agency by the Government of another country or by an agency of the Government of another country or by an international organisation, and is information that cannot be disclosed by the agency because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
+- (c) has been provided to the agency by the Government of another country or by an agency of such a Government or by an international organisation, and is information that cannot be disclosed by the agency because the Government, agency, or organisation that provided the information will not consent to the disclosure.
 
-(3) Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
+(3) Disclosure of information falls within subsection (1)(b)(ii) if the disclosure would be likely—
 
 - (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
-- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or by an agency of such a Government or by any international organisation; or
+- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences and the right to a fair trial; or
 - (d) to endanger the safety of any person.
-
-(4) In this subpart,—
-
-**intended party** has the meaning set out in [section 117(1)(a)(i)](#LMS359069)
-
-**intended proceedings** means the proceedings that an intended party intends to commence as notified under [section 117(1)(a)(ii)](#LMS359069)
-
-**non-Crown party**, in relation to proceedings, means a person (other than the Crown) that is a party to the proceedings
-
-**representative** includes a barrister or solicitor engaged to act on behalf of a party
-
-**special advocate** means a person appointed under [section 118(2)](#LMS359074).
-
-2013 No 91 [s 102](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178175)
 
 <details><summary>Amendment history</summary>
 
-- Section 114: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 114: replaced, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -4960,263 +4965,133 @@ This subpart applies to any civil proceedings (including public law and judicial
 
 #### 115 Obligation to provide court with access to classified security information
 
-(1) The Crown must, after proceedings are commenced, provide the court with access to the classified security information that is relevant to those proceedings.
-
-(2) If a special advocate is appointed before proceedings are commenced, the Crown must provide the court with access to the classified security information that is relevant to the intended proceedings.
-
-(3) The court must keep confidential and must not disclose any information provided as classified security information, even if it considers that the information does not meet the criteria set out in [section 114(2) and (3)](#LMS359060), unless the head of the agency (in the case of information held by an intelligence or security agency) or the Attorney-General (in the case of information held by any other agency) consents to its release.
-
-(4) Subsection (3) applies both during and after completion of the proceedings.
-
-2013 No 91 [s 103](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626129)
-
 <details><summary>Amendment history</summary>
 
-- Section 115: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 115: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359064"></a>
 
 #### 116 Court orders
 
-(1) The court may, in order to comply with [section 115(3)](#LMS359062), make 1 or more of the following orders:
-
-- (a) an order forbidding publication of any report or account of the whole or any part of the evidence adduced or the submissions made in the proceedings:
-- (b) an order forbidding the publication of the name of any witness or witnesses, or any name or particulars likely to lead to the identification of any witness or witnesses:
-- (c) an order forbidding the publication of classified security information or information about classified security information:
-- (d) an order excluding any person from the whole or any part of the court's proceedings, including—
-  - (i) the non-Crown party or the non-Crown party's representative; or
-  - (ii) staff of the court.
-
-(2) An order made under subsection (1)—
-
-- (a) may be made for a limited period or permanently; and
-- (b) if it is made for a limited period, may be renewed for a further period or periods by the court; and
-- (c) if it is made permanently, may be reviewed by the court at any time.
-
-2013 No 91 [s 104](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626130)
-
 <details><summary>Amendment history</summary>
 
-- Section 116: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 116: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359069"></a>
 
 #### 117 Appointment of special advocate
 
-(1) This section applies if—
-
-- (a) it appears to a court that—
-  - (i) a person (the **intended party**) is or may be entitled to commence proceedings to which this subpart will or may apply but it is necessary for a special advocate to be appointed before the proceedings can be commenced; and
-  - (ii) the intended party has notified the Crown that the party intends to commence those proceedings and that the party will apply for the appointment of a special advocate; or
-- (b) proceedings have been commenced and information presented, or proposed to be presented, in those proceedings includes classified security information; or
-- (c) proceedings have been commenced but the non-Crown party’s claim cannot be fully particularised without the non-Crown party being able to consider classified security information.
-
-(2) The court may, on the application of an intended party or a non-Crown party, appoint a barrister or solicitor as a special advocate to represent the intended party’s or the non-Crown party's interests on the terms that the court may direct if the court is satisfied that it is necessary to do so in order to ensure either or both of the following:
-
-- (a) that the intended party can properly prepare and commence proceedings:
-- (b) that a fair hearing will occur.
-
-(3) The court must, before appointing a person as a special advocate, be satisfied that the person—
-
-- (a) holds an appropriate security clearance that allows the person to see information that is or may be classified security information; and
-- (b) is suitably qualified and experienced to fulfil the role of a special advocate.
-
-(4) A special advocate appointed to represent an intended party may, after the proceedings are commenced, continue to act as the special advocate on behalf of that person (as a non-Crown party), subject to the terms that the court may direct.
-
-(5) The court may make directions as to the terms of the appointment, and on the matters referred to in [sections 120](#LMS359078) and [121(3)](#LMS359080), before or after the proceedings are commenced.
-
-(6) The appointment of a special advocate does not create an obligation requiring the intended party to commence proceedings.
-
-(7) The agency to which the proceedings or intended proceedings relate must meet the actual and reasonable costs of a special advocate on a basis—
-
-- (a) agreed between the special advocate and the head of the agency (in the case of an intelligence or security agency) or the Attorney-General (in the case of any other agency); or
-- (b) determined by the court (in default of agreement).
-
-2013 No 91 [s 105](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626131)
-
 <details><summary>Amendment history</summary>
 
-- Section 117: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 117: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359074"></a>
 
 #### 118 Nomination of person for appointment
 
-(1) Each of the following may nominate a barrister or solicitor to be appointed as the special advocate:
-
-- (a) the Crown:
-- (b) the intended party or the non-Crown party (as the case may be).
-
-(2) The court may appoint a person nominated under subsection (1) or another person.
-
-2013 No 91 [s 106](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626133)
-
 <details><summary>Amendment history</summary>
 
-- Section 118: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 118: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359076"></a>
 
 #### 119 Role of special advocates
 
-(1) The role of a special advocate is to represent an intended party or a non-Crown party.
-
-(2) In particular, a special advocate may—
-
-- (a) prepare and commence proceedings on behalf of the person:
-- (b) examine and cross-examine witnesses:
-- (c) make oral and written submissions to the court:
-- (d) assist in the settlement of the proceedings.
-
-(3) At all times, a special advocate must act in accordance with his or her duties as an officer of the High Court.
-
-(4) A special advocate must keep confidential and must not disclose classified security information, except as expressly provided or authorised under this Act.
-
-2013 No 91 [s 107](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626134)
-
 <details><summary>Amendment history</summary>
 
-- Section 119: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 119: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359078"></a>
 
 #### 120 Court may provide access to classified security information to special advocate
 
-(1) A special advocate may, before or after the commencement of proceedings, apply to the court for access to the classified security information.
-
-(2) The court may provide access to the classified security information to the special advocate on the terms that the court may direct.
-
-2013 No 91 [s 108](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626135)
-
 <details><summary>Amendment history</summary>
 
-- Section 120: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 120: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359080"></a>
 
 #### 121 Communication between special advocate and other persons
 
-(1) A special advocate may communicate with the relevant party or the relevant party's representative on an unlimited basis until the special advocate has been provided with access to the classified security information.
-
-(2) After the special advocate has been given access to the classified security information, he or she must not communicate with any person about any matter connected with the classified security information except in accordance with this section.
-
-(3) A special advocate who, after having been given access to the classified security information, wishes to communicate with the relevant party, the relevant party's representative, or any other person not referred to in subsection (4) may do so on the terms that the court may direct.
-
-(4) A special advocate may, without the approval of the court, communicate about any matter connected with the classified security information with—
-
-- (a) the court:
-- (b) the Crown’s security-cleared representative:
-- (c) the Attorney-General:
-- (d) the head of the agency to which the proceedings relate, or the agency’s security-cleared representative.
-
-(5) In this section, **relevant party** means the intended party or non-Crown party.
-
-2013 No 91 [s 109](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626136)
-
 <details><summary>Amendment history</summary>
 
-- Section 121: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 121: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359082"></a>
 
 #### 122 Protection of special advocates from liability
 
-(1) To the extent that a special advocate is acting in accordance with the requirements of this Act, the special advocate is not guilty of—
-
-- (a) misconduct within the meaning of [section 7](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705) or [9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006; or
-- (b) unsatisfactory conduct within the meaning of [section 12](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712) of that Act.
-
-(2) This subpart applies despite the requirements of any practice rules made and approved under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
-
-(3) No person is personally liable for any act done or omitted to be done in good faith, in his or her capacity as a special advocate, in accordance with the requirements or provisions of this Act.
-
-2013 No 91 [s 110](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626138)
-
 <details><summary>Amendment history</summary>
 
-- Section 122: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 122: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359084"></a>
 
 #### 123 Other matters relating to procedure in proceedings involving classified security information
 
-(1) The court must determine the proceedings on the basis of information available to it (whether or not that information has been disclosed to or responded to by all parties to the proceedings).
-
-(2) If information presented, or proposed to be presented, in the proceedings by the Crown includes classified security information,—
-
-- (a) except where proceedings are before the Court of Appeal or the Supreme Court, the proceedings must be heard and determined by the Chief High Court Judge, or by 1 or more Judges nominated by the Chief High Court Judge, or both; and
-- (b) the court must, on a request by the Attorney-General and if satisfied that it is necessary to do so for the protection of (either all or part of) the classified security information, receive or hear (the relevant part or all of) the classified security information in the absence of all or any of—
-  - (i) the non-Crown party; and
-  - (ii) the barristers or solicitors (if any) representing the non-Crown party; and
-  - (iii) journalists; and
-  - (iv) members of the public.
-
-(3) Without limiting subsection (2),—
-
-- (a) the court may approve a summary of the classified security information that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in [section 114(3)](#LMS359060); and
-- (b) on being approved by the court, a copy of the summary must be given to the non-Crown party.
-
-(4) Subsections (1) to (3) apply despite any enactment or rule of law to the contrary.
-
-2013 No 91 [s 111](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178177)
-
 <details><summary>Amendment history</summary>
 
-- Section 123: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 123: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359087"></a>
 
 #### 124 Nothing in this subpart limits other rules of law that authorise or require withholding of document, etc
 
-Nothing in this subpart limits [section 27](../1950/54-crown-proceedings-act-1950.md#DLM261978) of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
-
-2013 No 91 [s 112](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626139)
-
 <details><summary>Amendment history</summary>
 
-- Section 124: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 124: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359904"></a>
 
 #### 125 Ancillary general practices and procedures to protect classified security information
 
-(1) Any general practices and procedures that may be necessary to implement the procedures specified in this subpart and to ensure that classified security information is protected in all proceedings to which this subpart applies must be agreed between the Chief Justice and the Attorney-General as soon as practicable after the commencement of this section, and revised from time to time.
-
-(2) General practices and procedures may be agreed under subsection (1) on the following matters:
-
-- (a) measures relating to the physical protection of the information during all proceedings to which this subpart relates:
-- (b) the manner in which the information may be provided to the court:
-- (c) measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
-
-(3) Subsection (2) does not limit subsection (1).
-
-2013 No 91 [s 113](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178178)
-
 <details><summary>Amendment history</summary>
 
-- Section 125: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 125: repealed, on 28 November 2023, by [section 35](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782107) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS359906"></a>
 
@@ -6295,6 +6170,48 @@ Schedule 1AA, [cls 15(2)(c)](#LMS360210), [38](#LMS519813)
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 54: inserted, on 16 August 2022, by [section 8(a)](../2022/42-overseas-investment-forestry-amendment-act-2022.md#LMS697275) of the Overseas Investment (Forestry) Amendment Act 2022 (2022 No 42).
+
+</details>
+
+<a id="LMS924633"></a>
+
+## Part 8 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 8: inserted, on 28 November 2023, by [section 36](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782108) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924631"></a>
+
+#### 55 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 32 to 36](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782091) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 55: inserted, on 28 November 2023, by [section 36](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782108) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924632"></a>
+
+#### 56 Proceedings involving classified security information
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply to proceedings to which [subpart 3](#LMS359056) of Part 3 of this Act applies that are commenced on or after the commencement date.
+
+(2) To avoid doubt, subclause (1) applies to proceedings to which [subpart 3](#LMS359056) of Part 3 of this Act applies that commence on or after the commencement date, but that relate to a decision that occurred before, on, or after that date.
+
+(3) Proceedings to which [subpart 3](#LMS359056) of Part 3 of this Act applies that are commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 56: inserted, on 28 November 2023, by [section 36](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782108) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -8022,6 +7939,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 33–36](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782092)
 
 United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [section 14](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701542)
 
