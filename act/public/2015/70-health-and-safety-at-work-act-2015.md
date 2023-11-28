@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 28 November 2023
 
 **Assent:** 4 September 2015
 
@@ -3243,7 +3243,13 @@ Model Work Health and Safety Act (Aust) s 244(1)
 
 #### 162 Proceedings involving classified security information
 
-[Schedule 4](#DLM6544255) contains provisions that apply in civil and criminal proceedings that involve classified security information.
+<details><summary>Amendment history</summary>
+
+- Section 162: repealed, on 28 November 2023, by [section 99](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782269) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5977145"></a>
 
@@ -6177,260 +6183,179 @@ The Board may determine its own procedure.
 
 [s 162](#DLM6544163)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
 <a id="DLM6544256"></a>
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to any criminal or civil proceedings (including public law and judicial review proceedings) that relate to the administration or enforcement of this Act, if—
+<details><summary>Amendment history</summary>
 
-- (a) all parties to the proceedings have access to classified security information that is to be produced or referred to in the proceedings; or
-- (b) the defendant in proceedings intends to produce or refer to classified security information.
+- Schedule 4 clause 1: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) Nothing in this schedule limits the duties of a prosecutor to disclose information under the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6544257"></a>
 
 #### 2 Interpretation
 
-In this schedule,—
-
-**classified security information** has the meaning given in [clause 3](#DLM6544266)
-
-**non-Crown defendant** means a person, other than the Crown or a Crown organisation, who is a defendant in any proceedings that relate to the administration or enforcement of this Act
-
-**security, intelligence, or law enforcement agency** means—
-
-- (a) the New Zealand Defence Force:
-- (b) the Government Communications Security Bureau:
-- (c) the New Zealand Police:
-- (d) the New Zealand Security Intelligence Service
-- (e) *\[Repealed\]*
-
-**special advocate** means a person appointed under [clause 6](#DLM6544270)
-
-**specified agency** means—
-
-- (a) the New Zealand Defence Force:
-- (b) the New Zealand Police:
-- (c) *\[Repealed\]*
-- (d) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (d): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (e): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Schedule 4 clause 2 **specified agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Schedule 4 clause 2 **specified agency** paragraph (d): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
--
+- Schedule 4 clause 2: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6544266"></a>
 
 #### 3 Meaning of classified security information
 
-(1) In this schedule, **classified security information** means information—
+<details><summary>Amendment history</summary>
 
-- (a) that is relevant to proceedings that relate to the administration or enforcement of this Act; and
-- (b) that is held by a specified agency; and
-- (c) that the head of the specified agency certifies in writing cannot be disclosed except to the extent provided in [clause 4](#DLM6544268) because, in the opinion of the head of the specified agency,—
-  - (i) the information is information of a kind specified in subclause (2); and
-  - (ii) disclosure of the information would be disclosure of a kind specified in subclause (3).
+- Schedule 4 clause 3: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) Information falls within subclause (1)(c)(i) if it—
+</details>
 
-- (a) might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to a security, intelligence, or law enforcement agency; or
-- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of a security, intelligence, or law enforcement agency; or
-- (c) has been provided to the specified agency by the Government of another country or by an agency of a Government of another country or by an international organisation, and is information that cannot be disclosed by the agency because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
-
-(3) Disclosure of information falls within subclause (1)(c)(ii) if the disclosure would be likely—
-
-- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
-- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
-- (d) to endanger the safety of any person.
-
-2013 No 91 [s 102(1)–(3)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178175)
+*\[Repealed\]*
 
 <a id="DLM6544268"></a>
 
 #### 4 Obligation to provide court with access to classified security information
 
-(1) A specified agency must, after proceedings are commenced, provide the court with access to the classified security information that is relevant to those proceedings.
+<details><summary>Amendment history</summary>
 
-(2) The court must keep confidential and must not disclose any information provided as classified security information, even if it considers that the information does not meet the criteria set out in [clause 3(2) and (3)](#DLM6544266), unless the head of the specified agency that holds the information consents to its release.
+- Schedule 4 clause 4: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(3) Subclause (2) applies both during and after completion of the proceedings.
+</details>
 
-2013 No 91 [s 103](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626129)
+*\[Repealed\]*
 
 <a id="DLM6544269"></a>
 
 #### 5 Court orders
 
-(1) The court may, in order to comply with [clause 4(2)](#DLM6544268), make 1 or more of the following orders:
+<details><summary>Amendment history</summary>
 
-- (a) an order forbidding publication of any report or account of the whole or any part of the evidence adduced or the submissions made in the proceedings:
-- (b) an order forbidding the publication of the name of any witness or witnesses, or any name or particulars likely to lead to the identification of any witness or witnesses:
-- (c) an order forbidding the publication of classified security information or information about classified security information:
-- (d) an order excluding any person from the whole or any part of the court's proceedings, including—
-  - (i) any party or any party's representative; or
-  - (ii) staff of the court.
+- Schedule 4 clause 5: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) An order made under subclause (1)—
+</details>
 
-- (a) may be made for a limited period or permanently; and
-- (b) if it is made for a limited period, may be renewed for a further period or periods by the court; and
-- (c) if it is made permanently, may be reviewed by the court at any time.
-
-2013 No 91 [s 104](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626130)
+*\[Repealed\]*
 
 <a id="DLM6544270"></a>
 
 #### 6 Appointment of special advocate
 
-(1) This clause applies if a non-Crown defendant cannot properly defend proceedings without being able to consider classified security information and the non-Crown defendant does not hold an appropriate security clearance to see that information.
+<details><summary>Amendment history</summary>
 
-(2) The court may, on the application of the non-Crown defendant, appoint a barrister or solicitor as a special advocate to represent the non-Crown defendant’s interests on the terms that the court may direct if the court is satisfied that it is necessary to do so in order to facilitate either or both of the following:
+- Schedule 4 clause 6: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-- (a) the non-Crown defendant’s proper defence of the proceedings:
-- (b) a fair hearing.
+</details>
 
-(3) The court must, before appointing a person as a special advocate, be satisfied that the person—
-
-- (a) holds an appropriate security clearance that allows the person to see information that is or may be classified security information; and
-- (b) is suitably qualified and experienced to fulfil the role of a special advocate.
-
-(4) The court may make directions as to the terms of the appointment, and on the matters referred to in [clauses 9](#DLM6544274) and [10(3)](#DLM6544275).
-
-(5) The specified agency that holds the classified security information must meet the actual and reasonable costs of a special advocate on a basis—
-
-- (a) agreed between the special advocate and the head of the specified agency; or
-- (b) determined by the court (in default of agreement).
-
-2013 No 91 [s 105](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626131)
+*\[Repealed\]*
 
 <a id="DLM6544272"></a>
 
 #### 7 Nomination of person for appointment
 
-(1) Each of the following may nominate a barrister or solicitor to be appointed as the special advocate:
+<details><summary>Amendment history</summary>
 
-- (a) the specified agency:
-- (b) the non-Crown defendant.
+- Schedule 4 clause 7: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) The court may appoint a person nominated under subclause (1) or another person.
+</details>
 
-2013 No 91 [s 106](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626133)
+*\[Repealed\]*
 
 <a id="DLM6544273"></a>
 
 #### 8 Role of special advocates
 
-(1) The role of a special advocate is to represent a non-Crown defendant.
+<details><summary>Amendment history</summary>
 
-(2) In particular, a special advocate may—
+- Schedule 4 clause 8: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-- (a) prepare the non-Crown defendant’s defence:
-- (b) examine and cross-examine witnesses:
-- (c) make oral and written submissions to the court:
-- (d) assist in the settlement of the proceedings.
+</details>
 
-(3) At all times, a special advocate must act in accordance with his or her duties as an officer of the High Court.
-
-(4) A special advocate must keep confidential and must not disclose classified security information, except as expressly provided or authorised under this Act.
-
-2013 No 91 [s 107](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626134)
+*\[Repealed\]*
 
 <a id="DLM6544274"></a>
 
 #### 9 Court may provide access to classified security information to special advocate
 
-(1) A special advocate may apply to the court for access to the classified security information.
+<details><summary>Amendment history</summary>
 
-(2) The court may provide access to the classified security information to the special advocate on the terms that the court may direct.
+- Schedule 4 clause 9: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-2013 No 91 [s 108](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626135)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6544275"></a>
 
 #### 10 Communication between special advocate and other persons
 
-(1) A special advocate may communicate with a non-Crown defendant or the non-Crown defendant’s representative on an unlimited basis until the special advocate has been provided with access to the classified security information.
+<details><summary>Amendment history</summary>
 
-(2) After a special advocate has been given access to the classified security information, he or she must not communicate with any person about any matter connected with the classified security information except in accordance with this clause.
+- Schedule 4 clause 10: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(3) A special advocate who, after having been given access to the classified security information, wishes to communicate with the non-Crown defendant or the non-Crown defendant’s representative, or any other person not referred to in subclause (4), may do so on the terms that the court may direct.
+</details>
 
-(4) A special advocate may, without the approval of the court, communicate about any matter connected with the classified security information with—
-
-- (a) the court:
-- (b) the head of the specified agency that holds the classified security information, or the specified agency’s security-cleared representative.
-
-2013 No 91 [s 109](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626136)
+*\[Repealed\]*
 
 <a id="DLM6544277"></a>
 
 #### 11 Protection of special advocates from liability
 
-(1) To the extent that a special advocate is acting in accordance with the requirements of this Act, he or she is not guilty of—
+<details><summary>Amendment history</summary>
 
-- (a) misconduct within the meaning of [section 7](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705) or [9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006; or
-- (b) unsatisfactory conduct within the meaning of [section 12](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712) of that Act.
+- Schedule 4 clause 11: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) This schedule applies despite the requirements of any practice rules made and approved under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
+</details>
 
-(3) No person is personally liable for any act done or omitted to be done in good faith, in his or her capacity as a special advocate, in accordance with the requirements or provisions of this Act.
-
-2013 No 91 [s 110](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626138)
+*\[Repealed\]*
 
 <a id="DLM6544278"></a>
 
 #### 12 Other matters relating to procedure in proceedings involving classified security information
 
-(1) The court must determine the proceedings on the basis of information available to it (whether or not that information has been disclosed to or responded to by all parties to the proceedings).
+<details><summary>Amendment history</summary>
 
-(2) If information presented, or proposed to be presented, in the proceedings includes classified security information,—
+- Schedule 4 clause 12: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-- (a) except where proceedings are before the Court of Appeal or the Supreme Court, the proceedings must be heard and determined by the Chief High Court Judge, or by 1 or more Judges nominated by the Chief High Court Judge, or both; and
-- (b) the court must, on a request by the Attorney-General and if satisfied that it is necessary to do so for the protection of all or part of the classified security information, receive or hear the relevant part or all of the classified security information in the absence of all or any of—
-  - (i) a party other than the specified agency; and
-  - (ii) the barristers or solicitors (if any) representing that party; and
-  - (iii) journalists; and
-  - (iv) members of the public.
+</details>
 
-(3) Without limiting subclause (2),—
-
-- (a) the court may approve a summary of the classified security information that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in [clause 3(3)](#DLM6544266); and
-- (b) on being approved by the court, a copy of the summary must be given to every party referred to in subclause (2)(b)(i).
-
-(4) Subclauses (1) to (3) apply despite any enactment or rule of law to the contrary.
-
-2013 No 91 [s 111](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178177)
+*\[Repealed\]*
 
 <a id="DLM6544279"></a>
 
 #### 13 Nothing in this schedule limits other rules of law that authorise or require withholding of document, etc
 
-Nothing in this schedule limits [section 27](../1950/54-crown-proceedings-act-1950.md#DLM261978) of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
+<details><summary>Amendment history</summary>
 
-2013 No 91 [s 112](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626139)
+- Schedule 4 clause 13: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6544280"></a>
 
 #### 14 Ancillary general practices and procedures to protect classified security information
 
-(1) Any general practices and procedures that may be necessary to implement the procedures specified in this schedule and to ensure that classified security information is protected in all proceedings to which this schedule applies must be agreed between the Chief Justice and the Attorney-General as soon as practicable after the commencement of this clause, and revised from time to time.
+<details><summary>Amendment history</summary>
 
-(2) General practices and procedures may be agreed under subclause (1) on the following matters:
+- Schedule 4 clause 14: repealed, on 28 November 2023, by [section 100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-- (a) measures relating to the physical protection of the information during all proceedings to which this schedule relates:
-- (b) the manner in which the information may be provided to the court:
-- (c) measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
+</details>
 
-(3) Subclause (2) does not limit subclause (1).
-
-2013 No 91 [s 113](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178178)
+*\[Repealed\]*
 
 <a id="DLM5977484"></a>
 
@@ -7324,6 +7249,8 @@ Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://gi
 Health and Safety at Work (Health and Safety Representatives and Committees) Amendment Act 2023 (2023 No 30): [Part 1](../2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md#LMS788036)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 99](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782269), [100](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782270)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
