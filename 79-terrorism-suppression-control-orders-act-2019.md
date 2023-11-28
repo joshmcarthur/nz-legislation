@@ -9,9 +9,9 @@ assent: "2019-12-19"
 
 # Terrorism Suppression (Control Orders) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/79/en/2023-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/79/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2023
+**Version as at:** 28 November 2023
 
 **Assent:** 19 December 2019
 
@@ -1259,22 +1259,13 @@ This Act does not limit or affect the application or operation of the [Returning
 
 #### 36 Additional requirements for decisions that supporting information is not disclosable
 
-(1) This section applies when the court is considering making under other relevant law any order, direction, or other decision to the effect that any information supporting any application made under this Act is not disclosable to, or to any person acting for,—
+<details><summary>Amendment history</summary>
 
-- (a) a person who is or may be a relevant person; or
-- (b) any other non-Crown party.
+- Section 36: repealed, on 28 November 2023, by [section 104](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782276) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
-(2) The court, when considering making a decision of that kind, must—
+</details>
 
-- (a) have regard to whether the interests or factors supporting a decision of that kind are or include a real risk to any identifiable person or people; and
-- (b) appoint as a special advocate a person who—
-  - (i) is a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006), is not suspended from practice as a barrister, a solicitor, or both, under that Act, and is not struck off the roll of barristers and solicitors of the High Court; and
-  - (ii) holds an appropriate security clearance that allows the person to see information that is or may be classified security information; and
-  - (iii) is otherwise suitably qualified and experienced to fulfil the role of a special advocate; and
-- (c) empower the person appointed under paragraph (b) to act in the interests of the person who is or may be a relevant person, and to present arguments on the relevance and reliability of the supporting information; and
-- (d) allow the person appointed under paragraph (b) to receive instructions from any person acting for the person who is or may be a relevant person.
-
-2009 No 51 [ss 264](../2009/51-immigration-act-2009.md#DLM1441001), [265](../2009/51-immigration-act-2009.md#DLM1441002); 2013 No 91 [s 105](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5626131); 2015 No 70 [s 162](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544163), Sch 4, [cl 6](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544270)
+*\[Repealed\]*
 
 <a id="LMS294033"></a>
 
@@ -1514,5 +1505,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Acts (Designations and Control Orders) Amendment Act 2023 (2023 No 18): [Part 2](../2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md#LMS766406)
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [section 104](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782276)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 2](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479455)
