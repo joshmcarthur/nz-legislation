@@ -9,9 +9,9 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 28 November 2023
 
 **Assent:** 13 October 1992
 
@@ -49,11 +49,19 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Commissioner of Intelligence Warrants** means the Chief Commissioner of Intelligence Warrants appointed under [section 112](../2017/10-intelligence-and-security-act-2017.md#DLM6921117) of the Intelligence and Security Act 2017
 
+**classified security information** has the meaning given by [section 2AA](#LMS924967)
+
 **Commissioner of Intelligence Warrants** means a Commissioner of Intelligence Warrants appointed under [section 112](../2017/10-intelligence-and-security-act-2017.md#DLM6921117) of the Intelligence and Security Act 2017
+
+**CSI summary** means the summary referred to in [section 27GC(1)(d)(ii)](#DLM7208369)
+
+**Director-General of an intelligence and security agency** has the meaning given by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **emergency travel document** means a document (other than a passport or a certificate of identity or a refugee travel document) issued, pursuant to [section 23](#DLM278038), by or on behalf of the Government of New Zealand to any person who may be a New Zealand citizen for the purposes of urgently facilitating his or her entry into or exit from any country, and purporting to establish the identity but not the nationality of that person
 
 **holder**, in relation to a New Zealand travel document, means the person in whose name the document has been issued
+
+**intelligence and security agency** has the meaning given by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -81,6 +89,11 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the Secretary for Internal Affairs
 
+**specified agency** means—
+
+- (a) an intelligence and security agency; or
+- (b) the New Zealand Police
+
 **surrendered passport** means a passport that has been surrendered under [section 12](#DLM278019)
 
 **temporary passport** means a passport issued under [section 13](#DLM278020).
@@ -92,10 +105,14 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **applicant**: substituted, on 21 April 2005, by [section 4(1)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **certificate of identity**: amended, on 21 April 2005, by [section 4(2)(a)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **Chief Commissioner of Intelligence Warrants**: inserted, on 1 April 2017, by [section 284](../2017/10-intelligence-and-security-act-2017.md#DLM6921402) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2 **classified security information**: inserted, on 28 November 2023, by [section 38](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 2 **Commissioner of Intelligence Warrants**: inserted, on 1 April 2017, by [section 284](../2017/10-intelligence-and-security-act-2017.md#DLM6921402) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2 **CSI summary**: inserted, on 28 November 2023, by [section 38](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 2 **Director-General of an intelligence and security agency**: inserted, on 28 November 2023, by [section 38](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 2 **emergency travel document**: amended, on 21 April 2005, by [section 4(2)(b)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **holder**: substituted, on 21 April 2005, by [section 4(3)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 **intelligence and security agency**: inserted, on 28 November 2023, by [section 38](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 - Section 2 **Minister**: replaced, on 30 November 2015, by [section 4(1)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 **New Zealand refugee travel document**: inserted, on 21 April 2005, by [section 4(4)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **New Zealand travel document**: inserted, on 18 June 2002, by [section 3](../2002/24-passports-amendment-act-2002.md#DLM146270) of the Passports Amendment Act 2002 (2002 No 24).
@@ -105,6 +122,44 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2 **passport**: amended, on 30 November 2015, by [section 4(4)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 **refugee**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2 **specified agency**: inserted, on 28 November 2023, by [section 38](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924967"></a>
+
+#### 2AA Meaning of classified security information
+
+(1) In this Act, **classified security information** means information—
+
+- (a) that is relevant to whether there are or may be grounds for believing that—
+  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); or
+  - (ii) the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out the intended activity; or
+  - (iii) the danger to the security of New Zealand or the other country cannot be effectively averted by other means; and
+- (b) that is held by a specified agency; and
+- (c) that the head of the specified agency certifies in writing cannot be disclosed (except as authorised by or under an Act or other rule of law) because, in the opinion of the head of the specified agency,—
+  - (i) the information is information of a kind specified in subsection (2); and
+  - (ii) disclosure of the information would be disclosure of a kind specified in subsection (3).
+
+(2) Information falls within subsection (1)(c)(i) if it—
+
+- (a) might lead to the identification of, or provide details of,—
+  - (i) the source of the information; or
+  - (ii) the nature, content, or scope of the information; or
+  - (iii) the nature or type of the assistance or operational methods available to the specified agency; or
+- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in relation to any of the functions of the specified agency; or
+- (c) has been provided to the specified agency by the Government of another country or by an agency of such a Government or by an international organisation, and is information that cannot be disclosed by the specified agency because the Government, agency, or organisation that provided the information will not consent to the disclosure.
+
+(3) Disclosure of information falls within subsection (1)(c)(ii) if the disclosure would be likely—
+
+- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
+- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or by an agency of such a Government or by an international organisation; or
+- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences and the right to a fair trial; or
+- (d) to endanger the safety of any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AA: inserted, on 28 November 2023, by [section 39](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782124) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -940,12 +995,15 @@ An emergency travel document is valid for—
 
 #### 27GC Person to be notified of action taken under section 27GA
 
-(1) If the Minister takes an action specified in [section 27GA(3)](#DLM7208367) in relation to a person, the Minister must, as soon as practicable, notify the person of—
+(1) If the Minister takes an action specified in [section 27GA(3)](#DLM7208367) in relation to a person, the Minister must, as soon as practicable, notify the person of the following:
 
-- (a) the action that has been taken; and
-- (b) the date on which the decision to take that action was made; and
-- (c) the reasons for making that decision; and
-- (d) the period during which the person is not entitled to obtain a New Zealand travel document.
+- (a) the action that has been taken:
+- (b) the date on which the decision to take that action was made:
+- (c) the reasons for making that decision (except those parts of the reasons that would disclose classified security information):
+- (d) if the Minister relied on classified security information in making the decision,—
+  - (i) that the Minister relied on that kind of information in making the decision; and
+  - (ii) that the person may request that a summary (a **CSI summary**) of the information concerned be provided to them under [section 27GCA](#LMS924980):
+- (e) the period during which the person is not entitled to obtain a New Zealand travel document.
 
 (2) However, the Minister may defer notifying the person of the matters specified in subsection (1) for a period not exceeding 30 days after taking the action if the Minister is satisfied that giving notice sooner may prejudice an ongoing investigation or put the security or safety of any person at risk.
 
@@ -956,6 +1014,29 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Section 27GC: inserted, on 1 April 2017, by [section 303](../2017/10-intelligence-and-security-act-2017.md#DLM6921425) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27GC(1): replaced, on 28 November 2023, by [section 40](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782126) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS924980"></a>
+
+#### 27GCA CSI summary
+
+(1) The purpose of a CSI summary is to enable the person referred to in [section 27GC(1)](#DLM7208369) to have a sufficient understanding of—
+
+- (a) the classified security information the Minister relied on in making the decision (without that information being disclosed to the person); and
+- (b) the reasons for the decision based on that information.
+
+(2) If the person requests a CSI summary,—
+
+- (a) the Minister and the head of the specified agency that holds the information must agree on the contents of the summary; and
+- (b) the Minister must provide the agreed summary to the person within a reasonable time.
+
+(3) However, the Minister may refuse to provide a CSI summary if the Minister and the head of the specified agency are not satisfied that a summary can be provided that is sufficient to meet its purpose without disclosing classified security information.
+
+<details><summary>Amendment history</summary>
+
+- Section 27GCA: inserted, on 28 November 2023, by [section 41](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782128) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1041,7 +1122,23 @@ An emergency travel document is valid for—
 
 <details><summary>Amendment history</summary>
 
-- Section 27GE: inserted, on 1 April 2017, by [section 303](../2017/10-intelligence-and-security-act-2017.md#DLM6921425) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27GF: inserted, on 1 April 2017, by [section 303](../2017/10-intelligence-and-security-act-2017.md#DLM6921425) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="LMS924985"></a>
+
+#### 27GFA Notification to Inspector-General of Intelligence and Security of provision of classified security information
+
+(1) The Director-General of an intelligence and security agency must notify the Inspector-General of Intelligence and Security if the agency provides classified security information to the Minister or department to assist the Minister in deciding whether to take an action specified in [section 27GA(3)](#DLM7208367) in relation to a person.
+
+(2) The Director-General must make the notification as soon as practicable after providing the classified security information to assist the Minister.
+
+(3) In this section, **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 27GFA: inserted, on 28 November 2023, by [section 42](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782131) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1196,36 +1293,18 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 - (a) the information that led to the decision is credible, having regard to its source or sources; and
 - (b) the information reasonably supports a finding that—
   - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
-  - (ii) the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
+  - (ii) the refusal to issue the New Zealand travel document concerned, or the cancellation or retention of the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out that intended activity; and
   - (iii) the danger to the security of New Zealand or the other country cannot be effectively averted by other means.
 
 (3) Where the appeal relates to a matter within the discretion of the Minister, the court may substitute its own discretion for that of the Minister.
 
-(4) If information presented or proposed to be presented in proceedings to which this section applies includes classified security information, then [section 29AB](#DLM278081) applies.
+(4) *\[Repealed\]*
 
-(5) In this section and [sections 29AB](#DLM278081) and [29AC](#DLM278083), **classified security information** means information—
+(5) *\[Repealed\]*
 
-- (a) relevant to whether there are or may be grounds for believing that—
-  - (i) the person concerned is a danger to the security of New Zealand or another country because the person intends to carry out, engage in, or facilitate, an activity of a kind described in [section 27GA(1)(a) or (2)(a)](#DLM7208367); and
-  - (ii) the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out the intended activity; or
-  - (iii) the danger to the security of New Zealand or the other country cannot be effectively averted by other means; and
-- (b) held by an intelligence and security agency (as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002) or by the New Zealand Police; and
-- (c) that the head of the specified agency, or the New Zealand Police, certifies in writing cannot be disclosed except to the extent provided in [section 29AB](#DLM278081) because, in the opinion of the head of the specified agency,—
-  - (i) the information is information of a kind specified in subsection (6); and
-  - (ii) disclosure of the information would be disclosure of a kind specified in subsection (7).
+(6) *\[Repealed\]*
 
-(6) Information falls within subsection (5)(c)(i) if it—
-
-- (a) might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency or the Police; or
-- (b) is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the agency or the Police; or
-- (c) has been provided to the agency or the Police by the Government of another country or by an agency of a Government of another country or by an international organisation, and is information that cannot be disclosed by the agency or the Police because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
-
-(7) Disclosure of information falls within subsection (5)(c)(ii) if the disclosure would be likely—
-
-- (a) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-- (b) to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
-- (c) to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
-- (d) to endanger the safety of any person.
+(7) *\[Repealed\]*
 
 2002 No 34 [s 32](../2002/34-terrorism-suppression-act-2002.md#DLM152767)
 
@@ -1237,8 +1316,11 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 - Section 29AA(1)(c)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
 - Section 29AA(2): replaced, on 1 April 2017, by [section 308(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 29AA(2)(b)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
-- Section 29AA(5)(a): replaced, on 1 April 2017, by [section 308(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921439) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 29AA(5)(a)(i): replaced, on 5 October 2021, by [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456) of the Counter-Terrorism Legislation Act 2021 (2021 No 37).
+- Section 29AA(2)(b)(ii): amended, on 28 November 2023, by [section 43(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782132) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(4): repealed, on 28 November 2023, by [section 43(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782132) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(5): repealed, on 28 November 2023, by [section 43(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782132) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(6): repealed, on 28 November 2023, by [section 43(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782132) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+- Section 29AA(7): repealed, on 28 November 2023, by [section 43(2)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782132) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1246,42 +1328,24 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 #### 29AB Proceedings involving classified security information
 
-(1) If information presented or proposed to be presented by the Crown in any proceedings to which [section 29AA](#DLM278078) applies includes classified security information, the court must, on a request for the purpose by the Attorney-General and if satisfied that it is desirable to do so for the protection of (either all or part of) the classified security information, receive or hear (the part or all of) the classified security information in the absence of—
+(1) If the Crown proposes to present classified security information in section 29AA proceedings, the Attorney-General must—
 
-- (a) the person in respect of whom the decision concerned was made; and
-- (b) all barristers or solicitors (if any) representing that person; and
-- (c) members of the public.
+- (a) make an application to an authorised court under [section 32](../2022/71-security-information-in-proceedings-act-2022.md#LMS417907) of the 2022 Act for a security information order to protect the confidentiality of the information to be given as evidence in proceedings; and
+- (b) submit to the court the certification described in [section 2AA(1)(c)](#LMS924967).
 
-(2) Without limiting subsection (1),—
+(2) If the classified security information is also national security information, the Crown may submit with the application and certification referred to in subsection (1) an NSI certificate under [section 41](../2022/71-security-information-in-proceedings-act-2022.md#LMS460394) of the 2022 Act and seek a security information order as set out in [section 36(3)](../2022/71-security-information-in-proceedings-act-2022.md#LMS498659) of that Act (under which the types of orders available to the court are limited).
 
-- (a) the court must approve a summary of the information of the kind referred to in [section 29AA(5)](#DLM278078) that is presented by the Attorney-General except to the extent that a summary of any particular part of the information would itself involve disclosure that would be likely to prejudice the interests referred to in section 29AA(6) or (7); and
-- (b) on being approved by the court (with or without amendments directed by the court in accordance with paragraph (a)), a copy of the statement must be given to the person concerned.
+(3) In this section,—
 
-(3) The court—
+**2022 Act** means the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784)
 
-- (a) may give any directions and make any orders that the court thinks appropriate in the circumstances of the case:
-- (b) must determine the application or appeal on the basis of information available to the court, whether or not that information has been disclosed to or responded to by all parties to the proceedings.
+**authorised court**, **national security information**, **NSI certificate**, and **security information order** have the meanings given to them by [section 4](../2022/71-security-information-in-proceedings-act-2022.md#LMS417841) of the 2022 Act
 
-(4) Nothing in this section limits [section 27](../1950/54-crown-proceedings-act-1950.md#DLM261978) of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
-
-(4A) If at any time a decision is made to withdraw any classified security information,—
-
-- (a) the classified security information—
-  - (i) must be kept confidential and must not be disclosed by the court; and
-  - (ii) must be returned to the relevant agency; and
-- (b) the court must continue to make the decision or determine the proceedings—
-  - (i) without regard to that classified security information; and
-  - (ii) in the case of an appeal or a review of proceedings, as if that information had not been available in making the decision subject to the appeal or review.
-
-(5) This section applies despite any enactment or rule of law to the contrary.
-
-1992 No 92 Schedule 2 cl 8(2) (pre-1 April 2017)
+**section 29AA proceedings** means proceedings to which [section 29AA](#DLM278078) applies.
 
 <details><summary>Amendment history</summary>
 
-- Section 29AB: inserted, on 21 April 2005, by [section 24](../2005/44-passports-amendment-act-2005.md#DLM347031) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 29AB(4A): inserted, on 1 April 2017, by [section 309](../2017/10-intelligence-and-security-act-2017.md#DLM6921440) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 29AB compare note: inserted, on 1 April 2017, by [section 309](../2017/10-intelligence-and-security-act-2017.md#DLM6921440) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AB: replaced, on 28 November 2023, by [section 44](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782143) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -1289,19 +1353,13 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 #### 29AC Ancillary general practices and procedures to protect classified security information
 
-(1) Any general practices and procedures that may be necessary to implement the procedures specified in [section 29AB](#DLM278081) and to ensure that classified security information is protected in all proceedings to which that section relates must be agreed between the Chief Justice and the Attorney-General as soon as practicable after the commencement of this section, and revised from time to time.
-
-(2) Without limiting the generality of subsection (1), general practices and procedures may be agreed under that subsection on the following matters:
-
-- (a) measures relating to the physical protection of the information during all proceedings to which [section 29AB](#DLM278081) relates:
-- (b) the manner in which the information may be provided to the court:
-- (c) measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
-
 <details><summary>Amendment history</summary>
 
-- Section 29AC: inserted, on 21 April 2005, by [section 24](../2005/44-passports-amendment-act-2005.md#DLM347031) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29AC: repealed, on 28 November 2023, by [section 44](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782143) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences
 
@@ -1870,11 +1928,82 @@ section 46 is repealed on 1 April 2018 as it is self-repealed as above in sectio
 
 </details>
 
-<a id="DLM6674128"></a>
+<a id="LMS925059"></a>
+
+## Part 1 Provisions relating to Passports Amendment Act 2015
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 28 November 2023, by [section 45(1)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782145) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925060"></a>
 
 #### 1 Savings
 
 Nothing in this Act affects the validity or period of validity of any New Zealand travel document issued or renewed before the commencement of the [Passports Amendment Act 2015](../2015/89-passports-amendment-act-2015.md#DLM6506201).
+
+<a id="LMS925071"></a>
+
+## Part 2 Provisions relating to Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 28 November 2023, by [section 45(2)(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782145) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925068"></a>
+
+#### 2 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**2022 Act** means [sections 37 to 45](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782110) of the Security Information in Proceedings (Repeals and Amendments) Act 2022
+
+**commencement date** means the date on which the 2022 Act comes into force
+
+**section 29AA proceedings** means proceedings to which [section 29AA](#DLM278078) applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 28 November 2023, by [section 45(2)(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782145) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925069"></a>
+
+#### 3 Decision of Minister under section 27GA
+
+(1) This clause applies to a decision of the Minister to take an action specified in [section 27GA(3)](#DLM7208367)—
+
+- (a) that is made before the commencement date; but
+- (b) in relation to which the person affected by the decision had not been notified under [section 27GC](#DLM7208369) before that date.
+
+(2) The amendments made to this Act by the 2022 Act apply in relation to the decision, except the amendment made by [section 85](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782234) (which applies only in relation to a decision that is made on or after the commencement date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 28 November 2023, by [section 45(2)(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782145) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
+
+<a id="LMS925070"></a>
+
+#### 4 Proceedings involving classified security information
+
+(1) The amendments made to this Act by the 2022 Act (except for this clause) apply only to section 29AA proceedings commenced on or after the commencement date.
+
+(2) To avoid doubt, subclause (1) applies to section 29AA proceedings that commence on or after the commencement date, but that relate to a decision of the Minister to take an action specified in [section 27GA(3)](#DLM7208367) that was made before, on, or after the commencement date.
+
+(3) Section 29AA proceedings commenced before the commencement date, and not finally determined before the commencement date (including any rehearing, retrial, or appeal), continue as if the amendments made to this Act by the 2022 Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 28 November 2023, by [section 45(2)(a)](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782145) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
+
+</details>
 
 <a id="DLM6352505"></a>
 
@@ -2044,6 +2173,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 38–45](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782121)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
