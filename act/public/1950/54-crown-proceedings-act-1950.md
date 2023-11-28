@@ -9,17 +9,17 @@ assent: "1950-11-23"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 November 2023
 
 **Assent:** 23 November 1950
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -572,30 +572,22 @@ provided that, except as provided in any other Act, no such order shall be made 
 
 <a id="DLM261978"></a>
 
-#### 27 Discovery
+#### 27 Interrogatories and discovery
 
-(1) Subject to and in accordance with rules of court,—
+(1) In any proceedings (other than criminal proceedings) to which the Crown is a party or third party, the court may require the Crown to answer interrogatories, or to make discovery of documents and produce documents, as if the Crown were a private person of full age and capacity.
 
-- (a) in any proceedings (other than criminal proceedings) to which the Crown is a party or third party, the Crown may be required by the court to answer interrogatories if the Crown could be required to do so if it were a private person of full age and capacity; and
-- (b) in any such proceedings as aforesaid the Crown may be required by the court to make discovery of documents and produce documents for inspection if the Crown could be required to do so if it were a private person of full age and capacity:
+(2) Subsection (1) is subject to any rules of court.
 
-provided that this section shall be without prejudice to any rule of law which authorises or requires the withholding of any document or the refusal to answer any question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
+(3) Any order of the court under subsection (1) requiring the Crown to answer interrogatories must specify the officer of the Crown who is to answer the interrogatories.
 
-(2) Any order of the court made under the powers conferred by paragraph (a) of the last preceding subsection shall direct by what officer of the Crown the interrogatories are to be answered.
+(4) Nothing in this section affects—
 
-(3) Without prejudice to the proviso to subsection (1), any rules made for the purposes of this section shall be such as to secure that the existence of a document will not be disclosed if—
-
-- (a) the Prime Minister certifies that the disclosure of the existence of that document would be likely to prejudice—
-  - (i) the security or defence of New Zealand or the international relations of the Government of New Zealand; or
-  - (ii) any interest protected by [section 7](../1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
-- (b) the Attorney-General certifies that the disclosure of the existence of that document would be likely to prejudice the prevention, investigation, or detection of offences.
-
-Crown Proceedings Act 1947 s 28 (UK)
+- (a) the application to the Crown of the [Security Information in Proceedings Act 2022](../2022/71-security-information-in-proceedings-act-2022.md#LMS417784); or
+- (b) any other rule of law that authorises or requires the Crown to withhold any document or to refuse to answer any question on the ground that disclosing the document or answering the question would be injurious to the public interest.
 
 <details><summary>Amendment history</summary>
 
-- Section 27(1)(a): amended, on 1 July 1983, by section 2(1) of the Crown Proceedings Amendment Act 1982 (1982 No 165).
-- Section 27(3): replaced, on 1 July 1983, by section 2(2) of the Crown Proceedings Amendment Act 1982 (1982 No 165).
+- Section 27: replaced, on 28 November 2023, by [section 86](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782236) of the Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72).
 
 </details>
 
@@ -961,21 +953,25 @@ Dated at: \[*place, date*\]<br>Signature:<br>(Registrar)
 
 *Amendment(s) incorporated in the [Act(s)](../1945/40-statutes-amendment-act-1945.md#DLM239127)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Proceedings Act 1950 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Crown Proceedings Act 1950 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [section 86](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782236)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -1032,8 +1028,6 @@ Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-
 Crown Proceedings Amendment Act 1988 (1988 No 115)
 
 Insurance Law Reform Act 1985 (1985 No 117): [section 4(1)(c)](../1985/117-insurance-law-reform-act-1985.md#DLM75987)
-
-Crown Proceedings Amendment Act 1982 (1982 No 165)
 
 Friendly Societies and Credit Unions Act 1982 (1982 No 118): [section 161(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310)
 
