@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2023-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 9 December 2023
 
 **Assent:** 17 August 1993
 
@@ -3247,8 +3247,8 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 (1) The following persons are disqualified for registration as electors:
 
-- (a) a New Zealand citizen who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 6 years:
-- (b) a permanent resident of New Zealand (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 4 years:
+- (a) a New Zealand citizen who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 3 years:
+- (b) a permanent resident of New Zealand (not being a New Zealand citizen) who (subject to subsection (3)) is outside New Zealand and has not been in New Zealand within the last 12 months:
 - (c) a person who is detained in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or in a secure facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), and to whom one of the following applies:
   - (i) the person has been found by a court or a Judge to be unfit to stand trial within the meaning of the Criminal Procedure (Mentally Impaired Persons) Act 2003, or has been acquitted on account of his or her insanity, and (in either case) is detained under an order or direction under [section 24](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or [section 31](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223898) or [section 33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of that Act or under the corresponding provisions of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and has been so detained for a period exceeding 3 years:
   - (ii) the person has been found by a court, on conviction of any offence, to be mentally impaired, and is detained under an order made under [section 34](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, and has been so detained for a period exceeding 3 years:
@@ -3281,8 +3281,8 @@ shall (whether or not he or she does so continue to reside in that electoral dis
 
 <details><summary>Amendment history</summary>
 
-- Section 80(1)(a): amended, on 31 March 2023, by [section 21(1)](../2022/80-electoral-amendment-act-2022.md#LMS722441) of the Electoral Amendment Act 2022 (2022 No 80).
-- Section 80(1)(b): amended, on 31 March 2023, by [section 21(2)](../2022/80-electoral-amendment-act-2022.md#LMS722441) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 80(1)(a): amended, on 9 December 2023, by [section 22(1)](../2022/80-electoral-amendment-act-2022.md#LMS722442) of the Electoral Amendment Act 2022 (2022 No 80).
+- Section 80(1)(b): amended, on 9 December 2023, by [section 22(2)](../2022/80-electoral-amendment-act-2022.md#LMS722442) of the Electoral Amendment Act 2022 (2022 No 80).
 - Section 80(1)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 80(1)(d): replaced, on 30 June 2020, by [section 5(1)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
 - Section 80(1A): inserted, on 30 June 2020, by [section 5(2)](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314861) of the Electoral (Registration of Sentenced Prisoners) Amendment Act 2020 (2020 No 26).
