@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2023-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 11 December 2023
 
 Silvia Cartwright, Governor-General
 
@@ -678,18 +678,40 @@ For the purposes of [regulation 40(3)](#DLM55606), if the residential address sh
 
 #### 42 Residential address inside local government area
 
-(1) For the purposes of [regulation 40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is on the electoral roll in respect of that local government area, the electoral officer must determine whether the person was qualified to vote as a special voter.
+(1) This regulation applies, for the purposes of [regulation 40(3)](#DLM55606), if a person makes a special voting declaration and the residential address shown on that declaration is within the local government area.
 
-(2) For the purposes of [regulation 40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is not on the electoral roll, the electoral officer must send to the Registrar of Electors for the electoral district appropriate to the special voter's present residential address—
+(2) The electoral officer must determine whether the person was qualified to vote as a special voter if—
+
+- (a) the person is on the electoral roll in respect of that local government area; or
+- (b) the electoral officer has received information from the Electoral Commission under [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 that enables the electoral officer to determine whether the person is eligible to be included on the electoral roll in respect of that local government area.
+
+(3) Subclause (4) applies if—
+
+- (a) the person is not on the electoral roll in respect of that local government area; and
+- (b) the electoral officer has not received information from the Electoral Commission under [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 that enables the electoral officer to determine whether the person is eligible to be included on the electoral roll in respect of that local government area.
+
+(4) The electoral officer must send to the Registrar of Electors for the electoral district appropriate to the person’s present residential address—
 
 - (a) the declaration; or
 - (b) a list containing sufficient details from the declaration to enable the Registrar of Electors to determine whether the person was qualified to vote as a special voter.
+
+(5) In this regulation,—
+
+**electoral district** means a district as defined in [section 3(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
+
+**Registrar of Electors** means a Registrar as defined in [section 3(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42: replaced, on 11 December 2023, by [regulation 4](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884093) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
+
+</details>
 
 <a id="DLM55609"></a>
 
 #### 43 Duties of Registrars of Electors
 
-(1) If the Registrar of Electors receives a special voting declaration or list under [regulation 42(2)](#DLM55608), the Registrar must determine whether the person was qualified to vote as a special voter because—
+(1) If the Registrar of Electors receives a special voting declaration or list under [regulation 42(4)](#DLM55608), the Registrar must determine whether the person was qualified to vote as a special voter because—
 
 - (a) the person is registered as a parliamentary elector; and
 - (b) the person had applied for enrolment as a residential elector not later than the day before the close of voting; and
@@ -704,6 +726,15 @@ For the purposes of [regulation 40(3)](#DLM55606), if the residential address sh
 
 - (a) mark the declaration or list with the words “Not qualified”; and
 - (b) immediately return the declaration or list to the electoral officer.
+
+(4) In this regulation, **Registrar of Electors** means a Registrar as defined in [section 3(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1): amended, on 11 December 2023, by [regulation 5(1)](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884095) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
+- Regulation 43(4): inserted, on 11 December 2023, by [regulation 5(2)](../2023/236-local-electoral-amendment-regulations-2023.md#LMS884095) of the Local Electoral Amendment Regulations 2023 (SL 2023/236).
+
+</details>
 
 <a id="DLM55610"></a>
 
