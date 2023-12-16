@@ -10,7 +10,9 @@ gazetted: "2023-07-04"
 
 # Severe Weather Emergency Recovery (Resource Management—Burning of Waste) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/167/en/2023-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/167-severe-weather-emergency-recovery-resource-managementburning-of-waste-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/167/en/2023-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 December 2023
 
 Cindy Kiro, Governor-General
 
@@ -20,10 +22,22 @@ At Wellington this 3rd day of July 2023
 
 Present:<br>The Right Hon Chris Hipkins presiding in Council
 
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Severe Weather Emergency Recovery (Resource Management—Burning of Waste) Order 2023: revoked, on the close of 15 December 2023, by [clause 3](#LMS865009).
+
+</details>
+
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister for the Environment made in accordance with [section 8(1)](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825644) and (2) of that Act.
+- (b) on the recommendation of the Minister for the Environment made in accordance with [section 8(1) and (2)](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825644) of that Act.
 
 **Order**
 
@@ -328,4 +342,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 4 July 2023.
 
-This order is administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Severe Weather Emergency Recovery (Resource Management—Burning of Waste) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Severe Weather Emergency Recovery (Resource Management—Burning of Waste) Order 2023 (SL 2023/167): [clause 3](#LMS865009)
