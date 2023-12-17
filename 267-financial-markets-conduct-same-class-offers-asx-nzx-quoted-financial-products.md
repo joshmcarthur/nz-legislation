@@ -10,7 +10,21 @@ gazetted: "2018-12-14"
 
 # Financial Markets Conduct (Same Class Offers ASX/NZX-Quoted Financial Products) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/267/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/267-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/267/en/2023-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 December 2023
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Same Class Offers ASX/NZX-Quoted Financial Products) Exemption Notice 2018: revoked, on the close of 16 December 2023, by [clause 3](#LMS68208).
+
+</details>
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -132,7 +146,7 @@ The exemptions in [clause 5](#LMS68242) do not apply if—
 
 (2) The notice must—
 
-- (a) state that an offer for issue or sale is being made to investors in reliance upon an exemption in clause 5; and
+- (a) state that an offer for issue or sale is being made to investors in reliance upon an exemption in [clause 5](#LMS68242); and
 - (b) state that the notice is provided under subclause (1)(a); and
 - (c) state that, as at the date of the notice, the exempt issuer is in compliance with its Australian continuous disclosure obligations; and
 - (d) state that, as at the date of the notice, the exempt issuer is in compliance with its Australian financial reporting obligations; and
@@ -178,21 +192,21 @@ The exemptions in [clause 5](#LMS68242) do not apply if—
   - (i) in the case of subclause (3)(a)(i) or (ii), within 12 months after the relevant financial products are issued or transferred; or
   - (ii) in the case of subclause (3)(a)(iii), before the offer closes.
 
-(2) If this clause applies, the exemptions in clause 5 are subject to the condition that the exempt issuer must, within a reasonable time after the exempt issuer or the offeror becomes aware of a defect, provide to ASX Limited and NZX Limited a notice that sets out the information necessary to correct the defect for the purpose of the information being notified to ASX and to the relevant licensed market.
+(2) If this clause applies, the exemptions in [clause 5](#LMS68242) are subject to the condition that the exempt issuer must, within a reasonable time after the exempt issuer or the offeror becomes aware of a defect, provide to ASX Limited and NZX Limited a notice that sets out the information necessary to correct the defect for the purpose of the information being notified to ASX and to the relevant licensed market.
 
 (3) The notice is **defective** if—
 
 - (a) there is—
   - (i) a statement in the notice that is false or misleading or is likely to mislead; or
   - (ii) an omission from the notice of information that is required to be contained in the notice by [clause 7](#LMS68836); or
-  - (iii) a circumstance that has arisen since the notice was given but before the offer closes that would have been required by clause 7 to be disclosed or otherwise contained in the notice if it had arisen before the notice was given, and the circumstance is not so disclosed or contained in the notice; and
+  - (iii) a circumstance that has arisen since the notice was given but before the offer closes that would have been required by [clause 7](#LMS68836) to be disclosed or otherwise contained in the notice if it had arisen before the notice was given, and the circumstance is not so disclosed or contained in the notice; and
 - (b) the matter referred to in paragraph (a) is materially adverse from the point of view of an investor.
 
 <a id="LMS68857"></a>
 
 #### 9 Further condition for offers of debt securities
 
-(1) The exemptions in clause 5 are, in respect of financial products of an exempt issuer offered by a person (**A**) to another person (**B**) that are debt securities, subject to the further condition that—
+(1) The exemptions in [clause 5](#LMS68242) are, in respect of financial products of an exempt issuer offered by a person (**A**) to another person (**B**) that are debt securities, subject to the further condition that—
 
 - (a) A must ensure that a statement under subclause (2) is included at the front (in a prominent position) of every document provided to B that contains the key terms of the offer of the debt securities; and
 - (b) if a document referred to in paragraph (a) is not provided to B, A must not accept an application, or issue or transfer the debt securities to B, if a statement under subclause (2) was not, before the application was made, given to B or delivered or sent to B’s address.
@@ -244,8 +258,26 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - as such, the FMA is satisfied that the granting of the exemptions is desirable in order to promote the purposes of the Act. Specifically, it will promote confident and informed participation of businesses, investors, and consumers, facilitate the development of fair, efficient, and transparent financial markets, avoid unnecessary compliance costs, and promote innovation and flexibility in the financial markets; and
 - given that the exemptions will be limited to financial products of exempt issuers that are subject to regulatory oversight broadly equivalent to that of New Zealand and that have a secondary listing in New Zealand, the FMA is satisfied that the exemptions are not broader than is reasonably necessary to address the matters that gave rise to them.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 December 2018.
 
-This notice is administered by the Financial Markets Authority.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Financial Markets Conduct (Same Class Offers ASX/NZX-Quoted Financial Products) Exemption Notice 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Same Class Offers ASX/NZX-Quoted Financial Products) Exemption Notice 2018 (LI 2018/267): [clause 3](#LMS68208)
