@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Judicial Review Procedure Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 20 December 2023
 
 **Assent:** 17 October 2016
 
@@ -128,30 +128,26 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM6942136"></a>
 
-#### 7 This Act subject to certain provisions of Employment Relations Act 2000 and Fair Pay Agreements Act 2022
+#### 7 This Act subject to certain provisions of Employment Relations Act 2000
 
-(1) This Act is subject to the provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) and the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) relating to the jurisdiction of the Employment Court and High Court in respect of—
+(1) This Act is subject to the provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) relating to the jurisdiction of the Employment Court and High Court in respect of—
 
 - (a) applications for review; or
 - (b) proceedings for a writ or order of, or in the nature of, mandamus, prohibition, or certiorari; or
-- (c) proceedings for a declaration or injunctions against any body constituted by, or any person acting under, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) or the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md).
+- (c) proceedings for a declaration or injunctions against any body constituted by, or any person acting under, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
-(2) In particular, this Act is subject to—
+(2) In particular, this Act is subject to the following provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
 
-- (a) the following provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
-  - (i) [section 184](../2000/24-employment-relations-act-2000.md#DLM60977) (which restricts review proceedings being brought in respect of any matter before the Employment Relations Authority):
-  - (ii) [section 187(1)(h), (i), (j), and (ka)](../2000/24-employment-relations-act-2000.md#DLM60982) (which confers on the Employment Court exclusive jurisdiction to hear and determine certain proceedings and applications):
-  - (iii) [section 194A](../2000/24-employment-relations-act-2000.md#DLM60992) (which provides that review proceedings in relation to an employment relationship problem may not be brought in either the Employment Court or the High Court):
-  - (iv) [section 213](../2000/24-employment-relations-act-2000.md#DLM61423) (which confers on the Court of Appeal exclusive jurisdiction in relation to the review of any proceedings before the Employment Court); and
-- (b) the following provisions of the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
-  - (i) [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 (which restricts review proceedings being brought in respect of any matter before the Employment Relations Authority):
-  - (ii) [clause 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 (which confers on the Employment Court exclusive jurisdiction to hear and determine certain proceedings and applications):
-  - (iii) [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 (which provides that a person may not apply for review or bring proceedings unless any appeal has first been determined):
-  - (iv) [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 (which provides that a person may only apply for review or bring proceedings in certain circumstances).
+- (a) [section 184](../2000/24-employment-relations-act-2000.md#DLM60977) (which restricts review proceedings being brought in respect of any matter before the Employment Relations Authority):
+- (b) [section 187(1)(h), (i), (j), and (ka)](../2000/24-employment-relations-act-2000.md#DLM60982) (which confers on the Employment Court exclusive jurisdiction to hear and determine certain proceedings and applications):
+- (c) [section 194A](../2000/24-employment-relations-act-2000.md#DLM60992) (which provides that review proceedings in relation to an employment relationship problem may not be brought in either the Employment Court or the High Court):
+- (d) [section 213](../2000/24-employment-relations-act-2000.md#DLM61423) (which confers on the Court of Appeal exclusive jurisdiction in relation to the review of any proceedings before the Employment Court).
+
+1972 No 130 [s 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 7: replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 7: replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -709,6 +705,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
