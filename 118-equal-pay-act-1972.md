@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Equal Pay Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 20 December 2023
 
 **Assent:** 20 October 1972
 
@@ -1569,15 +1569,13 @@ A pay equity claim raised by an individual employee must—
 
 #### 13ZNA Relationship between pay equity claims and fair pay agreements
 
-(1) Bargaining for a proposed agreement or a proposed variation, or the validation of a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) that covers 1 or more covered employers and 1 or more covered employees does not settle or extinguish an unsettled pay equity claim to which 1 of those employers is a party.
-
-(2) In subsection (1), **bargaining**, **covered employee**, **covered employer**, **fair pay agreement**, **proposed agreement**, and **proposed variation** have the meanings given in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022.
-
 <details><summary>Amendment history</summary>
 
-- Section 13ZNA: inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 13ZNA: repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
+
+*\[Repealed\]*
 
 ### Mediation
 
@@ -2624,9 +2622,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Statutes Amendment Act 2022 (2022 No 75): [section 34](../2022/75-statutes-amendment-act-2022.md#LMS600092)
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
+Statutes Amendment Act 2022 (2022 No 75): [section 34](../2022/75-statutes-amendment-act-2022.md#LMS600092)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
