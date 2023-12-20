@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2023
+**Version as at:** 20 December 2023
 
 **Assent:** 19 August 2000
 
@@ -276,7 +276,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the requirements of any of [sections 64](#DLM59155), [69Y](#DLM1940663), [69ZD](#DLM1940671), [69ZE](#DLM1940672), and [130](#DLM60375):
 - (b) the requirements of [section 2AAC(a)](../1972/118-equal-pay-act-1972.md#LMS427128) and [2A](../1972/118-equal-pay-act-1972.md#DLM408034) of the Equal Pay Act 1972:
-- (ba) the minimum entitlement provisions under [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+- (ba) *\[Repealed\]*
 - (c) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (d) the requirements of [sections 81](../2003/129-holidays-act-2003.md#DLM237190) and [82](../2003/129-holidays-act-2003.md#DLM237191) of the Holidays Act 2003:
 - (e) the minimum entitlements under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
@@ -309,7 +309,7 @@ In this Act, unless the context otherwise requires,—
 
 **minimum entitlement provisions** means—
 
-- (aaa) the minimum entitlement provisions under [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022; and
+- (aaa) *\[Repealed\]*
 - (a) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
 - (b) the minimum entitlements under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); and
 - (c) the provisions of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)
@@ -355,13 +355,13 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **employment standards** paragraph (b): replaced, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 5 **employment standards** paragraph (ba): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 5 **employment standards** paragraph (ba): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 5  **Judge**: amended, on 1 March 2017, by [section 4(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 5  **lawyer**: inserted, on 1 March 2017, by [section 4(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 5 **minimum entitlement provisions**: inserted, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 5 **minimum entitlement provisions** paragraph (aaa): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 5 **minimum entitlement provisions** paragraph (aaa): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **reinstatement**: inserted, on 12 December 2018, by [section 46](../2018/53-employment-relations-amendment-act-2018.md#LMS8203) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -576,17 +576,17 @@ The object of this Part is—
 - (ca) the society's rules contain a provision relating to the process for holding a secret ballot for the purposes of this Act; and
 - (d) the society is independent of, and is constituted and operates at arm's length from, any employer.
 
-(1A) A society may satisfy the requirement in subsection (1)(a) despite having rules (registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)) or a constitution (registered under the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807)) that, for the purposes of the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), enables the society to represent the collective interests of covered employees under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of that Act, whether or not the employees are members of the society or any union.
+(1A) *\[Repealed\]*
 
-(1B) For the purposes of subsection (1A), **covered employee** has the meaning given in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022.
+(1B) *\[Repealed\]*
 
 (2) In deciding whether a society is entitled to be registered as a union, the Registrar of Unions may rely on the statutory declaration made under [section 13(2)(c)](#DLM58634).
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(ca): inserted, on 15 May 2012, by [section 5](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM4054000) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
-- Section 14(1A): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
-- Section 14(1B): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 14(1A): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
+- Section 14(1B): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -833,7 +833,7 @@ A representative of a union may be denied access to a workplace if—
 
 #### 24 Issue of certificate of exemption
 
-(1) The chief executive may, for the purposes of [section 23](#DLM58648), or for the purposes of [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022, issue a certificate of exemption to an employer who is an individual if the chief executive is satisfied that the employer is a practising member of a religious society or order whose doctrines or beliefs preclude membership of any organisation or body other than the religious society or order of which the employer is a member.
+(1) The chief executive may, for the purposes of [section 23](#DLM58648), issue a certificate of exemption to an employer who is an individual if the chief executive is satisfied that the employer is a practising member of a religious society or order whose doctrines or beliefs preclude membership of any organisation or body other than the religious society or order of which the employer is a member.
 
 (2) The chief executive may revoke a certificate of exemption if—
 
@@ -843,7 +843,7 @@ A representative of a union may be denied access to a workplace if—
 
 <details><summary>Amendment history</summary>
 
-- Section 24(1): amended, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 24(1): amended, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -1062,11 +1062,8 @@ The object of this Part is—
   - (ii) including rates of wages or salary in a collective agreement; or
 - (b) disagreement about including a bargaining fee clause under [Part 6B](#DLM59913) in a collective agreement; or
 - (c) the existence of an unsettled pay equity claim between an employer and a claimant under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); or
-- (d) the existence of a requirement to review a pay equity claim settlement under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); or
-- (e) any of the following under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md):
-  - (i) the initiation of bargaining for a proposed agreement or a proposed variation:
-  - (ii) the existence of bargaining for a proposed agreement or a proposed variation:
-  - (iii) the existence of a fair pay agreement.
+- (d) the existence of a requirement to review a pay equity claim settlement under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769).
+- (e) *\[Repealed\]*
 
 (3) For the purposes of subsection (1), opposition to concluding a multi-employer collective agreement is a genuine reason not to conclude a collective agreement if that opposition is based on reasonable grounds.
 
@@ -1079,7 +1076,7 @@ The object of this Part is—
 - Section 33: replaced, on 6 May 2019, by [section 14](../2018/53-employment-relations-amendment-act-2018.md#LMS8134) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 33(2)(c): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 33(2)(d): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 33(2)(e): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 33(2)(e): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -5371,7 +5368,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 - (d) relates to a dispute; or
 - (da) relates to a bargaining fee clause or proposed bargaining fee clause under [Part 6B](#DLM59913); or
 - (e) relates to any matter dealt with in [Part 3](#DLM58624); or
-- (ea) relates to a proposed agreement, a proposed variation, or a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md); or
+- (ea) *\[Repealed\]*
 - (f) is in an essential service and the requirements as to notice that are contained in [section 90](#DLM59985) or [section 91](#DLM59986), as the case may be, have not been complied with; or
 - (g) takes place in contravention of an order of the court.
 
@@ -5389,7 +5386,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 - Section 86(1)(aa): inserted, on 14 May 2013, by [section 8](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM3257206) of the Employment Relations (Secret Ballot for Strikes) Amendment Act 2012 (2012 No 37).
 - Section 86(1)(ba): inserted, on 6 March 2015, by [section 54](../2014/61-employment-relations-amendment-act-2014.md#DLM5160302) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 86(1)(da): inserted, on 1 December 2004, by [section 35](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316423) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 86(1)(ea): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 86(1)(ea): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -7033,9 +7030,8 @@ the whole or any part, as the case may require, of any such wages or other money
 
 (2) Where evidence of the type referred to in subsection (1) is given, the Authority may, unless the defendant proves that those claims are incorrect, accept as proved all claims made by the employee in respect of—
 
-- (a) the wages actually paid to the employee, including overtime rate payments, and penalty rate payments:
-- (b) the hours, days, and time worked by the employee:
-- (c) the district in which the employee worked for each hour and day (*see* [section 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022).
+- (a) the wages actually paid to the employee:
+- (b) the hours, days, and time worked by the employee.
 
 (3) A defendant may not use as evidence any wages and time record that would be inadmissible under [section 232(3)](#DLM61463).
 
@@ -7043,7 +7039,7 @@ the whole or any part, as the case may require, of any such wages or other money
 
 <details><summary>Amendment history</summary>
 
-- Section 132(2): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 132(2): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -7217,7 +7213,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
   - (x) [clauses 18](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106182), [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106184), and [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106188) of Schedule 5 of the Accident Compensation Act 2001; or
   - (xi) [Part 3](../2020/38-education-and-training-act-2020.md#LMS171878) and [sections 589](../2020/38-education-and-training-act-2020.md#LMS267836) and [600](../2020/38-education-and-training-act-2020.md#LMS267849) of the Education and Training Act 2020; or
   - (xi) *\[Repealed\]*
-- (xii) the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md).
+  - (xii) *\[Repealed\]*
 - (b) any order, determination, direction, or requirement made or given under this Act by the Authority or a member or officer of the Authority.
 - (c) any order, determination, direction, or requirement made or given under the [Screen Industry Workers Act 2022](../2022/52-screen-industry-workers-act-2022.md#LMS230341) by the Authority or a member or an officer of the Authority.
 
@@ -7246,7 +7242,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 - Section 137(1)(a)(x): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 137(1)(a)(xi): inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 137(1)(a)(xi): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
-- Section 137(1)(a)(xii): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 137(1)(a)(xii): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 137(1)(c): inserted, on 30 December 2022, by [section 103](../2022/52-screen-industry-workers-act-2022.md#LMS566244) of the Screen Industry Workers Act 2022 (2022 No 52).
 - Section 137(4): substituted, on 5 May 2003, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 137(4)(b): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
@@ -8293,7 +8289,7 @@ must keep confidential any statement, admission, or document created or made for
 
 (2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's entitlements specified in subsection (3).
 
-(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902), the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103), or the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md).
+(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902), or the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103).
 
 <details><summary>Amendment history</summary>
 
@@ -8302,7 +8298,7 @@ must keep confidential any statement, admission, or document created or made for
 - Section 148A(1): amended, on 1 April 2016, by [section 20(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(2): amended, on 1 April 2016, by [section 20(3)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(3): inserted, on 1 April 2016, by [section 20(4)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 148A(3): amended, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 148A(3): amended, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 148A(3): amended, on 1 July 2017, by [section 20(2)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 
 </details>
@@ -8674,7 +8670,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
   - (iiia) under [section 25](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601000) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016:
   - (iv) under [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983:
   - (v) under [section 13](../1983/143-wages-protection-act-1983.md#DLM74856) of the Wages Protection Act 1983:
-  - (vi) under [section 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022:
+  - (vi) *\[Repealed\]*
 - (n) compliance orders under [section 137](#DLM60387):
 - (o) objections under [section 225](#DLM61450) to demand notices:
 - (p) orders for interim reinstatement under [section 127](#DLM60370):
@@ -8691,7 +8687,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
   - (vi) determining whether the terms and conditions of employment in an employee’s employment agreement are more or less favourable than the terms and conditions of employment in a pay equity claim settlement for the purposes of [section 13ZM](../1972/118-equal-pay-act-1972.md#LMS427344) of that Act:
   - (vii) determining whether to provide for recovery of an amount of remuneration for past work, and the amount to provide, under [section 13ZZD](../1972/118-equal-pay-act-1972.md#LMS427385) of that Act:
   - (viii) determining the applicable start date for the purposes of [section 13ZZE](../1972/118-equal-pay-act-1972.md#LMS427390) of that Act:
-- (qe) all matters arising under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) and, in particular, those listed in [section 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of that Act:
+- (qe) *\[Repealed\]*
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
@@ -8724,12 +8720,12 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(m)(iib): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
-- Section 161(1)(m)(vi): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 161(1)(m)(vi): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qc): inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 161(1)(qd): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 161(1)(qe): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 161(1)(qe): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 161(2): amended, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(2): amended, on 12 December 2018, by [section 35(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -10499,7 +10495,7 @@ The functions of the chief executive under this Act are—
 - (a) this Act; and
 - (ab) the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103); and
 - (b) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); and
-- (ba) the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md); and
+- (ba) *\[Repealed\]*
 - (c) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
 - (ca) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902); and
 - (d) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); and
@@ -10515,7 +10511,7 @@ The functions of the chief executive under this Act are—
 
 - Section 223(1)(ab): inserted, on 1 July 2017, by [section 20(4)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 223(1)(ab): amended, on 7 August 2020, by [section 23(2)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
-- Section 223(1)(ba): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 223(1)(ba): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 223(1)(c): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 223(1)(ca): inserted, on 25 February 2016, by [section 31(4)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 223(1)(da): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -10678,10 +10674,7 @@ An improvement notice may be withdrawn at any time by a Labour Inspector, but th
 
 (1) A Labour Inspector (or a person authorised by a Labour Inspector to do so) may serve on an employer a demand notice, in the prescribed form, if—
 
-- (a) an employee makes a complaint to the Labour Inspector, or the Labour Inspector believes on reasonable grounds, that an employee has not received wages or holiday pay or other money payable by the employer to the employee under—
-  - (i) the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md); or
-  - (ii) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); or
-  - (iii) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); and
+- (a) an employee makes a complaint to the Labour Inspector, or the Labour Inspector believes on reasonable grounds, that an employee has not received wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
 - (b) the Labour Inspector has given the employer not less than 7 days to comment on the complaint or the grounds for the Labour Inspector's belief; and
 - (c) the Labour Inspector, after considering any comments made by the employer under paragraph (b), is satisfied that the employee is entitled to the wages or holiday pay or other money; and
 - (d) the Labour Inspector is satisfied that the employer is not willing to pay the wages or holiday pay or other money to the employee in a reasonable manner or within a reasonable time.
@@ -10697,7 +10690,7 @@ An improvement notice may be withdrawn at any time by a Labour Inspector, but th
 
 <details><summary>Amendment history</summary>
 
-- Section 224(1)(a): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 224(1)(a): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -10747,11 +10740,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 #### 228 Actions by Labour Inspector
 
-(1) A Labour Inspector may commence an action on behalf of an employee to recover any wages or holiday pay or other money payable by an employer to that employee under—
-
-- (a) the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md); or
-- (b) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); or
-- (c) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092).
+(1) A Labour Inspector may commence an action on behalf of an employee to recover any wages or holiday pay or other money payable by an employer to that employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386).
 
 (2) If a Labour Inspector commences an action under subsection (1), the Labour Inspector must not issue an improvement notice under [section 223D](#DLM3641367) or serve a demand notice under [section 224](#DLM61448) in respect of the same wages or holiday pay or other money.
 
@@ -10759,7 +10748,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 <details><summary>Amendment history</summary>
 
-- Section 228(1): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 228(1): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Section 228(2): substituted, on 1 April 2011, by [section 38](../2010/125-employment-relations-amendment-act-2010.md#DLM3172574) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
@@ -11024,16 +11013,13 @@ any Labour Inspector while the Labour Inspector is lawfully exercising or perfor
 
 In [sections 235B to 235F](#DLM6803824), **infringement offence** means—
 
-- (a) a failure by an employer to comply with the requirements of—
-  - (i) [section 64(1) or (2)](#DLM59155) or [130(1)](#DLM60375) of this Act; or
-  - (ii) [section 269(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) or [270(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022; or
-  - (iii) [section 81(2)](../2003/129-holidays-act-2003.md#DLM237190) of the Holidays Act 2003:
+- (a) a failure by an employer to comply with the requirements of [section 64(1) or (2)](#DLM59155) or [130(1)](#DLM60375) of this Act or [section 81(2)](../2003/129-holidays-act-2003.md#DLM237190) of the Holidays Act 2003:
 - (b) breaches of this Act that are prescribed by regulations as infringement offences.
 
 <details><summary>Amendment history</summary>
 
 - Section 235A: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 235A(a): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 235A(a): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -14442,11 +14428,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
+
 [Employment Relations (Extended Time for Personal Grievance for Sexual Harassment) Amendment Act 2023](../2023/28-employment-relations-extended-time-for-personal-grievance-for-sexual-harassment.md#LMS577468) (2023 No 28)
 
 Security Information in Proceedings (Repeals and Amendments) Act 2022 (2022 No 72): [sections 88–91](../2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md#LMS782239)
-
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
 
 Screen Industry Workers Act 2022 (2022 No 52): [sections 101–105](../2022/52-screen-industry-workers-act-2022.md#LMS239080)
 
