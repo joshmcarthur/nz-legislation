@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 20 December 2023
 
 **Assent:** 16 December 1983
 
@@ -264,19 +264,16 @@ This Act shall bind the Crown.
 
 (1) Notwithstanding anything to the contrary in any enactment, award, collective agreement, determination, or contract of service, but subject to [sections 7 to 9](#DLM74419), every worker who belongs to a class of workers in respect of whom a minimum rate of wages has been prescribed under this Act, shall be entitled to receive from his employer payment for his work at not less than that minimum rate.
 
-(2) However, if a worker is a covered employee in relation to a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), the worker is entitled to receive no less than the greater of—
+(2) *\[Repealed\]*
 
-- (a) the minimum rate to which the worker is entitled under this Act; and
-- (b) the minimum rate to which the worker is entitled under the fair pay agreement.
-
-(3) In subsection (2), **covered employee** and **fair pay agreement** have the meanings as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022.
+(3) *\[Repealed\]*
 
 1945 No 44 s 2(1); 1970 No 137 [s 6](../1970/137-age-of-majority-act-1970.md#DLM396805); 1974 No 137 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 6(2): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
-- Section 6(3): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 6(2): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
+- Section 6(3): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -316,24 +313,17 @@ This Act shall bind the Crown.
 - (a) comes into force on the date it is issued or any other date as stated in the permit; and
 - (b) remains in force for the period stated in the permit.
 
-(4) While a permit remains in force, the rate of wages stated in the permit is taken to be,—
-
-- (a) if the worker is a covered employee in relation to a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), the minimum rate of wages set out in the fair pay agreement for the worker; or
-- (b) in all other cases, the minimum rate of wages prescribed under this Act for the worker.
+(4) While a permit remains in force, the rate of wages stated in the permit is taken to be the minimum rate of wages prescribed under this Act for the worker.
 
 (5) A Labour Inspector may revoke a permit at any time if the Inspector considers it is no longer reasonable and appropriate for the permit to remain in force.
 
-(6) In this section,—
-
-**covered employee** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022
-
-**disability** has the same meaning as in [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
+(6) In this section, **disability** has the same meaning as in [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 28 March 2007, by [section 4](../2007/12-minimum-wage-amendment-act-2007.md#DLM406428) of the Minimum Wage Amendment Act 2007 (2007 No 12).
-- Section 8(4): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
-- Section 8(6): replaced, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 8(4): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
+- Section 8(6): replaced, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -688,7 +678,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
