@@ -9,9 +9,9 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 20 December 2023
 
 **Assent:** 16 August 2021
 
@@ -82,7 +82,7 @@ The purposes of this Act are to—
 
 (3) [Part 2](#LMS287157) provides for the continuation of the Reserve Bank of New Zealand (the **Bank**). The Part provides for—
 
-- (a) the Bank’s objectives, including the economic objectives and the financial stability objective; and
+- (a) the Bank’s objectives, including the economic objective and the financial stability objective; and
 - (b) the Bank’s functions, including acting as New Zealand’s central bank, acting as a prudential regulator and supervisor of banks, insurers, and other financial institutions, and monitoring the financial system; and
 - (c) the Bank to be a body corporate with the power to do anything that a natural person may do; and
 - (d) the role of the Minister to oversee and manage the Crown’s interests in, and relationship with, the Bank; and
@@ -92,7 +92,7 @@ The purposes of this Act are to—
 
 (4) [Part 3](#LMS287203) relates to the Bank’s function to act as New Zealand’s central bank. This function includes—
 
-- (a) formulating (through the MPC) and implementing a monetary policy directed to the economic objectives; and
+- (a) formulating (through the MPC) and implementing a monetary policy directed to the economic objective; and
 - (b) managing foreign reserves and otherwise dealing in foreign exchange; and
 - (c) issuing bank notes and coins in New Zealand; and
 - (d) providing liquidity facilities; and
@@ -122,6 +122,13 @@ The purposes of this Act are to—
 - (b) a power for the Bank to share information; and
 - (c) providing for the Council of Financial Regulators to facilitate co-operation and co-ordination between financial regulators; and
 - (d) setting out regulation-making powers (including powers to prescribe fees and levies).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3)(a): amended, on 20 December 2023, by [section 5](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926943) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 4(4)(a): amended, on 20 December 2023, by [section 5](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926943) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS287012"></a>
 
@@ -302,11 +309,9 @@ This Act binds the Crown.
 
 (1) The Bank’s main objectives are—
 
-**Economic objectives**
+**Economic objective**
 
-- (a) the economic objectives of—
-  - (i) achieving and maintaining stability in the general level of prices over the medium term; and
-  - (ii) supporting maximum sustainable employment; and
+- (a) the economic objective of achieving and maintaining stability in the general level of prices over the medium term; and
 
 **Financial stability objective**
 
@@ -320,6 +325,13 @@ This Act binds the Crown.
 
 (3) When the Bank is performing or exercising a function or power that is conferred or imposed by other legislation, the Bank also has the objective of acting in a way that furthers the objectives or purposes of that other legislation.
 
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(a) heading: replaced, on 20 December 2023, by [section 4](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926941) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 9(1)(a): replaced, on 20 December 2023, by [section 4](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926941) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
+
 <a id="LMS287018"></a>
 
 #### 10 Bank’s functions
@@ -327,7 +339,7 @@ This Act binds the Crown.
 (1) The Bank’s functions are as follows:
 
 - (a) to act as the central bank for New Zealand, including by—
-  - (i) formulating (through the MPC) and implementing a monetary policy directed to the economic objectives, while recognising the Crown’s right to determine economic policy (*see* [subpart 2](#LMS287176) of Part 3); and
+  - (i) formulating (through the MPC) and implementing a monetary policy directed to the economic objective, while recognising the Crown’s right to determine economic policy (*see* [subpart 2](#LMS287176) of Part 3); and
   - (ii) doing the other things set out in [section 116](#LMS287159):
 - (b) to act as a prudential regulator and supervisor under prudential legislation, including by—
   - (i) carrying out prudential supervision; and
@@ -356,6 +368,12 @@ This Act binds the Crown.
 (4) Subsection (1)(f) is subject to any provision of the legislation referred to in that paragraph that restricts the publication or disclosure of information by the Bank (for example, [section 105](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200781) of the Banking (Prudential Supervision) Act 1989).
 
 2004 No 115 [s 14](../2004/115-crown-entities-act-2004.md#DLM329928)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(a)(i): amended, on 20 December 2023, by [section 6](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926944) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS480468"></a>
 
@@ -1933,7 +1951,7 @@ The Bank must act as the central bank for New Zealand.
 
 The central bank functions include—
 
-- (a) formulating (through the MPC) and implementing a monetary policy directed to the economic objectives, while recognising the Crown’s right to determine economic policy (*see* [subpart 2](#LMS287176)); and
+- (a) formulating (through the MPC) and implementing a monetary policy directed to the economic objective, while recognising the Crown’s right to determine economic policy (*see* [subpart 2](#LMS287176)); and
 - (b) managing foreign reserves and otherwise dealing in foreign exchange for the purposes of the Bank’s objectives (*see* [subpart 3](#LMS287188)); and
 - (c) doing the following to ensure that bank notes and coins in New Zealand meet the needs of the public (*see* [subparts 4](#LMS287195) and [5](#LMS345493)):
   - (i) issuing bank notes and coins:
@@ -1948,6 +1966,12 @@ The central bank functions include—
 - (g) liaising and co-operating with other central banks and relevant international institutions; and
 - (h) carrying out any other central banking activities that are consistent with the Bank’s objectives and the purposes of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 116(a): amended, on 20 December 2023, by [section 7](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926945) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
+
 <a id="LMS287176"></a>
 
 ### Subpart 2 Monetary policy
@@ -1958,25 +1982,35 @@ The central bank functions include—
 
 #### 117 Function to formulate monetary policy through MPC
 
-(1) The Bank, acting through the MPC, has the function of formulating a monetary policy directed to the economic objectives of—
-
-- (a) achieving and maintaining stability in the general level of prices over the medium term; and
-- (b) supporting maximum sustainable employment.
+(1) The Bank, acting through the MPC, has the function of formulating a monetary policy directed to the economic objective of achieving and maintaining stability in the general level of prices over the medium term.
 
 (2) The function of **formulating** monetary policy includes deciding the approach by which the operational objectives set out in an MPC remit are intended to be achieved.
 
 1989 No 157 [s 8(1), (3)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199892)
 
+<details><summary>Amendment history</summary>
+
+- Section 117(1): replaced, on 20 December 2023, by [section 8](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926946) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
+
 <a id="LMS320606"></a>
 
-#### 118 MPC must formulate monetary policy in manner consistent with economic objectives and MPC remit
+#### 118 MPC must formulate monetary policy in manner consistent with economic objective and MPC remit
 
 The MPC must formulate monetary policy in a manner consistent with—
 
-- (a) the economic objectives; and
+- (a) the economic objective; and
 - (b) the MPC remit.
 
 1989 No 157 Schedule 2 [cl 31(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS182242)
+
+<details><summary>Amendment history</summary>
+
+- Section 118 heading: amended, on 20 December 2023, by [section 9(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926947) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 118(a): amended, on 20 December 2023, by [section 9(2)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926947) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS289746"></a>
 
@@ -2030,14 +2064,24 @@ Despite [section 120](#LMS287163), the Bank is not required to implement a monet
 
 (2) The MPC remit may specify or provide for the operational objectives in any way that the Minister thinks fit, including by specifying or providing for 1 or more of the following matters:
 
-- (a) a target or targets for an economic objective:
-- (b) a framework for weighting the economic objectives:
-- (c) defining any matters in connection with an economic objective:
-- (d) a requirement for the MPC to have regard to 1 or more matters in connection with seeking to achieve an economic objective.
+- (a) a target or targets for the economic objective:
+- (b) a framework for weighting the economic objectives (if an Order in Council in force under [section 125](#LMS287167) provides for more than 1 economic objective):
+- (c) defining any matters in connection with the economic objective:
+- (d) a requirement for the MPC to have regard to 1 or more matters in connection with seeking to achieve the economic objective.
 
-(3) A matter under subsection (2) must not be inconsistent with an economic objective.
+(3) A matter under subsection (2) must not be inconsistent with the economic objective.
 
 1989 No 157 [s 10(2)–(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199894)
+
+<details><summary>Amendment history</summary>
+
+- Section 123(2)(a): amended, on 20 December 2023, by [section 10(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926948) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 123(2)(b): amended, on 20 December 2023, by [section 10(2)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926948) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 123(2)(c): amended, on 20 December 2023, by [section 10(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926948) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 123(2)(d): amended, on 20 December 2023, by [section 10(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926948) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 123(3): amended, on 20 December 2023, by [section 10(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926948) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS287166"></a>
 
@@ -2055,15 +2099,12 @@ Despite [section 120](#LMS287163), the Bank is not required to implement a monet
 
 (1) The Governor-General may, by Order in Council, on the advice of the Minister, direct the MPC to formulate, and the Bank to implement, monetary policy for 1 or more economic objectives for a period not exceeding 12 months that is specified in the order.
 
-(2) The economic objective or objectives may be—
-
-- (a) only 1 of the objectives specified in [section 9(1)(a)](#LMS287017) (instead of both); or
-- (b) 1 or more new objectives in addition to or instead of either or both of the economic objectives specified in [section 9(1)(a)](#LMS287017).
+(2) The economic objective or objectives may be in addition to or instead of the economic objective specified in [section 9(1)(a)](#LMS287017).
 
 (3) While the Order in Council is in force,—
 
 - (a) the MPC must formulate, and the Bank must implement, monetary policy in accordance with the economic objective or objectives specified in the Order in Council; and
-- (b) the MPC and the Bank must disregard either or both of the economic objectives specified in [section 9(1)(a)](#LMS287017) if so required by the Order in Council.
+- (b) the MPC and the Bank must disregard the economic objective specified in [section 9(1)(a)](#LMS287017) if so required by the Order in Council.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -2078,6 +2119,13 @@ Despite [section 120](#LMS287163), the Bank is not required to implement a monet
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 125(2): replaced, on 20 December 2023, by [section 11(1)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926949) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+- Section 125(3)(b): amended, on 20 December 2023, by [section 11(2)](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926949) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS473367"></a>
 
@@ -2217,7 +2265,7 @@ The report under [section 131](#LMS287175) must contain the information required
 
 #### 136 Effect of directions on operational objectives
 
-(1) This section applies if the Bank considers that giving effect to a direction under [section 134](#LMS287183) (while not being inconsistent with the economic objectives) would be inconsistent with 1 or more operational objectives set out in an MPC remit.
+(1) This section applies if the Bank considers that giving effect to a direction under [section 134](#LMS287183) (while not being inconsistent with the economic objective) would be inconsistent with 1 or more operational objectives set out in an MPC remit.
 
 (2) The Bank may, by notice in writing,—
 
@@ -2227,6 +2275,12 @@ The report under [section 131](#LMS287175) must contain the information required
 (3) The Bank may only give a notice with the approval of the MPC.
 
 1989 No 157 [s 19(1)–(3)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200006)
+
+<details><summary>Amendment history</summary>
+
+- Section 136(1): amended, on 20 December 2023, by [section 12](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926950) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS289819"></a>
 
@@ -2244,11 +2298,17 @@ The report under [section 131](#LMS287175) must contain the information required
 
 #### 138 Effect of directions on monetary policy
 
-(1) If the Bank considers that giving effect to a direction under [section 134](#LMS287183) would be inconsistent with the economic objectives, the Bank may, by notice in writing, advise the Minister that the MPC and the Bank do not propose to give effect to the direction.
+(1) If the Bank considers that giving effect to a direction under [section 134](#LMS287183) would be inconsistent with the economic objective, the Bank may, by notice in writing, advise the Minister that the MPC and the Bank do not propose to give effect to the direction.
 
 (2) The Bank may only give a notice with the approval of the MPC.
 
 1989 No 157 [s 20(1), (2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200007)
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1): amended, on 20 December 2023, by [section 13](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926951) of the Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023 (2023 No 64).
+
+</details>
 
 <a id="LMS289825"></a>
 
@@ -6973,6 +7033,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md#LMS926928) (2023 No 64)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
