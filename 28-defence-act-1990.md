@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 20 December 2023
 
 **Assent:** 1 April 1990
 
@@ -127,7 +127,7 @@ but does not include an officer
 
 **naval establishment** means any area of land or water (either in New Zealand or elsewhere) used or set aside for the purposes of the Navy; and includes any building or other premises, tents, structures, or works on any such land, and any structures or works in any such water
 
-**naval ship** means any of Her Majesty’s New Zealand ships; and includes any ship used or set aside for the purposes of the Navy
+**naval ship** means any of His Majesty’s New Zealand ships; and includes any ship used or set aside for the purposes of the Navy
 
 **Navy** means the New Zealand Naval Forces constituted under [section 11(3)](#DLM205891)
 
@@ -236,6 +236,7 @@ but does not include an officer
 - Section 2(1) **defence area**: amended, on 28 July 1997, by [section 2(1)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) **defence area** paragraph (c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **intellectual property**: inserted, on 28 July 1997, by [section 2(2)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) **naval ship**: editorial change made by the PCO, on 4 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **New Zealand force**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **relative rank**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **ship**: amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
@@ -1234,7 +1235,7 @@ shall be determined from time to time by the Remuneration Authority.
 
 (5) Nothing in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) applies to the conditions of service of members of the Armed Forces.
 
-(5A) Nothing in the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) applies to members of the Armed Forces.
+(5A) *\[Repealed\]*
 
 (6) Nothing in this section affects any conditions of service in force in respect of members of the Armed Forces immediately before 1 April 1988.
 
@@ -1251,7 +1252,7 @@ shall be determined from time to time by the Remuneration Authority.
 - Section 45(4)(c): substituted, on 17 May 2005, by [section 6](../2005/49-defence-amendment-act-2005.md#DLM347661) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(4)(d): substituted, on 17 May 2005, by [section 6](../2005/49-defence-amendment-act-2005.md#DLM347661) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(5): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 45(5A): inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 45(5A): repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -1571,7 +1572,7 @@ that member’s period of service shall not be deemed to have been completed unt
 - (a) the benefit of any Air Force base or unit of the Air Force, or of members or discharged members of the Air Force generally or members or discharged members of any part of the Air Force, or of the dependants of any such members or discharged or deceased members; and
 - (b) any other object of any kind that the Chief of Air Force considers will be beneficial to the Air Force or to members of the Air Force.
 
-(6) Without limiting the provisions of subsections (2) to (5), money forming part of any fund established under this section may from time to time, with the prior consent of the appropriate service authority, be spent on the acquisition of any land (whether Crown land or otherwise) to be held for any of the objects of the fund. Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of Her Majesty the Queen for the purposes of this section.
+(6) Without limiting the provisions of subsections (2) to (5), money forming part of any fund established under this section may from time to time, with the prior consent of the appropriate service authority, be spent on the acquisition of any land (whether Crown land or otherwise) to be held for any of the objects of the fund. Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of the Sovereign for the purposes of this section.
 
 (7) Any land so acquired may, with the prior consent of the appropriate service authority, be disposed of for valuable consideration, and on any such disposal, the land shall cease to be subject to this section. The proceeds of any such disposition shall be held for the purposes of the fund from which the money for the acquisition of the land was expended.
 
@@ -1605,6 +1606,7 @@ that member’s period of service shall not be deemed to have been completed unt
 - Section 58(5): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 17 May 2005, by [section 7(4)](../2005/49-defence-amendment-act-2005.md#DLM347662) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 58(5)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(6): editorial change made by the PCO, on 4 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 58(11): amended, on 7 July 2010, by [section 4](../2010/61-defence-amendment-act-2010.md#DLM3041705) of the Defence Amendment Act 2010 (2010 No 61).
 - Section 58(11): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
@@ -2757,7 +2759,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
