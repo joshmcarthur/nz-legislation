@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2023-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2023
+**Version as at:** 20 December 2023
 
 **Assent:** 17 December 2003
 
@@ -238,18 +238,13 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 #### 6A Relationship between Act and fair pay agreements
 
-(1) If an employee is a covered employee in relation to a fair pay agreement under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), the employee is entitled to receive no less than the greater of—
-
-- (a) each entitlement under this Act; and
-- (b) the corresponding entitlement under the fair pay agreement.
-
-(2) In subsection (1), **covered employee** and **fair pay agreement**  have the meanings as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022.
-
 <details><summary>Amendment history</summary>
 
-- Section 6A: inserted, on 1 December 2022, by [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the Fair Pay Agreements Act 2022 (2022 No 58).
+- Section 6A: repealed, on 20 December 2023, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM236850"></a>
 
@@ -2922,7 +2917,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Fair Pay Agreements Act 2022 (2022 No 58): [section 285](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md)
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
