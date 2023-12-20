@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2023-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2023
+**Version as at:** 20 December 2023
 
 Michael Hardie Boys, Governor-General
 
@@ -28,11 +28,11 @@ Note 4 at the end of this version provides a list of the amendments included in 
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316) and [section 283](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <details><summary>Amendment history</summary>
 
-- Enacting statement: amended, on 8 June 2023, by [regulation 4](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824966) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Enacting statement: amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -81,9 +81,7 @@ These regulations come into force on 27 November 2000.
 
 (2) In these regulations, unless the context otherwise requires,—
 
-- (a) any word or expression that is defined in the Act or in the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), and that is used, but not defined, in these regulations—
-  - (i) has the same meaning as in the Act, for the purpose of any matter that relates to the Act; and
-  - (ii) has the same meaning as in the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md), for the purpose of any matter that relates to that Act:
+- (a) any word or expression that is defined in the Act and that is used, but not defined, in these regulations has the same meaning as it has in the Act:
 - (b) a reference to a numbered form is a reference to the form so numbered in [Schedule 1](#DLM2034852).
 
 SR 1991/226 r 2
@@ -93,7 +91,7 @@ SR 1991/226 r 2
 - Regulation 3(1)  **address for service**: amended, on 11 October 2013, by [regulation 4](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498808) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 - Regulation 3(1) **overseas company**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 - Regulation 3(1) **overseas party**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
-- Regulation 3(2)(a): replaced, on 8 June 2023, by [regulation 5](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824967) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 3(2)(a): replaced, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -160,7 +158,7 @@ SR 1991/226 r 3
 
 (1) An election under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act is made by filing with the Registrar of the court, within the time prescribed by section 179(2) of the Act, 3 copies of a statement of claim in [form 1](#DLM2034854).
 
-(1A) An election under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 is made by filing with the Registrar of the court, within the time prescribed by clause 16(2) of Schedule 3 of that Act, 3 copies of a statement of claim in accordance with regulation 11A.
+(1A) *\[Revoked\]*
 
 (2) The statement of claim must be accompanied by a copy of the determination to which the election relates.
 
@@ -168,7 +166,7 @@ SR 1991/226 r 3
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1A): inserted, on 8 June 2023, by [regulation 6](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824968) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 7(1A): revoked, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -273,7 +271,7 @@ SR 1991/226 r 21(4)
 - (d) the relief sought, including, in the case of money, the method by which the claim is calculated:
 - (e) the grounds of the claim:
 - (f) any claim for interest, including the method by which the interest is to be calculated:
-- (g) in the case of a statement of claim filed under [regulation 7](#DLM2034733), whether a full hearing (a hearing *de novo*) is sought, and, if not, the matters required by [section 179(4)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act or [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 (as applicable), namely,—
+- (g) in the case of a statement of claim filed under [regulation 7](#DLM2034733), whether a full hearing (a hearing *de novo*) is sought, and, if not, the matters required by [section 179(4)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act, namely,—
   - (i) any error of law or fact alleged by the plaintiff; and
   - (ii) any question of law or fact to be resolved; and
   - (iii) the grounds on which the election is made, which grounds are to be specified with such reasonable particularity as to give full advice to both the court and the other parties of the issues involved; and
@@ -291,7 +289,7 @@ SR 1991/226 r 25
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1)(g): amended, on 8 June 2023, by [regulation 7](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824969) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 11(1)(g): amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -299,23 +297,13 @@ SR 1991/226 r 25
 
 #### 11A Statement of claim to challenge determination of Authority under Fair Pay Agreements Act 2022
 
-(1) A statement of claim for the court to consider a written determination from the Authority under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 must include the following information:
-
-- (a) the full name and address of the defendant:
-- (b) a statement confirming that the plaintiff elects to have the court hear a matter that is dealt with in a determination of the Authority:
-- (c) a statement specifying whether the election relates to the whole, or a specified part, of the determination:
-- (d) the particulars of the claim specified in accordance with [regulation 11](#DLM2034893):
-- (e) whether the plaintiff is seeking a hearing *de novo* or in relation to certain specified issues:
-- (f) if the plaintiff is not seeking a hearing *de novo*, a statement specifying the matters required by [clause 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 in consecutively numbered paragraphs:
-- (g) a statement confirming that the prescribed fee accompanies the statement of claim or has already been paid.
-
-(2) The statement of claim must be dated and signed by the plaintiff.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11A: inserted, on 8 June 2023, by [regulation 8](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824971) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 11A: revoked, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2034740"></a>
 
@@ -332,7 +320,7 @@ SR 1991/226 rr 14(3), 15(3), 16(3), 17(3)
 (1) This regulation applies to the following proceedings:
 
 - (a) any matter which is the subject of an election under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act, but which is not to be heard *de novo*:
-- (aa) any matter that is the subject of an election under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, but that is not to be heard *de novo*:
+- (aa) *\[Revoked\]*
 - (b) any application for review, or other proceedings, brought under [section 194](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60990) of the Act:
 - (c) any other proceedings to which this regulation applies by virtue of a direction of the court.
 
@@ -348,7 +336,7 @@ SR 1991/226 rr 10, 11
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(1)(aa): inserted, on 8 June 2023, by [regulation 9](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824972) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 13(1)(aa): revoked, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -379,7 +367,7 @@ SR 1991/226 rr 10, 11
 
 #### 14 Application for special leave to remove matter to court
 
-(1) Every application under [section 178(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965) of the Act, or under [clause 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, for special leave to remove a matter from the Authority to the court must be filed with the Registrar of the court.
+(1) Every application under [section 178(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965) of the Act for special leave to remove a matter from the Authority to the court must be filed with the Registrar of the court.
 
 (2) The application—
 
@@ -394,7 +382,7 @@ SR 1991/226 r 18(1), (2)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(1): amended, on 8 June 2023, by [regulation 10](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824973) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 14(1): amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -1418,7 +1406,7 @@ SR 1991/226 r 19(4)
 
 #### 64 Power to order stay of proceedings
 
-(1) If an election is made under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act or under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, the Authority and the court each have power to order a stay of proceedings under the determination to which the election relates.
+(1) If an election is made under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) of the Act, the Authority and the court each have power to order a stay of proceedings under the determination to which the election relates.
 
 (2) If an application for a rehearing is made under [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61708) of Schedule 3 of the Act, the court has power to order a stay of proceedings under the decision or order to which the application relates.
 
@@ -1429,7 +1417,7 @@ SR 1991/226 r 19(4)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 64(1): amended, on 8 June 2023, by [regulation 11](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824974) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 64(1): amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -1444,15 +1432,13 @@ SR 1991/226 r 19(4)
 
 (2) The application—
 
-- (a) must,—
-  - (i) if it is made in relation to an election under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) or [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM62200) of Schedule 3 of the Act, be in [form 14](#DLM2034877); or
-  - (ii) if it is made in relation to an election under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, be made in accordance with [regulation 65A](#LMS857284); and
+- (a) must, if it is made in relation to an election under [section 179](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60967) or [clause 5](../../../act/public/2000/24-employment-relations-act-2000.md#DLM62200) of Schedule 3 of the Act, be in [form 14](#DLM2034877); and
 - (b) must state the grounds on which the application is made; and
 - (c) must be filed in duplicate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 65(2)(a): replaced, on 8 June 2023, by [regulation 12](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824975) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 65(2)(a): replaced, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
 
@@ -1460,24 +1446,13 @@ SR 1991/226 r 19(4)
 
 #### 65A Application for stay of proceedings under Fair Pay Agreements Act 2022
 
-(1) An application for a stay of proceedings that relate to an election under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022 must include the following:
-
-- (a) whether the applicant is applying to the Authority or the court:
-- (b) the full name and address of the respondent:
-- (c) a statement that the applicant is applying for a stay of proceedings:
-- (d) a statement that the application relates to proceedings in relation to a determination of the Authority:
-- (e) a statement that the applicant has, in proceedings that relate to an election under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, elected to have the matter heard by the court:
-- (f) the file number of the determination of the Authority:
-- (g) the file number of the application:
-- (h) a statement specifying the grounds on which the application is made, which must be specified with enough detail to fully inform both the Authority or the court (as applicable) and the other parties of the issues involved.
-
-(2) The application must be dated and signed by the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 65A: inserted, on 8 June 2023, by [regulation 13](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824977) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 65A: revoked, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM2034830"></a>
 
@@ -1504,13 +1479,13 @@ Except where the Authority or the Registrar of the court or a Judge otherwise or
 
 #### 67A Notice of ordering stay of proceedings under Fair Pay Agreements Act 2022
 
-The Authority or the Registrar of the court must, as soon as practicable after ordering a stay of proceedings under [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3 of the Fair Pay Agreements Act 2022, give notice to the chief executive that it has made the order.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 67A: inserted, on 8 June 2023, by [regulation 14](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824979) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Regulation 67A: revoked, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 
 </details>
+
+*\[Revoked\]*
 
 ### Costs
 
@@ -2215,8 +2190,7 @@ Under the [Employment Relations Act 2000](../../../act/public/2000/24-employment
 
 |  |
 | --- |
-| *[Section 178(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965), Employment Relations Act 2000/[Clause 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) of Schedule 3, Fair Pay Agreements Act 2022*\* |
-| \*Select one |
+| *[Section 178(3)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60965), Employment Relations Act 2000* |
 
 ###### *Proceedings before the Employment Relations Authority*
 
@@ -2270,6 +2244,7 @@ This application is filed by  \_\_\_\_ , on behalf of the above-named applicant,
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 3: amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
 - Schedule 1 form 3: amended, on 8 June 2023, by [regulation 16](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824982) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
 
 </details>
@@ -3340,7 +3315,6 @@ The dismissal of a charge for want of prosecution does not operate as a bar to a
 | --- | --- |
 | - 1AA Filing statement of claim in [form 1AA](#DLM3662907) | 177.78 |
 | - 1 Filing statement of claim in [form 1](#DLM2034854) | 177.78 |
-| - 1A Filing an application under [regulation 11A](#LMS856261)to challenge a determination of the Authority under the [Fair Pay Agreements Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/58-fair-pay-agreements-act-2022.md) | 177.78 |
 | - 2 Filing statement of claim in [form 2](#DLM2034856) | 266.67 |
 | - 2A Filing application for leave to serve statement of claim on overseas party | 177.78 |
 | - 3 Filing application for special leave to remove proceedings to Employment Court | 177.78 |
@@ -3348,6 +3322,12 @@ The dismissal of a charge for want of prosecution does not operate as a bar to a
 | - 5 Filing challenge to objection to disclosure | 88.89 |
 | - 6 Filing application for verification order | 88.89 |
 | - 7 Hearing fee, for each half-day or part thereof after the first day | 217.78 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -3372,6 +3352,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
 [Employment Court (Fair Pay Agreements) Amendment Regulations 2023](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824960) (SL 2023/67)
 
