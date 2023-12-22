@@ -9,7 +9,7 @@ assent: "2023-12-22"
 
 # Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/68/en/2023-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/68/en/2023-12-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 22 December 2023
 
@@ -699,7 +699,7 @@ In [section 43(1)](../../local/1951/21-christchurch-district-drainage-act-1951.m
 
 #### Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
 
-In [section 4(1)](../../private/1969/1-st-josephs-roman-catholic-church-upper-hutt-burial-ground-act-1969.md#DLM106248), replace “Natural and Built Environment Act 2023” with “Resource Management Act 1991”.
+In [section 4(1)](../../local/1951/21-christchurch-district-drainage-act-1951.md#LMS208865), replace “Natural and Built Environment Act 2023” with “Resource Management Act 1991”.
 
 <a id="LMS928035"></a>
 
@@ -4130,7 +4130,7 @@ In [section 80A(4)(b)](../1991/69-resource-management-act-1991.md#DLM7236557), r
 
 #### New section 87AAE
 
-After [section 88AAD](../1991/69-resource-management-act-1991.md#DLM7471365), insert:
+After [section 87AAD](../1991/69-resource-management-act-1991.md#DLM7471365), insert:
 
 > #### 87AAE Other fast-track consenting process
 >
