@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 18 December 2012
 
@@ -1385,16 +1385,16 @@ A special licence must not be issued in circumstances where (in the opinion of t
 
 (3) Any one-way door restriction applicable to the premises does not operate during the hours specified in subsection (2).
 
-(4) An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 if—
+(4) An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening [section 9](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if—
 
 - (a) this section applies to the premises; and
-- (b) the use would comply with [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 if it occurred during any other permitted trading hours.
+- (b) the use would comply with [section 9](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if it occurred during any other permitted trading hours.
 
 <details><summary>Amendment history</summary>
 
 - Section 47A: inserted, on 14 April 2016, by [section 7](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808910) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
-- Section 47A(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 47A(4)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 47A(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 47A(4)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1872,7 +1872,7 @@ Two or more territorial authorities may adopt a single local alcohol policy for 
 
 (2) When producing a draft policy, a territorial authority must have regard to—
 
-- (a) the objectives and policies of the relevant plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) the objectives and policies of its district plan; and
 - (b) the number of licences of each kind held for premises in its district, and the location and opening hours of each of the premises; and
 - (c) any areas in which bylaws prohibiting alcohol in public places are in force; and
 - (d) the demography of the district's residents; and
@@ -1886,7 +1886,7 @@ Two or more territorial authorities may adopt a single local alcohol policy for 
 
 <details><summary>Amendment history</summary>
 
-- Section 78(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 78(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2104,17 +2104,17 @@ A territorial authority may discontinue the development of a local alcohol polic
 
 <a id="DLM3339570"></a>
 
-#### 93 Relationship of local alcohol policies and plans under Natural and Built Environment Act 2023
+#### 93 Relationship of local alcohol policies and district plans
 
-(1) A local alcohol policy may contain a policy more restrictive than the relevant plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(1) A local alcohol policy may contain a policy more restrictive than the relevant district plan.
 
-(2) A local alcohol policy does not authorise any thing forbidden by the relevant plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(2) A local alcohol policy does not authorise any thing forbidden by the relevant district plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 93 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 93(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 93(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 93 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 93(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 93(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2188,12 +2188,12 @@ An application for a licence—
   - (ii) because of the building's current use, its owner is not required to provide and maintain such a scheme; or
   - (iii) because of the nature of the building, its owner is exempt from the requirement to provide and maintain such a scheme; and
 - (e) must be accompanied by the prescribed fee; and
-- (f) except in the case of an application relating to a conveyance, must be accompanied by a certificate by the territorial authority that the proposed use of the premises meets requirements of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and of the building code.
+- (f) except in the case of an application relating to a conveyance, must be accompanied by a certificate by the territorial authority that the proposed use of the premises meets requirements of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and of the building code.
 
 <details><summary>Amendment history</summary>
 
 - Section 100(d)(i): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 100(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 100(f): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2992,7 +2992,7 @@ An applicant for a special licence—
 (1) If, in the opinion of the licensing committee concerned, an application for a special licence relates to a large-scale event, the committee may do any or all of the following:
 
 - (a) require the applicant to provide the committee with a management plan describing how the applicant proposes to deal with matters such as security, monitoring, interaction with local residents, and public health concerns:
-- (b) require the applicant to provide the committee with a certificate by the territorial authority that the proposed use of the premises meets the requirements of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and of the building code:
+- (b) require the applicant to provide the committee with a certificate by the territorial authority that the proposed use of the premises meets the requirements of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and of the building code:
 - (c) require the applicant to liaise with the Police and the territorial authority on planning for the event.
 
 (2) In deciding whether to issue a special licence, the licensing committee concerned may have regard to the following matters (in addition to the matters stated in [section 142(1)](#DLM3339623)):
@@ -3002,7 +3002,7 @@ An applicant for a special licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 143(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 143(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8359,9 +8359,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60): [Part 1](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791399)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60): [Part 1](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791399)
 
 [Sale and Supply of Alcohol (Rugby World Cup 2023 Extended Trading Hours) Amendment Act 2023](../2023/39-sale-and-supply-of-alcohol-rugby-world-cup-2023-extended-trading-hours.md#LMS853465) (2023 No 39)
 
