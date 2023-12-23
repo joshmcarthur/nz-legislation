@@ -9,9 +9,9 @@ assent: "2022-12-14"
 
 # Water Services Entities Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/77-water-services-entities-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/77-water-services-entities-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/77/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 14 December 2022
 
@@ -382,10 +382,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **regional representative group** means, in relation to a water services entity, the regional representative group established for the entity under [section 27](#LMS537724)
 
-**regional spatial strategy** has the meaning set out in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023
-
-**regional spatial strategy** has the same meaning as in [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023
-
 **regulations** means regulations made under [section 484](#LMS908669) or [section 485](#LMS908670) (as the case may be)
 
 **reserve** has the same meaning as in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
@@ -444,7 +440,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **Te Mana o te Wai**—
 
-- (a) has the meaning set out in the national planning framework made by Order in Council under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (a) has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement (*see also* [sections 4](#LMS677447), [5](#LMS534828), and [14](#LMS534856) of this Act); and
 - (b) applies, for the purposes of this Act, to water (as that term is defined in this section)
 
 **Te Mana o te Wai statement for water services** means a statement provided by mana whenua to a water services entity under [section 143](#LMS540588)
@@ -594,8 +590,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 6(1) **rating information database**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **regional council**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **regional planning committee**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 6(1) **regional spatial strategy**: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
-- Section 6(1) **regional spatial strategy**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 6(1) **regional spatial strategy**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1) **regional spatial strategy**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) **regulations**: amended, on 31 August 2023, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **reserve**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **resource consent**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
@@ -606,7 +602,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 6(1) **stormwater network** paragraph (b)(iii): inserted, on 31 August 2023, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **stormwater network** paragraph (c): inserted, on 31 August 2023, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **subsidiary**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 6(1) **Te Mana o te Wai**: replaced, on 31 August 2023, by [section 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 6(1) **Te Mana o te Wai**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1) **trade waste**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **trade waste carrier**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
 - Section 6(1) **trade waste permit**: inserted, on 31 August 2023, by [section 6(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
@@ -3680,12 +3676,12 @@ The purpose of a statement of intent is to promote the public accountability of 
 - (a) in detail for each of the first 3 financial years covered by the statement; and
 - (b) in outline for each of the later financial years covered by the statement.
 
-(7) In preparing a statement of intent, the board must take into account each regional spatial strategy and implementation plan (as defined in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023) that applies within the entity’s service area.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 148(4A): inserted, on 31 August 2023, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 148(7): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 148(7): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3772,11 +3768,11 @@ The board of a water services entity must, as soon as practicable after providin
 - (d) any actions the entity intends to take in a particular geographic area (consistent with its statement of intent) in response to advice provided (to the entity’s regional representative group) by a regional advisory panel; and
 - (e) how the plan relates to any actions the entity intends to take (consistent with its plan under [section 144(2)](#LMS540625)) as part of its response to a Te Mana o te Wai statement for water services.
 
-(2) An asset management plan must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 152(2): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 152(2): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3806,11 +3802,11 @@ As soon as practicable after an asset management plan is provided to the regiona
 - (b) comply with [section 155](#LMS540240); and
 - (c) be prepared in accordance with [Part 3](#LMS540912) of Schedule 3.
 
-(3) In preparing the financial strategy required by [section 155(1)(c)](#LMS540240), the board must take into account each regional spatial strategy that applies within the entity’s service area.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 154(3): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 154(3): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3931,14 +3927,14 @@ As soon as practicable after a funding and pricing plan is provided to the regio
 - (a) that infrastructure strategy; and
 - (b) the infrastructure strategies prepared and adopted (under [section 101B](../2002/84-local-government-act-2002.md#DLM6236897) of the Local Government Act 2002) by local authorities in the entity’s service area.
 
-(9) An infrastructure strategy must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
+(9) *\[Repealed\]*
 
 2002 No 84 [s 101B](../2002/84-local-government-act-2002.md#DLM6236897)
 
 <details><summary>Amendment history</summary>
 
 - Section 158(7A): inserted, on 31 August 2023, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 158(9): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 158(9): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -17965,8 +17961,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Water Services Legislation Act 2023 (2023 No 52): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+Water Services Legislation Act 2023 (2023 No 52): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [Part 1](../2023/44-water-services-entities-amendment-act-2023.md#LMS855406)
