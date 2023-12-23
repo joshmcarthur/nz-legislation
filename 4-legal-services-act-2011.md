@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 11 April 2011
 
@@ -333,7 +333,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
 - (m) any appeal or review proceedings (as defined in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009) in respect of proceedings or matters to which paragraph (j) or (k) applies:
 - (n) any proceedings or application under or in relation to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 as in force before their repeal by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
-- (o) all applications, submissions, and appeals under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or to the Environment Court under any other Act:
+- (o) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
 - (p) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 - (pa) proceedings before the tribunal under the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662):
 - (q) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529):
@@ -378,7 +378,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(i): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(1)(ia): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 7(1)(o): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1)(o): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
 - Section 7(3B): repealed, on 1 July 2020, by [section 9](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344722) of the Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17).
@@ -4279,9 +4279,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../2023/61-legal-services-amendment-act-2023.md#LMS784895)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Legal Services Amendment Act 2023 (2023 No 61): [Part 2](../2023/61-legal-services-amendment-act-2023.md#LMS784895)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
