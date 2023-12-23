@@ -9,9 +9,9 @@ assent: "2023-07-26"
 
 # Local Government Official Information and Meetings Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/41/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/41-local-government-official-information-and-meetings-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/41/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 26 July 2023
 
@@ -82,7 +82,9 @@ Part 2 only
 
 In [section 2(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122247), insert in their appropriate alphabetical order:
 
-> **natural hazard** has the meaning given in paragraphs (a) and (b) of the definition of that term in section 11(1) of the Natural and Built Environment Act 2023
+> **climate change** has the meaning given in section 2(1) of the Resource Management Act 1991
+>
+> **natural hazard** has the meaning given in section 2(1) of the Resource Management Act 1991
 >
 > **regional council** has the meaning given in section 5(1) of the Local Government Act 2002
 >
@@ -92,7 +94,7 @@ In [section 2(1)](../1987/174-local-government-official-information-and-meetings
 
 <details><summary>Amendment history</summary>
 
-- Section 4: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4: amended, on 23 December 2023, by [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -121,11 +123,11 @@ Replace [section 44A(2)(a)](../1987/174-local-government-official-information-an
 > - (a) the information about natural hazards that is required by section 44B:
 > - (aa) information about other special features or characteristics of the land concerned, including information about the likely presence of hazardous contaminants, that—
 >   - (i) is known to the territorial authority; but
->   - (ii) is not apparent from a plan under the Natural and Built Environment Act 2023:
+>   - (ii) is not apparent from a district plan under the Resource Management Act 1991:
 
 <details><summary>Amendment history</summary>
 
-- Section 7: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7: amended, on 23 December 2023, by [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -137,14 +139,17 @@ After [section 44A](../1987/174-local-government-official-information-and-meetin
 
 > #### 44B Natural hazard information to be included in land information memoranda
 >
-> (1) The purpose of this section is to ensure that land information memoranda contain understandable information about natural hazards in relation to land.
+> (1) The purpose of this section is to ensure that land information memoranda contain understandable information about the following in relation to land:
+>
+> - (a) natural hazards:
+> - (b) impacts of climate change that exacerbate natural hazards.
 >
 > (2) A land information memorandum must include—
 >
 > - (a) information that identifies the following, to the extent that the information is known to the territorial authority:
->   - (i) each natural hazard that affects the land concerned:
->   - (ii) each potential natural hazard to the extent that the territorial authority is satisfied that there is a reasonable possibility that the hazard may affect the land concerned (whether now or in the future):
->   - (iii) the cumulative or combined effects of the hazards referred to in subparagraphs (i) and (ii) on the land concerned; and
+>   - (i) each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects the land concerned:
+>   - (ii) each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the territorial authority is satisfied that there is a reasonable possibility that the hazard or impact may affect the land concerned (whether now or in the future):
+>   - (iii) the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on the land concerned; and
 > - (b) any further information required by the regulations to make the information provided under paragraph (a) more understandable.
 >
 > (3) The information must be summarised and presented in the land information memorandum in the form required by the regulations (if any).
@@ -154,9 +159,9 @@ After [section 44A](../1987/174-local-government-official-information-and-meetin
 > (1) A regional council must, as soon as is reasonably practicable in the circumstances, provide to a territorial authority within or partly within its region—
 >
 > - (a) information that identifies the following, to the extent that the information is known to the regional council:
->   - (i) each natural hazard that affects land in the territorial authority’s district:
->   - (ii) each potential natural hazard to the extent that the regional council is satisfied that there is a reasonable possibility that the hazard may affect land in the territorial authority’s district (whether now or in the future):
->   - (iii) the cumulative or combined effects of the hazards referred to in subparagraphs (i) and (ii) on land in the territorial authority’s district; and
+>   - (i) each natural hazard, and each impact of climate change that exacerbates natural hazards, that affects land in the territorial authority’s district:
+>   - (ii) each potential natural hazard, and each potential impact of climate change that exacerbates natural hazards, to the extent that the regional council is satisfied that there is a reasonable possibility that the hazard or impact may affect land in the territorial authority’s district (whether now or in the future):
+>   - (iii) the cumulative or combined effects of the hazards and impacts referred to in subparagraphs (i) and (ii) on land in the territorial authority’s district; and
 > - (b) any further information required by the regulations to make the information provided under paragraph (a) more understandable.
 >
 > (2) The information must be summarised and presented in the form required by the regulations (if any).
@@ -170,7 +175,7 @@ After [section 44A](../1987/174-local-government-official-information-and-meetin
 
 <details><summary>Amendment history</summary>
 
-- Section 8: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8: amended, on 23 December 2023, by [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -255,4 +260,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
