@@ -10,7 +10,9 @@ gazetted: "2023-03-23"
 
 # Social Security (Rates of Benefits and Allowances) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/38/en/2023-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/38-social-security-rates-of-benefits-and-allowances-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/38/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 December 2023
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 20th day of March 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Social Development.
 
 This order is made under [sections 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026), [452A](../../../act/public/2018/32-social-security-act-2018.md#LMS209600), and [453](../../../act/public/2018/32-social-security-act-2018.md#DLM6784028) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) on the advice and with the consent of the Executive Council.
 
@@ -35,6 +43,12 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2023.
 #### 2 Commencement
 
 This order comes into force on 1 April 2023, but clause 8 comes into force immediately after clauses 5, 6, and 7.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 23 December 2023, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/67-secondary-legislation-confirmation-act-2023.md) of the Secondary Legislation Confirmation Act 2023 (2023 No 67).
+
+</details>
 
 <a id="LMS821565"></a>
 
@@ -338,7 +352,7 @@ Annual CPI increases are also required, under [section 15](../../../act/public/2
 
 The discretionary increases made under [section 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026) of the Social Security Act 2018 are in respect of—
 
-- certain rates of benefits payable to beneficiaries set out in [Parts 1, 2, 3, 6, 9, 10,](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) and [11](../../../act/public/2018/32-social-security-act-2018.md#DLM6784854) of Schedule 4 of the Social Security Act 2018:
+- certain rates of benefits payable to beneficiaries set out in [Parts 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850), [2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784854), [3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784861), [6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867), [9](../../../act/public/2018/32-social-security-act-2018.md#DLM6784880), [10](../../../act/public/2018/32-social-security-act-2018.md#DLM6784882), and [11](../../../act/public/2018/32-social-security-act-2018.md#DLM6784885) of Schedule 4 of the Social Security Act 2018:
 - the various asset and income limits that are set out in [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Social Security Act 2018 for receiving certain benefits and grants:
 - the rates payable to superannuitants set out in [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001.
 
@@ -350,4 +364,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 23 March 2023.
 
-This order is administered by the Ministry of Social Development.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Social Security (Rates of Benefits and Allowances) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Confirmation Act 2023 (2023 No 67): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/67-secondary-legislation-confirmation-act-2023.md)
