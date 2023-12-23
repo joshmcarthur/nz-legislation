@@ -9,9 +9,9 @@ assent: "2016-05-09"
 
 # Wellington Town Belt Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 9 May 2016
 
@@ -560,7 +560,7 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 - (b) comply with subsections (2) to (4) in relation to any land that vests under [section 21](#DLM6482894) in the Council as part of the Wellington Town Belt; and
 - (c) do anything that is necessary to give effect to [section 27](#DLM6484701), including to create records of title and record anything in, and remove anything from, the record.
 
-(7) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 do not apply to any matter required for the purpose of, or incidental to, this section.
+(7) [Section 11](../../public/1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to any matter required for the purpose of, or incidental to, this section.
 
 <details><summary>Amendment history</summary>
 
@@ -573,7 +573,7 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 - Section 28(4)(a): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 28(4)(b): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 28(5): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 28(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28(7): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -926,6 +926,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
