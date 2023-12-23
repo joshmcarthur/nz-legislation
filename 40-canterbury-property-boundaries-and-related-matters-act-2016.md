@@ -9,9 +9,9 @@ assent: "2016-08-29"
 
 # Canterbury Property Boundaries and Related Matters Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/40/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/40/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 29 August 2016
 
@@ -147,11 +147,11 @@ This Act binds the Crown.
 
 #### 10 Boundary adjustment that follows moved boundaries is not subdivision
 
-A boundary adjustment that removes a boundary conflict referred to in [section 9](#DLM6634529) by adjusting the boundary to comply with [section 8](#DLM6634528) is not a subdivision of land for the purposes of [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+A boundary adjustment that removes a boundary conflict referred to in [section 9](#DLM6634529) by adjusting the boundary to comply with [section 8](#DLM6634528) is not a subdivision of land for the purposes of [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -231,6 +231,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
