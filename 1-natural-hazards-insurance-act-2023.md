@@ -9,9 +9,9 @@ assent: "2023-02-27"
 
 # Natural Hazards Insurance Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/1-natural-hazards-insurance-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 27 February 2023
 
@@ -1318,18 +1318,18 @@ For the number of dwellings in a building, *see* [section 10](#LMS622157).
 
 **area cap** means,—
 
-- (a) if there is an NBE plan minimum area, the lesser of—
-  - (i) the NBE plan minimum area; and
+- (a) if there is a district plan minimum area, the lesser of—
+  - (i) the district plan minimum area; and
   - (ii) 4,000 square metres; or
-- (b) if there is no NBE plan minimum area, 4,000 square metres
+- (b) if there is no district plan minimum area, 4,000 square metres
 
-**NBE plan** means the operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the region where the damaged residential land is situated
+**district plan** means the operative district plan (within the meaning of [Part 5](../1991/69-resource-management-act-1991.md#DLM233301) of the Resource Management Act 1991) for the district where the damaged residential land is situated
 
-**NBE plan minimum area** means the minimum area (in square metres) allowable under the NBE plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
+**district plan minimum area** means the minimum area (in square metres) allowable under the district plan for land that is used for the purpose for which the damaged residential land was being used at the time the natural hazard damage occurred.
 
 <details><summary>Amendment history</summary>
 
-- Section 44(6): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 44(6): replaced, on 23 December 2023, by [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4058,4 +4058,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
