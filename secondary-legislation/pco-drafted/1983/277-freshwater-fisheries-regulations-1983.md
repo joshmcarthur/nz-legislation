@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fisheries Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/277/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 David Beattie, Governor-General
 
@@ -976,7 +976,7 @@ provided that this requirement shall cease if the culvert or ford is completely 
 - (a) the type, general dimensions, and general design of any fish pass to be utilised:
 - (b) the type, general dimensions, general design, and placement of any fish screen utilised.
 
-(3) Subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and any determination under that Act, the Director-General may specify—
+(3) Subject to the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any determination under that Act, the Director-General may specify—
 
 - (a) the type and placement of any water intake to be utilised where fish screens are not required:
 - (b) the flow of water through any fish pass and the periods of the day and year when the pass must be operational:
@@ -997,7 +997,7 @@ provided that this requirement shall cease if the culvert or ford is completely 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44(3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 44(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 44(6): inserted, on 3 February 2020, by [regulation 22](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189971) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 - Regulation 44(7): inserted, on 3 February 2020, by [regulation 22](../2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md#LMS189971) of the Conservation (Infringement Offences in Regulations) Amendment Regulations 2019 (LI 2019/326).
 
@@ -1804,7 +1804,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Freshwater Fisheries Amendment Regulations 2021](../2021/128-freshwater-fisheries-amendment-regulations-2021.md#LMS494075) (LI 2021/128)
 
