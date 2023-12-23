@@ -10,9 +10,9 @@ gazetted: "1990-07-05"
 
 # National Water Conservation (Te Waihora/Lake Ellesmere) Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/155/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/155-national-water-conservation-lake-ellesmere-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/155/en/2023-12-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Former title:** National Water Conservation (Lake Ellesmere) Order 1990
 
@@ -28,7 +28,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for the Environment.
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 <details><summary>Amendment history</summary>
 
@@ -60,7 +60,7 @@ Pursuant to section 20D of the Water and Soil Conservation Act 1967, His Excelle
 
 - In this order, unless the context otherwise requires,—
 
-  **Act** means the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+  **Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
   **lake level** means the water level measured in calm conditions as determined by taking the mean average of the level recorded by the Canterbury Regional Council at its water level recorder at or about Nutts Cut (map reference NZTopo50 BX24: 682 557) and either one of the levels recorded by the Canterbury Regional Council at its manual or telemetered records at or about Taumutu (map reference NZTopo50 BY23: 498 443 or NZTopo50 BY23: 499 448):
 
@@ -72,7 +72,7 @@ Pursuant to section 20D of the Water and Soil Conservation Act 1967, His Excelle
 
 <details><summary>Amendment history</summary>
 
-- Clause 2 **Act**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 2 **Act**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Clause 2 **Lake Ellesmere**: revoked, on 22 September 2011, by clause 5 of the National Water Conservation (Te Waihora/Lake Ellesmere) Amendment Order 2011 (*Gazette* 2011, p 3823).
 - Clause 2 **lake level**: substituted, on 22 September 2011, by clause 5 of the National Water Conservation (Te Waihora/Lake Ellesmere) Amendment Order 2011 (*Gazette* 2011, p 3823).
 - Clause 2 **m.a.s.l.**: revoked, on 22 September 2011, by clause 5 of the National Water Conservation (Te Waihora/Lake Ellesmere) Amendment Order 2011 (*Gazette* 2011, p 3823).
@@ -197,6 +197,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 National Water Conservation (Te Waihora/Lake Ellesmere) Amendment Order 2011 (*Gazette* 2011, p 3823)
