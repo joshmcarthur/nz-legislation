@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Silvia Cartwright, Governor-General
 
@@ -1072,7 +1072,7 @@ An amendment made by the [Resource Management (Forms, Fees, and Procedure) Amend
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 3: inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1AA Part 3: revoked, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1080,13 +1080,13 @@ An amendment made by the [Resource Management (Forms, Fees, and Procedure) Amend
 
 #### 5 When amendment to Schedule 1, form 9 applies
 
-Paragraph 2A of [form 9](#DLM195878) of Schedule 1 applies on the day after the date that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) receives the Royal assent.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 5: inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1AA clause 5: revoked, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM195846"></a>
 
@@ -2272,12 +2272,7 @@ If signing on behalf of a trust or company, please provide additional written ev
   | \*Select one. |
 
 - (2) The activity to which the application relates (the **proposed activity**) is as follows: \[*describe the proposed activity*\].
-- (2A) *Indicate which of the following applies or omit if neither applies*:
-
-  This application is for an affected resource consent within the meaning of clause 38 of Schedule 12 of the Resource Management Act 1991.
-
-  I seek a determination under clause 40 of Schedule 12 of the Resource Management Act 1991 that clause 39 of that schedule does not affect the duration of the resource consent for which this application is made.
-
+- (2A) :
 - (3) The site at which the proposed activity is to occur is as follows:
 
   \[*Describe the site, including—*
@@ -2396,7 +2391,7 @@ A fast-track application may cease to be a fast-track application under [section
 - Schedule 1 form 9 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 paragraph 1: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 paragraph 1A: inserted, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
-- Schedule 1 form 9 paragraph 2A: inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 form 9 paragraph 2A: revoked, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 form 9 signature block: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 contact details: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 9 note to applicant: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
@@ -6011,7 +6006,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379720) (LI 2020/180)
 
