@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 20 December 1994
 
@@ -27026,15 +27026,13 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 [Tax Administration Act 1994](#DLM348342)
 
-[Taxation Principles Reporting Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md)
-
 [Taxation Review Authorities Act 1994](165-taxation-review-authorities-act-1994.md#DLM347443)
 
 [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 31 August 2023, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md) of the Taxation Principles Reporting Act 2023 (2023 No 55).
+- Schedule 1: amended, on 23 December 2023, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md) of the Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70).
 - Schedule 1: amended (with effect on 1 March 2021), on 30 March 2021, by [section 178](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS432495) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 1: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Schedule 1: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -30046,7 +30044,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation Principles Reporting Act 2023 (2023 No 55): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/55-taxation-principles-reporting-act-2023.md)
+Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 51](../2023/45-education-and-training-amendment-act-2023.md#LMS823986)
 
