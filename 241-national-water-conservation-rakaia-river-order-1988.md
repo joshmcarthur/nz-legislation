@@ -10,9 +10,9 @@ gazetted: "1988-10-12"
 
 # National Water Conservation (Rakaia River) Order 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/241/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/241-national-water-conservation-rakaia-river-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/241/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Ronald Davison, Administrator of the Government
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This order is administered by the Ministry for the Environment.
+This order is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to section 20D of the Water and Soil Conservation Act 1967, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -46,14 +46,14 @@ Pursuant to section 20D of the Water and Soil Conservation Act 1967, His Excelle
 
 In this order, unless the context otherwise requires,—
 
-**Act** means the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+**Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
 **enhancement fund** means the fund established as part of the Lake Coleridge Project to contribute funding for projects within the Rakaia River and Selwyn River catchments that are designed to enhance the cultural, ecological, and biological health of, and recreational opportunities within, those catchments, and thereby contribute to the first order priorities set out in the Canterbury Water Management Strategy. The operator of the Lake Coleridge Project will, from the commencement of the first stage of the Lake Coleridge Project until 31 December 2031, contribute funding to the enhancement fund as follows: an initial payment of $50,000 immediately upon establishment; $100,000 per annum (CPI adjusted) from the commencement of the Lake Coleridge Project, and a further $100,000 per annum (CPI adjusted) from the commissioning of any canal described in [clause 9A(2)](#DLM5643502)
 
 **gorge flow** means the mean daily flow of the Rakaia River as estimated for the preceding calendar day by the Canterbury Regional Council from measurements at—
 
 - (a) the recorder site maintained by that Council at the Rakaia Gorge Bridge (map reference K35:014424 on Map series NZMS260); or
-- (b) the recorder site maintained by the National Institute of Water and Atmospheric Research Limited at Fighting Hill (map reference K35:997437 on Map series NZMS260),
+- (b) the recorder site maintained by the New Zealand Institute for Earth Science Limited at Fighting Hill (map reference K35:997437 on Map series NZMS260),
 
 and including the mean daily flow of non-stored water diverted or discharged into any canal from Lake Coleridge, but minus the mean daily flow of stored water discharged from Lake Coleridge into the Rakaia River above the Rakaia Gorge
 
@@ -78,9 +78,10 @@ provided that the Lake Coleridge Project excludes any damming of the Rakaia Rive
 <details><summary>Amendment history</summary>
 
 - Clause 2 **Act**: replaced, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
-- Clause 2 **Act**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 2 **Act**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Clause 2 **enhancement fund**: inserted, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
 - Clause 2 **gorge flow**: replaced, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
+- Clause 2 **gorge flow** paragraph (b): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Clause 2 **hapua management fund**: inserted, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
 - Clause 2 **Lake Coleridge Project**: inserted, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
 - Clause 2 **register**: inserted, on 7 March 2013, by clause 4 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
@@ -285,7 +286,7 @@ and the new resource consent or renewed resource consent is made subject to simi
 
 (2) Subject to clause 2A, the maximum rate at which water can be discharged from Lake Coleridge through any canal constructed as part of the Lake Coleridge Project is 25 cubic metres per second, and the total maximum discharge rate from Lake Coleridge through the Lake Coleridge Hydroelectric Power Scheme and any canal constructed as part of the Lake Coleridge Project is 65 cubic metres per second.
 
-(2A) If the flow as measured at the recorder site maintained by the National Institute of Water and Atmospheric Research Limited at Fighting Hill (map reference K35:997437 on Map series NZMS260 for the preceding day is more than 10 cubic metres per second below the minimum flow set out in [clause 7](#DLM126957) then, during the next calendar day, only stored water may be released from Lake Coleridge along the canal referred to in [clause 9A(2)](#DLM5643502).
+(2A) If the flow as measured at the recorder site maintained by the New Zealand Institute for Earth Science Limited at Fighting Hill (map reference K35:997437 on Map series NZMS260 for the preceding day is more than 10 cubic metres per second below the minimum flow set out in [clause 7](#DLM126957) then, during the next calendar day, only stored water may be released from Lake Coleridge along the canal referred to in [clause 9A(2)](#DLM5643502).
 
 (2B) Prior to applying for any resource consents pursuant to [clause 9A(1)](#DLM5643502), the enhancement fund must be established and an agreement must have been concluded with Canterbury Regional Council for the receipt, on an annual basis, of the hapua management fund.
 
@@ -300,6 +301,7 @@ and the new resource consent or renewed resource consent is made subject to simi
 <details><summary>Amendment history</summary>
 
 - Clause 9A: inserted, on 7 March 2013, by clause 11 of the National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443).
+- Clause 9A(2A): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -352,7 +354,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 National Water Conservation (Rakaia River) Amendment Order 2013 (*Gazette* 2013, p 443)
 
