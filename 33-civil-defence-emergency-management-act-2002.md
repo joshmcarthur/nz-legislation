@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 17 October 2002
 
@@ -569,7 +569,7 @@ Each member of a Civil Defence Emergency Management Group—
 - (h) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (ha) [Local Government Act 2002](84-local-government-act-2002.md#DLM170872):
 - (i) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-- (j) [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (j) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (k) any enactment passed in substitution for any of the Acts in paragraphs (a) to (j).
 
 <details><summary>Amendment history</summary>
@@ -580,7 +580,7 @@ Each member of a Civil Defence Emergency Management Group—
 - Section 17(3)(d): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 17(3)(g): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 17(3)(ha): inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 17(3)(j): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 17(3)(j): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3108,14 +3108,14 @@ A person who commits an offence against this Act is liable on conviction,—
 
 <a id="DLM151431"></a>
 
-#### 111 Restricted application of Natural and Built Environment Act 2023
+#### 111 Restricted application of Resource Management Act 1991
 
-If a state of emergency is declared, or notice of a transition period is given, under this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) applies to emergency works as provided for in [section 696](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+If a state of emergency is declared, or notice of a transition period is given, under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to emergency works as provided for in [section 330B](../1991/69-resource-management-act-1991.md#DLM239014) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 111 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 111: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 111 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 111: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 111: amended, at 9.59 pm on 29 November 2016, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -3923,7 +3923,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822445)
 
