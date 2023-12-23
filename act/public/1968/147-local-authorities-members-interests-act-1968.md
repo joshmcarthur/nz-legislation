@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 18 December 1968
 
@@ -252,7 +252,7 @@ Every person commits an offence who does any act as a member of any local author
 - (b) any contract of insurance insuring members against personal accident; or
 - (c) an election or appointment of a member of the local authority to any office, notwithstanding that any remuneration or allowance is or may be payable in respect of that office; or
 - (d) any formal resolution to seal or otherwise complete any contract or document in accordance with a resolution already adopted; or
-- (e) the preparation, recommendation, approval, or review of a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); or
+- (e) the preparation, recommendation, approval, or review of a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any section of a district plan, unless the matter relates to any variation or change of or departure from a district plan or section of it or to the conditional use of land as defined in that Act; or
 - (ea) the preparation, recommendation, approval, or review of general schemes under the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) for the preventing or minimising of damage by floods and by erosion; or
 - (eb) the preparation, recommendation, approval, or review of reports as to the effect or likely effect on the environment of any public work or proposed public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426); or
 - (f) any matter in which, in the opinion of the Auditor-General given before the vote or discussion and on written application to the Auditor-General for his or her opinion, the pecuniary interest of a member is so remote or insignificant that it cannot reasonably be regarded as likely to influence him in voting on or taking part in the discussion of that matter.
@@ -295,7 +295,7 @@ shall be entitled to take part in the discussion before that body, or any commit
 - Section 6(2B): inserted, on 26 October 1971, by section 5 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 6(2B): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(3)(a): substituted, on 13 December 1979, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97).
-- Section 6(3)(e): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(3)(e): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(3)(ea): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)(eb): inserted, on 8 November 1974, by section 3(2) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 6(3)(eb): amended, on 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -431,8 +431,6 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | Regional Planning Authorities | Town and Country Planning Act 1977 (1977 No 121) |
 |  |  |
-| Regional planning committees | [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) |
-|  |  |
 | Regional Water Boards | Water and Soil Conservation Act 1967 (1967 No 135) |
 |  |  |
 | River Boards | River Boards Act 1908 (1908 No 165) |
@@ -444,7 +442,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 Part 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 1 Part 1: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
@@ -896,7 +894,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
