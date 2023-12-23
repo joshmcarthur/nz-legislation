@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 14 June 2010
 
@@ -1025,7 +1025,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 58 Financial contributions already made or owed to existing local authorities
 
-(1) This section applies to financial contributions under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(1) This section applies to financial contributions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2) The Auckland Council must use any financial contributions it holds or receives by operation of [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in reasonable accordance with the purposes for which they were received by the existing local authorities.
 
@@ -1033,7 +1033,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 58(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1064,14 +1064,14 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 60 Prohibition on requiring contribution for certain infrastructure of Watercare Services Limited
 
-(1) After 1 July 2011, the Auckland Council must not require any financial contribution under [section 295](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for the water supply or wastewater services infrastructure of Watercare Services Limited.
+(1) After 1 July 2011, the Auckland Council must not require any financial contribution under [section 108](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 for the water supply or wastewater services infrastructure of Watercare Services Limited.
 
-(2) This section prevails over [section 295](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and applies even if a district plan in force under [section 78(2)](#DLM3016781) of this Act authorises a financial contribution to be imposed under that Act.
+(2) This section prevails over [section 108](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 and applies even if a district plan in force under [section 78(2)](#DLM3016781) of this Act authorises a financial contribution to be imposed under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 60(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 60(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 60(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 60(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1325,11 +1325,11 @@ The standing orders prescribed by any Order in Council made under [section 46](h
 
 <a id="DLM3016764"></a>
 
-#### 71 Delegations under Natural and Built Environment Act 2023
+#### 71 Delegations under Resource Management Act 1991
 
-(1) On and from 1 November 2010, the chief executive of the Auckland Council holds all the responsibilities, duties, and powers of the Council that the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) allows a local authority to delegate to an officer of the local authority.
+(1) On and from 1 November 2010, the chief executive of the Auckland Council holds all the responsibilities, duties, and powers of the Council that the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) allows a local authority to delegate to an officer of the local authority.
 
-(2) Despite [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, on and from 1 November 2010, the chief executive may delegate some or all of the responsibilities, duties, and powers to—
+(2) Despite [section 34A(1)(b)](../1991/69-resource-management-act-1991.md#DLM233006) of that Act, on and from 1 November 2010, the chief executive may delegate some or all of the responsibilities, duties, and powers to—
 
 - (a) an officer or employee of the Auckland Council:
 - (b) a hearings commissioner appointed by the Auckland Council (who may or may not be a member of the Council).
@@ -1343,8 +1343,9 @@ The standing orders prescribed by any Order in Council made under [section 46](h
 
 <details><summary>Amendment history</summary>
 
-- Section 71 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 71(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 71 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 71(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 71(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 71(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
@@ -1479,13 +1480,13 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 #### 77 Section 81 of Resource Management Act 1991 does not apply to areas included within Auckland
 
-(1) [Section 210](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to any area included within Auckland by the boundary adjustment Order.
+(1) [Section 81](../1991/69-resource-management-act-1991.md#DLM233822) of the Resource Management Act 1991 does not apply to any area included within Auckland by the boundary adjustment Order.
 
 (2) Instead, the relevant parts of [section 78](#DLM3016781) of this Act apply.
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 77(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5353,7 +5354,7 @@ Heading to [section 22](../../local/2008/1-waitakere-ranges-heritage-area-act-20
 
 [Section 33(2)](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1206101): omit “a local authority” in each place where it appears and substitute in each case “the Council”.
 
-[Heading to section 34](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076124): omit “**Local authorities**” and substitute “**Council**”.
+Heading to [section 34](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076124): omit “**Local authorities**” and substitute “**Council**”.
 
 [Section 34(1)](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076124): omit “authorities must jointly” and substitute “Council must”.
 
@@ -5409,7 +5410,7 @@ Definition of **Council** in [section 2](../../local/1971/7-waitemata-county-cou
 
 > **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-[Heading to section 5](../../local/1971/7-waitemata-county-council-empowering-act-1971.md#DLM68247): omit “**Waitemata County**” and substitute “**Auckland**”.
+Heading to [section 5](../../local/1971/7-waitemata-county-council-empowering-act-1971.md#DLM68247): omit “**Waitemata County**” and substitute “**Auckland**”.
 
 [Section 5(1)](../../local/1971/7-waitemata-county-council-empowering-act-1971.md#DLM68247): omit “district of the County of Waitemata” and substitute “Auckland”.
 
@@ -5431,15 +5432,15 @@ Definition of **Council** in [section 2](../../local/1971/7-waitemata-county-cou
 
 #### Auckland International Airport By-laws Approval Order 1989 (SR 1989/369)
 
-[Clause 57(1) of the Schedule](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM2763901): omit “City of Manukau” and substitute “Auckland Council”.
+[Clause 57(1)](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM133963) of the Schedule: omit “City of Manukau” and substitute “Auckland Council”.
 
-[Clause 57(2) of the Schedule](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM2763901): omit “from the Manukau City Council” and substitute “under any fire code that applies to the airport”.
+[Clause 57(2)](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM133963) of the Schedule: omit “from the Manukau City Council” and substitute “under any fire code that applies to the airport”.
 
 <a id="DLM3017059"></a>
 
 #### Citizenship Regulations 2002 (SR 2002/73)
 
-Clause 7(1)(a): revoke and substitute:
+[Clause 7(1)(a)](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116657): revoke and substitute:
 
 > - (a) in New Zealand, before—
 >   - (i) a District Court Judge; or
@@ -5492,6 +5493,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
