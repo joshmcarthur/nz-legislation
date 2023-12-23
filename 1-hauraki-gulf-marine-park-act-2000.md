@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 27 February 2000
 
@@ -208,43 +208,37 @@ To recognise the national significance of the Hauraki Gulf, its islands, and cat
 
 <a id="DLM53133"></a>
 
-#### 9 Relationship with Natural and Built Environment Act 2023
+#### 9 Relationship of Act with Resource Management Act 1991
 
-(1) For the purposes of this section and [section 10](#DLM53146),—
+(1) For the purposes of this section and [section 10](#DLM53146), the terms **district plan**, **plan**, **proposed plan**, **regional plan**, **regional policy statement**, **resource consent**, and **New Zealand coastal policy statement** have the same meanings as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and **regional council** and **territorial authority** have the same meanings as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-**national planning framework** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+(2) A regional council must ensure that any part of a regional policy statement or a regional plan that applies to the Hauraki Gulf, its islands, and its catchments does not conflict with [sections 7](#DLM53131) and [8](#DLM53132).
 
-**plan** means a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+(3) A territorial authority must ensure that any part of a district plan that applies to the Hauraki Gulf, its islands, and catchments does not conflict with [sections 7](#DLM53131) and [8](#DLM53132).
 
-**proposed plan** means a proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+(4) A consent authority must, when considering an application for a resource consent for the Hauraki Gulf, its islands, and catchments, have regard to [sections 7](#DLM53131) and [8](#DLM53132) in addition to the matters contained in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-**regional planning committee** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
-
-**regional spatial strategy** means a regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-**resource consent** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
-
-(2) A regional planning committee must ensure that any part of a plan or regional spatial strategy that applies to the Hauraki Gulf, its islands, and catchments does not conflict with [sections 7](#DLM53131) and [8](#DLM53132).
-
-(3) A consent authority must, when considering an application for a resource consent for the Hauraki Gulf, its islands, and catchments, have regard to [sections 7](#DLM53131) and [8](#DLM53132) in addition to the matters contained in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(5) The provisions of [section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the Resource Management Act 1991 apply as though [sections 7](#DLM53131) and [8](#DLM53132) of this Act were a national policy statement, and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM53146"></a>
 
-#### 10 Sections 7 and 8 treated as part of national planning framework
+#### 10 Creation of New Zealand coastal policy statement by this Act
 
-(1) For the coastal environment of the Hauraki Gulf, [sections 7](#DLM53131) and [8](#DLM53132) must be treated as part of the national planning framework.
+(1) For the coastal environment of the Hauraki Gulf, [sections 7](#DLM53131) and [8](#DLM53132) must be treated as a New Zealand coastal policy statement issued under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) For the coastal environment of the Hauraki Gulf, if there is a conflict between [sections 7](#DLM53131) and [8](#DLM53132) and the provisions of the national planning framework, the national planning framework prevails.
+(2) For the coastal environment of the Hauraki Gulf, if there is a conflict between [sections 7](#DLM53131) and [8](#DLM53132) and the provisions of any New Zealand coastal policy statement issued under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the New Zealand coastal policy statement prevails.
+
+(3) The provisions of [section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the Resource Management Act 1991 apply to the New Zealand coastal policy statement created by this section, and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -943,15 +937,13 @@ Marine Farming Act 1971
 
 [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730)
 
-[Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
-
 [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800)
 
 [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-[Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364)
+[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-[Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+[Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364)
 
 [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
 
@@ -963,6 +955,7 @@ Marine Farming Act 1971
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Schedule 1: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -1081,6 +1074,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
