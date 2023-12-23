@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 21 October 1955
 
@@ -124,13 +124,13 @@ The Minister may from time to time determine either generally or in any particul
 
 <a id="DLM291077"></a>
 
-#### 3A Relationship to Natural and Built Environment Act 2023
+#### 3A Relationship to Resource Management Act 1991
 
-Nothing in this Part derogates from any provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+Nothing in this Part derogates from any of the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3A: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -229,12 +229,12 @@ The cost of doing all or any of the following may be paid or contributed to out 
 
 (1) The Governor-General may, by Order in Council published in the *Gazette*, declare that any road, street, access way, or service lane, laid out or constructed under this Part within a district shall be vested in the territorial authority of the district and be under the control and management of that authority, and thereupon the road, street, access way, or service lane and the soil thereof and all materials of which it is composed shall be deemed to be vested in the authority in fee simple.
 
-(2) Subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), but notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), it shall be lawful for any local authority to consent under section 29 of the Public Works Amendment Act 1948 to the proclaiming of any land as a road or street of a width less than 12 metres if the land is State housing land or if the road or street is required to provide access to any State housing land or land subject to an agreement for sale or licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) of this Act.
+(2) Subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), it shall be lawful for any local authority to consent under section 29 of the Public Works Amendment Act 1948 to the proclaiming of any land as a road or street of a width less than 12 metres if the land is State housing land or if the road or street is required to provide access to any State housing land or land subject to an agreement for sale or licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 11(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 11(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 11(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 11(2): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 
@@ -658,7 +658,7 @@ Subject to the provisions of this Part, Kāinga Ora–Homes and Communities may 
 
 (1) Any easement certificate issued by Kāinga Ora–Homes and Communities as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
-(2) Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered owner of all land indicated in the certificate as affected thereby.
+(2) Any easement certificate may be registered as aforesaid notwithstanding that the Sovereign is the sole registered owner of all land indicated in the certificate as affected thereby.
 
 (3) Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
@@ -687,6 +687,7 @@ Subject to the provisions of this Part, Kāinga Ora–Homes and Communities may 
 
 - Section 29(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(2): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 29(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(3)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 29(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -1129,7 +1130,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
