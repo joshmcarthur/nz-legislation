@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 17 May 2011
 
@@ -95,7 +95,7 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** has the meaning given to it by [section 22](#DLM3366870)
 
-**environment** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**environment** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **environmental Act** means—
 
@@ -103,10 +103,10 @@ In this Act, unless the context otherwise requires,—
 - (ab) the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (b) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
 - (c) the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587):
-- (ca) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (ca) the [Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927927):
 - (d) the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468):
 - (e) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (f) the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+- (f) *\[Repealed\]*
 
 **Environmental Protection Authority**, **Authority**, or **EPA** means the Environmental Protection Authority established by [section 7](#DLM3366850)
 
@@ -128,10 +128,10 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 5 **environment**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5 **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 **environmental Act** paragraph (ab): inserted, on 28 June 2013, by [section 174](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956365) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 5 **environmental Act** paragraph (ca): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 5 **environmental Act** paragraph (f): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 5 **environmental Act** paragraph (ca): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5 **environmental Act** paragraph (f): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -223,14 +223,14 @@ The functions of the EPA are—
 - (c) if requested by the Minister,—
   - (i) to provide technical advice to the Government and Crown entities on any matter related to its functions under an environmental Act:
   - (ii) to provide administrative assistance (including secretarial services) to a person or group of people appointed by the Minister to provide advice or report on any matter related to its functions under an environmental Act:
-  - (iia) to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) as applied or modified by the Act under which the person is appointed:
+  - (iia) to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927927) as applied or modified by the Act under which the person is appointed:
   - (iib) to provide support services to an IHP established under [Schedule 3](../2020/42-urban-development-act-2020.md#LMS291541) of the Urban Development Act 2020:
   - (iii) to contribute to and co-operate with international forums and carry out international obligations related to its functions under an environmental Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(c)(iia): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 13(c)(iia): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 13(c)(iia): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 13(c)(iib): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -396,7 +396,7 @@ The Environmental Protection Authority established by [section 42B](../1991/69-r
 - (b) all money payable to or by the former EPA becomes payable to or by the EPA; and
 - (c) all rights, liabilities, contracts, entitlements, and engagements of the former EPA become the rights, liabilities, contracts, entitlements, and engagements of the EPA; and
 - (d) all directions to the former EPA in effect immediately before the commencement of this section become directions to the EPA; and
-- (e) any delegation to the former EPA by the Minister under [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 that is in effect immediately before the commencement of this section has effect as if it were a delegation to the EPA; and
+- (e) any delegation to the former EPA by the Minister under [section 29(4)](../1991/69-resource-management-act-1991.md#DLM232556) of the Resource Management Act 1991 that is in effect immediately before the commencement of this section has effect as if it were a delegation to the EPA; and
 - (f) anything done, or omitted to be done, or that is to be done, by, or in relation to, the former EPA is to be treated as having been done, or omitted to be done, or to be done, by, or in relation to, the EPA; and
 - (g) the commencement, continuation, or enforcement of proceedings by or against the former EPA may instead be carried out by or against the EPA without amendment to the proceedings; and
 - (h) a matter or thing that would, but for this section, have been completed by the former EPA may be completed by the EPA.
@@ -407,7 +407,7 @@ The Environmental Protection Authority established by [section 42B](../1991/69-r
 
 <details><summary>Amendment history</summary>
 
-- Section 24(1)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24(1)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -1510,9 +1510,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
