@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/189/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/189/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -596,12 +596,12 @@ To be awarded the Diploma of Conveyancing, graduates must demonstrate, to the sa
 - (f) for the purpose of effecting transmissions of property, a basic understanding of wills, the administration of deceased estates, and trusts:
 - (g) a basic understanding of contract and dispute resolution:
 - (h) conveyancing history, policies, and regulation in the general business environment:
-- (i) legislative requirements relating to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), building law, and local government:
+- (i) legislative requirements relating to resource management, building law, and local government:
 - (j) the principles and practices relating to land registration and the use of the Landonline survey and titles system.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 1(i): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule clause 1(i): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -619,7 +619,7 @@ At the completion of all courses and study required to achieve the matters outli
 - (f) the ability to identify and recognise the requirements imposed by the Government—
   - (i) under land-related legislation such as, for example, the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002), the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), and the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961):
   - (ii) under other legislation such as, for example, the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) and the [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
-- (g) the ability to identify and recognise the requirements imposed by territorial authorities under legislation affecting land use activities such as, for example, the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
+- (g) the ability to identify and recognise the requirements imposed by territorial authorities under legislation affecting land use activities such as, for example, the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
 - (h) the ability to identify, apply, and perform contractual practices and procedures appropriate to business and commercial law matters, and perform practices and procedures commonly occurring in conveyancing office practice including the operation of a client trust account and interpretation and application of the information contained in financial statements:
 - (i) the ability to identify and perform the conveyancing practices and procedures appropriate to situations commonly occurring in will, estate, and trust practice in relation to the transmission of property:
 - (j) the awareness of, and ability to apply, appropriate methods to resolve disputes when they arise.
@@ -627,7 +627,7 @@ At the completion of all courses and study required to achieve the matters outli
 <details><summary>Amendment history</summary>
 
 - Schedule clause 2(f)(i): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Schedule clause 2(g): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule clause 2(g): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -655,7 +655,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
