@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 1 November 2007
 
@@ -1491,15 +1491,15 @@ amount, business, deduction, dispose, income, land
 
 (2) The factors referred to in subsection (1)(d) are—
 
-- (a) the rules of an operative district plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) the rules of an operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) the likelihood of the imposition of rules:
 - (c) a change to the rules:
 - (d) the likelihood of a change to the rules:
-- (e) a consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (e) a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (f) the likelihood of a consent being granted:
-- (g) a decision of the Environment Court made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (g) a decision of the Environment Court made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (h) the likelihood of a decision being made:
-- (i) the removal of a condition, covenant, designation, heritage protection order, obligation, prohibition, or restriction under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (i) the removal of a condition, covenant, designation, heritage order, obligation, prohibition, or restriction under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (j) the likelihood of the removal of a condition, covenant, designation, heritage order, obligation, prohibition, or restriction:
 - (k) an occurrence of a similar nature to any of the occurrences described in any of paragraphs (a) to (j):
 - (l) the likelihood of an occurrence of a similar nature to any of the occurrences described in any of paragraphs (a) to (j).
@@ -1516,10 +1516,10 @@ amount, dispose, income, land, year
 
 - Section CB 14(1)(a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 8](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468153) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CB 14(1)(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 6(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6595001) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 14(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)(g): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section CB 14(2)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section CB 14(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)(g): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section CB 14(2)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -17265,7 +17265,7 @@ capital limitation, deduction, general limitation, general permission, lease
 
 **When this section applies**
 
-(1) This section applies when a person who incurs expenditure for the purpose of applying for the grant of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)—
+(1) This section applies when a person who incurs expenditure for the purpose of applying for the grant of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)—
 
 - (a) does not obtain the grant because the application is not lodged or is withdrawn, or because the grant is refused:
 - (b) obtains the grant but does not use the resource consent before it lapses or is surrendered.
@@ -17298,7 +17298,7 @@ capital limitation, deduction, general limitation, general permission, income ye
 - Section DB 19 heading: replaced (with effect on 1 April 2014), on 30 June 2014, by [section 43(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1) heading: replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section DB 19(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section DB 19(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section DB 19(1B) heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(1B): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DB 19(2): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 43(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736026) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -25561,7 +25561,7 @@ associated mining operations, commercial production, estimated useful life, inco
 - (a) means expenditure that a mineral miner incurs in New Zealand directly in relation to rehabilitation of land that is the permit area of their mining operations or associated mining operations carried out as a result of—
   - (i) the mineral miner's permit requirements:
   - (ii) the requirements of an access arrangement issued under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act:
-  - (iii) an obligation of the mineral miner under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or regulations made under that Act:
+  - (iii) an obligation of the mineral miner under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act:
   - (iv) a concession under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
   - (v) an authority under the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md); and
 - (b) includes an amount that the mineral miner pays to restore, or towards restoring, the area of their operations either during or after those operations; and
@@ -25575,7 +25575,7 @@ amount, associated mining operations, land, mineral miner, mining operations, Ne
 <details><summary>Amendment history</summary>
 
 - Section DU 12: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DU 12(a)(iii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section DU 12(a)(iii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -33577,7 +33577,7 @@ deduction
 - (a) expenditure is excluded from it if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under [section EE 38(3)](#DLM1514633) or [EE 48(2)](#DLM1514660) or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
 - (b) expenditure is not excluded from it if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under any other provision of this subpart or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
 - (c) expenditure is excluded from it if it is expenditure for which a person has been allowed a deduction under any other subpart or the corresponding provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or the Income Tax Act 1994; and
-- (cb) expenditure is included in it if the item is a patent application, a patent, a design registration, a design registration application, plant variety rights, or a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and the expenditure has given rise under [section CG 7B](#DLM6191701) (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
+- (cb) expenditure is included in it if the item is a patent application, a patent, a design registration, a design registration application, plant variety rights, or a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the expenditure has given rise under [section CG 7B](#DLM6191701) (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
 - (d) expenditure—
   - (i) is not excluded from it if it is described in [section EZ 22(2)(a)](#DLM1516058); and
   - (ii) is excluded from it if it is described in [section EZ 22(2)(b)](#DLM1516058) or [EZ 23BA(2)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
@@ -33589,7 +33589,7 @@ amount, deduction, depreciation loss, design registration, design registration a
 <details><summary>Amendment history</summary>
 
 - Section EE 57(3)(cb): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 67(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736052) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EE 57(3)(cb): amended, on 24 August 2023, by section 805(1) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section EE 57(3)(cb): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section EE 57(3)(cb): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 125(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391698) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 57(3)(d)(ii): amended, on 1 April 2017, by [section 65](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030425) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 57 list of defined terms **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 125(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391698) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -111290,7 +111290,7 @@ In this Act, unless the context requires otherwise,—
 
 **consolidation rules** means the provisions listed in [section FM 2(2)](#DLM1516627) (Consolidation rules)
 
-**contaminant** means a contaminant as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**contaminant** means a contaminant as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **continental shelf** is defined in the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
@@ -114855,7 +114855,7 @@ In this Act, unless the context requires otherwise,—
 
 **property**,—
 
-- (a) in [subpart EE](#DLM1514489) (Depreciation), includes consents granted in or after the 1996–97 tax year under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) in [subpart EE](#DLM1514489) (Depreciation), includes consents granted in or after the 1996–97 tax year under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (ab) in [subpart FB](#DLM1516327) (Transfers of relationship property), is defined in [section FB 1B(b)](#DLM6759410) (Meaning of settlement of relationship property and property):
 - (ac) in [subpart FC](#DLM1516372) (Distribution, transmission, and gifts of property), is defined in [section FC 1(2)](#DLM1516374) (Disposals to which this subpart applies):
 - (b) in the financial arrangements rules, and in the definitions of **agreement for the sale and purchase**, **forward contract**, **right**, **short-term agreement for sale and purchase**, **short-term option**, and **specified option** does not include a financial arrangement or foreign exchange:
@@ -115279,7 +115279,7 @@ In this Act, unless the context requires otherwise,—
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 
-**resource consent** means a resource consent as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**resource consent** means a resource consent as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **restitution** is defined in [section DB 44(3)](#DLM1513693) (Restitution of stolen property) for the purposes of that section
 
@@ -116575,7 +116575,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **contaminant**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section YA 1 **contaminant**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 **continuity period** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(12)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **continuity period** paragraph (c): inserted, on 1 April 2019, by [section 21(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **continuity provisions** paragraph (a): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(13)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -117484,7 +117484,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **project of limited duration**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(87)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **project of limited duration**: repealed (with effect on 1 April 2015), on 30 March 2017, by [section 288(88)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **projected transactions shareholding**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(21)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 **property** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section YA 1 **property** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 **property** paragraph (ab): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by [section 235(48)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **property** paragraph (ac): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by [section 235(48)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **proportional debt ratio**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 288(90)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -117603,7 +117603,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **residual income tax** paragraph (e): repealed, on 30 March 2017, by [section 288(100)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **residual income tax** paragraph (f): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 135(38)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section YA 1 **resource consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section YA 1 **resource consent**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section YA 1 **retained earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(185)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **retirement savings scheme**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -122448,9 +122448,9 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 - (7) the copyright in software, the right to use the copyright in software, or the right to use software
 - (8) the right to use a trademark
 - (9) management rights and licence rights created under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)
-- (10) a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene [sections 12 to 15B](../1991/69-resource-management-act-1991.md#DLM231949) of that Act or under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that would otherwise contravene [sections 23 to 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act (in either case, other than a consent for a reclamation), being a consent granted in or after—
-  - (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991 or [sections 23 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
-  - (b) the 2014–15 income year, if the consent relates to [sections 15A](../1991/69-resource-management-act-1991.md#DLM231983) and [15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 or [sections 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+- (10) a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene [sections 12 to 15B](../1991/69-resource-management-act-1991.md#DLM231949) of that Act (other than a consent for a reclamation), being a consent granted in or after—
+  - (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of that Act; or
+  - (b) the 2014–15 income year, if the consent relates to [sections 15A and 15B](../1991/69-resource-management-act-1991.md#DLM231983) of that Act
 - (11) the copyright in a sound recording, if the copyright was produced or acquired by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public
 - (12) plant variety rights granted under the [Plant Variety Rights Act 2022](../2022/61-plant-variety-rights-act-2022.md#LMS352237) or similar rights given similar protection under the laws of a country or territory other than New Zealand
 - (13) a right to use plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or a similar right under the laws of a country or territory other than New Zealand
@@ -122460,7 +122460,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 item 10: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 14 item 10: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 14 item 11: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 14 item 12: amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
 - Schedule 14 item 14: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 238(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391961) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -140709,7 +140709,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977)
 
