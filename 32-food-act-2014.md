@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 6 June 2014
 
@@ -4585,6 +4585,10 @@ A territorial authority—
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* subpart 3 of [Part 5](../2019/58-legislation-act-2019.md#DLM7298426) of the Legislation Act 2019).
 
+2025-07-01
+
+[Food (Fees, Charges, and Levies) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/87-food-fees-charges-and-levies-amendment-regulations-2024.md#LMS963330)
+
 **Example**
 
 |  |  |  |
@@ -8126,7 +8130,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (f) the [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371); or
 - (g) the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674); or
 - (h) the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673); or
-- (i) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+- (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (j) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
 - (k) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); or
 - (l) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
@@ -8164,7 +8168,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 - Section 368(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 368(3)(i): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 368(3)(i): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 368(3)(xa): inserted, on 6 April 2023, by [section 162(2)](../2023/14-organic-products-and-production-act-2023.md#LMS522684) of the Organic Products and Production Act 2023 (2023 No 14).
 
@@ -8455,7 +8459,13 @@ The chief executive must enter the outcome of each review of a decision describe
 - (a) the notice is delivered to the lawyer or other agent; and
 - (b) the lawyer or agent signs a statement that he or she accepts the notice on the person’s behalf.
 
-(7) In this section, **official** means any person in the service of Her Majesty in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body.
+(7) In this section, **official** means any person in the service of the Sovereign in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body.
+
+<details><summary>Amendment history</summary>
+
+- Section 378(7): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### Consultation
 
@@ -13392,7 +13402,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Therapeutic Products Act 2023 (2023 No 37): Part 11 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md)
 
