@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # Christ Church Cathedral Reinstatement Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/226/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/226-christ-church-cathedral-reinstatement-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/226/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Patsy Reddy, Governor-General
 
@@ -71,20 +71,21 @@ This order is revoked on the close of 21 December 2032.
 
 **consent authority** means the Christchurch City Council or the Canterbury Regional Council, or both, as the case may require
 
-**NBEA** means the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+**RMA** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
 **significant tree** means one of the 3 London plane (*Platanus x acerifolia*) trees identified in the Christchurch District Plan by the tree identification numbers T54, T55, and T56.
 
 (2) Terms used without definition in this order that are defined—
 
-- (a) in the NBEA have the same meaning as in that Act; and
+- (a) in the RMA have the same meaning as in that Act; and
 - (b) in the [Christ Church Cathedral Reinstatement Act 2017](../../../act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md#DLM7504602) have the same meaning as in that Act.
 
 <details><summary>Amendment history</summary>
 
-- Clause 4(1) **NBEA**: inserted, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 4(1) **NBEA**: revoked, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 4(1) **RMA**: inserted, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Clause 4(1) **RMA**: revoked, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 4(2)(a): replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 4(2)(a): replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -99,15 +100,15 @@ This order is revoked on the close of 21 December 2032.
 
 (2) The **applications** to which this order applies are applications made under—
 
-- (a) [sections 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA for resource consents to undertake reinstatement of the Cathedral (except an application to undertake demolition without restoration or reconstruction); or
-- (b) [section 334](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA to change or cancel any conditions of a resource consent referred to in paragraph (a).
+- (a) [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the RMA for resource consents to undertake reinstatement of the Cathedral (except an application to undertake demolition without restoration or reconstruction); or
+- (b) [section 127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220) of the RMA to change or cancel any conditions of a resource consent referred to in paragraph (a).
 
 (3) In subclause (2)(a), **restoration** and **reconstruction** have the meanings given in the Christchurch District Plan.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(2)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 5(2)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 5(2)(a): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 5(2)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -115,11 +116,11 @@ This order is revoked on the close of 21 December 2032.
 
 #### 6 Power to extend time limits
 
-A consent authority must not extend a time period under [section 787(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA in relation to an application unless the applicant agrees to the extension.
+A consent authority must not extend a time period under [section 37(1)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233046) of the RMA in relation to an application unless the applicant agrees to the extension.
 
 <details><summary>Amendment history</summary>
 
-- Clause 6: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 6: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -140,11 +141,11 @@ A consent authority must not extend a time period under [section 787(1)(a)](http
 - (b) be engaged on a professional basis; and
 - (c) provide reasons for their advice.
 
-### Classification of reinstatement activities under NBEA
+### Classification of reinstatement activities under RMA
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Heading: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -152,7 +153,7 @@ A consent authority must not extend a time period under [section 787(1)(a)](http
 
 #### 8 Classification of reinstatement activities under RMA
 
-(1) Reinstatement activities for which an application is made are controlled activities for the purposes of [section 288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA.
+(1) Reinstatement activities for which an application is made are controlled activities for the purposes of [section 87A(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA.
 
 (2) The application must be accompanied by—
 
@@ -170,14 +171,17 @@ A consent authority must not extend a time period under [section 787(1)(a)](http
     - (A) any damage or removal is necessary in order to achieve the applicant’s proposed reinstatement of the Cathedral; and
     - (B) all reasonable workable options to retain or protect the significant tree have been considered.
 
-(3) The consent authority may impose conditions on the resource consent, but, for the purposes of [section 288(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA, that power is restricted to the matters over which control is reserved in [clauses 9 to 14](#LMS364041).
+(3) The consent authority may impose conditions on the resource consent, but, for the purposes of [section 87A(2)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA, that power is restricted to the matters over which control is reserved in [clauses 9 to 14](#LMS364041).
+
+(4) [Section 87A(2)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the RMA does not apply in relation to a consent granted in reliance on this order.
 
 (4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Clause 8(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 8(3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 8(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 8(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 8(4): inserted, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Clause 8(4): revoked, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
@@ -298,36 +302,37 @@ The consent authority’s control is reserved in relation to the following matte
 
 #### 15 Applications to be determined on non-notified basis
 
-(1) Applications must be determined in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA unless otherwise specified by this order.
+(1) Applications must be determined in accordance with [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the RMA unless otherwise specified by this order.
 
 (2) Applications—
 
 - (a) must not be publicly notified or given limited notification; but
 - (b) must be notified to the specified persons listed in [clause 17](#LMS364049) and considered in accordance with that clause.
 
-(3) This clause and [clauses 17](#LMS364049) and [18](#LMS364050) replace [sections 264 to 276](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA.
+(3) This clause and [clauses 17](#LMS364049) and [18](#LMS364050) replace [sections 95 to 103B](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326) of the RMA.
 
 <details><summary>Amendment history</summary>
 
-- Clause 15(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 15(3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 15(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 15(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="LMS364047"></a>
 
-#### 16 Conditions: modification of NBEA as allowed by section 8 of Christ Church Cathedral Reinstatement Act 2017)
+#### 16 Conditions: modification of RMA (as allowed by section 8 of Christ Church Cathedral Reinstatement Act 2017)
 
-[Clauses 8 to 14](#LMS364040) modify [sections 286](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [290](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and [294](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA as follows:
+[Clauses 8 to 14](#LMS364040) modify [sections 104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355), [104A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), [105](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380), [108](../../../act/public/1991/69-resource-management-act-1991.md#DLM234810), and [108AA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471372) of the RMA as follows:
 
-- (a) [section 286(13)(c) and (d) and (15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) are disapplied:
-- (b) [section 288(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is replaced by [clauses 8(3)](#LMS364040) and [9 to 14](#LMS364041) (allowing the consent authority to impose conditions on a resource consent granted in reliance on this order):
-- (c) [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is disapplied:
-- (d) [section 294](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is disapplied.
+- (a) [section 104(3)(c) and (d) and (6)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355) is disapplied:
+- (b) [section 104A(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363) is replaced by [clauses 8(3)](#LMS364040) and [9 to 14](#LMS364041) (allowing the consent authority to impose conditions on a resource consent granted in reliance on this order):
+- (c) [section 105(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234380) is disapplied:
+- (d) [section 108](../../../act/public/1991/69-resource-management-act-1991.md#DLM234810) is disapplied:
+- (e) [section 108AA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471372) is disapplied.
 
 <details><summary>Amendment history</summary>
 
-- Clause 16: replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 16: replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -350,24 +355,24 @@ The consent authority’s control is reserved in relation to the following matte
 - (d) owners and occupiers of land adjacent to the Cathedral area:
 - (e) any other person the consent authority considers appropriate.
 
-(3) An invitation is to be treated as a document to be served for the purposes of the NBEA, and [section 742](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA applies accordingly.
+(3) An invitation is to be treated as a document to be served for the purposes of the RMA, and [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the RMA applies accordingly.
 
 (4) A person invited to make written comments under this clause—
 
-- (a) may not appeal under [section 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA against the consent authority’s decision on the application; and
-- (b) may not object under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA against the consent authority’s decision on the application; and
+- (a) may not appeal under [section 120](../../../act/public/1991/69-resource-management-act-1991.md#DLM234891) of the RMA against the consent authority’s decision on the application; and
+- (b) may not object under [Part 14](../../../act/public/1991/69-resource-management-act-1991.md#DLM239098) of the RMA against the consent authority’s decision on the application; and
 - (c) is a person whom the consent authority must ensure is served with a notice of decision on an application.
 
-(5) [Section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA is modified accordingly.
+(5) [Section 114](../../../act/public/1991/69-resource-management-act-1991.md#DLM234859) of the RMA is modified accordingly.
 
 (6) A person who makes written comments to a consent authority under this clause is not to be treated, under the RMA, as a submitter making a submission on the application.
 
 <details><summary>Amendment history</summary>
 
-- Clause 17(3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 17(4)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 17(4)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 17(5): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 17(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 17(4)(a): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 17(4)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 17(5): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -383,18 +388,18 @@ The consent authority’s control is reserved in relation to the following matte
 
 #### 19 Time limit for notification of decision
 
-(1) Notice of a decision on an application must be given within 40 working days of the date on which an application was first lodged with the consent authority (and [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA does not apply).
+(1) Notice of a decision on an application must be given within 40 working days of the date on which an application was first lodged with the consent authority (and [section 115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the RMA does not apply).
 
-(2) The time limit specified in subclause (1) cannot be extended or deferred in any way (including under [sections 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [787](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA) except—
+(2) The time limit specified in subclause (1) cannot be extended or deferred in any way (including under [section 37](../../../act/public/1991/69-resource-management-act-1991.md#DLM233046), [88B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233869), or [88E](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416141) of the RMA) except—
 
 - (a) if the applicant agrees to the extension or deferral; or
-- (b) under [section 255](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [787](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA.
+- (b) under [section 88C](../../../act/public/1991/69-resource-management-act-1991.md#DLM233872).
 
 <details><summary>Amendment history</summary>
 
-- Clause 19(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 19(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 19(2)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 19(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 19(2): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 19(2)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -408,7 +413,7 @@ The period during which comments are sought under [clause 17](#LMS364049) (and t
 
 #### 21 Enforcement proceedings
 
-(1) For the purposes of activities undertaken under a resource consent granted in reliance on this order, only the persons specified in subclause (2) may take enforcement proceedings (including declaratory proceedings) under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA, including in any case where it is alleged that the consent holder has breached [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the NBEA.
+(1) For the purposes of activities undertaken under a resource consent granted in reliance on this order, only the persons specified in subclause (2) may take enforcement proceedings (including declaratory proceedings) under [Part 12](../../../act/public/1991/69-resource-management-act-1991.md#DLM238504) of the RMA, including in any case where it is alleged that the consent holder has breached [section 16](../../../act/public/1991/69-resource-management-act-1991.md#DLM231995) or [17](../../../act/public/1991/69-resource-management-act-1991.md#DLM232500) of the RMA.
 
 (2) The persons are—
 
@@ -417,7 +422,7 @@ The period during which comments are sought under [clause 17](#LMS364049) (and t
 
 <details><summary>Amendment history</summary>
 
-- Clause 21(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 21(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -444,5 +449,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
