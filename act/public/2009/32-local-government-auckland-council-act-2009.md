@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 22 September 2009
 
@@ -57,6 +57,7 @@ The purpose of this Act is—
 - (b) to set out the matters in relation to the Council's structure and functions, duties, and powers that differ from the general provisions applying to local authorities under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and certain other enactments; and
 - (c) to provide the Local Government Commission with the necessary functions and powers to determine certain matters in relation to the Council; and
 - (d) to establish arrangements for the management of transport and water supply and wastewater services for Auckland; and
+- (e) to require the Auckland Council to adopt a spatial plan for Auckland; and
 - (e) *\[Repealed\]*
 - (f) to establish arrangements to promote issues of significance for mana whenua groups and mataawaka for Tamaki Makaurau; and
 - (g) to set out requirements relating to substantive council-controlled organisations.
@@ -64,6 +65,7 @@ The purpose of this Act is—
 <details><summary>Amendment history</summary>
 
 - Section 3: substituted, on 15 June 2010, by [section 6](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016023) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 3(e): inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 3(e): repealed, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
 
 </details>
@@ -530,7 +532,7 @@ No person may be a member of more than 1 local board at the same time.
 
 (1) The governing body is responsible and democratically accountable for—
 
-- (a) the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
+- (a) the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), and the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
 - (b) the decision making of the Auckland Council in relation to—
   - (i) transport networks and infrastructure; and
   - (ii) any non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with [section 17](#DLM2322323); and
@@ -548,7 +550,7 @@ No person may be a member of more than 1 local board at the same time.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 15(1)(b): replaced, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 15(1)(ca): inserted, on 1 November 2010, by [section 16](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016051) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 15(1)(cb): repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -1288,7 +1290,7 @@ The functions of Auckland Transport are to—
 - (a) prepare the regional land transport plan for Auckland in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
 - (b) manage and control the Auckland transport system in accordance with this Act, including by—
   - (i) performing the statutory functions and exercising the statutory powers set out in [section 46](#DLM3338614) as if Auckland Transport were a local authority or other statutory body, as the case may be; and
-  - (ii) acting as a requiring authority under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 in accordance with [section 47](#DLM3338615); and
+  - (ii) acting as a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 in accordance with [section 47](#DLM3338615); and
 - (c) carry out research and provide education and training in relation to land transport in Auckland; and
 - (d) undertake any other transport functions that the Auckland Council may lawfully direct it to perform or delegate to it (for example, management of off-street parking facilities owned by the Council); and
 - (e) without limiting paragraph (d), undertake any transport functions expressly conferred on the Auckland Council by any enactment (for example, under a local Act) that the Council may lawfully direct it to perform or delegate to it; and
@@ -1299,7 +1301,7 @@ The functions of Auckland Transport are to—
 
 - Section 45: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 45(a): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 45(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45(b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45(f): amended, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
@@ -1354,17 +1356,17 @@ The functions of Auckland Transport are to—
 
 #### 47 Auckland Transport is requiring authority
 
-(1) Auckland Transport is deemed to be approved as a requiring authority, as a network utility operator, under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for the following purposes:
+(1) Auckland Transport is deemed to be approved as a requiring authority, as a network utility operator, under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991 for the following purposes:
 
 - (a) constructing or operating or proposing to construct or operate roads in relation to the Auckland transport system; and
 - (b) the carrying out of an activity or a proposed activity (other than an activity described in paragraph (a)) in relation to the Auckland transport system for which it or the Auckland Council has financial responsibility.
 
-(2) For the purposes of subsection (1), [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of the Natural and Built Environment Act 2023 applies—
+(2) For the purposes of subsection (1), [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 applies—
 
-- (a) with any necessary modifications (and despite the fact that an activity described in subsection (1)(b) is not a network utility operation within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act); but
+- (a) with any necessary modifications (and despite the fact that an activity described in subsection (1)(b) is not a network utility operation within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of that Act); but
 - (b) subject to subsection (3) and [section 48(3)](../1991/69-resource-management-act-1991.md#DLM233355).
 
-(3) If [section 541](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to a project or work that is an activity described in subsection (1)(b), Auckland Transport may exercise the power under that section only by transferring the relevant designation to—
+(3) If [section 180(1)](../1991/69-resource-management-act-1991.md#DLM236280) of the Resource Management Act 1991 applies to a project or work that is an activity described in subsection (1)(b), Auckland Transport may exercise the power under that section only by transferring the relevant designation to—
 
 - (a) a Minister of the Crown; or
 - (b) the New Zealand Transport Agency; or
@@ -1380,10 +1382,10 @@ The functions of Auckland Transport are to—
 <details><summary>Amendment history</summary>
 
 - Section 47: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 47(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 47(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 47(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 47(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 47(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 47(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 47(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 47(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1397,19 +1399,19 @@ The functions of Auckland Transport are to—
 
 (3) Subsection (4) applies if—
 
-- (a) Auckland Transport, acting under [section 47](#DLM3338615) of this Act, decides to acquire or take land, which is required for a project or work, in accordance with [section 540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
-- (b) by operation of [sections 539(5) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [540](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the Minister of Lands is deemed to have entered into an agreement on behalf of Auckland Transport to acquire or lease land subject to a designation or requirement.
+- (a) Auckland Transport, acting under [section 47](#DLM3338615) of this Act, decides to acquire or take land, which is required for a project or work, in accordance with [section 186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991; or
+- (b) by operation of [sections 185(5)](../1991/69-resource-management-act-1991.md#DLM236297) and (6) and [186](../1991/69-resource-management-act-1991.md#DLM236702) of the Resource Management Act 1991, the Minister of Lands is deemed to have entered into an agreement on behalf of Auckland Transport to acquire or lease land subject to a designation or requirement.
 
 (4) Auckland Transport must inform the Auckland Council, in writing, of its decision to apply for the compulsory acquisition of the land, or the deemed agreement, as the case may be, and any land taken or acquired as a result vests in the Auckland Council.
 
-(5) Subsection (4) prevails over [sections 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [540(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(5) Subsection (4) prevails over [sections 185](../1991/69-resource-management-act-1991.md#DLM236297) and [186(2)](../1991/69-resource-management-act-1991.md#DLM236702) and (4) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Section 48: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 48(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 48(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 48(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 48(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 48(3)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 48(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1455,14 +1457,14 @@ The functions of Auckland Transport are to—
 
 (4) Subsection (3) applies unless Auckland Transport transfers the designation concerned to the Council under [section 47(3)](#DLM3338615).
 
-(5) Nothing in this section prevents the Auckland Council from performing the functions or exercising the powers of a local authority described in [section 46(1)(h)](#DLM3338614), or performing the functions or exercising the powers of a requiring authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), in respect of an area that forms part of the Auckland transport system for a purpose that is not transport-related (for example, to regulate the use of a footpath, public space, or road reserve for liquor control purposes, or to designate a corridor that passes through a road).
+(5) Nothing in this section prevents the Auckland Council from performing the functions or exercising the powers of a local authority described in [section 46(1)(h)](#DLM3338614), or performing the functions or exercising the powers of a requiring authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in respect of an area that forms part of the Auckland transport system for a purpose that is not transport-related (for example, to regulate the use of a footpath, public space, or road reserve for liquor control purposes, or to designate a corridor that passes through a road).
 
 (6) Subsection (5) applies whether the Council is performing the function or exercising the power as the owner of a road or other land, or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 50: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 50(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 50(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1639,14 +1641,14 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 (1) An Auckland water organisation is not required to pay rent to the Crown in relation to any land in an Auckland harbour on, over, or under which an existing wastewater asset is constructed or laid.
 
-(2) Nothing in subsection (1) affects any obligation an Auckland water organisation may have to comply with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in relation to an existing wastewater asset (including any liability to pay for the occupation of a coastal marine area under any regulations made under that Act).
+(2) Nothing in subsection (1) affects any obligation an Auckland water organisation may have to comply with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in relation to an existing wastewater asset (including any liability to pay for the occupation of a coastal marine area under any regulations made under that Act).
 
 (3) In this section, **existing wastewater asset** means a wastewater asset held by Watercare Services Limited on 1 November 2010.
 
 <details><summary>Amendment history</summary>
 
 - Section 59: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 59(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1967,7 +1969,7 @@ If work is urgent and necessary because of any defective equipment or other emer
 
 - (a) is authorised by a valid consent granted by or under—
   - (i) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (including the building code); or
-  - (ii) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (b) is carried out in accordance with a valid building, plumbing, or drainage consent.
 
 (3) It is a defence to an offence under subsection (1) if the work concerned—
@@ -1981,7 +1983,7 @@ If work is urgent and necessary because of any defective equipment or other emer
 
 - Section 75: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 75(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 75(2)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 75(2)(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2045,6 +2047,80 @@ A person who wilfully or negligently destroys, damages, stops, obstructs, or oth
 
 - Section 78: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 78(2): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+
+</details>
+
+<a id="LMS933006"></a>
+
+## Part 6 Spatial planning for Auckland
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS933004"></a>
+
+#### 79 Spatial plan for Auckland
+
+(1) The Auckland Council must prepare and adopt a spatial plan for Auckland.
+
+(2) The purpose of the spatial plan is to contribute to Auckland's social, economic, environmental, and cultural well-being through a comprehensive and effective long-term (20- to 30-year) strategy for Auckland's growth and development.
+
+(3) For the purposes of subsection (2), the spatial plan will—
+
+- (a) set a strategic direction for Auckland and its communities that integrates social, economic, environmental, and cultural objectives; and
+- (b) outline a high-level development strategy that will achieve that direction and those objectives; and
+- (c) enable coherent and co-ordinated decision making by the Auckland Council (as the spatial planning agency) and other parties to determine the future location and timing of critical infrastructure, services, and investment within Auckland in accordance with the strategy; and
+- (d) provide a basis for aligning the implementation plans, regulatory plans, and funding programmes of the Auckland Council.
+
+(4) The spatial plan must—
+
+- (a) recognise and describe Auckland's role in New Zealand; and
+- (b) visually illustrate how Auckland may develop in the future, including how growth may be sequenced and how infrastructure may be provided; and
+- (c) provide an evidential base to support decision making for Auckland, including evidence of trends, opportunities, and constraints within Auckland; and
+- (d) identify the existing and future location and mix of—
+  - (i) residential, business, rural production, and industrial activities within specific geographic areas within Auckland; and
+  - (ii) critical infrastructure, services, and investment within Auckland (including, for example, services relating to cultural and social infrastructure, transport, open space, water supply, wastewater and stormwater, and services managed by network utility operators); and
+- (e) identify nationally and regionally significant—
+  - (i) recreational areas and open-space areas within Auckland; and
+  - (ii) ecological areas within Auckland that should be protected from development; and
+  - (iii) environmental constraints on development within Auckland (for example, flood-prone or unstable land); and
+  - (iv) landscapes, areas of historic heritage value, and natural features within Auckland; and
+- (f) identify policies, priorities, land allocations, and programmes and investments to implement the strategic direction and specify how resources will be provided to implement the strategic direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 79: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS933005"></a>
+
+#### 80 Development, adoption, and implementation of spatial plan
+
+(1) The Auckland Council must involve central government, infrastructure providers (including network utility operators), the communities of Auckland, the private sector, the rural sector, and other parties (as appropriate) throughout the preparation and development of the spatial plan.
+
+(2) The Auckland Council must adopt the spatial plan in accordance with the special consultative procedure.
+
+(3) The Auckland Council may amend the spatial plan, at any time, in accordance with subsections (1) and (2).
+
+(4) The Auckland Council must—
+
+- (a) make the spatial plan (including any amendments) available for inspection during working hours, free of charge, at—
+  - (i) the office of the Auckland Council; and
+  - (ii) any other places in Auckland that the Auckland Council, at its discretion, decides are appropriate; and
+- (b) make copies of the plan available, free of charge or for purchase at a reasonable price, from—
+  - (i) the office of the Auckland Council; and
+  - (ii) any other places in Auckland that the Auckland Council, at its discretion, decides are appropriate; and
+- (c) make copies of the plan available, free of charge, on an Internet site maintained by or on behalf of the Auckland Council.
+
+(5) The Auckland Council must endeavour to secure and maintain the support and co-operation of central government, infrastructure providers (including network utility operators), the communities of Auckland, the private sector, the rural sector, and other parties (as appropriate) in the implementation of the spatial plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 80: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2755,7 +2831,7 @@ Nothing in [section 11AA](#DLM6840247) affects the current membership of any per
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 2: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Schedule 1AA Part 2: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2763,13 +2839,13 @@ Nothing in [section 11AA](#DLM6840247) affects the current membership of any per
 
 #### 2 Application of provisions relating to spatial plan for Auckland
 
-Despite the repeal of [section 3(e)](#DLM2044915) and [Part 6](#DLM3338659) by the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md), those provisions continue to apply until a regional spatial strategy for Auckland is adopted under the Spatial Planning Act 2023.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 2: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Schedule 1AA clause 2: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2286710"></a>
 
@@ -3392,11 +3468,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
 Local Government Electoral Legislation Act 2023 (2023 No 57): [Part 3](../2023/57-local-government-electoral-legislation-act-2023.md#LMS721840)
 
 Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883)
 
