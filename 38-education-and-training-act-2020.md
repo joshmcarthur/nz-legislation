@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 31 July 2020
 
@@ -15099,7 +15099,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 (1) Despite any Act, rule of law, or agreement, the Minister may, on behalf of the Crown and on any terms and conditions the Minister agrees with an institution's chief executive, do any 1 or more of the following:
 
 - (a) transfer to an institution assets and liabilities of the Crown (being assets and liabilities relating to the activities to be carried on by the institution):
-- (b) vest in an institution any rights conferred by designations under operative plans under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) applying to land transferred to the institution:
+- (b) vest in an institution any rights conferred by designations under operative district plans under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applying to land transferred to the institution:
 - (c) grant to an institution leases, licences, easements, permits, or rights of any kind in respect of any assets or liabilities of the Crown.
 
 (2) The Minister must, within 12 sitting days after taking any action under subsection (1)(a) or (b), present to the House of Representatives a copy of the document by which the action was taken.
@@ -15121,7 +15121,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 (7) If land, interests in land, licences, permits, or rights created on terms and conditions wholly or partly set out in any Act are transferred to an institution under this section, and the Governor-General has by Order in Council declared that this subsection applies in respect of that land or those interests, licences, permits, or rights, then the terms and conditions set out in the Act (whether or not repealed) and that are specified in the order (with all necessary modifications) continue to apply in respect of that land or those interests, licences, permits, or rights after the transfer unless the institution and the holders of that land or those interests, licences, permits, or rights otherwise agree.
 
-(8) If any requirement has been made under [section 517](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 in respect of any work that has been transferred to an institution under this Act, the procedures specified in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
+(8) If any requirement has been made under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991 in respect of any work that has been transferred to an institution under this Act, the procedures specified in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
 
 (9) *See* [section 572(3)](#LMS172550) for the status of an order made for the purposes of subsection (7).
 
@@ -15129,8 +15129,8 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 <details><summary>Amendment history</summary>
 
-- Section 563(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 563(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 563(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 563(8): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 563(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -15152,7 +15152,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 - (a) section 3 of the Petroleum Act 1937:
 - (b) [sections 10](../1991/70-crown-minerals-act-1991.md#DLM246310) and [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991:
-- (c) [section 746](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+- (c) [section 354](../1991/69-resource-management-act-1991.md#DLM239318) of the Resource Management Act 1991.
 
 (5) *See* [section 572(3)](#LMS172550) for the status of an order made for the purposes of subsection (1).
 
@@ -15160,7 +15160,7 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 <details><summary>Amendment history</summary>
 
-- Section 564(4)(c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 564(4)(c): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 564(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -15263,13 +15263,13 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (4) Upon its resumption under subsection (1), the land or interest in land must be dealt with in accordance with an agreement made between the Crown and the relevant iwi or, if they fail to agree, in accordance with any recommendation of the Waitangi Tribunal in accordance with a claim made under [section 6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975.
 
-(5) A resumption of land or of an interest in land under subsection (1)(a) is not a subdivision of land within the meaning of [section 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(5) A resumption of land or of an interest in land under subsection (1)(a) is not a subdivision of land within the meaning of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991.
 
 1989 No 80 [s 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 571(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 571(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -29604,7 +29604,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Education and Training Amendment Act 2023](../2023/45-education-and-training-amendment-act-2023.md#LMS823860) (2023 No 45)
 
