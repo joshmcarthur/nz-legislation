@@ -10,9 +10,9 @@ gazetted: "2021-05-06"
 
 # Cadastral Survey Rules 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1067,7 +1067,7 @@ A survey report must contain the following information:
 **General information**
 
 - (a) the purpose for which the survey was conducted, including reference to the statutory provisions relevant to achieving that purpose where it is not otherwise clear:
-- (b) an explanation of why a CSD for a Crown subdivision does not include a certificate under [section 579](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+- (b) an explanation of why a CSD for a Crown subdivision does not include a certificate under [section 223](../../../act/public/1991/69-resource-management-act-1991.md#DLM237213) of the Resource Management Act 1991:
 
 **Bearings and levels**
 
@@ -1104,7 +1104,7 @@ SR 2010/492 r 8.2
 
 <details><summary>Amendment history</summary>
 
-- Rule 72(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Rule 72(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1949,7 +1949,7 @@ In these rules, unless the context otherwise requires,—
 
 **common marine and coastal area** has the same meaning as in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**company lease** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**company lease** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **conflict** means that—
 
@@ -1959,7 +1959,7 @@ In these rules, unless the context otherwise requires,—
   - (iii) between the same boundary as recorded in an approved CSD and other evidence, including field evidence; and
 - (b) the difference has not been resolved by 1 or more approved CSDs
 
-**cross lease** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**cross lease** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **CSD** means cadastral survey dataset
 
@@ -1969,7 +1969,7 @@ In these rules, unless the context otherwise requires,—
 
 **disturbed survey mark** means an old survey mark that is in a different position from where it was originally placed, but does not include a change of position due to Canterbury earthquake movement or fault zone movement
 
-**esplanade strip** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**esplanade strip** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **estate boundary** means the boundary of an estate recorded in a tenure system for—
 
@@ -2068,9 +2068,9 @@ In these rules, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 **company lease**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 2 **cross lease**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 2 **esplanade strip**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 **company lease**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 **cross lease**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 **esplanade strip**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2279,4 +2279,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
