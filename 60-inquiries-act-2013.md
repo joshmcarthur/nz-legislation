@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 26 August 2013
 
@@ -734,7 +734,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Land Valuation Proceedings Act 1948 | [s 19](../1948/50-land-valuation-court-act-1948.md#DLM249284) |
 | Lawyers and Conveyancers Act 2006 | [s 47(d)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365764) |
 | Legal Services Act 2011 | [s 7](../2011/4-legal-services-act-2011.md#DLM3142817) |
-| Local Government Act 2002 | [s 34](../2002/84-local-government-act-2002.md#DLM171846), and [cl 1](../2002/84-local-government-act-2002.md#DLM175623) of Schedule 5 |
 | Maori Reserved Land Act 1955 | [s 74](../1955/38-maori-reserved-land-act-1955.md#DLM290438) |
 | Maritime Transport Act 1994 | [ss 58](../1994/104-maritime-transport-act-1994.md#DLM335738), [235](../1994/104-maritime-transport-act-1994.md#DLM337295), 246E, 246F, and [cl 10](../1994/104-maritime-transport-act-1994.md#DLM339541) of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 | [ss 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841), [104](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263870) |
@@ -746,6 +745,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 | [s 38](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM186190) |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917 | [ss 110](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190016), [129](../1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md#DLM190051) |
 | Reserves and Other Lands Disposal and Public Bodies Empowering Act 1920 | [ss 91](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192945), [108](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192969) |
+| Resource Management Act 1991 | [s 41](../1991/69-resource-management-act-1991.md#DLM233079) |
 | River Boards Amendment Act 1913 | [s 4](../1913/35-river-boards-amendment-act-1913.md#DLM180322) |
 | Rotorua Borough Act 1922 | [s 10](../1922/9-rotorua-borough-act-1922.md#DLM195387) |
 | Sale and Supply of Alcohol Act 2012 | [s 201](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339692) |
@@ -765,7 +765,8 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1: editorial change made by the PCO, on 30 July 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Schedule 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1: amended, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
@@ -908,7 +909,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
