@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 10 June 1996
 
@@ -305,7 +305,7 @@ and **explosion** has a corresponding meaning
 
 **motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**natural and physical resources** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**natural and physical resources** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **new organism** has the meaning given to it by [section 2A](#DLM382982)
 
@@ -463,7 +463,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **local authority**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **motor vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) **natural and physical resources**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **natural and physical resources**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **new organism**: substituted, on 7 May 1999, by [section 2(1)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23981) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 2(1) **organism** paragraph (a): substituted, on 30 October 2003, by [section 4(5)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **organism** paragraph (ab): inserted, on 30 October 2003, by [section 4(5)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -4959,13 +4959,13 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - (g) the chief executive of the Ministry of Health shall ensure that the provisions of this Act are enforced where it is necessary to protect public health:
 - (h) the chief executive of any territorial authority—
   - (i) shall ensure that the provisions of this Act are enforced in or on any premises situated in the district of the territorial authority other than those premises specified in paragraphs (a) to (g):
-  - (ii) may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+  - (ii) may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
   - (iii) shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with [section 98](#DLM384669).
   - (iv) *\[Repealed\]*
 
 (2) The chief executive of a regional council may—
 
-- (a) enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the function, power, or duty is transferred to the regional council in accordance with [section 98](#DLM384669).
 
 (3) The Authority must ensure that the following matters are enforced:
@@ -4992,11 +4992,11 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - Section 97(1)(e): amended, on 1 December 2017, by [section 37(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)(e): amended, on 20 April 2010, by [section 24](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853409) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 97(1)(f): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 97(1)(h)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 97(1)(h)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 97(1)(h)(iii): amended, on 22 December 2005, by [section 27(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 97(1)(h)(iv): repealed, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by [section 27(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 97(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 97(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 97(3): inserted, on 1 December 2017, by [section 37(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(4): inserted, on 1 December 2017, by [section 37(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
@@ -6954,12 +6954,12 @@ and the Minister shall have regard to those submissions and comments received in
 (4) Nothing in this Act shall apply to any resource consent, being—
 
 - (a) a land use consent relating to the storage, use, disposal, or transportation of any hazardous substance; or
-- (b) a coastal permit to do something that would otherwise contravene [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+- (b) a coastal permit to do something that would otherwise contravene [section 15](../1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991; or
 - (c) a discharge permit,—
 
-where that resource consent was granted before the coming into force of any regulations made under this Act (other than regulations made under [Parts 11 to 16](#DLM385162)) until such time as the conditions on the resource consent are reviewed in accordance with [section 337](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+where that resource consent was granted before the coming into force of any regulations made under this Act (other than regulations made under [Parts 11 to 16](#DLM385162)) until such time as the conditions on the resource consent are reviewed in accordance with [section 128](../1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991.
 
-(5) For the purposes of this section, **resource consent** has the same meaning as in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(5) For the purposes of this section, **resource consent** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (6) Any controls prescribed under any other Act for any hazardous substance shall not contravene the provisions of EPA notices issued under [sections 75](#DLM384464) and [76](#DLM384466) unless—
 
@@ -6972,9 +6972,9 @@ where that resource consent was granted before the coming into force of any regu
 
 - Section 142(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 142(3): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 142(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 142(4)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 142(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 142(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 142(4)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 142(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 142(6): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 142(6)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 142(7): inserted, on 1 December 2017, by [section 50](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565014) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -10888,9 +10888,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023](../../../secondary-legislation/pco-drafted/2023/233-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2023.md#LMS879841) (SL 2023/233)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2023](../../../secondary-legislation/pco-drafted/2023/233-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2023.md#LMS879841) (SL 2023/233)
 
 [Hazardous Substances and New Organisms (Hazardous Substances Assessments) Amendment Act 2022](../2022/57-hazardous-substances-and-new-organisms-hazardous-substances-assessments.md#LMS522316) (2022 No 57)
 
