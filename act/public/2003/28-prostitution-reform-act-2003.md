@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 27 June 2003
 
@@ -248,20 +248,20 @@ Without limiting [section 145](../2002/84-local-government-act-2002.md#DLM172978
 
 #### 15 Resource consents in relation to businesses of prostitution
 
-(1) When considering an application for a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for a land use relating to a business of prostitution, a territorial authority must have regard to whether the business of prostitution—
+(1) When considering an application for a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for a land use relating to a business of prostitution, a territorial authority must have regard to whether the business of prostitution—
 
 - (a) is likely to cause a nuisance or serious offence to ordinary members of the public using the area in which the land is situated; or
 - (b) is incompatible with the existing character or use of the area in which the land is situated.
 
-(2) Having considered the matters in subsection (1)(a) and (b) as well as the matters it is required to consider under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the territorial authority may, in accordance with [sections 287](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, grant or refuse to grant a resource consent, or, in accordance with [section 294](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, impose conditions on any resource consent granted.
+(2) Having considered the matters in subsection (1)(a) and (b) as well as the matters it is required to consider under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the territorial authority may, in accordance with [sections 104A to 104D](../1991/69-resource-management-act-1991.md#DLM234363) of that Act, grant or refuse to grant a resource consent, or, in accordance with [section 108](../1991/69-resource-management-act-1991.md#DLM234810) of that Act, impose conditions on any resource consent granted.
 
-(3) Subsection (1) does not limit or affect the operation of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in any way, and it may be overriden, with respect to particular areas within a district, by the provisions of a plan or proposed plan under the Natural and Built Environment Act 2023.
+(3) Subsection (1) does not limit or affect the operation of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in any way, and it may be overriden, with respect to particular areas within a district, by the provisions of a district plan or proposed district plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -634,7 +634,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
   - (ii) [sections 127 to 144C](../1961/43-crimes-act-1961.md#DLM329049) (includes sexual crimes):
   - (iii) [Part 8](../1961/43-crimes-act-1961.md#DLM329288) (includes murder, manslaughter, assault, and abduction):
   - (iv) [sections 234 to 244](../1961/43-crimes-act-1961.md#DLM330250) (robbery, extortion, and burglary):
-  - (v) section 257A (money laundering):
+  - (v) [section 243](../1961/43-crimes-act-1961.md#DLM330289) (money laundering):
 - (c) an offence under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) that is punishable by imprisonment:
 - (d) in relation to the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100),—
   - (i) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) (other than possession of a Class C controlled drug):
@@ -643,6 +643,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 <details><summary>Amendment history</summary>
 
+- Section 36(2)(b)(v): editorial change made by the PCO, on 27 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 36(2)(d)(ii): amended, on 22 June 2005, by [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -962,7 +963,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
