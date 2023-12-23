@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/36/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/36/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 20 April 2005
 
@@ -82,7 +82,7 @@ In recognition of the Fiordland (Te Moana o Atawhenua) Marine Area's local, nati
 - (b) the Ministry for the Environment:
 - (c) the Ministry of Agriculture and Forestry:
 - (d) the Ministry of Fisheries:
-- (e) the joint planning committee for the region under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+- (e) the Southland Regional Council
 
 **Minister** means the Minister for the Environment
 
@@ -92,12 +92,12 @@ In recognition of the Fiordland (Te Moana o Atawhenua) Marine Area's local, nati
 
 **Southland Regional Coastal Plan** means the version of the proposed Southland Regional Coastal Plan as at 1 December 2004.
 
-(2) Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), have the same meaning as in that Act.
+(2) Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), have the same meaning as in that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **management agency** paragraph (e): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 4(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1) **management agency** paragraph (e): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -195,7 +195,7 @@ This Act binds the Crown.
 - (c) may become operative at different times:
 - (d) do not require the Minister of Conservation's approval under [clause 18](../1991/69-resource-management-act-1991.md#DLM241296) or [clause 19](../1991/69-resource-management-act-1991.md#DLM241501) of Schedule 1 of the Resource Management Act 1991.
 
-(3) Nothing in this section prevents the Southland Regional Coastal Plan being varied or amended in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023.
+(3) Nothing in this section prevents the Southland Regional Coastal Plan being varied or amended in accordance with [Part 1](../1991/69-resource-management-act-1991.md#DLM240690) of Schedule 1 of the Resource Management Act 1991.
 
 (4) Subsection (2)(d) does not apply to subsequent variations or amendments to the amendments referred to in subsection (1).
 
@@ -203,7 +203,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 11(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -264,7 +264,7 @@ This section establishes the Fiordland Marine Guardians.
 
 (2) In appointing members to the Guardians, the Minister must—
 
-- (a) consult the Minister for Biosecurity, the Minister of Conservation, the Minister of Fisheries, and the joint planning committee for the region; and
+- (a) consult the Minister for Biosecurity, the Minister of Conservation, the Minister of Fisheries, and the Southland Regional Council; and
 - (b) ensure that the membership reflects a balanced mix of knowledge and experience in relation to the Fiordland (Te Moana o Atawhenua) Marine Area; and
 - (c) ensure that 1 member is nominated by Te Rūnanga o Ngāi Tahu: and
 - (d) ensure that at least 5 members are ordinarily resident in the Otago or Southland regions.
@@ -287,7 +287,7 @@ This section establishes the Fiordland Marine Guardians.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -491,7 +491,7 @@ The co-ordinates shown in this schedule are in terms of WGS84 Datum.
 
 (3) Subclause (1) is subject to—
 
-- (a) any prohibition, or requirement for a resource consent, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) any prohibition, or requirement for a resource consent, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) authorisation by the kaitiaki rūnaka; and
 - (c) the conditions specified in subclause (4).
 
@@ -503,7 +503,7 @@ The co-ordinates shown in this schedule are in terms of WGS84 Datum.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 1(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 3 clause 1(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1242,11 +1242,11 @@ Insert, in their appropriate numerical order, the following items:
 
 [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
-[Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 13: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 13: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1268,6 +1268,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
