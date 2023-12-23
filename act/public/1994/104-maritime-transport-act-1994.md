@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 17 November 1994
 
@@ -429,7 +429,7 @@ Except as provided in [section 4](#DLM335618), this Act shall bind the Crown.
 - (f) the master or the crew of any ship referred to in paragraph (a) or paragraph (b) or paragraph (e); or
 - (g) defence areas as defined in [section 2](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990.
 
-(2) The provisions of [sections 344 to 352](#DLM338108), [361](#DLM338157), and [368](#DLM338168) shall apply to warships of the New Zealand Defence Force and, for the purposes of determining any liability under any of those provisions in respect of any act or omission involving such a warship, any provision of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or any other enactment referred to in those provisions shall be deemed to apply to such warships.
+(2) The provisions of [sections 344 to 352](#DLM338108), [361](#DLM338157), and [368](#DLM338168) shall apply to warships of the New Zealand Defence Force and, for the purposes of determining any liability under any of those provisions in respect of any act or omission involving such a warship, any provision of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any other enactment referred to in those provisions shall be deemed to apply to such warships.
 
 (3) Where it is alleged that the Crown has contravened a provision of this Act, or any rules or regulations made under this Act, and such contravention constitutes an offence,—
 
@@ -440,7 +440,7 @@ Except as provided in [section 4](#DLM335618), this Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(4): inserted, on 23 October 2013, by [section 6](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644502) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -1276,7 +1276,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 (4) This section is subject to—
 
-- (a) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) anything to the contrary in the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
 
 1974 No 66 [s 650A](../1974/66-local-government-act-1974.md#DLM423529); 1994 No 104 [s 200](#DLM336900)
@@ -1284,7 +1284,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 <details><summary>Amendment history</summary>
 
 - Section 33I: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 33I(4)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33I(4)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1446,7 +1446,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 - (c) impose licensing requirements in respect of any aspect of commercial shipping operations that is subject to any requirement contained in any maritime rule:
 - (d) be inconsistent with—
   - (i) regulations or rules made under this Act; or
-  - (ii) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
   - (iii) the [Lakes District Waterways Authority (Shotover River) Empowering Act 1985](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76199); or
   - (iv) the [Northland Regional Council and Far North District Council Vesting and Empowering Act 1992](../../local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md#DLM80171).
 
@@ -1460,7 +1460,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 - Section 33M(1A): inserted, on 16 December 2017, by [section 30(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 33M(1B): inserted, on 16 December 2017, by [section 30(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 33M(2): amended, on 16 December 2017, by [section 30(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 33M(2)(d)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33M(2)(d)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5061,7 +5061,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the owner of the hazard has not made arrangements under that section to secure and remove the hazard; and
 - (b) no regional council has jurisdiction over the waters or place where the hazard is located; and
 - (c) the Director considers the hazard is a hazard to navigation; and
-- (d) the action taken to remove the hazard is not inconsistent with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+- (d) the action taken to remove the hazard is not inconsistent with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2) The Director may, by notice in writing given to the owner or master or person in command of the hazard, or to any agent of the owner, require that person to remove the whole or any part of that hazard in a manner satisfactory to, and within a time to be specified by, the Director.
 
@@ -5082,7 +5082,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 110: substituted, on 9 June 1999, by [section 18](../1999/68-maritime-transport-amendment-act-1999.md#DLM30569) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 110(1)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 110(1)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -7373,7 +7373,7 @@ In this Part, unless the context otherwise requires,—
 
 **noxious liquid substance** means any substance specified as a noxious liquid substance for the purposes of this definition by the marine protection rules
 
-**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
+**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
 **transfer facility** means any facility, structure, or building for transferring liquids to or from a ship or an offshore installation; and includes any storage tanks or pipelines connected to the facility.
 
@@ -7385,7 +7385,7 @@ In this Part, unless the context otherwise requires,—
 - Section 225 **marine protection product**: repealed, on 16 November 2021, by [section 6](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495975) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 225 **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 225 **pollution incident**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 225 **pollution incident**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 225 **pollution incident**: amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **reception facility**: repealed, on 16 November 2021, by [section 6](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495975) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 
@@ -7441,7 +7441,7 @@ In this Part, unless the context otherwise requires,—
 (1) This section applies to the discharge or escape of a harmful substance into the sea, or onto or into the seabed, in breach of—
 
 - (a) [section 226](#DLM337285) or [226A](#DLM6641115); or
-- (b) [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+- (b) [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991; or
 - (c) [section 20B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642354) or [20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 (2) Notice of the discharge or escape must be given,—
@@ -7461,13 +7461,13 @@ In this Part, unless the context otherwise requires,—
 
 (5) If the discharge or escape of a harmful substance breaches [section 226A](#DLM6641115), the master of the ship must, as soon as practicable, report the discharge or escape to the appropriate authority of the nearest State.
 
-(6) This section applies whether or not a defence may be available under this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+(6) This section applies whether or not a defence may be available under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 <details><summary>Amendment history</summary>
 
 - Section 227: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 227(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 227(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 227(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 227(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -7562,18 +7562,18 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 #### 232 Director may require provision of financial security
 
-(1) This section applies if the Director has reasonable cause to believe that a harmful substance has been discharged or has escaped from a ship in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+(1) This section applies if the Director has reasonable cause to believe that a harmful substance has been discharged or has escaped from a ship in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
-(1A) The Director may require the owner of the ship to provide a contract of insurance or other financial security of a kind and for an amount that is sufficient security for the payment of any amounts that may be payable by the owner, or the master of the ship, under this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge or escape.
+(1A) The Director may require the owner of the ship to provide a contract of insurance or other financial security of a kind and for an amount that is sufficient security for the payment of any amounts that may be payable by the owner, or the master of the ship, under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge or escape.
 
 (2) The Director shall not exercise his or her powers under subsection (1A) in relation to a ship in respect of which an insurance certificate under [section 363](#DLM338160) or the marine protection rules has been issued, recognised, or accepted.
 
 <details><summary>Amendment history</summary>
 
 - Section 232(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 232(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 232(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 232(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 232(1A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 232(1A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 232(2): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -7584,7 +7584,7 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 (1) This section applies if the Director believes on reasonable grounds that the conditions on a ship, offshore installation, or pipeline—
 
-- (a) have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (a) have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (b) pose an unreasonable threat of harm to the marine environment.
 
 (1A) The Director may require the owner of the ship, offshore installation, or pipeline to take all necessary steps to rectify the conditions.
@@ -7594,7 +7594,7 @@ unless notice has been given by the master or owner of the ship to the Director 
 <details><summary>Amendment history</summary>
 
 - Section 233(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 233(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 233(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 233(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 233(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -7633,7 +7633,7 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 #### 235 Powers of investigation of Director
 
-(1) The Director may investigate any discharge or escape of a harmful substance in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or any pollution incident.
+(1) The Director may investigate any discharge or escape of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or any pollution incident.
 
 (2) For the purposes of carrying out an investigation under this section, the Director (or a person authorised for the purpose by the Director) may—
 
@@ -7658,7 +7658,7 @@ unless notice has been given by the master or owner of the ship to the Director 
 <details><summary>Amendment history</summary>
 
 - Section 235: substituted, on 9 June 1999, by [section 25](../1999/68-maritime-transport-amendment-act-1999.md#DLM30578) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 235(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 235(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 235(1): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 235(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -8469,7 +8469,7 @@ In this Part, unless the context otherwise requires,—
 
 (5) No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
-- (a) a resource consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+- (a) a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (b) a marine consent granted under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (c) a permit granted under [section 262](#DLM337385).
 
@@ -8481,7 +8481,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 261: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 261(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 261(5)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 261(5)(b): amended on 1 June 2017, by [section 286(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132791) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -8805,8 +8805,8 @@ if he or she considers such action necessary in the interests of protecting the 
 - (e) is satisfied that such action is necessary to ensure compliance with—
   - (i) any provision of [Parts 19 to 27](#DLM337264); or
   - (ii) any regulations or marine protection rules made under this Act; or
-  - (iii) any provision of the national planning framework made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
-  - (iv) any regulations made under [section 801](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+  - (iii) [section 15A](../1991/69-resource-management-act-1991.md#DLM231983), [15B](../1991/69-resource-management-act-1991.md#DLM231985), or [15C](../1991/69-resource-management-act-1991.md#DLM231988) of the Resource Management Act 1991; or
+  - (iv) any regulations made under any of paragraphs (ha) to (he) of [section 360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991; or
   - (v) [section 20B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642354) or [20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
   - (vi) any regulations made under [section 29A](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965677) or [29B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965678) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 - (ea) is satisfied that the holder has failed to take corrective action to ensure the condition of the ship’s equipment (including the ship’s systems, fittings, arrangements, and materials) corresponds substantially to the particulars of the relevant marine protection document; or
@@ -8827,8 +8827,8 @@ if he or she considers such action necessary in the interests of protecting the 
 <details><summary>Amendment history</summary>
 
 - Section 272(1)(aa): inserted, on 8 September 2017, by [section 86(7)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 272(1)(e)(iii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 272(1)(e)(iv): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 272(1)(e)(iii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 272(1)(e)(iv): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 272(1)(e)(v): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)(e)(vi): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)(ea): inserted, on 16 November 2021, by [section 10](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495978) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
@@ -8916,11 +8916,11 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (2) Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
+- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
 - (b) any conviction for any offence related to the discharge of harmful substances or ballast water into the sea, whether or not—
   - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
-- (c) any conviction for any offence under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
+- (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
 
 (3) The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
@@ -8951,11 +8951,11 @@ if he or she considers such action necessary in the interests of protecting the 
 
 <details><summary>Amendment history</summary>
 
-- Section 276(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 276(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 276(2)(a): amended, on 8 September 2017, by [section 86(8)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(2)(b): amended, on 8 September 2017, by [section 86(9)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 276(2)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 276(2)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 276(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by [section 10](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362235) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 276(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
@@ -9223,7 +9223,7 @@ Every regional council shall review its regional marine oil spill contingency pl
 
 - (a) the regional marine oil spill contingency plans of regional councils with adjacent regions:
 - (b) such other marine oil spill contingency plans as it considers appropriate:
-- (c) any plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (c) any regional coastal plan applying to that region and prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (d) any conservation management strategies and conservation management plans approved under [section 17F](../1987/65-conservation-act-1987.md#DLM104608) or [section 17G](../1987/65-conservation-act-1987.md#DLM104611) of the Conservation Act 1987 in respect of the coastal resources in its region:
 - (e) the harmful effects that marine oil spills may have on the marine environment and measures that can be taken to limit these effects:
 - (f) the substances that are suitable to contain and clean up marine oil spills:
@@ -9238,7 +9238,7 @@ Every regional council shall review its regional marine oil spill contingency pl
 
 <details><summary>Amendment history</summary>
 
-- Section 291(2)(c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 291(2)(c): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -11884,9 +11884,9 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 (2) The powers under subsection (1) may be exercised where the Director believes on clear grounds that—
 
-- (a) there is an existing discharge from the ship of a harmful substance in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
-- (b) there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
-- (c) ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (a) there is an existing discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (b) there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (c) ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (ca) in relation to ballast water, and ships as defined in [section 246A(3)(a)](#DLM7443418),—
   - (i) there is an existing discharge from the ship of ballast water in breach of this Act; or
   - (ii) there is likely to be a discharge from the ship of ballast water in breach of this Act; or
@@ -11908,7 +11908,7 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 (6) Subject to subsections (7) and (8), any detention or seizure under subsection (1) shall be maintained for only such time as the grounds under subsection (2) which gave rise to the detention or seizure continue.
 
-(7) If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
+(7) If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
 
 (8) Any detention under subsection (4) shall be maintained until the Director is satisfied that either—
 
@@ -11925,18 +11925,18 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 <details><summary>Amendment history</summary>
 
-- Section 397(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 397(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 397(2)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(2)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(ca): inserted, on 8 September 2017, by [section 86(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(2)(g): amended, on 16 November 2021, by [section 15(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(2)(ga): inserted, on 16 November 2021, by [section 15(2)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(3): amended, on 8 September 2017, by [section 86(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(3A): inserted, on 16 November 2021, by [section 15(3)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
-- Section 397(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 397(7): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 397(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -13594,7 +13594,7 @@ the costs of and incidental to the detention and to any inspection and audit und
 (2B) The offences relate to—
 
 - (a) the discharge of a harmful substance from a ship in breach of this Act:
-- (b) contravening or permitting a contravention of [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+- (b) contravening or permitting a contravention of [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991:
 - (c) a breach of [section 20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 (3) Despite subsection (2), a certificate issued under [section 363](#DLM338160) or a certificate complying with the terms of Article VII of the Civil Liability Convention shall be sufficient security for the purposes of this section.
@@ -13612,7 +13612,7 @@ the costs of and incidental to the detention and to any inspection and audit und
 - Section 463(2): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 463(2A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 463(2B): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 463(2B)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 463(2B)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 463(3): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -13623,14 +13623,14 @@ the costs of and incidental to the detention and to any inspection and audit und
 
 (1) This section applies to a person (the **agent**) who enters into an agreement to act as the agent in New Zealand of the owner, charterer, manager, or operator of a ship.
 
-(2) The agent may enter into a contract of indemnity under which the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of proceedings (whether civil or criminal) against the agent, in that capacity, in any court under any provision of any 1 or more of this Act, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+(2) The agent may enter into a contract of indemnity under which the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of proceedings (whether civil or criminal) against the agent, in that capacity, in any court under any provision of any 1 or more of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
 (3) A New Zealand court may enforce the contract of indemnity only if the proceedings do not result from the wilful act or neglect or default of the agent.
 
 <details><summary>Amendment history</summary>
 
 - Section 464: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 464(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 464(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -13657,9 +13657,9 @@ Subject to [section 467](#DLM338898), and except where this Act or any other ena
 
 <a id="DLM338898"></a>
 
-#### 467 Provisions of Natural and Built Environment Act 2023 not to apply
+#### 467 Provisions of Resource Management Act 1991 not to apply
 
-The provisions of [sections 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [23 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 shall not apply to—
+The provisions of [sections 9](../1991/69-resource-management-act-1991.md#DLM231918), [12](../1991/69-resource-management-act-1991.md#DLM231949), [13](../1991/69-resource-management-act-1991.md#DLM231970), [14](../1991/69-resource-management-act-1991.md#DLM231974), [15](../1991/69-resource-management-act-1991.md#DLM231978), [15A](../1991/69-resource-management-act-1991.md#DLM231983), [15B](../1991/69-resource-management-act-1991.md#DLM231985), and [15C](../1991/69-resource-management-act-1991.md#DLM231988) of the Resource Management Act 1991 shall not apply to—
 
 - (a) anything done by or on behalf of the Director under [section 248](#DLM337335) or [section 249](#DLM337336) or by or on behalf of any person in accordance with any instructions under either of those sections; or
 - (b) anything done by or on behalf of an on-scene commander—
@@ -13674,8 +13674,8 @@ The provisions of [sections 21](https://github.com/joshmcarthur/nz-legislation/b
 
 <details><summary>Amendment history</summary>
 
-- Section 467 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 467: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 467 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 467: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -16761,7 +16761,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 24](../2022/75-statutes-amendment-act-2022.md#LMS600178)
 
