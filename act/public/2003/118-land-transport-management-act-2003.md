@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2023-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 12 November 2003
 
@@ -1022,22 +1022,20 @@ Before a regional transport committee submits a regional land transport plan to 
 - (a) be satisfied that the regional land transport plan—
   - (i) contributes to the purpose of this Act; and
   - (ii) is consistent with the GPS on land transport; and
-  - (iii) is consistent with the regional spatial strategy that is in force for the region under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) to the extent that—
-    - (A) the regional spatial strategy is relevant to the content of the regional land transport plan; and
-    - (B) consistency with the regional spatial strategy does not prevent compliance with subparagraph (i) or (ii); and
+  - (iii) *\[Repealed\]*
 - (b) have considered—
   - (i) alternative regional land transport objectives that would contribute to the purpose of this Act; and
   - (ii) the feasibility and affordability of those alternative objectives; and
 - (c) have taken into account any—
   - (i) national energy efficiency and conservation strategy; and
-  - (ii) relevant national planning framework or plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (ii) relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (iii) likely funding from any source.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 13 June 2013, by [section 14](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662967) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 14(a)(iii): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
-- Section 14(c)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 14(a)(iii): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 14(c)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1556,7 +1554,7 @@ The Agency must, in preparing a national land transport programme,—
   - (ii) *\[Repealed\]*
   - (iii) regional land transport plans; and
   - (iv) national energy efficiency and conservation strategy; and
-  - (v) relevant national planning framework or plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (v) relevant national policy statements and any relevant regional policy statements or plans that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
   - (vi) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -1568,7 +1566,7 @@ The Agency must, in preparing a national land transport programme,—
 - Section 19B(b)(i): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)(ii): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 19B(b)(iii): amended, on 13 June 2013, by [section 29(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 19B(b)(v): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 19B(b)(v): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 19B(b)(vi): repealed, on 13 June 2013, by [section 29(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662988) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -1682,7 +1680,7 @@ The Agency must make a copy of the national land transport programme publicly av
 
 - (a) take into account—
   - (i) any national energy efficiency and conservation strategy; and
-  - (ii) relevant national planning framework or plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (ii) any relevant national policy statements and relevant regional policy statements that are for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) act in accordance with its operating principles.
 
 (4) Despite subsections (2) and (3), the Agency may approve for payment under subsection (1) any activity or combination of activities that, in the opinion of the Agency,—
@@ -1704,7 +1702,7 @@ The Agency must make a copy of the national land transport programme publicly av
 - Section 20(2)(c): replaced, on 13 June 2013, by [section 33(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(2)(d): replaced, on 13 June 2013, by [section 33(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(3): replaced, on 13 June 2013, by [section 33(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 20(3)(a)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 20(3)(a)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 20(5)(a): amended, on 13 June 2013, by [section 33(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 20(5)(b)(iii): amended, on 13 June 2013, by [section 33(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662992) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
@@ -1974,7 +1972,7 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 - (b) whether the activity or combinations of activities take into account—
   - (i) any relevant regional land transport plan; and
   - (ii) any national energy efficiency and conservation strategy; and
-  - (iii) any relevant national planning framework or plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (iii) any relevant national policy statements or regional policy statements for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (c) whether the activity or combinations of activities will contribute to the purpose of this Act and are consistent with the GPS on land transport:
 - (d) whether the activity or combinations of activities are efficient and effective:
 - (e) whether, based on the matters set out in paragraphs (a) to (d), and any other matter the Agency thinks relevant, the Agency considers that the Minister should approve the funding of the activity or combinations of activities.
@@ -1991,7 +1989,7 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 <details><summary>Amendment history</summary>
 
 - Section 22G: inserted, on 1 July 2020, by [section 11](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286625) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 22G(1)(b)(iii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 22G(1)(b)(iii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3039,7 +3037,7 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 
 (5) While the written agreement has effect, the grant of the lease—
 
-- (a) is not a subdivision for the purposes of [section 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (a) is not a subdivision for the purposes of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991; and
 - (b) is not subject to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981.
 
 (6) For the purposes of the Rating Powers Act 1988 and the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393), land subject to a lease under subsection (1) and formed and used for a road is not rateable property.
@@ -3056,7 +3054,7 @@ A toll operator may deny a motor vehicle physical access to its toll road, or pa
 - Section 63(4)(a): repealed, on 13 June 2013, by [section 52(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(4)(b): amended, on 13 June 2013, by [section 52(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 63(5): amended, on 13 June 2013, by [section 52(6)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 63(5)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 63(5)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 63(8): inserted, on 13 June 2013, by [section 52(7)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663316) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -4808,8 +4806,8 @@ A claim by the Agency to recover regional fuel tax, any penalty related to regio
 - (a) be satisfied that the GPS on land transport contributes to the purpose of this Act; and
 - (b) take into account—
   - (i) any national energy efficiency and conservation strategy; and
-  - (ii) any relevant national planning framework or plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
-  - (iii) any relevant regional spatial strategy that is in force under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); and
+  - (ii) any relevant national policy statement that is in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (iii) *\[Repealed\]*
 - (c) have regard to the views of Local Government New Zealand and representative groups of land transport users and providers.
 
 (2) For the purposes of subsection (1), the Minister must, at least once in every period of 3 financial years, review the Crown's land transport investment strategy required under [section 68(1)(b)](#DLM227586).
@@ -4821,8 +4819,8 @@ A claim by the Agency to recover regional fuel tax, any penalty related to regio
 <details><summary>Amendment history</summary>
 
 - Section 67: replaced, on 13 June 2013, by [section 55(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663320) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 67(1)(b)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 67(1)(b)(iii): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 67(1)(b)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 67(1)(b)(iii): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6608,7 +6606,7 @@ A regional council must, before adopting a regional public transport plan,—
 - (b) be satisfied that it has applied the principles specified in [section 115(1)](#DLM5285412); and
 - (c) take into account—
   - (i) any national energy efficiency and conservation strategy; and
-  - (ii) any relevant plans in force under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (ii) any relevant regional policy statement, regional plan, district plan, or proposed regional plan or district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (iia) the transport component of any plan or strategy that has been developed and publicly consulted on by—
     - (A) a territorial authority within the region; or
     - (B) the regional council if it has transferred its public transport responsibilities to a territorial authority under [section 17](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002; and
@@ -6622,7 +6620,7 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 124: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 124(c)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 124(c)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 124(c)(iia): inserted, on 31 August 2023, by [section 14(1)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 124(c)(iv): amended, on 31 August 2023, by [section 14(2)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
 - Section 124(c)(iva): inserted, on 31 August 2023, by [section 14(3)](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796305) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
@@ -7096,16 +7094,16 @@ If a regional council declines to register an exempt service or record in the re
 
 (6) The court may not direct a regional council to modify a plan in a manner that would impose an additional financial obligation on the regional council or any other person, unless the regional council or other person consents to that modification of the plan.
 
-(7) [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, and any regulations made under that Act that relate to that Part, apply to an appeal under this section with all necessary modifications.
+(7) [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991, and any regulations made under that Act that relate to that Part, apply to an appeal under this section with all necessary modifications.
 
-(8) A notice of appeal must state any matters that regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) require to be stated in the case of an appeal under [section 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+(8) A notice of appeal must state any matters that regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) require to be stated in the case of an appeal under [section 120](../1991/69-resource-management-act-1991.md#DLM234891) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 140: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 140(1): amended, on 31 August 2023, by [section 29](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS820177) of the Land Transport Management (Regulation of Public Transport) Amendment Act 2023 (2023 No 56).
-- Section 140(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 140(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 140(7): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 140(8): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8211,11 +8209,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
 [Land Transport Management (Regulation of Public Transport) Amendment Act 2023](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796267) (2023 No 56)
-
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 17–22](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536389)
 
