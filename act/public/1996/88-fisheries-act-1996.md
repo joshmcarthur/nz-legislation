@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 13 August 1996
 
@@ -98,7 +98,7 @@ An Act—
 
 **approved service delivery organisation** means a person declared to be an approved service delivery organisation, and to whom any specified functions, duties, or powers of the chief executive have been transferred, under [section 296B](#DLM399509)
 
-**aquaculture activities** has the same meaning as in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+**aquaculture activities** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **aquaculture decision** has the meaning given to it by [section 186C](#DLM397982)
 
@@ -130,7 +130,7 @@ An Act—
 
 **chief executive** means, subject to [section 296C](#DLM399512) and any other enactment, the chief executive for the time being of the Ministry, which chief executive has, with the authority of the Prime Minister, assumed responsibility for this Act
 
-**coastal marine area** and **coastal permit** have the meanings given to those terms by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**coastal marine area** and **coastal permit** have the meanings given to those terms by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **commercial fisher**—
 
@@ -376,8 +376,6 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **multi-species stock** means a quota management stock that consists of 2 or more species
 
-**NBEA plan** means a plan for a region under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
-
 **Nelson-Marlborough dredge oyster** means any mollusc of the species *Tiostrea chilensis lutaria* found in the Nelson-Marlborough dredge oyster fishery
 
 **Nelson-Marlborough dredge oyster fishery** means those New Zealand fisheries waters defined as OYS7 in [Schedule 1](#DLM401190)
@@ -407,7 +405,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **operator**, in relation to a vessel, means the person who, by virtue of ownership, a lease, a sublease, a charter, a subcharter, or otherwise, for the time being has lawful possession and control of the vessel
 
-**ordinarily resident in New Zealand** has the meaning set out in [section 6(2)](../2005/82-overseas-investment-act-2005.md#DLM356891) and (3) of the Overseas Investment Act 2005
+**ordinarily resident in New Zealand** has the meaning set out in [section 6(2) and (3)](../2005/82-overseas-investment-act-2005.md#DLM356891) of the Overseas Investment Act 2005
 
 **ornamental fish** means any species of fish, aquatic life, or seaweed declared by the chief executive, by notice in the *Gazette* under [section 307](#DLM399953), to be an ornamental fish
 
@@ -483,7 +481,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) has the same meaning as in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
 - (b) includes a unitary authority within the meaning of that Act
 
-**regional planning committee** has the meaning set out in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**regional plan** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **registered fish carrier** means any fish carrier registered under [section 105](#DLM396982)
 
@@ -648,14 +646,14 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **appointed day**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **approved service delivery organisation**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **aquaculture activities**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) **aquaculture activities**: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **aquaculture activities**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **aquaculture decision**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960726) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) **asset-holding company**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **authorised stock**: repealed, on 1 October 2004, by [section 3(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **beach cast seaweed**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **chief executive**: amended, on 9 September 1999, by [section 2(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **coastal marine area** and **coastal permit**: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **coastal marine area** and **coastal permit**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **commercial fisher**: substituted, on 1 October 2004, by [section 3(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **conservation services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -705,7 +703,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **long-term viability**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **mandated iwi organisation**: inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) **multi-species stock**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **NBEA plan**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **NBEA plan**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **New Zealand national**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) **ordinarily resident in New Zealand**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **outputs**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -719,8 +717,9 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **publicly notify**: amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **quota weight equivalent**: amended, on 1 April 1998, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **regional council**: inserted, on 1 October 2011, by [section 4(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960726) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 2(1) **regional plan**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **regional plan**: repealed, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 2(1) **regional planning committee**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **regional planning committee**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **Registrar**: repealed, on 9 September 1999, by [section 2(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **relevant Ministers**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) **reservation**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -796,16 +795,16 @@ This Act shall be interpreted, and all persons exercising or performing function
 
 <a id="DLM395378"></a>
 
-#### 6 Application of Natural and Built Environment Act 2023
+#### 6 Application of Resource Management Act 1991
 
-(1) No provision in any natural and built environment plan or coastal permit is enforceable to the extent that it provides for—
+(1) No provision in any regional plan or coastal permit is enforceable to the extent that it provides for—
 
 - (a) the allocation to 1 or more fishing sectors in preference to any other fishing sector of access to any fisheries resources in the coastal marine area; or
 - (b) the conferral on any fisher of a right to occupy any land in the coastal marine area or any related part of the coastal marine area, if the right to occupy would exclude any other fisher from fishing in any part of the coastal marine area.
 
 (2) Subsection (1) does not—
 
-- (a) prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under [section 50(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
+- (a) prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under [section 30(1)(d)](../1991/69-resource-management-act-1991.md#DLM232560) of the Resource Management Act 1991; or
 - (b) prevent any coastal permit authorising aquaculture activities from being granted.
 
 (3) In this section,—
@@ -818,18 +817,18 @@ This Act shall be interpreted, and all persons exercising or performing function
 - (d) *\[Repealed\]*
 - (e) other fishers authorised under this Act to take fish, aquatic life, or seaweed
 
-**occupy** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+**occupy** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 6 heading: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 6(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 6(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(2): substituted, on 1 October 2011, by [section 5(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960730) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 6(2)(a): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(3) **fishing sector** paragraph (d): repealed, on 1 October 2011, by [section 5(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960730) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 6(3) **occupy**: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(3) **occupy**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(4): repealed, on 1 January 2005, by [section 5(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
 </details>
@@ -910,8 +909,8 @@ All persons exercising or performing functions, duties, or powers under this Act
 
 (2) Before setting or varying any sustainability measure under subsection (1), the Minister shall have regard to any provisions of—
 
-- (a) any NBEA plan or proposed NBEA plan; and
-- (aa) any regional spatial strategy under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md); and
+- (a) any regional policy statement, regional plan, or proposed regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (aa) *\[Repealed\]*
 - (b) any management strategy or management plan under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
 - (c) [sections 7](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53131) and [8](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53132) of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
 - (ca) regulations made under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); and
@@ -957,8 +956,8 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2)(a): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 11(2)(aa): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 11(2)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 11(2)(aa): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 11(2)(b): amended, on 27 February 2000, by [section 12](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53148) of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 - Section 11(2)(c): substituted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2)(ca): inserted, on 28 June 2013, by [section 175](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956368) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -2025,7 +2024,7 @@ The Minister may recommend the alteration of any quota management area under [se
   - (iii) in the case of any highly migratory species outside New Zealand fisheries waters or tuna inside New Zealand fisheries waters, at any time during any applicable qualifying year,—
     - (A) held a fishing permit or high seas fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 or under [section 91](#DLM396924) or [section 113H](#DLM397340) that authorised the holder to take the stock; or
     - (B) in the judgment of the chief executive, held a valid authority to take the stock using a New Zealand ship in the national fisheries jurisdiction of a foreign country; or
-  - (iv) in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under section 63 of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
+  - (iv) in any other case, held, at any time during any applicable qualifying year, a fishing permit issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 for any species of fish, aquatic life, or seaweed; and
 - (b) in any case, is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent,—
 
 and has provided the chief executive with eligible returns for the stock for the applicable qualifying year or qualifying years.
@@ -3154,7 +3153,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 (8A) Subsection (1) does not prevent a person from owning the following quota, in addition to quota owned by that person immediately before the commencement of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
 
-- (a) settlement quota, whether it was acquired by allocation under the Maori Fisheries Act 2004 or by purchase, exchange, or otherwise; or
+- (a) settlement quota, whether it was acquired by allocation under the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) or by purchase, exchange, or otherwise; or
 - (b) quota purchased under a right of first refusal under any enactment; or
 - (c) in the case of Aotearoa Fisheries Limited or its subcompanies—
   - (i) quota transferred to it under [section 75](../2004/78-maori-fisheries-act-2004.md#DLM312347) of the Maori Fisheries Act 2004 by the Commission or by Te Ohu Kai Moana Trustee Limited:
@@ -5519,12 +5518,12 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 (6) The chief executive must, as soon as practicable, ensure that the registration of a vessel is cancelled if—
 
 - (a) the vessel is forfeit to the Crown; or
-- (b) the chief executive has decided, on reasonable grounds and after receipt of advice from the Secretary of Labour, that a breach of any statutory provision referred to in [section 103(5)](#DLM396970) has occurred.
+- (b) the chief executive has decided, on reasonable grounds and after receipt of advice from the Secretary of Labour, that a breach of any statutory provision referred to in [section 103A(7)](#DLM6831833) has occurred.
 
 (7) For the purposes of subsection (6), reasonable grounds for a belief that a breach has occurred includes—
 
 - (a) advice from the Secretary of Labour that a decision or order of the Employment Relations Authority or Employment Court has been made to that effect:
-- (b) advice from the Secretary of Labour to the effect that any information or records requested, whether from an authorised agent in accordance with [section 103(5)(d)](#DLM396970) or from the employer, have not been provided.
+- (b) advice from the Secretary of Labour to the effect that any information or records requested, whether from an authorised agent in accordance with [section 103A(7)(d)](#DLM6831833) or from the employer, have not been provided.
 
 (8) If the ownership of any vessel registered under this Act changes to such an extent that the consent of the chief executive under [section 103](#DLM396970) or [section 105](#DLM396982) would be required to register that vessel, the operator shall immediately notify the chief executive of that occurrence and the chief executive shall immediately cancel the registration of the vessel.
 
@@ -5540,7 +5539,9 @@ the operator's successors, representatives, or assigns shall, as soon as practic
 - Section 107(4): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 107(5): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 106(6): substituted, on 1 October 2001, by [section 39(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39957) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 107(6)(b): editorial change made by the PCO, on 6 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 107(7)(a): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 107(7)(b): editorial change made by the PCO, on 6 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 107(8): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 107(9): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
@@ -6887,7 +6888,7 @@ and is satisfied that, in the circumstances of the dispute, the importance of pr
 
 #### 130 Chief executive may close register
 
-(1) For the purpose of this Act, the chief executive may close a register established under this Partt for a period not exceeding 48 hours.
+(1) For the purpose of this Act, the chief executive may close a register established under this Part for a period not exceeding 48 hours.
 
 (2) Any register may be closed for a period exceeding 48 hours if the chief executive so directs after consulting such persons or organisations as the chief executive considers are representative of the classes of owners of the quota or annual catch entitlements affected by the closure.
 
@@ -7956,13 +7957,13 @@ Subject to [section 176](#DLM397960), the Governor-General may from time to time
 
 #### 182 Appeal on question of law
 
-If any party to any proceedings under [section 181](#DLM397965) before a tribunal appointed under that section is dissatisfied with the report or any recommendation of the tribunal as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of the court on a question of law only, and the provisions of [clauses 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 shall, with any necessary modifications, apply in respect of the report or recommendation in the same manner as they apply in respect of a decision of the Environment Court under that Act.
+If any party to any proceedings under [section 181](#DLM397965) before a tribunal appointed under that section is dissatisfied with the report or any recommendation of the tribunal as being erroneous in point of law, that party may appeal to the High Court by way of case stated for the opinion of the court on a question of law only, and the provisions of [sections 299](../1991/69-resource-management-act-1991.md#DLM238272) and [308](../1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991 shall, with any necessary modifications, apply in respect of the report or recommendation in the same manner as they apply in respect of a decision of the Environment Court under that Act.
 
 1983 No 14 [s 54H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1989 No 159 s 74; 1991 No 169 s 362
 
 <details><summary>Amendment history</summary>
 
-- Section 182: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 182: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 182: amended, on 2 September 1996, pursuant to [section 6(2)(a)](160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -8194,7 +8195,7 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 (8) A person who commits an offence against subsection (7) is liable,—
 
 - (a) in the case of a commercial fisher, to the penalty specified in [section 252(5)](#DLM398820):
-- (b) Iin any other case, to the penalty specified in [section 252(6)](#DLM398820).
+- (b) In any other case, to the penalty specified in [section 252(6)](#DLM398820).
 
 (9) In this section, the term **South Island fisheries waters** has the same meaning as in the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
 
@@ -8243,46 +8244,36 @@ In this Part,—
 
 **application for a coastal permit**—
 
-- (a) means an application for a coastal permit under [section 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (a) means an application for a coastal permit under [section 88](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991; and
 - (b) includes—
-  - (i) an application for a change or cancellation of condition of a coastal permit under [section 334](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
-  - (ii) a notice of intention to review conditions under [section 337](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act
-
-**aquaculture area** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
-
-**aquaculture area decision** means a determination or a reservation in respect of an aquaculture area and the aquaculture activities that may be carried out in the area
+  - (i) an application for a change or cancellation of condition of a coastal permit under [section 127](../1991/69-resource-management-act-1991.md#DLM235220) of that Act; and
+  - (ii) a notice of intention to review conditions under [section 128](../1991/69-resource-management-act-1991.md#DLM235230) of that Act
 
 **aquaculture decision** means a determination or a reservation
 
-**coastal permit** means a coastal permit granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that authorises aquaculture activities to be undertaken in the coastal marine area
+**coastal permit** means a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that authorises aquaculture activities to be undertaken in the coastal marine area
 
-**determination**,—
+**determination**, in relation to a coastal permit, means a decision by the chief executive that they are satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing
 
-- (a) in relation to a coastal permit, means a decision by the chief executive that they are satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing:
-- (b) in relation to an aquaculture area, means a decision by the chief executive that they are satisfied that the aquaculture activities provided for within the aquaculture area will not have an undue adverse effect on fishing
+**regional council** means a regional council acting as a consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**regional council** means a regional council acting as a consent authority under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
-
-**reservation**,—
-
-- (a) in relation to a coastal permit, means a decision by the chief executive that they are not satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing:
-- (b) in relation to an aquaculture area, means a decision by the chief executive that they are not satisfied that the aquaculture activities provided for within the aquaculture area will not have an undue adverse effect on fishing.
+**reservation**, in relation to a coastal permit, means a decision by the chief executive that they are not satisfied that the aquaculture activities authorised by the coastal permit will not have an undue adverse effect on fishing.
 
 <details><summary>Amendment history</summary>
 
 - Section 186C: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 186C **application for a coastal permit**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186C **application for a coastal permit** paragraph (a): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **application for a coastal permit** paragraph (b)(i): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **application for a coastal permit** paragraph (b)(ii): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **aquaculture area**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **aquaculture area decision**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186C **application for a coastal permit** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **application for a coastal permit** paragraph (b)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **application for a coastal permit** paragraph (b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **aquaculture area**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **aquaculture area decision**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186C **coastal permit**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186C **coastal permit**: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **determination**: replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186C **coastal permit**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **determination**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186C **regional council**: inserted, on 1 October 2011, by [section 7(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960733) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186C **regional council**: amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186C **reservation**: replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186C **regional council**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186C **reservation**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8301,7 +8292,7 @@ In this Part,—
 
 #### 186D Chief executive may seek information or consult certain persons for purposes of making aquaculture decision
 
-(1) After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under [section 293](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
+(1) After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under [section 107F](../1991/69-resource-management-act-1991.md#DLM4119037) of the Resource Management Act 1991, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
 
 - (a) the applicant for or the holder of the coastal permit:
 - (b) any fisher whose interests may be affected:
@@ -8322,7 +8313,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 186D: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186D(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186D(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8330,7 +8321,7 @@ In this Part,—
 
 #### 186E Chief executive to make aquaculture decision
 
-(1) Within 20 working days after receiving a request for an aquaculture decision from a regional council under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the chief executive must—
+(1) Within 20 working days after receiving a request for an aquaculture decision from a regional council under [section 114](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991, the chief executive must—
 
 - (a) make a determination; or
 - (b) make a reservation; or
@@ -8355,7 +8346,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 186E: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186E(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186E(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8367,7 +8358,7 @@ In this Part,—
 
 (2) For the purposes of subsection (1), the order in which aquaculture decisions must be made in relation to requests for aquaculture decisions received on the same day is determined according to the time when the requests are received.
 
-(3) If 2 or more requests for aquaculture decisions are received at the same time from the same regional council, the chief executive must make aquaculture decisions in the order specified by the regional council under [section 303(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(3) If 2 or more requests for aquaculture decisions are received at the same time from the same regional council, the chief executive must make aquaculture decisions in the order specified by the regional council under [section 114(5)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991.
 
 (4) For the purposes of subsections (1) to (3), the chief executive's aquaculture decision is not to be treated as made until any judicial review of the decision is finally disposed of.
 
@@ -8376,7 +8367,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 186F: substituted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186F(3): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186F(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8400,17 +8391,17 @@ The chief executive must not make an aquaculture decision in relation to—
 
 - (a) an area—
   - (i) that is or was subject to a lease, licence, marine farming permit, or spat catching permit that was deemed under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 to be a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-  - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
-- (b) an area that is or was subject to the coastal permit referred to in [section 20A](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM4121212) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under the permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) an area that is or was subject to the coastal permit referred to in [section 20A](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM4121212) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under the permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) an area that is in a gazetted aquaculture area within the meaning of [section 35](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324791) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
-- (d) an area that is subject to a coastal permit to which [section 303(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies.
+- (d) an area that is subject to a coastal permit to which [section 114(6)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 186GA: inserted, on 1 October 2011, by [section 8](../2011/68-fisheries-amendment-act-2011.md#DLM3960744) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186GA(a)(ii): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186GA(b): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186GA(d): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186GA(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186GA(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186GA(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8418,13 +8409,13 @@ The chief executive must not make an aquaculture decision in relation to—
 
 #### 186GAA Aquaculture decisions must not be made in relation to certain areas
 
-The chief executive must not make an aquaculture decision in relation to any part of an aquaculture area that is subject to a coastal permit for aquaculture activities for which an aquaculture area decision has already been made.
-
 <details><summary>Amendment history</summary>
 
-- Section 186GAA: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186GAA: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4077202"></a>
 
@@ -8505,7 +8496,7 @@ The chief executive must not make an aquaculture decision in relation to any par
 
 #### 186J Judicial review of aquaculture decision
 
-(1) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)(a).
+(1) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under [section 186H(2)(a)](#DLM398301).
 
 (2) The chief executive must notify the relevant regional council of—
 
@@ -8527,7 +8518,7 @@ The chief executive must not make an aquaculture decision in relation to any par
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1A: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Subpart 1A: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8535,198 +8526,109 @@ The chief executive must not make an aquaculture decision in relation to any par
 
 #### 186JA Chief executive may seek information or consult certain persons for purposes of making aquaculture area decision
 
-(1) After receiving a request under [section 491](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for an aquaculture area decision, the chief executive may, for the purpose of making an aquaculture area decision, seek information from—
-
-- (a) the person who requested the aquaculture area decision:
-- (b) any fisher whose interests may be affected:
-- (c) the relevant regional planning committee:
-- (d) persons and organisations that the chief executive considers represent the classes of persons who have customary, commercial, or recreational fishing interests that may be affected by the aquaculture activities that may be carried out within the aquaculture area.
-
-(2) For the purposes of subsection (1), the chief executive—
-
-- (a) may set a date by which information must be provided and may grant 1 or more extensions of that date if the chief executive considers it necessary to do so; and
-- (b) is not required to consider or take into account any information received after that date or extended date (as the case may be).
-
-(3) Before making an aquaculture area decision under [section 186JB](#LMS894283) or a decision to extend it under [section 186JI](#LMS894291), the chief executive may consult any of the persons or organisations specified in subsection (1).
-
-(4) For the purposes of subsection (3), the chief executive—
-
-- (a) may set a date by which the consultation is to be completed and may grant 1 or more extensions of that date if they consider it necessary to do so; and
-- (b) is not required to consider or take into account any submissions made for the purposes of the consultation received after that date or extended date (as the case may be).
-
 <details><summary>Amendment history</summary>
 
-- Section 186JA: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JA: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894283"></a>
 
 #### 186JB Chief executive to make aquaculture area decision
 
-(1) Within 4 months after receiving a request for an aquaculture area decision under [section 491](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the chief executive must—
-
-- (a) make a determination; or
-- (b) make a reservation; or
-- (c) make 1 or more determinations or reservations, or both, in relation to different parts of the aquaculture area to which the request relates.
-
-(2) The period of 4 months referred to in subsection (1) excludes—
-
-- (a) a period during which the chief executive is undertaking consultation under [section 186JA(3)](#LMS894282); and
-- (b) a period during which the chief executive is, in compliance with [section 186JC(1)](#LMS894284), making an aquaculture area decision in relation to a prior request.
-
-(3) In making an aquaculture area decision, the chief executive must have regard to—
-
-- (a) information held by the Ministry; and
-- (b) information supplied, or submissions made, to the chief executive under [section 186JA(1) or (3)](#LMS894282); and
-- (c) information that is forwarded by the person who requested the decision; and
-- (d) any other information that the chief executive has requested and obtained.
-
-(4) For the purposes of this section, the chief executive is not required to consider or take into account any information received after the dates specified under [section 186JA(2) and (4)](#LMS894282).
-
 <details><summary>Amendment history</summary>
 
-- Section 186JB: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JB: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894284"></a>
 
 #### 186JC Order in which requests for aquaculture area decisions to be processed
 
-(1) The chief executive must make aquaculture area decisions in the same order in which the requests for the aquaculture decisions or aquaculture area decisions are received.
-
-(2) However, the chief executive may make aquaculture area decisions in a different order from that required by subsection (1), but only if satisfied that making an aquaculture area decision out of order will not have an adverse effect on any other previously received requests for an aquaculture decision under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 or an aquaculture area decision under [section 491](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JC: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JC: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894285"></a>
 
 #### 186JD Provision of fisheries information relating to stock
 
-For the purposes of this subpart and [subparts 1](#DLM397992) and [4](#DLM398348), the chief executive may, by notice in the *Gazette*, specify the manner and form in which fisheries information relating to stocks is to be made publicly available by the Ministry of Fisheries.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JD: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JD: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894286"></a>
 
 #### 186JE Matters to be considered before aquaculture area decision made
 
-In making an aquaculture area decision, the chief executive must have regard only to the following matters:
-
-- (a) the location of the aquaculture area in relation to areas in which fishing is carried out:
-- (b) the likely effect of the aquaculture activities that may be carried out in the aquaculture area on fishing of any fishery, including the proportion of any fishery likely to become affected:
-- (c) the degree to which those aquaculture activities, if carried out in the aquaculture area, will lead to the exclusion of fishing:
-- (d) the extent to which fishing for a species in the location of the aquaculture area can be carried out in other areas:
-- (e) the extent to which the occupation of the aquaculture area by aquaculture activities will increase the cost of fishing:
-- (f) the cumulative effect on fishing of any authorised aquaculture activities, including any structures authorised before the introduction of any relevant stock to the quota management system:
-- (g) the rules of the NBEA plan that relate to the relevant aquaculture area.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JE: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JE: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894287"></a>
 
 #### 186JF Requirements for aquaculture area decision
 
-(1) An aquaculture area decision must—
-
-- (a) be in writing; and
-- (b) define the areas that are subject to the decision; and
-- (c) provide reasons for the decision; and
-- (d) be notified to—
-  - (i) the person that requested the decision; and
-  - (ii) the relevant consent authority; and
-  - (iii) the persons and organisations who supplied information to the chief executive under [section 186JA(1)](#LMS894282); and
-  - (iv) the persons and organisations consulted by the chief executive under [section 186JA(3)](#LMS894282).
-
-(2) The fact that an aquaculture area decision has been made and where a copy can be obtained must be—
-
-- (a) notified in the *Gazette*; and
-- (b) made accessible via the Internet.
-
-(3) If the chief executive makes a determination, the determination may—
-
-- (a) specify any aquaculture area rule that is material to the decision and that relates to the character, intensity, or scale of the aquaculture activities within the aquaculture area; and
-- (b) state that the aquaculture area rules may not be changed or cancelled until the chief executive makes a further aquaculture area decision in relation to the area affected by the change or cancellation.
-
-(4) If the chief executive makes a reservation, the reservation must also—
-
-- (a) specify whether the reservation relates to customary, recreational, or commercial fishing, or a combination of them; and
-- (b) if the reservation relates to commercial fishing, the stocks and areas concerned, specify any stocks subject to the quota management system and any other stock not subject to the quota management system; and
-- (c) include any other matters required by regulations to be included.
-
-(5) The chief executive must include, in the notification under subsection (1)(d),—
-
-- (a) the information specified in subsections (1)(b) and (c), (3), and (4), as appropriate; and
-- (b) information about where a copy of the determination or reservation can be obtained.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JF: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JF: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894288"></a>
 
 #### 186JG Judicial review of aquaculture area decision
 
-(1) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of an aquaculture area decision must do so within 30 working days after the notification of the decision under [section 186JF(2)(a)](#LMS894287).
-
-(2) The chief executive must notify the relevant regional planning committee and regional council of—
-
-- (a) any proceedings brought to seek judicial review of an aquaculture area decision; and
-- (b) the result of those proceedings, including any appeals.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JG: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JG: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894290"></a>
 
 #### 186JH Expiry of aquaculture area decision
 
-(1) An aquaculture area decision expires 9 years after the date that the decision is notified under [section 186JF](#LMS894287), except in the following circumstances:
-
-- (a) if regulations under [section 793](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 amend any relevant aquaculture area rules, the aquaculture area decision expires on the date that the regulations come into force:
-- (b) if, in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023, a regional planning committee reviews an NBEA plan and approves changes to any relevant aquaculture area rules, the aquaculture area decision expires on the date that the plan change becomes operative:
-- (c) if an NBEA plan is undergoing its 9-yearly review under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023, the aquaculture area decision does not expire until—
-  - (i) the date on which the new plan becomes operative; or
-  - (ii) the date on which a plan change that amends a relevant aquaculture area rule becomes operative; or
-  - (iii) the date on which the regional planning committee publishes the results of the review, if there is no plan change that affects a relevant aquaculture area rule.
-
-(2) In this section, **relevant aquaculture area rule** means an aquaculture rule in an NBEA plan that is the subject of or affected by a determination under [section 186JF(3)](#LMS894287).
-
 <details><summary>Amendment history</summary>
 
-- Section 186JH: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JH: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS894291"></a>
 
 #### 186JI Extension of duration of aquaculture area decision
 
-If the chief executive receives a request for an extension of the duration of an aquaculture area decision under [section 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the chief executive may extend the expiry of the aquaculture area decision for a further 9 years if the chief executive is satisfied that there has been no significant change to the nature and extent of fishing in the aquaculture area since the previous aquaculture area decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 186JI: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186JI: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM398307"></a>
 
@@ -8802,14 +8704,14 @@ The Fish Farmer Register must contain the information required by regulations ma
 
 (1) A fish farmer must apply to the chief executive under [section 186W](#DLM398332) to correct information in the Fish Farmer Register relating to the fish farmer as soon as practicable after becoming aware that the information is incorrect or incomplete.
 
-(2) To avoid doubt, subsection (1) applies to a change to a resource consent or certificate of compliance under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that relates to the fish farmer's aquaculture activities.
+(2) To avoid doubt, subsection (1) applies to a change to a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that relates to the fish farmer's aquaculture activities.
 
 (3) Every fish farmer who contravenes subsection (1) commits an offence and is liable to the penalty set out in [section 252(6)](#DLM398820).
 
 <details><summary>Amendment history</summary>
 
 - Section 186N: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186N(2): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186N(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8907,7 +8809,7 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 
 (1) A person wishing to register as a fish farmer must apply to the chief executive on the approved form and pay the prescribed fee.
 
-(2) The application must be accompanied by a copy of the appropriate resource consent or certificate of compliance under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that applies to the area and premises specified in the application.
+(2) The application must be accompanied by a copy of the appropriate resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) that applies to the area and premises specified in the application.
 
 (3) The chief executive may—
 
@@ -8917,7 +8819,7 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 <details><summary>Amendment history</summary>
 
 - Section 186R: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186R(2): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186R(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8930,7 +8832,7 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 (2) The chief executive must decline an application if—
 
 - (a) the chief executive is not satisfied that—
-  - (i) the applicant has a resource consent or certificate of compliance under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) to use the space concerned for aquaculture activities; or
+  - (i) the applicant has a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to use the space concerned for aquaculture activities; or
   - (ii) the applicant has the consent of a person who has a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to use the space concerned for aquaculture activities; or
 - (b) the applicant does have a resource consent or certificate of compliance under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but the species of fish authorised to be farmed under the consent or certificate is different from the species of fish that the application relates to; or
 - (c) the applicant proposes to farm a species and the farming of the species would contravene another enactment.
@@ -8948,7 +8850,7 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 <details><summary>Amendment history</summary>
 
 - Section 186S: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186S(2)(a)(i): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186S(2)(a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9182,17 +9084,13 @@ In this subpart, unless the context otherwise requires,—
 
 **compensation declaration** means a statutory declaration to the effect that compensation has been provided, in accordance with [sections 186ZN](#DLM4075833) and [186ZQ](#DLM4075837), to all affected quota owners
 
-**pre-request aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under [section 186ZM](#DLM4075831)
-
-**proposed aquaculture activity** means any aquaculture activity authorised by the coastal permit or any aquaculture activity provided for within the aquaculture area
-
-**reservation** means a reservation decision made under [subpart 1](#DLM397992) or [1A](#LMS894292) of Part 9A
+**pre-request aquaculture agreement** means 1 or more documents, in the approved form, containing the consents required under [section 186ZM](#DLM4075831).
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZD: substituted, on 1 October 2011, by [section 13](../2011/68-fisheries-amendment-act-2011.md#DLM3960754) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZD **proposed aquaculture activity**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZD **reservation**: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZD **proposed aquaculture activity**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZD **reservation**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9218,23 +9116,13 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZEA Negotiator in respect of aquaculture area decisions
 
-(1) If an aquaculture area decision includes a reservation in relation to stocks subject to the quota management system, the Minister responsible for aquaculture must appoint a negotiator for the purpose of—
-
-- (a) obtaining consent from quota owners (*see* [section 186ZF](#DLM398355)) and registering an aquaculture agreement:
-- (b) providing compensation to quota owners and registering a compensation declaration.
-
-(2) If an aquaculture agreement or a compensation declaration is registered by the negotiator, the negotiator must make the terms of the aquaculture agreement or compensation declaration available to any person who applies for a resource consent or an authorisation for an aquaculture activity in the aquaculture area.
-
-(3) The negotiator may be—
-
-- (a) the Minister responsible for aquaculture or a person or body appointed by the Minister; or
-- (b) a body that represents aquaculture interests (including the Aquaculture Settlement Trustee).
-
 <details><summary>Amendment history</summary>
 
-- Section 186ZEA: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZEA: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM398355"></a>
 
@@ -9250,21 +9138,15 @@ In this subpart, unless the context otherwise requires,—
 - (a) the consents of the registered quota owners of the stock holding not less than 75% of the quota shares for the stock; and
 - (b) to the extent that the consents referred to in paragraph (a) are given by persons holding 75% or more but less than 100% of the quota shares for the stock, the consent of the High Court in relation to the persons who did not consent.
 
-(3) After an aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end when—
+(3) After an aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with [section 165ZH](../1991/69-resource-management-act-1991.md#DLM236097) of the Resource Management Act 1991.
 
-- (a) the coastal permit to which they relate comes to an end, unless it is replaced by a new permit in accordance with [section 487](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
-- (b) the aquaculture area decision expires under [section 186JH](#LMS894290), unless it has been extended by the chief executive under [section 186JI](#LMS894291).
-
-(4) For the purposes of this section, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which the chief executive gives notice of—
-
-- (a) a reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned; or
-- (b) a reservation under [section 186JF(2)(a)](#LMS894287) in relation to an aquaculture area.
+(4) For the purposes of this section, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which the chief executive gives notice of a reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZF: substituted, on 1 October 2011, by [section 15](../2011/68-fisheries-amendment-act-2011.md#DLM3960761) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZF(3): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZF(4): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZF(3): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZF(4): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9309,8 +9191,8 @@ In this subpart, unless the context otherwise requires,—
 (2) If an aquaculture agreement lodged with the chief executive for registration complies with this subpart, the chief executive must—
 
 - (a) register the agreement in the register of aquaculture agreements kept by the chief executive; and
-- (b) notify the person who lodged it, or another person whom the chief executive considers is entitled to receive notification, that the agreement has been registered; and
-- (c) notify the relevant consent authority that the agreement has been registered.
+- (b) notify the person who lodged it, or another person who the chief executive considers is entitled to receive notification, that the agreement has been registered.
+- (c) *\[Repealed\]*
 
 (3) In deciding whether to register an aquaculture agreement, the chief executive—
 
@@ -9320,8 +9202,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 186ZH: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZH(2)(b): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZH(2)(c): inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZH(2)(b): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZH(2)(c): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZH(3)(a): amended, on 1 October 2011, by [section 17](../2011/68-fisheries-amendment-act-2011.md#DLM3960764) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZH(3)(b): amended, on 1 October 2011, by [section 17](../2011/68-fisheries-amendment-act-2011.md#DLM3960764) of the Fisheries Amendment Act 2011 (2011 No 68).
 
@@ -9339,16 +9221,16 @@ In this subpart, unless the context otherwise requires,—
 (2) If a compensation declaration lodged with the chief executive for registration complies with this subpart, the chief executive must—
 
 - (a) register the declaration in the register of compensation declarations kept by the chief executive; and
-- (b) notify the person who lodged it, or another person whom the chief executive considers is entitled to receive notification, that the declaration has been registered; and
-- (c) notify the relevant consent authority that the declaration has been registered.
+- (b) notify the person who lodged it, or another person who the chief executive considers is entitled to receive notification, that the declaration has been registered.
+- (c) *\[Repealed\]*
 
 (3) In deciding whether to register a compensation declaration, the chief executive is entitled to rely on the information in the declaration as sufficient evidence that compensation has been provided to quota owners in accordance with [sections 186ZN](#DLM4075833) and [186ZQ](#DLM4075837), unless the chief executive has notice of evidence to the contrary.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZHA: inserted, on 1 October 2011, by [section 18](../2011/68-fisheries-amendment-act-2011.md#DLM3960320) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZHA(2)(b): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZHA(2)(c): inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZHA(2)(b): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZHA(2)(c): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9359,9 +9241,7 @@ In this subpart, unless the context otherwise requires,—
 (1) An aquaculture agreement must be lodged with the chief executive for registration—
 
 - (a) on the approved form and be accompanied by the prescribed fee; and
-- (b) within 6 months after the notification of—
-  - (i) the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned; or
-  - (ii) the reservation under [section 186JF(2)(a)](#LMS894287) in relation to an aquaculture area.
+- (b) within 6 months after the notification of the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
 
 (2) However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
@@ -9377,17 +9257,17 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) any extension of the time granted under subsection (2); and
 - (b) the period beginning with the day on which an application to the High Court is made under [section 186ZG(1)](#DLM398358) and ending on the day on which the High Court gives its decision; and
-- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision or aquaculture area decision and ending on the day on which the proceedings are finally disposed of.
+- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
 
 (5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZI(1)(a): amended, on 1 October 2011, by [section 19(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZI(1)(b): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZI(1)(b): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZI(2)(a): amended, on 1 October 2011, by [section 19(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZI(4)(c): added, on 1 October 2011, by [section 19(4)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZI(4)(c): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZI(4)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZI(5): repealed, on 1 October 2011, by [section 19(5)](../2011/68-fisheries-amendment-act-2011.md#DLM3960765) of the Fisheries Amendment Act 2011 (2011 No 68).
 
 </details>
@@ -9399,9 +9279,7 @@ In this subpart, unless the context otherwise requires,—
 (1) A compensation declaration must be lodged with the chief executive for registration—
 
 - (a) on the approved form and be accompanied by the prescribed fees; and
-- (b) within 6 months after the date of the notification of—
-  - (i) the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned; or
-  - (ii) the reservation under [section 186JF(2)(a)](#LMS894287) in relation to an aquaculture area.
+- (b) within 6 months after the date of the notification of the reservation under [section 186H(2)(a)](#DLM398301) in relation to the coastal permit concerned.
 
 (2) However, the chief executive may give a person a further 3 months to lodge a compensation declaration if the chief executive is satisfied that—
 
@@ -9417,13 +9295,13 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) any extension of time granted under subsection (2); and
 - (b) the period beginning on the day on which arbitration proceedings are commenced and ending on the day on which the arbitrator makes a determination under [section 186ZP(5)](#DLM4075836) or, if the arbitrator does not make a determination under that provision, the day on which the arbitrator makes a determination or decision under [section 186ZP(6)(a) or (b)](#DLM4075836); and
-- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision or aquaculture area decision and ending on the day on which the proceedings are finally disposed of.
+- (c) the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZIA: inserted, on 1 October 2011, by [section 20](../2011/68-fisheries-amendment-act-2011.md#DLM3960710) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZIA(1)(b): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZIA(4)(c): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZIA(1)(b): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZIA(4)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9447,7 +9325,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZK Chief executive must notify regional council of certain matters
 
-(1) The chief executive must, in the case of an aquaculture decision or an aquaculture area decision, notify the regional council concerned of a matter specified in subsection (2) as soon as practicable after the matter has occurred.
+(1) The chief executive must notify the regional council concerned of a matter specified in subsection (2) as soon as practicable after the matter has occurred.
 
 (2) The matters are—
 
@@ -9462,7 +9340,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 186ZK: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZK(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZK(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZK(2)(c): amended, on 1 October 2011, by [section 22(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZK(2)(d): amended, on 1 October 2011, by [section 22(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZK(2)(d): amended, on 1 October 2011, by [section 22(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960712) of the Fisheries Amendment Act 2011 (2011 No 68).
@@ -9476,13 +9354,13 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZL Memorials
 
-(1) Subsection (2) applies if the chief executive makes a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [186JB](#LMS894283) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+(1) Subsection (2) applies if the chief executive makes a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
 
-(2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) or [186JF](#LMS894287) or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation on the date of the notification under section 186H(2)(a).
+(2) The chief executive must ensure that a memorial is recorded in the appropriate register against all quota for the stocks specified in a notice given by the chief executive under [section 186H](#DLM398301) or [section 41](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325307) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the reservation on the date of the notification under section 186H(2)(a).
 
 (3) A memorial must be to the effect that—
 
-- (a) the chief executive has made a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [186JB](#LMS894283) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
+- (a) the chief executive has made a reservation in relation to commercial fishing for stocks subject to the quota management system under [section 186E](#DLM397995) or [section 38](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM325304) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
 - (b) as a result, an aquaculture agreement, or compensation declaration, can be registered under this Part; and
 - (c) if an agreement or a declaration is registered, fishing may be affected by aquaculture activities being undertaken in the area subject to the reservation.
 
@@ -9494,10 +9372,10 @@ In this subpart, unless the context otherwise requires,—
 
 - Section 186ZL: substituted, on 28 September 2008, by [section 8](../2008/93-fisheries-amendment-act-no-2-2008.md#DLM1629380) of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
 - Section 186ZL(1): substituted, on 1 October 2011, by [section 23(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZL(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZL(2): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZL(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZL(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZL(2): amended, on 1 October 2011, by [section 23(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZL(3): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZL(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZL(3)(a): amended, on 1 October 2011, by [section 23(3)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZL(3)(b): amended, on 1 October 2011, by [section 23(4)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZL(3)(c): amended, on 1 October 2011, by [section 23(5)](../2011/68-fisheries-amendment-act-2011.md#DLM3960767) of the Fisheries Amendment Act 2011 (2011 No 68).
@@ -9519,7 +9397,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZM Pre-request aquaculture agreements
 
-(1) A person who has applied for a coastal permit to undertake aquaculture activities in the coastal marine area may, before a regional council makes a request under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for an aquaculture decision in relation to the coastal permit, lodge a pre-request aquaculture agreement in relation to the area covered by the application with the chief executive for registration.
+(1) A person who has applied for a coastal permit to undertake aquaculture activities in the coastal marine area may, before a regional council makes a request under [section 114](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 for an aquaculture decision in relation to the coastal permit, lodge a pre-request aquaculture agreement in relation to the area covered by the application with the chief executive for registration.
 
 (2) The pre-request aquaculture agreement must be in the approved form, be accompanied by the prescribed fee, and—
 
@@ -9537,7 +9415,7 @@ In this subpart, unless the context otherwise requires,—
 (5) After a pre-request aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end—
 
 - (a) if the application for the coastal permit they relate to is declined or withdrawn; or
-- (b) if the application is granted, when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with [section 487](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+- (b) if the application is granted, when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with [section 165ZH](../1991/69-resource-management-act-1991.md#DLM236097) of the Resource Management Act 1991.
 
 (6) [Sections 186ZH](#DLM398360) and [186ZK](#DLM398366) apply with any necessary modifications as if references to an aquaculture agreement were references to a pre-request aquaculture agreement and references to [section 186ZF](#DLM398355) were references to [section 186ZM](#DLM4075831).
 
@@ -9550,8 +9428,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 186ZM: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZM(1): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZM(5)(b): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZM(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZM(5)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9586,39 +9464,30 @@ In this subpart, unless the context otherwise requires,—
 
 #### 186ZNA Compensation to be provided by negotiator if aquaculture agreement not lodged in respect of aquaculture area
 
-(1) This section applies if—
-
-- (a) the chief executive has, in relation to an aquaculture area, made a reservation in relation to commercial fishing of quota management stock; and
-- (b) the negotiator appointed under [section 186ZEA](#LMS894360) has not lodged an aquaculture agreement in respect of the stock before the expiry of the period specified in [section 186ZI(1)(b)](#DLM398362) or any extension of that period under section 186ZI(2), subject in either case to section 186ZI(4).
-
-(2) The negotiator must ensure that each affected quota owner is paid compensation for the loss of value of the owner’s affected quota as determined by an arbitrator appointed in accordance with [section 186ZO](#DLM4075835).
-
-(3) In subsection (2), **quota owner** means a person who is a registered quota owner as at 5 pm on the date on which the relevant reservation is notified in the *Gazette* under [section 186JF(2)(a)](#LMS894287).
-
 <details><summary>Amendment history</summary>
 
-- Section 186ZNA: inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZNA: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4075835"></a>
 
 #### 186ZO Submission to arbitration
 
-(1) The holder of a coastal permit or the negotiator appointed under [section 186ZEA](#LMS894360) may submit to an arbitrator a request to determine the amount of compensation to be provided under [section 186ZN](#DLM4075833) or [186ZNA](#LMS894382) and the provisions of the [Arbitration Act 1996](99-arbitration-act-1996.md#DLM403276) (other than those relating to the appointment of an arbitrator) apply as if this section were an arbitration agreement.
+(1) The holder of a coastal permit may submit to an arbitrator a request to determine the amount of compensation to be provided under [section 186ZN](#DLM4075833) and the provisions of the [Arbitration Act 1996](99-arbitration-act-1996.md#DLM403276) (other than those relating to the appointment of an arbitrator) apply as if this section were an arbitration agreement.
 
 (2) For the purposes of the arbitration, an arbitrator is to be appointed—
 
-- (a) by agreement—
-  - (i) between the holder of the coastal permit and all the quota owners if the reservation related to a coastal permit; or
-  - (ii) between the negotiator and all the quota owners if the reservation related to an aquaculture area; but
+- (a) by agreement between the holder of the coastal permit and all the quota owners; but
 - (b) if they cannot agree, then by the President of the Arbitrators and Mediators Institute of New Zealand Incorporated or a person authorised by the President.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZO: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZO(1): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZO(2)(a): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZO(1): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZO(2)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9635,7 +9504,7 @@ In this subpart, unless the context otherwise requires,—
 
 (3) The arbitrator must determine the question on the basis of data and analysis provided by—
 
-- (a) the holder of the coastal permit or the negotiator, as the case may be; and
+- (a) the holder of the coastal permit; and
 - (b) the quota owners concerned.
 
 (4) In determining the question, the arbitrator must follow the methodology specified in any regulations made under [section 186ZR(1)(a)](#DLM4075838).
@@ -9650,7 +9519,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 186ZP: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZP(3)(a): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZP(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9660,7 +9529,7 @@ In this subpart, unless the context otherwise requires,—
 
 (1) In determining the compensation to be awarded to quota owners, an arbitrator must follow the methodology specified in any regulations made under [section 186ZR(1)(b)](#DLM4075838).
 
-(2) For the purposes of [section 186ZR(3)(a)(ii)](#DLM4075838), the holder of the coastal permit or the negotiator, as the case may be, and quota owners may submit proposals to the arbitrator that set out the maximum extent to which complementary use may be made of the site or area concerned for particular quota stocks and aquaculture activities.
+(2) For the purposes of [section 186ZR(3)(a)(ii)](#DLM4075838), the holder of the coastal permit and quota owners may submit proposals to the arbitrator that set out the maximum extent to which complementary use may be made of the site concerned for particular quota stocks and aquaculture activities.
 
 (3) The level of compensation provided under subsection (1) must be the same for each quota share for each quota stock.
 
@@ -9671,13 +9540,13 @@ In this subpart, unless the context otherwise requires,—
 
 (5) If, after the arbitrator has made an award, the holder of the coastal permit decides not to proceed with the aquaculture activities, then the holder of the permit must pay the quota owners' reasonable costs and expenses, as determined by the arbitrator, for participating in the arbitration.
 
-(6) If, after the arbitrator has made an award, the negotiator decides not to proceed to register the compensation declaration, then the negotiator must pay the quota owners’ reasonable costs and expenses, as determined by the arbitrator, for participating in the arbitration.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZQ: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZQ(2): replaced, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZQ(6): inserted, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZQ(2): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZQ(6): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -9688,7 +9557,7 @@ In this subpart, unless the context otherwise requires,—
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing—
 
 - (a) a methodology for determining the question in [section 186ZP(2)](#DLM4075836); and
-- (b) for the purposes of [section 186ZQ](#DLM4075837), a methodology for calculating the loss in value of affected quota due to the proposed aquaculture activities.
+- (b) for the purposes of [section 186ZQ](#DLM4075837), a methodology for calculating the loss in value of affected quota due to the aquaculture activities authorised by a coastal permit.
 
 (2) The methodology prescribed under subsection (1)(a) must set out the type of data and analysis required for determining whether the proposed aquaculture activities or the fishing in respect of which the chief executive has made a reservation is of greater economic value to New Zealand.
 
@@ -9696,7 +9565,7 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) provide for compensation to be calculated in proportion to the impact on fishing, including—
   - (i) increased fishing costs and any consequential disruption costs as a result of the proposed aquaculture activities, including a sum by way of solatium to fishing interests for any adjustments required as a result of the impact of the aquaculture activities; and
-  - (ii) any complementary uses that might exist for the site or area in accordance with any submissions made under [section 186ZQ(2)](#DLM4075837); and
+  - (ii) any complementary uses that might exist for the site in accordance with any submissions made under [section 186ZQ(2)](#DLM4075837); and
   - (iii) the loss in value of affected quota, but only in relation to that part of the relevant average annual catch that is estimated would be reduced if the proposed aquaculture activities were to proceed; and
 - (b) provide for the calculation of compensation to be based on the size of the affected quota holding and the corresponding loss of quota value, including by reference to any recent transfers of the quota or associated annual catch entitlement.
 
@@ -9715,8 +9584,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 186ZR: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZR(1)(b): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 186ZR(3)(a)(ii): amended, on 24 August 2023, by [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 186ZR(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 186ZR(3)(a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 186ZR(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14547,7 +14416,7 @@ after consulting with such persons or organisations as the Minister considers ar
 
 (3) On the commencement of [Part 11](#DLM398399), that Part shall apply in relation to the provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) as if those provisions were provisions of this Act.
 
-(4) Without limiting anything in the Interpretation Act 1999, the provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) shall, notwithstanding their repeal by [section 314](#DLM399971), continue to apply to proceedings in respect of any offence against the Fisheries Act 1983 committed before the commencement of [section 252](#DLM398820).
+(4) Without limiting anything in the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), the provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) shall, notwithstanding their repeal by [section 314](#DLM399971), continue to apply to proceedings in respect of any offence against the Fisheries Act 1983 committed before the commencement of [section 252](#DLM398820).
 
 (5) On the commencement of [section 252](#DLM398820), [sections 254](#DLM398846) and [256](#DLM398890) shall apply in respect of offences against the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) that are committed on or after the commencement of that section 252, as if the offences against the Fisheries Act 1983 were offences against this Act, save that any person convicted of such an offence shall be liable to the penalty applicable to that offence on the date of the commission of that offence.
 
@@ -20588,7 +20457,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
