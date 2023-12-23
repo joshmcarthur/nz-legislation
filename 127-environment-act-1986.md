@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 18 December 1986
 
@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) any Act specified in the [Schedule](#DLM99782):
 - (b) any regulation, rule, Order in Council, Proclamation, notice, or bylaw in force under any of those Acts:
-- (c) any plan or proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+- (c) any operative regional plan or district plan or proposed plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)—
 
 and which it is necessary to obtain before the lawful commencement of any undertaking or activity which may affect the environment
 
@@ -101,7 +101,7 @@ and which it is necessary to obtain before the lawful commencement of any undert
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **consent** paragraph (c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2 **consent** paragraph (c): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2 **contaminant**: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **environment** paragraph (a): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2 **environment** paragraph (c): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -199,7 +199,7 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 
 (4) The Commissioner shall be entitled to such annual leave, sick leave, and other leave as may be determined by the Speaker of the House of Representatives.
 
-(5) The Commissioner shall not be regarded as being employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of appointment as the Commissioner.
+(5) The Commissioner shall not be regarded as being employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of appointment as the Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -207,6 +207,7 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 - Section 9(1)(a): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(4): substituted, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 9(5): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 9(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -229,12 +230,13 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 
 (3) The Commissioner shall operate a personnel policy that complies with the principle of being a good employer.
 
-(4) No person so employed shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of that person's appointment under this section.
+(4) No person so employed shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of that person's appointment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 1 April 1996, by section 2 of the Environment Amendment Act 1996 (1996 No 11).
 - Section 11(2): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 11(4): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 11(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -571,9 +573,7 @@ The Ministry shall have the following functions:
   - (iii) ways of ensuring that effective provision is made for public participation in environmental planning and policy formulation processes in order to assist decision making, particularly at the regional and local level:
 - (b) to solicit and obtain information from any source, and to conduct and supervise research, so far as it is necessary for the formulation of advice to the Government on environmental policies:
 - (c) to provide the Government, its agencies, and other public authorities with advice on—
-  - (i) the application, operation, and effectiveness of the following Acts in relation to the achievement of the objectives of this Act:
-    - (A) the Acts specified in the [Schedule](#DLM99782):
-    - (B) the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md):
+  - (i) the application, operation, and effectiveness of the Acts specified in the [Schedule](#DLM99782) in relation to the achievement of the objectives of this Act:
   - (ii) procedures for the assessment and monitoring of environmental impacts:
   - (iii) pollution control and the co-ordination of the management of pollutants in the environment:
   - (iv) the identification and likelihood of natural hazards and the reduction of the effects of natural hazards:
@@ -585,7 +585,7 @@ The Ministry shall have the following functions:
 
 <details><summary>Amendment history</summary>
 
-- Section 31(c)(i): replaced, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 31(c)(i): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 31(g): added, on 1 August 2003, by [section 53](../2002/40-climate-change-response-act-2002.md#DLM160013) of the Climate Change Response Act 2002 (2002 No 40).
 
 </details>
@@ -707,8 +707,6 @@ Iron and Steel Industry Act 1959
 
 [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
-[Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
-
 [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
 [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500)
@@ -751,7 +749,7 @@ Transport Act 1962: [section 70AA](https://github.com/joshmcarthur/nz-legislatio
 - Schedule Maritime Transport Act 1994: inserted, on 20 August 1998, by [section 480](../1994/104-maritime-transport-act-1994.md#DLM339220) of the Maritime Transport Act 1994 (1994 No 104).
 - Schedule Mining Act 1971: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
 - Schedule National Roads Act 1953: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Transit New Zealand Act 1989 (1989 No 75).
-- Schedule Natural and Built Environment Act 2023: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule Natural and Built Environment Act 2023: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule Noise Control Act 1982: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Schedule Pesticides Act 1979: repealed, on 2 July 2001, by [section 150(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Schedule Petroleum Act 1937: repealed, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
@@ -786,9 +784,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
