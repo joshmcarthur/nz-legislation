@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2023-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 October 2023
+**Version as at:** 23 December 2023
 
 Cindy Kiro, Governor-General
 
@@ -1237,7 +1237,7 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) The application must be accompanied by the following information, for the purposes of [section 182C(4)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355):
 
 - (a) definitions of the carbon accounting area or areas:
-- (b) a declaration, in the prescribed form, as to the matters set out in [section 182C(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) (which relate to compliance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and any pest management plan under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)):
+- (b) a declaration, in the prescribed form, as to the matters set out in [section 182C(1)(c)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355) (which relate to compliance with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and any pest management plan under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)):
 - (c) if [section 182A(1)(a)(ii) or (b)(ii)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808350) of the Act applies (because of [section 182C(5)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS808355)), the written agreement described in that subparagraph:
 - (d) evidence—
   - (i) of whether the forest species on the land is predominantly naturally regenerated tree weeds; and
@@ -1247,7 +1247,7 @@ SR 2008/355 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 46(2)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 46(2)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4272,8 +4272,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Climate Change (Forestry) Amendment Regulations 2023](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905761) (SL 2023/264)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+[Climate Change (Forestry) Amendment Regulations 2023](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905761) (SL 2023/264)
 
 [Climate Change (Forestry) Amendment Regulations 2022](336-climate-change-forestry-amendment-regulations-2022.md#LMS792049) (SL 2022/336)
