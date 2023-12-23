@@ -10,9 +10,9 @@ gazetted: "2013-04-26"
 
 # Crown Minerals (Royalties for Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Jerry Mateparae, Governor-General
 
@@ -210,7 +210,7 @@ These regulations come into force on 24 May 2013.
 **permit maintenance and consent costs**—
 
 - (a) means—
-  - (i) payments made to the Crown and other governmental authorities by a permit holder to maintain an exploration permit, a mining permit, or both, including payments made to maintain associated resource consents, including costs in relation to the preparation of any environmental impact statement required under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (i) payments made to the Crown and other governmental authorities by a permit holder to maintain an exploration permit, a mining permit, or both, including payments made to maintain associated resource consents, including costs in relation to the preparation of any environmental impact statement required under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); and
   - (ii) payments that are land access costs; but
 - (b) does not mean—
   - (i) cash bonus bid payments; or
@@ -249,7 +249,7 @@ These regulations come into force on 24 May 2013.
 - Regulation 4(1) **Minister**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 - Regulation 4(1) **net allowable APR deductions**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 - Regulation 4(1) **operating loss**: inserted, on 23 May 2013, by [regulation 5(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210743) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
-- Regulation 4(1) **permit maintenance and consent costs** paragraph (a)(i): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 4(1) **permit maintenance and consent costs** paragraph (a)(i): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -704,7 +704,7 @@ Decommissioning costs are an allowable APR deduction only once the actual decomm
 
 (6) If there is an operating loss in any of the reporting periods, the operating loss may be carried forward in accordance with [regulation 25](#DLM5156933).
 
-(7) In subclause (3), **ongoing monitoring costs** means the costs related to any ongoing monitoring required from the permit holder under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the amount of which the chief executive has agreed with the permit holder. In agreeing an amount, any bond or monetary deposit held by a local authority for that purpose may be taken into account.
+(7) In subclause (3), **ongoing monitoring costs** means the costs related to any ongoing monitoring required from the permit holder under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), the amount of which the chief executive has agreed with the permit holder. In agreeing an amount, any bond or monetary deposit held by a local authority for that purpose may be taken into account.
 
 (8) *\[Revoked\]*
 
@@ -715,7 +715,7 @@ Decommissioning costs are an allowable APR deduction only once the actual decomm
 - Regulation 26(5): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 - Regulation 26(6): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 - Regulation 26(7): replaced, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
-- Regulation 26(7): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 26(7): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 26(8): revoked, on 23 May 2013, by [regulation 12](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210759) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 
 </details>
@@ -1092,6 +1092,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210734) (SR 2013/151)
