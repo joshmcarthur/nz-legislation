@@ -10,9 +10,9 @@ gazetted: "2022-12-01"
 
 # Infrastructure Funding and Financing (Western Bay of Plenty Transport System Plan Levy) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/308/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/308/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Cindy Kiro, Governor-General
 
@@ -214,11 +214,11 @@ The eligible infrastructure that is to be constructed is described in [Schedule 
 (3) For the purposes of [section 32(2)](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md#LMS263929) of the Act, the categories of leviable land in subclause (1) are defined in terms of the following matters listed in [Schedule 2](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536) of the Local Government (Rating) Act 2002:
 
 - (a) the use to which the land is put (item 1 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)):
-- (b) the activities that are permitted, controlled, or discretionary for the area in which the land is situated, and the rules to which the land is subject under an operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) (item 2 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)).
+- (b) the activities that are permitted, controlled, or discretionary for the area in which the land is situated, and the rules to which the land is subject under an operative district plan or regional plan under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (item 2 of that [schedule](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM133536)).
 
 <details><summary>Amendment history</summary>
 
-- Clause 12(3)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 12(3)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -651,4 +651,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
