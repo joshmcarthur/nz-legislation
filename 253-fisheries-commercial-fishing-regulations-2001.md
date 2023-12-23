@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 23 December 2023
 
 Silvia Cartwright, Governor-General
 
@@ -2928,9 +2928,9 @@ The fee payable in respect of an application for approval under [regulation 71A(
 
 (1) The fee payable in relation to the following matters is $2,008.20:
 
-- (a) obtaining and analysing information for the purpose of making an aquaculture decision or aquaculture area decision from the time of receipt of the application for a coastal permit to occupy space in the coastal marine area for an aquaculture activity:
-- (b) an aquaculture decision or aquaculture area decision:
-- (c) preparing for, and making aquaculture decisions or aquaculture area decisions in relation to, changes to the conditions of coastal permits (whether the changes are initiated by the holder of the coastal permit or the consent authority that issued it).
+- (a) obtaining and analysing information for the purpose of making an aquaculture decision from the time of receipt of the application for a coastal permit to occupy space in the coastal marine area for an aquaculture activity:
+- (b) an aquaculture decision:
+- (c) preparing for, and making aquaculture decisions in relation to, changes to the conditions of coastal permits (whether the changes are initiated by the holder of the coastal permit or the consent authority that issued it).
 
 (2) The fee payable in relation to the following matters is $276 plus $24.15 for each additional stock involved:
 
@@ -2943,9 +2943,9 @@ The fee payable in respect of an application for approval under [regulation 71A(
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 4 clause 18A: inserted, on 1 October 2011, by [section 27(1)](../../../act/public/2011/68-fisheries-amendment-act-2011.md#DLM3960773) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Schedule 2 Part 4 clause 18A(1)(a): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 2 Part 4 clause 18A(1)(b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 2 Part 4 clause 18A(1)(c): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 Part 4 clause 18A(1)(a): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 Part 4 clause 18A(1)(b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 2 Part 4 clause 18A(1)(c): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3256,11 +3256,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 5](../2023/243-fisheries-amendment-regulations-2023.md#LMS892039)
 
 Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2023 (SL 2023/242): [Part 1](../2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md#LMS892256)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2023](../2023/171-fisheries-commercial-fishing-amendment-regulations-2023.md#LMS860841) (SL 2023/171)
 
