@@ -9,9 +9,9 @@ assent: "2008-04-08"
 
 # Waitakere Ranges Heritage Area Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/1-waitakere-ranges-heritage-area-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 8 April 2008
 
@@ -114,7 +114,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Waitakere Ranges Regional Park** means the Waitakere Ranges Regional Park managed by the Council.
 
-(2) Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), have the same meaning as in that Act.
+(2) Unless the context otherwise requires, terms and expressions used and not defined in this Act, but defined in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), have the same meaning as in that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -123,7 +123,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 - Section 4(1) **local authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4(1) **territorial authority**: repealed, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 4(1) **Waitakere Ranges Regional Park**: amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 4(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -211,7 +211,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (h) the eastern foothills, which—
   - (i) act as a buffer between metropolitan Auckland and the forested ranges and coasts; and
   - (ii) provide a transition from metropolitan Auckland to the forested ranges and coast:
-- (i) the subservience of the built environment and amenity values to the area’s natural and rural landscape, which is reflected in—
+- (i) the subservience of the built environment to the area’s natural and rural landscape, which is reflected in—
   - (i) the individual identity and character of the coastal villages and their distinctive scale, containment, intensity, and amenity; and
   - (ii) the distinctive harmony, pleasantness, and coherence of the low-density residential and urban areas that are located in regenerating (and increasingly dominant) forest settings; and
   - (iii) the rural character of the foothills to the east and north and their intricate pattern of farmland, orchards, vineyards, uncultivated areas, indigenous vegetation, and dispersed low-density settlement with few urban-scale activities:
@@ -221,12 +221,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (m) the Waitakere Ranges Regional Park and its importance as an accessible public place with significant natural, historical, cultural, and recreational resources:
 - (n) the public water catchment and supply system, the operation, maintenance, and development of which serves the people of Auckland.
 
-(3) In this section, **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people’s appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(3): inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(2)(i): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(3): repealed, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -258,43 +258,61 @@ The objectives of establishing and maintaining the heritage area are—
 - (k) to protect those features of the area that relate to its water catchment and supply functions:
 - (l) to protect in perpetuity the natural and historic resources of the Waitakere Ranges Regional Park for their intrinsic worth and for the benefit, use, and enjoyment of the people and communities of the Auckland region and New Zealand.
 
-### Matters relating to Natural and Built Environment Act 2023
+### Matters relating to Resource Management Act 1991
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Heading: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM1076078"></a>
 
-#### 9 Relationship between this Act and Natural and Built Environment Act 2023
+#### 9 Relationship between this Act and Resource Management Act 1991
 
-(1) If a conflict arises between this Act and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the Natural and Built Environment Act 2023 prevails.
+(1) If a conflict arises between this Act and the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Resource Management Act 1991 prevails.
 
 (2) Subsection (1) does not apply to [section 13(1)(a)(ii)](#DLM1076087) or [15(2)(b)](#DLM1076090).
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM1076080"></a>
 
-#### 10 Plans under Natural and Built Environment Act 2023
+#### 10 Regional policy statements and regional plans
 
-(1) When preparing or reviewing a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that affects the heritage area, the planning committee must give effect to the purpose of this Act and the objectives.
+(1) When preparing or reviewing a regional policy statement or regional plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
 
-(2) The requirements in subsection (1) are in addition to the requirements in [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) The requirements in subsection (1) are in addition to the requirements in [sections 61](../../public/1991/69-resource-management-act-1991.md#DLM233389), [66](../../public/1991/69-resource-management-act-1991.md#DLM233620), and [79](../../public/1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991.
 
-(3) When evaluating a proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) that affects the heritage area, the regional planning committee must also examine whether the proposed plan is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+(3) When evaluating a proposed policy statement, or proposed plan, change, or variation that affects the heritage area, the Council must also examine whether the statement, plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
 
-(4) The requirements in subsection (3) are in addition to the requirements in [clause 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023.
+(4) The requirements in subsection (3) are in addition to the requirements in [section 32(3)](../../public/1991/69-resource-management-act-1991.md#DLM232582) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
+<a id="LMS933909"></a>
+
+#### 11 District plans
+
+(1) When preparing or reviewing a district plan that affects the heritage area, the Council must give effect to the purpose of this Act and the objectives.
+
+(2) The requirements in subsection (1) are in addition to the requirements in [sections 74](../../public/1991/69-resource-management-act-1991.md#DLM233671), [75](../../public/1991/69-resource-management-act-1991.md#DLM233681), and [79](../../public/1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991.
+
+(3) When evaluating a proposed district plan, change, or variation that affects the heritage area, the Council must examine whether the plan, change, or variation is the most appropriate way to achieve the objectives (having regard to the purpose of this Act).
+
+(4) The requirements in subsection (3) are in addition to the requirements in [section 32(3)](../../public/1991/69-resource-management-act-1991.md#DLM232582) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: inserted, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -320,22 +338,22 @@ The objectives of establishing and maintaining the heritage area are—
 
 (3) For the purposes of this section, an explanation under subsection (2) must be—
 
-- (a) treated as if it were information required under [clause 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023; and
+- (a) treated as if it were information required under [clause 22](../../public/1991/69-resource-management-act-1991.md#DLM241518) of Schedule 1 of the Resource Management Act 1991; and
 - (b) supplied to the Council in accordance with that clause.
 
-(4) In this section, **request** means a request under [clause 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023—
+(4) In this section, **request** means a request under [section 65(4)](../../public/1991/69-resource-management-act-1991.md#DLM233613) or [73(2)](../../public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991—
 
-- (a) to change a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) to change a regional or district plan; and
 - (b) that relates to the heritage area or a part of it.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 12(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 12(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 12(3)(a): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 12(3)(b): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 12(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 12(4)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 12(4): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 12(4)(a): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -343,24 +361,25 @@ The objectives of establishing and maintaining the heritage area are—
 
 #### 13 Resource consents
 
-(1) When considering an application for resource consent for a discretionary activity in the heritage area, a consent authority—
+(1) When considering an application for resource consent for a discretionary or non-complying activity in the heritage area, a consent authority—
 
 - (a) must have particular regard to—
   - (i) the purpose of this Act and the relevant objectives; and
-  - (ii) the relevant provisions of any national planning framework; and
-- (b) must consider the objectives having regard to any relevant policies in the plans.
+  - (ii) the relevant provisions of any national policy statement or New Zealand coastal policy statement; and
+- (b) must consider the objectives having regard to any relevant policies in the regional and district plans.
 
-(2) The requirements in subsection (1)(a)(i) are in addition to the requirements in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(2) The requirements in subsection (1)(a)(i) are in addition to the requirements in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(3) When considering an application for resource consent for an anticipated activity in the heritage area, a consent authority must consider the purpose of this Act and the relevant objectives as if they were matters over which a plan or the national planning framework has reserved control.
+(3) When considering an application for resource consent for a controlled activity or a restricted discretionary activity in the heritage area, a consent authority must consider the purpose of this Act and the relevant objectives as if they were matters specified in the plan or proposed plan over which the Council has reserved its control or has restricted the exercise of its discretion.
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 13(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 13(1)(a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 13(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 13(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 13(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 13(1)(a)(ii): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 13(1)(b): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 13(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 13(3): replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -368,36 +387,36 @@ The objectives of establishing and maintaining the heritage area are—
 
 #### 14 Conditions on resource consents
 
-If a consent authority grants resource consent for an activity in the heritage area, it may impose conditions on the consent under [section 295](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 that relate to 1 or more of the heritage features or the objectives.
+If a consent authority grants resource consent for an activity in the heritage area, it may impose conditions on the consent under [section 108](../../public/1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 that relate to 1 or more of the heritage features or the objectives.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 14: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM1076090"></a>
 
-#### 15 Designations and heritage protection orders
+#### 15 Designations and heritage orders
 
 (1) Subsection (2) applies to a person if the person is making a decision or recommendation that relates to the heritage area or a part of it for—
 
-- (a) a designation under [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of the Natural and Built Environment Act 2023; or
-- (b) a heritage protection order under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of the Natural and Built Environment Act 2023.
+- (a) a designation under [section 168A](../../public/1991/69-resource-management-act-1991.md#DLM236227), [171](../../public/1991/69-resource-management-act-1991.md#DLM236241), [172](../../public/1991/69-resource-management-act-1991.md#DLM236247), [174](../../public/1991/69-resource-management-act-1991.md#DLM236251), [179](../../public/1991/69-resource-management-act-1991.md#DLM236276), [181](../../public/1991/69-resource-management-act-1991.md#DLM236282), or [182](../../public/1991/69-resource-management-act-1991.md#DLM236288) of the Resource Management Act 1991; or
+- (b) a heritage order under [section 189](../../public/1991/69-resource-management-act-1991.md#DLM236720), [189A](../../public/1991/69-resource-management-act-1991.md#DLM236722), [191](../../public/1991/69-resource-management-act-1991.md#DLM236729), [192](../../public/1991/69-resource-management-act-1991.md#DLM236731), [195](../../public/1991/69-resource-management-act-1991.md#DLM236739), or [196](../../public/1991/69-resource-management-act-1991.md#DLM236742) of the Resource Management Act 1991.
 
 (2) The person, when making the decision or recommendation, must have particular regard to—
 
 - (a) the purpose of this Act and the objectives; and
-- (b) the relevant provisions of any national planning framework.
+- (b) the relevant provisions of any national policy statement or New Zealand coastal policy statement.
 
-(3) The requirements in subsection (2)(a) are in addition to the requirements in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(3) The requirements in subsection (2)(a) are in addition to the requirements in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 15 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15 heading: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15(1): replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15(2)(b): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15(3): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -405,7 +424,7 @@ If a consent authority grants resource consent for an activity in the heritage a
 
 #### 16 Applications for declarations
 
-[Sections 636 to 640](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply as if the following matters were stated in [section 637](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act as matters that a declaration may declare:
+[Sections 309 to 313](../../public/1991/69-resource-management-act-1991.md#DLM238505) of the Resource Management Act 1991 apply as if the following matters were stated in [section 310](../../public/1991/69-resource-management-act-1991.md#DLM238510) of that Act as matters that a declaration may declare:
 
 - (a) the application of [section 9](#DLM1076078) of the Waitakere Ranges Heritage Area Act 2008; or
 - (b) the existence or extent of any function, power, right, or duty under any of [sections 10 to 15](#DLM1076080) of the Waitakere Ranges Heritage Area Act 2008; or
@@ -415,7 +434,7 @@ If a consent authority grants resource consent for an activity in the heritage a
 
 <details><summary>Amendment history</summary>
 
-- Section 16: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 16: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -438,15 +457,15 @@ If, in complying with [section 76](../../public/2002/84-local-government-act-200
 
 <a id="DLM1076097"></a>
 
-#### 18 Auckland regional spatial strategy
+#### 18 Auckland spatial plan
 
-(1) To the extent of any inconsistency, this Act prevails over the regional spatial strategy prepared for Auckland under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
+(1) To the extent of any inconsistency, this Act prevails over the Auckland spatial plan prepared under [section 79](../../public/2009/32-local-government-auckland-council-act-2009.md#LMS933004) of the Local Government (Auckland Council) Act 2009.
 
-(2) When adopting or amending that regional spatial strategy, the regional planning committee must ensure that its provisions are not inconsistent with the purpose of this Act or the objectives.
+(2) When adopting or amending the Auckland spatial plan, the Auckland Council must ensure that its provisions are not inconsistent with the purpose of this Act or the objectives.
 
 <details><summary>Amendment history</summary>
 
-- Section 18: replaced, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 18: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -628,23 +647,23 @@ In preparing, amending, revoking, or replacing a LAP, the Council may decide for
 
 <a id="DLM1076113"></a>
 
-#### 28 Relationship between LAP and Natural and Built Environment Act 2023
+#### 28 Relationship between LAP and Resource Management Act 1991
 
-(1) A regional planning committee may include in a plan made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) any part of an LAP that relates to managing the use, development, or protection of natural and physical resources.
+(1) The Council may include in its district plan any part of a LAP that relates to managing the use, development, or protection of natural and physical resources.
 
-(2) For the purposes of subsection (1), the LAP or the parts of the LAP must be treated as a proposed plan change, and [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies accordingly, with any necessary modification.
+(2) For the purposes of subsection (1), the LAP or the parts of the LAP must be treated as a proposed plan change, and [Part 1](../../public/1991/69-resource-management-act-1991.md#DLM240690) of Schedule 1 of the Resource Management Act 1991 applies accordingly, with any necessary modification.
 
-(3) For the avoidance of doubt, a LAP or a provision of a LAP has no effect on any decision under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(3) For the avoidance of doubt, a LAP or a provision of a LAP has no effect on any decision under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(4) Subsection (3) is subject to subsections (1) and (2), and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(4) Subsection (3) is subject to subsections (1) and (2), and the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 28 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(1): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28 heading: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(1): replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(3): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(4): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -779,14 +798,14 @@ A deed of acknowledgement entered into by the Crown or a local authority with ta
 This Act does not limit or affect—
 
 - (a) any title or right to ownership of any land or natural resources within the heritage area, whether the title or right is conferred by enactment, at common law, or in any other manner:
-- (b) any statutory acknowledgement included in any enactment and listed in [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+- (b) any statutory acknowledgement included in any enactment and listed in [Schedule 11](../../public/1991/69-resource-management-act-1991.md#DLM242504) of the Resource Management Act 1991:
 - (c) the ability of any person to bring a claim (or continue to bring a claim) or seek a remedy in any court or tribunal—
   - (i) arising from the Treaty of Waitangi, an Act, the common law, or in any other manner; and
   - (ii) relating to heritage area land or its natural resources.
 
 <details><summary>Amendment history</summary>
 
-- Section 35(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 35(b): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -794,21 +813,17 @@ This Act does not limit or affect—
 
 #### 36 Transitional provisions
 
-**Provisions relating to this Act as enacted**
-
 (1) An application for resource consent for an activity in the heritage area that has been lodged but not finally determined before the commencement of this Act must be completed (including any rights of appeal under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)) as if this Act had not been enacted.
 
 (2) A plan change or variation, proposed policy statement, heritage order, or notice of requirement for a designation that has been notified but not finally determined before the commencement of this Act must be completed (including any rights of appeal under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)) as if this Act had not been enacted.
 
-**Provision relating to Spatial Planning Act 2023**
-
-(3) Despite the replacement of [section 18](#DLM1076097) by the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md), that section continues to apply as if it had not been replaced until a regional spatial strategy for Auckland is adopted under the Spatial Planning Act 2023.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1) heading: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
-- Section 36(3) heading: inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
-- Section 36(3): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 36(1) heading: repealed, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 36(3) heading: repealed, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 36(3): repealed, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -875,7 +890,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
