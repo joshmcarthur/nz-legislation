@@ -10,9 +10,9 @@ gazetted: "1993-10-07"
 
 # New Zealand Game Bird Habitat Stamp Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/329/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/329/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Catherine A Tizard, Governor-General
 
@@ -104,11 +104,11 @@ In these regulations, unless the context otherwise requires,—
 - (b) the purchase of any vehicle or equipment; or
 - (c) the employment of any person by the applicant, except for the purpose of initial habitat creation, restoration, or improvement.
 
-(5) The Board shall ensure, so far as is practicable, that all necessary consents under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) are obtained before funds are disbursed by the Board to a successful applicant; and the Board may make any grant subject to the condition that such consents must be obtained before money will be disbursed under the grant.
+(5) The Board shall ensure, so far as is practicable, that all necessary consents under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) are obtained before funds are disbursed by the Board to a successful applicant; and the Board may make any grant subject to the condition that such consents must be obtained before money will be disbursed under the grant.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(5): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 5(5): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -176,6 +176,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [New Zealand Game Bird Habitat Stamp Amendment Regulations 1997](../1997/177-new-zealand-game-bird-habitat-stamp-amendment-regulations-1997.md#DLM238839) (SR 1997/177)
