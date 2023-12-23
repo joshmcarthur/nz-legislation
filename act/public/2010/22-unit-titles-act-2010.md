@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 19 April 2010
 
@@ -523,17 +523,17 @@ In relation to timeshare resorts within the meaning of [Schedule 2](#DLM2319310)
 
 <a id="DLM1160570"></a>
 
-#### 13 General relationship with Natural and Built Environment Act 2023
+#### 13 General relationship to Resource Management Act 1991
 
-(1) Except as provided in this section and [sections 28](#DLM2319247) and [29](#DLM1160598), nothing in this Act derogates from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(1) Except as provided in this section and [sections 28](#DLM2319247) and [29](#DLM1160598), nothing in this Act derogates from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to [section 74](#DLM1160646), [subparts 2](#DLM1319511) and [3](#DLM1319512) of Part 4, or [section 204](#DLM1160842).
+(2) Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to [section 74](#DLM1160646), [subparts 2](#DLM1319511) and [3](#DLM1319512) of Part 4, or [section 204](#DLM1160842).
 
 1972 No 15 [s 2A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 13: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -778,13 +778,13 @@ The deposit of a unit plan creates in each principal unit and each accessory uni
 
 #### 26 Grounds for principal administrative officer’s refusal to give certificate in staged development
 
-For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if every building and every other part of the whole development shown on a stage unit plan complies with the territorial authority’s plan requirements under the Natural and Built Environment Act 2023 applied at the date on which approval of the proposed unit development plan under [section 578](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act was given, even if, because of subsequent changes to the requirements, any building or other part of the development no longer complies with all the requirements.
+For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if every building and every other part of the whole development shown on a stage unit plan complies with the territorial authority’s district plan requirements applied at the date on which approval of the proposed unit development plan under [section 223](../1991/69-resource-management-act-1991.md#DLM237213) of the Resource Management Act 1991 was given, even if, because of subsequent changes to the requirements, any building or other part of the development no longer complies with all the requirements.
 
 1979 No 37 [s 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 26: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 26: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -805,55 +805,55 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 
 <a id="DLM2319247"></a>
 
-#### 28 Application of Natural and Built Environment Act 2023 to staged development
+#### 28 Application of Resource Management Act 1991 to staged development
 
-(1) Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to the deposit of a stage unit plan or a complete unit plan except for—
+(1) Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to the deposit of a stage unit plan or a complete unit plan except for—
 
-- (a) the requirement to obtain a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act (as modified by [section 29](#DLM1160598) of this Act) unless a certificate under section 587 has already been obtained for the proposed unit development plan; and
-- (b) the requirement to comply with [section 585(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+- (a) the requirement to obtain a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of that Act (as modified by [section 29](#DLM1160598) of this Act) unless a certificate under section 224(c) has already been obtained for the proposed unit development plan; and
+- (b) the requirement to comply with [section 224(e)](../1991/69-resource-management-act-1991.md#DLM237221) of that Act.
 
-(2) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to the deposit of a proposed unit development plan except for the requirement to obtain a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act if a certificate will be obtained for each stage unit plan and the complete unit plan in accordance with subsection (1).
+(2) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 apply to the deposit of a proposed unit development plan except for the requirement to obtain a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of that Act if a certificate will be obtained for each stage unit plan and the complete unit plan in accordance with subsection (1).
 
-(3) For the avoidance of doubt, the certificate required to be obtained under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 may be provided for either—
+(3) For the avoidance of doubt, the certificate required to be obtained under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 may be provided for either—
 
 - (a) the proposed unit development plan; or
 - (b) each stage unit plan and the complete unit plan.
 
-(4) The reference in [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 to a survey plan is, in respect of a staged unit plan or a complete unit plan, a reference to the proposed unit development plan to which the staged unit plan or complete unit plan relates.
+(4) The reference in [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 to a survey plan is, in respect of a staged unit plan or a complete unit plan, a reference to the proposed unit development plan to which the staged unit plan or complete unit plan relates.
 
 1972 No 15 [s 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 28 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 28(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 28(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM1160598"></a>
 
-#### 29 Stage unit plan or complete unit plan and certificate under section 587 of Natural and Built Environment Act 2023
+#### 29 Stage unit plan or complete unit plan and certificate under section 224(c) of Resource Management Act 1991
 
-(1) Unless a condition of the subdivision consent for a stage unit plan or a complete unit plan requires otherwise, a certificate issued by a territorial authority under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for a stage unit plan or a complete unit plan may certify that—
+(1) Unless a condition of the subdivision consent for a stage unit plan or a complete unit plan requires otherwise, a certificate issued by a territorial authority under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 for a stage unit plan or a complete unit plan may certify that—
 
 - (a) the conditions specified in the subdivision consent that are relevant to that stage of the subdivision consent have been complied with to the satisfaction of the territorial authority; or
 - (b) in respect of conditions that have not been complied with,—
   - (i) the conditions specified in the subdivision consent are not relevant to that stage and therefore do not need to be complied with; or
-  - (ii) if the conditions specified in the subdivision consent that are relevant to that stage of the subdivision consent have not been complied with, the provisions of [section 587(4)(a)(i), (ii), and (iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 continue to apply.
+  - (ii) if the conditions specified in the subdivision consent that are relevant to that stage of the subdivision consent have not been complied with, the provisions of [section 224(c)(i), (ii), and (iii)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 continue to apply.
 
-(2) If subsection (1)(b)(ii) applies, a territorial authority may issue a certificate under [section 587](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) If subsection (1)(b)(ii) applies, a territorial authority may issue a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 29 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 29(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 29(1)(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 29(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 29 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 29(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 29(1)(b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 29(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -976,15 +976,15 @@ A unit plan must comply with the provisions of rules made under [section 49](../
 An authorised officer of a territorial authority must not refuse to give a certificate in respect of any unit plan under [section 32(2)(a)](#DLM2319251) except on 1 or more of the following grounds:
 
 - (a) that any building shown on the plan has not been erected, or that any other development work has not been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured:
-- (b) that any building on the land has been erected in such a place in relation to any boundary, or to a height, so as to contravene the requirements of the territorial authority's plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) unless the contravention is authorised by the territorial authority:
-- (c) that any building or any other part of the whole development contravenes the requirements of the territorial authority's plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in any other manner to such an extent that alterations are required that may affect the location or the boundaries of any unit or of any part of the common property shown on the plan unless the contravention is authorised by the territorial authority.
+- (b) that any building on the land has been erected in such a place in relation to any boundary, or to a height, so as to contravene the requirements of the territorial authority's district plan unless the contravention is authorised by the territorial authority:
+- (c) that any building or any other part of the whole development contravenes the requirements of the territorial authority's district plan in any other manner to such an extent that alterations are required that may affect the location or the boundaries of any unit or of any part of the common property shown on the plan unless the contravention is authorised by the territorial authority.
 
 1972 No 15 [s 5A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md); 1979 No 37 [s 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/37-unit-titles-amendment-act-1979.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 35(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 35(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 35(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 35(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -999,7 +999,7 @@ An authorised officer of a territorial authority must not refuse to give a certi
 
 (2) The territorial authority has no power to require any alteration to any building or any other part of the whole development that may affect the location or the boundaries of any unit or of any part of the common property shown on the plan.
 
-(3) The territorial authority may otherwise pursue any remedies it may have (including the prosecution of any person) in respect of any non-compliance with the provision of its plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the requirements of that Act.
+(3) The territorial authority may otherwise pursue any remedies it may have (including the prosecution of any person) in respect of any non-compliance with the provision of its district plan or the requirements of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (4) Subsection (2) applies despite any enactment or rule of law to the contrary.
 
@@ -1007,7 +1007,7 @@ An authorised officer of a territorial authority must not refuse to give a certi
 
 <details><summary>Amendment history</summary>
 
-- Section 36(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 36(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5832,7 +5832,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS367990) (2022 No 19): [Part 1](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368053), Part 2 [subpart 1](../2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368063)
 
