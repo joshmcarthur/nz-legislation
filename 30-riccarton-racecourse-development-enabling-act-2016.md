@@ -9,9 +9,9 @@ assent: "2016-06-21"
 
 # Riccarton Racecourse Development Enabling Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/30/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/30-riccarton-racecourse-development-enabling-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/30/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 21 June 2016
 
@@ -144,7 +144,7 @@ A scheme submitted to the Minister must—
 
 **Other requirements**
 
-- (c) be capable of satisfying the relevant planning requirements under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
+- (c) be capable of satisfying the relevant regional and district planning requirements, including in relation to providing any infrastructure to service the development in the manner proposed by the scheme; and
 - (d) provide for the transfer of the Paparua Stream land to the Christchurch City Council to be held as reserve or reserves no later than 5 years after the approval date; and
 - (e) protect the interests of Ngāi Tahu in the development land as required by [section 10](#DLM6632352); and
 - (f) provide for fibre-optic broadband connections to be provided to all premises; and
@@ -152,7 +152,7 @@ A scheme submitted to the Minister must—
 
 <details><summary>Amendment history</summary>
 
-- Section 9(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -289,4 +289,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
