@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2023-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 22 July 1991
 
@@ -122,11 +122,11 @@ Schedule 1 contains savings and transitional provisions that affect other provis
 
 **coal** means anthracite, bituminous coal, sub-bituminous coal, lignite, and peat; and includes every other substance worked or normally worked with coal
 
-**coastal marine area** has the meaning given in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**coastal marine area** has the meaning given in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**consent authority** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**consent authority** has the same meaning as in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **continental shelf** has the same meaning as in [section 2(1)](../1964/28-continental-shelf-act-1964.md#DLM351644) of the Continental Shelf Act 1964
 
@@ -365,7 +365,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 **sand** does not include ironsand
 
-**serve** means serve in accordance with [section 742](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [744](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**serve** means serve in accordance with [section 352](69-resource-management-act-1991.md#DLM239099) or [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991
 
 **ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
@@ -377,7 +377,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 - (a) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (b) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-- (c) [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (c) [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264):
 - (d) [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
 **speculative prospector** has the meaning given by [section 90C(7)](#DLM5231037)
@@ -424,10 +424,10 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **chief executive**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **coal**: amended, on 24 May 2013, by [section 9(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **coastal marine area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **coastal marine area**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **consent authority**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) **consent authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **consent authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **continental shelf**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **customary marine title agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -472,12 +472,12 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **relevant minerals programme**: replaced, on 24 May 2013, by [section 9(14)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **royalties**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **Secretary**: repealed, on 24 May 2013, by [section 9(15)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) **serve**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **serve**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **ship**: inserted, on 2 December 2021, by [section 4(1)](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508556) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **special purpose mining activity**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **specified Act**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **specified Act** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 2(1) **specified Act** paragraph (c): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2(1) **specified Act** paragraph (c): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **speculative prospector**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **Tier 1 permit**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -3007,7 +3007,7 @@ a party to the dispute may apply to the District Court for that court to determi
 - (db) if [section 61C(3)](#DLM5231026) applies, the recommendation of the Director-General of Conservation and summary referred to in that subsection; and
 - (e) any other matters that that Minister or those Ministers consider relevant.
 
-(3) Where a permit holder has secured the right, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), to exclusive occupation of Crown land in the coastal marine area (as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
+(3) Where a permit holder has secured the right, under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), to exclusive occupation of Crown land in the coastal marine area (as defined in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
 
 (4) Subject to subsections (6) to (9), the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister and the Minister of Conservation, amend [Schedule 4](#DLM247378).
 
@@ -3069,7 +3069,7 @@ all situated in the Mercury Islands.
 - Section 61(2)(db): inserted, on 24 May 2013, by [section 41(9)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(2)(e): replaced, on 19 February 2019, by [section 17(4)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30944) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 - Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 61(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 61(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 61(4): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(4): amended, on 24 May 2013, by [section 41(11)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756251) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 61(5): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
@@ -3118,12 +3118,12 @@ all situated in the Mercury Islands.
 - (e) the interests of the owner of the mineral, or of any person to whom the owner of the mineral has granted any rights in relation to the mineral, in obtaining access to that mineral; and
 - (f) such other matters as the appropriate Minister considers relevant.
 
-(3) Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), to exclusive occupation of Crown land in the coastal marine area (as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
+(3) Where the owner of the mineral or any person to whom the owner of the mineral has granted any rights in relation to the mineral, as the case may be, has secured the right, under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), to exclusive occupation of Crown land in the coastal marine area (as defined in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of that Act), it is not necessary for the owner of the mineral or that person to enter into an access arrangement in respect of that land.
 
 <details><summary>Amendment history</summary>
 
 - Section 61B: inserted, on 29 October 1997, by [section 3](../1997/82-crown-minerals-amendment-act-1997.md#DLM413616) of the Crown Minerals Amendment Act 1997 (1997 No 82).
-- Section 61B(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 61B(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3673,7 +3673,7 @@ This subpart applies to—
 
 #### 89B Relationship between this subpart and other enactments
 
-(1) This subpart does not limit or affect any person’s obligations under another enactment (for example, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)).
+(1) This subpart does not limit or affect any person’s obligations under another enactment (for example, the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)).
 
 (2) Any requirement under this subpart for a person to supply information does not replace or limit any requirement for that person to supply information under other provisions in this Act or another enactment.
 
@@ -3682,7 +3682,7 @@ This subpart applies to—
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 89B(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 89B(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3749,7 +3749,7 @@ This subpart applies to—
 
 (1) In this Act, unless the context otherwise requires, **decommissioning**, in relation to any petroleum infrastructure or a well,—
 
-- (a) means an activity undertaken under any enactment (for example, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)), and in accordance with any requirements or standards set by or under that enactment or imposed by a regulatory agency, to take out of service permanently petroleum infrastructure or a well used for prospecting or exploring for, or mining of, petroleum; and
+- (a) means an activity undertaken under any enactment (for example, the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)), and in accordance with any requirements or standards set by or under that enactment or imposed by a regulatory agency, to take out of service permanently petroleum infrastructure or a well used for prospecting or exploring for, or mining of, petroleum; and
 - (b) includes (without limitation) and to the extent required by this Act or another enactment or by standards or by a regulatory agency,—
   - (i) removing petroleum infrastructure; and
   - (ii) plugging and abandoning a well; and
@@ -3763,7 +3763,7 @@ This subpart applies to—
 <details><summary>Amendment history</summary>
 
 - Section 89E: inserted, on 2 December 2021, by [section 18](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508724) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
-- Section 89E(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 89E(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5852,8 +5852,8 @@ No person may enter into a contract of insurance that indemnifies or purports to
 
 - (a) holds in relation to the matters referred to in [section 29A(2)(d)](#DLM5227553) (whether obtained under [section 24](#DLM246327), [29A](#DLM5227553), or [29B](#DLM5227554)); and
 - (b) considers may assist—
-  - (i) the Environmental Protection Authority in the performance or exercise of its functions, duties, or powers under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
-  - (ii) a consent authority in the performance or exercise of its functions, duties, or powers under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+  - (i) the Environmental Protection Authority in the performance or exercise of its functions, duties, or powers under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) or the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264); or
+  - (ii) a consent authority in the performance or exercise of its functions, duties, or powers under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264).
 
 (4) However, subsections (1) to (3) do not apply to any information obtained under [section 90](#DLM246773) relating to the calculation and payment of royalties by permit holders.
 
@@ -5870,8 +5870,8 @@ No person may enter into a contract of insurance that indemnifies or purports to
 
 - Section 90E: inserted, on 24 May 2013, by [section 43](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081549) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 90E(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
-- Section 90E(3)(b)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 90E(3)(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90E(3)(b)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 90E(3)(b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6026,7 +6026,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 (1) Every permit holder shall give written notification to the chief executive of a physical address in New Zealand to which any notice required to be served on the permit holder under this Part may be sent. A permit holder may change that address to a different physical address in New Zealand at any time by giving written notification to the chief executive of the change.
 
-(2) Without limiting [sections 742](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [744](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (as applied by [section 96](#DLM246790) of this Act), any notice which is required to be served on a permit holder under this Act may be served by sending the notice by post to the last address notified under subsection (1).
+(2) Without limiting [sections 352](69-resource-management-act-1991.md#DLM239099) and [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991 (as applied by [section 96](#DLM246790) of this Act), any notice which is required to be served on a permit holder under this Act may be served by sending the notice by post to the last address notified under subsection (1).
 
 (3) Every permit participant must give written notice to the chief executive of an address (which may be an email address) and telephone number at which the permit participant can be contacted.
 
@@ -6037,7 +6037,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 - Section 95(1): amended, on 24 May 2013, by [section 47(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 95(1): amended, on 24 May 2013, by [section 47(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 95(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 95(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 95(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 95(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 95(3): inserted, on 24 May 2013, by [section 47(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 95(4): inserted, on 24 May 2013, by [section 47(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081559) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -6048,11 +6048,11 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 #### 96 Service of documents, etc
 
-[Sections 742](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [744](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, with the necessary modifications, shall apply in respect of the service of documents and of notices and consents in relation to Maori land under this Act.
+[Sections 352](69-resource-management-act-1991.md#DLM239099) and [353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991, with the necessary modifications, shall apply in respect of the service of documents and of notices and consents in relation to Maori land under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 96: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 96: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -7757,7 +7757,7 @@ This subpart applies to existing privileges in replacement of all provisions con
 (1) Except as otherwise provided in the rest of this clause and subpart, each existing privilege continues to have effect after the commencement of the Amendment Act as if—
 
 - (a) the Act that applied to the privilege before the commencement of the principal Act continues in force; and
-- (b) the holder of the privilege continues to have the same statutory rights as the holder would have had if the principal Act and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) had not been enacted (except that if any consent in respect of the privilege would, but for this subclause, be required and need to be sought under the Natural and Built Environment Act 2023, then the Natural and Built Environment Act 2023 does apply); and
+- (b) the holder of the privilege continues to have the same statutory rights as the holder would have had if the principal Act and the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264) had not been enacted (except that if any consent in respect of the privilege would, but for this subclause, be required and need to be sought under the Resource Management Act 1991, then the Resource Management Act 1991 does apply); and
 - (c) subject to [clause 15](#DLM5239337), the holder of the privilege continues to have the same statutory obligations as the holder would have had if the principal Act had not been enacted; and
 - (d) every person having any function, power, or duty relating to the administration of the Act that applied to the privilege before that date continues to have those functions, powers, and duties; and
 - (e) the Environment Court and any other body having any function, power, or duty connected with the determination of any dispute under the Act which applied to the privilege before that date continued to have those functions, powers, and duties; and
@@ -7778,7 +7778,7 @@ This subpart applies to existing privileges in replacement of all provisions con
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 12(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 12(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 clause 12(2A): inserted, on 19 February 2019, by [section 20(2)](../2019/2-crown-minerals-amendment-act-2019.md#LMS30948) of the Crown Minerals Amendment Act 2019 (2019 No 2).
 
 </details>
@@ -7813,14 +7813,14 @@ This subpart applies to existing privileges in replacement of all provisions con
 
 <a id="DLM5239337"></a>
 
-#### 15 Administration of existing privileges in respect of Natural and Built Environment Act 2023 and Health and Safety at Work Act 2015 matters
+#### 15 Administration of existing privileges in respect of Resource Management Act 1991 and Health and Safety at Work Act 2015 matters
 
 (1) Subject to [clause 16](#DLM5239338), the functions, powers, and duties—
 
 - (a) that, before the commencement of the principal Act, would have been exercisable or performable by the Minister of Energy in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
-- (b) that concern matters that are within the functions of a local authority under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023—
+- (b) that concern matters that are within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991—
 
-are exercisable or performable by the appropriate consent authority and the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) relating to the existing privilege, with all necessary modifications, apply accordingly.
+are exercisable or performable by the appropriate consent authority and the provisions of the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264) relating to the existing privilege, with all necessary modifications, apply accordingly.
 
 (2) Where there is doubt as to which person is responsible for exercising or performing a particular function, power, or duty, and that doubt cannot be resolved by agreement between those persons, any such person may apply to the Environment Court for an order determining the matter, and the court may grant such an order on such conditions as it thinks fit.
 
@@ -7830,7 +7830,7 @@ are exercisable or performable by the appropriate consent authority and the prov
 
 (5) A failure to comply with subclause (3) or (4) does not invalidate any variation or enforcement action.
 
-(6) A local authority has, for the purposes of exercising or performing its functions, powers, and duties in relation to an existing privilege under this section, all of the powers conferred on an enforcement officer by [section 727](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(6) A local authority has, for the purposes of exercising or performing its functions, powers, and duties in relation to an existing privilege under this section, all of the powers conferred on an enforcement officer by [section 332](69-resource-management-act-1991.md#DLM239020) of the Resource Management Act 1991.
 
 (7) Despite [clause 12(1)(d)](#DLM5239334) or [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992,—
 
@@ -7842,7 +7842,7 @@ are exercisable or performable by the appropriate consent authority and the prov
 (8) Despite [clause 12(1)(d)](#DLM5239334), the functions, powers, and duties—
 
 - (a) that before the commencement of the principal Act would have been exercisable or performable by an Inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
-- (b) that concern matters that are not within the functions of a local authority under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 or the regulator or an inspector under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001)—
+- (b) that concern matters that are not within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991 or the regulator or an inspector under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001)—
 
 are exercisable or performable by the chief executive, and the provisions of the Act relating to the existing privilege apply accordingly, with any necessary modifications.
 
@@ -7850,13 +7850,13 @@ are exercisable or performable by the chief executive, and the provisions of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 15 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 15 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 clause 15 heading: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
-- Schedule 1 clause 15(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 1 clause 15(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Schedule 1 clause 15(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 15(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1 clause 15(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Schedule 1 clause 15(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 clause 15(7): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
-- Schedule 1 clause 15(8)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 15(8)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 clause 15(8)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
@@ -7877,7 +7877,7 @@ are exercisable or performable by the chief executive, and the provisions of the
 
 (4) A copy of the notice of appeal must be served on the regional council and on the chief executive either before or immediately after it is lodged with the Environment Court.
 
-(5) Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(5) Subject to subclauses (6) and (7), for the purposes of an appeal under this clause, the Environment Court has all the powers, duties, functions, immunities, and discretions conferred on it under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264).
 
 (6) In hearing an appeal under this clause, the Environment Court must have regard to—
 
@@ -7894,7 +7894,7 @@ are exercisable or performable by the chief executive, and the provisions of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 16(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 16(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8555,9 +8555,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094) (2023 No 53)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+[Crown Minerals Amendment Act 2023](../2023/53-crown-minerals-amendment-act-2023.md#LMS788094) (2023 No 53)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
