@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 24 August 2004
 
@@ -412,8 +412,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
   - (i) a building that is included on the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
   - (ii) a building that is included on the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014; or
   - (iii) a place, or part of a place, that is subject to a heritage covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 and is registered under [section 41](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005556) of that Act; or
-  - (iv) a place, or part of a place, that is subject to a heritage protection order within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; or
-  - (v) a place, or part of a place, that is included in a schedule of a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) because of its heritage value:
+  - (iv) a place, or part of a place, that is subject to a heritage order within the meaning of [section 187](../1991/69-resource-management-act-1991.md#DLM236705) of the Resource Management Act 1991; or
+  - (v) a place, or part of a place, that is included in a schedule of a district plan because of its heritage value:
 - (b) elsewhere in this Act, a building referred to in paragraph (a)(i) or (ii)
 
 **heritage dam** means a dam that is included on—
@@ -685,7 +685,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) means a city council or district council named in [Part 2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the Local Government Act 2002; and,—
   - (i) in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
-  - (ii) in relation to any part of a coastal marine area (within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
+  - (ii) in relation to any part of a coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
 - (b) includes the Minister of Conservation or the Minister of Local Government, as the case may be, in any case in which the Minister of Conservation or the Minister of Local Government is the territorial authority under [section 22](../2002/84-local-government-act-2002.md#DLM171830) of the Local Government Act 2002
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to—
@@ -757,8 +757,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **falsework** paragraph (a): amended, on 7 September 2022, by [section 6(5)](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS307751) of the Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21).
 - Section 7(1) **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 7(1) **heritage building**: replaced, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
-- Section 7(1) **heritage building** paragraph (a)(iv): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(1) **heritage building** paragraph (a)(v): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1) **heritage building** paragraph (a)(iv): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1) **heritage building** paragraph (a)(v): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **heritage dam**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7(1) **high potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **high seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -818,7 +818,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **specified system** paragraph (a)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(1) **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
-- Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1) **territorial authority** paragraph (a)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -994,7 +994,7 @@ In this Act, **building** does not include—
 
 - (a) that is a continuous area of land; and
 - (b) whose boundaries are shown on a survey plan, whether or not as a subdivision—
-  - (i) approved by way of a subdivision consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+  - (i) approved by way of a subdivision consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
   - (ii) allowed or granted under any other Act; and
 - (c) that is—
   - (i) subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and comprised in 1 record of title or for which 1 record of title could be issued under that Act; or
@@ -1002,16 +1002,16 @@ In this Act, **building** does not include—
 
 (2) For the purposes of subsection (1), an allotment is taken—
 
-- (a) to be a continuous area of land even if part of it is physically separated from any other part by a road or in any other manner, unless the division of the allotment into those parts has been allowed by a subdivision consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or a subdivision approval under any former enactment relating to the subdivision of land:
+- (a) to be a continuous area of land even if part of it is physically separated from any other part by a road or in any other manner, unless the division of the allotment into those parts has been allowed by a subdivision consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or a subdivision approval under any former enactment relating to the subdivision of land:
 - (b) to include the balance of any land from which any allotment is being or has been subdivided.
 
 1991 No 150 s 4
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1)(b)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10(1)(b)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 10(1)(c)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 10(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2071,7 +2071,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 - (a) is likely to be relevant to the design and construction or alteration of the building or proposed building; and
 - (b) is known to the territorial authority; and
-- (c) is not apparent from the plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+- (c) is not apparent from the district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 1991 No 150 s 31(2)–(4)
 
@@ -2082,7 +2082,7 @@ An owner may apply to a territorial authority for a project information memorand
 - Section 35(1)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(1)(i): inserted, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
-- Section 35(2) **special feature of the land concerned** paragraph (c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 35(2) **special feature of the land concerned** paragraph (c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2111,7 +2111,7 @@ An owner may apply to a territorial authority for a project information memorand
 
 (1) This section applies if a territorial authority considers that—
 
-- (a) a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) has not yet been obtained; and
+- (a) a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has not yet been obtained; and
 - (b) the resource consent will or may materially affect building work to which a project information memorandum or an application for a building consent relates.
 
 (2) The territorial authority must issue a certificate, in the prescribed form, to the effect that until the resource consent has been obtained—
@@ -2129,7 +2129,7 @@ An owner may apply to a territorial authority for a project information memorand
 <details><summary>Amendment history</summary>
 
 - Section 37 heading: replaced, on 1 February 2010, by [section 13(1)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
-- Section 37(1)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 37(1)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 37(1)(b): amended, on 1 February 2010, by [section 13(2)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(2): amended, on 1 February 2010, by [section 13(3)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
 - Section 37(3): inserted, on 1 February 2010, by [section 13(4)](../2009/25-building-amendment-act-2009.md#DLM1524742) of the Building Amendment Act 2009 (2009 No 25).
@@ -4299,7 +4299,7 @@ An owner of a building must not change the use of the building,—
 
 #### 116A Code compliance requirements: subdivision
 
-A territorial authority must not issue a certificate under [section 589](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 for the purpose of giving effect to a subdivision affecting a building or part of a building unless satisfied, on reasonable grounds, that the building—
+A territorial authority must not issue a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 for the purpose of giving effect to a subdivision affecting a building or part of a building unless satisfied, on reasonable grounds, that the building—
 
 - (a) will comply, as nearly as is reasonably practicable, with every provision of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) that relates to the following matters:
   - (i) means of escape from fire:
@@ -4312,7 +4312,7 @@ A territorial authority must not issue a certificate under [section 589](https:/
 <details><summary>Amendment history</summary>
 
 - Section 116A: inserted, on 14 April 2005, by [section 14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
-- Section 116A: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 116A: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 116A(a): amended, on 28 November 2013, by [section 25(1)](../2013/100-building-amendment-act-2013.md#DLM4818926) of the Building Amendment Act 2013 (2013 No 100).
 - Section 116A(b): replaced, on 28 November 2013, by [section 25(2)](../2013/100-building-amendment-act-2013.md#DLM4818926) of the Building Amendment Act 2013 (2013 No 100).
 
@@ -6496,7 +6496,7 @@ A building that is not a heritage building has been damaged by an earthquake. Th
 - (d) state why the works are required; and
 - (e) specify when the works must be completed; and
 - (f) state that, if the works are carried out without a building consent, in reliance on [section 41(1)(cb)](#DLM306377), the owner must apply for a certificate of acceptance after completing the works, in accordance with [section 42](#DLM306378); and
-- (g) state that resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is not required for the works (*see* [section 133BY](#LMS297725)).
+- (g) state that resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is not required for the works (*see* [section 133BY](#LMS297725)).
 
 (5) The owner of a building must carry out works that are directed under subsection (2)(b) at the owner’s expense.
 
@@ -6532,7 +6532,7 @@ A building that is not a heritage building has been damaged by an earthquake. Th
 <details><summary>Amendment history</summary>
 
 - Section 133BW: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
-- Section 133BW(4)(g): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133BW(4)(g): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6597,12 +6597,12 @@ A building that is not a heritage building has been damaged by an earthquake. Ur
 
 #### 133BY Resource consent not required for certain works
 
-Resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) is not required for works that are carried out under [section 133BS](#LMS297718), [133BV](#LMS297722), or [133BW](#LMS297723).
+Resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is not required for works that are carried out under [section 133BS](#LMS297718), [133BV](#LMS297722), or [133BW](#LMS297723).
 
 <details><summary>Amendment history</summary>
 
 - Section 133BY: inserted, on 17 December 2019, by [section 12](../2019/27-building-amendment-act-2019.md#LMS73728) of the Building Amendment Act 2019 (2019 No 27).
-- Section 133BY: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 133BY: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8001,7 +8001,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, affected, and insanitary buildings):
 - (fa) any power of decision of a territorial authority under [subpart 6A](#DLM7333519) of Part 2, other than a power of decision under [section 133AS](#DLM7333526) (territorial authority may carry out seismic work):
 - (g) a certificate for public use under [section 363A](#DLM309001):
-- (h) a certificate under [section 589](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+- (h) a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991.
 
 (4) Subsection (1)(b) applies to any power of decision under this Act of a regional authority in respect of a dam.
 
@@ -8027,7 +8027,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 177(3)(f): amended, on 1 July 2017, by [section 29(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 177(3)(fa): inserted, on 1 July 2017, by [section 29(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
-- Section 177(3)(h): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 177(3)(h): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 177(4A): inserted, on 17 December 2019, by [section 17(2)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
 - Section 177(6): inserted, on 17 December 2019, by [section 17(3)](../2019/27-building-amendment-act-2019.md#LMS73733) of the Building Amendment Act 2019 (2019 No 27).
 
@@ -9452,7 +9452,7 @@ A person who wilfully obstructs, hinders, or resists the investigation of a buil
 
 #### 212 Territorial authority must act as building consent authority for its district
 
-(1) A territorial authority must perform the functions of a building consent authority within its district, and for any coastal marine area (within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) adjacent to its district that is not within the district of another territorial authority, in relation to—
+(1) A territorial authority must perform the functions of a building consent authority within its district, and for any coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) adjacent to its district that is not within the district of another territorial authority, in relation to—
 
 - (a) any application for a building consent made to the territorial authority; and
 - (b) any building consent granted under that application.
@@ -9469,7 +9469,7 @@ A person who wilfully obstructs, hinders, or resists the investigation of a buil
 <details><summary>Amendment history</summary>
 
 - Section 212 heading: amended, on 14 April 2005, by [section 17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
-- Section 212(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 212(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 212(1): amended, on 14 April 2005, by [section 17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(3): replaced, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
 - Section 212(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -17205,14 +17205,14 @@ In this schedule, unless the context otherwise requires,—
 
 **Acceptable Solution B1/AS1** means Acceptable Solution B1/AS1 as set out in the Acceptable Solution for New Zealand Building Code Clause B1 Structure, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 28 November 2019
 
-**rural zone**, in relation to building work, means any zone or area (other than a rural residential area) that, in the plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning
+**rural zone**, in relation to building work, means any zone or area (other than a rural residential area) that, in the district plan of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning
 
 **Verification Method B1/VM1** means Verification Method B1/VM1 as set out in the Verification Method for New Zealand Building Code Clause B1 Structure, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 28 November 2019.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1AA: inserted, on 31 August 2020, by [clause 4](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375344) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
-- Schedule 1 clause 1AA **rural zone**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 1AA **rural zone**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -17915,11 +17915,11 @@ Building work in connection with any plinth or similar foundation if the plinth 
 - (a) the wall retains not more than 3 metres depth of ground; and
 - (b) the distance between the wall and any legal boundary or existing building is at least the height of the wall.
 
-(2) In subclause (1), **rural zone** means any zone or area (other than a rural residential area) that, in the plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning.
+(2) In subclause (1), **rural zone** means any zone or area (other than a rural residential area) that, in the district plan of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 41(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 clause 41(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -18872,7 +18872,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
