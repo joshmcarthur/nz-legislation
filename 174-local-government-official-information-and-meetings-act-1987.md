@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 17 July 1987
 
@@ -238,7 +238,7 @@ Good reason for withholding official information exists, for the purpose of [sec
 - (b) protect information where the making available of the information—
   - (i) would disclose a trade secret; or
   - (ii) would be likely unreasonably to prejudice the commercial position of the person who supplied or who is the subject of the information; or
-- (ba) in the case only of an application for a resource consent, or water conservation order, or a requirement for a designation or heritage protection order, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), to avoid serious offence to tikanga Maori, or to avoid the disclosure of the location of waahi tapu; or
+- (ba) in the case only of an application for a resource consent, or water conservation order, or a requirement for a designation or heritage order, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), to avoid serious offence to tikanga Maori, or to avoid the disclosure of the location of waahi tapu; or
 - (c) protect information which is subject to an obligation of confidence or which any person has been or could be compelled to provide under the authority of any enactment, where the making available of the information—
   - (i) would be likely to prejudice the supply of similar information, or information from the same source, and it is in the public interest that such information should continue to be supplied; or
   - (ii) would be likely otherwise to damage the public interest; or
@@ -257,7 +257,7 @@ Good reason for withholding official information exists, for the purpose of [sec
 <details><summary>Amendment history</summary>
 
 - Section 7(2)(ba): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 7(2)(ba): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(2)(ba): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(2)(f)(i): amended, on 27 July 2023, by [section 12](../2023/41-local-government-official-information-and-meetings-amendment-act-2023.md#LMS826028) of the Local Government Official Information and Meetings Amendment Act 2023 (2023 No 41).
 
 </details>
@@ -1220,7 +1220,10 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 **minutes**, in relation to any meeting of any local authority, means any minutes or other record of the proceedings of any such meeting.
 
-(1A) Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry or special tribunal given authority to conduct hearings under [section 367](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [clause 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023, is limited to any hearing that the board or tribunal holds under either of those provisions of that Act.
+(1A) Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry, special tribunal, or freshwater hearings panel given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991, is limited to any hearing that—
+
+- (a) the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of the Resource Management Act 1991; and
+- (b) the freshwater hearings panel holds under [clause 39](../1991/69-resource-management-act-1991.md#DLM7239172) of Schedule 1 of that Act.
 
 (2) For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
@@ -1228,7 +1231,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 - Section 45(1) **meeting**: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) **meeting** paragraph (a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 45(1A): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45(1A): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 
 </details>
@@ -1239,15 +1242,17 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 The only provisions of this Part that apply to the following local authorities are [sections 48](#DLM123095) and [53](#DLM123608):
 
-- (a) a board of inquiry given authority to conduct hearings under [clause 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023; and
-- (b) a special tribunal given authority to conduct hearings under [section 367](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (a) a board of inquiry given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991; and
+- (b) a special tribunal given authority to conduct hearings under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991; and
+- (c) a freshwater hearings panel given authority to conduct hearings under [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991.
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, on 4 September 2013, by [section 5](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464210) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
-- Section 45A(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 45A(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45A(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 45A(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 45A(c): inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 45A(c): repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 
 </details>
@@ -1671,7 +1676,7 @@ Airport authorities (other than airport companies (as defined in [section 2](../
 
 Community boards
 
-Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under [section 367](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [650](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), [653](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or [655](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [clause 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023
+Community boards, boards of inquiry, freshwater hearings panels, public bodies, special tribunals, or any person given authority to conduct hearings under [section 33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) or [clause 58](../1991/69-resource-management-act-1991.md#DLM7239191) of Schedule 1 of the Resource Management Act 1991
 
 Irrigation boards
 
@@ -1683,13 +1688,11 @@ Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
-Regional planning committees established under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) with functions set out in [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act
-
 Territorial authorities within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 Part 1: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 1: amended, on 1 July 2020, by [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 1 Part 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -2110,11 +2113,11 @@ In this schedule, **amendment Act** means the [Local Government Official Informa
 
 #### 2 Application of amendments to boards of inquiry and special tribunals
 
-The amendments made by the amendment Act apply to a board of inquiry appointed under [clause 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023, or to a special tribunal appointed under [section 367](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, whether appointed before or after the commencement of the amendments.
+The amendments made by the amendment Act apply to a board of inquiry appointed under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991, or to a special tribunal appointed under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of that Act, whether appointed before or after the commencement of the amendments.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 2: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 6 clause 2: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2135,6 +2138,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
