@@ -9,9 +9,9 @@ assent: "1989-10-25"
 
 # Crown Forest Assets Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 25 October 1989
 
@@ -44,7 +44,7 @@ An Act to provide for—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **Crown forest land** means all land that immediately before the commencement of [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986, was State forest land under the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), Crown land, and other lands of the Crown, being land or lands shown as being allocated to New Zealand Forestry Corporation Limited on record plans—
 
@@ -97,6 +97,7 @@ but does not include contracts that are not capable of assignment by the Crown a
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Crown**: editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **drainage works**: inserted (with effect on 25 October 1989), on 19 December 1995, by [section 2](../1995/94-crown-forest-assets-amendment-act-1995.md#DLM372881) of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
 - Section 2(1) **erosion works**: inserted (with effect on 25 October 1989), on 19 December 1995, by [section 2](../1995/94-crown-forest-assets-amendment-act-1995.md#DLM372881) of the Crown Forest Assets Amendment Act 1995 (1995 No 94).
 
@@ -658,14 +659,14 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 #### 33 Application of other Acts
 
-(1) None of the following constitutes a subdivision of land for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023—
+(1) None of the following constitutes a subdivision of land for the purposes of [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991—
 
 - (a) the grant of a Crown forestry licence:
 - (b) the termination of a Crown forestry licence or the termination of a Crown forestry licence in respect of part of the licensed land:
 - (c) the surrender or rescission of a Crown forestry licence:
 - (d) the transfer of any Crown forestry asset.
 
-(2) The taking of possession of any land pursuant to [section 17(4)(c)(iv)](#DLM192331) is not a subdivision of land for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) The taking of possession of any land pursuant to [section 17(4)(c)(iv)](#DLM192331) is not a subdivision of land for the purposes of [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
 
 (3) A right of access granted or reserved by, or created as ancillary to, a Crown forestry licence shall be deemed not to be the grant of a right of way under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974.
 
@@ -673,9 +674,9 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 33(1): amended, on 23 July 1993, by section 2(a) of the Crown Forest Assets Amendment Act 1993 (1993 No 78).
-- Section 33(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 33(2): amended, on 23 July 1993, by section 2(b) of the Crown Forest Assets Amendment Act 1993 (1993 No 78).
 
 </details>
@@ -979,7 +980,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 11](../2022/75-statutes-amendment-act-2022.md#LMS600082)
 
