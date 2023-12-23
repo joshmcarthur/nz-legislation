@@ -10,9 +10,9 @@ gazetted: "1983-12-21"
 
 # Freshwater Fish Farming Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/278/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 David Beattie, Governor-General
 
@@ -142,18 +142,18 @@ Except with the consent of the Minister of Conservation, no licence shall be iss
 
 <a id="DLM94108"></a>
 
-#### 5 Applicant to obtain right to take or discharge water required by Natural and Built Environment Act 2023
+#### 5 Applicant to obtain right to take or discharge water required by Resource Management Act 1991
 
-(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
+(1) Before any person applies for a fish-farm licence, he shall obtain under the provisions of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) any right required by that Act in respect of any water required for, or affected by, the proposed fish farm. Forthwith after making application for any such right, he shall give notice in writing thereof to the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) in whose district the proposed fish farm will be situated and each Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) into whose district water from the proposed farm may be discharged.
 
-(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
+(2) Where any person is granted any right referred to in subclause (1), the Fish and Game Council within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) may, within 21 days after public notification is made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) of the granting of that right, make written submissions to the Director-General in relation to the application for a fish-farm licence.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5 heading: replaced, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Regulation 5(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 5 heading: replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 5(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 5(1): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Regulation 5(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 5(2): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 5(2): amended, on 10 April 1990, pursuant to [section 39(1)(b)](../../../act/public/1990/31-conservation-law-reform-act-1990.md#DLM208752) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -233,11 +233,11 @@ provided that before determining any application for a licence, the Minister sha
 
 #### 9 Conditions as to discharge of effluents
 
-Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
+Without limiting the provisions of [regulation 8(4)](#DLM94112), the Minister shall, where practicable, make it a condition of every fish-farm licence that, subject to compliance by the licensee with any requirements of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and with the terms of any right granted under that Act to the licensee, all effluents from the fish farm shall, after being treated as mentioned in paragraph (b) of regulation 8(3), be discharged into the sea or into estuarine waters or, where that is not practicable, shall be further treated and disposed of in a manner specified by the Minister.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 9: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -735,7 +735,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
