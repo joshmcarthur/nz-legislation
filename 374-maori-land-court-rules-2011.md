@@ -10,9 +10,9 @@ gazetted: "2011-10-13"
 
 # Māori Land Court Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Jerry Mateparae, Governor-General
 
@@ -7560,7 +7560,7 @@ Name(s) of applicant(s):
 
   If **yes**, specify the certificate of title:
 
-- (5) Is this partition intended to be a hapū partition in terms of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)? Yes/No\*
+- (5) Is this partition intended to be a hapū partition in terms of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)? Yes/No\*
 
   |  |
   | --- |
@@ -7636,7 +7636,7 @@ Address:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 39: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule form 39: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8830,7 +8830,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
