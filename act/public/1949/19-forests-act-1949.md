@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 11 October 1949
 
@@ -3537,12 +3537,12 @@ the Secretary may issue a certificate to the Registrar-General of Land or the ap
 
 #### 67L Plan not to constitute subdivision
 
-The approval or registration of a sustainable forest management plan shall not constitute a subdivision of land for the purposes of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+The approval or registration of a sustainable forest management plan shall not constitute a subdivision of land for the purposes of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
 - Section 67L: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
-- Section 67L: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67L: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3648,14 +3648,14 @@ The representative area that may be set aside and accordingly be unavailable for
 - (a) the decision is to approve a beech coupe size exceeding 0.5 hectares; or
 - (b) the decision is the granting of an exemption under [section 67J(2)](#DLM256645) in respect of beech coupe size provisions in a sustainable forest management plan.
 
-(3) For the purposes of this section, [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 shall apply, with the necessary modifications, as if the decision appealed against were a resource consent under that Act.
+(3) For the purposes of this section, [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991 shall apply, with the necessary modifications, as if the decision appealed against were a resource consent under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 67P: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67P(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 67P(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 67P(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67P(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3788,13 +3788,13 @@ Every person commits an offence who—
 
 <a id="DLM256691"></a>
 
-#### 67V Relationship with Natural and Built Environment Act 2023
+#### 67V Relationship of Part with Resource Management Act 1991
 
-Nothing in this Part derogates from the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+Nothing in this Part derogates from any provision of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 67V: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67V: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4030,7 +4030,7 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 
 (9) If a plan is deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 with respect to a forest sink covenant, the Registrar-General of Land must, if necessary, endorse, on any relevant record of title, a memorial that indicates that the boundaries of the land subject to the covenant, as defined, have been surveyed.
 
-(10) A forest sink covenant may not be treated as a subdivision of land for the purposes of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(10) A forest sink covenant may not be treated as a subdivision of land for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
@@ -4044,7 +4044,7 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 - Section 67ZD(7)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67ZD(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67ZD(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 67ZD(10): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67ZD(10): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4450,13 +4450,13 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this s
 
 <a id="DLM257161"></a>
 
-#### 67ZU Relationship with Natural and Built Environment Act 2023
+#### 67ZU Relationship of Part with Resource Management Act 1991
 
-Nothing in this Part derogates from the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+Nothing in this Part derogates from any provision of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 67ZU: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 67ZU: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4887,13 +4887,13 @@ The plan shall include—
 
 <a id="DLM257432"></a>
 
-#### 4 Plan to specify relevant requirements under Natural and Built Environment Act 2023
+#### 4 Plan to specify relevant requirements under Resource Management Act 1991
 
-The plan must specify the relevant details of all applicable plans under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+The plan must specify the relevant details of all applicable district plans and regional plans under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 clause 4: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5088,7 +5088,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
