@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity (Hazards from Trees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Dame Sian Elias, Administrator of the Government
 
@@ -361,13 +361,13 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 
 (2) An owner or occupier who gives a no-interest tree notice to a works owner may rescind the notice at any time by informing the works owner in writing that the notice is rescinded.
 
-(3) If an owner or occupier who gives a no-interest tree notice to a works owner is a local authority and the tree that is the subject of the notice is subject to clearance or pruning restrictions under a natural and built environment plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), that notice is of no effect.
+(3) If an owner or occupier who gives a no-interest tree notice to a works owner is a local authority and the tree that is the subject of the notice is subject to clearance or pruning restrictions under a district plan (as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991), that notice is of no effect.
 
 (4) If a no-interest tree notice has been rescinded or is of no effect, these regulations apply as if that notice had not been given.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(3): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 17(3): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -887,7 +887,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
