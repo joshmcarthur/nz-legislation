@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 17 December 1980
 
@@ -160,7 +160,7 @@ and **permit holder** has a corresponding meaning
 
 **plant** means any angiosperm, gymnosperm, fern or fern ally; and includes any moss, liverwort, alga, fungus, or related organism
 
-**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty; and includes any Maori land within the meaning of the Maori Affairs Act 1953
+**private land** means any land that is for the time being held in fee simple by any person other than the Sovereign; and includes any Maori land within the meaning of the Maori Affairs Act 1953
 
 **protected wildlife** means—
 
@@ -226,6 +226,7 @@ and **permit holder** has a corresponding meaning
 - Section 2 **owner**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **owner**: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2 **permit**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 2 **private land**: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **protected wildlife**: replaced, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **protected wildlife vulnerable to dogs**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **ranger**: replaced, on 2 May 1996, by section 2(2) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
@@ -343,7 +344,7 @@ This Act shall bind the Crown.
   - (i) any conservation area; or
   - (ii) *\[Repealed\]*
   - (iii) any land subject to the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) or the Tourist Hotel Corporation Act 1974; or
-  - (iv) any reserve vested in Her Majesty subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); or
+  - (iv) any reserve vested in the Sovereign subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); or
   - (v) any land acquired by the Crown for national park purposes,—
 
   shall be a national park subject to this Act:
@@ -362,7 +363,7 @@ This Act shall bind the Crown.
 
 (5) *\[Repealed\]*
 
-(6) No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), except with the consent of that body.
+(6) No foreshore shall be declared to be a park or to be added to any park, except on the joint recommendation of the Minister and the Minister of Transport, and, where the foreshore is under the control of a regional council under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), except with the consent of that body.
 
 1952 No 54 s 10(1); 1974 No 69 s 5(1)
 
@@ -370,11 +371,12 @@ This Act shall bind the Crown.
 
 - Section 7(1)(a)(i): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 7(1)(a)(ii): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 7(1)(a)(iv): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 7(2A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Section 7(3): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 7(5): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 7(6): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 7(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -403,12 +405,19 @@ This Act shall bind the Crown.
 
 (1) Where the Minister, on the recommendation of the Authority made after consultation with the appropriate Board (if any), considers that any private land, or any easement over private land, or the interest of any lessee or licensee in any land, should be acquired by the Crown for national park purposes,—
 
-- (a) the Minister may, in the name and on behalf of Her Majesty, contract for the purchase or lease of the land, easement, or interest, or accept the land, easement, or interest as a gift; or
+- (a) the Minister may, in the name and on behalf of the Sovereign, contract for the purchase or lease of the land, easement, or interest, or accept the land, easement, or interest as a gift; or
 - (b) the land, easement, or interest may be taken or otherwise acquired under the Public Works Act 1928 as for a public work under that Act.
 
-(2) All land, easements, or interests in land acquired under subsection (1) shall vest in Her Majesty for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.
+(2) All land, easements, or interests in land acquired under subsection (1) shall vest in the Sovereign for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.
 
 1952 No 54 s 13(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(a): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 9(2): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM37911"></a>
 
@@ -940,7 +949,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 
 (6) Every honorary ranger shall be appointed to hold office during the pleasure of the Minister or for such specified term as the Minister thinks fit.
 
-(7) No person appointed to be an honorary ranger shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(7) No person appointed to be an honorary ranger shall, by virtue of that appointment, be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (8) Every constable, every warranted officer appointed under subsection (1) or deemed to have been appointed by subsection (9) of [section 59](../1987/65-conservation-act-1987.md#DLM106939) of the Conservation Act 1987, and every ranger appointed under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), shall, by virtue of his office, have all the powers of a ranger under this Act.
 
@@ -949,6 +958,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 <details><summary>Amendment history</summary>
 
 - Section 40(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 40(7): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 40(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 40(8): amended, on 10 April 1990, by [section 115](../1990/31-conservation-law-reform-act-1990.md#DLM209402) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -2553,9 +2563,15 @@ shall, in the absence of proof to the contrary, be sufficient evidence that the 
 
 #### 74 Director-General may execute documents on behalf of the Crown
 
-All documents that require to be executed for the purpose of this Act by or on behalf of Her Majesty or by or on behalf of the Minister may, unless otherwise provided by this Act, be executed by the Director-General, and if so executed shall be as valid and effectual as if executed by or on behalf of Her Majesty or by or on behalf of the Minister, as the case may be.
+All documents that require to be executed for the purpose of this Act by or on behalf of the Sovereign or by or on behalf of the Minister may, unless otherwise provided by this Act, be executed by the Director-General, and if so executed shall be as valid and effectual as if executed by or on behalf of the Sovereign or by or on behalf of the Minister, as the case may be.
 
 1977 No 66 s [117](../1977/66-reserves-act-1977.md#DLM445067)
+
+<details><summary>Amendment history</summary>
+
+- Section 74: editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM38519"></a>
 
@@ -2569,7 +2585,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 #### 76 Records of title in respect of national parks
 
-(1) The  Registrar-General of Land must, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty in respect of any such land.
+(1) The  Registrar-General of Land must, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of the Sovereign in respect of any such land.
 
 (2) Subsection (1) shall not oblige any person to register any lease or licence granted under this Act.
 
@@ -2578,6 +2594,7 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 <details><summary>Amendment history</summary>
 
 - Section 76 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(1): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 76(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 76(1): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 76(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -2871,7 +2888,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 9](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504251)
 
