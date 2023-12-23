@@ -9,9 +9,9 @@ assent: "1951-12-04"
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 5 December 1951
 
@@ -932,7 +932,7 @@ provided that if the owner or occupier of such land has given notice in writing 
 
 #### 43 Removal of obstructions by owners
 
-(1) Subject to the provisions of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) and of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the carrying out within a time specified in such order (being not less than 24 hours after the service of the order) of all or any of the following works:
+(1) Subject to the provisions of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) and of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the carrying out within a time specified in such order (being not less than 24 hours after the service of the order) of all or any of the following works:
 
 - (a) the removal from any watercourse of any obstruction to the free flow of water or sewage in the watercourse:
 - (b) the construction, maintenance, renewal, or removal of, or other specified dealing with, any crossings, structures, or things of any kind whatsoever in, over, or under any watercourse, either wholly or in part:
@@ -948,7 +948,7 @@ provided that if the owner or occupier of such land has given notice in writing 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 3 August 1979, by section 3(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
-- Section 43(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 43(1): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1878,13 +1878,13 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1969, 
 
 #### 4 Surface water may be led into watercourses
 
-(1) Subject to the provisions of the Natural and Built Environment Act 2023, the Board may lead surface water into any watercourse, whether covered or open, within the district.
+(1) Subject to the provisions of the Resource Management Act 1991, the Board may lead surface water into any watercourse, whether covered or open, within the district.
 
 (2) Without limiting the provisions of section 56 of the principal Act, it is hereby declared that every person having any estate or interest in any land damaged or injuriously affected by the exercise of the powers given by subsection (1) shall be entitled to full compensation from the Board, and sections 56 and 57 of the principal Act shall apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1926,7 +1926,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
