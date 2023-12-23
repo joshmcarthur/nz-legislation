@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Other title:** Maori Land Act 1993
 
@@ -237,7 +237,7 @@ In this Act, unless the context otherwise requires,—
 - (b) Kāinga Ora–Homes and Communities:
 - (c) the Māori Trustee
 
-**subdivision consent** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and includes a certificate of compliance as defined in that Act
+**subdivision consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
 **Surveyor-General** has the meaning given by [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
 
@@ -297,7 +297,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 **State Loan Department** paragraph (b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 **State Loan Department** paragraph (c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 **subdivision consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4 **subdivision consent**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 **Surveyor-General**: replaced, on 6 February 2021, by [section 4(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155513) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **tikanga Maori**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -3687,7 +3687,7 @@ In making an order under this Part, the Judge or the court may do 1 or more of t
 
 (2) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include the interest of the freehold owner in all buildings and other fixtures attached to the land, and all things growing on the land.
 
-(3) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(3) For the purposes of this Part, a beneficial interest in Maori freehold land shall be deemed to include a leasehold interest in Maori freehold land arising from the registration of a cross lease as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 1953 No 94 ss 132A(1), 146; 1967 No 124 s 74
 
@@ -3699,7 +3699,7 @@ In making an order under this Part, the Judge or the court may do 1 or more of t
 - Section 99(1) **administrator**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 99(1) **Maori freehold land**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 99(3): added, on 1 July 1994, by [section 2](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332840) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 99(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4449,7 +4449,7 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 (6) Notwithstanding anything in this section or in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), no separate record of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
 
-(6A) Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(6A) Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 (7) In the case of an aggregation order made under [section 308](#DLM292596), the Registrar-General of Land shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by [section 148(4)](#DLM291522).
 
@@ -4469,7 +4469,7 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 - Section 123(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6A): inserted, on 1 July 1994, by [section 4](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332842) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 123(6A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 123(6A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 123(6A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7A): inserted, on 24 June 1996, by section 2(2) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
@@ -8850,30 +8850,30 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 <a id="DLM292570"></a>
 
-#### 301 Compliance with provisions of Natural and Built Environment Act 2023 relating to subdivisions
+#### 301 Compliance with provisions of Resource Management Act 1991 relating to subdivisions
 
 (1) This section applies to every partition of land by the court except for a partition into parcels to be held by owners who are members of the same hapu.
 
-(2) Subject to the provisions of this section, the court shall not partition any land to which this section applies, otherwise than in accordance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(2) Subject to the provisions of this section, the court shall not partition any land to which this section applies, otherwise than in accordance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) Without limiting subsection (2),—
 
-- (a) a partition of land shall be deemed to be a subdivision of land within the meaning of [section 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
-- (b) [sections 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [314](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (relating to appeals to the Environment Court) shall apply to any decision of a territorial authority in relation to any application for a subdivision consent that is required by this section.
+- (a) a partition of land shall be deemed to be a subdivision of land within the meaning of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991; and
+- (b) [sections 120](../1991/69-resource-management-act-1991.md#DLM234891) and [121](../1991/69-resource-management-act-1991.md#DLM234897) of the Resource Management Act 1991 (relating to appeals to the Environment Court) shall apply to any decision of a territorial authority in relation to any application for a subdivision consent that is required by this section.
 
-(4) However, [section 611](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to the subdivision (so that an esplanade reserve is not set aside and an esplanade strip is not created).
+(4) However, [section 230(3) to (5)](../1991/69-resource-management-act-1991.md#DLM237255) of the Resource Management Act 1991 does not apply to the subdivision (so that an esplanade reserve is not set aside and an esplanade strip is not created).
 
 1953 No 94 s 432(1)–(3); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
 <details><summary>Amendment history</summary>
 
-- Section 301 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 301(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 301(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 301(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 301 heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 301(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 301(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 301(3)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 301(3)(b): amended, on 1 July 2002, by [section 45](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144331) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 301(4): inserted, on 6 February 2021, by [section 65](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156534) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 301(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 301(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8881,12 +8881,12 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 #### 302 Contributions for reserve purposes
 
-(1) Notwithstanding anything in [section 301](#DLM292570) or in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), where the court partitions any land to which section 301 of this Act applies, any condition imposed by the court and requiring a contribution of land for reserve purposes or land in lieu of reserves shall only require any such land to be set aside from that part of the land that is to be alienated.
+(1) Notwithstanding anything in [section 301](#DLM292570) or in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), where the court partitions any land to which section 301 of this Act applies, any condition imposed by the court and requiring a contribution of land for reserve purposes or land in lieu of reserves shall only require any such land to be set aside from that part of the land that is to be alienated.
 
-(2) Notwithstanding anything in [section 301](#DLM292570) or in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), in relation to any partition of land to which section 301 of this Act applies,—
+(2) Notwithstanding anything in [section 301](#DLM292570) or in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in relation to any partition of land to which section 301 of this Act applies,—
 
 - (a) the court must not impose any condition requiring a contribution of land for reserve purposes or in lieu of reserves from land that is of special historical significance or spiritual or emotional association with the Maori people or any group or section of the Maori people, which includes all land that is a wahi tapu; and
-- (b) the Registrar-General of Land and Registrar of Deeds must not require, under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the deposit of a survey plan for the partition.
+- (b) the Registrar-General of Land and Registrar of Deeds must not require, under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991, the deposit of a survey plan for the partition.
 
 (3) *\[Repealed\]*
 
@@ -8894,11 +8894,11 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 <details><summary>Amendment history</summary>
 
-- Section 302(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 302(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 302(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 302(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 302(2)(a): substituted, on 1 July 2002, by [section 46(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144332) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 302(2)(b): substituted, on 1 July 2002, by [section 46(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144332) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 302(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 302(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 302(3): repealed, on 1 July 2002, by [section 46(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144332) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 
 </details>
@@ -8907,14 +8907,14 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 #### 303 Subdivision consent and conditions of subdivision consent
 
-(1) Subject to subsection (2), the court may make a partition order to which [section 301](#DLM292570) applies in respect of any land if a subdivision consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) has been obtained for the partition and the consent has not lapsed.
+(1) Subject to subsection (2), the court may make a partition order to which [section 301](#DLM292570) applies in respect of any land if a subdivision consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has been obtained for the partition and the consent has not lapsed.
 
 (2) The court must—
 
-- (a) make such orders as it considers necessary, having regard to [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, to ensure that, in respect of any conditions of the subdivision consent that have not been complied with, adequate provision is made for such compliance; and
-- (b) have regard to [sections 609 to 619](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 in respect of every partition of land to which [section 301](#DLM292570) applies.
+- (a) make such orders as it considers necessary, having regard to [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991, to ensure that, in respect of any conditions of the subdivision consent that have not been complied with, adequate provision is made for such compliance; and
+- (b) have regard to [sections 229 to 237H](../1991/69-resource-management-act-1991.md#DLM237253) of the Resource Management Act 1991 in respect of every partition of land to which [section 301](#DLM292570) applies.
 
-(3) Any land that would be required to be set apart, reserved, or vested in another person, because of subsection (2), must be set apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(3) Any land that would be required to be set apart, reserved, or vested in another person, because of subsection (2), must be set apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (4) Land to which subsection (3) applies must be treated—
 
@@ -8935,12 +8935,12 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 <details><summary>Amendment history</summary>
 
-- Section 303(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 303(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 303(2): substituted, on 1 July 2002, by [section 47(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144333) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 303(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 303(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 303(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 303(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 303(3): substituted, on 1 July 2002, by [section 47(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144333) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 303(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 303(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 303(4): substituted, on 1 July 2002, by [section 47(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144333) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 303(5): substituted, on 1 July 2002, by [section 47(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144333) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 303(8): repealed, on 1 July 2002, by [section 47(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144333) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -8959,9 +8959,9 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 (3) If an application is made to the court to confirm a sale of Maori land to which this section applies, to persons who are not members of the same hapu, the court—
 
 - (a) may, if it considers it appropriate, publicly notify the application and invite submissions from the territorial authority and any other person who is likely to be affected by the application; and
-- (b) may confirm or refuse to confirm the sale under [section 152](#DLM291543), having regard to [sections 609 to 619](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and the fact that the land has previously been partitioned without a subdivision consent being obtained under that Act.
+- (b) may confirm or refuse to confirm the sale under [section 152](#DLM291543), having regard to [sections 229 to 237H](../1991/69-resource-management-act-1991.md#DLM237253) of the Resource Management Act 1991 and the fact that the land has previously been partitioned without a subdivision consent being obtained under that Act.
 
-(4) If an application involves the sale of land to persons who are not members of the same hapu, and the court decides under subsection (3) that land is required to be set apart, reserved, or vested in another person, the court must set that land apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(4) If an application involves the sale of land to persons who are not members of the same hapu, and the court decides under subsection (3) that land is required to be set apart, reserved, or vested in another person, the court must set that land apart as a Maori reservation, for the common use and benefit of the people of New Zealand, despite anything in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (5) Land to which subsection (4) applies must be treated—
 
@@ -8981,9 +8981,9 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 - Section 304(2): amended, on 1 July 2002, by [section 48(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(3): substituted, on 1 July 2002, by [section 48(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 304(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 304(3)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 304(4): substituted, on 1 July 2002, by [section 48(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 304(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 304(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 304(5): substituted, on 1 July 2002, by [section 48(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(6): substituted, on 1 July 2002, by [section 48(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 304(7): repealed, on 1 July 2002, by [section 48(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144334) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -9591,7 +9591,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 (4) *\[Repealed\]*
 
-(5) Nothing in [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies to any transfer, exchange, or other disposition of any land required by an order of the court made under [section 326B](#DLM292851) or [326C](#DLM292855).
+(5) Nothing in [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to any transfer, exchange, or other disposition of any land required by an order of the court made under [section 326B](#DLM292851) or [326C](#DLM292855).
 
 (6) The court’s powers under this section and [sections 326A to 326C](#DLM292826) are additional to, and not limited by or subject to, [sections 315 to 317](#DLM292808).
 
@@ -9605,7 +9605,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 - Section 326D(1): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 326D(3): repealed, on 6 February 2021, by [section 71(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 326D(4): repealed, on 6 February 2021, by [section 71(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
-- Section 326D(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 326D(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 326D(5): amended, on 6 February 2021, by [section 71(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
@@ -10948,7 +10948,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Māori Purposes Act 2022 (2022 No 73): [Part 1](../2022/73-maori-purposes-act-2022.md#LMS585942)
 
