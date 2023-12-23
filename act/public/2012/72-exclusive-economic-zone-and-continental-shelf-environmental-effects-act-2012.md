@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 3 September 2012
 
@@ -258,7 +258,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 - (a) any lawfully established existing activity, whether or not authorised by or under any legislation, including rights of access, navigation, and fishing:
 - (b) any activity that may be undertaken under the authority of an existing marine consent granted under [section 62](#DLM3956214):
-- (c) any activity that may be undertaken under the authority of an existing resource consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (c) any activity that may be undertaken under the authority of an existing resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (d) the settlement of a historical claim under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
 - (e) the settlement of a contemporary claim under the Treaty of Waitangi as provided for in an Act, including the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432):
 - (f) a protected customary right or customary marine title recognised under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)
@@ -415,9 +415,9 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
-(2) The following terms have the same meanings as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+(2) The following terms have the same meanings as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
 
-- (a) **indigenous biodiversity**:
+- (a) **biological diversity**:
 - (b) **iwi authority**:
 - (c) **region**:
 - (d) **tikanga Māori**.
@@ -433,7 +433,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **EEZ policy statement**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **emergency dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **existing interest** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 4(1) **existing interest** paragraph (c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1) **existing interest** paragraph (c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) **harmful substance**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **incinerate at sea**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **London Convention**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -471,8 +471,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **waste or other matter**: replaced, on 31 October 2015, by [section 5(6)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
-- Section 4(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 4(2)(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(2)(a): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -503,7 +503,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 #### 7 Meaning of marine management regime
 
-(1) In this Act, unless the context otherwise requires, **marine management regime** includes the regulations, rules, policies, and regional spatial strategies made and the functions, duties, and powers conferred under an Act that applies to any 1 or more of the following:
+(1) In this Act, unless the context otherwise requires, **marine management regime** includes the regulations, rules, and policies made and the functions, duties, and powers conferred under an Act that applies to any 1 or more of the following:
 
 - (a) territorial sea:
 - (b) exclusive economic zone:
@@ -523,20 +523,20 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (i) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
 - (j) [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837):
 - (k) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-- (l) [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
-- (la) [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md):
+- (l) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (la) *\[Repealed\]*
 - (m) [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802):
 - (n) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
-(3) In subsection (1), **regional spatial strategy** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 7(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(2)(ga): inserted, on 8 August 2014, by [section 30](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
-- Section 7(2)(l): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(2)(la): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
-- Section 7(3): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 7(2)(l): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(2)(la): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(3): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1758,7 +1758,7 @@ To avoid doubt,—
   - (i) the effects of activities that are not regulated under this Act; and
   - (ii) effects that may occur in New Zealand or in the waters above or beyond the continental shelf beyond the outer limits of the exclusive economic zone; and
 - (c) the effects on human health that may arise from effects on the environment; and
-- (d) the importance of protecting the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
+- (d) the importance of protecting the biological diversity and integrity of marine species, ecosystems, and processes; and
 - (e) the importance of protecting rare and vulnerable ecosystems and the habitats of threatened species; and
 - (f) New Zealand's international obligations; and
 - (g) the economic benefit to New Zealand of an activity; and
@@ -1771,7 +1771,7 @@ To avoid doubt,—
 <details><summary>Amendment history</summary>
 
 - Section 33 heading: amended, on 28 February 2014, by [section 18(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644719) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 33(3)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 33(3)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 33(3)(k): amended, on 28 February 2014, by [section 18(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644719) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -2131,7 +2131,7 @@ An EEZ policy statement may incorporate material by reference under [sections 15
 - (b) describe the current state of the area where it is proposed that the activity will be undertaken and the environment surrounding the area; and
 - (c) identify persons whose existing interests are likely to be adversely affected by the activity; and
 - (d) identify the effects of the activity on the environment and existing interests (including cumulative effects and effects that may occur in New Zealand or in the sea above or beyond the continental shelf beyond the outer limits of the exclusive economic zone); and
-- (e) identify the effects of the activity on the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
+- (e) identify the effects of the activity on the biological diversity and integrity of marine species, ecosystems, and processes; and
 - (f) identify the effects of the activity on rare and vulnerable ecosystems and habitats of threatened species; and
 - (g) describe any consultation undertaken with persons described in paragraph (c) and specify those persons who have given written approval to the activity; and
 - (h) include copies of any written approvals to the activity; and
@@ -2158,7 +2158,7 @@ An EEZ policy statement may incorporate material by reference under [sections 15
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 39(1)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 39(1)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2748,7 +2748,7 @@ As soon as is reasonably practicable after the closing date for submissions, the
   - (i) the effects of activities that are not regulated under this Act; and
   - (ii) effects that may occur in New Zealand or in the waters above or beyond the continental shelf beyond the outer limits of the exclusive economic zone; and
 - (c) the effects on human health that may arise from effects on the environment; and
-- (d) the importance of protecting the indigenous biodiversity and integrity of marine species, ecosystems, and processes; and
+- (d) the importance of protecting the biological diversity and integrity of marine species, ecosystems, and processes; and
 - (e) the importance of protecting rare and vulnerable ecosystems and the habitats of threatened species; and
 - (f) the economic benefit to New Zealand of allowing the application; and
 - (g) the efficient use and development of natural resources; and
@@ -2796,7 +2796,7 @@ As soon as is reasonably practicable after the closing date for submissions, the
 - Section 59 heading: amended, on 1 June 2017, by [section 229(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(1): amended, on 1 June 2017, by [section 229(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2): amended, on 1 June 2017, by [section 229(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 59(2)(d): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59(2)(d): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59(2)(k): amended, on 1 June 2017, by [section 229(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2)(l): amended, on 1 June 2017, by [section 229(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 59(2)(m): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -3617,13 +3617,13 @@ A marine consent authority may issue an amended consent to correct minor omissio
 
 In this subpart, unless the context otherwise requires,—
 
-**assessment of environmental effects** means the assessment of effects on the environment required by [section 239(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**assessment of environmental effects** means the assessment of effects on the environment required by [section 88(2)(b)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991
 
-**coastal marine area** has the meaning given to it by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**coastal marine area** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **cross-boundary activity** means an activity that is carried out partly in the exclusive economic zone or in or on the continental shelf and partly in New Zealand
 
-**joint application for consent** or **joint application** means an application that comprises both an application for a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and an application for a marine consent under this Act
+**joint application for consent** or **joint application** means an application that comprises both an application for a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and an application for a marine consent under this Act
 
 **processing**, in relation to an application, means processing—
 
@@ -3635,22 +3635,22 @@ In this subpart, unless the context otherwise requires,—
 - (a) the resource consent authority responsible for a district or region in which part of a cross-boundary activity is or is intended to be undertaken; or
 - (b) the Minister of Conservation, in relation to the coastal marine areas of the Kermadec Islands, the Snares Islands, the Bounty Islands, the Antipodes Islands, the Auckland Islands, Campbell Island, and the islands adjacent to Campbell Island
 
-**resource consent** has the meaning given to it by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**resource consent** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**resource consent authority** means a consent authority as that term is defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+**resource consent authority** means a consent authority as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 88 **assessment of environmental effects**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 88 **coastal marine area**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88 **assessment of environmental effects**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 88 **coastal marine area**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 88 **consent authority**: repealed, on 1 June 2017, by [section 250(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 88 **joint application for consent** or **joint application**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88 **joint application for consent** or **joint application**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 88 **processing**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88 **relevant consent authority**: repealed, on 1 June 2017, by [section 250(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88 **relevant resource consent authority**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 88 **resource consent**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88 **resource consent**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 88 **resource consent authority**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 88 **resource consent authority**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 88 **resource consent authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3675,12 +3675,12 @@ A person who intends to undertake a cross-boundary activity may—
 
 - (a) prepare a joint application for consent that complies with the requirements of—
   - (i) this Act and any regulations in relation to the part of the activity that relates to the exclusive economic zone or the continental shelf; and
-  - (ii) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and any regulations, the National Planning Framework, or plans made under that Act; or
+  - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and any regulations, national environmental standards, or regional or district plans made under that Act, in relation to the part of the activity that relates to New Zealand; or
 - (b) apply for a marine consent and a resource consent for a cross-boundary activity separately, whether concurrently or at different times.
 
 <details><summary>Amendment history</summary>
 
-- Section 90(a)(ii): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 90(a)(ii): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3695,16 +3695,16 @@ A person who intends to undertake a cross-boundary activity may—
 
 (2) *\[Repealed\]*
 
-(3) The joint application must include an assessment of effects that complies with [section 239(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 and [section 39](#DLM3956190) of this Act.
+(3) The joint application must include an assessment of effects that complies with [section 88(2)(b)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 and [section 39](#DLM3956190) of this Act.
 
-(4) The joint application may specify that the application for resource consent is lodged with the EPA under [clause 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023.
+(4) The joint application may specify that the application for resource consent is lodged with the EPA under [section 145](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Section 91(1): replaced, on 1 June 2017, by [section 251](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669658) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 91(2): repealed, on 1 June 2017, by [section 251](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669658) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 91(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 91(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 91(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 91(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3764,12 +3764,12 @@ A person who intends to undertake a cross-boundary activity may—
 
 (4) The EPA must cease processing a joint application for consent if—
 
-- (a) the Minister for the Environment or the Minister of Conservation (in relation to a proposal of national significance) directs that the application for a resource consent be referred to the Environment Court for decision under [clause 55(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [63(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023; or
-- (b) the relevant consent authority agrees to the applicant's request made under [section 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 to allow the application to be determined by the Environment Court.
+- (a) the Minister for the Environment or the Minister of Conservation (in relation to a proposal of national significance) directs that the application for a resource consent be referred to the Environment Court for decision under [section 142(2)(b)](../1991/69-resource-management-act-1991.md#DLM235402) or [147(1)(b)](../1991/69-resource-management-act-1991.md#DLM235413) of the Resource Management Act 1991; or
+- (b) the relevant consent authority agrees to the applicant's request made under [section 87D](../1991/69-resource-management-act-1991.md#DLM2414715) of the Resource Management Act 1991 to allow the application to be determined by the Environment Court.
 
-(5) In the case described in subsection (4)(a), [clause 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023 applies to the application for resource consent.
+(5) In the case described in subsection (4)(a), [section 149T](../1991/69-resource-management-act-1991.md#DLM2417789) of the Resource Management Act 1991 applies to the application for resource consent.
 
-(6) In the case described in subsection (4)(b), [sections 235(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [236 to 238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to the application for resource consent.
+(6) In the case described in subsection (4)(b), [sections 87F(2) to (5)](../1991/69-resource-management-act-1991.md#DLM2414717) and [87G to 87I](../1991/69-resource-management-act-1991.md#DLM2414718) of the Resource Management Act 1991 apply to the application for resource consent.
 
 (7) In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under [subpart 2A](#DLM7285152).
 
@@ -3779,10 +3779,10 @@ A person who intends to undertake a cross-boundary activity may—
 - Section 94(1): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 94(2): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 94(3): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 94(4)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 94(4)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 94(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 94(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 94(4)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 94(4)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 94(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 94(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 94(7): amended, on 1 June 2017, by [section 254(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -3804,13 +3804,13 @@ A person who intends to undertake a cross-boundary activity may—
 
 (4) In any case described in subsection (1),—
 
-- (a) the relevant resource consent authority must resume processing the application for resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) the relevant resource consent authority must resume processing the application for resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) the EPA must resume processing the application for a marine consent under [subpart 2A](#DLM7285152).
 
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 1 June 2017, by [section 255](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669662) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 94A(4)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 94A(4)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3866,12 +3866,12 @@ A person who intends to undertake a cross-boundary activity may—
 
 (2) [Sections 59 to 71](#DLM3956212) apply to an application for a marine consent, a marine discharge consent, or a marine dumping consent.
 
-(3) [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [318 to 323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to the application for a resource consent.
+(3) [Sections 104 to 116](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991 apply to the application for a resource consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 98: replaced, on 1 June 2017, by [section 257](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669666) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 98(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 98(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3881,14 +3881,14 @@ A person who intends to undertake a cross-boundary activity may—
 
 #### 99 Application for consent for nationally significant cross-boundary activity referred to board of inquiry
 
-(1) This section applies if the application for a resource consent for the part of the cross-boundary activity that is to be carried out in the coastal marine area is or is part of a proposal of national significance referred to a board of inquiry under [clause 55(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [63(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023.
+(1) This section applies if the application for a resource consent for the part of the cross-boundary activity that is to be carried out in the coastal marine area is or is part of a proposal of national significance referred to a board of inquiry under [section 142(2)(a)](../1991/69-resource-management-act-1991.md#DLM235402) or [147(1)(a)](../1991/69-resource-management-act-1991.md#DLM235413) of the Resource Management Act 1991.
 
 (2) The Environmental Protection Authority may delegate to the board of inquiry the EPA's functions in relation to an application for a marine consent that relates to the part of the activity that is to be carried out in the exclusive economic zone or in or on the continental shelf.
 
 (3) If the EPA delegates its functions under subsection (2), [sections 50](#DLM3956203) and [51](#DLM3956204) of this Act do not apply to the application for a marine consent and, instead,—
 
 - (a) the EPA must process the application for a marine consent together with the associated application for a resource consent; and
-- (b) the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
+- (b) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
 
 (4) If subsection (3) applies,—
 
@@ -3910,10 +3910,10 @@ A person who intends to undertake a cross-boundary activity may—
 
 <details><summary>Amendment history</summary>
 
-- Section 99(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 99(3): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(3): amended, on 1 June 2017, by [section 258(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 99(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99(3)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 99(4): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(4)(a): amended, on 1 June 2017, by [section 258(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)(a)(ii): amended, on 1 June 2017, by [section 258(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -3933,7 +3933,7 @@ A person who intends to undertake a cross-boundary activity may—
 (1) This section applies to a joint application for consent if—
 
 - (a) the application for a marine consent is for a section 20 activity; and
-- (b) the application for a resource consent that is or is part of a proposal of national significance is to be referred to a board of inquiry under [clause 55(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [63(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 of the Natural and Built Environment Act 2023.
+- (b) the application for a resource consent that is or is part of a proposal of national significance is to be referred to a board of inquiry under [section 142(2)(a)](../1991/69-resource-management-act-1991.md#DLM235402) or [147(1)(a)](../1991/69-resource-management-act-1991.md#DLM235413) of the Resource Management Act 1991.
 
 (2) The responsible Ministers must, as soon as practicable after being notified in accordance with [section 46(1)(a)](#DLM3956198), appoint a board of inquiry to—
 
@@ -3947,7 +3947,7 @@ A person who intends to undertake a cross-boundary activity may—
 (5) In appointing a person to the board, the responsible Ministers must consider the need for the board to have available to it, from its members,—
 
 - (a) knowledge, skill, and experience relating to—
-  - (i) this Act and the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (i) this Act and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (ii) the matter or type of matter that the board will be considering; and
   - (iii) tikanga Māori; and
 - (b) legal expertise; and
@@ -3963,26 +3963,26 @@ A person who intends to undertake a cross-boundary activity may—
 
 (8) Despite subsection (7), [clauses 1 to 4](#DLM7286771) and [14](#DLM7286786) of Schedule 4 do apply to the processing of the application for a marine consent.
 
-(9) The following provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent:
+(9) The following provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent:
 
-- (a) [clause 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 (which deals with the conduct of the inquiry):
-- (b) [clause 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 (which requires the board to produce a final report), but not subclauses (4)(e) and (f) and (5)(b), (c), and (d):
-- (c) [clause 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 (which allows the board to make minor corrections to board decisions and resource consents):
-- (d) [clause 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 (which allows the Minister for the Environment to extend the time by which the board must report), but not subclause (5)(b) and (c):
-- (e) [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 (which provides for appeals against decisions to be on questions of law only) as if the reference in that clause to [clause 81(5)(a) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 10 were a reference to clause 81(5)(a), (e), (f), and (g) of Schedule 10.
+- (a) [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) (which deals with the conduct of the inquiry):
+- (b) [section 149R](../1991/69-resource-management-act-1991.md#DLM2417786) (which requires the board to produce a final report), but not subsections (3)(e) and (f) and (4)(b) and (c):
+- (c) [section 149RA(1) and (2)](../1991/69-resource-management-act-1991.md#DLM5596236) (which allows the board to make minor corrections to board decisions and resource consents):
+- (d) [section 149S](../1991/69-resource-management-act-1991.md#DLM2417787) (which allows the Minister for the Environment to extend the time by which the board must report), but not subsection (4)(b):
+- (e) [section 149V](../1991/69-resource-management-act-1991.md#DLM2417792) (which provides for appeals against decisions to be on questions of law only) as if the reference in that section to [section 149R(4)(a) to (f)](../1991/69-resource-management-act-1991.md#DLM2417786) were a reference to section 149R(4)(a), (d), (e), and (f).
 
 (10) In this section, **responsible Ministers** means—
 
 - (a) the Minister; and
-- (b) the Minister for the time being responsible for the administration of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+- (b) the Minister for the time being responsible for the administration of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 1 June 2017, by [section 259](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669669) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 99A(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 99A(5)(a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 99A(9): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 99A(10)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 99A(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 99A(5)(a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 99A(9): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 99A(10)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4625,11 +4625,11 @@ The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-
 
 (2) The application for an enforcement order must be in the prescribed form and specify the relief sought.
 
-(3) [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies as if the application were made under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+(3) [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991 applies as if the application were made under [Part 12](../1991/69-resource-management-act-1991.md#DLM238504) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 116(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 116(3): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4816,11 +4816,11 @@ An abatement notice must be in the prescribed form and must state—
 - (c) state any matters required by regulations; and
 - (d) be lodged with the Environment Court and served on the EPA within 15 working days after service of the abatement notice on the person who lodged the appeal.
 
-(3) [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 applies as if the appeal were lodged under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+(3) [Part 11](../1991/69-resource-management-act-1991.md#DLM237637) of the Resource Management Act 1991 applies as if the appeal were lodged under [Part 12](../1991/69-resource-management-act-1991.md#DLM238504) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 129(3): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 129(3): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4839,11 +4839,11 @@ No person may serve an abatement notice on a person in respect of anything done 
 
 #### 131 Proceedings in Environment Court
 
-[Clauses 79 to 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 apply to proceedings in the Environment Court under this Act.
+[Sections 299 to 308](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991 apply to proceedings in the Environment Court under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 131: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 131: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5707,16 +5707,16 @@ Material incorporated by reference in regulations that expires or that is revoke
 
 (5) On the date that a direction prohibiting or restricting the publication or communication of information is given under subsection (3)(b), the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) cease to apply to the information while the direction remains in effect.
 
-(6) Any party to any proceedings or class of proceedings before the EPA may apply to the Environment Court for an order under [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023 cancelling or varying any direction given by the EPA.
+(6) Any party to any proceedings or class of proceedings before the EPA may apply to the Environment Court for an order under [section 279(3)(a)](../1991/69-resource-management-act-1991.md#DLM237780) of the Resource Management Act 1991 cancelling or varying any direction given by the EPA.
 
-(7) Where, on the application of any party to any proceedings or class of proceedings, the EPA has refused to give a direction described in subsection (3), that party may apply to the Environment Court for an order under [clause 17(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023.
+(7) Where, on the application of any party to any proceedings or class of proceedings, the EPA has refused to give a direction described in subsection (3), that party may apply to the Environment Court for an order under [section 279(3)(b)](../1991/69-resource-management-act-1991.md#DLM237780) of the Resource Management Act 1991.
 
 (8) In this section, **information** includes any document or evidence.
 
 <details><summary>Amendment history</summary>
 
-- Section 158(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 158(7): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 158(6): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 158(7): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5757,7 +5757,7 @@ Material incorporated by reference in regulations that expires or that is revoke
 
 **regulatory agency** means—
 
-- (a) a consent authority as that term is defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+- (a) a consent authority as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
 - (b) a department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of any specified Act
 
 **specified Act** means any Act specified in [section 7(2)](#DLM3956141) other than the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
@@ -5765,7 +5765,7 @@ Material incorporated by reference in regulations that expires or that is revoke
 <details><summary>Amendment history</summary>
 
 - Section 158B: inserted, on 28 February 2014, by [section 43](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644903) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 158B(4) **regulatory agency** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 158B(4) **regulatory agency** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6941,9 +6941,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
