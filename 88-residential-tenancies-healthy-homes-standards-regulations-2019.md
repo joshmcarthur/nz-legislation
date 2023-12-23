@@ -10,9 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Patsy Reddy, Governor-General
 
@@ -73,7 +73,7 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 
 **extractor fan** means an extractor fan that vents extracted air to the outdoors
 
-**geothermal energy** has the same meaning as in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**geothermal energy** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **habitable space** means a domestic living space excluding any bathroom, laundry, toilet, pantry, walk-in wardrobe, corridor, hallway, lobby, clothes-drying room, or other space of a specialised nature occupied neither frequently nor for extended periods
 
@@ -168,7 +168,7 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 - Regulation 3(1) **building consent**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 - Regulation 3(1) **conditioned space**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 - Regulation 3(1) **geothermal energy**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
-- Regulation 3(1) **geothermal energy**: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 3(1) **geothermal energy**: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Regulation 3(1) **modern dwelling**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 - Regulation 3(1) **qualifying ventilation**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 - Regulation 3(1) **relevant apartment**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
@@ -753,7 +753,7 @@ The landlord need not comply with [regulation 6](#LMS147214) if—
 **consent** means—
 
 - (a) a building consent as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004; or
-- (b) a resource consent as defined in [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+- (b) a resource consent as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **grace period** means the period of 12 months beginning on the date of commencement of the tenancy
 
@@ -763,7 +763,7 @@ The landlord need not comply with [regulation 6](#LMS147214) if—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 31(4) **consent** paragraph (b): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Regulation 31(4) **consent** paragraph (b): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1719,7 +1719,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Residential Tenancies (Healthy Homes Standards) Amendment Act 2022 (2022 No 63): Part 2 [subpart 1](../../../act/public/2022/63-residential-tenancies-healthy-homes-standards-amendment-act-2022.md#LMS788167)
 
