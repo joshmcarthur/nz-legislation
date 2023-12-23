@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 2 December 1948
 
@@ -43,7 +43,7 @@ In this Act, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Crown Lands appointed under [section 24AA](#DLM251181)
 
-**Crown land** means land vested in Her Majesty which is not for the time being set aside for any public purpose or held by any person in fee simple; and includes,—
+**Crown land** means land vested in the Sovereign which is not for the time being set aside for any public purpose or held by any person in fee simple; and includes,—
 
 - (a) land of the Crown which immediately before the commencement of this Act was subject to any of the enactments repealed by this Act;
 - (b) land described in Schedule 2 of the Thermal Springs Districts Act 1910 and declared to be Crown land by section 10 of that Act;
@@ -51,9 +51,9 @@ In this Act, unless the context otherwise requires,—
 - (c) land which has become the property of the Crown under section 91 of the Public Trust Office Act 1957 or [section 108](../2001/100-public-trust-act-2001.md#DLM124033) of the Public Trust Act 2001;
 - (d) land which has become the property of the Crown as *bona vacantia*, or land which has become the property of the Crown under [section 324](../1993/105-companies-act-1993.md#DLM322850) of the Companies Act 1993;
 - (e) land purchased for general settlement by the Maori Land Board under the Maori Affairs Act 1953; and
-- (f) land (other than a road) which has become the property of the Crown under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
+- (f) land (other than a road) which has become the property of the Crown under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991,—
 
-but does not include any Maori land or any land held by Her Majesty in trust under any other Act or any land held, taken, purchased, acquired, or set apart by Her Majesty under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
+but does not include any Maori land or any land held by the Sovereign in trust under any other Act or any land held, taken, purchased, acquired, or set apart by the Sovereign under any other Act, unless that Act declares that the land so held, taken, purchased, acquired, or set apart is Crown land subject to this Act or to any former Land Act
 
 **cultivation** includes drainage, the felling of bush, or the clearing of land for cropping, or the clearing and ploughing of land for, and the laying down of the same for or with, grasses
 
@@ -71,7 +71,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 
 **district** means a land district as constituted under this Act
 
-**forfeiture** or **forfeited** means forfeiture or forfeited to Her Majesty
+**forfeiture** or **forfeited** means forfeiture or forfeited to the Sovereign
 
 **former Land Act** means any enactment repealed by this Act, and any other Act repealed before this Act and relating to the disposal of Crown land
 
@@ -97,7 +97,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 
 **principal land office** means the office appointed as such by the Governor-General in respect of any land district
 
-**private land** means any land which is for the time being held in fee simple by any person other than Her Majesty
+**private land** means any land which is for the time being held in fee simple by any person other than the Sovereign
 
 **renewable lease** means a renewable lease as defined in [section 63](#DLM251754) or in the corresponding provisions of any former Land Act
 
@@ -120,6 +120,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 **Chief Surveyor**: replaced, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
 - Section 2 **Commissioner**: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 **Commissioner**: amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 2 **Crown land**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **Crown land** paragraph (bb): inserted (with effect on 1 April 1949), on 1 December 1950, by section 2(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 2 **Crown land** paragraph (bb): amended, on 1 January 1956, pursuant to [section 93(1)](../1955/38-maori-reserved-land-act-1955.md#DLM290472) of the Maori Reserved Land Act 1955 (1955 No 38).
 - Section 2 **Crown land** paragraph (c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -127,11 +128,12 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 **Crown land** paragraph (d): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **Crown land** paragraph (e): amended, on 1 April 1975, pursuant to section 11(2) of the Maori Affairs Amendment Act 1974 (1974 No 73).
 - Section 2 **Crown land** paragraph (e): amended, on 1 April 1954, pursuant to section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
-- Section 2 **Crown land** paragraph (f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2 **Crown land** paragraph (f): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2 **department**: replaced, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 **deputy**: inserted, on 14 October 1981, by [section 2(2)](../1981/44-land-amendment-act-1981.md#DLM48680) of the Land Amendment Act 1981 (1981 No 44).
 - Section 2 **Deputy Director-General**: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 **Director-General**: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 2 **forfeiture or forfeited**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **Land Settlement Board** or **Board**: replaced, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 2 **Land Valuation Court**: repealed, on 1 April 1969, by [section 15](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388248) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
 - Section 2 **Land Valuation Tribunal** or **Tribunal**: inserted, on 1 September 1977, by [section 6(3)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
@@ -141,6 +143,7 @@ but does not include any Maori land or any land held by Her Majesty in trust und
 - Section 2 **pastoral land**: inserted, on 30 November 1979, by [section 5(1)](../1979/57-land-amendment-act-1979.md#DLM34651) of the Land Amendment Act 1979 (1979 No 57).
 - Section 2 **pastoral lease**: inserted, on 30 November 1979, by [section 5(1)](../1979/57-land-amendment-act-1979.md#DLM34651) of the Land Amendment Act 1979 (1979 No 57).
 - Section 2 **pastoral occupation licence**: repealed, on 23 June 1998, by [section 102](../1998/65-crown-pastoral-land-act-1998.md#DLM427210) of the Crown Pastoral Land Act 1998 (1998 No 65).
+- Section 2 **private land**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **surveyor**: replaced, on 2 September 1966, by section 42(3) of the Surveyors Act 1966 (1966 No 15).
 - Section 2 **surveyor**: amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 **Surveyor-General**: replaced, on 1 April 1987, by section 81(1) of the Survey Act 1986 (1986 No 123).
@@ -422,7 +425,7 @@ provided that no such appeal shall lie—
 
 (6) The court may make such order as to payment of costs to either party as it thinks fit.
 
-(7) For following such decision no action or other proceeding by any process of any court shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner.
+(7) For following such decision no action or other proceeding by any process of any court shall lie against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner.
 
 1924 No 31 ss 59, 60
 
@@ -431,6 +434,7 @@ provided that no such appeal shall lie—
 - Section 18(1): replaced, on 19 October 1965, by [section 5](../1965/48-land-amendment-act-1965.md#DLM373731) of the Land Amendment Act 1965 (1965 No 48).
 - Section 18(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 18(1) proviso paragraph (b): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 18(7): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -440,13 +444,14 @@ provided that no such appeal shall lie—
 
 (1) The Board may, either at the instance of a party or of its own motion, in any case of doubt upon a question of law, submit a case thereon in writing to a Judge or Judges of the High Court, who, after hearing the parties or their counsel, or without so doing, as the Judge or Judges think fit, shall certify his or their opinion thereon in writing to the Board, and the Board shall be guided by that opinion.
 
-(2) For following that opinion no action or any other proceeding by any process of any court shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner.
+(2) For following that opinion no action or any other proceeding by any process of any court shall lie against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner.
 
 1924 No 31 s 61
 
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 19(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -598,8 +603,8 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 - (a) to prevent unlawful trespassing or intrusion upon or occupation of Crown land:
 - (b) to remove or expel, or cause to be removed or expelled, all trespassers and intruders on and persons unlawfully occupying Crown land, and to remove or cause to be removed therefrom all livestock, goods, chattels and effects whatsoever of such persons, and such livestock, goods, chattels, and effects to impound in some public pound, and sell by public auction, if the same are not replevied or redeemed within 21 days after being so impounded by payment of all expenses incurred by the removal and impounding thereof and incidental thereto, and also of all penalties which may have been incurred in consequence of the trespass or intrusion by such livestock, goods, chattels, and effects; and the proceeds of any sale (after payment of the costs thereof, of the removal and impounding of such livestock, goods, chattels, and effects and incidental thereto, and of all penalties aforesaid) shall be paid to the person entitled thereto on application to the Commissioner:
 - (c) to ascertain the limits of and to define, according to the laws in force relating thereto, the boundaries of all Crown land held under or affected by any lease or licence:
-- (d) to enter on any Crown land in order to take possession thereof in the name of Her Majesty:
-- (e) to sue for and recover money due to the Crown for rent, or for use and occupation in respect of any Crown land, or for injury or damage done to any Crown land by wrongful entry or occupation, or by wrongful removal therefrom of anything the property of Her Majesty:
+- (d) to enter on any Crown land in order to take possession thereof in the name of the Sovereign:
+- (e) to sue for and recover money due to the Crown for rent, or for use and occupation in respect of any Crown land, or for injury or damage done to any Crown land by wrongful entry or occupation, or by wrongful removal therefrom of anything the property of the Sovereign:
 - (f) to enforce contracts respecting sales, leases, licences, or other disposition of Crown land, and to compel payment of money due to the Crown in respect thereof:
 - (g) to determine any determinable contracts respecting Crown land:
 - (h) to resume possession of Crown land on non-performance of contracts:
@@ -609,11 +614,11 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 
 (2) Subject to any general or special directions given by the Board, the Commissioner may delegate to any officer of the department any of the powers set out in the last preceding subsection. The provisions of subsections (3), (4), (5), and (6) of [section 15](#DLM251161) shall apply, with the necessary modifications, to any delegation by the Commissioner under this subsection.
 
-(2A) The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, plan changes under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)).
+(2A) The Commissioner may comment on, or provide input for, processes and decisions that may affect the Crown’s interest as landowner of Crown land (for example, district plan changes).
 
-(3) All actions and proceedings by or on behalf of Her Majesty respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of Her Majesty, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
+(3) All actions and proceedings by or on behalf of the Sovereign respecting Crown land within any district or respecting any contract relating thereto, or any breach of any such contract, or any trespass thereon, or any damages accruing by reason of trespass thereon, or for the recovery of any rents, purchase moneys, or other moneys in respect of Crown land, or in respect of any damages or wrongs whatsoever in any way suffered by the Crown in respect of Crown land, and any proceedings for the breach of any provision of this Act, may be commenced, prosecuted, and carried on by and in the name of the Commissioner on behalf of the Sovereign, and the Commissioner may be plaintiff, or defendant, or prosecutor, as the case may require, in any such action or proceeding.
 
-(4) All documents which require to be executed for the purposes of this Act by or on behalf of Her Majesty, or by or on behalf of the Board, may, unless otherwise provided by this Act, be executed by the Commissioner and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty, or by or on behalf of the Board, as the case may be.
+(4) All documents which require to be executed for the purposes of this Act by or on behalf of the Sovereign, or by or on behalf of the Board, may, unless otherwise provided by this Act, be executed by the Commissioner and, if so executed, shall be as valid and effectual as if executed by or on behalf of the Sovereign, or by or on behalf of the Board, as the case may be.
 
 (5) *See* [section 4](../1998/65-crown-pastoral-land-act-1998.md#DLM426989) of the Crown Pastoral Land Act 1998 for outcomes that persons performing or exercising functions, duties, or powers in relation to pastoral land must seek to achieve.
 
@@ -621,11 +626,15 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1)(d): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 24(1)(e): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 24(1)(ia): inserted, on 17 November 2022, by [section 21(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 24(2A): inserted, on 17 November 2022, by [section 21(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
-- Section 24(2A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24(2A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 24(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 24(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(4): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 24(5): inserted, on 17 November 2022, by [section 21(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371593) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
@@ -636,7 +645,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 
 (1) When any person, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited or cancelled, is in occupation of any Crown land, or of any public reserve not granted to or vested in any local body, trustees, or other persons, the Commissioner, or some person appointed in writing by him, may enter a plaint in the office of the District Court within the district in which the land is situated to recover possession thereof; and the jurisdiction of the court or District Court Judge shall not be ousted on the plea that a question of title is involved in any such case, or that the value of the premises of which possession is sought to be recovered is in excess of the jurisdiction of the court or District Court Judge.
 
-(2) If, on the hearing of the plaint, the defendant does not appear, or appears but fails to establish in himself an absolute right or title to the possession of the land, or if it is shown by or on behalf of the plaintiff, to the satisfaction of the court hearing the plaint, that the title under which the defendant claims has, as between himself and Her Majesty, expired or become liable to forfeiture or cancellation, the court shall declare such title to be extinguished, and may order that possession of the land sought to be recovered be given by the defendant to the plaintiff, either forthwith or on or before such a day as the court thinks fit to name, and that the defendant do pay the costs.
+(2) If, on the hearing of the plaint, the defendant does not appear, or appears but fails to establish in himself an absolute right or title to the possession of the land, or if it is shown by or on behalf of the plaintiff, to the satisfaction of the court hearing the plaint, that the title under which the defendant claims has, as between himself and the Sovereign, expired or become liable to forfeiture or cancellation, the court shall declare such title to be extinguished, and may order that possession of the land sought to be recovered be given by the defendant to the plaintiff, either forthwith or on or before such a day as the court thinks fit to name, and that the defendant do pay the costs.
 
 (3) If possession is not given pursuant to that order, the District Court Judge or any Justice may issue a warrant requiring the bailiff of the court, or any constable, to give possession of those lands to the plaintiff.
 
@@ -648,6 +657,7 @@ The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LM
 
 - Section 25(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 25(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 25(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 25(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 25(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -860,7 +870,7 @@ If in any action or proceeding touching or concerning any Crown land, or any gra
 
 #### 40 Purchase of private land or interest in Crown land
 
-(1) The Board, on behalf of Her Majesty, may, with the approval of the Minister, purchase any private land, or the interest of any lessee or licensee in any Crown land or Maori land, for the purposes of settlement as farming, urban, commercial or industrial, or pastoral land under this Act, or for any government purpose, or for use in conjunction with land which is already used, or intended to be used, or any of these purposes.
+(1) The Board, on behalf of the Sovereign, may, with the approval of the Minister, purchase any private land, or the interest of any lessee or licensee in any Crown land or Maori land, for the purposes of settlement as farming, urban, commercial or industrial, or pastoral land under this Act, or for any government purpose, or for use in conjunction with land which is already used, or intended to be used, or any of these purposes.
 
 (2) Before purchasing any private land or any interest in Crown land or Maori land under this section, it shall be the duty of the Board to ascertain, by report and valuation of 1 or more competent valuers, and by such other means as it thinks fit, the value thereof and its suitability for the purposes for which it is to be acquired under this Act.
 
@@ -874,6 +884,7 @@ If in any action or proceeding touching or concerning any Crown land, or any gra
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 40(5): amended, on 25 October 1956, by section 3 of the Land Amendment Act 1956 (1956 No 42).
 
 </details>
@@ -882,7 +893,7 @@ If in any action or proceeding touching or concerning any Crown land, or any gra
 
 #### 40A Leases of private land
 
-(1) The Board, on behalf of Her Majesty, may, with the approval of the Minister, lease from any person any private land for use in conjunction with Crown land.
+(1) The Board, on behalf of the Sovereign, may, with the approval of the Minister, lease from any person any private land for use in conjunction with Crown land.
 
 (2) Any such lease may be entered into on such terms and conditions as the Board thinks fit:
 
@@ -895,6 +906,7 @@ provided that, before entering into the lease, the Board shall ascertain, by rep
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted, on 21 November 1977, by [section 4(1)](../1977/51-land-amendment-act-1977.md#DLM442940) of the Land Amendment Act 1977 (1977 No 51).
+- Section 40A(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -902,9 +914,9 @@ provided that, before entering into the lease, the Board shall ascertain, by rep
 
 #### 41 Trust lands may be sold to Crown
 
-(1) Where land is vested in trustees without power of sale the trustees may, notwithstanding anything to the contrary in the instrument containing the trust, agree to the sale or exchange of the land under [section 40](#DLM251419) as if the said trustees were beneficial owners of the land with power of sale, and may execute all valid instruments of assurance for the purpose of vesting the land in Her Majesty.
+(1) Where land is vested in trustees without power of sale the trustees may, notwithstanding anything to the contrary in the instrument containing the trust, agree to the sale or exchange of the land under [section 40](#DLM251419) as if the said trustees were beneficial owners of the land with power of sale, and may execute all valid instruments of assurance for the purpose of vesting the land in the Sovereign.
 
-(2) Land purchased by Her Majesty under [section 40](#DLM251419) shall be deemed to be discharged from the trusts theretofore affecting it.
+(2) Land purchased by the Sovereign under [section 40](#DLM251419) shall be deemed to be discharged from the trusts theretofore affecting it.
 
 (3) All moneys received by the trustees in respect of the sale of the land, and all Crown land vested in them by way of exchange, shall be held by them upon the same trusts as affected the first-mentioned land immediately prior to its being so sold or exchanged; and for the purpose of giving effect to the trusts the trustees may, when necessary, apply the moneys in the purchase of other land:
 
@@ -916,6 +928,8 @@ provided that this subsection shall not affect the jurisdiction of the High Cour
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 41(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 41(3) proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -954,7 +968,7 @@ comprises the whole of the land for which any instrument of title has been issue
 
 (3) Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land. The Registrar-General of Land shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a record of title for the balance of the land included in the partially cancelled instrument.
 
-(4) Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the record of title shall enure in the name of Her Majesty the Queen until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
+(4) Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the record of title shall enure in the name of the Sovereign until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
 
 (5) No such cancellation shall in any way affect the rights of any person entitled to any registered easement not acquired by the Crown.
 
@@ -968,6 +982,7 @@ comprises the whole of the land for which any instrument of title has been issue
 - Section 42(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(4): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 42(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(6): inserted, on 21 November 1977, by [section 4(3)](../1977/51-land-amendment-act-1977.md#DLM442940) of the Land Amendment Act 1977 (1977 No 51).
 
@@ -1404,7 +1419,7 @@ provided that the Board may, without notice, vary such terms from time to time b
 
 (2) Before approving any application under this section, the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
 
-(3) Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence. In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+(3) Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence. In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and current at the date when the land first became Crown land subject to this Act, of land of which the Sovereign is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (4) *\[Repealed\]*
 
@@ -1413,6 +1428,7 @@ provided that the Board may, without notice, vary such terms from time to time b
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 54(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 54(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 54(3): amended, on 26 November 1953, by [section 5(1)](../1953/67-land-amendment-act-1953.md#DLM282015) of the Land Amendment Act 1953 (1953 No 67).
 - Section 54(3): amended, on 22 October 1952, by section 2(a) of the Land Amendment Act 1952 (1952 No 46).
@@ -1536,7 +1552,7 @@ provided that where that Crown land is held under lease or licence the lessee or
 
 #### 60AA Crown easements over Crown land
 
-Despite any enactment or rule of law, the Commissioner may under [section 60](#DLM251729) create an easement to Her Majesty, in favour of any adjacent Crown land, over all or any part of any land (whether or not already held under lease or licence) that the Commissioner thinks—
+Despite any enactment or rule of law, the Commissioner may under [section 60](#DLM251729) create an easement to the Sovereign, in favour of any adjacent Crown land, over all or any part of any land (whether or not already held under lease or licence) that the Commissioner thinks—
 
 - (a) likely to be disposed of; or
 - (b) likely to become conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
@@ -1545,6 +1561,7 @@ Despite any enactment or rule of law, the Commissioner may under [section 60](#D
 <details><summary>Amendment history</summary>
 
 - Section 60AA: inserted, on 23 June 1998, by [section 2](../1998/66-land-amendment-act-1998.md#DLM427225) of the Land Amendment Act 1998 (1998 No 66).
+- Section 60AA: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1739,7 +1756,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 (4) As a condition of granting a commercial recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Commissioner may require the holder to surrender to the Commissioner any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
 
-(5) Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(5) Every commercial recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (6) Every commercial recreation permit shall be issued on such other terms and subject to such other conditions (whether as to the payment of fees or otherwise) as the Commissioner may determine, whether generally or in a particular case.
 
@@ -1778,7 +1795,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 - Section 66A(4): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(4): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(5): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 66A(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 66A(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 66A(5): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by [section 23(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 66A(6): amended, on 17 November 2022, by [section 23(3)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371595) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
@@ -2111,7 +2128,7 @@ provided that the Commissioner may in his discretion allow such further time for
 (3A) Where a record of title has been issued for the lease or licence,—
 
 - (a) the Commissioner may lodge for deposit with the Registrar-General of Land a plan of survey of definition or subdivision of the land in the lease or licence; and
-- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [section 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [593](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the Commissioner shall request the Registrar-General of Land to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
+- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [section 238](../1991/69-resource-management-act-1991.md#DLM237298) or [239](../1991/69-resource-management-act-1991.md#DLM237600) of the Resource Management Act 1991, the Commissioner shall request the Registrar-General of Land to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of the Sovereign for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
 
 (4) This section shall not apply to a pastoral lease or pastoral occupation licence under this Act, nor to a licence under [section 68](#DLM251787), nor to any lease or licence under [Part 11](#DLM252776), nor, unless the Board otherwise determines, to any lease or licence under [section 67](#DLM251778) or [section 69](#DLM251791).
 
@@ -2126,7 +2143,8 @@ provided that the Commissioner may in his discretion allow such further time for
 - Section 82(3A): inserted, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 82(3A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 82(3A)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 82(3A)(b): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 82(3A)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 82(3A)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)(b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -2410,11 +2428,11 @@ Any executor or administrator who assigns any lease or licence to a person entit
 
 #### 93 Subdivision of leases or licences
 
-(1) Any lessee or licensee may, with the approval of the Board, subdivide in accordance with [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 his holding and transfer any subdivision thereof to any person who is qualified to acquire Crown land and who is approved by the Board as a transferee.
+(1) Any lessee or licensee may, with the approval of the Board, subdivide in accordance with [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 his holding and transfer any subdivision thereof to any person who is qualified to acquire Crown land and who is approved by the Board as a transferee.
 
 (2) The cost of all surveys and plans necessary to give effect to the subdivision shall be borne by the lessee or licensee.
 
-(3) The Board's approval of a subdivision may be given subject to the condition that the lessee or licensee shall pay to the Crown the value as determined by the Board of any land that vests as road on the deposit of a survey plan pursuant to [section 592](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(3) The Board's approval of a subdivision may be given subject to the condition that the lessee or licensee shall pay to the Crown the value as determined by the Board of any land that vests as road on the deposit of a survey plan pursuant to [section 238](../1991/69-resource-management-act-1991.md#DLM237298) of the Resource Management Act 1991.
 
 (4) On the approval of the plan of the subdivision and on the payment of such fee as may be prescribed for each new lease or licence, the Board may cancel the original lease or licence and issue new leases or licences over the several lots in the subdivision for the residue of the original term and subject to the same conditions, save that the original rent or balance of the purchase price shall be apportioned between the several lots in the subdivision as the Board may determine:
 
@@ -2424,10 +2442,10 @@ provided, however, that the yearly rent payable under any new lease or licence g
 
 <details><summary>Amendment history</summary>
 
-- Section 93(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 93(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 93(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 93(3): replaced, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 93(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 93(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2735,9 +2753,9 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 
 (3) Any land so incorporated in a lease or licence shall be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land with which it is incorporated is subject.
 
-(4) In this section, **lease or licence** includes a lease, current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+(4) In this section, **lease or licence** includes a lease, current at the date when the land first became Crown land subject to this Act, of land of which the Sovereign is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(5) Where land is incorporated in any lease of the type described in subsection (4), the Registrar-General of Land, on production of the certificate by the Commissioner referred to in subsection (1), must issue a record of title in the name of Her Majesty the Queen for the land incorporated in the lease.
+(5) Where land is incorporated in any lease of the type described in subsection (4), the Registrar-General of Land, on production of the certificate by the Commissioner referred to in subsection (1), must issue a record of title in the name of the Sovereign for the land incorporated in the lease.
 
 (6) Every record of title issued under subsection (5) continues in force until the expiration or sooner determination of the lease, and must then be cancelled by the Registrar-General of Land.
 
@@ -2750,7 +2768,9 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 - Section 113(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 113(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 113(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(4): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 113(5): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(5): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 113(6): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -3382,9 +3402,15 @@ provided that, with the consent of the former lessee and of any person entitled 
 
 (4) The value of the improvements when so paid as aforesaid shall, without further appropriation than this section, be paid by the department out of the said deposit account to the former lessee or other person entitled to receive payment, less any moneys due to the Crown in respect of the land and improvements and less also the amount of any expenses incurred in recovering possession of the land.
 
-(5) Save as provided in this section, no outgoing lessee or other person shall have any right or claim against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner in respect of the value of any improvements to which he may be entitled.
+(5) Save as provided in this section, no outgoing lessee or other person shall have any right or claim against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner in respect of the value of any improvements to which he may be entitled.
 
 1924 No 31 s 205(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 136(5): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM252702"></a>
 
@@ -3394,7 +3420,7 @@ provided that, with the consent of the former lessee and of any person entitled 
 
 (2) If the Board and the lessee are unable to agree as to the amount of the appreciation or depreciation, the amount shall be determined by the Land Valuation Tribunal.
 
-(3) Where the Board is of the opinion that the disposal of any land offered for acquisition under the last preceding section is being hindered by reason of the value of the improvements being excessive or of the terms for payment being onerous, the Board may in its discretion from time to time reduce the value of the improvements or vary those terms, as the case may be, and again offer the land for acquisition. No claim shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction or variation.
+(3) Where the Board is of the opinion that the disposal of any land offered for acquisition under the last preceding section is being hindered by reason of the value of the improvements being excessive or of the terms for payment being onerous, the Board may in its discretion from time to time reduce the value of the improvements or vary those terms, as the case may be, and again offer the land for acquisition. No claim shall lie against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction or variation.
 
 1924 No 31 ss 81, 205(2)
 
@@ -3402,6 +3428,7 @@ provided that, with the consent of the former lessee and of any person entitled 
 
 - Section 137(1): amended, on 1 September 1977, by [section 6(3)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 137(2): amended, on 1 September 1977, by [section 6(3)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 137(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -3576,9 +3603,15 @@ Any lessee or licensee may, with the approval of the Board given on such terms a
 - (c) that the lessee or licensee has not complied with the conditions implied in his lease or licence by this Act or any former Land Act relating to residence, the proper management of the land, and the effecting of improvements, or with any other conditions expressed or implied in his lease or licence:
 - (d) that the lessee or licensee has left New Zealand or cannot be found, or has abandoned the land comprised in his lease or licence, or is deceased and no claimant for the lease or licence can be found.
 
-(3) Subject to the right of appeal under [section 18](#DLM251170), the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to Her Majesty, and, save as provided in [section 150](#DLM252728) or [section 151](#DLM252729), the lessee or licensee shall not be entitled to any compensation.
+(3) Subject to the right of appeal under [section 18](#DLM251170), the right, title, and interest of a lessee or licensee under any lease or licence declared to be forfeited under this section shall absolutely cease and determine as at the date of that declaration, and the land comprised in the lease or licence, with all improvements thereon, shall revert to the Sovereign, and, save as provided in [section 150](#DLM252728) or [section 151](#DLM252729), the lessee or licensee shall not be entitled to any compensation.
 
 1924 No 31 ss 56, 117, 118, 265, 266
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM252724"></a>
 
@@ -3614,7 +3647,7 @@ In every case of the forfeiture of a lease or licence, the lessee or licensee sh
 
 (2) Subject to the provisions of [section 151](#DLM252729), as soon as possible after the valuation referred to in the last preceding subsection is made, the land shall be offered for acquisition in accordance with the provisions of this Act, weighted with the value of the improvements effected or purchased by the former lessee or licensee as determined by the said valuation.
 
-(3) Where the Board is of opinion that the disposal of any land is being hindered by reason of the value of the improvements as provided in the last preceding subsection being excessive, the Board may in its discretion from time to time reduce the value of the improvements and again offer the land for acquisition. No claim shall lie against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction of valuation.
+(3) Where the Board is of opinion that the disposal of any land is being hindered by reason of the value of the improvements as provided in the last preceding subsection being excessive, the Board may in its discretion from time to time reduce the value of the improvements and again offer the land for acquisition. No claim shall lie against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner by reason of any such reduction of valuation.
 
 (4) *\[Repealed\]*
 
@@ -3622,6 +3655,7 @@ In every case of the forfeiture of a lease or licence, the lessee or licensee sh
 
 <details><summary>Amendment history</summary>
 
+- Section 149(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 149(4): repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -3656,9 +3690,15 @@ and the balance of the amount after the deductions aforesaid shall, without furt
 
 (2) In any such case the value of the improvements, or such part as the Board determines, on the land, or on any part thereof, as the case may be, shall, subject to the deductions mentioned in subsection (3) of the last preceding section, be paid to the former lessee or licensee, or other person entitled to receive payment, out of moneys appropriated by Parliament for that purpose.
 
-(3) Save as provided in the last preceding subsection or in the last preceding section, no former lessee or licensee, or other person, shall have any right or claim against Her Majesty, or the Board, or any Land Settlement Committee, or the Commissioner, in respect of any improvements effected or purchased by him on land comprised in any lease or licence which has been declared forfeited.
+(3) Save as provided in the last preceding subsection or in the last preceding section, no former lessee or licensee, or other person, shall have any right or claim against the Sovereign, or the Board, or any Land Settlement Committee, or the Commissioner, in respect of any improvements effected or purchased by him on land comprised in any lease or licence which has been declared forfeited.
 
 1924 No 31 s 83
+
+<details><summary>Amendment history</summary>
+
+- Section 151(3): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM252730"></a>
 
@@ -3895,11 +3935,11 @@ Subject to the provisions of [section 157](#DLM252752) relating to applications 
 - (a) the Board sells farm land or farm land and improvements, whether for cash or on deferred payments, to a serviceman or discharged serviceman who has been granted a loan by the Rehabilitation Board constituted under the Rehabilitation Act 1941 to enable him to complete the purchase; or
 - (b) the Board grants to such a serviceman or discharged serviceman a lease of farm land and at the same time sells to him the improvements thereon,—
 
-the Board may, in order to prevent the land or any interest therein being used for speculative purposes, require the purchaser, as a condition of the sale, to give a mortgage over the land or interest to Her Majesty the Queen or to the State Advances Corporation of New Zealand to secure, on such terms and conditions as the Board prescribes, an amount not exceeding that part of the purchase price which is equal to the amount by which the value of the land or the land and improvements or the improvements only, as the case may be, determined as if the Servicemen's Settlement and Land Sales Act 1943 had not been repealed, is less than the current market value as at the date of the purchase.
+the Board may, in order to prevent the land or any interest therein being used for speculative purposes, require the purchaser, as a condition of the sale, to give a mortgage over the land or interest to the Sovereign or to the State Advances Corporation of New Zealand to secure, on such terms and conditions as the Board prescribes, an amount not exceeding that part of the purchase price which is equal to the amount by which the value of the land or the land and improvements or the improvements only, as the case may be, determined as if the Servicemen's Settlement and Land Sales Act 1943 had not been repealed, is less than the current market value as at the date of the purchase.
 
 (2) The following conditions shall be implied in every such mortgage, namely:
 
-- (a) a condition that the mortgagee may not enforce payment of principal or interest moneys secured under the mortgage so long as the purchaser continues to reside personally on the land and to farm it exclusively for his own use and benefit and to observe and fulfil the covenants and conditions contained or implied in any prior mortgage over the same land given to Her Majesty the Queen or to the State Advances Corporation of New Zealand but, if the purchaser at any time ceases so to reside on the land and so to farm the land or fails to observe and fulfil any of the covenants or conditions contained or implied in any such prior mortgage, the mortgagee under the first-mentioned mortgage may enforce payment of the principal and interest moneys secured by that mortgage in accordance with the provisions of the mortgage:
+- (a) a condition that the mortgagee may not enforce payment of principal or interest moneys secured under the mortgage so long as the purchaser continues to reside personally on the land and to farm it exclusively for his own use and benefit and to observe and fulfil the covenants and conditions contained or implied in any prior mortgage over the same land given to the Sovereign or to the State Advances Corporation of New Zealand but, if the purchaser at any time ceases so to reside on the land and so to farm the land or fails to observe and fulfil any of the covenants or conditions contained or implied in any such prior mortgage, the mortgagee under the first-mentioned mortgage may enforce payment of the principal and interest moneys secured by that mortgage in accordance with the provisions of the mortgage:
 - (b) a condition that, if at the expiration of 10 years from the date when the mortgage was given the purchaser has not ceased to reside personally on the land and to farm it for his own use and benefit and has continued to observe and fulfil the covenants and conditions contained or implied in any prior mortgage as aforesaid, the mortgage shall be discharged at the expiration of that period and the liability of the purchaser thereunder shall absolutely cease and determine:
 - (c) a condition that, if the purchaser dies within the said period of 10 years without having committed a breach of any of the conditions implied on the part of the purchaser by paragraph (a), the mortgagee may, in his or its discretion, call up and compel payment of the principal and interest moneys secured by the mortgage or may allow the mortgage to continue for the balance of that period subject to the conditions as to residence being fulfilled by the executor, administrator, or trustee of the deceased purchaser or by a specified beneficiary in his estate.
 
@@ -3908,6 +3948,8 @@ the Board may, in order to prevent the land or any interest therein being used f
 <details><summary>Amendment history</summary>
 
 - Section 164A: inserted, on 1 December 1950, by section 20 of the Land Amendment Act 1950 (1950 No 96).
+- Section 164A(1): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 164A(2)(a): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -3951,7 +3993,7 @@ the Board may, in order to prevent the land or any interest therein being used f
 
 (6) *\[Repealed\]*
 
-(6A) Nothing in this section shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
+(6A) Nothing in this section shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 1924 No 31 ss 347, 348
 
@@ -3962,7 +4004,7 @@ the Board may, in order to prevent the land or any interest therein being used f
 - Section 165(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 165(6): repealed, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
 - Section 165(6A): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 165(6A): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 165(6A): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4153,7 +4195,7 @@ provided that no part of the said lands shall be set apart as a reserve without 
 
 (1) No dedication or grant of a right of way shall, by reason only of user, be presumed or allowed to be asserted or established as against the Crown, or as against any person or body holding lands for any public work or in trust for any public purpose or as against any State enterprise referred to in [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986, or as against a mixed ownership model company within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989, whether such user commenced before or after the coming into force of this Act.
 
-(2) No title to any land that is a road or street, or is held for any public work, or that has in any manner been reserved for any purpose, or that is deemed to be reserved from sale or other disposition in accordance with [section 58](#DLM251718), or the corresponding provisions of any former Land Act, and no right, privilege, or easement in, upon, or over any such land shall be acquired, or be deemed at any time heretofore to have been acquired, by possession or user adversely to or in derogation of the title of Her Majesty, or of any local authority, public body, State enterprise referred to in [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986, a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989), or person in whom the land has been at any time vested in trust for the purposes for which it has been reserved as aforesaid.
+(2) No title to any land that is a road or street, or is held for any public work, or that has in any manner been reserved for any purpose, or that is deemed to be reserved from sale or other disposition in accordance with [section 58](#DLM251718), or the corresponding provisions of any former Land Act, and no right, privilege, or easement in, upon, or over any such land shall be acquired, or be deemed at any time heretofore to have been acquired, by possession or user adversely to or in derogation of the title of the Sovereign, or of any local authority, public body, State enterprise referred to in [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986, a mixed ownership model company (within the meaning of [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989), or person in whom the land has been at any time vested in trust for the purposes for which it has been reserved as aforesaid.
 
 (3) Subsection (2) applies despite any enactment that prescribes a limitation period or other limitation defence.
 
@@ -4163,6 +4205,7 @@ provided that no part of the said lands shall be set apart as a reserve without 
 
 - Section 172(1): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 172(1): amended, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 172(2): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 172(2): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 172(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Section 172(2): amended, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
@@ -4243,11 +4286,11 @@ but shall not include any lands which are subject to the [Forests Act 1949](../1
 
 (7) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable under this Act, pay the value of the substance removed from, or the damage done to the lands of the Crown, or to any forest, wood, timber, flax, or scrub growing or being thereon. That value or damage shall be assessed by a District Court Judge and shall be recoverable in like manner as a fine.
 
-(8) All unbranded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and shall thereupon be deemed to be forfeited to Her Majesty.
+(8) All unbranded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and shall thereupon be deemed to be forfeited to the Sovereign.
 
-(9) All branded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and, on the conviction of any person for causing or allowing the said cattle, sheep, horses, or other animals so to trespass on lands of the Crown, may be adjudged by the court to be forfeited to Her Majesty.
+(9) All branded cattle, sheep, horses, or other animals trespassing on lands of the Crown may be seized by the Commissioner or by any person authorised by him in writing, either generally or in any particular case, and, on the conviction of any person for causing or allowing the said cattle, sheep, horses, or other animals so to trespass on lands of the Crown, may be adjudged by the court to be forfeited to the Sovereign.
 
-(10) All buildings erected on lands of the Crown without the authority in writing of the Commissioner shall, whether affixed to the soil or not, be deemed to be forfeited to Her Majesty.
+(10) All buildings erected on lands of the Crown without the authority in writing of the Commissioner shall, whether affixed to the soil or not, be deemed to be forfeited to the Sovereign.
 
 1924 No 31 ss 39, 40, 41
 
@@ -4257,6 +4300,9 @@ but shall not include any lands which are subject to the [Forests Act 1949](../1
 - Section 176(2)(e): repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
 - Section 176(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 176(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 176(8): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 176(9): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 176(10): editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -4950,7 +4996,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Crown Pastoral Land Reform Act 2022 (2022 No 22): [Part 2](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371597)
 
