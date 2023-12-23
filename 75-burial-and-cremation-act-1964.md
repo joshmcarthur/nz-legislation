@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 18 November 1964
 
@@ -343,13 +343,13 @@ The following provisions shall apply with respect to the digging, making, erecti
 
 <a id="DLM355458"></a>
 
-#### 15 Burial of members of Her Majesty's Forces, etc
+#### 15 Burial of members of His Majesty's Forces, etc
 
 (1) Notwithstanding anything in this Act, a local authority may—
 
 - (a) set aside permanently a part of any cemetery under its control and management to be used for the burial of the bodies of—
-  - (i) persons who have been on operational service in Her Majesty's Forces; and
-  - (ii) the husband, wife, civil union partner, or de facto partner of a person who has been on operational service in Her Majesty's Forces:
+  - (i) persons who have been on operational service in His Majesty's Forces; and
+  - (ii) the husband, wife, civil union partner, or de facto partner of a person who has been on operational service in His Majesty's Forces:
 - (b) without fee,—
   - (i) permit burials to take place in the part of the cemetery set aside under paragraph (a):
   - (ii) grant (whether in perpetuity or for a limited period) the exclusive right of burial in that part of the cemetery.
@@ -373,7 +373,10 @@ The following provisions shall apply with respect to the digging, making, erecti
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 November 1997, by [section 3](../1997/36-burial-and-cremation-amendment-act-1997.md#DLM409972) of the Burial and Cremation Amendment Act 1997 (1997 No 36).
+- Section 15 heading: editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 15(1)(a)(i): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(1)(a)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 15(1)(a)(ii): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 15(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(2): amended, on 22 October 2003, by [section 3](../2003/63-burial-and-cremation-amendment-act-2003.md#DLM216531) of the Burial and Cremation Amendment Act 2003 (2003 No 63).
 - Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -979,7 +982,7 @@ provided that the Minister may by the closing order or any subsequent notice in 
 
 - (a) the cemetery or burial ground should be reopened; and
 - (b) the local authority has consulted the appropriate persons or organisations; and
-- (c) the reopening complies with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+- (c) the reopening complies with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2) The reopening order must specify—
 
@@ -993,7 +996,7 @@ provided that the Minister may by the closing order or any subsequent notice in 
 <details><summary>Amendment history</summary>
 
 - Section 45A: inserted, on 15 November 2000, by [section 3](../2000/55-burial-and-cremation-amendment-act-2000.md#DLM75765) of the Burial and Cremation Amendment Act 2000 (2000 No 55).
-- Section 45A(1)(c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45A(1)(c): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1033,14 +1036,14 @@ The Minister may, by any reopening order or by any later notice in the *Gazette*
 
 #### 45D Crematoria situated within reopened cemeteries or burial grounds
 
-(1) In any case where a closed crematorium is situated within the boundaries of a cemetery or burial ground that is to be reopened, the Minister, if satisfied that the appropriate consent has been obtained under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), may specify, in the reopening order or in any later notice in the *Gazette*, whether or not the closed crematorium is to be reopened.
+(1) In any case where a closed crematorium is situated within the boundaries of a cemetery or burial ground that is to be reopened, the Minister, if satisfied that the appropriate consent has been obtained under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), may specify, in the reopening order or in any later notice in the *Gazette*, whether or not the closed crematorium is to be reopened.
 
 (2) The Minister may make such other provision as the Minister thinks fit for the future control, management, and use of the reopened crematorium.
 
 <details><summary>Amendment history</summary>
 
 - Section 45D: inserted, on 15 November 2000, by [section 3](../2000/55-burial-and-cremation-amendment-act-2000.md#DLM75765) of the Burial and Cremation Amendment Act 2000 (2000 No 55).
-- Section 45D(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 45D(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1705,7 +1708,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
