@@ -9,9 +9,9 @@ assent: "1992-07-24"
 
 # Northland Regional Council and Far North District Council Vesting and Empowering Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [Official version](https://www.legislation.govt.nz/act/local/1992/2/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md) · [Official version](https://www.legislation.govt.nz/act/local/1992/2/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 24 July 1992
 
@@ -31,12 +31,12 @@ Whereas—
 
 - (a) it is agreed by the Northland Regional Council and the Far North District Council that it is desirable that land and certain other assets and liabilities of the Northland Regional Council should be vested in the Far North District Council:
 - (b) it is desirable that the Far North District Council be granted authorities and powers to levy mooring charges:
-- (c) it is desirable to make special provision in respect of related resource consents and effect of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) on the land concerned:
+- (c) it is desirable to make special provision in respect of related resource consents and effect of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) on the land concerned:
 - (d) it is desirable to repeal the Northland Harbour Board Act 1965.
 
 <details><summary>Amendment history</summary>
 
-- Preamble paragraph (c): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Preamble paragraph (c): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -108,23 +108,23 @@ The real and personal property and resource consents vested in the District Coun
 
 <a id="DLM80192"></a>
 
-#### 7 Application of Natural and Built Environment Act 2023
+#### 7 Application of Resource Management Act 1991
 
-(1) Notwithstanding anything in [section 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
+(1) Notwithstanding anything in [section 218](../../public/1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991,—
 
 - (a) the vesting of any land by this Act; or
 - (b) the application for or issue of a certificate of title pursuant to such vesting in the name of the District Council; or
 - (c) the issue of any certificate of title to the Crown in respect of any land adjoining that land under the Foreshore and Seabed Endowment Revesting Act 1991—
 
-shall not constitute a subdivision for the purposes of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+shall not constitute a subdivision for the purposes of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) [Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 shall not apply to any land vested in the District Council under this Act, nor shall the Regional Council or the District Council be required to apply for a subdivision consent under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 in respect of the vesting of any such land by virtue of this Act.
+(2) [Section 11](../../public/1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 shall not apply to any land vested in the District Council under this Act, nor shall the Regional Council or the District Council be required to apply for a subdivision consent under [Part 6](../../public/1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991 in respect of the vesting of any such land by virtue of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 7 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7 heading: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -132,7 +132,7 @@ shall not constitute a subdivision for the purposes of the [Natural and Built En
 
 #### 8 Mooring charges
 
-(1) The District Council may, by bylaw made under the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), impose charges payable by persons (other than the District Council or Regional Council) who use or have the right to use any pile or swing mooring within any coastal marine area (as that term is defined in the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)) that adjoins the district of the District Council.
+(1) The District Council may, by bylaw made under the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), impose charges payable by persons (other than the District Council or Regional Council) who use or have the right to use any pile or swing mooring within any coastal marine area (as that term is defined in the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)) that adjoins the district of the District Council.
 
 (2) Any such charges may be collected by the Regional Council on behalf of the District Council; and the Regional Council shall specify in its invoices that the charge is being collected on behalf of the District Council.
 
@@ -142,7 +142,7 @@ shall not constitute a subdivision for the purposes of the [Natural and Built En
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8(1): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -506,4 +506,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
