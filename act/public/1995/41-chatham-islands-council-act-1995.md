@@ -9,9 +9,9 @@ assent: "1995-07-29"
 
 # Chatham Islands Council Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/41-chatham-islands-council-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/41-chatham-islands-council-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/41/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 29 July 1995
 
@@ -113,9 +113,9 @@ A territorial authority to be known as the Chatham Islands Council is hereby con
   - (i) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
   - (ii) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and
   - (iii) the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393); and
-  - (iv) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (iv) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (v) any other public Act; and
-- (b) a regional council under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (b) a regional council under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (c) a regional authority under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 (2) Except as otherwise provided in this Act or any other Act, the Chatham Islands Council shall have the functions, duties, and powers conferred on the former council by or under any Act that is for the time being in force.
@@ -123,8 +123,8 @@ A territorial authority to be known as the Chatham Islands Council is hereby con
 <details><summary>Amendment history</summary>
 
 - Section 7(1): substituted, on 7 July 2004, by [section 3](../2004/60-chatham-islands-council-amendment-act-2004.md#DLM303110) of the Chatham Islands Council Amendment Act 2004 (2004 No 60).
-- Section 7(1)(a)(iv): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1)(a)(iv): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1)(b): amended, on 7 July 2010, by [section 4](../2010/52-chatham-islands-council-amendment-act-2010.md#DLM3040505) of the Chatham Islands Council Amendment Act 2010 (2010 No 52).
 - Section 7(1)(c): added, on 7 July 2010, by [section 4](../2010/52-chatham-islands-council-amendment-act-2010.md#DLM3040505) of the Chatham Islands Council Amendment Act 2010 (2010 No 52).
 
@@ -469,6 +469,35 @@ The amount of any unpaid council dues may be recovered by the Chatham Islands Co
 
 ### Resource management
 
+<a id="LMS930828"></a>
+
+#### 26 Resource management planning
+
+(1) The Chatham Islands Council must have a single resource management document.
+
+(2) That document must contain all the information that the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) requires to be contained in—
+
+- (a) a regional policy statement; and
+- (b) a regional coastal plan; and
+- (c) a district plan.
+
+(3) That document may also contain provision for—
+
+- (a) the matters provided for in [section 67](../1991/69-resource-management-act-1991.md#DLM233630) of the Resource Management Act 1991; and
+- (b) regional rules made in accordance with [section 68](../1991/69-resource-management-act-1991.md#DLM233635) of the Resource Management Act 1991.
+
+(4) The Chatham Islands Council may develop, in addition to the document specified in subsection (1), 1 or more regional plans in accordance with [section 65](../1991/69-resource-management-act-1991.md#DLM233613) of the Resource Management Act 1991.
+
+(5) Despite [section 28(b)](../1991/69-resource-management-act-1991.md#DLM232548) of the Resource Management Act 1991, the Minister of Conservation has the function of approving any part of the document specified in subsection (1) that relates to the coastal marine area.
+
+(6) The Chatham Islands Council must publicly notify the proposed Chatham Islands resource management document no later than 2 years after the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
+
 <a id="DLM368038"></a>
 
 #### 26 Resource management planning
@@ -485,11 +514,11 @@ The amount of any unpaid council dues may be recovered by the Chatham Islands Co
 
 #### 27 Time periods for consent hearings
 
-Where the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or any regulations made pursuant to that Act, specifies any period of time within which the consent authority or any other person must perform any action in the course of the consent hearing process, and where the consent is required for an activity within the area of the Chatham Islands Territory, that time period shall be extended by 5 working days.
+Where the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any regulations made pursuant to that Act, specifies any period of time within which the consent authority or any other person must perform any action in the course of the consent hearing process, and where the consent is required for an activity within the area of the Chatham Islands Territory, that time period shall be extended by 5 working days.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 27: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -497,7 +526,7 @@ Where the [Natural and Built Environment Act 2023](https://github.com/joshmcarth
 
 #### 28 Enforcement officers
 
-Notwithstanding [section 725](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, the Chatham Islands Council may authorise—
+Notwithstanding [section 38](../1991/69-resource-management-act-1991.md#DLM233057) of the Resource Management Act 1991, the Chatham Islands Council may authorise—
 
 - (a) any of its officers; or
 - (b) any of the officers of the new Ministry or the Ministry of Fisheries or the Department of Conservation or the New Zealand Police, subject to such terms and conditions as to the payment of salary and expenses and as to the appointment of his or her duties as may be agreed between the relevant authorities,—
@@ -506,7 +535,7 @@ to carry out all or any of the functions and powers as an enforcement officer un
 
 <details><summary>Amendment history</summary>
 
-- Section 28: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 28: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 28(b): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 </details>
@@ -755,64 +784,6 @@ shall, in the absence of proof to the contrary, be sufficient evidence that the 
 
 Nothing in [section 101ZZQ](../1974/66-local-government-act-1974.md#DLM418135) of the Local Government Act 1974 shall apply in respect of the first determination of remuneration made after the commencement of this clause in relation to the Chatham Islands Council.
 
-**Local Government (Rating) Act 2002**
-
-2002-03-30
-
-see section 2
-
-<a id="LMS209057"></a>
-
-#### 1 Title
-
-This Act is the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393).
-
-<a id="LMS209060"></a>
-
-## Part 1 Preliminary and key provisions
-
-<a id="LMS209059"></a>
-
-### Subpart 1 Preliminary provisions
-
-<a id="LMS209058"></a>
-
-#### 2 Commencement
-
-(1) Section 137(1), so far as it relates to the item relating to section 122ZAA of the Local Government Act 1974 in Schedule 5, comes into force on the day after the date on which this Act receives the Royal assent.
-
-(2) The following provisions come into force on the day after the date on which this Act receives the Royal assent, but only for the purpose of rating in a financial year that begins on or after 1 July 2003:
-
-- (a) section 11, so far as it relates to district valuation rolls; and
-- (b) section 137(1), so far as it relates to—
-  - (i) Schedule 4; and
-  - (ii) items relating to the Rating Valuations Regulations 1998 in Schedule 5.
-
-(3) The following provisions come into force on 30 April 2003:
-
-- (a) section 11, so far as it relates to rating information databases; and
-- (b) sections 27 to 36.
-
-(4) The rest of this Act comes into force on 1 July 2003.
-
-<a id="LMS209064"></a>
-
-## Part 5 Replacement of rates and miscellaneous matters
-
-<a id="LMS209063"></a>
-
-### Subpart 2 Miscellaneous matters
-
-### Amendments, savings, repeals of other enactments, and transitional provisions
-
-<a id="LMS209062"></a>
-
-#### 137 Amendments to other enactments
-
-(1) The Acts and regulations specified in Schedules 4 and 5 are amended in the manner indicated in those schedules.
-
-(2) However, those Acts and regulations continue in force as if they had not been amended to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
-
 **Notes**
 
 ### 1 General
@@ -830,6 +801,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
 
