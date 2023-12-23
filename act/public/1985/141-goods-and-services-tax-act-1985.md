@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 3 December 1985
 
@@ -1095,12 +1095,12 @@ For the purposes of [section 5(6ED) and (6EE](#DLM81877)), an example of a charg
 
 (7B) For the purposes of this Act, a local authority is treated as supplying goods and services to a person if the local authority requires a contribution from the person as—
 
-- (a) a financial contribution that is a condition of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) a financial contribution that is a condition of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (7C) For the purposes of this Act, a person who makes a contribution to a local authority is treated as supplying goods and services to the local authority to the extent that the contribution consists of land and is—
 
-- (a) a financial contribution that is a condition of a resource consent under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) a financial contribution that is a condition of a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (7D) *\[Repealed\]*
@@ -1225,7 +1225,7 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - (a) the registered person has disposed of the goods or services or the person ceased to be a registered person; and
 - (b) the Commissioner considered that the person, prior to disposal,—
   - (i) increased their non-taxable use of the goods or services; and
-  - (ii) applied [section 21FB](#DLM6183228) in contemplation of disposing of the goods or services, or ceasing their taxable activity.
+  - (ii) applied [section 21FB](#LMS851151) in contemplation of disposing of the goods or services, or ceasing their taxable activity.
 
 (16C) A disposal of the goods or services referred to in subsection (16) or (16B) by the person—
 
@@ -1339,9 +1339,9 @@ the amount recovered is deemed to be consideration received for a supply of serv
 - Section 5(7)(a) proviso: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(7)(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by [section 86(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(7B): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 5(7B)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(7B)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(7C): inserted, on 25 November 2003, by [section 144(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232930) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 5(7C)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(7C)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(7D): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by [section 5(2)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925109) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7F): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
@@ -3883,7 +3883,7 @@ Where taxable supply information or supply correction information has been issue
   - (i) physically performed in New Zealand; and
   - (ii) supplied to a non-resident person in New Zealand who is not a registered person; and
 - (dd) an amount of output tax charged on a supply of distantly taxable goods to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid, a consumption tax in another country or territory when the goods are supplied to a person in New Zealand who is not a registered person; and
-- (e) any amount calculated under [sections 21D(1) and (3)(a)](#DLM83936), [21F](#DLM83944), and [21FB(2)](#DLM6183228); and
+- (e) any amount calculated under [sections 21D(1) and (3)(a)](#DLM83936), [21F](#DLM83944), and [21FB(2)](#LMS851151); and
 - (ea) *\[Repealed\]*
 - (f) any amount of input tax in relation to any supply in respect of which [section 19F](#LMS849288) has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, taxable supply information in relation to that supply; and
 - (g) any amount calculated in accordance with [section 20A](#DLM83849) in relation to any goods and services so supplied during that taxable period; and
@@ -4030,10 +4030,10 @@ full input tax deduction × percentage intended use.
 
 - (a) in the case of a registered person who is required to account for tax payable on an invoice or a hybrid basis under [section 19](#DLM83446), if the supply is made or is deemed to be made during the taxable period; or
 - (b) in the case of a registered person who is required to account for tax payable on a payments basis under [section 19](#DLM83446)—
-  - (i) to the extent that payment for the supply has been received during the taxable period, if the supply is a supply of goods and services which is deemed to take place under any one of [sections 9(1)](#DLM82419), 9(3)(a), 9(3)(aa), 9(6), 9(8), [25(2)(a)](#DLM83995), 25(4) and is not treated by [section 8(4B)](#DLM82299) as being made in New Zealand; or
-  - (ib) to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by [section 8(4B)](#DLM82299) together with any one of [sections 9(1)](#DLM82419), 9(3)(a), 9(3)(aa), 9(6), 9(8), [25AA(2)(a)](#DLM84314) or 25AA(3)(a); or
+  - (i) to the extent that payment for the supply has been received during the taxable period, if the supply is a supply of goods and services which is deemed to take place under any one of [sections 9(1), 9(3)(a), 9(3)(aa), 9(6), 9(8)](#DLM82419), [25(2)(a)](#DLM83995), [25(4)](#DLM83995) and is not treated by [section 8(4B)](#DLM82299) as being made in New Zealand; or
+  - (ib) to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by [section 8(4B)](#DLM82299) together with any one of [sections 9(1), 9(3)(a), 9(3)(aa), 9(6), 9(8)](#DLM82419), [25AA(2)(a) or 25AA(3)(a)](#DLM84314); or
   - (ii) if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or
-- (c) in the case of a registered person who is required to account for tax payable under [section 21D(1) and (3)(b)](#DLM83936) or [21FB(4)(b)](#DLM6183228), for the relevant adjustment period; or
+- (c) in the case of a registered person who is required to account for tax payable under [section 21D(1) and (3)(b)](#DLM83936) or [21FB(4)(b)](#LMS851151), for the relevant adjustment period; or
 - (d) in the case of a registered person who elected to return output tax under [section 91(3)](#LMS853193), the taxable period in which the election was made.
 
 (4B) A person who is treated under [section 5(23B)](#DLM81877) as a supplier of goods under [section 11(1)(mb)](#DLM82734) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person required to account for tax under section 5(23B) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
@@ -4428,7 +4428,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 - (ab) the person is a non-resident who has incurred input tax as defined in [section 3A(1)(b)](#DLM81865) for goods and who—
   - (i) exports the goods in or before the adjustment period; and
   - (ii) disposes of the goods overseas in the adjustment period or holds the goods overseas at the end of the adjustment period:
-- (ac) the person has made an adjustment under [section 21FB](#DLM6183228) for a change in use of the goods or services and has not changed the use of the goods or services since that change:
+- (ac) the person has made an adjustment under [section 21FB](#LMS851151) for a change in use of the goods or services and has not changed the use of the goods or services since that change:
 - (b) the value of the goods or services, excluding GST, is 10,000 or less:
 - (c) the difference between the percentage intended use on acquisition and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
 - (d) the difference between the previous actual use calculated for the most recent adjustment period in which an adjustment was made and the percentage actual use for the relevant adjustment period is less than 10 percentage points, but this paragraph does not apply if the adjustment amounts to more than $1,000:
@@ -4702,14 +4702,14 @@ full input tax deduction × new intended use percentage − previous net deducti
 
 - (a) **percentage actual use**, for a registered person and an adjustment period,—
   - (i) means the extent to which the goods or services are actually used by the person for making taxable supplies; and
-  - (ii) is calculated for the period that starts when the goods or services are acquired, or if [section 21FB](#DLM6183228) has been applied to the goods or services, from the point of the calculation made under that section and finishes at the end of the relevant adjustment period; and
+  - (ii) is calculated for the period that starts when the goods or services are acquired, or if [section 21FB](#LMS851151) has been applied to the goods or services, from the point of the calculation made under that section and finishes at the end of the relevant adjustment period; and
   - (iii) is expressed as a percentage of total use:
 - (b) **percentage intended use**, for a registered person, means the extent to which the goods or services are intended to be used by the person for making taxable supplies, estimated at the time of acquisition under [section 20(3G)](#DLM83479) and expressed as a percentage of total use:
 - (c) **percentage difference** means the difference between the percentage actual use determined under paragraph (a) and, as applicable,—
   - (i) the percentage intended use determined under paragraph (b); or
   - (ii) for a subsequent adjustment period following a period in which a person has made an adjustment, the previous actual use of the goods or services in the earlier period.
 
-(2) For the purposes of this section and [sections 20G](#DLM5499529), [21 to 21F](#DLM83898), [21FB](#DLM6183228), and [21H](#DLM83952),—
+(2) For the purposes of this section and [sections 20G](#DLM5499529), [21 to 21F](#DLM83898), [21FB](#LMS851151), and [21H](#DLM83952),—
 
 - (a) the first adjustment period is a period that—
   - (i) starts on the date of acquisition; and
@@ -9116,7 +9116,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Water Services Entities Amendment Act 2023 (2023 No 44): [section 33](../2023/44-water-services-entities-amendment-act-2023.md#LMS855412)
 
