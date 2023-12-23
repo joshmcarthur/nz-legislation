@@ -10,9 +10,9 @@ gazetted: "2004-11-11"
 
 # Building (Forms) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Silvia Cartwright, Governor-General
 
@@ -882,15 +882,15 @@ Date:
 
 [Section 37](../../../act/public/2004/72-building-act-2004.md#DLM306372), Building Act 2004
 
-###### Restrictions on commencing building work under the Natural and Built Environment Act 2023
+###### Restrictions on commencing building work under the Resource Management Act 1991
 
-The building work referred to in the attached project information memorandum is also required to have the following resource consents under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+The building work referred to in the attached project information memorandum is also required to have the following resource consents under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264):
 
 \[*list resource consents required*\]
 
 As these resource consents will or may materially affect the building work to which the attached project information memorandum relates, until they have been granted \*no building work may proceed/\*building work may only proceed to the extent stated below:
 
-Failure to comply with the requirements of this notice may result in legal action being taken against you under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+Failure to comply with the requirements of this notice may result in legal action being taken against you under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
 
 Signature:
 
@@ -904,7 +904,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 form 4: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 Part 2 form 4: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -2034,7 +2034,7 @@ I apply for a determination in relation to the following matter/s: \[*include, f
   - (†(iiia) †issue/†refuse to issue a certificate for public use for the following †premises/†part of premises \[*state details of the premises or part of premises*\]
   - (†(iv) †issue/†amend/†impose a condition on a notice to fix for the following building work: \[*state details of the building work*\]
 - (†(d) \[*Name of territorial authority*\]’s exercise of its power to require the following building work as the result of an alteration to or change of use of the building: \[*state details of the building work*\]
-- (†(e) The issue of a certificate under [section 589](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 by the \[*name of territorial authority*\] that the building complies or will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the subdivision and the effect it will have on the building*\]
+- (†(e) The issue of a certificate under [section 224(f)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 by the \[*name of territorial authority*\] that the building complies or will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the subdivision and the effect it will have on the building*\]
 - (†(f) \[*Name of territorial authority*\]’s †exercise of/†failure to exercise its power to deal with a †dangerous/†earthquake-prone/†insanitary building as follows: \[*state details of the building work*\]
 - (†(g) \[*Name of regional authority*\]’s †exercise of/†failure to exercise its powers in relation to the dam as follows: \[*state details of the building work*\].
 
@@ -2062,7 +2062,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 form 14: amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 Part 2 form 14: amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(a)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(3)(b)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
 - Schedule 2 Part 2 form 14: amended, on 10 January 2020, by [regulation 6(4)](../2019/309-building-forms-amendment-regulations-2019.md#LMS288898) of the Building (Forms) Amendment Regulations 2019 (LI 2019/309).
@@ -2391,7 +2391,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Building (Forms) Amendment Regulations 2022](../2022/175-building-forms-amendment-regulations-2022.md#LMS697654) (SL 2022/175)
 
