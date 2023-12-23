@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 4 October 2007
 
@@ -479,7 +479,7 @@ This Act binds the Crown.
 
 (6) The Crown executes a deed if—
 
-- (a) it is signed on behalf of the Crown by 1 or more Ministers of the Crown or other officers or employees of the Crown of Her Majesty the Queen in right of New Zealand having express or implied authority to sign the deed on behalf of the Crown; and
+- (a) it is signed on behalf of the Crown by 1 or more Ministers of the Crown or other officers or employees of the Crown of the Sovereign in right of New Zealand having express or implied authority to sign the deed on behalf of the Crown; and
 - (b) in the case of a deed signed by only 1 person under paragraph (a), the signature is witnessed in accordance with subsection (7).
 
 (7) A witness—
@@ -502,6 +502,12 @@ This Act binds the Crown.
   - (ii) if the binding force of the deed is subject to the fulfilment of 1 or more conditions, when each condition is fulfilled.
 
 1952 No 51 [ss 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(6)(a): editorial change made by the PCO, on 1 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM969117"></a>
 
@@ -6696,7 +6702,7 @@ In this subpart,—
 - (a) the execution of any instrument; or
 - (b) the doing of any other thing necessary to give effect to the order.
 
-(4) [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to a transfer or other disposition of land giving effect to an order of the court under subsection (1).
+(4) [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 does not apply to a transfer or other disposition of land giving effect to an order of the court under subsection (1).
 
 (5) [Section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 does not apply to any easement granted in an order of the court under subsection (1).
 
@@ -6710,7 +6716,7 @@ In this subpart,—
 
 <details><summary>Amendment history</summary>
 
-- Section 325(4): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 325(4): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 325(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 325(6)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
@@ -6728,13 +6734,13 @@ In this subpart,—
 
 **landlocked land** means a piece of land to which there is no reasonable access
 
-**reasonable access**, in relation to land, means physical access for persons or services of a nature and quality that is reasonably necessary to enable the owner or occupier of the land to use and enjoy the land for any purpose for which it may be used in accordance with any right, permission, authority, consent, approval, or dispensation enjoyed or granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+**reasonable access**, in relation to land, means physical access for persons or services of a nature and quality that is reasonably necessary to enable the owner or occupier of the land to use and enjoy the land for any purpose for which it may be used in accordance with any right, permission, authority, consent, approval, or dispensation enjoyed or granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 1952 No 51 [s 129B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 326 **reasonable access**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 326 **reasonable access**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6822,7 +6828,7 @@ In determining an application for an order under [section 328](#DLM969585), the 
   - (ii) vary, to the extent that the court considers necessary, any mortgage, lease, or contract relating to that land:
 - (b) declare that any land that is to be vested in any person is to become subject to the terms, conditions, liabilities, and encumbrances on and subject to which the owner of the landlocked land holds that land, and accordingly that every instrument affecting the owner’s rights and obligations in respect of the landlocked land is to apply to the vested land as if that land had been expressly referred to in that instrument.
 
-(3) [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 does not apply to a transfer, exchange, or other disposition of land giving effect to an order of the court under [section 328](#DLM969585).
+(3) [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 does not apply to a transfer, exchange, or other disposition of land giving effect to an order of the court under [section 328](#DLM969585).
 
 (4) [Section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 does not apply to any easement granted in an order of the court under [section 328](#DLM969585).
 
@@ -6836,7 +6842,7 @@ In determining an application for an order under [section 328](#DLM969585), the 
 
 <details><summary>Amendment history</summary>
 
-- Section 330(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 330(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 330(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 330(5)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
@@ -6886,7 +6892,7 @@ This subpart applies to—
 
 (3) Subsection (4) applies if—
 
-- (a) the applicant’s land may be used for residential purposes under rules in the relevant proposed or operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (a) the applicant’s land may be used for residential purposes under rules in the relevant proposed or operative district plan; and
 - (b) the application is made in relation to the use or enjoyment of the land for those purposes; but
 - (c) no building intended for residential purposes has been erected on the land.
 
@@ -6899,7 +6905,7 @@ This subpart applies to—
 
 <details><summary>Amendment history</summary>
 
-- Section 333(3)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 333(3)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6922,11 +6928,11 @@ This subpart applies to—
 - (a) the order is fair and reasonable; and
 - (b) the order is necessary to remove, prevent, or prevent the recurrence of—
   - (i) an actual or potential risk to the applicant’s life or health or property, or the life or health or property of any other person lawfully on the applicant’s land; or
-  - (ii) an undue obstruction of a view that would otherwise be enjoyed from the applicant’s land, if that land may be used for residential purposes under rules in a relevant proposed or operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or from any building erected on that land and used for residential purposes; or
+  - (ii) an undue obstruction of a view that would otherwise be enjoyed from the applicant’s land, if that land may be used for residential purposes under rules in a relevant proposed or operative district plan, or from any building erected on that land and used for residential purposes; or
   - (iii) an undue interference with the use of the applicant’s land for the purpose of growing any trees or crops; or
   - (iv) an undue interference with the use or enjoyment of the applicant’s land by reason of the fall of leaves, flowers, fruit, or branches, or shade or interference with access to light; or
   - (v) an undue interference with any drain or gutter on the applicant’s land, by reason of its obstruction by fallen leaves, flowers, fruit, or branches, or by the root system of a tree; or
-  - (vi) any other undue interference with the reasonable use or enjoyment of the applicant’s land for any purpose for which it may be used under rules in the relevant proposed or operative plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+  - (vi) any other undue interference with the reasonable use or enjoyment of the applicant’s land for any purpose for which it may be used under rules in the relevant proposed or operative district plan; and
 - (c) a refusal to make the order would cause hardship to the applicant or to any other person lawfully on the applicant’s land that is greater than the hardship that would be caused to the defendant or any other person by the making of the order.
 
 (2) In determining whether to make an order under [section 333](#DLM969592), the court must—
@@ -6940,8 +6946,8 @@ This subpart applies to—
 
 <details><summary>Amendment history</summary>
 
-- Section 335(1)(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 335(1)(b)(vi): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 335(1)(b)(ii): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 335(1)(b)(vi): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -6957,13 +6963,13 @@ This subpart applies to—
 - (d) any historical, cultural, or scientific significance of the tree:
 - (e) any likely effect of the removal or trimming of the tree on ground stability, the water table, or run-off.
 
-(2) Except for a purpose referred to in [section 335(1)(b)(i)](#DLM969594), the court may not make an order under [section 333](#DLM969592) relating to any tree that is the subject of a requirement lawfully made by a heritage protection authority under the provisions of [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) Except for a purpose referred to in [section 335(1)(b)(i)](#DLM969594), the court may not make an order under [section 333](#DLM969592) relating to any tree that is the subject of a requirement lawfully made by a heritage protection authority under the provisions of [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991.
 
 1952 No 51 [s 129C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 336(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 336(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -7062,13 +7068,13 @@ This subpart applies to—
 
 #### 340 Order under section 339(1)(b) subject to restrictions on subdivision of land
 
-(1) No order under [section 339(1)(b)](#DLM969599) (and no related order under section 339(4)) may subdivide land contrary to [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(1) No order under [section 339(1)(b)](#DLM969599) (and no related order under section 339(4)) may subdivide land contrary to [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
 
 (2) A court that concludes that an order under [section 339(1)(b)](#DLM969599) (or a related order under section 339(4)) would contravene subsection (1) may make an order of that kind that does not contravene that subsection, or may instead make an order under section 339(1)(a) or (c) (and any related order under section 339(4)).
 
 <details><summary>Amendment history</summary>
 
-- Section 340(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 340(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -7969,7 +7975,7 @@ The mortgagor will—
 
 - (a) pay all rates, taxes, and charges for the mortgaged land as and when they become due; and
 - (b) perform all duties and obligations imposed on the owner or occupier of the mortgaged land concerning the land, including (without limitation) all obligations binding on the owner or occupier of the land under—
-  - (i) the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or any consent given, or any notice, order, or requirement made, under that Act or under the rules of any regional or district plan; and
+  - (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any consent given, or any notice, order, or requirement made, under that Act or under the rules of any regional or district plan; and
   - (ii) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) or any building consent given under that Act; and
 - (c) comply with all notices and demands relating to the mortgaged land made under the provisions of any other enactment, ordinance, or bylaw.
 
@@ -7977,7 +7983,7 @@ The mortgagor will—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1 clause 4(b)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 Part 1 clause 4(b)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -8123,7 +8129,7 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
 
 (2) The power to subdivide conferred by subclause (1) includes the following powers:
 
-- (a) to apply for and obtain all necessary consents under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):
+- (a) to apply for and obtain all necessary consents under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) to comply with all reasonable and proper conditions of consent, including (without limitation)—
   - (i) the payment of any financial contributions:
   - (ii) the vesting of reserves:
@@ -8140,7 +8146,7 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1 clause 14(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 2 Part 1 clause 14(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 2 Part 1 clause 14(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -9749,7 +9755,7 @@ Insert after [section 14(6AA)](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### Trustee Companies Management Amendment Act 1978 (1978 No 39)
 
-Section 7(d): omit “Foreclose,” and “distrain for rent,”.
+[Section 7(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md): omit “Foreclose,” and “distrain for rent,”.
 
 <a id="DLM1435159"></a>
 
@@ -9784,7 +9790,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
