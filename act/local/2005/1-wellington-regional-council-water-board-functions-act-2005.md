@@ -9,9 +9,9 @@ assent: "2005-03-24"
 
 # Wellington Regional Council (Water Board Functions) Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/local/2005/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2005/1-wellington-regional-council-water-board-functions-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/local/2005/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 24 March 2005
 
@@ -67,13 +67,13 @@ In this Act, unless the context otherwise requires,—
 
 **forestry area** and **water collection area** have the same meaning as in [section 2](../1972/3-wellington-regional-water-board-act-1972.md#DLM70022) of the Wellington Regional Water Board Act 1972
 
-**renewable energy** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**renewable energy** has the same meaning as in [section 2(1)](../../public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **works** has the same meaning as in [section 2](../../public/1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992.
 
 <details><summary>Amendment history</summary>
 
-- Section 3 **renewable energy**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3 **renewable energy**: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -140,4 +140,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
