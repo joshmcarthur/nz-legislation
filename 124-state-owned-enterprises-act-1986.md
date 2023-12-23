@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 18 December 1986
 
@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 **company** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **equity bond** means a State enterprise equity bond issued pursuant to [section 12](#DLM98038)
 
@@ -95,6 +95,7 @@ and **shareholder** has a corresponding meaning
 <details><summary>Amendment history</summary>
 
 - Section 2 **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2 **crown**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2 **equity bond**: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 2 **financial statements**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -544,7 +545,7 @@ A failure by a State enterprise to comply with any provision contained in [Part 
 
 - (a) transfer to the State enterprise assets and liabilities of the Crown (being assets and liabilities relating to the activities to be carried on by the State enterprise):
 - (b) authorise the State enterprise to act on behalf of the Crown in providing goods or services, or in managing assets or liabilities of the Crown:
-- (ba) vest in the State enterprise any rights conferred by designations under operative plans under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) applying to land transferred to the State enterprise:
+- (ba) vest in the State enterprise any rights conferred by designations under operative district plans under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applying to land transferred to the State enterprise:
 - (c) grant to the State enterprise leases, licences, easements, permits, or rights of any kind in respect of any assets or liabilities of the Crown—
 
 for such consideration, and on such terms and conditions, as the shareholding Ministers may agree with the State enterprise.
@@ -625,7 +626,7 @@ made between the owner for the time being of the land and the holder for the tim
 <details><summary>Amendment history</summary>
 
 - Section 23(1)(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 23(1)(ba): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 23(1)(ba): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 23(5)(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
 - Section 23(6A): inserted, on 4 July 1990, by [section 2(1)](../1990/83-state-owned-enterprises-amendment-act-no-3-1990.md#DLM214649) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
 - Section 23(6B): inserted, on 4 July 1990, by [section 2(1)](../1990/83-state-owned-enterprises-amendment-act-no-3-1990.md#DLM214649) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
@@ -852,13 +853,13 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (4) Upon its resumption pursuant to subsection (1)(a), the land or interest in land shall be dealt with in accordance with an agreement made between the Crown and the relevant tribe or, if they fail to agree, in accordance with any recommendation of the Waitangi Tribunal pursuant to an application made under [section 6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975.
 
-(5) A resumption of land or of an interest in land pursuant to subsection (1)(a) is not a subdivision within the meaning of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(5) A resumption of land or of an interest in land pursuant to subsection (1)(a) is not a subdivision within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
 - Section 27D: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 10(1)](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132592) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 - Section 27D(1): amended, on 10 April 1992, by [section 9](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261073) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 27D(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 27D(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 27D(5): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -913,7 +914,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 - (b) all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 - (c) all livestock, products from livestock, and crops:
 - (d) all financial products within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
-- (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and all applications for and objections against applications for such rights:
+- (e) all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and all applications for and objections against applications for such rights:
 - (f) all patents, trade marks, designs, copyright, and other intellectual property rights whether enforceable by Act or rule of law:
 - (g) goodwill, and any business undertaking:
 - (h) all natural gas, petroleum, and other hydrocarbons
@@ -946,7 +947,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 - Section 29(1): amended, on 10 April 1992, by [section 10(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261074) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 29(1) **assets** paragraph (d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(1) **assets** paragraph (e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 29(1) **assets** paragraph (e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 29(1) **assets** paragraph (e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 29(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) **transfer** paragraph (b): amended, on 10 April 1992, by [section 10(2)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261074) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
@@ -2491,7 +2492,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
