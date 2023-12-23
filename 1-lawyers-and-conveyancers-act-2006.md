@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 20 March 2006
 
@@ -6203,7 +6203,7 @@ The Council must consult the Council of the New Zealand Law Society—
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Publication** | The maker must publish it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -7130,7 +7130,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 **conveyance** means—
 
 - (a) a deed or agreement in writing—
-  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023:
+  - (i) for the sale and purchase of, or relating to, any interest in land or buildings, including a company lease within the meaning of [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991:
   - (ii) for the granting, in relation to any land or buildings, of a lease, tenancy, or licence to occupy, or for the sale and purchase or transfer or assignment of any such lease, tenancy, or licence:
   - (iii) for the sale and purchase of a business (including its shares and securities) and for any leases, licences, or rights connected with the business:
   - (iv) for the sale and purchase or lease of chattels, either separately or as part of an agreement to which subparagraph (i) or subparagraph (ii) or subparagraph (iii) applies:
@@ -7148,7 +7148,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 - Section 322(5)(d)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(6) **company** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 322(6) **conveyance** paragraph (a)(i): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 322(6) **conveyance** paragraph (a)(i): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 322(6) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -7824,9 +7824,18 @@ the New Zealand Law Society must so inform the Minister and submit to the Minist
 
 (2) This section comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Section 370](#DLM367875) | 12 February 2026 | [Clause 2](../../../secondary-legislation/pco-drafted/2025/320-lawyers-and-conveyancers-act-repeal-of-provisions-relating-to-solicitors.md#LMS1555951) of the Lawyers and Conveyancers Act (Repeal of Provisions Relating to Solicitors’ Fidelity Guarantee Fund) Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
 (3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-OIC
+OIC SL 2025/320 2026-02-12
 
 [s 363 to 369](#DLM364938)
 
@@ -9003,7 +9012,7 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 
 #### 7 Service of summons
 
-(1) A summons issued under [clause 6](#DLM368169) may be served—
+(1) A summons issued under [clause 6](#LMS138270) may be served—
 
 - (a) by delivering it to the person summoned; or
 - (b) by posting it to the person summoned at that person's usual place of residence.
@@ -9708,7 +9717,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
