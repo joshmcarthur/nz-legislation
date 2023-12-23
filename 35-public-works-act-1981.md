@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 3 October 1981
 
@@ -63,7 +63,7 @@ In this Act, unless the context otherwise requires,—
 
 **eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
 
-**Environment Court** means the Environment Court continued by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023
+**Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
@@ -146,7 +146,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
-- Section 2 **Environment Court**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 2 **Environment Court**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2 **essential work**: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -759,7 +759,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (6A) The Environment Court may, whether or not the parties consent,—
 
-- (a) accept evidence that was presented at a hearing described in [clause 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of the Natural and Built Environment Act 2023, or at a related inquiry or appeal heard by the court; and
+- (a) accept evidence that was presented at a hearing described in [section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the Resource Management Act 1991, or at a related inquiry or appeal heard by the court; and
 - (b) direct how evidence is to be given to the court.
 
 (7) The Environment Court shall—
@@ -783,7 +783,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (13) The Environment Court may award such costs as it considers just either in favour of or against the objector, the Crown, or the local authority.
 
-(14) Subject to [clauses 79 to 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023, no appeal shall lie from any report or recommendation of the Environment Court under this section.
+(14) Subject to [sections 299](../1991/69-resource-management-act-1991.md#DLM238272) and [308](../1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
 1928 No 21 s 22A(3)–(10); 1973 No 44 s 7(1)
 
@@ -797,7 +797,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(6): amended, on 1 April 1988, by section 8 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 24(6A): inserted, on 19 April 2017, by [section 192](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669509) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 24(6A)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24(6A)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(7): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(7)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -813,7 +813,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(12): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(13): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
-- Section 24(14): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24(14): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 24(14): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -902,7 +902,7 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 
 (7) If it appears to the court that the taking proposed is unreasonable or unnecessary, the court may order that natural material from the land in question shall not be taken, or shall not be taken in the manner proposed; or the court may order that natural material be taken from such land in such manner and to such extent only and subject to such limitations and restrictions as the court thinks fit; and all persons concerned shall be bound by any such order.
 
-(8) Nothing in this section shall derogate from the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(8) Nothing in this section shall derogate from the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991.
 
 1928 No 21 s 17
 
@@ -913,7 +913,7 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 - Section 27(5): amended, on 1 April 1988, by section 9(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(5)(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(8): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 27(8): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 27(8): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1381,14 +1381,14 @@ as the case may require.
 
 (2) Nothing in subsection (1) shall limit the liability of the Crown for any damage that may be caused by reason of the removal of any such timber or coal.
 
-(3) Nothing in this section shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(3) Nothing in this section shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 1928 No 21 s 40; 1971 No 25 s 245
 
 <details><summary>Amendment history</summary>
 
 - Section 46(3): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 46(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 46(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1676,8 +1676,8 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 
 **notified**, in relation to any land, means—
 
-- (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 517](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, or by a heritage protection authority under [section 562](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act, or by any such body or person under [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 6 of that Act or under the corresponding provisions of any former enactment; or
-- (b) designated for a public work or a project or work, or made the subject of a heritage protection order, included in an operative or a proposed plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); or
+- (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991, or by a heritage protection authority under [section 189](../1991/69-resource-management-act-1991.md#DLM236720) of that Act, or by any such body or person under [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
+- (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 - (d) *\[Repealed\]*
 - (e) made the subject of negotiations under [section 17](#DLM45778) or a notice under [section 18(1)](#DLM45783), in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be
@@ -1704,9 +1704,9 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 
 - Section 59 **Minister**: inserted, on 1 April 1988, by section 17(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 59 **notified** paragraph (a): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 59 **notified** paragraph (a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59 **notified** paragraph (a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 **notified** paragraph (b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 59 **notified** paragraph (b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 59 **notified** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 59 **notified** paragraph (d): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 59 **owner**: replaced, on 19 April 2017, by [section 193](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669510) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
@@ -1968,7 +1968,7 @@ Land Compensation Act 1961 s 5(5) (UK)
 (1) For the purposes of this section, the term **relevant date** means—
 
 - (a) the date on which notification was given under [section 18(1)(a)](#DLM45783); or
-- (b) the date on which a requirement was notified under [section 515](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
+- (b) the date on which a requirement was notified under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of the Resource Management Act 1991,—
 
 as the case may be.
 
@@ -1995,7 +1995,7 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 (8) Any person whose application is declined under subsection (7) may, within 15 working days after the receipt by him of the notice declining the application, appeal to the Environment Court against the declining of his application.
 
-(9) Every such appeal shall be made and determined by the Environment Court in the manner prescribed by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and any regulations made under that Act.
+(9) Every such appeal shall be made and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and any regulations made under that Act.
 
 (10) The decision of the Environment Court on any such appeal shall be final and binding.
 
@@ -2004,7 +2004,7 @@ and for the purposes of subsection (7), the period between the date of any such 
 <details><summary>Amendment history</summary>
 
 - Section 71(1): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 71(1)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 71(1)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 71(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 71(5)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
@@ -2013,7 +2013,7 @@ and for the purposes of subsection (7), the period between the date of any such 
 - Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(8): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(9): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 71(9): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 71(9): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 71(9): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(10): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -3116,7 +3116,7 @@ and all persons concerned shall be bound by any such order.
 
 - (a) *\[Repealed\]*
 - (b) a network operator within the meaning of [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; or
-- (ba) a network utility operator within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 which has approval as a requiring authority under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; or
+- (ba) a network utility operator within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991 which has approval as a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act; or
 - (c) the Airways Corporation of New Zealand Limited, a company that is a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).
 
 (2) Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
@@ -3146,7 +3146,7 @@ and all persons concerned shall be bound by any such order.
 - Section 111A(1)(a): repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 111A(1)(b): substituted, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
 - Section 111A(1)(ba): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 111A(1)(ba): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 111A(1)(ba): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 111A(1)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 111A(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -3332,12 +3332,12 @@ the Minister or territorial authority may notify the Registrar-General of Land t
 - (a) [section 345(3)](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 (relating to esplanade reserves) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a road vested in a local authority (including a State highway vested in a local authority):
 - (b) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 (relating to marginal strips) shall apply to the land comprising the road or portion of the road so stopped if that land was formerly a Government road or a State highway or other road vested in the Crown.
 
-(2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) For the purpose of subsection (1), **lake** and **river** have the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Section 118: substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 118(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 118(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -4113,9 +4113,9 @@ Subject to the restrictions specified in this Part, the Minister may do the foll
 - (b) take machinery and vehicles of any kind on to and across any land within the area set out in the notice defining the middle line of the railway, and use the machinery and vehicles on that land:
 - (c) make any part of the railway on and along any part of any road, access way, or service lane:
 - (d) make the railway on, across, over, or under any road, motorway, access way, service lane, railway, or tramway along the defined middle line; and alter the level of any road, access way, motorway, service lane, railway, or tramway for that purpose:
-- (e) subject to compliance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), make the railway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
-- (f) subject to compliance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
-- (g) subject to compliance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), make drains or conduits on or under any land adjacent to the railway for the purpose of carrying water off the railway, and at all times maintain them in good repair:
+- (e) subject to compliance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), make the railway across any arm of the sea or any river, stream, lake, or water (whether navigable or not) by means of a bridge, causeway, or tunnel:
+- (f) subject to compliance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), alter the course or the level of any river that is not navigable, or of any stream, watercourse, ditch, or drain:
+- (g) subject to compliance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), make drains or conduits on or under any land adjacent to the railway for the purpose of carrying water off the railway, and at all times maintain them in good repair:
 - (h) remove or alter any drain or sewer or any pipes, wire, cable, or duct, together with any associated equipment, belonging to any person within or beyond the defined limits of the railway:
 - (i) make or construct all such buildings, stations, machinery, bridges, roads, approaches, and other structures and works in connection with the railway as the Minister thinks necessary:
 - (ia) make or construct all rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or moveable property of every description used in connection with the railway:
@@ -4126,11 +4126,11 @@ Subject to the restrictions specified in this Part, the Minister may do the foll
 
 <details><summary>Amendment history</summary>
 
-- Section 166(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 166(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 166(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 166(f): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 166(f): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 166(f): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 166(g): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 166(g): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 166(g): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 166(ia): inserted, on 31 March 1987, by section 12 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
@@ -4614,7 +4614,7 @@ In this Part, unless the context otherwise requires, **Minister** means any Mini
 
 (2) Where a natural lake exists before the construction of a Government work, or a work acquired by the Crown, which increases the area of that lake, the whole of the lake as so increased in area shall be deemed to be a natural lake for the purposes of this section.
 
-(3) In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
+(3) In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
 
 - (a) prohibiting, or permitting, regulating, and prescribing terms and conditions for, the use of the lake or its waters or any part of it or its waters:
 - (b) prohibiting, or permitting, regulating, and prescribing terms and conditions for, the discharge into or placing in the lake of any solid or liquid matter likely to settle in the lake, or cause an obstruction in it, or interfere with any authority or person lawfully using the lake, or its waters, or any part of it or its waters:
@@ -4651,7 +4651,7 @@ where a work designed for the control of the level of the waters of the lake is 
 
 <details><summary>Amendment history</summary>
 
-- Section 190(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 190(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 190(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 190(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 190(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4688,7 +4688,7 @@ on such conditions as may be prescribed in the notice, and may make such other p
 
 (8) Any notice under this section may from time to time be amended or revoked by a subsequent notice.
 
-(9) Nothing in this section shall derogate from the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(9) Nothing in this section shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 1948 No 39 s 37
 
@@ -4699,7 +4699,7 @@ on such conditions as may be prescribed in the notice, and may make such other p
 - Section 191(7)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 191(7)(c): substituted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 191(9): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 191(9): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 191(9): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -5319,7 +5319,7 @@ where—
 
 #### 218 Diminished supply
 
-(1) Notwithstanding anything in this Part, if, during any season, water from the water supply works fails or becomes diminished, or the Minister is required by powers exercised under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) to cease or reduce the supply of water, so that it is impracticable to supply to any occupier the number of unit quantities or unit rates of supply agreed to be allocated or supplied to the occupier under this Part, no person shall, by reason of such failure or diminished supply or requirement, have any claim to compensation or any right of action or other remedy against the Crown or the Minister.
+(1) Notwithstanding anything in this Part, if, during any season, water from the water supply works fails or becomes diminished, or the Minister is required by powers exercised under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to cease or reduce the supply of water, so that it is impracticable to supply to any occupier the number of unit quantities or unit rates of supply agreed to be allocated or supplied to the occupier under this Part, no person shall, by reason of such failure or diminished supply or requirement, have any claim to compensation or any right of action or other remedy against the Crown or the Minister.
 
 (2) If, during any season, it is impracticable to supply to any occupier the number of unit quantities or unit rates of supply agreed to be allocated or supplied to him under this Part, the charge payable by that occupier for that season shall be reduced by such amounts as the Minister considers reasonable.
 
@@ -5330,7 +5330,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 218(1): substituted, on 1 April 1988, by section 66(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 218(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 218(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 218(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 218(2): amended, on 1 April 1988, by section 66(2) of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -5509,7 +5509,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 
 (19) Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
-(20) For the purposes of any agreement under this section, any party to the agreement which is a requiring authority within the meaning of the Natural and Built Environment Act 2023, in their or its own name or on behalf of all parties, may make any requirement under [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of that Act, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
+(20) For the purposes of any agreement under this section, any party to the agreement which is a requiring authority within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in their or its own name or on behalf of all parties, may make any requirement under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, and make an application under any statutory provision for consent, authorisation, permission, a licence, a permit, a right, or any other type of approval.
 
 1944 No 31 s 31
 
@@ -5530,7 +5530,7 @@ the Minister may decide that, in substitution for any existing provisions or arr
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(18): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 224(18): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 224(20): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 224(20): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 224(20): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -6750,7 +6750,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
