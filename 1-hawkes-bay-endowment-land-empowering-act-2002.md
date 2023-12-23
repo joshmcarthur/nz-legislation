@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Hawke's Bay Endowment Land Empowering Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 30 March 2002
 
@@ -95,7 +95,7 @@ In this Act, unless the context otherwise requires,—
 (3) An owner holds and must use all money received in relation to the land for the improvement, protection, management, or use of—
 
 - (a) Napier harbour; or
-- (b) the coastal marine area (as defined in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023) in the district or region of the owner.
+- (b) the coastal marine area (as defined in [section 2(1)](../../public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) in the district or region of the owner.
 
 (4) However, an owner holds and may use—
 
@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 5(3)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(3)(b): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(4)(a): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(4)(a): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(4)(b): amended, on 27 November 2010, by [section 50](../../public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -1737,7 +1737,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
