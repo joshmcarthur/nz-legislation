@@ -9,9 +9,9 @@ assent: "2001-10-08"
 
 # Summit Road (Canterbury) Protection Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 8 October 2001
 
@@ -53,7 +53,7 @@ The purposes of this Act are as follows:
 
 **contributory local bodies** means the councils named in [Schedule 1](#DLM85798)
 
-**Environment Court** means the Environment Court continued by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Schedule 13 of the Natural and Built Environment Act 2023
+**Environment Court** means the Environment Court referred to in [section 247](../../public/1991/69-resource-management-act-1991.md#DLM237638) of the Resource Management Act 1991
 
 **natural** means—
 
@@ -110,7 +110,7 @@ The purposes of this Act are as follows:
   - (ii) any fence, gate, stile, driveway, track, or cattle stop for the control or movement of stock, produce, or farm machinery; or
   - (iii) any traffic sign or any other sign necessary for the administration of a public open space
 
-**subdivision** has the same meaning as in [section 574](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**subdivision** has the same meaning as in [section 218](../../public/1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
 
 **territorial authority** has the same meaning as in [section 2(1)](../../public/1974/66-local-government-act-1974.md#DLM415539) of the Local Government Act 1974
 
@@ -134,8 +134,8 @@ The purposes of this Act are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **Environment Court**: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 4(1) **subdivision**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1) **Environment Court**: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 4(1) **subdivision**: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1) **walkway**: substituted, on 30 September 2008, by [section 82](../../public/2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Section 4(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -175,16 +175,18 @@ This Act binds the Crown.
 
 <a id="DLM85767"></a>
 
-#### 8 Consultation obligations under Natural and Built Environment Act 2023
+#### 8 Authority deemed to be affected local authority
 
-For the purposes of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the relevant regional planning committee must—
+(1) In relation to the protected land, the Authority is deemed to be—
 
-- (a) consult and notify the Authority about, and give the Authority the opportunity to make any submissions in respect of, any proposal to prepare, change, or review any plan under that Act that affects or may affect the protected land; and
-- (b) provide the Authority with 1 copy of any proposed plan under that Act that affects or may affect the protected land.
+- (a) an affected local authority under [clause 3](../../public/1991/69-resource-management-act-1991.md#DLM240695) of Part 1 of Schedule 1 of the Resource Management Act 1991; and
+- (b) an adjacent local authority under [clause 5(4)(d)](../../public/1991/69-resource-management-act-1991.md#DLM241213) and a constituent territorial authority under clause 5(4)(e) of Part 1 of Schedule 1 of the Resource Management Act 1991.
+
+(2) For the purposes of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Authority must be consulted and notified and may make submissions in respect of any proposal to prepare, change, or review any policy statement or plan referred to in that Act that affects or may affect the protected land.
 
 <details><summary>Amendment history</summary>
 
-- Section 8: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8: replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -276,7 +278,7 @@ For the purposes of the [Natural and Built Environment Act 2023](https://github.
 - (a) the subdivision of land, except a subdivision that alters the boundary between adjacent allotments but does not increase the number of allotments or the area of any allotment by more than 50%:
 - (b) the erection, placement, alteration, reconstruction, repair, or extension of any structure, except—
   - (i) the repair and maintenance of a public work (as defined in [section 2](../../public/1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981); or
-  - (ii) the erection, placement, alteration, reconstruction, repair, or extension of a structure that is carried out under a designation prepared and approved in accordance with the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), and that is also approved by the Authority:
+  - (ii) the erection, placement, alteration, reconstruction, repair, or extension of a structure that is carried out under a designation prepared and approved in accordance with the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), and that is also approved by the Authority:
 - (c) quarrying:
 - (d) moving, removing, or heaping up more than 10 cubic metres of spoil:
 - (e) the planting of—
@@ -296,7 +298,7 @@ For the purposes of the [Natural and Built Environment Act 2023](https://github.
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2)(b)(ii): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 12(2)(b)(ii): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -364,14 +366,14 @@ For the purposes of the [Natural and Built Environment Act 2023](https://github.
 
 <a id="DLM85774"></a>
 
-#### 15 Joint hearings with consent authorities under Natural and Built Environment Act 2023
+#### 15 Joint hearings with consent authorities under Resource Management Act 1991
 
-Any hearing under [section 14](#DLM85773) relating to a proposal in respect of which a resource consent is also sought under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) may be held jointly with a hearing held by 1 or more consent authorities under that Act to consider the application for a resource consent.
+Any hearing under [section 14](#DLM85773) relating to a proposal in respect of which a resource consent is also sought under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) may be held jointly with a hearing held by 1 or more consent authorities under that Act to consider the application for a resource consent.
 
 <details><summary>Amendment history</summary>
 
-- Section 15 heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 15: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 15 heading: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 15: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -485,22 +487,22 @@ Any hearing under [section 14](#DLM85773) relating to a proposal in respect of w
 (2) A notice of appeal must—
 
 - (a) state the reasons for the appeal and the relief sought; and
-- (b) state any matters that regulations made under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) require to be stated in the case of an appeal under [section 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
+- (b) state any matters that regulations made under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) require to be stated in the case of an appeal under [section 120](../../public/1991/69-resource-management-act-1991.md#DLM234891) of that Act; and
 - (c) be lodged with the Environment Court within 15 working days of notification of any decision of the Authority (including any condition or review of any decision made or imposed by the Authority) to which subsection (1) relates.
 
 (3) For the purposes of subsection (2)(c), a decision is notified on the date on which written notification would have been delivered in the ordinary course of post.
 
 (4) The appellant must ensure that a copy of the notice of appeal is served on the applicant or owner concerned (if that person is not the appellant) within 5 working days after the notice has been lodged with the Environment Court.
 
-(5) Without limiting the powers of the Environment Court under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), in considering an appeal under this section, the Environment Court may confirm or reverse a decision appealed against or modify a decision in such manner as the court thinks fit.
+(5) Without limiting the powers of the Environment Court under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), in considering an appeal under this section, the Environment Court may confirm or reverse a decision appealed against or modify a decision in such manner as the court thinks fit.
 
-(6) Subject to subsections (2) to (4), every appeal must be made, heard, and determined by the Environment Court in the manner prescribed by the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and regulations made under that Act.
+(6) Subject to subsections (2) to (4), every appeal must be made, heard, and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) and regulations made under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 24(2)(b): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 24(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 24(6): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 24(2)(b): replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 24(5): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 24(6): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -531,11 +533,11 @@ As soon as practicable after this Act comes into force and not later than 31 Mar
 
 #### 27 Service of notices
 
-A notice must be served in accordance with [sections 742](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and [744](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 as if it were a notice under that Act.
+A notice must be served in accordance with [sections 352](../../public/1991/69-resource-management-act-1991.md#DLM239099) and [353](../../public/1991/69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991 as if it were a notice under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 27: amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -567,20 +569,20 @@ A notice must be served in accordance with [sections 742](https://github.com/jos
 
 (1) If the person served with a notice under [section 28(1)](#DLM85788) fails to comply with the notice within the time specified, then the Authority, in addition to any other action taken, may at any time after the expiry of the time specified in the notice—
 
-- (a) apply to the Environment Court for an enforcement order under [section 641](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, as if the notice were an abatement notice within the meaning of [section 649](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act; and
+- (a) apply to the Environment Court for an enforcement order under [section 314](../../public/1991/69-resource-management-act-1991.md#DLM238530) of the Resource Management Act 1991, as if the notice under subsection (1) were an abatement notice within the meaning of [section 322](../../public/1991/69-resource-management-act-1991.md#DLM238562) of the Resource Management Act 1991; and
 - (b) take action as it sees fit to restore the land or structure.
 
-(2) The provisions of [section 642](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply in respect of any enforcement order made on an application under subsection (1).
+(2) The provisions of [section 315](../../public/1991/69-resource-management-act-1991.md#DLM238540) of the Resource Management Act 1991 apply in respect of any enforcement order made on an application under subsection (1).
 
-(3) If a person continues to act in breach of [section 12](#DLM85771) or commits a continuing offence against this Act, then, despite any other enactment, the Environment Court may, on application by the Authority, grant an enforcement order under [section 641](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023, as if that continuing breach or continuing offence contravenes, or is likely to contravene, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(3) If a person continues to act in breach of [section 12](#DLM85771) or commits a continuing offence against this Act, then, despite any other enactment, the Environment Court may, on application by the Authority, grant an enforcement order under [section 314](../../public/1991/69-resource-management-act-1991.md#DLM238530) of the Resource Management Act 1991, as if that continuing breach or continuing offence contravenes, or is likely to contravene, the Resource Management Act 1991.
 
 (4) An enforcement order may be granted under subsection (2) or subsection (3) whether or not the person against whom the enforcement order is sought has been charged with or convicted of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1)(a): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 29(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 29(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 29(1)(a): replaced, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 29(2): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 29(3): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -968,7 +970,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
