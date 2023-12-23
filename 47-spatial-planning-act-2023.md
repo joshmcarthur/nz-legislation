@@ -9,11 +9,25 @@ assent: "2023-08-23"
 
 # Spatial Planning Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/47-spatial-planning-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/47-spatial-planning-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/47/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/47-spatial-planning-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/47-spatial-planning-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/47/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 December 2023
 
 **Assent:** 23 August 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Spatial Planning Act 2023: repealed, on 23 December 2023, by [section 5(2)](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927941) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1946,20 +1960,22 @@ After [section 158(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 > (9) An infrastructure strategy must not be inconsistent with any of the regional spatial strategies that apply within the entity’s service area.
 
-**Legislative history**
+**Notes**
 
-2022-11-15 Introduction (Bill 187–1)
+### 1 General
 
-2022-11-22 First reading and referral to Environment Committee
+This is a consolidation of the Spatial Planning Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-06-27 Reported from Environment Committee (Bill 187–2)
+### 2 Legal status
 
-2023-07-18 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-08-02 Committee of the whole House (Bill 187–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-08-15 Third reading
+### 3 Editorial and format changes
 
-2023-08-23 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry for the Environment.
+### 4 Amendments incorporated in this consolidation
+
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 5(2)](68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927941)
