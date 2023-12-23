@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 29 September 1941
 
@@ -230,13 +230,13 @@ The objects of this Act are—
 
 <a id="DLM230672"></a>
 
-#### 10A Relationship to Natural and Built Environment Act 2023
+#### 10A Relationship to Resource Management Act 1991
 
-Despite [section 10](#DLM230669), nothing in this Act derogates from the provisions of sections 176 to 182 of the Harbours Act 1950, the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), or the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md).
+Despite [section 10](#DLM230669), nothing in this Act derogates from the provisions of sections 176 to 182 of the Harbours Act 1950 or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 10A: replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 10A: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3239,13 +3239,14 @@ Where any rate records, valuation roll or list, ratepayers roll, or any book or 
 (1) Nothing in this Act shall—
 
 - (a) authorise any Board to interfere with any public work executed or carried on by, or under the control of, the Government without the previous written consent and approval of the Minister under whose control the work is being executed or carried on; or
-- (b) prejudice or affect any power or authority vested in Her Majesty, or in the Governor-General, or in any Minister or other person on behalf of Her Majesty or the Governor-General, under any Act authorising the erection, construction, carrying on, or maintenance of any work.
+- (b) prejudice or affect any power or authority vested in the Sovereign, or in the Governor-General, or in any Minister or other person on behalf of the Sovereign or the Governor-General, under any Act authorising the erection, construction, carrying on, or maintenance of any work.
 
 (2) In giving any consent and approval under the last preceding subsection the Minister may impose such conditions as he thinks fit for the protection and safety of the public work.
 
 <details><summary>Amendment history</summary>
 
 - Section 169(1)(a): replaced, on 1 April 1988, by [section 39(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 169(1)(b): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 169(2): amended, on 1 April 1988, by [section 39(2)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131663) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 </details>
@@ -3254,9 +3255,15 @@ Where any rate records, valuation roll or list, ratepayers roll, or any book or 
 
 #### 170 Act not to affect property of the Crown
 
-Except as expressly provided in this Act, nothing in this Act or in any regulations or bylaws under this Act shall in any way affect the interest of Her Majesty in any property of any kind belonging to or vested in Her Majesty:
+Except as expressly provided in this Act, nothing in this Act or in any regulations or bylaws under this Act shall in any way affect the interest of the Sovereign in any property of any kind belonging to or vested in the Sovereign:
 
 provided that this Act and the regulations and bylaws thereunder shall apply to the interest of any lessee, licensee, or other person claiming an interest in any property of the Crown in the same manner as they apply to private property.
+
+<details><summary>Amendment history</summary>
+
+- Section 170: editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM232886"></a>
 
@@ -3300,7 +3307,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
