@@ -10,9 +10,9 @@ gazetted: "1995-10-12"
 
 # Marine Reserve (Motu Manawa-Pollen Island) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/216/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/216-marine-reserve-motu-manawa-pollen-island-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/216/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 Catherine A Tizard, Governor-General
 
@@ -55,14 +55,14 @@ The area described in the Schedule is hereby declared to be a marine reserve to 
 - (a) a contaminant is being discharged within the marine reserve or into the marine reserve; and
 - (b) all legal requirements in relation to the discharge within the marine reserve or into the marine reserve of the contaminant referred to in paragraph (a) are being complied with,—
 
-the discharge of that contaminant may, subject to the provisions of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) and subject to continued compliance with all other legal requirements relating to the discharge of that contaminant, continue.
+the discharge of that contaminant may, subject to the provisions of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and subject to continued compliance with all other legal requirements relating to the discharge of that contaminant, continue.
 
-(2) In this clause the terms **discharge** and **contaminant** have the meanings given to them by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(2) In this clause the terms **discharge** and **contaminant** have the meanings given to them by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Clause 3(1): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Clause 3(2): amended, on 24 August 2023, by [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Clause 3(1): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Clause 3(2): amended, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -96,4 +96,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
