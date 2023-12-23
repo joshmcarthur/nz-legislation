@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Auckland Improvement Trust Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 12 November 1971
 
@@ -162,7 +162,7 @@ This Act may be cited as the Auckland Improvement Trust Act 1971.
 
 (1C) The fee simple of the Albert Park subsoil may not be alienated by the Council.
 
-(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
 
 (2) The land secondly described in [Schedule 1](#DLM69321), being part of the land vested in the Council by the Auckland Improvement Commissioners' Transfer of Powers Act 1879 and being land duly leased in various parcels under leases which terminate on various dates between the years 1974 and 1977, shall become part of Albert Park as from the expiration of each such lease, and the land comprised in the lease shall thereupon become subject to the provisions of subsection (1) as if it were part of the land firstly described in [Schedule 1](#DLM69321).
 
@@ -215,7 +215,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 - Section 4(1B): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 4(1C): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 4(1D): inserted, on 9 October 2001, by [section 5(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86161) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
-- Section 4(1D): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 4(1D): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4(1D): amended, on 31 March 2005, by [section 414](../../public/2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 4(2): amended, on 8 July 1986, by [section 2(2)](../1986/3-auckland-improvement-trust-amendment-act-1986.md#DLM77386) of the Auckland Improvement Trust Amendment Act 1986 (1986 No 3 (L)).
 - Section 4(3): amended, on 8 July 1986, by [section 2(2)](../1986/3-auckland-improvement-trust-amendment-act-1986.md#DLM77386) of the Auckland Improvement Trust Amendment Act 1986 (1986 No 3 (L)).
@@ -303,7 +303,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 
 (1C) The fee simple of the Alten Road Reserve subsoil may not be alienated by the Council.
 
-(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023.
+(1D) Nothing in subsection (1A) or subsection (1B) affects the application of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) or the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035) to any work proposed to be carried out or any activities proposed to be conducted under those provisions, except that any lease or sublease authorised by subsection (1B) is not a subdivision for the purposes of [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
 
 (2) For the avoidance of doubt it is hereby declared that Alten Road Reserve is a public reserve within the meaning of the Reserves and Domains Act 1953.
 
@@ -317,7 +317,7 @@ provided that the Council shall so far as is practicable ensure that, in the cas
 - Section 5(1B): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 5(1C): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
 - Section 5(1D): inserted, on 9 October 2001, by [section 6(2)](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86162) of the Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L)).
-- Section 5(1D): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 5(1D): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5(1D): amended, on 31 March 2005, by [section 414](../../public/2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -569,7 +569,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
