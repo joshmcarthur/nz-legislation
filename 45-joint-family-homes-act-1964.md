@@ -9,9 +9,9 @@ assent: "1964-11-10"
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 11 November 1964
 
@@ -47,7 +47,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicant**, in relation to any application to settle any land as a joint family home, includes the executor or administrator of a deceased applicant
 
-**constitution**, in relation to a company within the meaning of section 2 of the Companies Act 1993, has the same meaning as in that section
+**constitution**, in relation to a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, has the same meaning as in that section
 
 **flat** means a part of a building that is used as a separate dwelling; but does not include any right, easement, or appurtenance which is held and enjoyed with the flat
 
@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 (2A) For the purposes of paragraph (b) of subsection (2), in the case of an application to settle any land comprising or including a leasehold interest in a flat, if the applicant is also the registered proprietor of an undivided share in the land which is the site of or appurtenant to the flat, and if neither the applicant nor the husband or wife of the applicant is deriving any pecuniary gain from or in respect of that undivided share in the land, then that undivided share in the land shall be deemed to be used principally in connection with the use of the flat as a home.
 
-(3) The provisions of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 apply to any settlement of land under this Act as if the settlement were a sale of the land.
+(3) The provisions of [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 apply to any settlement of land under this Act as if the settlement were a sale of the land.
 
 1950 No 43 s 3; 1951 No 28 s 3; 1959 No 68 s 3
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 3(2A): inserted, on 6 October 1965, by section 2 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 - Section 3(3): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 3(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -948,7 +948,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
