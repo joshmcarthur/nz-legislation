@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 6 August 2020
 
@@ -125,12 +125,12 @@ This Act binds the Crown.
 
 **eligible infrastructure** has the meaning set out in [section 8](#LMS235115)
 
-**environmental contribution** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
-
 **excess levy** means levy revenue that—
 
 - (a) is recognised by the responsible SPV as income in relation to the levy period; and
 - (b) has not, at the end of the period, been applied to eligible costs
+
+**financial contribution** has the same meaning as in [section 108(9)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991
 
 **government agency** means—
 
@@ -225,8 +225,8 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1) **environmental contribution**: inserted, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 7(1) **financial contribution**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 7(1) **environmental contribution**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 7(1) **financial contribution**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 7(1) **levypayer**: amended, on 1 July 2021, by [section 54(1)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 - Section 7(1) **separate rating area**: inserted, on 1 July 2021, by [section 54(2)](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712) of the Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12).
 
@@ -259,7 +259,7 @@ This Act binds the Crown.
 - (a) managing risks from natural hazards, including by avoiding or mitigating those hazards and reducing those risks; and
 - (b) environmental restoration generally
 
-**natural hazard** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**natural hazard** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **transport infrastructure** means—
 
@@ -270,7 +270,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(3) **natural hazard**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8(3) **natural hazard**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -319,7 +319,7 @@ This Act binds the Crown.
 **establishment costs** includes—
 
 - (a) costs incurred in the establishment of a responsible SPV; and
-- (b) costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md); and
+- (b) costs incurred in relation to the acquisition and preparation of land on which eligible infrastructure is to be constructed, including the costs of purchasing or otherwise acquiring land and the costs of procuring designations under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
 - (c) costs incurred by a responsible SPV in relation to planning and arranging for the commencement of construction work and in relation to any levy proposal; and
 - (d) costs incurred by any other person (including levy proposal costs) in relation to any matters set out in paragraphs (a) to (c), if the responsible SPV is contractually liable to fund or reimburse that person’s costs
 
@@ -334,7 +334,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(6) **establishment costs** paragraph (b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 9(6) **establishment costs** paragraph (b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -400,7 +400,7 @@ This Act binds the Crown.
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**mana whenua** has the same meaning as in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023
+**mana whenua** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **Maori** has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
@@ -445,7 +445,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2) **mana whenua**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 11(2) **mana whenua**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1467,7 +1467,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 (2) A levy remission policy may provide that there is to be no remission of levy, and a levy postponement policy may provide that there is to be no postponement of the requirement to pay a levy.
 
-(3) A levy remission policy must not contain any provision in relation to development contributions or environmental contributions previously received by the responsible levy authority (*see* [sections 94 to 98](#LMS284252)).
+(3) A levy remission policy must not contain any provision in relation to development contributions or financial contributions previously received by the responsible levy authority (*see* [sections 94 to 98](#LMS284252)).
 
 (4) The responsible SPV must give a copy of its levy remission policy and levy postponement policy to—
 
@@ -1480,7 +1480,7 @@ The following sections of the [Local Government (Rating) Act 2002](../2002/6-loc
 
 <details><summary>Amendment history</summary>
 
-- Section 76(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 76(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1690,7 +1690,7 @@ The responsible levy authority must make available to the responsible SPV all in
 
 (2) [Subpart 1](#LMS246372) imposes ongoing duties on the responsible SPV.
 
-(3) [Subpart 2](#LMS276445) provides for the disposal of excess levy at the end of a levy period and the use of previous development contributions and environmental contributions.
+(3) [Subpart 2](#LMS276445) provides for the disposal of excess levy at the end of a levy period and the use of previous development contributions and financial contributions.
 
 (4) [Subpart 3](#LMS246369) gives statutory powers to an SPV that is responsible for the construction of eligible infrastructure.
 
@@ -1698,7 +1698,7 @@ The responsible levy authority must make available to the responsible SPV all in
 
 <details><summary>Amendment history</summary>
 
-- Section 87(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 87(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1798,11 +1798,11 @@ where—
 - (a) payment of the levy is due but the levy is unpaid; or
 - (b) the requirement to pay the levy has been postponed in accordance with a levy postponement policy.
 
-### Previous development contributions and environmental contributions
+### Previous development contributions and financial contributions
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -1815,11 +1815,11 @@ where—
 (2) In this section and [sections 95 to 98](#LMS280220), **previous contribution** means either or both of the following:
 
 - (a) a development contribution under [subpart 5](../2002/84-local-government-act-2002.md#DLM173498) of Part 8 of the Local Government Act 2002 in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure):
-- (b) an environmental contribution that was a condition under [section 295](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 on the grant of resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure).
+- (b) a financial contribution that was a condition under [section 108(2)(a)](../1991/69-resource-management-act-1991.md#DLM234810) of the Resource Management Act 1991 on the grant of resource consent in relation to any eligible infrastructure (or any infrastructure that includes eligible infrastructure).
 
 <details><summary>Amendment history</summary>
 
-- Section 94(2)(b): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 94(2)(b): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3201,7 +3201,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 20](../2022/75-statutes-amendment-act-2022.md#LMS600151)
 
