@@ -9,9 +9,9 @@ assent: "1973-11-22"
 
 # Lake Wanaka Preservation Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/107/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/107-lake-wanaka-preservation-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/107/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 23 November 1973
 
@@ -76,8 +76,8 @@ The purposes of this Act are—
 - (b) in particular—
   - (i) to declare as an emergency any state of affairs existing when the lake water appears likely to attain such a level as to cause loss or damage to human life, livestock, or property by flooding:
   - (ii) to consult the Otago Regional Council from time to time on those functions of the Otago Regional Council which may affect the lake, and to advise the Minister of Conservation of any such consultation and its outcome:
-  - (iii) to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of [section 11](#DLM411168):
-  - (iv) to participate in the process under the [Spatial Planning Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) for preparing the regional spatial strategy that relates to Lake Wanaka in a manner that is consistent with the other functions of the Guardians.
+  - (iii) to give advice to the Minister of Conservation on any matter referred to the Minister under subsection (1) of [section 11](#DLM411168).
+  - (iv) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -89,7 +89,7 @@ The purposes of this Act are—
 - Section 5(2)(b)(ii): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 5(2)(b)(iii): amended, on 16 December 1988, by section 2(b) of the Lake Wanaka Preservation Amendment Act (No 2) 1988 (1988 No 195).
 - Section 5(2)(b)(iii): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 5(2)(b)(iv): inserted, on 24 August 2023, by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md) of the Spatial Planning Act 2023 (2023 No 47).
+- Section 5(2)(b)(iv): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -97,7 +97,7 @@ The purposes of this Act are—
 
 #### 6 Lake levels not to be controlled
 
-(1) Notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), or any other Act, or [section 7](#DLM411157) of this Act,—
+(1) Notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), or any other Act, or [section 7](#DLM411157) of this Act,—
 
 - (a) no person shall, except for the duration of an emergency, impound or control the water in the body of the lake by any works:
 - (b) no person shall, except for the duration of an emergency, build, construct, erect, or excavate any works which could measurably increase or decrease the natural rate of flow of lake water between the outlet of the lake which forms the source of the Clutha River and the confluence of that river and the Cardrona River.
@@ -108,7 +108,7 @@ The purposes of this Act are—
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(1): amended, on 1 April 1992, pursuant to [section 173(1)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 6(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 6(1): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -125,14 +125,14 @@ Where, at the commencement of this Act, there exists any right or power vested, 
 
 #### 8 Otago Regional Council to implement policy of the Government
 
-(1) In the exercise of its functions under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) in respect of the lake and its tributaries, the Otago Regional Council shall have regard to the purposes of this Act and shall give effect to the policy of the Government in relation to those functions as communicated to it from time to time in writing by the Minister of Conservation.
+(1) In the exercise of its functions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in respect of the lake and its tributaries, the Otago Regional Council shall have regard to the purposes of this Act and shall give effect to the policy of the Government in relation to those functions as communicated to it from time to time in writing by the Minister of Conservation.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 8 heading: amended, on 1 November 1989, pursuant to Part II of the Local Government (Otago Region) Reorganisation Order 1989 (*Gazette* 1989, p 2408).
-- Section 8(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 8(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 8(1): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 8(1): amended, on 1 November 1989, pursuant to Part II of the Local Government (Otago Region) Reorganisation Order 1989 (*Gazette* 1989, p 2408).
 - Section 8(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -201,9 +201,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Spatial Planning Act 2023 (2023 No 47): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/47-spatial-planning-act-2023.md)
-
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 275(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430145)
 
