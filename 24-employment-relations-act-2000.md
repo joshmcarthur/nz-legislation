@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 19 August 2000
 
@@ -2435,23 +2435,19 @@ The object of this Part is—
 
 <a id="DLM1867204"></a>
 
-#### 67A When employment agreement may contain provision for trial period for 90 days or less
+#### 67A Employment agreement may contain provision for trial period for 90 days or less
 
-(1) An employment agreement containing a trial provision may be entered into by a small-to-medium-sized employer and an employee who has not previously been employed by the small-to-medium-sized employer.
+(1) An employment agreement containing a trial provision may be entered into by an employer and an employee who has not previously been employed by that employer.
 
-(2) For the purposes of this section and [section 67B](#DLM1867208),—
-
-**small-to-medium-sized employer** means an employer who employs fewer than 20 employees at the beginning of the day on which the employment agreement is entered into
-
-**trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
+(2) For the purposes of this section and [section 67B](#DLM1867208), **trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
 
 - (a) for a specified period (not exceeding 90 days), starting at the beginning of the employee’s employment, the employee is to serve a trial period; and
-- (b) during that period, the small-to-medium-sized employer may dismiss the employee; and
-- (c) if the small-to-medium-sized employer does so, the employee is not entitled to bring a personal grievance or other legal proceedings in respect of the dismissal.
+- (b) during that period, the employer may dismiss the employee; and
+- (c) if the employer does so, the employee is not entitled to bring a personal grievance or other legal proceedings in respect of the dismissal.
 
 <details><summary>Amendment history</summary>
 
-- Section 67A: replaced, on 6 May 2019, by [section 36](../2018/53-employment-relations-amendment-act-2018.md#LMS8167) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 67A: replaced, on 23 December 2023, by [section 4](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896168) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
 
 </details>
 
@@ -2459,7 +2455,7 @@ The object of this Part is—
 
 #### 67B Effect of trial provision under section 67A
 
-(1) This section applies if a small-to-medium-sized employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
+(1) This section applies if an employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
 
 (2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
 
@@ -2469,17 +2465,17 @@ The object of this Part is—
 
 (5) Subsection (4) applies subject to the following provisions:
 
-- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the small-to-medium-sized employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
-- (b) the small-to-medium-sized employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
+- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
+- (b) the employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
-- Section 67B(1): amended, on 6 May 2019, by [section 37(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 67B(1): amended, on 23 December 2023, by [section 5(1)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
 - Section 67B(3): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 67B(3): amended, on 31 March 2017, by [section 4](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148301) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
-- Section 67B(5)(a): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
-- Section 67B(5)(b): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 67B(5)(a): amended, on 23 December 2023, by [section 5(2)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
+- Section 67B(5)(b): amended, on 23 December 2023, by [section 5(2)](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896169) of the Employment Relations (Trial Periods) Amendment Act 2023 (2023 No 69).
 
 </details>
 
@@ -14427,6 +14423,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Relations (Trial Periods) Amendment Act 2023](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896158) (2023 No 69)
 
 Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
