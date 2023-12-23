@@ -9,9 +9,9 @@ assent: "1995-07-25"
 
 # Auckland City Council (St Heliers Bay Reserve) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/local/1995/4/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/local/1995/4/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 25 July 1995
 
@@ -75,7 +75,7 @@ Any licence or right to occupy or use any part or parts of the reserve granted t
   - (i) the lessee shall not grant any sub-lease or licence in respect of the premises to any other person; and
   - (ii) the premises shall at all times be used only for purposes related to, or ancillary to, the principal sporting activity of the lessee—
 
-  but the lessee may make its premises available for the lawful activities of any voluntary organisation (as defined in section 2(1) of the Reserves Act 1977) so long as those activities do not result in the emission of excessive noise (as defined in [section 655](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023):
+  but the lessee may make its premises available for the lawful activities of any voluntary organisation (as defined in [section 2(1)](../../public/1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) so long as those activities do not result in the emission of excessive noise (as defined in [section 326](../../public/1991/69-resource-management-act-1991.md#DLM238589) of the Resource Management Act 1991):
 
 - (f) any management plan which is prepared by the Council in relation to the reserve shall reflect and provide for the provisions contained in this section.
 
@@ -83,7 +83,7 @@ Any licence or right to occupy or use any part or parts of the reserve granted t
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(e): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 6(1)(e): amended, on 23 December 2023, by [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 6(2): added, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -114,6 +114,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
