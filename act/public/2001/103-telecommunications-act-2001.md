@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2023-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2023
+**Version as at:** 23 December 2023
 
 **Assent:** 19 December 2001
 
@@ -49,11 +49,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) The main purpose of this Act is to regulate the supply of telecommunications services.
 
-(2) To avoid doubt, nothing in subsection (1) or in any other provision of this Act limits the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md).
+(2) To avoid doubt, nothing in subsection (1) or in any other provision of this Act limits the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
-- Section 3(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 3(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -3701,64 +3701,65 @@ Chorus must give undertakings that—
 
 </details>
 
-### Natural and Built Environment Act 2023 issues
+### Resource Management Act 1991 issues
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM4187687"></a>
 
-#### 69XI Requiring authority status under Natural and Built Environment Act 2023
+#### 69XI Requiring authority status under Resource Management Act 1991
 
-(1) Chorus is approved as a requiring authority, as a network utility operator, under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) for the following purposes:
+(1) Chorus is approved as a requiring authority, as a network utility operator, under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the following purposes:
 
 - (a) constructing or operating, or proposing to construct or operate, a network for the purpose of telecommunication as defined in [section 5](#DLM124974) of this Act; and
 - (b) constructing or operating, or proposing to construct or operate, a network for the purpose of radiocommunications as defined in section 2(1) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575).
 
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of the Natural and Built Environment Act 2023 applies with necessary modifications as if the designation had been transferred under that Part.
+(2) [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 applies with necessary modifications as if the approval had been given under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 69XI: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 69XI heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XI(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XI(2): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69XI heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XI(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XI(2): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
 <a id="DLM4187688"></a>
 
-#### 69XJ Designations under Natural and Built Environment Act 2023
+#### 69XJ Designations under Resource Management Act 1991
 
-(1) The Minister may, before separation day, by notice in the *Gazette*, issue 2 lists comprising all or any of the designations (within the meaning of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023) for which Telecom is responsible, as follows:
+(1) The Minister may, before separation day, by notice in the *Gazette*, issue 2 lists comprising all or any of the designations (within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991) for which Telecom is responsible, as follows:
 
 - (a) designations that are to be transferred to Chorus:
 - (b) designations that are to be additionally granted back to Telecom.
 
 (2) On separation day,—
 
-- (a) all the rights and responsibilities of Telecom in relation to the designations listed in a *Gazette* notice under subsection (1)(a), as they existed immediately before separation day, are transferred to Chorus for the purposes of [section 541](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023; and
+- (a) all the rights and responsibilities of Telecom in relation to the designations listed in a *Gazette* notice under subsection (1)(a), as they existed immediately before separation day, are transferred to Chorus for the purposes of [section 180](../1991/69-resource-management-act-1991.md#DLM236280) of the Resource Management Act 1991; and
 - (b) the designations listed in a *Gazette* notice under subsection (1)(b), as they existed immediately before separation day, are (in addition to being transferred to Chorus) granted back to Telecom, with the effect that, subject to subsection (3), Telecom continues to have the same rights and responsibilities as Chorus in relation to the designations.
 
-(3) For the purposes of [section 532](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023,—
+(3) For the purposes of [section 177](../1991/69-resource-management-act-1991.md#DLM236269) of the Resource Management Act 1991,—
 
 - (a) the designations transferred to Chorus under subsection (2)(a) are treated as earlier designations; and
 - (b) the additional designations granted to Telecom under subsection (2)(b) are treated as later designations.
 
-(4) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of Part 9 of the Natural and Built Environment Act 2023 applies with necessary modifications as if the approval had been given under [section 513](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of that Act.
+(4) [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 applies with necessary modifications as if the designations had been transferred or made under that Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 69XJ: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 69XJ heading: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XJ(1): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XJ(2)(a): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XJ(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
-- Section 69XJ(4): replaced, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 69XJ heading: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XJ(1): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XJ(2)(a): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XJ(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XJ(4): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 69XJ(4): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -5984,11 +5985,11 @@ The Minister must revoke a declaration if the Minister is satisfied that a netwo
 - (a) any repairs and any other activities for the purpose of maintaining, or that have the effect of maintaining, lines or works; and
 - (b) the carrying out of any replacement or upgrade of lines or works as long as the land will not be injuriously affected as a result of the replacement or upgrade.
 
-(2) Subsection (1) does not have the effect of making an activity of a kind referred to in that subsection a permitted use under a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) or a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693) if the activity would not have otherwise been a permitted use.
+(2) Subsection (1) does not have the effect of making an activity of a kind referred to in that subsection a permitted use under a district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693) if the activity would not have otherwise been a permitted use.
 
 <details><summary>Amendment history</summary>
 
-- Section 117(2): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 117(2): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 117(2): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -6037,19 +6038,19 @@ In this subpart, **evidence of authority**, in relation to an officer, employee,
 
 (2) Nothing in subsection (1) limits a local authority's or other person's ability to impose reasonable conditions under [section 135(2)](#DLM127443) or [section 142(2)(b)](#DLM127451).
 
-(3) However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) as an area in relation to which, under that plan, there are particular considerations, or rules or requirements, relating to amenity values.
+(3) However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
 
 (4) If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
-(5) In subsection (3), a reference to a plan under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
+(5) In subsection (3), a reference to a district plan includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
 
 <details><summary>Amendment history</summary>
 
 - Section 119(3): added, on 6 August 2010, by [section 5](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924910) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
-- Section 119(3): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 119(3): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 119(4): added, on 6 August 2010, by [section 5](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924910) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 119(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
-- Section 119(5): amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Section 119(5): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
 
@@ -12973,14 +12974,14 @@ The following standard access principles apply to designated access services and
 | *Access provider:* | Every person who operates a cellular mobile telephone network |
 | *Access seeker:* | Any person who—<br>- (a) operates, or is likely to operate, a cellular mobile telephone network; and<br>- (b) seeks access to the service |
 | *Access principles:* | The standard access principles set out in [clause 5](#DLM127768) |
-| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and additional limits, which must be set by taking the following matters into account:<br>- (a) the access provider's current and reasonable forecast requirements for capacity on the relevant facilities:<br>- (b) the management of existing or potential radio spectrum interference arising from use of the relevant facilities:<br>- (c) all relevant requirements under the [Natural and Built Environment Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md):<br>- (d) all relevant health and safety requirements under any enactment:<br>- (e) all existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:<br>- (f) the interests of third parties who use the relevant facilities |
+| *Limits on access principles:* | The limits set out in [clause 6](#DLM127770) and additional limits, which must be set by taking the following matters into account:<br>- (a) the access provider's current and reasonable forecast requirements for capacity on the relevant facilities:<br>- (b) the management of existing or potential radio spectrum interference arising from use of the relevant facilities:<br>- (c) all relevant requirements under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):<br>- (d) all relevant health and safety requirements under any enactment:<br>- (e) all existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:<br>- (f) the interests of third parties who use the relevant facilities |
 | *Additional matters that must be considered regarding application of [section 18](#DLM125775):* | Nil |
 | **Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**<br>*\[Expired\]* |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 3 **Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**: expired, on 21 December 2006, by [section 65(1)(a)](#DLM126450).
-- Schedule 1 Part 3 **Co-location on cellular mobile transmission sites**: amended, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
+- Schedule 1 Part 3 **Co-location on cellular mobile transmission sites**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule 1 Part 3 **National Roaming**: substituted, on 11 September 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/251-telecommunications-national-roaming-order-2008.md#DLM1450506) of the Telecommunications (National Roaming) Order 2008 (SR 2008/251).
 - Schedule 1 Part 3 **National Roaming**: amended, on 13 November 2018, by [section 37(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111650) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
@@ -15245,7 +15246,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Natural and Built Environment Act 2023 (2023 No 46): [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md)
+Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
