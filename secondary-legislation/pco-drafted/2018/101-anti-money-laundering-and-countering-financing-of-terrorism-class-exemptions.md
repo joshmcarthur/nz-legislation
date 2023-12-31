@@ -10,9 +10,9 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2023-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2023-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2023
+**Version as at:** 31 December 2023
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -329,7 +329,7 @@ Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 
 - (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include licensed managing intermediaries and LMI customers from carrying out the following requirements in respect of those customers:
   - (a) the requirement to conduct standard customer due diligence under [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act:
-  - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on any beneficial owner of the customer:
+  - (b) in relation to customers who are LMI customers only, the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on any beneficial owner of the customer:
   - (c) the requirement to conduct enhanced customer due diligence, under [sections 23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act, in circumstances where—
     - (i) the customer is a trust; and
     - (ii) the reporting entity is only required to conduct enhanced customer due diligence because [section 22(1)(a)(i) or (b)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act applies.
@@ -356,7 +356,7 @@ Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
 - (3) If a customer of a reporting entity is a licensed managing intermediary that is exempt from any of [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act, this exemption does not apply to the reporting entity to the extent of that exemption.
 - (4) In respect of a customer that is a licensed managing intermediary, this exemption is made subject to the following conditions:
   - (a) the reporting entity must conduct simplified customer due diligence on the licensed managing intermediary in respect of which the exemption is relied on; and
-  - (b) the reporting entity must, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on, carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on those beneficial owners of the customer that have effective control, or own more than 25%, of the customer; and
+  - (b) *\[Revoked\]*
   - (c) the reporting entity must conduct enhanced customer due diligence on a customer in accordance with [section 22A(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act if the customer conducts a transaction to which section 22A of the Act applies; and
   - (d) the reporting entity must take reasonable steps to verify that a customer in respect of which this exemption is relied on is a licensed managing intermediary (for example, by checking a register kept by the Registrar of Financial Service Providers); and
   - (e) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
@@ -375,7 +375,7 @@ Part 4 expires and is revoked (see clause 3(2)) (TT 04/07/23)
     - (i) has associated costs, may give rise to privacy concerns, and may deter international investment; and
     - (ii) is out of proportion to the risk of money laundering and terrorism financing posed by licensed managing intermediaries.
 - (7) This exemption comes into force on 30 June 2023.
-- (8) This exemption will cease to apply to reporting entities in respect of customers who are LMI customers on 31 December 2023.
+- (8) *\[Revoked\]*
 - (9) This exemption will expire on 31 December 2024.
 
 2023-06-30
@@ -389,6 +389,14 @@ Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
 Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5 clause 1(b): replaced, on 31 December 2023, by [clause 4(1)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+- Schedule Part 5 clause 4(b): revoked, on 31 December 2023, by [clause 4(2)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+- Schedule Part 5 clause 8: revoked, on 31 December 2023, by [clause 4(3)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
 
 <a id="LMS52527"></a>
 
@@ -472,7 +480,7 @@ Part 5 expires and is revoked (see clause 3(2)) (TT 04/07/23)
   - (b) has associated costs, may give rise to privacy concerns, and may deter international investment; and
   - (c) is out of proportion to the risk of money laundering and terrorism financing posed.
 - (6) This exemption comes into force on 30 June 2023.
-- (7) This exemption will cease to apply to reporting entities in respect of customers who are SMI customers on 31 December 2023.
+- (7) *\[Revoked\]*
 - (8) The exemption from carrying out the requirements in clause 1(a) and (b) will cease to apply to reporting entities in respect of customers who are specified managing intermediaries on 31 December 2023.
 - (9) This exemption will expire on 31 December 2024.
 
@@ -487,6 +495,12 @@ Part 6 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2018](#LMS52465)
 
 Part 6 expires and is revoked (see clause 3(2)) (TT 04/07/23)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 6 clause 7: revoked, on 31 December 2023, by [clause 4(4)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
 
 <a id="LMS52530"></a>
 
@@ -1411,6 +1425,142 @@ Part 16 expires at the close of 14 July 2027 and is revoked (see clause 3(2)).
 
 Part 17 expires at the close of 30 September 2027 and is revoked (see clause 12).
 
+<a id="LMS934503"></a>
+
+## Part 18 Operators of money or value transfer service and agents of operator
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+- (1) As the Minister of Justice, and under [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities who are operators of a money or value transfer service, and any agents or sub-agents of those operators, from the requirements of the Act as set out in [clauses 2 to 5](#LMS52469).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18 clause 1: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Disclosing information relating to reports on suspicious activities or prescribed transactions**
+
+- (2) The reporting entity, and any agents or sub-agents of that reporting entity, are exempt from the requirement under [section 46(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) of the Act (including as applied by [section 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325025) of the Act) not to disclose information referred to in [section 46(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) of the Act (including as applied by [section 48C](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325025) of the Act) except to a person specified in [section 46(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140899) of the Act if the disclosure concerned is—
+  - (a) to the reporting entity, any agent of that reporting entity, or any sub-agent of that reporting entity; and
+  - (b) to improve compliance with the requirements of the Act and regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18 clause 2: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Reasons**
+
+- (3) The exemption has been granted for the following reasons:
+  - (a) it will enable operators of a money or value transfer service to better comply with their reporting obligations under the Act:
+  - (b) it will enhance the detection and deterrence of money laundering and financing of terrorism by—
+    - (i) enabling operators of money or value transfer services and their agents and sub-agents to share information about suspicious activity; and
+    - (ii) improving the ability of operators of money or value transfer services that use agents and sub-agents to file suspicious activity reports under the Act; and
+    - (iii) improving the quality of suspicious activity reports filed by operators of money or value transfer services that use agents and sub-agents.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18 clause 3: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Commencement and expiry**
+
+- (4) This exemption comes into force on 31 December 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18 clause 4: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+- (5) This exemption expires at the close of 31 December 2028.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 18 clause 5: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+<a id="LMS934508"></a>
+
+## Part 19 Obligations of reporting entities in relation to person acting, by electronic means, on behalf of customer
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+- (1) As the Minister of Justice, and under [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all reporting entities from the requirement to conduct simplified customer due diligence under [section 18(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act on a person who purports to act, by electronic means, on behalf of a customer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 1: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+- (2) In this exemption, **senior manager** means—
+  - (a) in relation to a customer that is a company, a director within the meaning of [section 126](../../../act/public/1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993; and
+  - (b) in relation to a customer that is not a company, a person who occupies a position comparable to that of a director (for example, a trustee or partner); and
+  - (c) any other person who occupies a position within a customer that allows that person to exercise an influence over the management or administration of the customer (for example, a chief executive or a chief financial officer).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 2: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Obligations of reporting entities in relation to person acting, by electronic means, on behalf of customer**
+
+- (3) The reporting entity is exempt from [sections 19](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140858) and [20](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140859) of the Act in relation to a person acting on behalf of the customer if all of the following apply:
+  - (a) the identity information of a senior manager of the customer has been obtained and verified in accordance with [sections 19](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140858) and [20](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140859) of the Act:
+  - (b) the person acting on behalf of the customer is an employee of the customer:
+  - (c) the reporting entity and the customer have a written agreement setting out the required steps for employees of the customer to be delegated and authorised to act on behalf of the customer, including the method of correspondence by electronic means and the activities that the employee is authorised to carry out on behalf of the customer:
+  - (d) the senior manager has notified the reporting entity that the employee is authorised to act on behalf of the customer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 3: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Reasons**
+
+- (4) The exemption has been granted for the following reasons:
+  - (a) this exemption reduces the regulatory burden of compliance on reporting entities in relation to some large customers that may have multiple employees acting on their behalf, subject to the conditions in [clause 3](#LMS52470):
+  - (b) the risk of money laundering and the financing of terrorism associated with the reporting entity is low because the exemption has only been granted in relation to employees acting on behalf of the customer by electronic means and is subject to the safeguards provided by the conditions in [clause 3](#LMS52470).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 4: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+**Commencement and expiry**
+
+- (5) This exemption comes into force on 31 December 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 5: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
+- (6) This exemption expires at the close of 31 December 2028.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 19 clause 6: inserted, on 31 December 2023, by [clause 4(5)](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926384) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023 (SL 2023/293).
+
+</details>
+
 Dated at Wellington this 21st day of June 2018.
 
 Hon Aupito William Sio,<br>Associate Minister of Justice.
@@ -1436,6 +1586,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2023](../2023/293-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS926376) (SL 2023/293)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2023](../2023/109-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS843573) (SL 2023/109)
 
