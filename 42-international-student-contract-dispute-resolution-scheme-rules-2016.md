@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # International Student Contract Dispute Resolution Scheme Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2022-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2022
+**Version as at:** 1 January 2024
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- International Student Contract Dispute Resolution Scheme Rules 2016: revoked, on 1 January 2024, by [rule 38(b)](../2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md#LMS880002) of the Education (Domestic Tertiary Student and International Student Contract Dispute Resolution Scheme) Rules 2023 (SL 2023/199).
+
+</details>
 
 These rules are made under [section 238M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)—
 
@@ -505,6 +511,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Education (Domestic Tertiary Student and International Student Contract Dispute Resolution Scheme) Rules 2023 (SL 2023/199): [rule 38(b)](../2023/199-education-domestic-tertiary-student-and-international-student-contract-dispute.md#LMS880002)
 
 Education and Training Amendment Act 2022 (2022 No 38): [section 74](../../../act/public/2022/38-education-and-training-amendment-act-2022.md#LMS608107)
 
