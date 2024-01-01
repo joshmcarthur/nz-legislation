@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2023-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2023
+**Version as at:** 1 January 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -138,6 +138,23 @@ The allocation factor for electricity used to determine—
 
 - Regulation 6(a): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 6(a): amended, on 1 January 2013, by [regulation 4](../2012/320-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2012.md#DLM4808308) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2012 (SR 2012/320).
+
+</details>
+
+<a id="LMS934530"></a>
+
+#### 6A Modelling assumptions for market model used to determine allocation factors for electricity
+
+(1) Subclause (2) prescribes modelling assumptions for the purpose of the market model that the Electricity Authority uses to determine the ETS impact on the price of electricity in a financial year under [section 161FA(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS935379) of the Act.
+
+(2) The modelling assumptions are that,—
+
+- (a) in the absence of the emissions trading scheme, thermal electricity generation would be offered at lower prices as generators’ marginal costs would be lower:
+- (b) as a consequence of the modelling assumption in paragraph (a), hydro-electricity generators that have controllable water storage would offer electricity at lower prices, because lower overall prices reduce the opportunity cost of stored water.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 January 2024, by [section 21](../../../act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776352) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
 
 </details>
 
@@ -995,6 +1012,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49): [section 21](../../../act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776352)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2023](../2023/44-climate-change-eligible-industrial-activities-amendment-regulations-2023.md#LMS821743) (SL 2023/44)
 
