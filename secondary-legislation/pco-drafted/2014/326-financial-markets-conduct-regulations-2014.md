@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2023-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2023
+**Version as at:** 1 January 2024
 
 Jerry Mateparae, Governor-General
 
@@ -159,6 +159,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - (b) the issuer has an obligation to repay the principal sum in full not later than 1 working day after the demand is made; and
 - (c) the rate of interest payable or any other benefit provided does not alter as a result of the demand being made; and
 - (d) no fee or other amount is payable as a result of the principal sum not having been held by the issuer for a particular period of time
+
+**climate-related disclosures register** means the register of climate-related disclosures kept under [clause 8](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092509) of Schedule 2 of the Act
 
 **closed for applications status**, in relation to a PDS, means that the PDS has, or should have, a closed for applications status under [regulation 280](#DLM6293759)
 
@@ -497,6 +499,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **call building society share**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **call credit union share**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 - Regulation 5(1) **call debt security**: inserted, on 15 March 2021, by [regulation 5(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314212) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Regulation 5(1) **climate-related disclosures register**: inserted, on 1 January 2024, by [regulation 4](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912344) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
 - Regulation 5(1) **closed for applications status**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **closed to all investment status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **closed to new investors status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
@@ -7651,6 +7654,14 @@ For the purposes of [section 453(b)(ii)](../../../act/public/2013/69-financial-m
 
 </details>
 
+### Record-keeping requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2024, by [regulation 5](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912346) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
 <a id="LMS913434"></a>
 
 #### 252A CRD records must be readily identifiable and comprehensible
@@ -7699,6 +7710,91 @@ For the purposes of [section 461W](../../../act/public/2013/69-financial-markets
 <details><summary>Amendment history</summary>
 
 - Regulation 252C: inserted, on 2 October 2023, by [regulation 4](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880953) of the Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023 (SL 2023/222).
+
+</details>
+
+### Climate-related disclosures register
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2024, by [regulation 6](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912353) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
+<a id="LMS935172"></a>
+
+#### 252D Contents of climate-related disclosures register
+
+**Information about climate reporting entities**
+
+(1) The climate-related disclosures register must, to the extent that the information is relevant, contain the following information in relation to a climate reporting entity:
+
+- (a) the name of the entity:
+- (b) the New Zealand Business Number of the entity (if any):
+- (c) copies of climate statements or group climate statements delivered by the entity for lodgement under [section 461ZI(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act:
+- (d) assurance practitioners’ reports on those statements delivered by the entity for lodgement under [section 461ZI(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440):
+- (e) if the entity has been exempted from compliance with [section 461ZI(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act, the following information provided by the entity:
+  - (i) the title of the relevant notice of exemption from the FMA:
+  - (ii) any other information that the notice of exemption requires the entity to provide to the Registrar:
+- (f) the balance date to which the climate statements or group climate statements relate or the notice of exemption relates.
+
+**Information about managers that are climate reporting entities in respect of registered schemes**
+
+(2) The climate-related disclosures register must, to the extent that the information is relevant, contain the following information in relation to a manager that is a climate reporting entity in respect of a registered scheme:
+
+- (a) the name of the manager:
+- (b) the New Zealand Business Number of the manager (if any):
+- (c) copies of climate statements delivered by the manager for lodgement under [section 461ZI(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act:
+- (d) assurance practitioners’ reports on those statements delivered by the manager for lodgement under [section 461ZI(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440):
+- (e) if the manager has been exempted from compliance with [section 461ZI(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act, the following information provided by the manager:
+  - (i) the title of the relevant notice of exemption from the FMA:
+  - (ii) any other information that the notice of exemption requires the manager to provide to the Registrar:
+- (f) the balance date to which the climate statements relate or the notice of exemption relates:
+- (g) the name of the registered scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252D: inserted, on 1 January 2024, by [regulation 6](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912353) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
+<a id="LMS935173"></a>
+
+#### 252E Search of climate-related disclosures register
+
+(1) The climate-related disclosures register may be searched by reference to the following criteria in relation to a climate reporting entity:
+
+- (a) the name of the entity:
+- (b) the New Zealand Business Number of the entity (if any):
+- (c) if the entity is a climate reporting entity in respect of a registered scheme, the name of the registered scheme.
+
+(2) A person may search the climate-related disclosures register only for the following purposes:
+
+- (a) to determine whether climate statements or group climate statements have been lodged in accordance with [section 461ZI(1) or (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act:
+- (b) to obtain information contained in, or concerning, climate statements or group climate statements:
+- (c) to determine whether a climate reporting entity has been exempted from compliance with [section 461ZI(1) or (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act:
+- (d) to assist a person—
+  - (i) in the exercise of that person’s powers under the Act or any other enactment; or
+  - (ii) in the performance of that person’s functions or duties under the Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252E: inserted, on 1 January 2024, by [regulation 6](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912353) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
+<a id="LMS935176"></a>
+
+#### 252F Amendments to climate-related disclosures register
+
+The Registrar must amend the climate-related disclosures register if—
+
+- (a) a climate reporting entity that is not an issuer informs the Registrar of information (**new information**) that is different from the information entered on the register (**existing information**); and
+- (b) the Registrar is satisfied that the new information is more accurate than the existing information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 252F: inserted, on 1 January 2024, by [regulation 6](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912353) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
 
 </details>
 
@@ -9253,6 +9349,28 @@ If a statement under [regulation 71AA(2)(b) or (3)(b)(ii)](#LMS210852) is made a
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 52: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+
+</details>
+
+<a id="LMS935168"></a>
+
+## Part 9 Provisions relating to Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 9: inserted, on 1 January 2024, by [regulation 7(a)](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912354) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
+<a id="LMS935167"></a>
+
+#### 53 Register does not need to contain assurance practitioners’ reports until related amendments in force
+
+[Regulation 252D(1)(d) and (2)(d)](#LMS935172) (as inserted by the [Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912336)) does not require the climate-related disclosures register to contain assurance practitioners’ reports before [section 26](../../../act/public/2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS507850) of the Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 53: inserted, on 1 January 2024, by [regulation 7(a)](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912354) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
 
 </details>
 
@@ -24239,6 +24357,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281): [Part 1](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912355)
 
 [Financial Markets Conduct (Climate-related Disclosures) Amendment Regulations 2023](../2023/222-financial-markets-conduct-climate-related-disclosures-amendment-regulations-2023.md#LMS880941) (SL 2023/222)
 
