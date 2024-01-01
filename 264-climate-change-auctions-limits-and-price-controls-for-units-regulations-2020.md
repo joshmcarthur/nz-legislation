@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2023
+**Version as at:** 1 January 2024
 
 Patsy Reddy, Governor-General
 
@@ -994,11 +994,11 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2023 | 23.0 | 0.0 | 29.2 |
 | 2024 | 21.8 | 0.0 | 27.9 |
 | 2025 | 19.7 | 0.0 | 25.8 |
 | 2026 | 17.2 | 0.0 | 23.2 |
 | 2027 | 15.0 | 0.0 | 20.9 |
+| 2028 | 12.3 | 0.0 | 18.1 |
 
 <a id="LMS921944"></a>
 
@@ -1006,15 +1006,15 @@ If an auction is held within 30 days after the amendments commence, the notice u
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2023 | 60 | 173<br>216 | 2.9<br>5.1 |
 | 2024 | 64 | 184<br>230 | 2.8<br> 4.9 |
 | 2025 | 68 | 194<br> 243 | 2.6<br> 4.5 |
 | 2026 | 72 | 205<br> 256 | 2.3<br> 4.2 |
 | 2027 | 75 | 215<br> 269 | 2.1<br> 3.8 |
+| 2028 | 79 | 226<br> 283 | 1.9<br> 3.4 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 November 2023, by [regulation 6(1)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893584) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
+- Schedule 3: amended, on 1 January 2024, by [regulation 6(2)](../2023/238-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS893584) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2023 (SL 2023/238).
 
 </details>
 
