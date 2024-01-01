@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 1 January 2024
 
 Anand Satyanand, Governor-General
 
@@ -163,13 +163,13 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The Registrar must not issue a certificate of registration for a motor vehicle if the Police have advised the Registrar that the motor vehicle has been reported as having been stolen.
 
-(2A) The Registrar must not issue a certificate of registration for a motor vehicle if the fees or charges prescribed for the vehicle under [section 167(1)(j)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) for the purpose of [section 167A](../../../act/public/1998/110-land-transport-act-1998.md#LMS648522) of the Act have not been paid.
+(2A) *\[Revoked\]*
 
 (3) Certificates of registration are to be in such form as the Registrar may determine.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(2A): inserted, on 23 February 2022, by [section 29](../../../act/public/2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536409) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Regulation 5(2A): revoked, on 1 January 2024, by [section 19](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927092) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -2451,9 +2451,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881168) (SL 2023/213)
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [section 19](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927092)
 
-Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [section 29](../../../act/public/2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536409)
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881168) (SL 2023/213)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 125](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509253), [126](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473442)
 
