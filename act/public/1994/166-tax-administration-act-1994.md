@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 January 2024
 
 **Assent:** 20 December 1994
 
@@ -389,6 +389,11 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **exploratory well expenditure**, in [section 91(1)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**extended model reporting standard for digital platforms** means—
+
+- (a) the model reporting standard for digital platforms; and
+- (b) Part II of the *Model Reporting Rules for Digital Platforms: International Exchange Framework and Optional Module for Sale of Goods*
+
 **family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under [section 80KD](#DLM1258189) for the estimated entitlement of the person to a tax credit under the family scheme
 
 **family scheme** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -532,6 +537,11 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **Minister** means the Minister of Finance
 
 **Ministry** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
+**model reporting standard for digital platforms** means the *Model Rules for Reporting by Platform Operators with respect to Sellers in the Sharing and Gig Economy* that is a standard—
+
+- (a) developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+- (b) agreed by the Council for the Organisation for Economic Co-operation and Development
 
 **natural person**—
 
@@ -733,6 +743,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **reportable income** is defined in [section 22D(3)](#LMS191588) for the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
 **reportable unpaid tax** is defined in schedule 7, part C, subpart 1, [clause 33(12)](#LMS185644) for the purposes of that clause
+
+**reporting platform operator**, in [sections 22(2)(fe) and (lf)](#DLM350462), [94D](#LMS935418), [142J](#LMS935422), [143(2E)](#DLM356684), [185S](#LMS935444), [185T](#LMS935445), and [226F](#LMS935436), has the meaning set out in the model reporting standard for digital platforms or the extended model reporting standard for digital platforms, as applicable
 
 **representative** means a person who—
 
@@ -1155,6 +1167,7 @@ under the tax law
 - Section 3(1) **exempt person**: repealed, on 1 April 2020, by [section 261(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **exploratory well**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **exploratory well expenditure**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **extended model reporting standard for digital platforms**: inserted, on 1 January 2024, by [section 162(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **family certificate of entitlement**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **family notice of entitlement**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **family notice of entitlement**: amended, on 1 July 2018, by [section 25(a)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -1243,6 +1256,7 @@ under the tax law
 - Section 3(1) **Maori**: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 82(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **Maori authority distribution penalty tax**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **Ministry**: inserted, on 18 March 2019, by [section 5(34)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **model reporting standard for digital platforms**: inserted, on 1 January 2024, by [section 162(7)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **natural person**: inserted, on 29 March 2018, by [section 261(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -1343,6 +1357,7 @@ under the tax law
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **reportable income**: inserted, on 1 April 2019, by [section 5(51)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **reportable unpaid tax**: replaced, on 18 March 2019, by [section 5(52)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **reporting platform operator**: inserted, on 1 January 2024, by [section 162(9)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 3(1) **representative**: inserted, on 18 March 2019, by [section 5(53)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **research and development certificate**: inserted, on 1 April 2020, by [section 43(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110364) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
@@ -4435,11 +4450,12 @@ An information holder who is required to disclose information in relation to a p
 - (ec) is an approved research provider:
 - (ed) is an employer to whom [section RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804) of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 - (f) is a company that is an ICA company, a BETA person, a PCA company, or a PCA person:
-- (fb) is a resident foreign trustee of a foreign trust in any income year:
+- (fb) is a resident trustee of a foreign trust in any income year:
 - (fc) is a borrower under [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in [section 73](../2011/62-student-loan-scheme-act-2011.md#DLM3180163) of that Act:
 - (fd) must meet requirements under [Part 11B](#DLM6191600), including requirements expressed as being imposed on an entity other than a person, of—
   - (i) a financial institution, as defined in the FATCA agreement:
-  - (ii) a financial institution, as defined in the CRS applied standard,—
+  - (ii) a financial institution, as defined in the CRS applied standard:
+- (fe) is a reporting platform operator to whom [sections 185S](#LMS935444) and [185T](#LMS935445) apply—
 
 shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -4459,6 +4475,7 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (lc) the person’s compliance with [Part 11B](#DLM6191600); and
 - (ld) a failure by the person to obtain a self-certification as required by the CRS applied standard; and
 - (le) steps taken by the person and evidence relied upon by the person in performing obligations under [Part 11B](#DLM6191600) relating to the CRS applied standard; and
+- (lf) for a reporting platform operator, evidence of steps undertaken in the operation of the digital platform, and information relied on for the performance of due diligence procedures and reporting requirements set out in the model reporting standard for digital platforms and the extended model reporting standard for digital platforms, as applicable; and
 - (m) the financial position of the foreign trust; and
 - (n) adjusted net income under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
@@ -4473,7 +4490,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (2B) A taxpayer referred to in subsection (2)(e) who is required by subsection (2) to retain records is not required to retain those records for a period of more than 7 years after the end of the income year to which the records relate.
 
-(2C) If there are more than 1 resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
+(2C) If there are more than 1 resident trustee of a foreign trust, the resident trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
 
 (3) A qualifying individual who is required by subsection (2) to retain records of their assessable income, must retain those records for a period of 12 months after the end of the income year in which the individual derived the income.
 
@@ -4576,11 +4593,14 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(f): amended, on 1 April 2017, by [section 302(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832863) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(2)(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 22(2)(fb): amended, on 1 January 2024, by [section 165(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749898) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(fb): amended, on 14 May 2016, by [section 77(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(fc): inserted, on 14 May 2016, by [section 77(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(fc): amended, on 1 July 2017, by [section 10(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)(fd): amended, on 1 January 2024, by [section 165(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749898) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)(fd): inserted, on 1 July 2017, by [section 10(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)(fe): inserted, on 1 January 2024, by [section 165(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749898) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -4601,6 +4621,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)(ld): inserted, on 1 July 2017, by [section 10(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)(le): inserted, on 1 July 2017, by [section 10(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)(lf): inserted, on 1 January 2024, by [section 165(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749898) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(m): amended, on 14 May 2016, by [section 77(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(n): inserted, on 14 May 2016, by [section 77(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -4609,6 +4630,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2BA)(a): amended, on 26 June 2019, by [section 92(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137014) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2C): amended, on 1 January 2024, by [section 165(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749898) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 22(3): replaced, on 1 April 2019, by [section 15(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55320) (and see [section 15(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55320) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(4)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 28(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -5489,7 +5511,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 #### 23I Employment income information requirements for employees
 
-An employee who is required to provide employment income information relating to employment-related tax obligations as if an employer under section CE 1F(3) of the Income Tax Act 2007 must deliver the information in the prescribed format within 10 working days after the end of the month in which the payment is made.
+An employee who is required to provide employment income information relating to employment-related tax obligations as if an employer under [section CE 1F(3)](../2007/97-income-tax-act-2007.md#LMS849878) of the Income Tax Act 2007 must deliver the information in the prescribed format within 10 working days after the end of the month in which the payment is made.
 
 <details><summary>Amendment history</summary>
 
@@ -12097,6 +12119,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (l) the assessment results from an amendment made under [section 22G(6)](#LMS191593); or
 - (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under [section 22H](#LMS191594); or
 - (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
+- (lbab) the assessment is of a penalty under [section 142J](#LMS935422) or [142K](#LMS935443); or
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
 - (lbb) the assessment extinguishes all or part of a taxpayer’s excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007 in accordance with [section 177C(5BA)](#DLM358357); or
 - (m) the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
@@ -12118,6 +12141,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(l): replaced, on 1 April 2019, by [section 51](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55371) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 211](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275146) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 89C(lbab): inserted, on 1 January 2024, by [section 188(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(lbb): inserted, on 1 April 2023, by [section 188(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -13192,6 +13216,28 @@ that question shall be determined, for the purposes of ascertaining the income o
 - Section 91AAB(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAB(6): amended, on 7 September 2010, by [section 143](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546396) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
+
+<a id="LMS935415"></a>
+
+#### 91AABB Determinations relating to monetary threshold in extended model reporting standard for digital platforms
+
+(1) For the purpose of [section 185T](#LMS935445), the Commissioner may determine the New Zealand dollar equivalent of the monetary threshold set out in the definition of excluded seller in section I, B(4)(d) of the extended model reporting standard for digital platforms.
+
+(2) The Commissioner may amend, if necessary, the New Zealand dollar equivalent of the threshold referred to in subsection (1) to account for exchange rate fluctuations to ensure its consistency with the reporting standard.
+
+(3) The determination may set out the year or years for which it is to apply, but it may not apply for years before the implementation of the extended model reporting standard for digital platforms under [section 185T(1)](#LMS935445).
+
+(4) The determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
+
+(5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
+
+(6) Within 30 days of having made a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner setting out the New Zealand dollar equivalent that is the subject of the determination, any necessary amendment caused by exchange rate fluctuations, and the periods for which the threshold is to apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AABB: inserted, on 1 January 2024, by [section 189](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS812384) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -15960,6 +16006,22 @@ by the partnership or the other group of persons, as the case may be.
 <details><summary>Amendment history</summary>
 
 - Section 94C: inserted, on 1 July 2017, by [section 16](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034413) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS935418"></a>
+
+#### 94D Assessment of penalties related to requirements under model rules
+
+(1) The Commissioner may make an assessment for a reporting platform operator of the amount of a penalty under [section 142J(1) to (5)](#LMS935422) that, in the Commissioner’s opinion, ought to be imposed, and the operator is liable to pay the penalty assessed.
+
+(2) The Commissioner may make an assessment for a seller operating on a digital platform of a reporting platform operator of the amount of a penalty under [section 142K](#LMS935443) that, in the Commissioner’s opinion, ought to be imposed, and the seller is liable to pay the penalty assessed.
+
+(3) Despite subsections (1) and (2), this section does not apply in so far as the operator or seller, as applicable, establishes in proceedings challenging the assessment that the assessment is excessive or that the operator or seller, as applicable, is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94D: inserted, on 1 January 2024, by [section 191](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749928) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -22042,6 +22104,70 @@ The due date for payment, by a member of a large multinational group, of a penal
 
 </details>
 
+<a id="LMS935422"></a>
+
+#### 142J When reporting requirements for operators under model rules for digital platforms not met
+
+(1) This section applies when a reporting platform operator (the **operator**), including a resident reporting platform operator,—
+
+- (a) is required under [sections 185S](#LMS935444) and [185T](#LMS935445) to meet all the requirements set out in, as applicable,—
+  - (i) the model reporting standard for digital platforms:
+  - (ii) the extended model reporting standard for digital platforms; and
+- (b) does not meet the requirements in relation to sellers operating on the digital platform in cases where the non-compliance is serious or unreasonable.
+
+(2) The operator is liable to pay a penalty of $300 for each occasion on which the operator does not meet the requirements.
+
+(3) The operator is not liable to pay a penalty under subsection (2) if the failure to meet the requirements is shown to be due to circumstances outside the control of the operator.
+
+(4) If the operator does not take reasonable care to meet a requirement, and no penalty is imposed under subsection (2), the operator is liable to pay a penalty of—
+
+- (a) $20,000 for the first occasion:
+- (b) $40,000 for each further occasion.
+
+(5) The total amount of penalties for a reportable period for which an operator is liable must not be more than—
+
+- (a) $10,000 for a penalty under subsection (2):
+- (b) $100,000 for a penalty under subsection (4).
+
+(6) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner makes the assessment for the penalty:
+- (b) the date set out by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 142J: inserted, on 1 January 2024, by [section 201](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749943) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS935443"></a>
+
+#### 142K When reporting requirements for sellers operating on digital platforms not met
+
+(1) This section applies when a seller operating on a digital platform—
+
+- (a) is required under [sections 185S](#LMS935444) and [185T](#LMS935445) to provide information to the reporting platform operator; and
+- (b) does not meet the requirements.
+
+(2) The seller is liable to pay a penalty of $1,000 if they—
+
+- (a) provide false or misleading information to the reporting platform operator about either themselves or another person or entity:
+- (b) do not provide information to the reporting platform operator about either themselves or another person or entity within a reasonable time after having received a request for the information:
+- (c) do not provide information that they are required to provide to the reporting platform operator as a seller operating on the digital platform under—
+  - (i) the model reporting standard for digital platforms:
+  - (ii) the extended model reporting standard for digital platforms.
+
+(3) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner makes the assessment for the penalty:
+- (b) the date set out by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 142K: inserted, on 1 January 2024, by [section 201](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749943) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 ### Criminal penalties
 
 <details><summary>Amendment history</summary>
@@ -22059,7 +22185,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (a) does not keep the documents required to be kept by a tax law; or
 - (ab) fails to register with a foreign government agency as required by [Part 11B](#DLM6191600); or
 - (b) does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
-- (ba) does not provide taxable supply information as required by section 19K or 19L of the Goods and Services Tax Act 1985; or
+- (ba) does not provide taxable supply information as required by [section 19K](../1985/141-goods-and-services-tax-act-1985.md#LMS849294) or [19L](../1985/141-goods-and-services-tax-act-1985.md#LMS849295) of the Goods and Services Tax Act 1985; or
 - (c) does not apply for registration as required under [section 51](../1985/141-goods-and-services-tax-act-1985.md#DLM84824) of the Goods and Services Tax Act 1985; or
 - (d) claims, under [section 20(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985, more than 1 amount of input tax for a taxable supply to the person, resulting in a total amount of input tax claimed by the person for the taxable supply that exceeds the output tax charged to the person for the taxable supply.
 
@@ -22083,6 +22209,11 @@ The due date for payment, by a member of a large multinational group, of a penal
 
 - (a) took reasonable care when claiming the amounts of input tax:
 - (b) corrected, under [section 113A](#DLM2669326) of the Tax Administration Act 1994, the amount claimed for input tax.
+
+(2E) No person may be convicted of an offence against subsection (1) if the requirement with which the person does not comply is a requirement under—
+
+- (a) the model reporting standard for digital platforms:
+- (b) the extended model reporting standard for digital platforms.
 
 (3) A person who is convicted of an offence against subsection (1) is liable—
 
@@ -22113,6 +22244,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 - Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(2C): inserted, on 1 July 2017, by [section 18](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912465) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(2D): inserted, on 30 March 2022, by [section 219(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) (and see [section 219(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544244) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 143(2E): inserted, on 1 January 2024, by [section 202(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749944) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 143(4): amended, on 1 April 2019, by [section 99(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55440) (and see [section 99(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55440) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -22132,8 +22264,8 @@ The due date for payment, by a member of a large multinational group, of a penal
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
 - (e) knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
 - (f) *\[Repealed\]*
-- (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by section 19M(4) of the Goods and Services Tax Act 1985; or
-- (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by section 12C of the Goods and Services Tax Act 1985; or
+- (fb) knowingly does not issue a receipt relating to a supply of distantly taxable goods as required by [section 19M(4)](../1985/141-goods-and-services-tax-act-1985.md#LMS849296) of the Goods and Services Tax Act 1985; or
+- (fc) knowingly does not provide information relating to a supply of distantly taxable goods as required by [section 12C](../1985/141-goods-and-services-tax-act-1985.md#LMS849243) of the Goods and Services Tax Act 1985; or
 - (g) in relation to a recipient of a supply of distantly taxable goods or of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person; or
 - (h) in relation to an underlying supplier, of a supply of distantly taxable goods or remote services by a marketplace, knowingly provides altered, false, or misleading information relating to the country or territory in which the underlying supplier is resident.
 
@@ -25409,12 +25541,18 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 
 (4) [Sections 185P to 185R](#DLM7330408) impose requirements on a person relating to either of the FATCA agreement and the CRS applied standard.
 
+(5) [Sections 185S](#LMS935444) and [185T](#LMS935445) impose requirements on a person relating to the reporting of information required by—
+
+- (a) the model reporting standard for digital platforms:
+- (b) subject to implementation, the extended model reporting standard for digital platforms.
+
 <details><summary>Amendment history</summary>
 
 - Section 185E: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 185E(2): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 185E(3): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 185E(4): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185E(5): inserted, on 1 January 2024, by [section 210](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749949) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -25726,6 +25864,78 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 <details><summary>Amendment history</summary>
 
 - Section 185R: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+### Model reporting standards for digital platforms
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2024, by [section 211](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749952) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS935444"></a>
+
+#### 185S Requirements for reporting platform operators and sellers: model reporting standard
+
+(1) This section applies when a person who is resident in New Zealand carries on a business by way of a digital platform through which a seller of goods or services may operate in New Zealand.
+
+(2) The person who is the platform operator must comply with all the requirements for reporting platform operators set out in the model reporting standard for digital platforms.
+
+(3) The seller operating on the digital platform must comply with all the requirements to provide information under the model reporting standard for digital platforms to the platform operator.
+
+(4) For the purposes of [Part 11B](#DLM6191600), in the application of the model reporting standard for digital platforms,—
+
+- (a) a term defined in the reporting standard and used in this Act has the meaning that it has at the time in the reporting standard:
+- (b) unless the context requires otherwise, a reference to a jurisdiction in the reporting standard is taken as a reference to New Zealand:
+- (c) the optional provision contained in section I, A(3) of the reporting standard relating to excluded platform operators does not apply in New Zealand:
+- (d) the commencement provision contained in section II, F(2)(a) in the reporting standard is treated as a reference to 1 January 2024:
+- (e) the provision contained in section III, B(2)(c) and B(3)(c) in the reporting standard is treated as a reference to the list maintained by the Commissioner that outlines those receiving jurisdictions using financial account identifier information:
+- (f) Annex A in the reporting standard does not apply:
+- (g) for the purposes of section III, A(1) and A(2) of the reporting standard, a reference to 31 January is treated as a reference to 7 February.
+
+<details><summary>Amendment history</summary>
+
+- Section 185S: inserted, on 1 January 2024, by [section 211](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749952) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS935445"></a>
+
+#### 185T Implementation of and requirements for extended model reporting standard for digital platforms
+
+(1) For the purposes of [sections 91AABB](#LMS935415), [142J](#LMS935422), [142K](#LMS935443), [143(2E)](#DLM356684), [185E](#DLM6191601), and [185S](#LMS935444), the Governor-General may by Order in Council made on the recommendation of the Minister of Revenue declare a date on which the extended model reporting standard for digital platforms is to be implemented in New Zealand.
+
+(2) As required by [section 185S(2) and (3)](#LMS935444) in relation to the model reporting standard for digital platforms, the platform operator and the seller must comply in the same way with all the requirements set out in the extended model reporting standard for digital platforms.
+
+(3) Despite subsection (2), the platform operator may choose to apply only the model reporting standard for digital platforms under [section 185S](#LMS935444) in relation to sellers operating on the digital platform if the sellers—
+
+- (a) are resident in New Zealand; and
+- (b) are not resident in a country or territory other than New Zealand.
+
+(4) For the purposes of [Part 11B](#DLM6191600) in the application of the extended model reporting standard for digital platforms,—
+
+- (a) [section 185S(4)](#LMS935444) applies in the same way as it applies to the model reporting standard for digital platforms:
+- (b) the Commissioner must determine and publish the New Zealand dollar equivalent to the monetary threshold in the definition of excluded seller in section I, B(4)(d) of the extended model reporting standard for digital platforms (*see* [section 91AABB](#LMS935415)).
+
+(5) An Order in Council under this section may be made only in the period that starts on the date of commencement of the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642) and ends on the date that is 3 years after that date.
+
+(6) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 185T: inserted, on 1 January 2024, by [section 211](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749952) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -26766,6 +26976,40 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 - Section 226E: inserted, on 21 February 2017, by [section 29](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912483) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 226E(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS935436"></a>
+
+#### 226F Application of changes to model reporting standards for digital platforms
+
+(1) The Governor-General may, by Order in Council, make regulations for a change in the model reporting standards for digital platforms providing for the cancellation, reversal, or non-application of—
+
+- (a) a change to or the effect of a change on the model reporting standard for digital platforms or extended model reporting standard for digital platforms, as applicable:
+- (b) a period for which a change or an effect applies or does not apply:
+- (c) the effect of a change to the model reporting standard for digital platforms or extended model reporting standard for digital platforms, as applicable, on the obligations and liabilities of a person or entity or class of persons or entities.
+
+(2) A regulation may set out the period for which it is to apply, which must not begin before the latest reportable period that finishes before the regulation is made. If necessary or appropriate, a regulation may also make a change in the model reporting standards for digital platforms that applies during a reportable period.
+
+(3) When a change is made by regulations under this section and is expressed to apply for a reportable period in which the regulation is made as set out in subsection (2), the change applies from the date on which the regulation comes into force. Nothing in this section or in the regulation requires a reporting platform operator to give effect to the change from an earlier date.
+
+(4) A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 226F: inserted, on 1 January 2024, by [section 212](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749954) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
