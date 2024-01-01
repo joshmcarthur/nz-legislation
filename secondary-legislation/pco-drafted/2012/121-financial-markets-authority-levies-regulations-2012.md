@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 January 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -538,7 +538,17 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 - (a) the annual gross premium revenue of A and A’s subsidiaries (if any); or
 - (b) if A is an overseas company, the annual gross premium revenue of A’s New Zealand business or its group’s New Zealand business, calculated as if the New Zealand business were an entity (and determined after applying the financial reporting standard (or part of a standard) referred to in [section 461Q(5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775150) of the FMC Act (if any)).
 
-(6) For the purposes of subclause (2)(b),—
+(5A) In relation to a person described in subclause (2)(b), if the person (**A**) is a large manager in respect of an accounting period of A for 2 or more schemes,—
+
+- (a) the maximum levy payable by A in that accounting period (in relation to class 16) is the applicable amount set out in subclause (2)(b)(i) or (ii); and
+- (b) the first lodging of climate statements under [section 461ZI(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the FMC Act is the only leviable event for A in that accounting period.
+
+(5B) However, subclause (5A) does not—
+
+- (a) limit the effect of subclause (2) in imposing liability for the greatest applicable amount specified in subclause (2); or
+- (b) affect the person’s duty to pay a levy in relation to any other class.
+
+(6) For the purposes of subclauses (2)(b) and (5A),—
 
 **scheme** has the same meaning as in [section 461S(7)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775154) of the FMC Act
 
@@ -556,6 +566,9 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 - Regulation 12A(2)(c)(i): amended, on 1 July 2023, by [regulation 12(e)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723226) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 12A(2)(c)(ii): amended, on 1 July 2023, by [regulation 12(f)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723226) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Regulation 12A(2)(d): amended, on 1 July 2023, by [regulation 12(g)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723226) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 12A(5A): inserted, on 1 January 2024, by [regulation 4(1)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912267) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
+- Regulation 12A(5B): inserted, on 1 January 2024, by [regulation 4(1)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912267) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
+- Regulation 12A(6): amended, on 1 January 2024, by [regulation 4(2)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912267) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
 
 </details>
 
@@ -563,22 +576,24 @@ A person that is included in 2 or more classes must, under [section 68(7)](../..
 
 #### 13 Requirements relating to FMA invoicing for levies
 
-(1) This regulation applies to a levy, or any part of a levy, payable by a person in class 8, 8A, 10, 10A, 13, or 16 on being issued with an invoice under this regulation.
+(1) This regulation applies to a levy, or any part of a levy, payable by a person in class 8, 8A, 10, 10A, or 13 on being issued with an invoice under this regulation.
 
 (2) The FMA must issue an annual invoice to a person in class 8 or 8A for the levy (other than any debt collection costs) as soon as practicable after the end of a financial year of the licensed market operator with which the person has a listing agreement.
 
 (3) The FMA must issue an annual invoice to a person in class 13 for the levy (other than any debt collection costs), and the invoice may be issued before or after the FMA makes the annual confirmation required by [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011.
 
-(4) The FMA must issue an invoice to a person in class 16 for the levy (other than any debt collection costs) as soon as practicable after 31 December each year.
+(4) *\[Revoked\]*
 
-(5) The FMA may issue 1 or more invoices to a person in class 8, 8A, 10, 10A, 13, or 16 for any debt collection costs included in the levy at any time after the costs to which the invoice relates have been incurred.
+(5) The FMA may issue 1 or more invoices to a person in class 8, 8A, 10, 10A, or 13 for any debt collection costs included in the levy at any time after the costs to which the invoice relates have been incurred.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13: replaced, on 1 July 2020, by [regulation 10](../2020/100-financial-markets-authority-levies-amendment-regulations-2020.md#LMS337825) of the Financial Markets Authority (Levies) Amendment Regulations 2020 (LI 2020/100).
+- Regulation 13(1): amended, on 1 January 2024, by [regulation 5(1)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912268) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
 - Regulation 13(1): amended, on 1 September 2022, by [regulation 8(1)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
-- Regulation 13(4): replaced, on 1 September 2022, by [regulation 8(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 13(4): revoked, on 1 January 2024, by [regulation 5(2)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912268) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
 - Regulation 13(5): inserted, on 1 September 2022, by [regulation 8(2)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723211) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
+- Regulation 13(5): amended, on 1 January 2024, by [regulation 5(1)](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912268) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
 
 </details>
 
@@ -805,15 +820,15 @@ In this clause and [clauses 5](#LMS834527) and [6](#LMS834528),—
 | 13 | Overseas auditors holding a specified licence (as defined in [regulation 3(1)](#DLM4491307)) | Being issued with an invoice under [regulation 13](#DLM4491362) | FMA | $6,555 plus any debt collection costs incurred in relation to the person |
 | 14 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made | $25 |
 | 15 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made | $25 |
-| 16 | Persons that are climate reporting entities in respect of their most recently completed accounting period | Being issued with an invoice under [regulation 13](#DLM4491362) | FMA | The amount calculated in accordance with [regulation 12A](#LMS834502) plus any debt collection costs incurred in relation to the person |
+| 16 | Persons that are climate reporting entities in respect of their most recently completed accounting period | Lodging of climate statements (or group climate statements) under [section 461ZI(1) or (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the FMC Act (but subject to [regulation 12A(5A)](#LMS834502)) | Registrar of Financial Service Providers | The amount calculated in accordance with [regulation 12A](#LMS834502) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 January 2024, by [regulation 6](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912270) of the Financial Markets Authority (Levies) Amendment Regulations 2023 (SL 2023/280).
 - Schedule 2: amended, on 1 July 2023, by [regulation 13(a)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723227) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Schedule 2: amended, on 1 July 2023, by [regulation 13(b)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723227) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Schedule 2: amended, on 1 September 2022, by [regulation 11(a)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 - Schedule 2: amended, on 1 September 2022, by [regulation 11(c)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
-- Schedule 2: amended, on 1 September 2022, by [regulation 11(e)](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723224) of the Financial Markets Authority (Levies) Amendment Regulations 2022 (SL 2022/230).
 
 </details>
 
@@ -840,6 +855,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Authority (Levies) Amendment Regulations 2023](../2023/280-financial-markets-authority-levies-amendment-regulations-2023.md#LMS912260) (SL 2023/280)
 
 [Financial Markets Authority (Levies) Amendment Regulations 2022](../2022/230-financial-markets-authority-levies-amendment-regulations-2022.md#LMS723172) (SL 2022/230)
 
