@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 January 2024
 
 **Assent:** 18 November 2002
 
@@ -343,7 +343,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
   - (viii) [section 60A](#LMS366122) (exemptions for participants in standard forestry or permanent forestry):
   - (ix) [section 84A](#LMS367525) or [84B](#LMS367527) (phase-out rates for eligible industrial activities):
   - (x) [section 161D(1)(a)](#DLM2643553) (notice specifying description of activity in relation to industrial allocations), unless the only purpose of the notice is to require persons to provide electricity-related contracts or any information related to those contracts:
-  - (xa) section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
+  - (xa) [section 161FA(6)](#LMS935379) (assumptions for the model used to determine the electricity allocation factor):
   - (xi) [section 161G](#DLM2643558) (eligible agricultural activities):
   - (xii) [section 162](#DLM1662739) (adding further activity to [Part 2](#DLM1662867) of Schedule 4):
   - (xiii) [section 163](#DLM1662740) (methodologies and verifiers):
@@ -421,7 +421,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (i) [section 161D(1)(a)](#DLM2643553) (notice specifying description of activity in relation to industrial allocations), unless the only purpose of the notice is—
   - (i) to require persons to provide electricity-related contracts or any information related to those contracts; or
   - (ii) to provide the Minister with the information necessary to determine whether any matter should be considered by a review under [section 160](#DLM1662737):
-- (ia) section 161FA(6) (assumptions for the model used to determine the electricity allocation factor):
+- (ia) [section 161FA(6)](#LMS935379) (assumptions for the model used to determine the electricity allocation factor):
 - (j) [section 161G(1)(a)(ii)](#DLM2643558) (allocative baseline of eligible agricultural activity):
 - (k) [section 162](#DLM1662739) (adding further activity to [Part 2](#DLM1662867) of Schedule 4):
 - (l) [section 163](#DLM1662740) (methodologies and verifiers):
@@ -838,7 +838,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **performance**, in relation to ruminants and other farmed livestock, means the production statistics with respect to those animals, including, but not limited to, weight, milk production, lambing and calving percentage, and wool weight
 
-**permanent forestry** has the meaning given in [section 182](#DLM4974283)
+**permanent forestry** has the meaning given in [section 182](#LMS808347)
 
 **post-1989 forest land** means forest land that—
 
@@ -10108,7 +10108,7 @@ where—
 
 (4) Despite anything in this section or [section 161C](#DLM2643551), a regulation may not be made under subsection (1) that prescribes electricity generation as an eligible industrial activity.
 
-(4A) The Minister may recommend the making of regulations under subsection (1)(d)(i) that prescribe an electricity allocation factor only if the allocation factor has been notified to the Minister under section 161FA.
+(4A) The Minister may recommend the making of regulations under subsection (1)(d)(i) that prescribe an electricity allocation factor only if the allocation factor has been notified to the Minister under [section 161FA](#LMS935379).
 
 (4B) Regulations made under subsection (1)—
 
@@ -10445,6 +10445,58 @@ where—
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS935379"></a>
+
+#### 161FA Determining electricity allocation factors
+
+(1) The Minister may recommend the making of regulations under [section 161A(1)(d)(i)](#DLM2643549) that prescribe an allocation factor for electricity for a calendar year only if the Electricity Authority notifies the allocation factor for the year in accordance with this section.
+
+(2) The Electricity Authority must notify the Minister of the allocation factor for a year on or before 31 July in that year determined in accordance with the following formula:
+
+a = (b + c + d) ÷ 3
+
+where—
+
+*a* is the allocation factor for the relevant year
+
+*b* is the ETS impact on the price of electricity in the financial year that ends on 30 June in the relevant year
+
+*c* is the ETS impact on the price of electricity in the financial year preceding the financial year described in the definition of variable b
+
+*d* is the ETS impact on the price of electricity for the financial year preceding the financial year described in the definition of variable c.
+
+(3) The Electricity Authority must use a market model to determine the ETS impact on the price of electricity for each of the financial years described in the definitions of variables b, c, and d.
+
+(4) The market model must—
+
+- (a) be consistent with the market clearing algorithm set out in the Electricity Industry Participation Code 2010; and
+- (b) use, as the counterfactual input, a reasonable estimate of the offers that would have been made for the electricity actually offered in the financial year if there were no liability to surrender units to cover emissions; and
+- (c) comply with any regulations made under subsection (6).
+
+(5) The Electricity Authority must ensure that the market model, and any input data necessary to operate the model, is publicly available.
+
+(6) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing modelling assumptions for the purpose of the market model.
+
+(7) In this section, **ETS impact**, in relation to the price of electricity, is the modelled impact of the emissions trading scheme on the price of electricity.
+
+(8) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 161FA: inserted, on 1 January 2024, by [section 19](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS854075) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+</details>
 
 <a id="DLM2643558"></a>
 
@@ -19679,6 +19731,25 @@ where—
 
 </details>
 
+<a id="LMS935382"></a>
+
+#### 42 Calculating electricity allocation factors for 2024 and 2025
+
+(1) This clause modifies [section 161FA(2)](#LMS935379) for the purposes of determining an allocation factor in accordance with the formula in that section for the years commencing 1 January 2024 and 1 January 2025.
+
+(2) In the formula in [section 161FA(2)](#LMS935379),—
+
+- (a) for the year commencing 1 January 2024,—
+  - (i) variable c in the formula equals 0.537:
+  - (ii) variable d in the formula equals 0.537:
+- (b) for the year commencing 1 January 2025, variable d in the formula equals 0.537.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 42: inserted, on 1 January 2024, by [section 22(3)(a)](../2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776790) of the Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49).
+
+</details>
+
 <a id="DLM160014"></a>
 
 ## Schedule 1 United Nations Framework Convention on Climate Change
@@ -21382,9 +21453,16 @@ Operating a disposal facility.
 
 Any of the following activities in respect of post-1989 forest land, where the person carrying out the activity has chosen this Part (instead of [Part 1A](#LMS812389)) to apply to the land:
 
-- (a) owning the land, other than post-1989 forest land that is subject to a forest sink covenant:
-- (b) holding a registered forestry right for the land or being the leaseholder under a registered lease of the land, other than post-1989 forest land that is subject to a forest sink covenant:
+- (a) owning the land:
+- (b) holding a registered forestry right for the land or being the leaseholder under a registered lease of the land:
 - (c) being a party to a Crown conservation contract in respect of the land.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 paragraph (a): amended, on 1 January 2024, by [section 277](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS337847) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 4 Part 1 paragraph (b): amended, on 1 January 2024, by [section 277](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS337847) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
 
 <a id="LMS812389"></a>
 
