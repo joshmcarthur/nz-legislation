@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2023
+**Version as at:** 1 January 2024
 
 **Assent:** 8 December 1998
 
@@ -146,8 +146,6 @@ An Act—
 **certificate of loading** means a certificate of loading issued under the regulations or the rules
 
 **class exemption** means an exemption granted under [section 168D(1)(b)](#LMS481851)
-
-**clean vehicle discount scheme** has the same meaning as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
 
 **Commissioner** means the Commissioner of Police
 
@@ -829,7 +827,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **breath screening test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **certificate of compliance**: inserted, on 29 December 2001, by [section 4(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **class exemption**: inserted, on 1 April 2021, by [section 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290325) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
-- Section 2(1) **clean vehicle discount scheme**: inserted, on 23 February 2022, by [section 4(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536285) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 2(1) **clean vehicle discount scheme**: repealed, on 1 January 2024, by [section 4](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927073) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 2(1) **commercial public transport service**: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **compulsory impairment test**: amended, on 11 March 2023, by [section 4(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
@@ -11642,39 +11640,13 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 #### 167A Regulations imposing fees and charges for purposes of clean vehicle discount scheme
 
-(1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations for the purpose of promoting the transition of New Zealand’s light vehicle fleet to zero- and low-emission vehicles and reducing vehicle carbon dioxide emissions may be made under that provision providing for fees and charges to be paid in relation to the carbon dioxide emissions of imported new and used light vehicles.
-
-(2) Subsection (1) is subject to subsections (5) and (7).
-
-(3) Regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may—
-
-- (a) do any of the things specified in [section 168(4)(a), (aa), (ab), and (d) to (h)](#DLM435411):
-- (b) prescribe any vehicle or class of vehicle as excluded from the definition of light vehicle for the purposes of the regulations:
-- (c) apply, with any necessary modifications, provisions of this Act concerning the manner in which carbon dioxide emissions of vehicles must be determined for the purposes of the regulations:
-- (d) prescribe, for the purposes of applying [section 174](#LMS649416) in the regulations, how the carbon dioxide emissions of an imported vehicle must be determined, which may be in accordance with a land transport rule:
-- (e) provide for unpaid fees or charges to be recoverable as a debt due to the Crown.
-
-(4) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of vehicles or on any other differential basis.
-
-(5) Regulations under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may be made only on the recommendation of the Minister in accordance with subsection (7).
-
-(6) Before recommending the making of regulations, the Minister must consult such persons as the Minister considers appropriate.
-
-(7) The Minister must not recommend the making of regulations unless the Minister is satisfied—
-
-- (a) that the fees or charges are appropriate to sustain a scheme designed to increase consumer demand for zero- and low-emission vehicles and decrease consumer demand for high-emission vehicles:
-- (b) that the imposition and level of fees or charges are appropriate, after considering—
-  - (i) the variety and availability of zero- and low-emission vehicles expected to enter the New Zealand light vehicle market in the following 12 to 24 months; and
-  - (ii) the market behaviour of consumers, including the nature of any continued demand for high-emission vehicles; and
-  - (iii) international and domestic climate change ambitions and commitments; and
-  - (iv) the anticipated impact of the fees and charges on the market; and
-  - (v) whether the estimated revenue to be received from the charges is sufficient to meet the costs and expenses of the clean vehicle discount scheme funded under [section 9(1E) and (1F)](../2003/118-land-transport-management-act-2003.md#DLM227132) of the Land Transport Management Act 2003.
-
 <details><summary>Amendment history</summary>
 
-- Section 167A: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167A: repealed, on 1 January 2024, by [section 5](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927074) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS649474"></a>
 
@@ -11686,7 +11658,13 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 (3) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of vehicles or on any other differential basis.
 
-(4) [Section 167A(3)(a) to (e)](#LMS648522) applies to any regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1).
+(4) Regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may—
+
+- (a) do any of the things specified in [section 168(4)(a), (aa), (ab), and (d) to (h)](#DLM435411):
+- (b) prescribe any vehicle or class of vehicle as excluded from the definition of light vehicle for the purposes of the regulations:
+- (c) apply, with any necessary modifications, provisions of this Act concerning the manner in which carbon dioxide emissions of vehicles must be determined for the purposes of the regulations:
+- (d) prescribe, for the purposes of applying [section 174](#LMS649416) in the regulations, how the carbon dioxide emissions of an imported vehicle must be determined, which may be in accordance with a land transport rule:
+- (e) provide for unpaid fees or charges to be recoverable as a debt due to the Crown.
 
 (5) Before recommending the making of regulations, the Minister must consult such persons as the Minister considers appropriate.
 
@@ -11698,6 +11676,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 <details><summary>Amendment history</summary>
 
 - Section 167B: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167B(4): replaced, on 1 January 2024, by [section 6](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927075) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -14809,8 +14788,8 @@ The purposes of the register are to facilitate—
 - (a) may be supplied for the purposes set out in [section 235(a) to (c)](#DLM3701406) if the supply of the information is approved by the Registrar; and
 - (b) must be released if disclosure is—
   - (i) required by another enactment; or
-  - (ii) to the Police at the request of the Commissioner of Police; or
-  - (iii) to the Agency, if necessary for the administration of the clean vehicle discount scheme.
+  - (ii) to the Police at the request of the Commissioner of Police.
+  - (iii) *\[Repealed\]*
 
 (5) In considering under subsection (4)(a) whether to approve a supply of information, the Registrar must—
 
@@ -14822,7 +14801,7 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 239: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 239(4)(b)(iii): inserted, on 23 February 2022, by [section 13](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536381) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 239(4)(b)(iii): repealed, on 1 January 2024, by [section 7](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927076) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -14935,7 +14914,7 @@ The purposes of the register are to facilitate—
 
 (1A) An application for registration of a motor vehicle must also be accompanied by the amount of the motor vehicle (synthetic greenhouse gas) levy for the motor vehicle if required under [section 227(1)(a)](../2002/40-climate-change-response-act-2002.md#DLM4973778) of the Climate Change Response Act 2002.
 
-(1B) An application for registration of a motor vehicle must also be accompanied by the amount of any fees or charges prescribed under [section 167(1)(j)](#DLM435407) for the purpose under [section 167A](#LMS648522).
+(1B) *\[Repealed\]*
 
 (2) The only persons who may be registered in respect of motor vehicles are—
 
@@ -14958,7 +14937,7 @@ The purposes of the register are to facilitate—
 
 - Section 243: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 243(1A): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 243(1B): inserted, on 23 February 2022, by [section 14](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536382) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 243(1B): repealed, on 1 January 2024, by [section 8](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927077) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -16410,6 +16389,40 @@ Despite [sections 180(1) and (2)](#LMS649430) and [184(1) and (2)](#LMS649435), 
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<a id="LMS935878"></a>
+
+## Part 7 Provisions relating to Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, on 1 January 2024, by [section 9(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927078) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
+<a id="LMS935876"></a>
+
+#### 26 Interpretation
+
+In this Part, **amendment Act** means the [Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927061).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 26: inserted, on 1 January 2024, by [section 9(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927078) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
+<a id="LMS935877"></a>
+
+#### 27 Transitional provision for rebate applications received before close of 31 December 2023
+
+This Act continues to apply, as if it had not been amended by [sections 4](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927073) and [7](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927076) of the amendment Act, for the purposes of processing any application for a rebate received before the close of 31 December 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27: inserted, on 1 January 2024, by [section 9(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927078) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -16886,6 +16899,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 29](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887)
 
