@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 January 2024
 
 **Assent:** 12 November 2003
 
@@ -37,7 +37,7 @@ This Act is the Land Transport Management Act 2003.
 
 #### 2 Commencement
 
-(1) Sections [40 to 44](#DLM227542), [92](#DLM228043), and [103(1) and (2)](#DLM228055) come into force on a date to be appointed by the Governor-General by Order in Council.
+(1) [Sections 40 to 44](#DLM227542), [92](#DLM228043), and [103(1) and (2)](#DLM228055) come into force on a date to be appointed by the Governor-General by Order in Council.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -136,15 +136,6 @@ In order to recognise and respect the Crown’s responsibility to take appropria
   - (ii) construction and reconstruction; and
   - (iii) any activity of a capital nature the purpose of which is to improve public safety in relation to land transport; and
   - (iv) administration related to the particular capital project
-
-**clean vehicle discount scheme**—
-
-- (a) means the scheme administered by the Agency under [section 95(1)(ma)](#DLM228046), established for the purpose of promoting the transition of New Zealand’s light vehicle fleet to zero- and low-emission vehicles and reducing vehicle carbon dioxide emissions; and
-- (b) includes—
-  - (i) the provision of rebates in relation to the carbon dioxide emissions of a vehicle; and
-  - (ii) the imposition of charges under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of [section 167A](../1998/110-land-transport-act-1998.md#LMS648522) of that Act; and
-  - (iii) actual and reasonable costs incurred by the Agency in relation to administration of the scheme; and
-  - (iv) any funding provided to the Agency by the Crown for the purposes of the scheme and the repayment of that funding
 
 **coastal shipping** means the carriage of coastal cargo by means of any ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994), being carriage that is authorised by or under [section 198](../1994/104-maritime-transport-act-1994.md#DLM336787) of that Act
 
@@ -445,7 +436,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **board**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **board member**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **bus service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 5(1) **clean vehicle discount scheme**: inserted, on 23 February 2022, by [section 17](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536389) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 5(1) **clean vehicle discount scheme**: repealed, on 1 January 2024, by [section 11](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927082) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 5(1) **collecting body**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **combination of activities**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **commercial public transport service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -741,23 +732,13 @@ This Act binds the Crown.
 
 (1D) The Agency must include the results of the consultation under subsection (1C) in its recommendation to the Ministers.
 
-(1E) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount equal to the revenue for that financial year received from charges paid pursuant to regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act to fund the clean vehicle discount scheme.
+(1E) *\[Repealed\]*
 
-(1F) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in any financial year, up to any positive amount calculated under subsection (1G), to fund the clean vehicle discount scheme.
+(1F) *\[Repealed\]*
 
-(1G) The amount referred to in subsection (1F) must be calculated in accordance with the following formula:
+(1G) *\[Repealed\]*
 
-a − b = c
-
-where—
-
-*a* is the revenue received in any previous financial year from charges paid pursuant to regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act
-
-*b* is the expenses and capital expenditure incurred under subsections (1E) and (1F) for those previous financial years
-
-*c* is the calculated amount.
-
-(1H) The positive amount calculated under subsection (1G) may be used only to fund the clean vehicle discount scheme.
+(1H) *\[Repealed\]*
 
 (2) The Crown may utilise land transport revenue to fund—
 
@@ -775,7 +756,7 @@ where—
   - (i) are carried out by the Ministry; and
   - (ii) relate to matters that could have a significant impact on the national land transport fund.
 
-(3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1), (1A), (1E), (1F), and (2) for—
+(3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1), (1A), and (2) for—
 
 - (a) activities and combinations of activities approved under [section 20](#DLM227180); and
 - (b) expenses resulting from, and repayment of, any borrowing in accordance with [section 10(1)(b)](#DLM227138).
@@ -793,7 +774,7 @@ where—
 
 *a* is land transport revenue from any previous financial years; and
 
-*b* is the expenses and capital expenditure incurred under subsections (1), (1A), (1E), (1F), (2), (3), and (4) for those previous financial years; and
+*b* is the expenses and capital expenditure incurred under subsections (1), (1A), (2), (3), and (4) for those previous financial years; and
 
 *c* is the calculated amount.
 
@@ -818,16 +799,16 @@ where—
 - Section 9(1B): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1C): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(1D): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 9(1E): inserted, on 23 February 2022, by [section 18(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 9(1F): inserted, on 23 February 2022, by [section 18(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 9(1G): inserted, on 23 February 2022, by [section 18(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 9(1H): inserted, on 23 February 2022, by [section 18(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 9(1E): repealed, on 1 January 2024, by [section 12(1)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+- Section 9(1F): repealed, on 1 January 2024, by [section 12(1)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+- Section 9(1G): repealed, on 1 January 2024, by [section 12(1)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+- Section 9(1H): repealed, on 1 January 2024, by [section 12(1)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 9(2): replaced, on 13 June 2013, by [section 8](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662961) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 9(2)(aa): inserted, on 1 July 2020, by [section 7(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 9(2)(c): inserted, on 1 July 2020, by [section 7(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
-- Section 9(3): amended, on 23 February 2022, by [section 18(2)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 9(3): amended, on 1 January 2024, by [section 12(2)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 9(3): amended, on 1 September 2020, by [section 5(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 9(5) formula, item b: amended, on 23 February 2022, by [section 18(3)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536391) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 9(5) formula, item b: amended, on 1 January 2024, by [section 12(3)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927083) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 9(5) formula, item b: amended, on 1 September 2020, by [section 5(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(6): inserted, on 1 April 2021, by [section 175(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(7): inserted, on 1 April 2021, by [section 57(6)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS372308) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
@@ -838,20 +819,13 @@ where—
 
 #### 9A Accounting for clean vehicle discount scheme
 
-The annual report of the Agency must, in respect of the financial year to which it relates, contain the following information concerning the clean vehicle discount scheme funded under [section 9(1E) and (1F)](#DLM227132):
-
-- (a) the revenue received from charges paid pursuant to regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act:
-- (b) any positive amount from a previous year, in accordance with [section 9(1F) and (1G)](#DLM227132):
-- (c) the expenses and capital expenditure for the purpose of administering the scheme, including—
-  - (i) rebates provided, in relation to the carbon dioxide emissions of a vehicle; and
-  - (ii) actual and reasonable costs incurred by the Agency in relation to administration of the scheme; and
-  - (iii) any funding provided to the Agency by the Crown for the purposes of the scheme and repayment of that funding.
-
 <details><summary>Amendment history</summary>
 
-- Section 9A: inserted, on 23 February 2022, by [section 19](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536393) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 9A: repealed, on 1 January 2024, by [section 13](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927084) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 ### National land transport account
 
@@ -875,8 +849,8 @@ The annual report of the Agency must, in respect of the financial year to which 
 (2) The inflows of the national land transport fund are—
 
 - (a) land transport revenue, less—
-  - (i) any expenses or capital expenditure incurred under [section 9(1) or (1A)](#DLM227132); and
-  - (ii) the revenue received from charges paid pursuant to regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act:
+  - (i) any expenses or capital expenditure incurred under [section 9(1) or (1A)](#DLM227132):
+  - (ii) *\[Repealed\]*
 - (b) any revenue received by the Agency for the management of Crown land, including leases and licences:
 - (ba) any toll revenue collected in respect of a road tolling scheme if—
   - (i) the Minister has approved that toll revenue inflow in writing; and
@@ -907,6 +881,7 @@ The annual report of the Agency must, in respect of the financial year to which 
 - Section 10: substituted, on 1 August 2008, by [section 14](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313394) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10(1)(b): amended, on 13 June 2013, by [section 9(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(2)(a): replaced, on 23 February 2022, by [section 20](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536394) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 10(2)(a)(ii): repealed, on 1 January 2024, by [section 14](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927085) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Section 10(2)(ba): inserted, on 13 June 2013, by [section 9(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(3)(aa): inserted, on 1 July 2020, by [section 8](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286614) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -5320,7 +5295,7 @@ The objective of the Agency is to undertake its functions in a way that contribu
 
 **General functions**
 
-- (ma) to administer the clean vehicle discount scheme funded under [section 9(1E) and (1F)](#DLM227132) in accordance with this Act, the regulations made under [section 167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998 for the purpose of section 167A of that Act, and any direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004:
+- (ma) *\[Repealed\]*
 - (n) to deliver, or manage the delivery of, activities relating to research, education, and training in relation to the land transport system:
 - (o) to deliver, or manage the delivery of, activities for ticketing systems and payments in relation to the land transport system (and for this purpose, the statutory exemption in [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986 applies to any activities delivered or managed in accordance with this provision):
 - (p) to issue reports and guidance and to comment about any matter relating to the land transport system and its participants or any other persons engaged with it:
@@ -5348,7 +5323,7 @@ The objective of the Agency is to undertake its functions in a way that contribu
 <details><summary>Amendment history</summary>
 
 - Section 95: replaced, on 1 April 2021, by [section 15](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286669) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 95(1)(ma): inserted, on 23 February 2022, by [section 21](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536395) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 95(1)(ma): repealed, on 1 January 2024, by [section 15](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927086) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -5558,24 +5533,13 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 #### 101A Monitoring matters relating to clean vehicle discount scheme
 
-(1) The Secretary, for the purpose of evaluating the performance of the clean vehicle discount scheme, may monitor and review—
-
-- (a) the revenue used by the Agency for the purposes of administering the scheme; and
-- (b) the number and nature of rebates provided in relation to the carbon dioxide emissions of vehicles; and
-- (c) the expenses and capital expenditure for the purpose of administering the scheme; and
-- (d) any funding provided to the Agency by the Crown for the purposes of the scheme and repayment of that funding.
-
-(2) The Secretary may, in writing, request the Agency to provide any information that is reasonably required and relevant to enable the Secretary to carry out the monitoring specified in subsection (1).
-
-(3) The Agency must provide the Secretary with the information that the Secretary requests under subsection (2).
-
-(4) [Section 101(4) and (5)](#DLM228053) applies with all necessary modifications in relation to a request for information from the Secretary under this provision.
-
 <details><summary>Amendment history</summary>
 
-- Section 101A: inserted, on 23 February 2022, by [section 22](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536397) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 101A: repealed, on 1 January 2024, by [section 16](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927087) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228054"></a>
 
@@ -7796,6 +7760,46 @@ In this Part, **amendment Act** means the [Land Transport Management (Regulation
 
 </details>
 
+<a id="LMS935650"></a>
+
+## Part 4 Provisions relating to Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 1 January 2024, by [section 17(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927088) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
+<a id="LMS935648"></a>
+
+#### 14 Interpretation
+
+In this Part, **amendment Act** means the [Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927061).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 1 January 2024, by [section 17(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927088) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
+<a id="LMS935649"></a>
+
+#### 15 Transitional provision for obligations concerning winding up of clean vehicle discount scheme
+
+This Act continues to have effect, as if it had not been amended by [sections 11 to 14](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927082) and [16](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927087) of the amendment Act, until the close of the financial year ending on 30 June 2024 for the following purposes:
+
+- (a) enabling any application for a rebate received before the close of 31 December 2023 to be processed:
+- (b) allowing expenses or capital expenditure incurred by the Crown to be used for the administration of rebates and for winding up the clean vehicle discount scheme:
+- (c) requiring the Agency to include information relating to the clean vehicle discount scheme in the annual report of the Agency in respect of the financial year ending 30 June 2024:
+- (d) enabling revenue from charges to be returned to the Crown after the scheme is wound up:
+- (e) enabling the Secretary to continue to monitor the Agency in respect of the winding up of the scheme and the return of funding to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 1 January 2024, by [section 17(a)](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927088) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
+
 <a id="DLM228068"></a>
 
 ## Schedule 1 Provisions relating to programmes
@@ -8210,6 +8214,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [sections 11–17](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927082)
 
 [Land Transport Management (Regulation of Public Transport) Amendment Act 2023](../2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md#LMS796267) (2023 No 56)
 
