@@ -10,9 +10,9 @@ gazetted: "2007-11-22"
 
 # Forests (Permanent Forest Sink) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2024
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Forests (Permanent Forest Sink) Regulations 2007: revoked, on 1 January 2024, by [section 282](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325392) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
 
 Pursuant to [sections 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116) and [67ZL](../../../act/public/1949/19-forests-act-1949.md#DLM257143) of the [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -830,6 +836,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 61](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473709)
 
-Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [sections 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262), [282](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325392)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
