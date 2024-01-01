@@ -10,9 +10,9 @@ gazetted: "2022-03-03"
 
 # Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/52/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/52/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 January 2024
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022: revoked, on 1 January 2024, by [section 26](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927101) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+
+</details>
 
 These regulations are made under [sections 167(1)(j)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407), [167A](../../../act/public/1998/110-land-transport-act-1998.md#LMS648522), [168AA](../../../act/public/1998/110-land-transport-act-1998.md#LMS375181), and [174](../../../act/public/1998/110-land-transport-act-1998.md#DLM435429) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)—
 
@@ -223,25 +229,6 @@ In [clause 3](#LMS866284),—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS643201"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 April 2022, prescribe matters for the purposes of the clean vehicle discount scheme administered by the New Zealand Transport Agency under the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
-
-These regulations must be confirmed by an Act before the close of 30 June 2023. If they are not confirmed, they will be revoked on the close of that date. *See* [subpart 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019.
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement on 26 November 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.transport.govt.nz//assets/Uploads/RISDemandsideoptionsinclAcceleratedFeebate.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 March 2022.
@@ -263,6 +250,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [section 26](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927101)
 
 [Land Transport (Clean Vehicle Discount Scheme Charges) Amendment Regulations 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/93-land-transport-clean-vehicle-discount-scheme-charges-amendment-regulations-2023.md) (SL 2023/93)
 
