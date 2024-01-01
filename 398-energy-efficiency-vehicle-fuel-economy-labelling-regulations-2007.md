@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/398/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/398/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 January 2024
 
 **Former title:** Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007
 
@@ -124,7 +124,7 @@ In these regulations, **fuelsaver information**, in relation to a motor vehicle,
 - (e) energy economy (litres per 100 km or kilowatt hours per 100 km (whichever applies)):
 - (ea) carbon dioxide emissions (rating out of 6 stars):
 - (eb) carbon dioxide emissions (grams per km):
-- (ec) the rebate or charge applicable to the vehicle as a function of its carbon dioxide emissions:
+- (ec) *\[Revoked\]*
 - (f) basis for calculating energy economy (cost per year):
 - (g) reference details.
 
@@ -136,7 +136,7 @@ In these regulations, **fuelsaver information**, in relation to a motor vehicle,
 - Regulation 4(e): replaced, on 1 April 2022, by [regulation 7(3)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654730) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 4(ea): inserted, on 1 April 2022, by [regulation 7(4)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654730) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 4(eb): inserted, on 1 April 2022, by [regulation 7(4)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654730) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-- Regulation 4(ec): inserted, on 1 April 2022, by [regulation 7(4)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654730) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
+- Regulation 4(ec): revoked, on 1 January 2024, by [section 21](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927095) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Regulation 4(f): amended, on 1 April 2022, by [regulation 7(5)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654730) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 
 </details>
@@ -183,16 +183,9 @@ These regulations apply to all motor vehicles except—
 
 - (a) printed in the form set out in [Part 1](#LMS673151) of Schedule 1; and
 - (b) that includes the fuelsaver information available for the vehicle when the motor vehicle trader first displays the vehicle (or information updated in accordance with [regulation 9](#DLM1107004) or [10](#DLM1107005)) with that information printed in each appropriate space on the label in a font size appropriate for the size of the space (as in the example set out in [Part 2](#LMS673153) of Schedule 1); and
-- (c) printed in greyscale (as shown in [Part 2](#LMS673153) of Schedule 1) or using the applicable colour in accordance with subclause (7).
+- (c) printed in greyscale (as shown in [Part 2](#LMS673153) of Schedule 1) or colour (as shown in [Schedule 2](#DLM1107009)).
 
-(7) The energy economy label for a vehicle in a category specified in the first column of the following table must, if not printed in greyscale, be printed using the colour specified opposite that category in the second column (as in the examples set out in [Parts 1 to 4](#LMS673160) of Schedule 2, as indicated in the third column):
-
-| **Category** | **Colour** | **Example** |
-| --- | --- | --- |
-| Vehicle that qualifies for a rebate | green | [Part 1](#LMS673160) of Schedule 2 |
-| Vehicle that is subject to a charge under the [Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md) | red | [Part 2](#LMS673162) of Schedule 2 |
-| Vehicle that has already been registered in New Zealand | blue | [Part 3](#LMS673164) of Schedule 2 |
-| Vehicle that does not otherwise qualify for a rebate and is not subject to a charge | blue | [Part 4](#LMS673166) of Schedule 2 |
+(7) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -200,7 +193,8 @@ These regulations apply to all motor vehicles except—
 - Regulation 6(4): amended, on 1 April 2022, by [regulation 8(2)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654733) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 6(5): amended, on 1 April 2022, by [regulation 8(3)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654733) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 6(6): replaced, on 1 April 2022, by [regulation 8(4)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654733) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-- Regulation 6(7): inserted, on 1 April 2022, by [regulation 8(4)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654733) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
+- Regulation 6(6)(c): amended, on 1 January 2024, by [section 22(1)](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927096) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
+- Regulation 6(7): revoked, on 1 January 2024, by [section 22(2)](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927096) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
@@ -222,15 +216,15 @@ These regulations apply to all motor vehicles except—
 - (b) so that its text can be easily read; and
 - (c) so that it obviously relates to the vehicle.
 
-(4) In this regulation, **energy economy information**, in relation to a motor vehicle, means the fuelsaver information specified in [regulation 4(a) to (ec)](#DLM1106995) that is available for the vehicle when the person first offers it for sale (or information updated in accordance with [regulation 9](#DLM1107004) or [10](#DLM1107005)).
+(4) In this regulation, **energy economy information**, in relation to a motor vehicle, means the fuelsaver information specified in [regulation 4(a) to (eb)](#DLM1106995) that is available for the vehicle when the person first offers it for sale (or information updated in accordance with [regulation 9](#DLM1107004) or [10](#DLM1107005)).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7 heading: amended, on 1 April 2022, by [regulation 9(1)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654736) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 7(2): amended, on 1 April 2022, by [regulation 9(2)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654736) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 - Regulation 7(3): amended, on 1 April 2022, by [regulation 9(2)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654736) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
+- Regulation 7(4): amended, on 1 January 2024, by [section 23](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927097) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 - Regulation 7(4): amended, on 1 April 2022, by [regulation 9(3)(a)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654736) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-- Regulation 7(4): amended, on 1 April 2022, by [regulation 9(3)(b)](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654736) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
 
 </details>
 
@@ -368,71 +362,25 @@ Every reference in any enactment and in any document to the Energy Efficiency (V
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2 heading: inserted, on 1 April 2022, by [regulation 15](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654742) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
+- Schedule 1 Part 2: replaced, on 1 January 2024, by [section 24](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927098) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
-![Example of energy economy label (greyscale)](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/eeveelsched1g4v1.jpg)
+![Example of energy economy label (greyscale)](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/lantransch3g1v1.jpg)
 
 <a id="DLM1107009"></a>
 
 ## Schedule 2 Energy economy label (colour) example
 
-[r 6(7)](#DLM1106998)
+[r 6(6)(c)](#DLM1106998)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 April 2022, by [regulation 16](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654743) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
+- Schedule 2: replaced, on 1 January 2024, by [section 25](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927099) of the Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66).
 
 </details>
 
-<a id="LMS673160"></a>
-
-### Part 1 Vehicle that qualifies for rebate
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 1 heading: inserted, on 1 April 2022, by [regulation 16](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654743) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-
-</details>
-
-![Vehicle that qualifies for rebate](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/eeveelsched2g1v1.jpg)
-
-<a id="LMS673162"></a>
-
-### Part 2 Vehicle subject to charge
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 2 heading: inserted, on 1 April 2022, by [regulation 16](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654743) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-
-</details>
-
-![Vehicle subject to charge](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/eeveelsched2g2v1.jpg)
-
-<a id="LMS673164"></a>
-
-### Part 3 Vehicle already registered in New Zealand
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 3 heading: inserted, on 1 April 2022, by [regulation 16](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654743) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-
-</details>
-
-![Vehicle already registered in New Zealand](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/eeveelsched2g3v1.jpg)
-
-<a id="LMS673166"></a>
-
-### Part 4 Vehicle not otherwise qualifying for rebate and not subject to charge
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 4 heading: inserted, on 1 April 2022, by [regulation 16](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654743) of the Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022 (SL 2022/65).
-
-</details>
-
-![Vehicle not otherwise qualifying for rebate and not subject to charge](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/eeveelsched2g4v1.jpg)
+![Energy economy label (colour) example](398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007/lantransch4g1v1.jpg)
 
 <a id="DLM1107011"></a>
 
@@ -469,6 +417,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [sections 21–25](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927095)
 
 [Energy Efficiency (Vehicle Energy Economy Labelling) Amendment Regulations 2022](../2022/65-energy-efficiency-vehicle-energy-economy-labelling-amendment-regulations-2022.md#LMS654714) (SL 2022/65)
 
