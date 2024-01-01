@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2023-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2023
+**Version as at:** 1 January 2024
 
 Jerry Mateparae, Governor-General
 
@@ -419,6 +419,32 @@ In this schedule,—
 
 </details>
 
+<a id="LMS935597"></a>
+
+##### Climate statements fee for managers of 2 or more registered schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2024, by [regulation 9(1)](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912361) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
+<a id="LMS935600"></a>
+
+#### 3 Manager for 2 or more registered schemes only liable to pay 1 climate statements fee in accounting period
+
+(1) Subclause (2) applies to a person (**A**) that is a large manager in respect of an accounting period of A for 2 or more registered schemes.
+
+(2) A is only liable to pay the climate statements fee the first time the fee is payable in that accounting period on the lodgement of climate statements under [section 461ZI(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act or the delivery of a notice of exemption from compliance with section 461ZI(2).
+
+(3) However, subclause (2) does not affect A’s liability (if any) to pay the climate statements fee on any lodgement of climate statements under [section 461ZI(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act or the delivery of a notice of exemption from compliance with section 461ZI(1).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: inserted, on 1 January 2024, by [regulation 9(1)](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912361) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
+
+</details>
+
 <a id="DLM7444072"></a>
 
 ##### Fees
@@ -441,10 +467,12 @@ In this schedule,—
 | Managed investment scheme registration fee |  | Payable on an application for registration of a managed investment scheme |  | [s 126](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) |  |  | $775 |
 |  |  | Payable on the lodgement of a governing document for a managed investment scheme |  | Schedule 4, [cl 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) |  |  | $775 |
 | Financial statements fee |  | Payable on the lodgement of financial statements (or group financial statements) and an auditor’s report |  | [s 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) |  |  | $201.25 |
+| Climate statements fee |  | Payable on the lodgement of climate statements (or group climate statements) under [section 461ZI(1) or (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) of the Act or the delivery of a notice of exemption from compliance (but subject to [clause 3](#LMS935600)) |  | [s 461ZI(1) or (2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS775440) |  |  | $391 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 table: replaced, on 1 July 2017, by [regulation 5](../2017/139-financial-markets-conduct-fees-amendment-regulations-2017.md#DLM7297308) of the Financial Markets Conduct (Fees) Amendment Regulations 2017 (LI 2017/139).
+- Schedule 3 table: amended, on 1 January 2024, by [regulation 9(2)](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912361) of the Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281).
 - Schedule 3 table: amended, on 8 September 2017, by [regulation 4(2)](../2017/210-financial-markets-conduct-fees-amendment-regulations-no-2-2017.md#DLM7379708) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2017 (LI 2017/210).
 
 </details>
@@ -472,6 +500,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regulations 2023 (SL 2023/281): [Part 2](../2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md#LMS912362)
 
 [Financial Markets Conduct (Fees) Amendment Regulations 2023](../2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md#LMS829790) (SL 2023/124)
 
