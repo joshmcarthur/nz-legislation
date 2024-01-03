@@ -10,9 +10,9 @@ gazetted: "2017-08-03"
 
 # Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2023-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2024-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2023
+**Version as at:** 3 January 2024
 
 **Former title:** Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
@@ -2392,37 +2392,46 @@ The functions of regional councils and territorial authorities under [sections 3
 
 #### 79 Permitted activity conditions: wilding tree risk and control
 
-(1) A wilding tree risk calculator score must be completed—
+(1) A wilding tree risk calculator score must be—
 
-- (a) for any land on which replanting of a conifer species will occur, if that conifer species is different from the trees most recently harvested on the land; and
-- (b) in accordance with the wilding tree risk guidelines by a suitably competent person; and
-- (c) no more than 6 months before replanting described in paragraph (a) is carried out.
+- (a) applied to any land on which replanting with a conifer species is proposed; and
+- (b) calculated in accordance with the wilding tree risk guidelines by a suitably competent person; and
+- (c) completed no more than 8 months before replanting is carried out.
 
 (2) In subclause (1), **suitably competent person** means a person with—
 
 - (a) tertiary qualifications in silviculture and forest ecology and at least 2 years’ experience in the field of silviculture; or
 - (b) at least 5 years’ experience in silviculture that includes forest establishment.
 
-(3) Replanting of a conifer species must not be carried out if it is—
-
-- (a) a different species from the trees most recently harvested on the land proposed for replanting; and
-- (b) in an area with a wilding tree risk calculator score of 12 or more.
+(3) Replanting with a conifer species must not be carried out in an area with a wilding tree risk calculator score of 12 or more.
 
 (4) Subclause (3) does not apply if the trees most recently harvested on the same land proposed for replanting had a wilding tree risk calculator score—
 
 - (a) completed in accordance with subclauses (1)(b) and (2); and
 - (b) the same as or higher than that of the species proposed to be replanted.
 
-(5) A copy of the wilding tree risk calculator calculation sheet and score required under subclause (1) must be given to the relevant regional and territorial authority on request.
+(5) The relevant regional council and territorial authority must be given the following no more than 8 months before replanting is carried out:
 
-(6) Wilding conifers established in wetlands and significant natural areas must be eradicated—
+- (a) the score required under subclause (1) and the calculation sheet used to provide that score:
+- (b) *\[not in force\]*
 
-- (a) before replanting begins, if the wilding conifer has resulted from the previous harvest:
-- (b) at least every 5 years after replanting, if the wilding conifer has resulted from the replanting.
+(6) All wilding conifers resulting from the previous harvest that are established in wetlands or significant natural areas must, before replanting begins, be eradicated—
+
+- (a) on the same property on which the replanting activity occurs; and
+- (b) on any adjacent properties under the same ownership or management as that of the property on which the replanting activity occurs.
+
+(7) All wilding conifers resulting from the replanting activity must be eradicated at least every 5 years after replanting where established in wetlands or significant natural areas—
+
+- (a) on the same property on which the replanting activity occurs; and
+- (b) on any other adjacent properties under the same ownership or management as that of the property on which the replanting activity occurs.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 79(6): replaced, on 1 May 2018, by [regulation 15](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38457) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 79(1): replaced, on 3 January 2024, by [regulation 44(1)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912812) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 79(3): replaced, on 3 January 2024, by [regulation 44(2)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912812) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 79(5): replaced, on 3 January 2024, by [regulation 44(3)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912812) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 79(6): replaced, on 3 January 2024, by [regulation 44(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912812) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
+- Regulation 79(7): inserted, on 3 January 2024, by [regulation 44(4)](../2023/277-resource-management-national-environmental-standards-for-commercial-forestry.md#LMS912812) of the Resource Management (National Environmental Standards for Commercial Forestry) Amendment Regulations 2023 (SL 2023/277).
 
 </details>
 
