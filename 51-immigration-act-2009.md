@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2023-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2023
+**Version as at:** 6 January 2024
 
 **Assent:** 16 November 2009
 
@@ -182,6 +182,8 @@ In this Act, unless the context otherwise requires,—
 
 **commercial craft** means a craft that travels for a commercial purpose or as part of a commercial operation
 
+**commercial craft infringement offence** has the meaning given to it by [section 359](#DLM1441169)
+
 **compulsion order** means an order made by a District Court Judge under [section 290(1)](#DLM1441035) requiring a person to allow the collection of specified biometric information from him or her
 
 **compulsory education** means education that is—
@@ -247,6 +249,8 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means a person who employs or engages a person to do work, whether under a contract of service or a contract for services
 
+**employment infringement offence** has the meaning given to it by [section 359](#DLM1441169)
+
 **entry permission** is the permission that the following persons are required to obtain before being allowed to enter New Zealand:
 
 - (a) a person who is not a New Zealand citizen:
@@ -294,7 +298,7 @@ In this Act, unless the context otherwise requires,—
 
 **imprisonment** means any form of detention or custody whereby a person is deprived of liberty for a continuous period, including home detention, detention or custody in a psychiatric institution or hospital, and military custody; but does not include detention or custody under this Act
 
-**infringement fee**, in relation to an infringement offence, means the fee set in respect of that offence by regulations made under [section 400](#DLM1441233)
+**infringement fee** has the meaning given to it by [section 359](#DLM1441169)
 
 **infringement offence** has the meaning given to it by [section 359](#DLM1441169)
 
@@ -482,6 +486,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **arrival hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **biometric information**: replaced, on 22 August 2017, by [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 **commercial craft infringement offence**: inserted, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **compulsory education** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **conservation**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -492,8 +497,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **deportation order**: replaced, on 24 October 2019, by [section 65](../2019/56-statutes-amendment-act-2019.md#LMS58987) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 4 **education provider** paragraph (a): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **education provider** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 4 **employment infringement offence**: inserted, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **government agency** paragraph (a)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 **infringement fee**: replaced, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(a)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
@@ -4232,7 +4239,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
   - (iii) not later than 2 years after the person first held a residence class visa; or
 - (b) of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
 - (c) of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
-- (d) of an offence against [section 350(1)(a)](#DLM1441157) or [351](#DLM1441158), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
+- (d) of an offence against [section 350(1)](#DLM1441157) or [351](#DLM1441158), if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 (2) A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -4270,6 +4277,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - Section 161(1)(c): amended, on 7 May 2015, by [section 43(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 161(1)(d): inserted, on 7 May 2015, by [section 43(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)(d): amended, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 161(3): amended, on 7 May 2015, by [section 43(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655094) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -6755,6 +6763,45 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 </details>
 
+### Power to access employment documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 January 2024, by [section 4](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761141) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934551"></a>
+
+#### 275A Power to access employment documents
+
+(1) An immigration officer may exercise the power in subsection (2) for the following purposes:
+
+- (a) determining whether a supporting employer is employing (or has employed) a supported employee in accordance with the work-related conditions of the supported employee’s visa:
+- (b) determining whether a supporting employer is complying (or has complied) with the supporting employer’s obligations (which, to avoid doubt, include the obligation not to commit an offence) under this Act.
+
+(2) An immigration officer may require a supporting employer to supply a document (or a copy of it) that is—
+
+- (a) a wages and time record, or leave record kept in accordance with the provisions of any Act; or
+- (b) any other document relating to the remuneration or employment conditions of a supported employee (for example, an employment agreement).
+
+(3) A supporting employer must comply with the requirement immediately after receiving it, or, if that is not practicable, within 10 working days of the date on which the requirement is received.
+
+(4) A supporting employer is not excused from complying with the requirement on the ground that complying might tend to incriminate them or expose them to a penalty.
+
+(5) In this section, **supporting employer** means an employer in relation to either of the following people (who is a **supported employee** of that employer):
+
+- (a) a person who was required by immigration instructions to have an offer of employment to be granted a visa and had an offer from that employer; or
+- (b) a person who has work-related conditions of their visa specifying that they may only work for that employer.
+
+(6) If an immigration officer obtains information from a supporting employer under this section, the immigration officer and the Department must not use that information for the purpose of taking adverse action under this Act against any person other than the supporting employer or another supporting employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 275A: inserted, on 6 January 2024, by [section 4](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761141) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
 ### Powers of entry, inspection, etc
 
 <a id="DLM1441016"></a>
@@ -7371,6 +7418,71 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 </details>
 
 ### Disclosure of information to or by other agencies, bodies, or persons
+
+<a id="LMS934547"></a>
+
+#### 294AAA Obligation of immigration officer and Department not to disclose information
+
+An immigration officer who is provided with a document (or a copy of a document) under [section 275A](#LMS934551) and the Department may not disclose any information obtained as a result, unless the disclosure is—
+
+- (a) in accordance with [section 294AAB](#LMS934553); and
+- (b) for the purposes of one of the following Acts:
+  - (i) this Act:
+  - (ii) the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
+  - (iii) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
+  - (iv) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
+  - (v) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902):
+  - (vi) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
+  - (vii) the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
+  - (viii) the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
+  - (ix) the [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765):
+  - (x) the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807).
+
+2000 No 24 [s 233A](../2000/24-employment-relations-act-2000.md#DLM6803806)
+
+<details><summary>Amendment history</summary>
+
+- Section 294AAA: inserted, on 6 January 2024, by [section 5](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761145) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934553"></a>
+
+#### 294AAB Information sharing
+
+(1) An immigration officer and the Department may provide to a regulatory agency any information, or a copy of any document, described in [section 294AAA](#LMS934547) that the officer or Department considers may assist the regulatory agency in the performance or exercise of the regulatory agency’s functions, duties, or powers under or in relation to any enactment listed in section 294AAA(b).
+
+(2) A regulatory agency may provide an immigration officer or the Department with any information, or a copy of any document, that the regulatory agency—
+
+- (a) holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to any enactment; and
+- (b) considers may assist the officer or the Department in the performance or exercise of the officer’s or the Department’s functions, duties, or powers under or in relation to this Act.
+
+(3) An immigration officer who or the Department that provides information or a copy of a document under this section may impose conditions relating to the provision of the information, including conditions relating to—
+
+- (a) the storage and use of, or access to, anything provided:
+- (b) the copying, returning, or disposing of any documents provided.
+
+(4) This section applies subject to any other enactment, including the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+(5) This section overrides provisions in contracts, deeds, and other documents that are inconsistent with this section.
+
+(6) In this section, **regulatory agency** means—
+
+- (a) the department responsible for compliance and enforcement under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
+- (b) the Inland Revenue Department:
+- (c) a Labour Inspector under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
+- (d) the New Zealand Police:
+- (e) the Registrar of Companies:
+- (f) WorkSafe New Zealand and any agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015:
+- (g) any other department of State, person, or organisation defined in regulations as a regulatory agency for the purposes of this section.
+
+2000 No 24 [s 233B](../2000/24-employment-relations-act-2000.md#DLM6803807)
+
+<details><summary>Amendment history</summary>
+
+- Section 294AAB: inserted, on 6 January 2024, by [section 5](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761145) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
 
 <a id="DLM1441042"></a>
 
@@ -9447,19 +9559,13 @@ Every person commits an offence against this Act who, not being an immigration o
 
 #### 350 Offences by employers
 
-(1) Every employer commits an offence against this Act who—
+(1) Every employer commits an offence against this Act who allows, or continues to allow, any person to work in that employer’s service, knowing that the person is not entitled under this Act to do that work.
 
-- (a) allows or continues to allow any person to work in that employer’s service, knowing that the person is not entitled under this Act to do that work; or
-- (b) allows a person who is not entitled under this Act to work in the employer’s service to do that work.
+(2) Subsection (1) applies whether the person commenced work in the employer’s service before or after the commencement of this section.
 
-(2) Subsection (1)(a) applies whether the person commenced work in the employer’s service before or after the commencement of this section.
+(3) *\[Repealed\]*
 
-(3) It is a defence to a charge under subsection (1)(b) that the employer—
-
-- (a) did not know that the person was not entitled to do the work; and
-- (b) took reasonable precautions and exercised due diligence to ascertain whether the person was entitled to do the work.
-
-(4) Except as provided in subsection (3), it is not a defence to a charge under subsection (1)(b) that the employer did not know that the person was not entitled under this Act to do that work.
+(4) *\[Repealed\]*
 
 (5) A charge alleging an offence against this section may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
 
@@ -9471,6 +9577,10 @@ Every person commits an offence against this Act who, not being an immigration o
 
 <details><summary>Amendment history</summary>
 
+- Section 350(1): replaced, on 6 January 2024, by [section 6(1)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761146) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 350(2): amended, on 6 January 2024, by [section 6(2)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761146) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 350(3): repealed, on 6 January 2024, by [section 6(3)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761146) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 350(4): repealed, on 6 January 2024, by [section 6(3)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761146) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 350(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -9685,9 +9795,9 @@ Every person commits an offence who, without reasonable excuse,—
 
 #### 357 Penalties: employers
 
-(1) A person convicted of an offence against [section 350(1)(a)](#DLM1441157) is liable to a fine not exceeding $50,000.
+(1) A person convicted of an offence against [section 350(1)](#DLM1441157) is liable to a fine not exceeding $50,000.
 
-(2) A person convicted of an offence against [section 350(1)(b)](#DLM1441157) is liable to a fine not exceeding $10,000.
+(2) *\[Repealed\]*
 
 (3) A person convicted of an offence against [section 351(1)](#DLM1441158) is liable to imprisonment for a term not exceeding 7 years, a fine not exceeding $100,000, or both, if the offence relates to—
 
@@ -9703,6 +9813,8 @@ Every person commits an offence who, without reasonable excuse,—
 
 <details><summary>Amendment history</summary>
 
+- Section 357(1): amended, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 357(2): repealed, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 357(3): replaced, on 7 May 2015, by [section 88](../2015/48-immigration-amendment-act-2015.md#DLM6419114) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 357(4): inserted, on 7 May 2015, by [section 88](../2015/48-immigration-amendment-act-2015.md#DLM6419114) of the Immigration Amendment Act 2015 (2015 No 48).
 
@@ -9716,29 +9828,90 @@ Every person commits an offence who, without reasonable excuse,—
 
 (2) A person convicted of an offence against [section 352(1)(b)](#DLM1441160) is liable to a fine not exceeding $30,000.
 
-### Infringement offences for carriers, or persons in charge, of craft
-
-<a id="DLM1441169"></a>
-
-#### 359 Infringement offences
-
-In this Act, **infringement offence** means—
-
-- (a) an offence against [section 349(1) or 349(2)(a)](#DLM1441156):
-- (b) an offence prescribed as an infringement offence for the purposes of this Act by regulations made under [section 400](#DLM1441233).
-
-<a id="DLM1441170"></a>
-
-#### 360 Proceedings for infringement offences
-
-If a person who is a carrier, or a person in charge, of any craft is alleged to have committed an infringement offence, the person may either—
-
-- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
-- (b) be served with an infringement notice as provided in [section 362](#DLM1441172).
+### Infringement offences
 
 <details><summary>Amendment history</summary>
 
-- Section 360: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Heading: replaced, on 6 January 2024, by [section 7](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761159) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="DLM1441169"></a>
+
+#### 359 Interpretation
+
+In this Act,—
+
+**commercial craft infringement offence** means—
+
+- (a) an offence against [section 349(1) or (2)(a)](#DLM1441156):
+- (b) an offence prescribed as a commercial craft infringement offence for the purposes of this Act by regulations made under [section 400](#DLM1441233)
+
+**employment infringement offence** means—
+
+- (a) an offence described in [section 359A](#LMS934667):
+- (b) an offence prescribed as an employment infringement offence for the purposes of this Act by regulations made under [section 400](#DLM1441233)
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for that offence—
+
+- (a) specified in [section 359A(2)](#LMS934667) (for an employment infringement offence under that section); or
+- (b) set in regulations made under [section 400](#DLM1441233) (for other employment infringement offences); or
+- (c) set in regulations made under [section 400](#DLM1441233) (for commercial craft infringement offences)
+
+**infringement offence** means an employment infringement offence or a commercial craft infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 359: replaced, on 6 January 2024, by [section 7](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761159) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934667"></a>
+
+#### 359A Employment infringement offence
+
+(1) An employer must not—
+
+- (a) allow a person who is not entitled under this Act to work in the employer’s service to do that work:
+- (b) employ a person in a manner that is inconsistent with a work-related condition of that person’s visa:
+- (c) fail to comply with a requirement made under [section 275A](#LMS934551) within the time period required by that section.
+
+(2) A person who contravenes subsection (1)(a) or (b) commits an infringement offence and is liable to,—
+
+- (a) in the case of an employer who is an individual,—
+  - (i) an infringement fee of $1,000 for each employee in respect of whom an employment infringement offence is being, or has been, committed; or
+  - (ii) a fine imposed by a court not exceeding double the amount of the total infringement fees payable:
+- (b) in the case of an employer that is a body corporate or another entity,—
+  - (i) $3,000 for each employee in respect of whom an employment infringement offence is being, or was, committed; or
+  - (ii) a fine imposed by a court not exceeding double the total amount of the infringement fees payable.
+
+(3) A person who contravenes subsection (1)(c) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $1,000; or
+- (b) a fine imposed by a court not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 359A: inserted, on 6 January 2024, by [section 7](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761159) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="DLM1441170"></a>
+
+#### 360 Infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may—
+
+- (a) be proceeded against by the filing of a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be issued with an infringement notice under [section 362](#DLM1441172).
+
+(2) Proceedings commenced in the way described in subsection (1)(a) do not require the leave of a District Court Judge or a Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(3) *See* [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 360: replaced, on 6 January 2024, by [section 7](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761159) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
@@ -9746,7 +9919,7 @@ If a person who is a carrier, or a person in charge, of any craft is alleged to 
 
 #### 361 Immigration officer may require information
 
-When considering whether to issue an infringement notice, an immigration officer may require the person concerned to provide all or any of the following information:
+(1) When considering whether to issue an infringement notice for a commercial craft infringement offence, an immigration officer may require the person concerned to provide all or any of the following information:
 
 - (a) the full name of the person in charge of the craft:
 - (b) the date of birth of the person in charge of the craft:
@@ -9756,40 +9929,58 @@ When considering whether to issue an infringement notice, an immigration officer
 - (f) an electronic address for service for the carrier:
 - (g) an electronic address for service for the person in charge of the craft.
 
+(2) When considering whether to issue an infringement notice for an employment infringement offence, an immigration officer may require the employer to provide all or any of the following information:
+
+- (a) if the employer is an individual, the employer’s—
+  - (i) full name:
+  - (ii) date of birth:
+  - (iii) full residential and postal address:
+  - (iv) title or position:
+- (b) if the employer is a body corporate or another entity, the employer’s—
+  - (i) legal name:
+  - (ii) business starting or registration date:
+  - (iii) address for service.
+
 <details><summary>Amendment history</summary>
 
-- Section 361(f): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 361(g): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 361(1): amended, on 6 January 2024, by [section 8(1)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761160) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 361(1)(f): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 361(1)(g): inserted, on 7 May 2015, by [section 89](../2015/48-immigration-amendment-act-2015.md#DLM5655172) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 361(2): inserted, on 6 January 2024, by [section 8(2)](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761160) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
 <a id="DLM1441172"></a>
 
-#### 362 Infringement notices
+#### 362 When infringement notice may be issued
 
-(1) If an immigration officer believes on reasonable grounds that a carrier, or a person in charge, of a craft has committed an infringement offence, the immigration officer may issue an infringement notice to the carrier, or the person in charge, of the craft.
-
-(2) Every infringement notice must be in the prescribed form and must include the following particulars:
-
-- (a) sufficient detail to fairly inform the person of the time, place, and nature of the alleged infringement offence:
-- (b) the infringement fee for the infringement offence:
-- (c) an address at which the infringement fee may be paid:
-- (d) the time within which the infringement fee must be paid:
-- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957:
-- (f) a statement that the person has a right to request a hearing:
-- (g) a statement of the consequences if the person does not pay the infringement fee and does not request a hearing:
-- (h) any other prescribed matters.
-
-(3) Every infringement notice must be served on the carrier, or person in charge, of the craft who appears to have committed the infringement offence.
-
-(4) *\[Repealed\]*
-
-(5) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and, in that case, the provisions of that section apply with all necessary modifications.
+An immigration officer may issue an infringement notice to a person if the officer believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 362(3): replaced, on 7 May 2015, by [section 90](../2015/48-immigration-amendment-act-2015.md#DLM5655173) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 362(4): repealed, on 7 May 2015, by [section 90](../2015/48-immigration-amendment-act-2015.md#DLM5655173) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 362: replaced, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934705"></a>
+
+#### 362A What infringement notice must contain
+
+An infringement notice must be in the form prescribed in regulations made under [section 400](#DLM1441233) and must contain the following particulars:
+
+- (a) details of the alleged infringement offence that fairly inform a person of the time, place, and nature of the alleged offence:
+- (b) the amount of the infringement fee:
+- (c) the address of the Department:
+- (d) how the infringement fee may be paid:
+- (e) the time within which the infringement fee must be paid:
+- (f) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957:
+- (g) a statement that the person served with the notice has a right to request a hearing:
+- (h) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing:
+- (i) any other matters prescribed in regulations made under [section 400](#DLM1441233).
+
+<details><summary>Amendment history</summary>
+
+- Section 362A: inserted, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
@@ -9797,59 +9988,120 @@ When considering whether to issue an infringement notice, an immigration officer
 
 #### 363 Reminder notices
 
-Regulations made under [section 400](#DLM1441233) may prescribe the form of reminder notices to be used in relation to infringement offences under this Act.
+A reminder notice must be in the form prescribed in regulations made under [section 400](#DLM1441233), and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 363: replaced, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
 
 <a id="DLM1441174"></a>
 
-#### 364 Infringement fees
+#### 364 Payment of infringement fees
 
-(1) Infringement fees prescribed under this Act may not exceed,—
+All infringement fees paid for infringement offences must be paid to the chief executive, and the chief executive must pay all infringement fees received into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 364: replaced, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934709"></a>
+
+#### 364A Maximum fees for infringement offences
+
+(1) An infringement fee prescribed under this Act for a commercial craft infringement offence may not exceed,—
 
 - (a) in the case of a person in charge of a craft, $2,500; and
 - (b) in the case of a carrier of a craft, $5,000.
 
-(2) All infringement fees are payable to the chief executive, and the chief executive must pay all infringement fees received into a Crown Bank Account.
+(2) An infringement fee prescribed under this Act for an employment infringement offence may not exceed,—
 
-<a id="DLM1441175"></a>
-
-#### 365 Revocation of infringement notices
-
-An immigration officer may, by written notice served on the person to whom the infringement notice was issued, revoke an infringement notice at any time before—
-
-- (a) the infringement fee is paid; or
-- (b) an order for payment of a fine is made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+- (a) in the case of an employer who is an individual, an infringement fee of $1,000 for each employee in respect of whom an employment infringement offence is being, or has been, committed; or
+- (b) in the case of an employer that is a body corporate or another entity, $3,000 for each employee in respect of whom an employment infringement offence is being, or was, committed.
 
 <details><summary>Amendment history</summary>
 
-- Section 365: amended, on 7 May 2015, by [section 91](../2015/48-immigration-amendment-act-2015.md#DLM5655174) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 364A: inserted, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934711"></a>
+
+#### 364B Infringement fine for prescribed employment infringement offences
+
+The maximum fine that can be imposed by the court in relation to an employment infringement offence prescribed in regulations is double the amount of the infringement fee.
+
+<details><summary>Amendment history</summary>
+
+- Section 364B: inserted, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="DLM1441175"></a>
+
+#### 365 Revocation of infringement notice before payment made
+
+(1) An immigration officer may, by written notice served on the person to whom an infringement notice was issued, revoke the infringement notice before—
+
+- (a) the infringement fee is paid; or
+- (b) an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(2) The revocation of an infringement notice before the infringement fee is paid is not a bar to any other enforcement action against the person to whom the notice was issued in respect of the same matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 365: replaced, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
 <a id="DLM6471319"></a>
 
-#### 365A Service of notices
+#### 365A How infringement notice may be served: carriers, and persons in charge, of craft
 
-(1) This section applies to the following notices:
+(1) This section applies to infringement notices, reminder notices, and revocation notices relating to commercial craft infringement offences.
 
-- (a) an infringement notice served under [section 362](#DLM1441172):
-- (b) a reminder notice referred to in [section 363](#DLM1441173):
-- (c) a notice served under [section 365](#DLM1441175) that revokes an infringement notice.
+(2) A notice may be served on the carrier, or person in charge, of a craft who the immigration officer believes is committing or has committed an infringement offence by—
 
-(2) Every notice to which this section applies must be served by way of—
-
-- (a) sending it to the electronic address for service of the recipient, in which case it is deemed to be received by the recipient on the date on which it was sent; or
+- (a) sending the notice to the electronic address for service of the recipient, in which case it is deemed to be received by the recipient on the date on which it was sent; or
 - (b) personal service on the recipient; or
-- (c) sending it by registered post to the recipient's last known place of residence or business, in which case it is deemed to be received by the recipient on the date on which it was posted.
+- (c) sending it by registered post to the recipient’s last known place of residence or business, in which case it is deemed to be received by the recipient on the date on which it was posted.
 
 (3) Subsection (2) applies despite anything in [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, and,—
 
 - (a) if service is effected in accordance with subsection (2), the recipient is deemed to have consented to service in that way (despite [sections 220](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844466) and [224(1)(b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844471) of the Contract and Commercial Law Act 2017); and
-- (b) in any case, for the purpose of [sections 387](../1993/105-companies-act-1993.md#DLM323270) and [389](../1993/105-companies-act-1993.md#DLM323274) of the Companies Act 1993, the service is deemed to have been service by way of leaving the notice at the recipient's address for service.
+- (b) in any case, for the purpose of [sections 387](../1993/105-companies-act-1993.md#DLM323270) and [389](../1993/105-companies-act-1993.md#DLM323274) of the Companies Act 1993, the service is deemed to have been service by way of leaving the notice at the recipient’s address for service.
 
 <details><summary>Amendment history</summary>
 
-- Section 365A: inserted, on 7 May 2015, by [section 92](../2015/48-immigration-amendment-act-2015.md#DLM5655175) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 365A(3)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 365A: replaced, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934715"></a>
+
+#### 365B How infringement notice may be served: employers
+
+(1) This section applies to infringement notices, reminder notices, and revocation notices relating to employment infringement offences.
+
+(2) A notice may be served on a person who the immigration officer believes is committing or has committed an infringement offence by—
+
+- (a) delivering it to the person or, if the person refuses to accept it, bringing it to the person’s notice; or
+- (b) leaving it for the person at the person’s last known place of residence with another person who appears to be of or over the age of 14 years; or
+- (c) leaving it for the person at the person’s place of business or work with another person; or
+- (d) sending it to the person by prepaid post addressed to the person’s last known place of residence or place of business or work; or
+- (e) sending it to an electronic address of the person in any case where the person does not have a known place of residence or business in New Zealand.
+
+(3) Unless the contrary is shown,—
+
+- (a) a notice (or a copy of it) sent by prepaid post to a person under subsection (2)(d) is to be treated as having been served on that person on the fifth working day after the date on which it was posted; and
+- (b) a notice sent to a valid electronic address is to be treated as having been served at the time the electronic communication first entered an information system that is outside the control of the Department.
+
+<details><summary>Amendment history</summary>
+
+- Section 365B: inserted, on 6 January 2024, by [section 9](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761169) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
@@ -10317,6 +10569,32 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (a) offices of the Department; and
 - (b) New Zealand Government offices overseas that deal with immigration matters.
 
+<a id="LMS934719"></a>
+
+#### 383A Publication of names and information in respect of immigration offences
+
+(1) The chief executive may, in order to promote the objects of this Act, publish the information specified in subsection (2) in relation to an employer who has been—
+
+- (a) convicted of an offence against this Act; or
+- (b) issued with an infringement notice in respect of an infringement offence against this Act.
+
+(2) The information that may be published is the following:
+
+- (a) the name of the employer:
+- (b) the employer’s trading name (if any):
+- (c) the fact that the employer has been convicted of an offence against this Act, or issued with an infringement notice in respect of an offence against this Act (as applicable):
+- (d) a reference number for the conviction or infringement notice:
+- (e) a description of any restrictions imposed on the employer as a consequence of being convicted or being issued with the infringement notice:
+- (f) the period during which those restrictions apply.
+
+(3) However, despite subsections (1) and (2), information that relates to an employer having been issued with an infringement notice may not be published under this section until at least 28 days after the date on which the infringement notice was issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 383A: inserted, on 6 January 2024, by [section 10](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761171) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
 ### Endorsement of New Zealand citizenship in foreign passports
 
 <a id="DLM1441203"></a>
@@ -10523,7 +10801,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 - (a) the power to deport a person under [section 178](#DLM1440872):
 - (b) the power of entry and inspection under [sections 276](#DLM1441016), [277](#DLM1441018), [277A](#DLM6835905), and [278](#DLM1441019):
-- (c) the powers under [sections 279](#DLM1441021), [280](#DLM1441022), [281](#DLM1441023), [281A](#DLM6471311), and [281B](#DLM6471314) to require information or documents for the purpose of ensuring compliance with this Act:
+- (c) the powers under [sections 275A](#LMS934551), [279](#DLM1441021), [280](#DLM1441022), [281](#DLM1441023), [281A](#DLM6471311), and [281B](#DLM6471314) to require information or documents for the purpose of ensuring compliance with this Act:
 - (d) the powers under [sections 282](#DLM1441025), [283](#DLM1441026), [284](#DLM1441027), [285](#DLM1441028), and [285A](#DLM6835926) at a border:
 - (e) the power of entry and search under [section 286](#DLM1441031):
 - (f) the power to require biometric information, special biometric information, or both under [section 288](#DLM1441033):
@@ -10549,6 +10827,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 <details><summary>Amendment history</summary>
 
 - Section 388(3)(b): amended, on 7 May 2015, by [section 98(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)(c): amended, on 6 January 2024, by [section 11](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761172) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 388(3)(c): amended, on 7 May 2015, by [section 98(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 388(3)(d): amended, on 7 May 2015, by [section 98(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 388(3)(f): replaced, on 7 May 2015, by [section 98(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -10979,12 +11258,13 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (d) prescribing procedures to be followed for the purposes of [Part 5](#DLM1440774), or such other matters as are contemplated by or necessary for giving full effect to the Refugee Convention, including matters provided for in [section 403](#DLM1441236):
 - (e) prescribing procedures and other matters in respect of reconsiderations, appeals, and reviews under [Part 7](#DLM1440879):
 - (f) prescribing fees and charges in respect of any matters under this Act, and providing for exemptions from or refunds of any fees and charges, including matters provided for in [sections 393](#DLM1441224) and [395](#DLM1441226):
-- (g) prescribing infringement offences against this Act in the case of carriers, or persons in charge, of craft:
+- (g) specifying the offences in this Act that are commercial craft infringement offences:
+- (ga) specifying the offences in this Act that are employment infringement offences:
 - (h) setting the infringement fees payable in respect of infringement offences, which fees—
   - (i) may differ for different infringement offences; and
   - (ii) may differ for different classes of person; and
-  - (iii) in the case of a person in charge of a craft, may not exceed $2,500; and
-  - (iv) in the case of a carrier of a craft, may not exceed $5,000:
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 - (i) prescribing forms for the purposes of this Act, including the form of infringement notices and infringement offence reminder notices:
 - (j) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made for the purposes of this Act, and the maximum amounts of fines that may be imposed in respect of those offences (which maximum amounts may not exceed $5,000):
 - (k) providing for transitional and related matters, as provided in [section 472](#DLM1441429):
@@ -11007,6 +11287,10 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 <details><summary>Amendment history</summary>
 
 - Section 400(1)(ab): inserted, on 7 May 2015, by [section 103(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(1)(g): replaced, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)(ga): inserted, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)(h)(iii): repealed, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 400(1)(h)(iv): repealed, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 400(1)(j): amended, on 7 May 2015, by [section 103(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(1)(ka): inserted, on 7 May 2015, by [section 103(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(1)(l): amended, on 7 May 2015, by [section 103(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655191) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -11979,7 +12263,13 @@ Any appeal against, or review proceedings in respect of, a decision of the Tribu
 - (b) at the time that the person commenced employment in the employer’s service, the employer had a reasonable excuse under [section 39(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act for allowing the person to undertake that employment; and
 - (c) the person is not entitled under this Act to undertake that employment.
 
-(2) No employer to whom subsection (1) applies is liable for an offence against [section 350(1)(b)](#DLM1441157) of this Act in respect of any period after the commencement of [section 404](#DLM1441345) of this Act during which the employer continues to employ the employee, unless, at any time in the preceding 12 months, the employer has been informed in writing by an immigration officer (under either Act) that the employee is not entitled to undertake that employment.
+(2) No employer to whom subsection (1) applies is liable for an offence against [section 350(1)](#DLM1441157) of this Act in respect of any period after the commencement of [section 404](#DLM1441345) of this Act during which the employer continues to employ the employee, unless, at any time in the preceding 12 months, the employer has been informed in writing by an immigration officer (under either Act) that the employee is not entitled to undertake that employment.
+
+<details><summary>Amendment history</summary>
+
+- Section 456(2): amended, on 6 January 2024, by [section 13](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761175) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
 
 <a id="DLM1441413"></a>
 
@@ -12358,6 +12648,28 @@ Nothing in regulations made under [section 400](#DLM1441233) for the purpose in 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 1 December 2022, by [section 21(a)](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563749) of the Remuneration Authority Legislation Act 2022 (2022 No 74).
+
+</details>
+
+<a id="LMS934723"></a>
+
+## Part 3 Provision relating to Worker Protection (Migrant and Other Employees) Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 6 January 2024, by [section 12](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761173) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+
+</details>
+
+<a id="LMS934722"></a>
+
+#### 5 Power to access employment documents
+
+The power in [section 275A](#LMS934551) to require a document applies on and from the commencement of that section, even if the document was created before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 6 January 2024, by [section 12](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761173) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 
 </details>
 
@@ -14535,6 +14847,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [Part 1](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761180)
 
 Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 4](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563751)
 
