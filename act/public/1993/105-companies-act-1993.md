@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2023-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 August 2023
+**Version as at:** 6 January 2024
 
 **Assent:** 28 September 1993
 
@@ -15406,6 +15406,8 @@ that person shall not, during the period of 5 years after the conviction or the 
 - (b) a person has committed an offence for which the person is liable (whether convicted or not) under this Part; or
 - (ba) a person has been convicted of an offence under [section 143A(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356691) or [143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
 - (bb) a person has been convicted of an offence under [section 148](../1994/166-tax-administration-act-1994.md#DLM356930) of the Tax Administration Act 1994 of aiding, abetting, inciting, or conspiring with another person to commit an offence against [section 143B(1)](../1994/166-tax-administration-act-1994.md#DLM356698) of that Act; or
+- (bc) a person has been convicted of an offence under [section 351](../2009/51-immigration-act-2009.md#DLM1441158) of the Immigration Act 2009 (exploitation of unlawful employees and temporary workers) and the offence was enabled by, or otherwise related to, the use of a company; or
+- (bd) a person has been convicted of an offence under [section 98D](../1961/43-crimes-act-1961.md#DLM328722) of the Crimes Act 1961 (trafficking in persons) and the offence was enabled by, or otherwise related to, the use of a company; or
 - (c) a person has, while a director of a company and whether convicted or not,—
   - (i) persistently failed to comply with this Act, the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508), or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
   - (ii) been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
@@ -15451,6 +15453,8 @@ the court may make an order that the person must not, without the leave of the c
 - Section 383(1)(a): amended, on 13 January 2020, by [section 10(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 383(1)(ba): inserted, on 13 January 2020, by [section 10(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 383(1)(bb): inserted, on 13 January 2020, by [section 10(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85580) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 383(1)(bc): inserted, on 6 January 2024, by [section 24](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761203) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
+- Section 383(1)(bd): inserted, on 6 January 2024, by [section 24](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761203) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(c)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
@@ -18982,6 +18986,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 24](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761203)
 
 [Companies (Directors’ Duties) Amendment Act 2023](../2023/43-companies-directors-duties-amendment-act-2023.md#LMS554174) (2023 No 43)
 
