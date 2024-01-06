@@ -10,7 +10,9 @@ gazetted: "2023-06-08"
 
 # Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/111/en/2023-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/111-evidence-video-records-and-very-young-childrens-evidence-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/111/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 January 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 6th day of June 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [sections 201 and 201A](../../../act/public/2006/69-evidence-act-2006.md#DLM394532) of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) on the advice and with the consent of the Executive Council.
 
@@ -553,57 +561,137 @@ If a defendant’s lawyer changes (for example, during a criminal proceeding to 
 
 <a id="LMS695914"></a>
 
-#### 26 Family Court Judge may request video record of certain complainants
+#### 26 Permitted purpose of access or disclosure
 
-(1) A Family Court Judge may request access to a Police video record of a child complainant (the **child**) from the Police for the Family Court for all or any of the following purposes:
+In [regulations 26A to 27B](#LMS935098), **permitted purpose**, of access to or disclosure of a Police video record or transcript of a Police video record, means,—
 
-- (a) allowing parties to a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), or the lawyer for any of those parties, or a lawyer for a child in the proceeding, or a lawyer appointed to assist the court in the proceeding, to view the Police video record:
-- (b) assisting a person who the Family Court Judge considers qualified to prepare a cultural, medical, psychiatric, or psychological report on the child under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
-- (c) allowing parties to a proceeding under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989, or the lawyer for any of those parties, or a lawyer for a child in the proceeding, or a lawyer appointed to assist the court in the proceeding, to view the Police video record:
-- (d) assisting a person to prepare a medical, psychiatric, or psychological report on the child under [section 178](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151614) of the Oranga Tamariki Act 1989:
-- (e) allowing parties to a proceeding under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), or the lawyer for any of those parties, or a lawyer for a child in the proceeding, or a lawyer appointed to assist the court in the proceeding, to view the Police video record.
+**Child complainant: for specified proceeding**
 
-(2) In response to a request made by a Family Court Judge under this regulation, the Police must give the Judge access to the Police video record in accordance with [regulation 15(2)](#LMS790627).
+- (a) for a Police video record, or transcript of a Police video record, of a child complainant, allowing parties to a proceeding under all or any of the following legislation, or the lawyer for any of those parties, or a lawyer for a child in the proceeding, or a lawyer appointed to assist the court in the proceeding, to view the Police video record or transcript for the purposes of the proceeding (for example, for case preparation):
+  - (i) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
+  - (ii) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
+  - (iii) [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; and
 
-(3) The Family Court must place the relevant Police video record and transcript in safe custody.
+**Child complainant: to prepare specified report**
 
-(4) The Family Court may only show the video record if,—
+- (b) for a Police video record, or transcript of a Police video record, of a child complainant, allowing a person specified in one of the following subparagraphs to view the Police video record or transcript for the purposes of assisting the person to prepare the report mentioned in that subparagraph:
+  - (i) a person whom the court or (if the court directs) the Registrar considers qualified to prepare, and whom the court or (if the court directs) the Registrar has requested to prepare, a cultural, medical, psychiatric, or psychological report on the child under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+  - (ii) a person who is to prepare a medical, psychiatric, or psychological report on the child under [section 178](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151614) of the Oranga Tamariki Act 1989; and
 
-- (a) if the proceeding is one under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or is a care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), a Family Court Judge is satisfied that showing it serves the welfare and best interests of—
-  - (i) the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232); or
-  - (ii) the child who is the subject of the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
-- (b) a Family Court Judge authorises in writing the viewing of it by the person or persons concerned; and
-- (c) the viewing takes place within the Family Court premises; and
-- (d) the viewing is supervised by a registrar of the Family Court or by any person nominated by a registrar; and
-- (e) the Family Court Judge is satisfied that showing it is not likely to jeopardise any pending criminal proceeding.
+**Adult complainant: for specified proceeding**
 
-(5) This regulation does not give any person authority to make a copy of the relevant Police video record.
+- (c) for a Police video record, or transcript of a Police video record, of an adult complainant, allowing parties to a proceeding under all or any of the following legislation, or the lawyer for any of those parties, or a lawyer for a child in the proceeding, or a lawyer appointed to assist the court in the proceeding, to view the Police video record or transcript for the purposes of the proceeding (for example, for case preparation):
+  - (i) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
+  - (ii) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300).
 
-SR 2007/204 [rr 22](#LMS788305), [23](#LMS689518)
+<details><summary>Amendment history</summary>
+
+- Regulation 26: replaced, on 6 January 2024, by [regulation 62](#LMS789657).
+
+</details>
+
+<a id="LMS935098"></a>
+
+#### 26A Family Court Judge may request access to consider whether to order disclosure
+
+(1) A Family Court Judge may request access from the Police to a Police video record of a child complainant or of an adult complainant to consider whether the Police video record should be disclosed under [regulation 27](#LMS789634) for a permitted purpose.
+
+(2) The Family Court Judge may make the request on their own initiative, or on an application by—
+
+- (a) a party to a proceeding in the Family Court; or
+- (b) a lawyer representing a party to the proceeding; or
+- (c) a lawyer for a child in the proceeding; or
+- (d) a lawyer appointed to assist the court in the proceeding.
+
+(3) In response to a request made by a Family Court Judge under this regulation, the Police must give the Judge access in accordance with [regulation 15](#LMS790627).
+
+SR 2007/204 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 6 January 2024, by [regulation 62](#LMS789657).
+
+</details>
 
 <a id="LMS789634"></a>
 
-#### 27 Copying or showing transcript limited to certain purposes
+#### 27 Family Court Judge may order disclosure
 
-(1) The Family Court may only copy or arrange for the copying of a transcript in its custody under [regulation 26](#LMS695914) in relation to a purpose specified in any of paragraphs (a) to (e) of [regulation 26(1)](#LMS695914).
+A Family Court Judge may order disclosure of a Police video record, a transcript of the Police video record, or both, for a permitted purpose in accordance with [regulations 27A](#LMS935100) and [27B](#LMS935104).
 
-(2) Despite subclause (1), the Family Court may copy or arrange for the copying of a transcript in its custody under [regulation 26](#LMS695914) if—
+<details><summary>Amendment history</summary>
 
-- (a) satisfied that doing so serves the welfare and best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or the proceeding under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); and
-- (b) satisfied that doing so is not likely to jeopardise any pending criminal proceeding; and
-- (c) a record is kept of every person to whom a copy of the transcript is given.
+- Regulation 27: replaced, on 6 January 2024, by [regulation 62](#LMS789657).
 
-(3) No person may make a copy of a transcript supplied under this regulation other than as provided for in this regulation.
+</details>
 
-(4) A copy of any transcript supplied to the Family Court under [regulation 26](#LMS695914) must be returned to the Police on request (along with the relevant Police video record on a portable data storage device supplied to the Family Court under [regulation 26(2)](#LMS695914)).
+<a id="LMS935100"></a>
 
-(5) The Family Court may only show a transcript in its custody under [regulation 26](#LMS695914) to a person if—
+#### 27A Requirements before ordering disclosure
 
-- (a) satisfied that doing so serves the welfare and best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or the proceeding under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); and
-- (b) satisfied that doing so is not likely to jeopardise any pending criminal proceeding; and
-- (c) a record is kept of every person to whom a copy of the transcript is shown.
+(1) A Family Court Judge may order disclosure of a Police video record, a transcript of the Police video record, or both, under [regulation 27](#LMS789634) only—
 
-SR 2007/204 [r 24(2)–(6)](#LMS797413),
+- (a) if satisfied of the matters specified in subclause (2); and
+- (b) after having considered the matters in subclause (5).
+
+(2) For the purposes of subclause (1)(a), the Judge must be satisfied that—
+
+- (a) reasonable steps have been taken to ascertain any view of the complainant on the proposed disclosure; and
+- (b) if the complainant is a child, the disclosure serves the welfare and best interests of the complainant (*see also* subclause (3)); and
+- (c) the disclosure serves the welfare and best interests of the child (if any) who is the subject of the Family Court proceeding; and
+- (d) disclosing the Police video record or transcript is not likely to jeopardise any pending criminal proceeding (*see also* subclause (4)).
+
+(3) Before deciding the matter in subclause (2)(b), if a lawyer for the child has been appointed, the Judge must consult that lawyer.
+
+(4) Before deciding the matter in subclause (2)(d), the Judge must consider whether the court should first seek the views of the following:
+
+- (a) the Police:
+- (b) a party who was, or is, the subject of allegations made in the Police video record, or a lawyer acting for that party.
+
+(5) For the purposes of subclause (1)(b), the Judge must have considered—
+
+- (a) the extent to which the video record is relevant to the proceedings; and
+- (b) the likely extent of harm to the complainant whose evidence is contained in the video record from disclosure of that record; and
+- (c) any view of the complainant on the proposed disclosure as ascertained under subclause (2)(a); and
+- (d) the public interest in protecting the privacy of complainants; and
+- (e) any other matter that the Judge considers relevant to the disclosure of the Police video record or transcript.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27A: inserted, on 6 January 2024, by [regulation 62](#LMS789657).
+
+</details>
+
+<a id="LMS935104"></a>
+
+#### 27B Requirements if Family Court Judge orders disclosure
+
+(1) An order for disclosure of a Police video record, a transcript of the Police video record, or both, under [regulation 27](#LMS789634) must—
+
+- (a) authorise the viewing of the Police video record or transcript—
+  - (i) by the person or people concerned; and
+  - (ii) only for a permitted purpose; and
+- (b) require that the viewing take place within the Family Court premises; and
+- (c) require that the viewing, if it is by a party (and not only by a lawyer for a party, or only by a person preparing a report for the court) is supervised—
+  - (i) by a Registrar of the Family Court or by any person nominated by a Registrar (if it takes place within the Family Court premises); or
+  - (ii) by a lawyer.
+
+(2) Despite subclause (1)(b), the order may, if the Family Court Judge, in their discretion, thinks fit, require that the viewing of a Police video record (other than an especially sensitive Police video record), or a transcript, take place—
+
+- (a) not within the Family Court premises; but
+- (b) at another place in accordance with any directions by the Judge.
+
+(3) If the order requires that the viewing of a Police video record (other than an especially sensitive Police video record) or a transcript by a party take place not within the Family Court premises, but at another place in accordance with any directions by the Judge, and be supervised by a lawyer (*see* subclauses (1)(c) and (2)),—
+
+- (a) the lawyer is authorised by this subclause to have access to the Police video record or transcript for the purpose of supervising the party’s viewing at that place; and
+- (b) [regulation 21(3)](#LMS689555) applies to the lawyer as if the party they represent were a suspect or defendant; and
+- (c) the lawyer is also authorised by this subclause to have access to the Police video record or transcript for the purpose of case preparation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27B: inserted, on 6 January 2024, by [regulation 62](#LMS789657).
+
+</details>
 
 ### Disclosure in proceedings that are not criminal proceedings or Family Court proceedings
 
@@ -1375,37 +1463,26 @@ A statement certifying the required descriptive or identifying information as co
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS672621"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations—
-
-- prescribe the procedure to be followed, and the arrangements to be made, where a video record is to be made of a Police interview with a witness for the purpose of a criminal proceeding (a **Police video record**):
-- prescribe how access may be given to a Police video record:
-- prescribe who may be given access to, or shown, a Police video record, and for what purpose:
-- prescribe requirements for viewing of Police video records of evidence by defendants, their lawyers, and expert witnesses, including where and when viewing can take place:
-- provide for the disclosure of transcripts of video records and for their uses and safe custody:
-- provide for the disclosure of Police video records in certain Family Court proceedings and other civil proceedings:
-- prescribe the obligations on persons given access to Police video records:
-- prescribe the powers and duties of Police as the maker of Police video records:
-- regulate the destruction of Police video records or of transcripts of Police video records (including the destruction of copies or summaries of, or of extracts or parts of, video records or transcripts of Police video records):
-- authorise a Judge to make an order restricting attendance by, or excluding, any member of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence:
-- regulate the form of warnings or information that can be given by a Judge in relation to evidence given by children under the age of 6 years in a proceeding tried by a jury:
-- revoke the [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md).
-
-Most of these regulations come into force on 6 July 2023. However, *new regulations 26 to 27B*, about disclosure in Family Court proceedings of a Police video record of an adult complainant (or of a Police video record of a child complainant), are inserted 6 months later, on 6 January 2024 (*see regulations 2(2) and 62 and Schedule 3*).
-
-When these regulations were made, the Government intended the Ministry of Justice, after 6 January 2026, to commence a review to—
-
-- review the operation of the regulations; and
-- consider whether any amendments are necessary or desirable; and
-- report its findings to the Minister of Justice.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 June 2023.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Evidence (Video Records and Very Young Children’s Evidence) Regulations 2023 (SL 2023/111): [regulation 62](#LMS789657)
