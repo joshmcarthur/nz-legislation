@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 6 January 2024
 
 **Assent:** 24 October 1957
 
@@ -136,6 +136,7 @@ Title
 - (jh) [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020; or
 - (ji) [section 70](../2022/39-data-and-statistics-act-2022.md#LMS450246) of the Data and Statistics Act 2022; or
 - (jj) [section 27](../2011/61-freedom-camping-act-2011.md#DLM3742886) of the Freedom Camping Act 2011; or
+- (jk) [section 362](../2009/51-immigration-act-2009.md#DLM1441172) of the Immigration Act 2009; or
 - (jk) *\[Repealed\]*
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
@@ -204,6 +205,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (jh): inserted, on 20 November 2021, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 2(1) **infringement notice** paragraph (ji): inserted, on 1 September 2022, by [section 106](../2022/39-data-and-statistics-act-2022.md#LMS450254) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 2(1) **infringement notice** paragraph (jj): inserted, on 7 June 2023, by [section 58](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737673) of the Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24).
+- Section 2(1) **infringement notice** paragraph (jk): inserted, on 6 January 2024, by [section 15](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761179) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 2(1) **infringement notice** paragraph (jk): repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -7965,6 +7967,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 15](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761179)
 
 Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [section 58](../2023/24-self-contained-motor-vehicles-legislation-act-2023.md#LMS737673)
 
