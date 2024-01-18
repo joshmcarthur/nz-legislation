@@ -10,9 +10,9 @@ gazetted: "2020-08-13"
 
 # Education (School Boards) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2024-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 18 January 2024
 
 Patsy Reddy, Governor-General
 
@@ -50,7 +50,17 @@ These regulations are the Education (School Boards) Regulations 2020.
 
 These regulations come into force on 15 September 2020.
 
-<a id="LMS382676"></a>
+<a id="LMS935261"></a>
+
+## Part 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1: inserted, on 18 January 2024, by [regulation 4](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927314) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
+<a id="LMS935257"></a>
 
 #### 3 Interpretation
 
@@ -64,7 +74,13 @@ These regulations come into force on 15 September 2020.
 
 ### Names of boards
 
-<a id="LMS382678"></a>
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 January 2024, by [regulation 5](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927315) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
+<a id="LMS935260"></a>
 
 #### 4 Names of boards
 
@@ -72,9 +88,25 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 Schedule 6 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS935270"></a>
+
+## Part 2 Powers of boards
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 18 January 2024, by [regulation 6](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927317) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
 ### Powers of boards
 
-<a id="LMS382680"></a>
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 January 2024, by [regulation 7](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927318) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
+<a id="LMS935265"></a>
 
 #### 5 Work for other boards or educational or social services
 
@@ -96,7 +128,7 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 Schedule 6 [cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382681"></a>
+<a id="LMS935266"></a>
 
 #### 6 Students enrolled at State school may be given tuition by another
 
@@ -108,7 +140,7 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 [s 158(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382682"></a>
+<a id="LMS935267"></a>
 
 #### 7 Use of certain facilities by students enrolled at more than 1 school
 
@@ -123,7 +155,7 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 [s 158(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382683"></a>
+<a id="LMS935268"></a>
 
 #### 8 Delegation
 
@@ -166,7 +198,7 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 Schedule 6 [cl 17(1)-(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382684"></a>
+<a id="LMS935269"></a>
 
 #### 9 Board may appoint committees
 
@@ -181,9 +213,25 @@ The name of a board is “The \[*name of school or institution*\] Board”.
 
 1989 No 80 Schedule 6 [cl 17(9)-(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS935284"></a>
+
+## Part 3 Procedure of boards
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, on 18 January 2024, by [regulation 8](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927320) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
 ### Procedure
 
-<a id="LMS382686"></a>
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 January 2024, by [regulation 9](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927321) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
+<a id="LMS935274"></a>
 
 #### 10 Procedure of board
 
@@ -191,7 +239,7 @@ Except as provided in these regulations, a board may determine its own procedure
 
 1989 No 80 Schedule 6 [cl 40(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382687"></a>
+<a id="LMS935275"></a>
 
 #### 11 Presiding member
 
@@ -207,7 +255,7 @@ Except as provided in these regulations, a board may determine its own procedure
 
 1989 No 80 Schedule 6 [cls 40(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382688"></a>
+<a id="LMS935276"></a>
 
 #### 12 Board meetings
 
@@ -228,7 +276,7 @@ Except as provided in these regulations, a board may determine its own procedure
 
 1989 No 80 Schedule 6 [cl 40(1), (2), (12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382689"></a>
+<a id="LMS935277"></a>
 
 #### 13 Quorum
 
@@ -236,7 +284,7 @@ No business may be transacted at a meeting of the board unless more than half th
 
 1989 No 80 Schedule 6 [cl 40(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382690"></a>
+<a id="LMS935278"></a>
 
 #### 14 Voting
 
@@ -246,7 +294,7 @@ No business may be transacted at a meeting of the board unless more than half th
 
 1989 No 80 Schedule 6 [cl 40(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382691"></a>
+<a id="LMS935279"></a>
 
 #### 15 Attendance at meetings
 
@@ -263,7 +311,7 @@ No business may be transacted at a meeting of the board unless more than half th
 
 1989 No 80 Schedule 6 [cl 40(8)-(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382692"></a>
+<a id="LMS935280"></a>
 
 #### 16 Casual vacancies
 
@@ -274,7 +322,7 @@ If a casual vacancy occurs, the presiding member, or, if there is no presiding m
 
 1989 No 80 Schedule 6 [cl 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382693"></a>
+<a id="LMS935281"></a>
 
 #### 17 Board decisions
 
@@ -284,7 +332,7 @@ If a casual vacancy occurs, the presiding member, or, if there is no presiding m
 
 1989 No 80 Schedule 6 [cl 40(13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382694"></a>
+<a id="LMS935282"></a>
 
 #### 18 Common seal
 
@@ -294,7 +342,7 @@ If a casual vacancy occurs, the presiding member, or, if there is no presiding m
 
 1989 No 80 Schedule 6 [cl 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-<a id="LMS382695"></a>
+<a id="LMS935283"></a>
 
 #### 19 Payment of travel costs and attendance fees
 
@@ -306,15 +354,25 @@ If a casual vacancy occurs, the presiding member, or, if there is no presiding m
 
 1989 No 80 [s 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<a id="LMS935297"></a>
+
+## Part 4 Duties of boards
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 18 January 2024, by [regulation 10](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927323) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
+
+</details>
+
 ### Promotion of healthy food and nutrition
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+- Heading: revoked, on 18 January 2024, by [regulation 11](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927324) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
 
 </details>
 
-<a id="LMS808438"></a>
+<a id="LMS935289"></a>
 
 #### 20 Duty to promote healthy food and nutrition
 
@@ -330,11 +388,11 @@ The board of a school must promote healthy food and nutrition for all of the sch
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+- Heading: revoked, on 18 January 2024, by [regulation 12](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927325) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
 
 </details>
 
-<a id="LMS808456"></a>
+<a id="LMS935294"></a>
 
 #### 21 Duty to report on progress and achievement of students
 
@@ -353,6 +411,30 @@ The board of a school must promote healthy food and nutrition for all of the sch
 <details><summary>Amendment history</summary>
 
 - Regulation 21: inserted, on 1 January 2023, by [regulation 5](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778054) of the Education (School Boards) Amendment Regulations 2022 (SL 2022/290).
+
+</details>
+
+<a id="LMS935296"></a>
+
+#### 22 Duty to prohibit the use or access of mobile phones
+
+(1) The board of a State school (other than Te Aho o Te Kura Pounamu) must prohibit students from using or accessing mobile phones at all times while they are attending school.
+
+(2) The board may do anything within its powers that it thinks is necessary or desirable to implement the prohibition.
+
+(3) However, the board must ensure that the prohibition does not apply to a student to the extent that—
+
+- (a) the board is satisfied that the student needs to use or access a mobile phone—
+  - (i) for a purpose connected with the student’s health; or
+  - (ii) for the purpose of assisting the student in connection with any disability or learning support need; or
+- (b) a registered teacher determines that the student needs to use or access a mobile phone for a specific educational task or purpose; or
+- (c) the principal determines that there are special circumstances that make it necessary for the student to use or access a mobile phone (for example, the student is a teenage parent).
+
+(4) The board must ensure that the prohibition takes effect no later than 29 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: inserted, on 18 January 2024, by [regulation 13](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927327) of the Education (School Boards) Amendment Regulations 2023 (SL 2023/294).
 
 </details>
 
@@ -379,5 +461,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (School Boards) Amendment Regulations 2023](../2023/294-education-school-boards-amendment-regulations-2023.md#LMS927307) (SL 2023/294)
 
 [Education (School Boards) Amendment Regulations 2022](../2022/290-education-school-boards-amendment-regulations-2022.md#LMS778042) (SL 2022/290)
