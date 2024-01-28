@@ -10,7 +10,9 @@ gazetted: "2023-08-31"
 
 # Education (2024 School Staffing) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/209/en/2023-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/209-education-2024-school-staffing-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/209/en/2024-01-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 January 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 28th day of August 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 582](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172525) of the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674) on the advice and with the consent of the Executive Council.
 
@@ -99,6 +107,8 @@ This order applies only to State schools, and only to the 2024 school year.
 
 **BLENNZ** means the Blind and Low Vision Education Network NZ
 
+**community liaison role** means a role that has the purpose of supporting the achievement, well-being, and retention of Māori and Pacific students in a high school
+
 **community of learning** means a group of schools that the Minister has approved as a community of learning for the purpose of this order
 
 **community of learning role** means the role of Community of Learning Leadership, or the role of Community of Learning Teacher (Across Community), or the role of Community of Learning Teacher (Within School)
@@ -144,6 +154,12 @@ This order applies only to State schools, and only to the 2024 school year.
 **year 7 to 13 school** means a composite school that offers education to students in any of years 7 to 13.
 
 (2) In this order, unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in this order has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **community liaison role**: inserted, on 28 January 2024, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
 
 <a id="LMS880378"></a>
 
@@ -619,9 +635,15 @@ A school’s total regular staffing allowance (in FTTEs) is obtained by—
   - (xx) any itinerant music teacher allowance:
   - (xxi) any attached unit allowance:
   - (xxii) any community of learning release time allowance:
-  - (xxiii) any community of learning inquiry time allowance:
+  - (xxiii) any community liaison release time allowance:
   - (xxiv) the sum of any additional entitlements arising from an entitlement transfer agreement; and
 - (b) subtracting from the resulting sum any entitlements that must be deducted as a result of an entitlement transfer agreement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29(a)(xxiii): replaced, on 28 January 2024, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
 
 <a id="LMS880418"></a>
 
@@ -822,7 +844,7 @@ A school’s study support grant time allowance, if any, is 0.16 of an FTTE for 
   - (i) 0.06, if the calculation relates to a time before 22 July 2024; and
   - (ii) 0.08, if the calculation relates to a time on or after 22 July 2024.
 
-(2) An area, a year 7 to 13, or a restricted composite school’s classroom release time allowance (in FTTEs), if any, is calculated by—
+(2) A year 7 to 13 or a restricted composite school’s classroom release time allowance (in FTTEs), if any, is calculated by—
 
 - (a) adding—
   - (i) the number that is obtained by making the calculation required by [clause 56](#LMS880463), adjusted in accordance with [clause 57](#LMS880464), that is made to determine the school’s curriculum delivery allowance but, for the part of the calculation that adds the items in [clause 56(2)](#LMS880463), including only the items specified in [clause 56(2)(a) and (e)](#LMS880463); and
@@ -834,11 +856,37 @@ A school’s study support grant time allowance, if any, is 0.16 of an FTTE for 
     - (B) the number in [clause 58(3)](#LMS880465) that applies to the school; and
 - (b) if the resulting sum is not a whole number and results in a number that ends in a value that is less than 0.80 of an FTTE, rounding it down to the nearest whole number; and
 - (c) multiplying the resulting number by—
-  - (i) 0.06, if the calculation relates to a restricted composite school and to a time before 22 July 2024; and
-  - (ii) 0.08, if the calculation relates to a restricted composite school and to a time on or after 22 July 2024; and
-  - (iii) 0.04, in all other cases.
+  - (i) 0.04, if the calculation relates to a year 7 to 13 school; and
+  - (ii) 0.06, if the calculation relates to a restricted composite school and to a time before 22 July 2024; and
+  - (iii) 0.08, if the calculation relates to a restricted composite school and to a time on or after 22 July 2024.
 
-(3) For the purposes of subclause (2), a student who is enrolled in a secondary–tertiary programme must not be counted as being on an area or year 7 to 13 school’s weighted roll or total roll.
+(2A) An area school’s classroom release time allowance (in FTTEs), if any, is calculated by—
+
+- (a) making the calculations required by clause 42(2)(a) and (b); and
+- (b) multiplying the resulting number by 0.04; and
+- (c) adding to the resulting number the number that is obtained from the sum of the numbers calculated in subparagraphs (i) to (iii) (after doing the applicable calculations in subparagraphs (iv) and (v) in respect of that sum):
+  - (i) the number that is obtained by making the calculation required by [clause 56](#LMS880463), adjusted in accordance with [clause 57](#LMS880464), that is made to determine the school’s curriculum delivery allowance but, for the part of the calculation that adds the items in clause 56(2), including only the items specified in clause 56(2)(a) and only as they apply to students in years 1 to 6:
+  - (ii) the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—
+    - (A) the quotient obtained by dividing the sum of the items in [clause 8(a) and (b)](#LMS880379), but only as they apply to the school’s year 1 to 6 students, by its weighted roll; and
+    - (B) the sum of the items, in relation to the school, in [clause 58(2)(a) and (b)](#LMS880465):
+  - (iii) the product (rounded down to 1 decimal place, if not exactly divisible by 0.1) of—
+    - (A) the quotient obtained by dividing the school’s year 1 to 6 roll by its total roll; and
+    - (B) the number in [clause 58(3)](#LMS880465) that applies to the school; and
+  - (iv) if the sum of the numbers calculated in subparagraphs (i) to (iii) is not a whole number, rounding it down to the nearest whole number; and
+  - (v) multiplying the resulting number by—
+    - (A) 0.02, if the calculation relates to a time before 22 July 2024; and
+    - (B) 0.04, if the calculation relates to a time on or after 22 July 2024.
+
+(3) For the purposes of subclauses (2) and (2A), a student who is enrolled in a secondary–tertiary programme must not be counted as being on an area or year 7 to 13 school’s weighted roll or total roll.
+
+<details><summary>Amendment history</summary>
+
+- Clause 42(2): amended, on 28 January 2024, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+- Clause 42(2)(c): replaced, on 28 January 2024, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+- Clause 42(2A): inserted, on 28 January 2024, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+- Clause 42(3): amended, on 28 January 2024, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
 
 <a id="LMS880440"></a>
 
@@ -920,11 +968,29 @@ A special school’s attached unit allowance, if any, is the number of FTTEs and
 
 #### 52 Community of learning release time allowance
 
-(1) A school’s community of learning release time allowance is 0.4 of an FTTE for each teacher employed by the school in the role of Community of Learning Leadership or Community of Learning Teacher (Across Community).
+(1) A school’s community of learning release time allowance is 0.4 of an FTTE for each role of Community of Learning Leadership or of Community of Learning Teacher (Across Community) that the school allocates to a teacher (or to 2 or more teachers who share the role).
 
-(2) A school’s community of learning release time allowance is 0.08 of an FTTE for each teacher employed by the school in the role of Community of Learning Teacher (Within School).
+(2) A school’s community of learning release time allowance is 0.08 of an FTTE for each role of Community of Learning Teacher (Within School) that the school allocates to a teacher (or to 2 or more teachers who share the role).
 
-(3) If a role referred to in subclause (1) or (2) is shared by 2 or more teachers, the community of learning release time allowance is to be allocated between them in proportion to their share of the role.
+<details><summary>Amendment history</summary>
+
+- Clause 52: replaced, on 28 January 2024, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
+
+<a id="LMS936176"></a>
+
+#### 52A Community liaison release time allowance
+
+(1) A high school’s community liaison release time allowance is 0.04 of an FTTE for each community liaison role that the school allocates to a teacher.
+
+(2) However, a high school must not receive an allowance under subclause (1) if it would result in an allowance being allocated in respect of more than 335 community liaison roles across all high schools in the 2024 school year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 52A: inserted, on 28 January 2024, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
 
 ### Adjustments to schools’ total regular staffing entitlements through transfer of staffing entitlements between schools
 
@@ -1430,12 +1496,19 @@ The [Education (2022 School Staffing) Order 2021](https://github.com/joshmcarthu
 | James Hargest College | 2.0 | 2 |
 | Mana College | 2.0 | 2 |
 | Napier Boys’ High School | 2.0 | 2 |
+| Onslow College | 2.0 | 2 |
 | Palmerston North Boys’ High School | 2.0 | 2 |
 | Papakura High School | 2.0 | 2 |
 | Rotorua Boys’ High School | 2.0 | 2 |
 | Spotswood College | 2.0 | 2 |
-| Wellington High School | 2.0 | 2 |
 | Western Springs College | 2.0 | 2 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 28 January 2024, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+- Schedule 2: amended, on 28 January 2024, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) of the Education (2024 School Staffing) Amendment Order 2023 (SL 2023/292).
+
+</details>
 
 <a id="LMS880517"></a>
 
@@ -1527,24 +1600,26 @@ The [Education (2022 School Staffing) Order 2021](https://github.com/joshmcarthu
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS880528"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 7 September 2023, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2024 school year.
-
-The main changes from the [Education (2023 School Staffing) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/219-education-2023-school-staffing-order-2022.md) are as follows:
-
-- [clause 26](#LMS880412) is changed to reflect that collective agreements relating to positions at primary and intermediate schools refer to assistant principals (rather than associate principals):
-- [clause 41](#LMS880438), which determined the study support grant time allowance available to a high school or an area school, is changed so that it covers all schools (rather than just high schools or area schools):
-- [clause 42](#LMS880439) is changed to increase the classroom release time allowance (in FTTEs) available to certain schools:
-- [clause 52](#LMS880449) is changed to provide that if a community of learning role is shared by 2 or more teachers, the community of learning release time allowance is allocated between them in proportion to their share of the role:
-- [Schedule 8](#LMS880527), which relates to entitlement staffing of regional health schools, is changed to adjust the entitlement staffing in FTTEs, principal’s grade, and salary units for certain regional health schools.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 August 2023.
 
-This order is administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (2024 School Staffing) Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Education (2024 School Staffing) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/292-education-2024-school-staffing-amendment-order-2023.md) (SL 2023/292)
