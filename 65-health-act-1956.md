@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 25 October 1956
 
@@ -144,7 +144,9 @@ An Act to consolidate and amend the law relating to public health
 
 **ship** includes every description of vessel used in navigation
 
-**smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion.
+**smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion
+
+**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020.
 
 (2) If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
@@ -217,6 +219,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **public health risk**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health services**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **Taumata Arowai**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 2(1) **venereal disease**: repealed, on 4 January 2017, by [section 4(5)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(3): inserted, on 19 December 2006, by [section 4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -1125,8 +1128,9 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 
 (1) For the purposes of this section, the term **sanitary works** means—
 
-- (a) drainage works, sewerage works, and works for the disposal of sewage;
-- (b) waterworks;
+- (a) water supply reticulation and treatment;
+- (b) wastewater reticulation, treatment, and disposal;
+- (ba) stormwater reticulation, treatment, and disposal;
 - (c) works for the collection and disposal of refuse, nightsoil, and other offensive matter;
 - (d) sanitary conveniences for the use of the public;
 - (e) swimming baths;
@@ -1153,6 +1157,8 @@ provided that—
 - (b) the modification of a requisition shall not prejudice the local authority's right to raise a loan under [section 27(2)](#DLM306915).
 
 (6) Any local authority to which a requisition is issued shall within the time specified in the requisition submit to the Director-General proposals for the provision, alteration, or extension of sanitary works in accordance with the requisition. The proposals shall include plans and specifications of the works and all other particulars of the work to be carried out, and an estimate of its cost.
+
+(6A) Before approving a proposal under subsection (6), the Director-General must consult Taumata Arowai.
 
 (7) The Director-General may approve the proposals with or without modifications, which may include conditions subject to which the work is to be carried out, and the local authority shall carry out the work in accordance with the proposals as approved.
 
@@ -1184,6 +1190,9 @@ provided that—
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(a): replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 25(1)(b): replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 25(1)(ba): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 25(1)(g): repealed, on 23 November 1973, by section 3(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 25(1)(k): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25(2): amended, on 23 March 1987, by [section 7(1)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
@@ -1193,6 +1202,7 @@ provided that—
 - Section 25(5)(a): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(5)(b): amended, on 7 July 2004, by [section 21](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304012) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 25(6): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
+- Section 25(6A): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 25(7): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(8): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 25(9): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
@@ -9122,6 +9132,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
