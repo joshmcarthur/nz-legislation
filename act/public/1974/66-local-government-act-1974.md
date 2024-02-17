@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 8 November 1974
 
@@ -10610,7 +10610,7 @@ provided that—
 - (k) to sell the surplus spoil of roads:
 - (l) for the purpose of providing access from one road to another, or from one part of a road to another part of the same road, to construct on any road, or on land adjacent to any road, elevators, moving platforms, machinery, and overhead bridges for passengers or other traffic, and such subways, tunnels, shafts, and approaches as are required in connection therewith.
 
-(2) Before exercising a power under this section to do anything that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the council must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
+(2) Before exercising a power under this section to do anything that will or is likely to interfere with any pipe, line, or other work associated with wastewater, stormwater, or the supply of water, electricity, gas, or telecommunications, the council must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
 1954 No 76 s 170(4)(a)–(h), (j), (l)–(o); 1956 No 64 s 191A(5)(a)–(h), (j), (l)–(o); 1972 No 132 s 2
 
@@ -10622,6 +10622,7 @@ provided that—
 - Section 319(1)(e): amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 319(1)(e): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 319(2): inserted, on 6 August 2010, by [section 27](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924944) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 319(2): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -15070,17 +15071,15 @@ The proposer of a transfer proposal filed under [section 517E](#DLM421544), or t
 
 #### 517K Right to object to transfer proposal
 
-Where a transfer proposal is filed under [section 517E](#DLM421544) in relation to any land drainage scheme or water race scheme,—
+The following may, in accordance with this Part, object to a transfer proposal filed under [section 517E](#DLM421544) in relation to any land drainage scheme or water race scheme:
 
-- (a) any scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
-- (b) any other scheme user in relation to the scheme to which the transfer proposal relates; and
-- (c) any local authority within whose district the scheme to which the transfer proposal relates is wholly or partly situated or which is otherwise likely to be affected by the transfer of that scheme (including the local authority that has control of that scheme)—
-
-may, in accordance with this Part, object to the transfer proposal.
+- (a) any scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates:
+- (b) any other scheme user in relation to the scheme to which the transfer proposal relates:
+- (c) any local authority within whose district the scheme to which the transfer proposal relates is wholly or partly situated or that is otherwise likely to be affected by the transfer of that scheme (including the local authority that has control of that scheme).
 
 <details><summary>Amendment history</summary>
 
-- Section 517K: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517K: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -15088,17 +15087,15 @@ may, in accordance with this Part, object to the transfer proposal.
 
 #### 517L Notice of right to object
 
-Subject to [section 517F(3)](#DLM421546), every local authority that receives a transfer petition and transfer proposal under [section 517E](#DLM421544) must, as soon as practicable after such receipt, forward—
+Subject to [section 517F(3)](#DLM421546), a local authority that receives a transfer petition and transfer proposal under [section 517E](#DLM421544) must, as soon as practicable after receiving it, forward a notice that complies with [section 517M](#DLM421560) to—
 
-- (a) to every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
-- (b) to every other scheme user in relation to the scheme to which the transfer proposal relates; and
-- (c) to every local authority entitled under [section 517K(c)](#DLM421556) to object to the transfer proposal,—
-
-a notice complying with [section 517M](#DLM421560).
+- (a) every scheme user who is the operator of a drainage system or water supply system that utilises the scheme to which the transfer proposal relates; and
+- (b) every other scheme user in relation to the scheme to which the transfer proposal relates; and
+- (c) every local authority entitled under [section 517K(c)](#DLM421556) to object to the transfer proposal.
 
 <details><summary>Amendment history</summary>
 
-- Section 517L: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517L: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -23718,6 +23715,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
