@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 6 August 2020
 
@@ -523,6 +523,8 @@ In this Act, unless the context otherwise requires,—
 
 **statutory acknowledgment** means redress of that name included in certain Treaty settlement Acts
 
+**stormwater network** has the same meaning as in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021
+
 **supporting documents** means the documents required by [sections 69 to 71](#LMS291113)
 
 **targeted rate** has the meaning set out in [section 182(1)](#LMS291307)
@@ -563,6 +565,8 @@ In this Act, unless the context otherwise requires,—
 **Utilities Access Code** means the Code approved under the [Utilities Access Act 2010](../2010/98-utilities-access-act-2010.md#DLM2248900)
 
 **utility operator** has the same meaning as in section 4 of the [Utilities Access Act 2010](../2010/98-utilities-access-act-2010.md#DLM2248900)
+
+**wastewater network** has the same meaning as in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021
 
 **wastewater services** has the same meaning as in [section 124](../2002/84-local-government-act-2002.md#DLM172912) of the Local Government Act 2002
 
@@ -616,7 +620,9 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **regional spatial strategy**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **requiring authority**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 9 **resource consent**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 **stormwater network**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 9 **te Tiriti o Waitangi**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 9 **wastewater network**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 9 **working day**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 
 </details>
@@ -3745,10 +3751,9 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 
 **water-related infrastructure** means infrastructure associated with, or necessary for, any of the following:
 
-- (a) the supply of reticulated drinking water:
-- (b) wastewater services:
-- (c) the supply of water through water races:
-- (d) land drainage and rivers clearance.
+- (a) three waters services:
+- (b) the supply of water through water races:
+- (c) drainage and rivers clearance.
 
 (2) A reference to alter or construct includes a reference to—
 
@@ -3756,6 +3761,12 @@ Nothing in this Act limits or affects a right of appeal to the High Court on poi
 - (b) carrying out work subsequent to those works for the purpose of ensuring operability of those works (for example, testing).
 
 (3) A reference to something being done on, under, or over any land (including any road) includes a reference to something being done on, under, or over a building on that land.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(1) **water-related infrastructure**: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 ### Roads
 
@@ -7659,6 +7670,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../1991/69-resource-management-act-1991.md#DLM231907)
 
