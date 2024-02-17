@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 4 October 2021
 
@@ -173,6 +173,11 @@ In this Act, unless the context otherwise requires,—
 
 **end-point treatment device** means a device used for end-point treatment as part of an acceptable solution or verification method
 
+**green water services infrastructure**—
+
+- (a) means a natural or semi-natural area, feature, or process that mimics natural areas, features, or processes that are planned or managed to provide water services; and
+- (b) includes an engineered system that is an area, feature, or process that complies with paragraph (a)
+
 **illness** means any acute or chronic illness
 
 **legislative requirement**—
@@ -187,6 +192,8 @@ In this Act, unless the context otherwise requires,—
   - (ii) an environmental performance measure or target for networks made under [section 145](#LMS556288)
 
 **local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**marae** includes the area of land on which all buildings such as wharenui, wharekai, wharepaku, papakāinga, and any other associated buildings are situated
 
 **medical officer of health** means a medical officer of health appointed under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839)
 
@@ -211,6 +218,8 @@ In this Act, unless the context otherwise requires,—
 
 **operator** has the meaning set out in [section 11](#LMS374674)
 
+**overland flow path** means any flow path taken by stormwater on the surface of land
+
 **owner** has the meaning set out in [section 12](#LMS374676)
 
 **point of supply** has the meaning set out in [section 13](#LMS374679)
@@ -228,17 +237,22 @@ In this Act, unless the context otherwise requires,—
 
 **source water risk management plan** means a plan required by [section 43](#LMS374721)
 
-**stormwater network** means the infrastructure and processes that—
+**stormwater network**—
 
-- (a) are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
-- (b) are operated by, for, or on behalf of one of the following:
-  - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
-  - (ii) a department:
-  - (iii) the New Zealand Defence Force
+- (a) means the infrastructure and processes that—
+  - (i) are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
+  - (ii) are owned or operated by, for, or on behalf of one of the following:
+    - (A) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+    - (B) a department:
+    - (C) the New Zealand Defence Force; and
+- (b) includes—
+  - (i) an overland flow path:
+  - (ii) green water services infrastructure that delivers stormwater services:
+  - (iii) watercourses that are part of, or related to, the infrastructure described in paragraph (a)
 
 **stormwater network operator** means—
 
-- (a) each of the following, to the extent that they operate a stormwater network or supervise its operation or aspects of its operation:
+- (a) each of the following entities (to the extent that a stormwater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
   - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
   - (ii) a department:
   - (iii) the New Zealand Defence Force; and
@@ -247,6 +261,11 @@ In this Act, unless the context otherwise requires,—
 **sufficient quantity**, in relation to the drinking water supplied to a point of supply, has the meaning set out in [section 25(2)](#LMS374697)
 
 **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020
+
+**trade waste** means any waste that is—
+
+- (a) produced for an industrial or a trade purpose, or a related purpose; and
+- (b) discharged into a wastewater network
 
 **unplanned**, in relation to the supply of drinking water, has the meaning set out in [section 34(2)](#LMS374710)
 
@@ -265,7 +284,7 @@ In this Act, unless the context otherwise requires,—
 
 **wastewater network operator** means—
 
-- (a) each of the following, to the extent that they operate a wastewater network or supervise its operation or aspects of its operation:
+- (a) each of the following entities (to the extent that a wastewater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
   - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
   - (ii) a department:
   - (iii) the New Zealand Defence Force; and
@@ -279,14 +298,27 @@ In this Act, unless the context otherwise requires,—
 
 **water carrier** means a drinking water supplier that transports drinking water (other than by reticulation) for the purpose of supplying it to consumers or another drinking water supplier.
 
+**water services** means services relating to water supply, wastewater, and stormwater
+
+**watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area
+
 <details><summary>Amendment history</summary>
 
 - Section 5 **associate coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
 - Section 5 **coroner**: inserted, on 5 April 2023, by [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324) of the Coroners Amendment Act 2023 (2023 No 8).
+- Section 5 **green water services infrastructure**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **marae**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 **National Policy Statement for Freshwater Management**: inserted, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 5 **National Policy Statement for Freshwater Management**: repealed, on 24 August 2023, by [section 805(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/46-natural-and-built-environment-act-2023.md) of the Natural and Built Environment Act 2023 (2023 No 46).
 - Section 5 **NPF freshwater provisions**: repealed, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5 **overland flow path**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **stormwater network**: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **stormwater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **trade waste**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **wastewater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 5 **water**: inserted, on 23 August 2023, by [section 48](../2023/44-water-services-entities-amendment-act-2023.md#LMS871556) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 5 **water services**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 5 **watercourse**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -438,7 +470,7 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 
 (1) In this Act, **Te Mana o te Wai**—
 
-- (a) has the meaning set out in the National Policy Statement for Freshwater Management (as that term is defined in [section 5](#LMS374656) of this Act); and
+- (a) has the meaning set out in the National Policy Statement for Freshwater Management issued in 2020 under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991 and any statement issued under that section that amends or replaces the 2020 statement; and
 - (b) applies, for the purposes of this Act, to water (as that term is defined in [section 5](#LMS374656) of this Act).
 
 **Effect**
@@ -448,7 +480,7 @@ In this Act, unless the context otherwise requires, **point of supply**, in rela
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 15 December 2022, by [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
-- Section 14(1): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 14(1): replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -681,14 +713,14 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 (8) This section is subject to [section 26](#LMS374698) and to any contrary provisions in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
 
-(9) Nothing in this section limits or affects the power of a compliance officer appointed under the [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) to restrict the water supply to land or a building under section 373 of that Act.
+(9) *\[Repealed\]*
 
 1956 No 65 [s 69S](../1956/65-health-act-1956.md#DLM1410277)
 
 <details><summary>Amendment history</summary>
 
 - Section 25(2)(a): amended, on 31 August 2023, by [section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
-- Section 25(9): inserted, on 31 August 2023, by [section 236(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 25(9): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -924,13 +956,13 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 <a id="LMS905891"></a>
 
-#### 35A Water services entity or regional council may be required to warn users of domestic self-supply about contamination
+#### 35A Notice to warn users of domestic self-supply about contamination
 
 (1) This section applies if a medical officer of health or Taumata Arowai believes that a source of water for domestic self-supply is contaminated in a way that affects, or is likely to affect, that domestic self-supply.
 
-(2) The medical officer of health or Taumata Arowai may issue a notice to the water services entity responsible for the service area or to the regional council responsible for the area to which water is supplied from that source, or to both.
+(2) The medical officer of health or Taumata Arowai may issue a notice to any local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that is responsible for the area to which water is supplied from that source.
 
-(3) A water services entity or regional council that receives a notice under subsection (2) must—
+(3) A local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that receives a notice under subsection (2) must—
 
 - (a) ensure that an assessment is made as to whether any domestic self-supply is abstracting or otherwise receiving unsafe water from the source specified in the notice; and
 - (b) if that assessment so requires, take all practicable steps—
@@ -941,7 +973,7 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 <details><summary>Amendment history</summary>
 
-- Section 35A: inserted, on 31 August 2023, by [section 241](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/52-water-services-legislation-act-2023.md) of the Water Services Legislation Act 2023 (2023 No 52).
+- Section 35A: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -996,32 +1028,84 @@ A drinking water supplier may need to restrict or interrupt supply of drinking w
 
 <a id="LMS374719"></a>
 
-### Subpart 4 Consumer information
+### Subpart 4 Consumer complaints
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4 heading: amended, on 31 August 2023, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Subpart 4 heading: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
 <a id="LMS374716"></a>
 
-#### 38 Requirement for supplier to provide information to consumers
+#### 38 Requirement for supplier to provide information to consumers and have complaints process
 
 (1) A drinking water supplier must, in accordance with regulations that apply to the supplier,—
 
 - (a) provide any prescribed information to consumers; and
+- (b) establish, maintain, and administer a consumer complaints process; and
+- (c) report annually to Taumata Arowai on its consumer complaints process.
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
+
+(2) A drinking water supplier must ensure that complaints are dealt with—
+
+- (a) in accordance with its consumer complaints process; and
+- (b) in an efficient and effective manner.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 38 heading: amended, on 31 August 2023, by [section 165(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 38 heading: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 38(1)(b): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 38(1)(c): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 38(1)(b): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 - Section 38(1)(c): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 38(2): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 38(2): repealed, on 31 August 2023, by [section 165(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+
+</details>
+
+<a id="LMS938563"></a>
+
+#### 39 Review by Taumata Arowai
+
+(1) A drinking water consumer who is not satisfied with the outcome of a complaint under this subpart may, in the approved form, request Taumata Arowai to review the complaint.
+
+(2) Taumata Arowai must—
+
+- (a) investigate the drinking water supplier’s handling of the complaint; and
+- (b) take any action that Taumata Arowai considers necessary as a result of Taumata Arowai’s investigation findings.
+
+(3) Taumata Arowai may appoint a person to provide a dispute resolution process on its behalf for the purposes of subsection (2).
+
+(4) Taumata Arowai may, at its discretion, decide to take no action or, as the case may require, no further action on any complaint if, in the opinion of Taumata Arowai,—
+
+- (a) the length of time that has elapsed between the date when the subject matter of the complaint arose and the date when the complaint was made is such that an investigation of the complaint is no longer practicable or desirable; or
+- (b) the complaint is trivial, frivolous, or vexatious or is not made in good faith; or
+- (c) the person alleged to be aggrieved does not want action to be taken or, as the case may be, continued; or
+- (d) the complainant does not have sufficient personal interest in the subject matter of the complaint; or
+- (e) there is in all the circumstances an adequate remedy or right of appeal, other than the right to petition the House of Representatives or to make a complaint to an Ombudsman, that it would be reasonable for the aggrieved person to exercise.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+<a id="LMS938565"></a>
+
+#### 40 Taumata Arowai to monitor compliance with complaints process
+
+Taumata Arowai must—
+
+- (a) monitor compliance with this subpart; and
+- (b) have regard to the scale, complexity, and risk profile of a drinking water supplier when performing the functions in this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -1405,7 +1489,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 - (f) requirements relating to end-point treatment (*see* [section 28](#LMS374700)):
 - (g) to have a drinking water safety plan (*see* [section 30](#LMS374704)):
 - (h) to keep records (*see* [section 37](#LMS374714)):
-- (i) to provide information to consumers (*see* [section 38](#LMS374716)).
+- (i) to provide information to consumers and have a consumer complaints process (*see* [section 38](#LMS374716)).
 
 **Example**
 
@@ -1452,7 +1536,7 @@ A person who supplies drinking water at backcountry huts or isolated campsites i
 
 <details><summary>Amendment history</summary>
 
-- Section 57(1)(i): amended, on 31 August 2023, by [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 57(1)(i): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -3045,7 +3129,7 @@ An enforceable undertaking takes effect and becomes enforceable when the chief e
 
 In this subpart and in [section 205](#LMS374951),—
 
-**drinking water network** means a drinking water supply that is operated by, or whose operation or aspects of whose operation is supervised by, one of the following:
+**drinking water network** means a drinking water supply that is operated by, for, or on behalf of, or whose operation or aspects of whose operation are supervised by, one of the following:
 
 - (a) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
 - (b) a department:
@@ -3053,7 +3137,7 @@ In this subpart and in [section 205](#LMS374951),—
 
 **drinking water network operator** means—
 
-- (a) each of the following, to the extent that they operate a drinking water network or supervise its operation or aspects of its operation:
+- (a) each of the following entities (to the extent that a drinking water network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
   - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
   - (ii) a department:
   - (iii) the New Zealand Defence Force; and
@@ -3062,6 +3146,13 @@ In this subpart and in [section 205](#LMS374951),—
 **network operators** means drinking water network operators, stormwater network operators, and wastewater network operators
 
 **networks** means drinking water networks, stormwater networks, and wastewater networks.
+
+<details><summary>Amendment history</summary>
+
+- Section 140 **drinking water network**: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 140 **drinking water network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 <a id="LMS556286"></a>
 
@@ -3149,7 +3240,8 @@ Taumata Arowai must monitor and report in accordance with this subpart on the en
 
 - (a) environmental performance measures; and
 - (b) environmental performance targets; and
-- (c) for wastewater network operators, wastewater environmental performance standards and the requirements of wastewater network risk management plans.
+- (c) for wastewater network operators, wastewater environmental performance standards and the requirements of wastewater network risk management plans; and
+- (d) for stormwater network operators, stormwater environmental performance standards.
 
 (2) Network operators must—
 
@@ -3169,6 +3261,12 @@ Taumata Arowai must monitor and report in accordance with this subpart on the en
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 146(1)(d): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 <a id="LMS556290"></a>
 
@@ -3190,12 +3288,19 @@ Taumata Arowai must monitor and report in accordance with this subpart on the en
 
 #### 148 Further provisions relating to reporting
 
-(1) To avoid doubt, the reporting requirements in [sections 137](#LMS374849) and [141](#LMS556286) are in addition to the obligation to prepare, present, and publish an annual report under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
+(1) To avoid doubt, the reporting requirements in [sections 137](#LMS374849) and [147](#LMS556290) are in addition to the obligation to prepare, present, and publish an annual report under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
 
-(2) Taumata Arowai must give effect to the reporting duties in [sections 141](#LMS556286) and [147](#LMS556290) in a report that is—
+(2) Taumata Arowai must give effect to the reporting duties in [sections 137](#LMS374849) and [147](#LMS556290) in a report that is—
 
 - (a) separate from Taumata Arowai’s annual report; and
 - (b) published in accordance with [section 205](#LMS374951).
+
+<details><summary>Amendment history</summary>
+
+- Section 148(1): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 148(2): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 <a id="LMS374868"></a>
 
@@ -3439,7 +3544,7 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 | [185](#LMS374920) | Failure to comply with emergency directions |
 | [186](#LMS374922) | Breach of requirements relating to authorisations |
 | [187](#LMS374924) | Offences relating to planned events or unplanned supply of drinking water |
-| [188](#LMS374926) | Failure to provide consumers with prescribed information |
+| [188](#LMS374926) | Failure to advise consumers about, provide, and report on complaint process |
 | [192](#LMS374931) | Failure to comply with duty of due diligence |
 
 (2) The defendant has a defence if the defendant proves that—
@@ -3463,7 +3568,7 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 165(1): amended, on 31 August 2023, by [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 165(1): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -3515,7 +3620,7 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 | [172](#LMS374901) | Negligence in supply of unsafe drinking water |
 | [175](#LMS374904) | Negligence in failure to take immediate action when drinking water unsafe |
 | [177](#LMS374908) | Failure to provide sufficient quantity of drinking water |
-| [188](#LMS374926) | Failure to provide consumers with prescribed information |
+| [188](#LMS374926) | Failure to advise consumers about, provide, and report on complaint process |
 | [192](#LMS374931) | Failure to comply with duty of due diligence |
 
 (2) A volunteer acting in that capacity may not be charged with an offence to which this subsection applies.
@@ -3524,7 +3629,7 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 169(1): amended, on 31 August 2023, by [section 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 169(1): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -3816,24 +3921,27 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 - (a) for an individual, to a fine not exceeding $50,000:
 - (b) for a body corporate or an unincorporated body, to a fine not exceeding $200,000.
 
-### Offence relating to consumer information
+### Offence relating to consumer complaints
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 31 August 2023, by [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Heading: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
 <a id="LMS374926"></a>
 
-#### 188 Offence involving failure to provide consumers with prescribed information
+#### 188 Offence involving failure to advise consumers about, provide, and report on complaint process
 
 (1) A drinking water supplier commits an offence against this section if the supplier fails,—
 
 - (a) in accordance with regulations that apply to the supplier,—
   - (i) to comply with the duty under [section 38(1)(a)](#LMS374716) to provide consumers with prescribed information; or
+  - (ii) to comply with the duty under [section 38(1)(b)](#LMS374716) to establish, maintain, and administer a consumer complaints process; or
+  - (iii) to comply with the duty under [section 38(1)(c)](#LMS374716) to report annually to Taumata Arowai on its consumer complaints process; or
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
+- (b) to comply with the duty under [section 38(2)](#LMS374716) relating to consumer complaints.
 - (b) *\[Repealed\]*
 
 (2) A supplier who commits an offence against subsection (1) is liable on conviction,—
@@ -3843,9 +3951,12 @@ Despite anything in [section 162](#LMS374876) or [163](#LMS374877), the proceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 188 heading: replaced, on 31 August 2023, by [section 171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 188 heading: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 188(1)(a)(ii): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 188(1)(a)(iii): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 188(1)(a)(ii): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 - Section 188(1)(a)(iii): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 188(1)(b): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 188(1)(b): repealed, on 31 August 2023, by [section 171(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 
 </details>
@@ -4045,8 +4156,17 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (a) prescribing the information that drinking water suppliers, or classes of drinking water supplier, must provide to consumers, including—
   - (i) the legislative requirements that apply to a supplier’s drinking water supply; and
   - (ii) whether drinking water that is supplied by a supplier meets those legislative requirements; and
+  - (iii) how a consumer may make a complaint to a drinking water supplier; and
   - (iii) *\[Repealed\]*
   - (iv) the form in which information must be provided to consumers, and its frequency:
+- (b) prescribing requirements relating to consumer complaints that drinking water suppliers, or classes of drinking water supplier, must meet, including requirements for—
+  - (i) investigating consumer complaints; and
+  - (ii) the time frame for making decisions on consumer complaints; and
+  - (iii) notifying decisions on complaints, including any action that was taken to resolve the matters that gave rise to the complaint; and
+  - (iv) records that drinking water suppliers must keep about consumer complaints:
+- (c) prescribing requirements for annual reporting about consumer complaints to Taumata Arowai by drinking water suppliers, or classes of drinking water supplier, including—
+  - (i) the number of complaints that have been received; and
+  - (ii) the outcome of complaints, including any action taken:
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) prescribing matters relating to identity cards:
@@ -4078,7 +4198,10 @@ If a court finds a person guilty of an offence against this Act, the court may i
 
 <details><summary>Amendment history</summary>
 
+- Section 200(1)(a)(iii): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 200(1)(a)(iii): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
+- Section 200(1)(b): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 200(1)(c): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 200(1)(b): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 - Section 200(1)(c): repealed, on 31 August 2023, by [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) of the Water Services Economic Efficiency and Consumer Protection Act 2023 (2023 No 54).
 
@@ -4100,12 +4223,9 @@ If a court finds a person guilty of an offence against this Act, the court may i
 - (b) request, and have regard to, advice from Taumata Arowai on the proposed levy; and
 - (c) consult the persons listed in subsection (1) who will be affected by the levy.
 
-(2A) Before making a recommendation under subsection (1) during the period starting on 1 July 2024 and ending on 1 July 2026, the Minister must also consult the following as if they were levy payers:
+(2A) *\[Repealed\]*
 
-- (a) water services entities established under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act:
-- (b) their territorial authority owners (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act).
-
-(2B) Subsection (2A) and this subsection are repealed on 1 July 2026.
+(2B) *\[Repealed\]*
 
 (3) Regulations made under this section must—
 
@@ -4146,10 +4266,8 @@ Subsections (2A) & (2B) repealed on 1 July 2026 by subs. (2B)
 
 <details><summary>Amendment history</summary>
 
-- Section 201(2A): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
-- Section 201(2A): amended, on 23 August 2023, by [section 50(1)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855469) of the Water Services Entities Amendment Act 2023 (2023 No 44).
-- Section 201(2B): inserted, on 15 December 2022, by [section 237(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
-- Section 201(2B): amended, on 23 August 2023, by [section 50(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS855469) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 201(2A): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 201(2B): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 201(5): replaced, on 15 December 2022, by [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
 
 </details>
@@ -4285,11 +4403,15 @@ See section 2(1)(a) — section 206 brought into force.
 
 ## Part 5 Amendments to Local Government Act 2002
 
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
 <a id="LMS374955"></a>
 
 #### 207 Amendments to Local Government Act 2002
-
-This Part amends the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 OIC SL 2021/354 2021-11-15
 
@@ -4297,199 +4419,85 @@ OIC SL 2021/354 2021-11-15
 
 See section 2(1)(a) — section 207 brought into force.
 
+<details><summary>Amendment history</summary>
+
+- Section 207: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="LMS374982"></a>
 
 #### 208 Subpart 1 of Part 7 replaced
 
-In Part 7, replace [subpart 1](../2002/84-local-government-act-2002.md#DLM172911) with:
+<details><summary>Amendment history</summary>
 
-> ### Subpart 1 Specific obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water
->
-> #### 124 Interpretation
->
-> In this Part,—
->
-> **assessment**,—
->
-> - (a) in relation to drinking water,—
->   - (i) means an assessment of drinking water services available to communities in the district of the territorial authority, including private and community-owned or community-operated drinking water supplies; but
->   - (ii) does not include assessments in relation to domestic self-suppliers; and
-> - (b) in relation to wastewater and other sanitary services,—
->   - (i) means an assessment of wastewater services and other sanitary services available to communities in the district of the territorial authority; but
->   - (ii) does not include assessments in relation to individual properties
->
-> **domestic self-supplier** has the meaning given in section 10 of the Water Services Act 2021
->
-> **drinking water** has the meaning given in section 6 of the Water Services Act 2021
->
-> **drinking water services** means the supply of drinking water to communities to the point of supply of each dwelling house and commercial premise to which drinking water is supplied
->
-> **local government organisation** means a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation, that provides water services
->
-> **point of supply** has the meaning given in section 13 of the Water Services Act 2021
->
-> **sanitary services** has the same meaning as sanitary works in section 25(1)(a), (b), (d), (h), and (i) of the Health Act 1956
->
-> **sufficient quantity**, in relation to the drinking water supplied to a point of supply, has the meaning given in section 25 of the Water Services Act 2021
->
-> **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established under section 8 of the Taumata Arowai–the Water Services Regulator Act 2020
->
-> **wastewater services** means sewerage, treatment and disposal of sewage, and stormwater drainage.
->
-> #### 125 Requirement to assess drinking water services
->
-> (1) A territorial authority must inform itself about the access that each community in its district has to drinking water services by undertaking an assessment of drinking water services in accordance with this section.
->
-> (2) An assessment of drinking water services must—
->
-> - (a) identify each community that receives a drinking water service; and
-> - (b) describe the nature of existing drinking water services to the community; and
-> - (c) describe the characteristics of the community; and
-> - (d) assess the extent to which the community is currently receiving, and will continue to receive, a sufficient quantity of drinking water, including a consideration of—
->   - (i) the community’s existing access to drinking water services; and
->   - (ii) any reasonably foreseeable risks to the community’s access to drinking water services in the future; and
->   - (iii) the current and estimated future demands for drinking water services within the community; and
-> - (e) describe the safety and quality of drinking water currently being supplied to the community, using information collected and made available by Taumata Arowai and any other organisations that the territorial authority considers relevant; and
-> - (f) identify and assess any other public health risks relating to the drinking water services supplied to the community; and
-> - (g) include an assessment of wastewater and sanitary services in accordance with section 128; and
-> - (h) based on the assessment under paragraphs (b) to (g),—
->   - (i) assess the consequences if the community loses access to drinking water services in the future, or is provided with drinking water services that are deficient in any way, including the implications for that community’s public health; and
->   - (ii) outline a plan to provide for the community’s ongoing access to drinking water services.
->
-> (3) A territorial authority must conduct an assessment of drinking water services under subsection (2)—
->
-> - (a) at least once every 3 years, which may be carried out when other assessments are carried out or at different times; or
-> - (b) at an earlier date than required by paragraph (a), if the territorial authority is made aware of concerns about the access that a community has to drinking water services.
->
-> (4) A territorial authority must provide opportunities for any person to alert the territorial authority at any time to concerns about a community’s access to drinking water services.
->
-> (5) For the purposes of this section,—
->
-> - (a) references to assessments include—
->   - (i) assessing a service for the first time; and
->   - (ii) reviewing and updating an existing assessment:
-> - (b) the scope of each assessment must include—
->   - (i) communities that receive drinking water services from the territorial authority or other local government organisation; and
->   - (ii) communities that do not receive drinking water services from the territorial authority or other local government organisation; and
->   - (iii) all types of water supply arrangements, including communities (and households within those communities) that do not receive drinking water services supplied by network reticulation:
-> - (c) territorial authorities need not consider within an assessment drinking water services that are owned or operated by the Crown:
-> - (d) an assessment may be carried out by the territorial authority, or undertaken on its behalf (whether in whole or in part) by another appropriate organisation, including an iwi or Māori organisation.
->
-> #### 126 Requirements following assessment of community drinking water service
->
-> (1) On completion of an assessment of a community drinking water service, a territorial authority must—
->
-> - (a) make the assessment available to the public on an Internet site maintained by or on behalf of the territorial authority; and
-> - (b) provide Taumata Arowai with a copy of the assessment in electronic form.
->
-> (2) A territorial authority must also notify Taumata Arowai about—
->
-> - (a) any suppliers of drinking water services that are, or appear to be, failing to meet the supplier’s statutory obligations or are at risk of doing so; and
-> - (b) any other matters of concern arising from the assessment, including potential risks to communities affected by the assessment that relate to—
->   - (i) any absence of, or deficiency in, a drinking water service; or
->   - (ii) a drinking water supplier that is at risk of ceasing to provide a service.
->
-> (3) A territorial authority must also consider the findings and implications of the assessment in relation to—
->
-> - (a) the territorial authority’s current and future infrastructure strategy and long-term plan; and
-> - (b) the territorial authority’s district plan prepared under the Resource Management Act 1991; and
-> - (c) the territorial authority’s broader duty to improve, promote, and protect public health within its district in accordance with section 23 of the Health Act 1956.
->
-> #### 127 Duty to ensure communities have access to drinking water if existing suppliers facing significant problems
->
-> (1) Subsection (2) applies if—
->
-> - (a) a territorial authority’s or Taumata Arowai’s assessment of a drinking water supply is that the supplier (not being the territorial authority) is facing a significant problem or potential problem with any of its drinking water services, and the territorial authority has notified Taumata Arowai of those concerns and discussed them with Taumata Arowai; or
-> - (b) Taumata Arowai requires the territorial authority to take action under subsection (2).
->
-> (2) If this subsection applies, a territorial authority must—
->
-> - (a) work collaboratively with the supplier, the consumers of the supply, and Taumata Arowai to identify, as the circumstances allow and within a time frame determined by Taumata Arowai, 1 or more of the following:
->   - (i) an immediate solution to the problem:
->   - (ii) a temporary solution to the problem:
->   - (iii) a long-term, permanent solution to the problem; and
-> - (b) ensure that drinking water is provided to the affected consumers, on a temporary or permanent basis, if—
->   - (i) the supplier is unable to continue to provide a service that meets the statutory requirements; and
->   - (ii) an alternative solution is not readily available, or cannot be agreed by the parties involved within the time frame determined by Taumata Arowai.
->
-> (3) For the purposes of this section,—
->
-> - (a) a **significant problem or potential problem** includes where—
->   - (i) a drinking water supplier has persistently failed to comply with legislative requirements; or
->   - (ii) there is a serious risk to public health relating to the drinking water services provided by a drinking water supplier; or
->   - (iii) a drinking water supplier has ceased to operate a drinking water service, or is, in Taumata Arowai’s opinion, at significant risk of ceasing to operate a service:
-> - (b) if a territorial authority is obliged to ensure access to drinking water, the territorial authority may consider a range of options to fulfil its obligation, including—
->   - (i) taking over the management and operations of the drinking water service, on a temporary or permanent basis:
->   - (ii) ensuring drinking water continues to be provided through alternative supply arrangements:
-> - (c) nothing in paragraph (b) obliges a territorial authority to provide the supply via a reticulated network:
-> - (d) if a territorial authority takes over the management and operations of a drinking water service on a permanent basis, the territorial authority, Taumata Arowai, the former supplier, and (if relevant) the affected consumers must work together to determine how to deal with—
->   - (i) any assets and liabilities that may relate to the service; and
->   - (ii) any legal or other issues that may affect the territorial authority’s ability to manage and operate the service, such as access to the land on, or beneath which, assets are situated; and
->   - (iii) how the territorial authority might be compensated for the costs incurred in taking over responsibility for the service:
-> - (e) a territorial authority may charge for any drinking water services that are provided to affected consumers, and may recover its costs from the previous supplier, but, when making decisions about future charges and funding arrangements, the territorial authority must—
->   - (i) take reasonable steps to ascertain and consider the financial circumstances facing the affected consumers; and
->   - (ii) consider the range of funding sources provided for in its revenue and financing policy, including the potential use of general rates; and
->   - (iii) on request, demonstrate that it has considered those factors.
->
-> (4) *See also* subpart 12 of Part 2 of the Water Services Act 2021 (statutory management and transfer of operations).
->
-> #### 128 Requirement to assess wastewater and other sanitary services
->
-> (1) A territorial authority must assess the provision within its district of—
->
-> - (a) wastewater services; and
-> - (b) other sanitary services.
->
-> (2) The purpose of an assessment under subsection (1) is to assess, from a public health perspective, the adequacy of wastewater services and other sanitary services available to communities within a territorial authority’s district, in light of—
->
-> - (a) the health risks to communities arising from any absence of, or deficiency in, the services; and
-> - (b) the quality of the services currently available to communities within the district; and
-> - (c) the current and estimated future demands for any of those services; and
-> - (d) the actual or potential consequences of stormwater and sewage discharges within the district.
->
-> (3) One type of service may be assessed in conjunction with another type of service.
+- Section 208: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS506243"></a>
 
 #### 209 Section 130 amended (Obligation to maintain water services)
 
-In [section 130(3)(d)(ii)](../2002/84-local-government-act-2002.md#DLM172933), replace “section 69S of the Health Act 1956” with “section 25 of the Water Services Act 2021”.
+<details><summary>Amendment history</summary>
+
+- Section 209: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS374983"></a>
 
 #### 210 Section 131 amended (Power to close down or transfer small water services)
 
-In [section 131(2)(b) and (c)(i)](../2002/84-local-government-act-2002.md#DLM172935), replace “; and”, with “or Taumata Arowai; and”.
+<details><summary>Amendment history</summary>
+
+- Section 210: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS556297"></a>
 
 #### 211 Section 146 amended (Specific bylaw-making powers of territorial authorities)
 
-In [section 146](../2002/84-local-government-act-2002.md#DLM172979), insert as subsections (2) and (3):
+<details><summary>Amendment history</summary>
 
-> (2) If a territorial authority makes bylaws under section 145 or subsection (1) regulating a wastewater network, as defined in section 5 of the Water Services Act 2021, the bylaws must give effect to any wastewater environmental performance standards made under section 138 of that Act.
->
-> (3) Subsection (2) applies to bylaws made on and after the commencement of section 211 of the Water Services Act 2021.
+- Section 211: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS374986"></a>
 
 #### 212 Schedule 1AA amended
 
-In Schedule 1AA, after [Part 4](../2002/84-local-government-act-2002.md#LMS485922), insert:
+<details><summary>Amendment history</summary>
 
-> ## Part 5 Provisions relating to Water Services Act 2021
->
-> #### 23 Requirements in subpart 1 of Part 7
->
-> Despite section 125(3), every territorial authority must complete an assessment of drinking water services in accordance with section 125 by 1 July 2026.
+- Section 212: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS374987"></a>
 
 #### 213 Schedule 10 amended
 
-In Schedule 10, replace [clause 6(a)](../2002/84-local-government-act-2002.md#DLM3419215) with:
+<details><summary>Amendment history</summary>
 
-> - (a) assessment of drinking water, wastewater, and other sanitary services under sections 125 and 128:
+- Section 213: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS374999"></a>
 
@@ -5079,6 +5087,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
