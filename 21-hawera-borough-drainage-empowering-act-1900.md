@@ -2,22 +2,26 @@
 title: "Hawera Borough Drainage Empowering Act 1900"
 work: "act/local/1900/21"
 number: "1900 No 21"
-assent: "1900-10-20"
+assent: "1900-10-19"
 ---
 
 <a id="DLM27635"></a>
 
 # Hawera Borough Drainage Empowering Act 1900
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/local/1900/21/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 17 February 2024
 
 **Assent:** 20 October 1900
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+<details><summary>Amendment history</summary>
+
+- Hawera Borough Drainage Empowering Act 1900: repealed, on 17 February 2024, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 An Act to confer drainage-powers upon the Mayor, Councillors, and Burgesses of the Borough of Hawera.
 
@@ -247,7 +251,7 @@ The Council may refuse to admit into any public drain or covered watercourse any
 
 <details><summary>Amendment history</summary>
 
-- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -342,18 +346,18 @@ This Act shall not be construed to divert or deprive the Corporation or the Coun
 
 The provisions of sections 83, 84, and 85 of the Public Works Act 1894, shall extend and apply to any case in which any compensation may become payable by the Corporation in respect of any land, situate within or without the borough, taken by it for any purpose in connection with drainage or sanitation, or in respect of any damage done by reason of the construction or use of any work, either within or without the city, constructed by it for any such purpose, the Corporation being deemed substituted for the Minister, the Governor, and the Government respectively, and the provisoes at the end of sections 83 and 86 being omitted.
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Hawera Borough Drainage Empowering Act 1900. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a consolidation of the Hawera Borough Drainage Empowering Act 1900 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
