@@ -10,9 +10,9 @@ gazetted: "2014-03-20"
 
 # Local Government (Financial Reporting and Prudence) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/76-local-government-financial-reporting-and-prudence-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/76/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 Jerry Mateparae, Governor-General
 
@@ -493,7 +493,7 @@ Subject to [clause 2](#DLM5994343), [Part 1](#DLM5994307)—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 Part 2: revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -501,63 +501,49 @@ Subject to [clause 2](#DLM5994343), [Part 1](#DLM5994307)—
 
 #### 4 Information about core assets to be disclosed in financial statements in annual report
 
-(1) This clause applies to the disclosures of information required by [regulation 6(3)](#DLM5994309) in respect of the assets referred to in regulation 6(2)(a) to (c).
-
-(2) Those disclosures must be included in a local authority’s annual report if the local authority continues to own the assets concerned for the full financial year covered by that report.
-
-(3) Those disclosures need not be included in a local authority’s annual report for the financial year in which the assets concerned are transferred to a water services entity if those assets are transferred at any time other than on the last day of that financial year.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 4: revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS884266"></a>
 
 #### 5 Funding impact statements
 
-(1) This clause applies to a local authority affected by the transfer of water services to a water services entity.
-
-(2) The local authority is not required to disclose the costs and revenues associated with that transfer in a funding impact statement prepared under these regulations (*see* [regulation 7(1) to (5)](#DLM5994310)).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 5: revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS884267"></a>
 
 #### 6 Balanced budget benchmark
 
-For the purposes of [regulation 19](#DLM5994324), revenue and operating expenses exclude any amount (for example, any amount of revenue) relating to the transfer—
-
-- (a) of assets, liabilities, or other matters; and
-- (b) from a local authority to a water services entity; and
-- (c) for the purposes of establishing a water services entity.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 6: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 6: revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS884268"></a>
 
 #### 7 Chatham Islands Council not subject to specified clauses
 
-The following clauses of this schedule do not apply to the Chatham Islands Council:
-
-- (a) [clause 4](#LMS884265) (information about core assets to be disclosed in financial statements in annual report):
-- (b) [clause 5](#LMS884266) (funding impact statements):
-- (c) [clause 6](#LMS884267) (balanced budget benchmark).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7: inserted, on 23 August 2023, by [section 41(2)](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855463) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 1 clause 7: revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5994345"></a>
 
@@ -915,11 +901,11 @@ The council is required to include this statement in its annual plan in accordan
 
 (2) The council meets the balanced budget benchmark if its revenue equals or is greater than its operating expenses.
 
-(3) However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 note 3(3): inserted, on 23 August 2023, by [section 42](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855464) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 4 note 3(3): revoked, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -1012,8 +998,6 @@ The council meets this benchmark if its revenue equals or is greater than its op
 
 ![Graph of Balanced budget benchmark](76-local-government-financial-reporting-and-prudence-regulations-2014/localschsch3g4v1.jpg)
 
-However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
-
 <a id="DLM5941581"></a>
 
 ###### **Essential services benchmark**
@@ -1062,7 +1046,7 @@ The council meets the operations control benchmark if its actual net cash flow f
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: amended, on 23 August 2023, by [section 43](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855465) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 5: amended, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -1133,8 +1117,6 @@ The council meets the balanced budget benchmark if its planned revenue equals or
 
 ![Graph of Balanced budget benchmark](76-local-government-financial-reporting-and-prudence-regulations-2014/localschsch6g4v2.jpg)
 
-However, the balanced budget benchmark (*see* [regulation 19](#DLM5994324)) is subject to [clause 6](#LMS884267) of Schedule 1 (which relates to the transfer of assets, liabilities, or other matters from a local authority to a water services entity).
-
 <a id="DLM5941604"></a>
 
 ###### **Essential services benchmark**
@@ -1163,7 +1145,7 @@ Because Statistics New Zealand projects the council's population will grow \[*as
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: amended, on 23 August 2023, by [section 44](../../../act/public/2023/44-water-services-entities-amendment-act-2023.md#LMS855466) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Schedule 6: amended, on 17 February 2024, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -1190,6 +1172,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
