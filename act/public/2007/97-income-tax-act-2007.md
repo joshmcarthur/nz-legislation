@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 1 November 2007
 
@@ -113484,7 +113484,7 @@ In this Act, unless the context requires otherwise,—
   - (vii) Auckland Transport (as established by [section 38](../2009/32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009):
   - (viii) other than for the purposes of [section CW 39(4)](#DLM1513263) (Local authorities), Auckland Regional Holdings as established by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) of the Local Government (Auckland) Amendment Act 2004:
   - (ix) the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of [section 6(1)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002:
-  - (ixa) the Funding Agency as defined in [section 173B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 while it is a subsidiary of 1 or more water services entities (as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of that Act):
+  - (ixa) *\[Repealed\]*
   - (x) the Auckland Council Independent Maori Statutory Board established by [section 81](../2009/32-local-government-auckland-council-act-2009.md#DLM3338663) of the Local Government (Auckland Council) Act 2009
 
 **logbook term** is defined in [section DE 8](#DLM1513871) (Logbook term)
@@ -117117,7 +117117,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **loan** paragraph (c): repealed, on 1 April 2014, by [section 127(18)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
-- Section YA 1 **local authority** paragraph (b)(ixa): inserted, on 23 August 2023, by [section 35](../2023/44-water-services-entities-amendment-act-2023.md#LMS855416) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section YA 1 **local authority** paragraph (b)(ixa): repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **look-through company**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(24)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through company** paragraph (eb): replaced, on 29 March 2018 (with effect on 1 April 2017), by [section 243(45)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -123282,7 +123282,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 - (1) The first requirement is that the rules are the same, though modified as necessary, as the rules for KiwiSaver schemes set out in—
   - (a) [sections 101G](../2006/40-kiwisaver-act-2006.md#DLM1233489) and [127](../2006/40-kiwisaver-act-2006.md#DLM379139) of the KiwiSaver Act 2006; and
-  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1), (2), (4), (5), and (6)](../2006/40-kiwisaver-act-2006.md#DLM378380), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM378828), [12B](../2006/40-kiwisaver-act-2006.md#LMS333528), and [17](../2006/40-kiwisaver-act-2006.md#DLM378848) of that Act.
+  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1), (2), (4), (5), and (6)](../2006/40-kiwisaver-act-2006.md#DLM379491), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), [12B](../2006/40-kiwisaver-act-2006.md#LMS333528), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of that Act.
 
 **Withdrawals**
 
@@ -140709,11 +140709,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977)
-
-Water Services Entities Amendment Act 2023 (2023 No 44): [section 35](../2023/44-water-services-entities-amendment-act-2023.md#LMS855416)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845908) (SL 2023/134)
 
