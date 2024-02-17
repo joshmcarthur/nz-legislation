@@ -9,11 +9,19 @@ assent: "2023-07-06"
 
 # Deposit Takers Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2023-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/35-deposit-takers-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/35-deposit-takers-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/35-deposit-takers-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/35/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 February 2024
 
 **Assent:** 6 July 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Reserve Bank of New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,11 +35,21 @@ This Act is the Deposit Takers Act 2023.
 
 #### 2 Commencement
 
-(1) [Subpart 2](#LMS469475) of Part 3, [sections 238 to 244](#LMS501298), [subpart 7](#LMS501296) of Part 6, and [subpart 5](#LMS469481) of Part 8 come into force on the day after the date of Royal assent.
+(1) [Subpart 2](#LMS469475) of Part 3, [sections 238 to 244](#LMS501298), [subpart 7](#LMS501296) of Part 6, and [subpart 5](#LMS469481) of Part 8 come into force on 7 July 2023.
 
 (2) The rest of this Act comes into force on a date or dates set by Order in Council.
 
-(3) Any part of the Act that has not come into force by the sixth anniversary of Royal assent comes into force then.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Provisions commenced by Order in Council** |  |  |
+| **Provisions** | **Commencement date** | **Order in Council** |
+| [Part 1](#LMS469467), other than section 8; [section 8](#LMS469465) (but only for the purpose of giving effect to [clauses 7](#LMS682611) and [22](#LMS840631) of Schedule 1); [sections 98 to 100](#LMS475521); [subpart 9](#LMS524083) of Part 4; [subpart 4](#LMS472215) of Part 5; [subpart 6](#LMS497567) of Part 5; [sections 190](#LMS500959), [191](#LMS500963), and [195](#LMS501260); [subparts 3](#LMS475952) and [4](#LMS496741) of Part 8; [sections 474](#LMS499943), [475](#LMS499944), and [479(3)](#LMS489275); [section 495(1)](#LMS469483) (but only for the purpose of giving effect to items relating to new section 49(2)(d) of the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) and new section 31(3)(ea) of the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882)) | 1 April 2025 | [Clause 2(1)](../../../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md#LMS1013635) of the Deposit Takers Act Commencement Order 2025 |
+| [Section 8](#LMS469465) (but only for the purpose of giving effect to [clauses 1 to 6](#LMS681876), [15](#LMS817892), and [17](#LMS502752) of Schedule 1); [subparts 2](#LMS475626), [3](#LMS580621), and [5](#LMS497897) of Part 5; [sections 192 to 194](#LMS501489); [subparts 2 to 5](#LMS501281) of Part 6; [sections 235 to 237](#LMS501297); [subparts 8 to 10](#LMS506255) of Part 6; [sections 484](#LMS505011), [487](#LMS510200), [490 to 492](#LMS706993), and [494](#LMS507795); [section 495](#LMS469483) (but only for the purpose of giving effect to items relating to new section 286(1)(j) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); new section 248(2A) of the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976); and [Financial Markets Conduct Regulation 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)) | 1 July 2025 | [Clause 2(2)](../../../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md#LMS1013635) of the Deposit Takers Act Commencement Order 2025 |
+| *This note is not part of the Act.* |  |  |
+
+(3) Any part of the Act that has not come into force by 6 July 2029 comes into force then.
 
 (4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -44,6 +62,13 @@ This Act is the Deposit Takers Act 2023.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): editorial change made by the PCO, on 21 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 2(3): editorial change made by the PCO, on 21 May 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(m)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS469467"></a>
 
@@ -7614,6 +7639,8 @@ The following are repealed:
 
 [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
 
+Excluding ss 479(3) & 484.
+
 <a id="LMS489275"></a>
 
 #### 479 Section 10 amended (Bank’s functions)
@@ -7627,6 +7654,12 @@ The following are repealed:
 (3) After [section 10(1)(b)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287018), insert:
 
 > - (ba) to manage and administer the depositor compensation scheme under the Deposit Takers Act 2023, including doing the things set out in section 195 of that Act:
+
+OIC SL 2025/2 2025-04-01
+
+[Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
+
+Section 479(3) only. Brought into force by clause 2(1)(n) SL 2025/2
 
 <a id="LMS537241"></a>
 
@@ -7680,6 +7713,12 @@ After [section 240(1)(n)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS
 
 > - (na) the financial statements of the depositor compensation fund, and the statement of responsibility and audit report for those statements, required under subpart 9 of Part 6 of the Deposit Takers Act 2023; and
 
+OIC SL 2025/2 2025-07-01
+
+[Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
+
+Section 484 brought into force by clause 2(2)(n) SL 2025/2
+
 ### Amendments to Financial Markets Conduct Act 2013
 
 <a id="LMS495511"></a>
@@ -7694,6 +7733,8 @@ After [section 240(1)(n)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS
 
 [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
+Excluding s 487.
+
 <a id="LMS495522"></a>
 
 #### 486 Section 6 amended (Interpretation)
@@ -7707,6 +7748,12 @@ In [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590), 
 #### 487 Section 22 amended (False or misleading representations)
 
 In [section 22(h)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090952), after “the Consumer Guarantees Act 1993”, insert “or Part 6 of the Deposit Takers Act 2023”.
+
+OIC SL 2025/2 2025-07-01
+
+[Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
+
+Section 487 brought into force by clause 2(2)(o) SL 2025/2
 
 <a id="LMS495515"></a>
 
@@ -7733,9 +7780,11 @@ In [Schedule 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4092365), re
 
 [Sections 490 to 492](#LMS706993) amend the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
-2029-07-06
+OIC SL 2025/2 2025-07-01
 
 [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+
+date updated to 1 July 2025, sections 490 to 492 brought into force by clause 2(2)(p) SL 2025/2
 
 <a id="LMS706993"></a>
 
@@ -7794,9 +7843,11 @@ After [section 27(2)(c)(iii)](../1989/44-public-finance-act-1989.md#DLM162017), 
 
 [Section 494](#LMS507795) amends the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
 
-2029-07-06
+OIC 2025/2 2025-07-01
 
 [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
+
+date updated Section 494 brought into force by clause 2(2)(q) SL 2025/2
 
 <a id="LMS507795"></a>
 
@@ -7818,9 +7869,39 @@ After [section 27(2)(c)(iii)](../1989/44-public-finance-act-1989.md#DLM162017), 
 
 (2) Amend the secondary legislation specified in [Part 2](#LMS609247) of Schedule 3 as set out in that Part.
 
+OIC SL 2025/2 2025-04-01
+
+[Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
+
+item relating to new section 49(2)(d) only (in Schedule 3 Consequential amendments) refer to clause 2(1)(o) and (q)(i) SL 2025/2
+
+OIC SL 2025/2 2025-04-01
+
+[Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882)
+
+item relating to new section 31(3)(ea) only (in Schedule 3 Consequential amendments) refer to clause 2(1)(o) and (q)(ii) SL 2025/2
+
+OIC SL 2025/2 2025-07-01
+
+[Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+
+Item relating to new section 286(1)(j) only (in Schedule 3 Consequential amendments) refer to clause 2(2)(r) and (t)(i) SL 2025/2
+
+OIC SL 2025/2 2025-07-01
+
+[Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
+
+item relating to new section 248(2A) only (in Schedule 3 Consequential amendments) refer to clause 2(2)(r) and (t)(ii) of SL 2025/2
+
 2029-07-06
 
-[Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) [Community Trusts Act 1999](../1999/54-community-trusts-act-1999.md#DLM25281) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904) [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Insolvency (Cross-border) Act 2006](../2006/57-insolvency-cross-border-act-2006.md#DLM389626) [Insurance Intermediaries Act 1994](../1994/41-insurance-intermediaries-act-1994.md#DLM331828) [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) [Local Government Borrowing Act 2011](../2011/77-local-government-borrowing-act-2011.md#DLM3620700) [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695) [Masterton Trust Lands Act 2003](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86633) [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) [Prisoners’ and Victims’ Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882) [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807) [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) [Westpac New Zealand Act 2011](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM3389200) [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](../../../secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52465) [Commodity Levies (Meat) Order 2021](../../../secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md#LMS553250) [Companies Act 1993 Liquidation Regulations 1994](../../../secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md#DLM191647) [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743) [Deer Industry New Zealand Regulations 2004](../../../secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289175) [Electronic Identity Verification Regulations 2013](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025539) [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) [Financial Service Providers (Registration) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md#LMS252643) [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md#DLM981325) [Lawyers and Conveyancers Act (Trust Account) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387281) [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) [Securities Transfer (Approval of Austraclear New Zealand Electronic Registries Interface System) Order 2010](../../../secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md#DLM2643300) [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96209)
+[Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) [Community Trusts Act 1999](../1999/54-community-trusts-act-1999.md#DLM25281) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904) [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Insolvency (Cross-border) Act 2006](../2006/57-insolvency-cross-border-act-2006.md#DLM389626) [Insurance Intermediaries Act 1994](../1994/41-insurance-intermediaries-act-1994.md#DLM331828) [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) [Local Government Borrowing Act 2011](../2011/77-local-government-borrowing-act-2011.md#DLM3620700) [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695) [Masterton Trust Lands Act 2003](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86633) [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) [Prisoners’ and Victims’ Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882) [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807) [Water Services Entities Act 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) [Westpac New Zealand Act 2011](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM3389200) [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](../../../secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52465) [Commodity Levies (Meat) Order 2021](../../../secondary-legislation/pco-drafted/2021/336-commodity-levies-meat-order-2021.md#LMS553250) [Companies Act 1993 Liquidation Regulations 1994](../../../secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md#DLM191647) [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md#DLM277743) [Deer Industry New Zealand Regulations 2004](../../../secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289175) [Electronic Identity Verification Regulations 2013](../../../secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md#DLM5025539) [Financial Service Providers (Registration) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md#LMS252643) [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md#DLM981325) [Lawyers and Conveyancers Act (Trust Account) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387281) [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) [Securities Transfer (Approval of Austraclear New Zealand Electronic Registries Interface System) Order 2010](../../../secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md#DLM2643300) [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96209)
+
+OIC 2025/2 2025-07-01
+
+[Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)
+
+Date updated item relating to Financial Markets Conduct Regulations 2024 refer to clause 2(2)(r) and (t)(iii) of SL 2025/2
 
 <a id="LMS469488"></a>
 
@@ -9547,12 +9628,6 @@ In [section 2](../1983/143-wages-protection-act-1983.md#DLM74813), replace the d
 > - (a) means a licensed deposit taker (within the meaning of section 6 of the Deposit Takers Act 2023); and
 > - (b) includes the Reserve Bank of New Zealand
 
-<a id="LMS839830"></a>
-
-#### Water Services Entities Act 2022 (2022 No 77)
-
-In [section 170(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md), replace “registered bank” with “licensed deposit taker”.
-
 <a id="LMS469577"></a>
 
 #### Westpac New Zealand Act 2011 (2011 No 1 (P))
@@ -9560,6 +9635,12 @@ In [section 170(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/bl
 In [section 4(1)](../../private/2011/1-westpac-new-zealand-act-2011.md#DLM3389214), replace the definition of **Minister** with:
 
 > **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the Deposit Takers Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 <a id="LMS609247"></a>
 
@@ -9694,20 +9775,22 @@ In [regulation 221(4)](../../../secondary-legislation/pco-drafted/2018/202-socia
 
 In [regulation 221(4)(a)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96796), replace “joint bank account” with “joint account”.
 
-**Legislative history**
+**Notes**
 
-2022-09-22 Introduction (Bill 162–1)
+### 1 General
 
-2022-09-27 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Deposit Takers Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-04-11 Reported from Finance and Expenditure Committee (Bill 162–2)
+### 2 Legal status
 
-2023-06-06 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-06-27 Committee of the whole House (Bill 162–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-06-29 Third reading
+### 3 Editorial and format changes
 
-2023-07-06 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Reserve Bank of New Zealand.
+### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
