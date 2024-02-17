@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Taumata Arowai–the Water Services Regulator Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 6 August 2020
 
@@ -92,23 +92,35 @@ In this Act, unless the context otherwise requires,—
 
 **drinking water supplier** has the meaning given by [section 8](../2021/36-water-services-act-2021.md#LMS374663) of the Water Services Act 2021
 
+**green water services infrastructure**—
+
+- (a) means a natural or semi-natural area, feature, or process that mimics natural areas, features, or processes that are planned or managed to provide water services; and
+- (b) includes an engineered system that is an area, feature, or process that complies with paragraph (a)
+
 **Māori Advisory Group** means the Māori Advisory Group established by [section 14](#LMS294390)
+
+**overland flow path** means any flow path taken by stormwater on the surface of land
 
 **premises** and **residential premises** have the meanings given in [section 2](../1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986
 
 **responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**stormwater network** means the infrastructure and processes that—
+**stormwater network**—
 
-- (a) are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
-- (b) are operated by, for, or on behalf of one of the following:
-  - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
-  - (ii) a department:
-  - (iii) the New Zealand Defence Force
+- (a) means the infrastructure and processes that—
+  - (i) are used to collect, treat, drain, store, reuse, or discharge stormwater in an urban area; and
+  - (ii) are operated by, for, or on behalf of one of the following:
+    - (A) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
+    - (B) a department:
+    - (C) the New Zealand Defence Force; and
+- (b) includes—
+  - (i) an overland flow path:
+  - (ii) green water services infrastructure that delivers stormwater services:
+  - (iii) watercourses that are part of, or related to, the infrastructure described in paragraph (a)(i)
 
 **stormwater network operator** means—
 
-- (a) each of the following, to the extent that they operate a stormwater network or supervise its operation or aspects of its operation:
+- (a) each of the following entities (to the extent that a stormwater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
   - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
   - (ii) a department listed in [Part 1](40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
   - (iii) the New Zealand Defence Force; and
@@ -136,7 +148,7 @@ In this Act, unless the context otherwise requires,—
 
 **wastewater network operator** means—
 
-- (a) each of the following, to the extent that they operate a wastewater network or supervise its operation or aspects of its operation:
+- (a) each of the following entities (to the extent that a wastewater network is operated, or its operation or aspects of its operation are supervised, by, for, or on behalf of the entity):
   - (i) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
   - (ii) a department listed in [Part 1](40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
   - (iii) the New Zealand Defence Force; and
@@ -146,7 +158,11 @@ In this Act, unless the context otherwise requires,—
 **water**—
 
 - (a) has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; but
-- (b) includes water in any form while in any pipe, tank, or cistern.
+- (b) includes water in any form while in any pipe, tank, or cistern
+
+**water services** means services relating to water supply, wastewater, and stormwater
+
+**watercourse** means a watercourse that is part of, or related to, the drainage or discharge of stormwater in an urban area.
 
 <details><summary>Amendment history</summary>
 
@@ -155,12 +171,18 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **drinking water**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **drinking water network**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **drinking water supplier**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
-- Section 4 **stormwater network**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **green water services infrastructure**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **overland flow path**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **stormwater network**: replaced, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 4 **stormwater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **stormwater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 4 **Te Mana o te Wai**: replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Section 4 **wastewater network**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 4 **wastewater network operator**: replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 4 **wastewater network operator** paragraph (a): amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 4 **water**: inserted, on 23 August 2023, by [section 46(2)](../2023/44-water-services-entities-amendment-act-2023.md#LMS871550) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 4 **water services**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 4 **watercourse**: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -589,6 +611,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
