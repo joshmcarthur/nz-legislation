@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 22 July 1991
 
@@ -10063,6 +10063,11 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - (a) must not grant the consent contrary to a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of that Act; and
 - (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the wastewater environmental performance standard.
 
+(2E) When considering a resource consent application that relates to a stormwater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021, a consent authority—
+
+- (a) must not grant the consent contrary to a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of that Act; and
+- (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the stormwater environmental performance standard.
+
 (3) A consent authority must not,—
 
 - (a) when considering an application, have regard to—
@@ -10100,6 +10105,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(2B): amended, on 4 September 2013, by [section 17](../2013/63-resource-management-amendment-act-2013.md#DLM5463521) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2D): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 104(2E): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -10515,7 +10521,8 @@ the inclusion of that condition is the most efficient and effective means of pre
 - (b) the condition is directly connected to 1 or more of the following:
   - (i) an adverse effect of the activity on the environment:
   - (ii) an applicable district or regional rule, or a national environmental standard:
-  - (iii) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021; or
+  - (iii) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021:
+  - (iv) a stormwater environmental performance standard made under [section 139A](../2021/36-water-services-act-2021.md#LMS914658) of the Water Services Act 2021; or
 - (c) the condition relates to administrative matters that are essential for the efficient implementation of the relevant resource consent.
 
 (2) Subsection (1) does not limit this Act or regulations made under it.
@@ -10530,6 +10537,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 
 - Section 108AA: inserted, on 18 October 2017, by [section 147](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981219) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 108AA(1)(b): replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 108AA(1)(b)(iv): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -34230,6 +34238,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
