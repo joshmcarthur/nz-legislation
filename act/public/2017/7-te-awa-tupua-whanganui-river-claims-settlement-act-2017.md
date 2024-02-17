@@ -9,9 +9,9 @@ assent: "2017-03-20"
 
 # Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/7/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 17 February 2024
 
 **Assent:** 20 March 2017
 
@@ -292,7 +292,7 @@ This Part gives effect to Te Pā Auroa nā Te Awa Tupua, a framework that provid
 
 - (a) the legal recognition of Te Awa Tupua:
 - (b) the legal recognition and effect of Tupua te Kawa:
-- (c) the establishment of Te Pou Tupua, its membership reflecting the partnership under the [Treaty of Waitangi/Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (c) the establishment of Te Pou Tupua, its membership reflecting the partnership under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)/[Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013):
 - (d) the establishment of Te Kōpuka nā Te Awa Tupua:
 - (e) the development and effect of Te Heke Ngahuru ki Te Awa Tupua:
 - (f) the vesting of the Crown-owned parts of the bed of the Whanganui River and other lands in Te Awa Tupua:
@@ -1117,7 +1117,7 @@ On the settlement date, any Crown-owned part of the bed of the Whanganui River t
 - (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
 - (b) affect other lawful rights to subsurface minerals.
 
-(3) [Section 123](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291271) of Te Ture Whenua Maori Act 1993 applies to any orders made under [section 49(1)](#DLM6831565) or (6) or [51(2)(b)](#DLM6831567) or (3)—
+(3) [Section 123](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291271) of Te Ture Whenua Maori Act 1993 applies to any orders made under [section 49(1) or (6)](#DLM6831565) or [51(2)(b) or (3)](#DLM6831567)—
 
 - (a) while Te Awa Tupua is the legal owner of the land to which the orders apply; and
 - (b) as if the orders were orders to which [Part 5](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291269) of Te Ture Whenua Maori Act 1993 applies.
@@ -1591,10 +1591,10 @@ The text of the apology offered by the Crown to Whanganui Iwi, as set out in Rur
 
 - (“(a) The Crown makes this apology in respect of the Whanganui River to the iwi and hapū of Whanganui, their tūpuna, and their uri.
 - (b) The Crown recognises through this settlement that Te Awa Tupua embodies the Whanganui River as an indivisible whole from the mountains to the sea and the inalienable interconnection between the iwi and hapū of Whanganui and the Whanganui River, as expressed in the Whanganui pepeha “E rere kau mai te Awa nui, mai i te Kāhui Maunga ki Tangaroa. Ko au te awa, ko te awa ko au” (“The Great River flows from the mountains to the sea. I am the River and the River is me”).
-- (c) The Crown unreservedly apologises for its actions and omissions that have breached the Treaty of Waitangi and its principles and damaged the special relationship between the iwi and hapū of Whanganui and the Whanganui River.
+- (c) The Crown unreservedly apologises for its actions and omissions that have breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles and damaged the special relationship between the iwi and hapū of Whanganui and the Whanganui River.
 - (d) The Crown deeply regrets that it undermined the ability of Whanganui Iwi to exercise their customary rights and responsibilities in respect of the Whanganui River, and consequently the expression of their mana. The Crown further regrets that this compromised the physical, cultural, and spiritual well-being of the iwi and hapū of Whanganui Iwi.
 - (e) The Crown recognises that for generations the iwi and hapū of Whanganui have tirelessly pursued justice in respect of the Whanganui River. The Crown recognises and sincerely regrets the opportunities it has missed, until now, to adequately address those grievances. Redress, through this settlement (Ruruku Whakatupua) and the Te Awa Tupua framework (Te Pā Auroa nā Te Awa Tupua), is long overdue.
-- (f) With this apology the Crown seeks to atone for its past wrongs, and begin the process of healing. This settlement marks the beginning of a renewed and enduring relationship between Whanganui Iwi and the Crown that has Te Awa Tupua at its centre and is based on mutual trust and cooperation, good faith, and respect for the Treaty of Waitangi and its principles.”
+- (f) With this apology the Crown seeks to atone for its past wrongs, and begin the process of healing. This settlement marks the beginning of a renewed and enduring relationship between Whanganui Iwi and the Crown that has Te Awa Tupua at its centre and is based on mutual trust and cooperation, good faith, and respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.”
 
 <a id="DLM6831609"></a>
 
@@ -1849,7 +1849,7 @@ In [sections 84 to 86](#DLM6831656),—
 
 #### 85 Publication of official geographic names
 
-(1) The Board must, as soon as practicable after the settlement date, give public notice, in accordance with [section 21(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) and (3) of the Act, of each official geographic name specified under [section 84](#DLM6831656).
+(1) The Board must, as soon as practicable after the settlement date, give public notice, in accordance with [section 21(2) and (3)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the Act, of each official geographic name specified under [section 84](#DLM6831656).
 
 (2) The notices must state that each official geographic name became an official geographic name on the settlement date.
 
@@ -1862,7 +1862,7 @@ In [sections 84 to 86](#DLM6831656),—
 - (a) need not comply with [section 16](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065492), [17](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065493), [18](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065494), [19(1)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065495), or [20](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065496) of the Act; but
 - (b) must have the written consent of the trustees.
 
-(2) To avoid doubt, the Board must give public notice of a determination made under subsection (1) in accordance with [section 21(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) and (3) of the Act.
+(2) To avoid doubt, the Board must give public notice of a determination made under subsection (1) in accordance with [section 21(2) and (3)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the Act.
 
 <a id="DLM6831659"></a>
 
@@ -2154,7 +2154,7 @@ On and from the commencement of this Act,—
 
 #### 104 Functions of Te Ohu Kai Moana Trustee Limited
 
-Te Ohu Kai Moana Trustee Limited must, in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (with any necessary modifications), take all actions required to provide administratively for the matters set out in sections [101(1)](#DLM6831710) and [103](#DLM6831713), including making the appropriate changes to the iwi register.
+Te Ohu Kai Moana Trustee Limited must, in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (with any necessary modifications), take all actions required to provide administratively for the matters set out in [sections 101(1)](#DLM6831710) and [103](#DLM6831713), including making the appropriate changes to the iwi register.
 
 ### General matters relating to dissolution of Whanganui Iwi trusts
 
@@ -2532,10 +2532,19 @@ Whanganui Iwi do not include—
 - (s) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (in relation to preparing or changing a regional policy statement, regional plan, or district plan):
 - (t) [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771):
 - (u) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
+- (ua) [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335):
 - (v) [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965):
 - (w) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000):
+- (wa) [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529):
 - (x) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
 - (y) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(ua): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Schedule 2 clause 1(wa): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 <a id="DLM6831753"></a>
 
@@ -3169,6 +3178,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 40](../2022/75-statutes-amendment-act-2022.md#LMS600261)
 
