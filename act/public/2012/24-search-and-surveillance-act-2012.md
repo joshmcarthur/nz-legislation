@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 5 April 2012
 
@@ -7515,7 +7515,10 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529) | [108](../2021/36-water-services-act-2021.md#LMS374810) | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records | [Subpart 5](#DLM2136842) |
 |  | [109](../2021/36-water-services-act-2021.md#LMS374811) | Compliance officer may require person to provide person’s name and residential address | [Subpart 5](#DLM2136842) |
 |  | [110](../2021/36-water-services-act-2021.md#LMS374812) | Compliance officer may direct drinking water supplier to answer questions | [Subpart 5](#DLM2136842) |
+|  | [111](../2021/36-water-services-act-2021.md#LMS489246) | Compliance officer may enter and inspect place and may exercise powers under [section 107](../2021/36-water-services-act-2021.md#LMS374808) of the Water Services Act 2021 for purposes of [section 103(a) to (e)](../2021/36-water-services-act-2021.md#LMS374800) of that Act | All (other than [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [112](../2021/36-water-services-act-2021.md#LMS374813) | Compliance officer may, without warrant, enter and search place and may exercise powers under [sections 104 to 110](../2021/36-water-services-act-2021.md#LMS374802) of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [114](../2021/36-water-services-act-2021.md#LMS374817) | Specified person may enter and search place, vehicle, or other thing to ascertain whether person has engaged in or is engaging in conduct that contravenes legislative requirement or drinking water safety plan | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [116](../2021/36-water-services-act-2021.md#LMS374819) | Conditions of entry, search, and seizure | [Section 110(e)](#DLM2136804) |
 | [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) | [28(3)](../1987/15-weights-and-measures-act-1987.md#DLM102900) | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by [section 28(1)](../1987/15-weights-and-measures-act-1987.md#DLM102900) of Weights and Measures Act 1987 | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) | [12(10)](../1977/111-wild-animal-control-act-1977.md#DLM17209) | Warranted officer may enter land or premises of licence or permit holder under [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other land or premises on which he or she suspects animal is being kept in breach of [section 12](../1977/111-wild-animal-control-act-1977.md#DLM17209) of that Act, in order to ascertain whether conditions of licence or permit are being complied with, or whether animal is being kept in contravention of section 12 (note: a dwellinghouse may not be entered without obtaining a warrant) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [12(11)](../1977/111-wild-animal-control-act-1977.md#DLM17209) | Warranted officer may obtain and execute warrant to enter dwellinghouse for purpose of detecting offence if issuing officer is satisfied that there is probable cause to suspect that breach of [section 12](../1977/111-wild-animal-control-act-1977.md#DLM17209) of Wild Animal Control Act 1977 has been, or is being, committed | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -7530,6 +7533,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule: amended, on 5 October 2023, by [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
 - Schedule: amended, on 6 April 2023, by [section 165(2)](../2023/14-organic-products-and-production-act-2023.md#LMS456122) of the Organic Products and Production Act 2023 (2023 No 14).
@@ -7590,6 +7594,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
