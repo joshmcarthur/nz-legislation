@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 17 February 2024
 
 **Assent:** 7 May 2010
 
@@ -43,7 +43,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 #### Raupatu and the River: Invasion and War, Confiscation of Waikato Lands
 
-(3) Waikato-Tainui, as at 1840, possessed their River, and their lands in accordance with their tikanga along with other Waikato River iwi. The Treaty of Waitangi guaranteed in the Maori text “te tino rangatiratanga o o ratou wenua o ratou kainga me o ratou taonga katoa” or in the English text “the full exclusive and undisturbed possession of their Lands and Estates Forests Fisheries and other properties which they may collectively or individually possess so long as it is their wish and desire to retain the same in their possession”:
+(3) Waikato-Tainui, as at 1840, possessed their River, and their lands in accordance with their tikanga along with other Waikato River iwi. The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) guaranteed in the Maori text “te tino rangatiratanga o o ratou wenua o ratou kainga me o ratou taonga katoa” or in the English text “the full exclusive and undisturbed possession of their Lands and Estates Forests Fisheries and other properties which they may collectively or individually possess so long as it is their wish and desire to retain the same in their possession”:
 
 (4) Waikato-Tainui made public statements of their authority over the Waikato River from the time they first became concerned that the Crown might itself claim authority over it. When the Governor’s intentions to put an iron steamer on the River became known late in 1862, Patara Te Tuhi, editor of the Kiingitanga newspaper Te Hokioi, expressed the opposition of the chiefs warning that the gunboat might not enter the River without permission. He asserted tribal authority over the River in these words: “E hara a Waikato awa i a te kuini, erangi no nga Maori anake”. (The Waikato River does not belong to the Queen of England, it belongs only to Maori.):
 
@@ -55,7 +55,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 #### Waikato-Tainui Experience of Raupatu
 
-(8) From the time of the Raupatu, the Crown assumed control of, and exercised jurisdiction over, the Waikato River. Waikato-Tainui were excluded from decision making: nor were they consulted as to their understanding of the River and its ecosystems. Waikato-Tainui rights and interests (whether at law, equity, custom or by the Treaty of Waitangi or otherwise), and the authority and control that they exercised to protect and ensure the well-being of the River and its resources, were denied:
+(8) From the time of the Raupatu, the Crown assumed control of, and exercised jurisdiction over, the Waikato River. Waikato-Tainui were excluded from decision making: nor were they consulted as to their understanding of the River and its ecosystems. Waikato-Tainui rights and interests (whether at law, equity, custom or by the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or otherwise), and the authority and control that they exercised to protect and ensure the well-being of the River and its resources, were denied:
 
 (9) Following the Raupatu and the cessation of hostilities, new settlers occupied the confiscated lands, and farms and towns were developed along the Waikato River. The River was used for farming, coal mining, power generation schemes, the discharge of waste, and domestic and industrial abstraction. The wetlands were drained, flood protection schemes were initiated and sand and shingle were removed. While all of these uses of the Waikato River contributed to the economic growth of New Zealand, they also contributed to the pollution and deterioration of the health of the Waikato River and have significantly impacted on the fisheries and plant life of the River:
 
@@ -69,7 +69,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 (13) From the late 1980s, Waikato-Tainui also sought to protect the River, and their Raupatu claim, through negotiation with the Crown, and through the courts, from the impact of the Government’s policy of privatisation of assets and corporatisation. In particular, Waikato-Tainui were concerned that their interests in the River would be depleted and that this would further alienate Waikato-Tainui from the River. The Crown agreed not to transfer water rights, issued in perpetuity, to any State enterprise. The new resource management regime included limits for the period for which water rights could be granted:
 
-(14) The Resource Management Act 1991 gave regional and local authorities substantial functions and powers over natural resources, including the power to grant resource consents for River use. The Act did not, however, provide for protection of te mana o te Awa and te mana whakahaere of Waikato-Tainui. Since the Act came into effect, Waikato-Tainui have been involved as respondents in many consent hearings, seeking conditions which would protect the River:
+(14) The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) gave regional and local authorities substantial functions and powers over natural resources, including the power to grant resource consents for River use. The Act did not, however, provide for protection of te mana o te Awa and te mana whakahaere of Waikato-Tainui. Since the Act came into effect, Waikato-Tainui have been involved as respondents in many consent hearings, seeking conditions which would protect the River:
 
 (15) Negotiations with the Crown were commenced by Robert Te Kotahi Mahuta on behalf of Waikato-Tainui in 1999. Following his death, they recommenced in 2005, leading to the deed of settlement and the Kiingitanga Accord between the Crown and Waikato-Tainui dated 22 August 2008:
 
@@ -81,7 +81,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 - (a) that the historical Waikato River claims by Waikato-Tainui arise from the 1860s raupatu and its consequences; and
 - (b) that the Crown’s 1863 invasion by both land and the Waikato River was a double blow to Waikato-Tainui; and
-- (c) that the Crown’s breach of the Treaty of Waitangi denied Waikato-Tainui their rights and interests in, and mana whakahere over, the Waikato River; and
+- (c) that the Crown’s breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) denied Waikato-Tainui their rights and interests in, and mana whakahere over, the Waikato River; and
 - (d) that Waikato-Tainui never willingly or knowingly relinquished their rights and interests in, or authority over, the Waikato River; and
 - (e) the importance to Waikato-Tainui of the principle of te mana o te Awa; and
 - (f) to Waikato-Tainui the Waikato River is a tupuna which has mana and in turn represents the mana and mauri of Waikato-Tainui; and
@@ -245,7 +245,7 @@ The purpose of this Act is to—
 
 **financial year** has the meaning given to it by the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-**joint management agreement** means an agreement to which [sections 41](#DLM2833860) to [55](#DLM2833874) apply
+**joint management agreement** means an agreement to which [sections 41 to 55](#DLM2833860) apply
 
 **Kiingitanga Accord** means the collateral deed between the Crown and Waikato-Tainui dated 22 August 2008
 
@@ -336,7 +336,7 @@ The purpose of this Act is to—
   - (iii) lakes and wetlands within the area marked “A” on SO plan 409144; and
   - (iv) the beds and banks of the water bodies described in subparagraphs (i) to (iii)
 
-**Waikato River Authority** means the body established by section 22
+**Waikato River Authority** means the body established by [section 22](#DLM2765107)
 
 **Waikato River Clean-up Trust** means the trust established by [section 32(2)](#DLM2833856)
 
@@ -432,7 +432,7 @@ This Act binds the Crown.
 
 (2) The Council must not review or amend under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 the vision and strategy inserted in the Waikato Regional Policy Statement.
 
-(3) A local authority must not amend under [section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the Resource Management Act 1991 a document defined in [section 55(1)](#DLM2833874) of the Act if the amendment would make the document inconsistent with the vision and strategy.
+(3) A local authority must not amend under [section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the Resource Management Act 1991 a document defined in section 55(1) of the Act if the amendment would make the document inconsistent with the vision and strategy.
 
 (4) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a national environmental standard made under [section 43](../1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, if it is more stringent than the standard.
 
@@ -608,9 +608,24 @@ This Act binds the Crown.
 - (m) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
 - (n) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000).
 
+(8) Subsection (9) applies to a person carrying out functions or exercising powers under an enactment specified in subsection (10) if the functions or powers relate to—
+
+- (a) the Waikato River; or
+- (b) activities in the catchment that affect the Waikato River.
+
+(9) Except as otherwise expressly provided in this Act, the person must have particular regard to the vision and strategy in addition to any requirement specified in the enactment for carrying out the functions or exercising the powers.
+
+(10) The enactments are—
+
+- (a) the [Taumata Arowai–the Water Services Regulator Act 2020](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294335); and
+- (b) the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529).
+
 <details><summary>Amendment history</summary>
 
 - Section 17(7)(e): replaced, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 17(8): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 17(9): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+- Section 17(10): inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
 
@@ -629,7 +644,7 @@ Within 3 months of the settlement date, the Authority must begin a review of the
 
 #### 19 Subsequent reviews
 
-After the review described in section 18, the Authority must review the vision and strategy no earlier than 5 years and no later than 10 years after the previous review.
+After the review described in [section 18](#DLM2833840), the Authority must review the vision and strategy no earlier than 5 years and no later than 10 years after the previous review.
 
 <a id="DLM2833842"></a>
 
@@ -731,7 +746,7 @@ After the review described in section 18, the Authority must review the vision a
   - (iii) the implementation, effectiveness, and achievement of clean-up initiatives funded by the Waikato River Clean-up Trust:
 - (f) report at least every 5 years to the Crown, Waikato-Tainui, and the other appointers on the results of the monitoring carried out under paragraph (e):
 - (g) periodically review the vision and strategy and, at the Authority's discretion, recommend amendments to it to the Crown, Waikato-Tainui, and the other appointers:
-- (h) request call-ins under the Resource Management Act 1991:
+- (h) request call-ins under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (i) establish and maintain the register:
 - (j) appoint commissioners to sit on hearings committees or boards of inquiry when required to do so under [section 28](#DLM2833851) or [29](#DLM2833852).
 
@@ -863,7 +878,7 @@ The Minister must present to Parliament each annual report the Minister receives
 
 #### 34 Other provisions on Authority
 
-Schedule 6 contains other provisions on the Authority.
+[Schedule 6](#DLM2833967) contains other provisions on the Authority.
 
 ### Co-management arrangements
 
@@ -1026,7 +1041,7 @@ In working together to develop the joint management agreement, and in working to
   - (ii) discuss and agree the methods for and extent of the monitoring of those matters set out in [section 35(2)(a) to (e)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991; and
   - (iii) discuss the potential for Waikato-Tainui to participate in the monitoring of those matters set out in [section 35(2)(a) to (e)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991:
 - (b) meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in [section 35(2)(a) to (e)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991, including—
-  - (i) the potential for review of [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning documents; and
+  - (i) the potential for review of Resource Management Act 1991 planning documents; and
   - (ii) enforcement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), including criteria for the commencement of prosecutions, applications for enforcement orders, the service of abatement notices, and the service of infringement notices:
 - (c) agree appropriate procedures for reporting back to the Trust on the enforcement action taken by the local authority:
 - (d) discuss and agree the role of the Trust in the 5-yearly review provided for in [section 35(2A)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991:
@@ -1040,18 +1055,18 @@ In working together to develop the joint management agreement, and in working to
 
 #### 46 Preparation, review, change, or variation of Resource Management Act 1991 planning document
 
-(1) This section applies to preparing, reviewing, changing, or varying a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document to the extent to which those processes relate to the vision and strategy.
+(1) This section applies to preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document to the extent to which those processes relate to the vision and strategy.
 
-(2) The part of the joint management agreement on preparing, reviewing, changing, or varying a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document must provide—
+(2) The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must provide—
 
 - (a) that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority—
   - (i) the process to be adopted for the preparation, review, change, or variation; and
   - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
-- (b) that the local authority and the Trust must decide jointly on the final recommendation to the local authority on whether to commence a review of, and whether to make an amendment to, a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document:
-- (c) that the local authority and the Trust must decide jointly on the final recommendation to a local authority on the content of a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document to be notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
-- (d) that the local authority and the Trust must discuss the potential for the Trust to participate in making decisions on a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document under [clause 10](../1991/69-resource-management-act-1991.md#DLM241242) of Schedule 1 of the Resource Management Act 1991.
+- (b) that the local authority and the Trust must decide jointly on the final recommendation to the local authority on whether to commence a review of, and whether to make an amendment to, a Resource Management Act 1991 planning document:
+- (c) that the local authority and the Trust must decide jointly on the final recommendation to a local authority on the content of a Resource Management Act 1991 planning document to be notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
+- (d) that the local authority and the Trust must discuss the potential for the Trust to participate in making decisions on a Resource Management Act 1991 planning document under [clause 10](../1991/69-resource-management-act-1991.md#DLM241242) of Schedule 1 of the Resource Management Act 1991.
 
-(3) The part of the joint management agreement on preparing, reviewing, changing, or varying a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document must also provide a mechanism for the Trust to participate in processes under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991.
+(3) The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must also provide a mechanism for the Trust to participate in processes under [Part 2](../1991/69-resource-management-act-1991.md#DLM241513) of Schedule 1 of the Resource Management Act 1991.
 
 (4) The local authority and the Trust each bears its own costs of complying with this section.
 
@@ -1089,7 +1104,7 @@ In working together to develop the joint management agreement, and in working to
 
 - (a) each local authority must provide the Trust with information on the applications for resource consents the local authority receives:
 - (b) the information must be—
-  - (i) the same as would be given to affected persons through limited notification under section 95B of the Resource Management Act 1991; or
+  - (i) the same as would be given to affected persons through limited notification under [section 95B](../1991/69-resource-management-act-1991.md#DLM2416410) of the Resource Management Act 1991; or
   - (ii) the information that the local authority and the Trust agree on:
 - (c) the information must be provided as soon as reasonably practicable after the application is received and before a determination is made under [sections 95A to 95C](../1991/69-resource-management-act-1991.md#DLM2416409) of the Resource Management Act 1991:
 - (d) the local authority and the Trust must jointly develop and agree criteria to assist local authority decision-making under the following processes or sections of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
@@ -1567,7 +1582,7 @@ In [sections 66 to 80](#DLM2833906),—
 
 - (a) create 1 or more computer freehold registers for the fee simple estate in the site in the name of the Trust; and
 - (b) enter on the register encumbrances that are registered, notified, or notifiable and described in the Secretary for the Environment's notice; and
-- (c) make any entry in the register and do all other things necessary to give effect to section 66.
+- (c) make any entry in the register and do all other things necessary to give effect to [section 66](#DLM2833906).
 
 (5) Subsection (4) applies subject to the completion of a survey necessary to create the computer freehold register.
 
@@ -1696,7 +1711,7 @@ In [sections 66 to 80](#DLM2833906),—
 - (a) a vesting under [section 66](#DLM2833906) of this Act; or
 - (b) a matter incidental to the vesting or required for the purpose of it.
 
-(7) In relation to Te Ture Whenua Maori Act 1993, nothing in it applies to the sites of significance.
+(7) In relation to [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), nothing in it applies to the sites of significance.
 
 <a id="DLM2833912"></a>
 
@@ -1860,7 +1875,7 @@ In [sections 66 to 80](#DLM2833906),—
 
 #### 78 How various other Acts affect managed properties
 
-(1) In relation to the 1995 [Act](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892),—
+(1) In relation to the 1995 Act,—
 
 - (a) [sections 11](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370561) and [12](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370563) cease to apply to the managed properties on the settlement date; and
 - (b) a note under [section 13(3)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370564) must be deleted from the computer freehold registers for the managed properties by the Registrar-General as soon as practicable on or after the settlement date.
@@ -2144,7 +2159,7 @@ In [section 86](#DLM1630157),—
 
 - (a) Waikato-Tainui or a representative entity had at any time before the settlement date or at the settlement date or may have at any time after the settlement date, whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date; and
 - (b) is, or is founded on, a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including common law relating to aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -2183,7 +2198,7 @@ On and from the settlement date,—
 - (b) is, or implies, an acknowledgement by the Crown that any aboriginal title, or any customary right, exists:
 - (c) affects a right that Waikato-Tainui or the Crown may have, including a right—
   - (i) according to tikanga or customary law:
-  - (ii) arising from the Treaty of Waitangi or its principles:
+  - (ii) arising from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles:
   - (iii) arising under legislation:
   - (iv) arising at common law (including common law relating to aboriginal title or customary law):
   - (v) arising from a fiduciary duty:
@@ -2364,7 +2379,7 @@ Arising from the principles of te mana o te Awa and mana whakahaere, and inter-r
 
 #### 6 Treaty of Waitangi
 
-Te Tiriti o Waitangi/the Treaty of Waitangi and its principles apply to the Kiingitanga Accord and the relationship between the Crown and Waikato-Tainui reflected in the Kiingitanga Accord.
+[Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles apply to the Kiingitanga Accord and the relationship between the Crown and Waikato-Tainui reflected in the Kiingitanga Accord.
 
 <a id="DLM1630180"></a>
 
@@ -2596,7 +2611,7 @@ As soon as practicable after the Authority receives a submission, it must ensure
 
 In this schedule, unless the context requires another meaning,—
 
-**object**  means the object of the trust described in clause 3
+**object**  means the object of the trust described in [clause 3](#DLM2819705)
 
 **property**—
 
@@ -2611,7 +2626,7 @@ In this schedule, unless the context requires another meaning,—
 - (d) Te Arawa River Iwi; and
 - (e) Waikato-Tainui
 
-**trust** means the trust established by section 32(2)
+**trust** means the trust established by [section 32(2)](#DLM2833856)
 
 **trust fund** means property that—
 
@@ -2866,7 +2881,7 @@ The trustee may pay or apply all or any of the capital of the trust to promote o
 
 (2) The report must include—
 
-- (a) adequate details of the applications for funding approved by the trustee under clause 6 during the financial year; and
+- (a) adequate details of the applications for funding approved by the trustee under [clause 6](#DLM2833950) during the financial year; and
 - (b) adequate details of the reports received by the trustee from recipients of funds under [clause 6(7)](#DLM2833950); and
 - (c) the accounts for the financial year prepared and audited under [clause 15](#DLM2833961).
 
@@ -3025,7 +3040,7 @@ The Authority is a body corporate separate from—
 
 (2) The Trust may appoint an interim member until the appointer appoints a member or appoints a successor to a member.
 
-(3) The Crown must reduce its representation at meetings held while there is a vacancy to ensure that the number of members appointed under [clause 2(1)(f) to (h)](#DLM2833969) at meetings equals the number of members appointed under [clause 2(1)(a) to (e)](#DLM2833969).
+(3) The Crown must reduce its representation at meetings held while there is a vacancy to ensure that the number of members appointed under [clause 2(1)(f) to (h)](#DLM2833969) at meetings equals the number of members appointed under clause 2(1)(a) to (e).
 
 <a id="DLM2833972"></a>
 
@@ -3094,9 +3109,9 @@ The Authority is a body corporate separate from—
 
 (5) The quorum for meetings is one of the following:
 
-- (a) the co-chair appointed from among the members appointed under [clause 2(1)(a) to (e)](#DLM2833969), 2 other members appointed under clause 2(1)(a) to (e), and 3 members appointed under [clause 2(1)(f) to (h)](#DLM2833969); or
-- (b) the co-chair appointed from among the members appointed under [clause 2(1)(f) to (h)](#DLM2833969), 2 other members appointed under clause 2(1)(f) to (h), and 3 members appointed under [clause 2(1)(a) to (e)](#DLM2833969); or
-- (c) both co-chairs, 2 members appointed under [clause 2(1)(f) to (h)](#DLM2833969), and 2 members appointed under [clause 2(1)(a) to (e)](#DLM2833969).
+- (a) the co-chair appointed from among the members appointed under [clause 2(1)(a) to (e)](#DLM2833969), 2 other members appointed under clause 2(1)(a) to (e), and 3 members appointed under clause 2(1)(f) to (h); or
+- (b) the co-chair appointed from among the members appointed under [clause 2(1)(f) to (h)](#DLM2833969), 2 other members appointed under clause 2(1)(f) to (h), and 3 members appointed under clause 2(1)(a) to (e); or
+- (c) both co-chairs, 2 members appointed under [clause 2(1)(f) to (h)](#DLM2833969), and 2 members appointed under clause 2(1)(a) to (e).
 
 (6) A meeting is properly constituted if a quorum is present.
 
@@ -3352,7 +3367,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 #### 3 Approval of plan
 
-(1) Waikato-Tainui and the relevant departments, relevant local authorities, and appropriate agencies must consider submissions made under clause 2, to the extent to which they are consistent with the purpose of the plan.
+(1) Waikato-Tainui and the relevant departments, relevant local authorities, and appropriate agencies must consider submissions made under [clause 2](#DLM2833987), to the extent to which they are consistent with the purpose of the plan.
 
 (2) Waikato-Tainui and, as applicable, the relevant Minister or the Council or the appropriate agency may then approve the plan.
 
@@ -3390,7 +3405,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 (5) If Waikato-Tainui and the relevant departments, relevant local authorities, and appropriate agencies agree as a result of the review that the plan should be amended in a material way, the amendment must be approved under [section 36(2)](#DLM1630128).
 
-(6) If Waikato-Tainui and the relevant departments, relevant local authorities, and appropriate agencies agree that the plan should be amended in a way that is not material, they must apply [clause 3(3) to (5)](#DLM2833988), modified as necessary, to the proposed amendment and the amendment need not be approved under section 36(2).
+(6) If Waikato-Tainui and the relevant departments, relevant local authorities, and appropriate agencies agree that the plan should be amended in a way that is not material, they must apply [clause 3(3) to (5)](#DLM2833988), modified as necessary, to the proposed amendment and the amendment need not be approved under [section 36(2)](#DLM1630128).
 
 <a id="DLM1630219"></a>
 
@@ -3408,7 +3423,7 @@ The following process applies to the preparation of a draft of the integrated ri
 
 [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539): add:
 
-> Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2)](#DLM1630166).
+> Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2).
 
 <a id="DLM2932301"></a>
 
@@ -3422,8 +3437,8 @@ The following process applies to the preparation of a draft of the integrated ri
 
 > (1A) However, these regulations do not limit any regulations made under—
 >
-> - (a) [section 74](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, to the extent to which the later regulations relate to included species in the Te Arawa fisheries area:
-> - (b) [section 93(3)](#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010.
+> - (a) section 74 of the Te Arawa Lakes Settlement Act 2006, to the extent to which the later regulations relate to included species in the Te Arawa fisheries area:
+> - (b) section 93(3) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010.
 
 **Notes**
 
@@ -3442,6 +3457,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
