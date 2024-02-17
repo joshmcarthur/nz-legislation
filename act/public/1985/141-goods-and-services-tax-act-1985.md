@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 February 2024
 
 **Assent:** 3 December 1985
 
@@ -7848,21 +7848,13 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 #### 78I Support package payment made by water services entity to be zero-rated
 
-(1) A support package payment made by a water services entity is, when and after it is made, treated as being consideration for a taxable supply that is charged with tax at the rate of 0%.
-
-(2) In this section, **support package payment made by a water services entity** means a payment (of an amount, if any, determined by the chief executive of the department under [clause 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of Schedule 1 of the Water Services Entities Act 2022)—
-
-- (a) made by a water services entity to a local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)); and
-- (b) made under the Three Waters Reforms Programme—Support package (announced in July 2021); and
-- (c) made under that package’s “no worse off” component; and
-- (d) arising from a funding proposal made or finalised before, on, or after the commencement of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 78I: inserted, on 15 December 2022, by [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md) of the Water Services Entities Act 2022 (2022 No 77).
-- Section 78I(2)(c): replaced, on 23 August 2023, by [section 33](../2023/44-water-services-entities-amendment-act-2023.md#LMS855412) of the Water Services Entities Amendment Act 2023 (2023 No 44).
+- Section 78I: repealed, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM85543"></a>
 
@@ -9116,13 +9108,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
-Water Services Entities Amendment Act 2023 (2023 No 44): [section 33](../2023/44-water-services-entities-amendment-act-2023.md#LMS855412)
-
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 3](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749881)
-
-Water Services Entities Act 2022 (2022 No 77): [section 218](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/77-water-services-entities-act-2022.md)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
