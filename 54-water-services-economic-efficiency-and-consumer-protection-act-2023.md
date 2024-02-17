@@ -9,11 +9,25 @@ assent: "2023-08-30"
 
 # Water Services Economic Efficiency and Consumer Protection Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/54/en/2023-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/54/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 February 2024
 
 **Assent:** 30 August 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Water Services Economic Efficiency and Consumer Protection Act 2023: repealed, on 17 February 2024, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3415,16 +3429,22 @@ The Minister must, as soon as practicable after withdrawing the consumer dispute
 
 (3) Nothing in this clause authorises a breach of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any obligation of confidentiality.
 
-**Legislative history**
+**Notes**
 
-2022-12-08 Introduction (Bill 192–1)
+### 1 General
 
-2022-12-13 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Water Services Economic Efficiency and Consumer Protection Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-06-07 Reported from Finance and Expenditure Committee (Bill 192–2)
+### 2 Legal status
 
-2023-08-22 Second reading, committee of the whole House, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-08-30 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Water Services Acts Repeal Act 2024 (2024 No 2): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
