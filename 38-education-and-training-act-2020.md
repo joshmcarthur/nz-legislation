@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2024-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 22 February 2024
 
 **Assent:** 31 July 2020
 
@@ -26569,6 +26569,7 @@ Nothing in this Act requires or permits a board or a special institution to hold
   - (i) competence to manage their own affairs in relation to their property; or
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of their personal care and welfare:
 - (f) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty imposed on the person:
+- (fa) a person who has been convicted of a specified offence identified in [Schedule 2](../2014/40-vulnerable-children-act-2014.md#DLM5501909) of the Children’s Act 2014, unless that person has obtained a pardon or been granted an exemption under subclause (5):
 - (g) a person who is not a New Zealand citizen and—
   - (i) to whom [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 applies; or
   - (ii) who is obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time (being a time that, when specified, was less than 12 months); or
@@ -26580,7 +26581,22 @@ Nothing in this Act requires or permits a board or a special institution to hold
 
 (4) A person who has been appointed returning officer for an election of board members is not eligible to be nominated as a candidate in the election.
 
+(5) The Secretary may, on application, grant an exemption under this subclause to a person described in subclause (1)(fa) that allows the person to serve as a board member if the Secretary is satisfied that the person would not pose an undue risk to the safety of children.
+
+(6) The Secretary may, from time to time, audit an elected, appointed, or co-opted board member’s continuing eligibility under subclause (1) to be a board member.
+
+(7) For the purposes of subclause (6), the board member must permit the Secretary to obtain any relevant information to enable the Secretary to conduct the audit.
+
 1989 No 80 [s 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23 clause 9(1)(fa): inserted, on 22 February 2024, by [section 39(3)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 23 clause 9(5): inserted, on 22 February 2024, by [section 39(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 23 clause 9(6): inserted, on 22 February 2024, by [section 39(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+- Schedule 23 clause 9(7): inserted, on 22 February 2024, by [section 39(4)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
+
+</details>
 
 <a id="LMS177823"></a>
 
@@ -26659,7 +26675,8 @@ Before a person is elected, co-opted, or appointed as a board member, the person
 - (b) resigns by written notice to the board; or
 - (c) is absent from 3 consecutive board meetings without the prior leave of the board; or
 - (d) becomes a person who (in terms of [clause 9(1)](#LMS177816)) may not become an elected, appointed, or co-opted board member; or
-- (e) is removed by the Minister under [section 169(2)](#LMS267704).
+- (e) is removed by the Minister under [section 169(2)](#LMS267704); or
+- (f) fails to provide permission under [clause 9(7)](#LMS177816) to enable the Secretary to obtain relevant information for the purpose of auditing the board member’s continuing eligibility to be a board member.
 
 (2) If a property order is made in respect of a board member under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
 
@@ -26687,6 +26704,7 @@ Before a person is elected, co-opted, or appointed as a board member, the person
 <details><summary>Amendment history</summary>
 
 - Schedule 23 clause 12(1)(e): inserted, on 1 August 2022, by [section 71](../2022/38-education-and-training-amendment-act-2022.md#LMS608100) of the Education and Training Amendment Act 2022 (2022 No 38).
+- Schedule 23 clause 12(1)(f): inserted, on 22 February 2024, by [section 39(5)](../2023/45-education-and-training-amendment-act-2023.md#LMS823969) of the Education and Training Amendment Act 2023 (2023 No 45).
 
 </details>
 
