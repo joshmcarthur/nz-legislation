@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2024-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 22 February 2024
 
 **Assent:** 28 September 2018
 
@@ -9359,6 +9359,10 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+2025-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/11-social-security-rates-of-benefits-and-allowances-order-2024.md)
+
 **Example**
 
 |  |  |  |
@@ -9380,66 +9384,17 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 #### 452A Orders in Council: mandatory annual average weekly earnings adjustment of rates of main benefits
 
-(1) The rates of benefits set out in the provisions to which this subsection applies must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in average ordinary time weekly earnings between—
-
-- (a) average ordinary time weekly earnings, expressed on a base quarter, last published before 1 March in that year; and
-- (b) average ordinary time weekly earnings expressed on the same base quarter of the year immediately preceding the year of the base quarter referred to in paragraph (a).
-
-(2) Subsection (1) applies to the following provisions:
-
-- (a) [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support):
-- (b) [Part 2](#DLM6784854) of Schedule 4 (rates of sole parent support):
-- (c) [Part 3](#DLM6784861) of Schedule 4, including clause 2, but excluding clauses 3 and 4 (rates of supported living payment):
-- (d) [Part 6](#DLM6784867) of Schedule 4, other than any rate of incentive payment in [subpart 3](#DLM6784873) of Part 6 of Schedule 4 (rates and component of youth payment and young parent payment, and criteria for incentive payments):
-- (e) [Part 10](#DLM6784882) of Schedule 4 (rates of generally abolished former widows’ benefits under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
-- (f) [Part 11](#DLM6784885) of Schedule 4 (rates of generally abolished former DPB for solo parents under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients).
-
-(3) An adjustment under subsection (1) also affects the maximum rate at which MSD may grant an emergency benefit (*see* [section 63(4)](#DLM6783236)).
-
-(4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those Parts of [Schedule 4](#DLM6784849).
-
-(5) Every Order in Council made under subsection (1)—
-
-- (a) comes into force or is considered to come into force on 1 April of the calendar year in which it is made; and
-- (b) applies to benefits payable on and after that date.
-
-(5A) An order under this section—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
-- (b) commences in accordance with subsection (5), even if it is not yet published.
-
-(6) In this section,—
-
-**average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the QES (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
-
-**earner levies** means the levies payable under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
-
-**QES** means the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey
-
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 452A: inserted, on 6 June 2019, by [section 8](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206301) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 452A(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 452A(6) **average ordinary time weekly earnings**: amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 452A(6) **QES**: inserted, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 452A: repealed, on 22 February 2024, by [section 4](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937096) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM6784028"></a>
 
-#### 453 Orders in Council: mandatory annual CPI adjustment of rates of certain benefits that are not main benefits
+#### 453 Orders in Council: mandatory annual CPI adjustment of rates of certain benefits
 
 (1) The rates of benefits set out in the provisions to which this subsection applies must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between—
 
@@ -9448,14 +9403,17 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 (2) Subsection (1) applies to the following provisions:
 
-- (a) [Part 4](#DLM6784865) of Schedule 4 (orphan’s benefit):
-- (b) [Part 5](#LMS6013) of Schedule 4 (unsupported child’s benefit):
-- (c) [Part 12](#DLM6784888) of Schedule 4 (rates of benefits payable to long-term hospital patients).
+- (a) [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support):
+- (b) [Part 2](#DLM6784854) of Schedule 4 (rates of sole parent support):
+- (c) [Part 3](#DLM6784861) of Schedule 4, including clause 2, but excluding clauses 3 and 4 (rates of supported living payment):
+- (d) [Part 4](#DLM6784865) of Schedule 4 (orphan’s benefit):
+- (e) [Part 5](#LMS6013) of Schedule 4 (unsupported child’s benefit):
+- (f) [Part 6](#DLM6784867) of Schedule 4, other than any rate of incentive payment in subpart 3 of Part 6 of Schedule 4 (rates and component of youth payment and young parent payment, and criteria for incentive payments):
+- (g) [Part 10](#DLM6784882) of Schedule 4 (rates of generally abolished former widows’ benefits under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
+- (h) [Part 11](#DLM6784885) of Schedule 4 (rates of generally abolished former DPB for solo parents under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
+- (i) [Part 12](#DLM6784888) of Schedule 4 (rates of benefits payable to long-term hospital patients).
 
-(3) The adjustments (by any percentage movement upwards in the CPI) required under subsection (1) as at 1 April in any year from 2018 to 2021 (inclusive) must, despite subsections (1) and (2), be calculated,—
-
-- (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the CPI; and
-- (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (less cigarettes and tobacco subgroup) published by Statistics New Zealand or, if that index ceases to be published, any measure certified by the Government Statistician as being equivalent to that index.
+(3) An adjustment under subsection (1) also affects the maximum rate at which MSD may grant an emergency benefit (*see* [section 63(4)](#DLM6783236)).
 
 (4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those Parts of [Schedule 4](#DLM6784849).
 
@@ -9485,10 +9443,9 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 <details><summary>Amendment history</summary>
 
-- Section 453 heading: amended, on 6 June 2019, by [section 9(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 453(2): replaced, on 6 June 2019, by [section 9(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Section 453(3)(a): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
-- Section 453(3)(b): amended, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
+- Section 453 heading: amended, on 22 February 2024, by [section 5(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937098) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Section 453(2): replaced, on 22 February 2024, by [section 5(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937098) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Section 453(3): replaced, on 22 February 2024, by [section 5(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937098) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Section 453(4): amended, on 6 June 2019, by [section 9(3)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 453(6): replaced, on 1 September 2022, by [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634) of the Data and Statistics Act 2022 (2022 No 39).
 - Section 453(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -10264,14 +10221,14 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 - (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 - (c) the person continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
 
-**Alteration, and annual average weekly earnings adjustment, of rates of saved former benefits**
+**Alteration, and annual CPI adjustment, of rates of saved former benefits**
 
-(6) [Sections 452](#DLM6784026) and [452A](#LMS209600) authorise amendments and require adjustments to [Parts 10](#DLM6784882) and [11](#DLM6784885) of Schedule 4.
+(6) [Sections 452](#DLM6784026) and [453](#DLM6784028) authorise amendments and require adjustments to [Parts 10](#DLM6784882) and [11](#DLM6784885) of Schedule 4.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 55(6) heading: amended, on 6 June 2019, by [section 10(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Schedule 1 clause 55(6): amended, on 6 June 2019, by [section 10(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 1 clause 55(6) heading: amended, on 22 February 2024, by [section 6(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937099) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Schedule 1 clause 55(6): amended, on 22 February 2024, by [section 6(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937099) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 </details>
 
@@ -11206,8 +11163,6 @@ In this Act, unless the context otherwise requires,—
 
 **automated electronic system** is defined in [section 304A](#LMS867384) for the purposes of that section
 
-**average ordinary time weekly earnings** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
-
 **bank account** is defined in [section 111(2)](#DLM6783333) for the purposes of section 111(1)
 
 **base rate**, of accommodation supplement, has the meaning given to it by regulations made under [section 423(1)(d)](#DLM6783993)
@@ -11420,8 +11375,6 @@ In this Act, unless the context otherwise requires,—
 
 **drug-testing obligation**, in [sections 250](#DLM6783653), [261](#DLM6783679), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
 
-**earner levies** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
-
 **employee** is defined in [clause 20(5)](#DLM6784936) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
 **employment**,—
@@ -11571,7 +11524,7 @@ In this Act, unless the context otherwise requires,—
 
 **in-hand allowance** means, for the purposes of [sections 270](#DLM6783715), [280](#DLM6783728), and [341](#DLM6783826), the component of a youth support payment set out in clause 7 of Part 6 of [Schedule 4](#DLM6784849)
 
-**incentive payment**, for the purposes of sections [55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [452A(2)(d)](#LMS209600), means a payment referred to in any of clauses 8 to 10 of Part 6 of [Schedule 4](#DLM6784849)
+**incentive payment**, for the purposes of [sections 55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [453(2)(f)](#DLM6784028), means a payment referred to in any of clauses 8 to 10 of Part 6 of [Schedule 4](#DLM6784849)
 
 **income** has the meaning given to it by [Part 2](#DLM6784816) of Schedule 3, unless that meaning is modified by other enactments in or made under this Act (for example, the following enactments:
 
@@ -11966,8 +11919,6 @@ In this Act, unless the context otherwise requires,—
 
 **standard costs** is defined in [sections 98](#DLM6783293) and [428(2)(b)](#DLM6783998) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428](#DLM6783998)
 
-**standard tax** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
-
 **start date** is defined in [section 264(4)](#DLM6783686) for the purposes of section 264
 
 **strike** has the same meaning as in [section 81](../2000/24-employment-relations-act-2000.md#DLM59966) of the Employment Relations Act 2000
@@ -12116,7 +12067,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 <details><summary>Amendment history</summary>
 
 - Schedule 2 **automated electronic system**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support debt recovery by reduced further payments of child support**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **child support deduction**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -12129,13 +12080,13 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **deemed receipt**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **disruption**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **earner levies**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **foreign child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **general provisions child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **incentive payment**: amended, on 22 February 2024, by [section 7(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(a)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(b)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 1** paragraph (b): amended, on 1 April 2021, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
@@ -12165,7 +12116,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **specified person**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (b): replaced, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **specified provision** paragraph (c): inserted, on 1 July 2023, by [section 37(2)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
-- Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **standard tax**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -13128,11 +13079,11 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 
 ## Schedule 4 Rates of benefits
 
-[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026), [452A](#LMS209600), [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026),  [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 heading: amended, on 6 June 2019, by [section 12](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206314) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 4 heading: amended, on 22 February 2024, by [section 8](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937105) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 
 </details>
 
@@ -17268,6 +17219,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3): [Part 1](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937106)
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): [Part 2](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825504)
 
