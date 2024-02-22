@@ -9,11 +9,19 @@ assent: "2019-02-27"
 
 # Social Workers Registration Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/3/en/2019-02-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/3/en/2024-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 February 2024
 
 **Assent:** 27 February 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,11 +37,17 @@ This Act is the Social Workers Registration Legislation Act 2019.
 
 (1) [Sections 4](#DLM7396622), [6](#LMS119745), [9](#LMS74720), [10](#DLM7396631), [11](#DLM7396633), [13](#DLM7396639), [14](#LMS35524), [15](#LMS86814), [17](#LMS87033), [19](#LMS110966), [21](#LMS109241), [23](#LMS119198), [28](#LMS109242), [30](#LMS87034), [31](#LMS87035), [37](#DLM7396644), [41](#LMS119151), [43](#LMS110972), [46](#LMS109244), [48](#LMS110979), [51](#LMS90880), [52](#LMS87448), [54](#LMS130627), [56](#LMS110991), [59](#LMS110200), [60](#LMS110201), [62](#LMS87455), [63](#LMS87456), [67](#LMS110915), [81](#LMS110918), [83](#LMS110209), [84](#LMS110214), [86](#LMS111131), [92](#LMS110226), [97](#LMS110919), [102](#LMS124428), [108](#LMS110920), [110](#LMS110921), [113](#LMS119141), [124](#LMS110922), [136](#LMS109486), [140](#LMS70864), [142](#LMS110924), [144(2)](#DLM7396714), and [Part 2](#DLM7396729) of Schedule 1 come into force on the day that is 2 years after the date on which this Act receives the Royal assent.
 
-(2) [Section 24](#DLM7396640) comes into force on the day that is 5 years after the date on which this Act receives the Royal assent.
+(2) [Section 24](#DLM7396640) comes into force on 28 February 2026.
 
 (3) [Section 116](#DLM7396703) comes into force on the day that is 3 months after the date on which this Act receives the Royal assent.
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): replaced, on 22 February 2024, by [section 4](../2024/4-social-workers-registration-legislation-amendment-act-2024.md#LMS831811) of the Social Workers Registration Legislation Amendment Act 2024 (2024 No 4).
+
+</details>
 
 <a id="DLM7396619"></a>
 
@@ -63,7 +77,7 @@ See s 2(3). Affects s 116
 
 See s 2(1).
 
-2024-02-27
+2026-02-28
 
 [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914)
 
@@ -2435,24 +2449,22 @@ In [section 70(2)](../2003/17-social-workers-registration-act-2003.md#DLM190252)
 > - (a) continues as the chairperson or a deputy chairperson until their term of appointment expires; or
 > - (b) continues as a member until 5 years has elapsed since the date on which they were appointed in accordance with section 118(1)(b) of this Act.
 
-**Legislative history**
+**Notes**
 
-2017-08-09 Introduction (Bill 297–1)
+### 1 General
 
-2017-08-17 First reading and referral to Social Services Committee
+This is a consolidation of the Social Workers Registration Legislation Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2017-11-08 Reinstated before Social Services and Community Committee
+### 2 Legal status
 
-2018-04-16 Reported from Social Services and Community Committee (Bill 297–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2019-02-12 Second reading
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2019-02-19 Committee of the whole House (Bill 297–3)
+### 3 Editorial and format changes
 
-2019-02-20 Recommittal to committee of the whole House, committee of the whole House (297-4)
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-2019-02-21 Third reading
+### 4 Amendments incorporated in this consolidation
 
-2019-02-27 Royal assent
-
-This Act is administered by the Ministry of Social Development.
+[Social Workers Registration Legislation Amendment Act 2024](../2024/4-social-workers-registration-legislation-amendment-act-2024.md#LMS831800) (2024 No 4)
