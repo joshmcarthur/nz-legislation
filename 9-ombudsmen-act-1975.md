@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 29 February 2024
 
 **Assent:** 26 June 1975
 
@@ -1515,8 +1515,6 @@ New Zealand Lotteries Commission
 
 New Zealand Post Limited
 
-New Zealand Productivity Commission
-
 New Zealand Qualifications Authority
 
 New Zealand Railways Corporation
@@ -1838,7 +1836,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Naval Forces: repealed, on 1 July 1993, by section 5(2)(d) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Patriotic Fund Board: repealed, on 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 - Schedule 1 Part 2 New Zealand Post Limited: inserted, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Schedule 1 Part 2 New Zealand Productivity Commission: inserted, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+- Schedule 1 Part 2 New Zealand Productivity Commission: repealed, on 29 February 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 - Schedule 1 Part 2 New Zealand Qualifications Authority: inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 New Zealand Railways Corporation: inserted, on 1 April 1982, by [section 120(3)(b)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Schedule 1 Part 2 New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board: inserted, on 1 July 2005, by [section 82(1)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
@@ -2267,6 +2265,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md)
+
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 47](../2023/45-education-and-training-amendment-act-2023.md#LMS823983)
@@ -2436,8 +2436,6 @@ Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../201
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
-
-New Zealand Productivity Commission Act 2010 (2010 No 136): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md)
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
