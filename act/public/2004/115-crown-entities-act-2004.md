@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2023-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2024-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2023
+**Version as at:** 29 February 2024
 
 **Assent:** 21 December 2004
 
@@ -4440,7 +4440,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Independent Police Conduct Authority |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |
-| New Zealand Productivity Commission |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |
@@ -4462,7 +4461,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
-- Schedule 1 Part 3 New Zealand Productivity Commission: inserted, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+- Schedule 1 Part 3 New Zealand Productivity Commission: repealed, on 29 February 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 - Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Schedule 1 Part 3 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -5290,6 +5289,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md)
+
 Education and Training Amendment Act 2023 (2023 No 45): [section 41](../2023/45-education-and-training-amendment-act-2023.md#LMS823973)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 10](../2022/75-statutes-amendment-act-2022.md#LMS600079)
@@ -5379,8 +5380,6 @@ Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../201
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 Legal Services Act 2011 (2011 No 4): [section 144](../2011/4-legal-services-act-2011.md#DLM3143015)
-
-New Zealand Productivity Commission Act 2010 (2010 No 136): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
