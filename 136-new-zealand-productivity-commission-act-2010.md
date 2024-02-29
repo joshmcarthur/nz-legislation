@@ -9,9 +9,9 @@ assent: "2010-12-20"
 
 # New Zealand Productivity Commission Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/136-new-zealand-productivity-commission-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/136/en/2024-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 29 February 2024
 
 **Assent:** 20 December 2010
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Productivity Commission Act 2010: repealed, on 29 February 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -233,5 +239,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[New Zealand Productivity Commission Act Repeal Act 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) (2024 No 1)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
