@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 5 April 2012
 
@@ -7378,6 +7378,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [47L](../1986/121-fair-trading-act-1986.md#DLM5838542) | Authorised employee may obtain and execute search warrant to monitor and enforce compliance with certain standards and notices | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) | [109](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) | Constable or inspector may obtain and execute search warrant to search for evidence of offences against [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (other than against [sections 126](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) and [131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171)) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [109A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) and [109B](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) | Constable or inspector may obtain and execute search warrant to search for evidence of offences against [section 126](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) or [131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of Films, Videos, and Publications Classification Act 1993 | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+| [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904) | [63(3)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103064) and [64](../2021/13-financial-market-infrastructures-act-2021.md#LMS117170) | Investigator of designated FMI may exercise search powers | All |
 | [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) | [29(1) and (3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231098) | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | Constable may obtain and execute search warrant to search for evidence of offence against [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) or any regulations made under that Act | All |
 | [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) | [170(1)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888435) | FENZ inspector may enter and inspect land and buildings for the purposes specified in [section 170(2)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888435) of the Fire and Emergency New Zealand Act 2017 | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -7533,6 +7534,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Schedule: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
 - Schedule: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
 - Schedule: amended, on 5 October 2023, by [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245) of the Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12).
@@ -7620,6 +7622,8 @@ Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21): Part 2 [subpart 1](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS310561)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
