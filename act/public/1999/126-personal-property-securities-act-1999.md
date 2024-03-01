@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 March 2024
 
 **Assent:** 14 October 1999
 
@@ -2435,25 +2435,26 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 </details>
 
-### Priority of interests of certain operators of designated settlement system
+### Priority of interests of certain operators of designated FMI
 
 <details><summary>Amendment history</summary>
 
 - Heading: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Heading: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
 <a id="DLM2589604"></a>
 
-#### 103A Priority of interests of certain operators of designated settlement system
+#### 103A Priority of interests of certain operators of designated FMI
 
-(1) The interest of an operator in personal property has priority over any security interest (including a purchase money security interest) in the same personal property if a participant in a designated settlement system has, in accordance with the rules of that designated settlement system,—
+(1) The interest of an operator in personal property has priority over any security interest (including a purchase money security interest) in the same personal property if a participant in a designated FMI has, in accordance with the rules of that designated FMI,—
 
 - (a) either—
   - (i) granted a security interest in that personal property in favour of the operator; or
   - (ii) transferred that personal property, or the participant’s interest in that personal property, to the operator; and
 - (b) taken that action for the purpose of, or in connection with, either—
-  - (i) effecting a settlement in accordance with the rules of that designated settlement system; or
+  - (i) effecting a settlement in accordance with the rules of that designated FMI; or
   - (ii) mitigating a loss that may be incurred by the operator if the participant defaults.
 
 (2) Subsection (3) applies if—
@@ -2465,35 +2466,36 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 (3) If this subsection applies, the operator—
 
 - (a) does not have to comply with [section 114(1)](#DLM47109) in respect of that personal property; and
-- (b) may immediately apply the personal property, in accordance with the rules of the designated settlement system,—
+- (b) may immediately apply the personal property, in accordance with the rules of the designated FMI,—
   - (i) to satisfy the participant's obligations in respect of which the participant is in default; or
   - (ii) to mitigate any loss incurred by the operator as a result of the participant's default.
 
-(4) Whether a loss has been incurred and whether a participant has defaulted, for the purposes of this section, must be determined by reference to, and in accordance with, the rules of the designated settlement system.
+(4) Whether a loss has been incurred and whether a participant has defaulted, for the purposes of this section, must be determined by reference to, and in accordance with, the rules of the designated FMI.
 
 (5) This section overrides anything in this Act to the contrary.
 
 (6) In this section,—
 
-**operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under [section 156N(3)(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989 as being an operator to whom this section applies
+- (a) **designated FMI** means a designated FMI (as defined in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021)—
+  - (i) to which [subpart 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS103061) of Part 3 of that Act applies; and
+  - (ii) whose designation notice specifies under [section 29(2)(b)](../2021/13-financial-market-infrastructures-act-2021.md#LMS155999) of that Act that the specified operator is an operator to whom this section applies; and
+- (b) **operator** means an operator of a designated FMI who is (and at the time in question remains) the specified operator in relation to the designated FMI; and
+- (c) **rules** is to be read in accordance with [section 35](../2021/13-financial-market-infrastructures-act-2021.md#LMS103026) of the Financial Market Infrastructures Act 2021; and
+- (d) other terms used that are defined in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021 have the meanings given in that section.
 
-**participant**—
-
-- (a) means a person who has agreed to participate in a settlement system in accordance with the rules of that system; and
-- (b) includes an operator of a designated settlement system if the designation under [section 156N(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989 so provides
-
-**rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989.
-
-(7) In this section, **designated settlement system** and **settlement** have the meanings given to them by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) or [156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 103A: added, on 24 November 2009, by [section 22](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474124) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 103A heading: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(1): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 103A(1)(a)(ii): amended, on 11 May 2021, by [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809) of the Financial Market Infrastructures Act 2021 (2021 No 13).
-- Section 103A(6) **operator**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 103A(6) **participant** paragraph (b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 103A(6) **rules**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 103A(7): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 103A(1)(b)(i): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(3)(b): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(4): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(6) replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 103A(7) repealed, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -4680,7 +4682,7 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
-Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
+Financial Market Infrastructures Act 2021 (2021 No 13): [sections 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809), [163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
