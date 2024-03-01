@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 January 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 28 September 1993
 
@@ -93,7 +93,7 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **court** means the High Court of New Zealand
 
-**designated settlement system** has the meaning set out in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989
+**designated FMI** means a designated FMI as defined in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021 and to which [subpart 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS103061) of Part 3 of that Act applies
 
 **director** has the meaning set out in [section 126](#DLM320630)
 
@@ -197,6 +197,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **relevant interest** has the meaning set out in [section 146](#DLM320681)
 
+**rules**, in relation to a designated FMI, is to be read in accordance with [section 35](../2021/13-financial-market-infrastructures-act-2021.md#LMS103026) of the Financial Market Infrastructures Act 2021
+
 **secured creditor**, in relation to a company, means a person entitled to a charge on or over property owned by that company
 
 **share** has the meaning set out in [section 35](#DLM320142)
@@ -275,8 +277,8 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **code company**: inserted, on 3 July 2014, by [section 27](../2014/46-companies-amendment-act-2014.md#DLM4094988) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **control interest**: inserted, on 1 May 2015, by [section 36](../2014/46-companies-amendment-act-2014.md#DLM6144112) of the Companies Amendment Act 2014 (2014 No 46).
-- Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) **designated settlement system**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 2(1) **designated FMI**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 2(1) **designated settlement system**: repealed, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) **enforcement country**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -298,6 +300,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (ba): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **rules**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 2(1) **securities**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **spouse**: replaced, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **stock exchange**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2065,13 +2068,13 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
   - (i) the Act or the constitution expressly permits the board to refuse or delay registration for the reasons stated; or
   - (ii) any identification number assigned to the shares or issued to the holder of the shares under a system of transfer approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013 is not recorded on the form of transfer of the shares or otherwise communicated in writing to the company by or on behalf of the transferor.
 
-(1A) If shares in a company are transferred in accordance with the rules of a designated settlement system, the company may refuse to complete or delay the registration of the transfer of the shares if—
+(1A) If shares in a company are transferred in accordance with the rules of a designated FMI, the company may refuse to complete or delay the registration of the transfer of the shares if—
 
 - (a) the board of the company resolves, within 30 working days of the date on which the settlement was effected, to refuse or delay registration of the transfer, and the resolution sets out in full the reasons for doing so; and
 - (b) notice of the resolution, including those reasons, is sent to the transferor and to the transferee within 5 working days of the resolution being passed by the board; and
 - (c) this Act or the constitution of the company expressly permits the board to refuse or delay registration for the reasons stated.
 
-(2) Subject to subsections (1) and (1A), if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated settlement system, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013,—
+(2) Subject to subsections (1) and (1A), if a company fails to enter or cause to be entered the name of the transferee on the share register on a transfer of shares effected in accordance with the rules of a designated FMI, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013,—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231); and
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(1)](#DLM323235).
@@ -2082,6 +2085,8 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 - Section 85(1)(c): replaced, on 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 85(1)(c)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 85(1A): inserted, on 24 November 2009, by [section 17(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 85(1A): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 85(2): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 85(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(a)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(b)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -2271,7 +2276,7 @@ For the purposes of this Act, **ultimate holding company information** means inf
 - (b) the class of shares held by that person; and
 - (c) the number of shares held by that person.
 
-(2) Nothing in subsections (1) or (5) applies in relation to a company the shares in which can be transferred in accordance with the rules of a designated settlement system, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013, that does not require a share certificate for the transfer of shares.
+(2) Nothing in subsections (1) or (5) applies in relation to a company the shares in which can be transferred in accordance with the rules of a designated FMI, or under a system approved under [section 376](../2013/69-financial-markets-conduct-act-2013.md#DLM4091546) of the Financial Markets Conduct Act 2013, that does not require a share certificate for the transfer of shares.
 
 (3) A shareholder in a company, not being a company to which subsection (1) or subsection (2) applies, may apply to the company for a certificate relating to some or all of the shareholder's shares in the company.
 
@@ -2297,6 +2302,7 @@ For the purposes of this Act, **ultimate holding company information** means inf
 <details><summary>Amendment history</summary>
 
 - Section 95(2): replaced, on 24 November 2009, by [section 18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 95(2): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 95(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 95(6A): inserted, on 1 July 1994, by section 13 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 95(6A): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -11196,7 +11202,7 @@ to do any of the things specified in subsection (3).
 - (b) does not include—
   - (i) a netting agreement to which [sections 310A to 310O](#DLM322351) apply; or
   - (ii) any contract of the company that constitutes a transaction under a netting agreement; or
-  - (iii) a settlement instruction or a settlement under the rules of a settlement system that is declared to be a designated settlement system under [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989.
+  - (iii) a settlement instruction or a settlement under the rules of a designated FMI.
 
 (3) A disclaimer under this section—
 
@@ -11220,8 +11226,7 @@ to do any of the things specified in subsection (3).
 - Section 269(2)(a)(ii): replaced, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 269(2)(a)(iii): inserted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 269(2)(b): replaced, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 269(2)(b)(iii): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 269(2)(b)(iii): amended, on 24 November 2009, by [section 19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498404) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 269(2)(b)(iii): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -19011,6 +19016,8 @@ Companies (Maximum Priority Amount) Order 2021 (LI 2021/256): [clause 3](https:/
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
+
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 194](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352739)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -19105,7 +19112,7 @@ Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-ame
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md)
 
-Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 16–19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011)
+Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 17](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014), [18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067)
 
