@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 March 2024
 
 **Assent:** 5 May 2002
 
@@ -6426,7 +6426,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (1) This section applies if a person is convicted of any of the following offences:
 
 - (a) an offence punishable by imprisonment for a term of more than 12 months, or by imprisonment for life:
-- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), 35(1)(b), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)](../1998/110-land-transport-act-1998.md#DLM7413508), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
+- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), 35(1)(b), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)(c)](../1998/110-land-transport-act-1998.md#DLM7413508), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
 
 (2) A court may exercise the power in subsection (3) if a person is convicted of an offence referred to in subsection (1) and the court by or before which the offender is convicted is satisfied—
 
@@ -6456,6 +6456,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
+- Section 128(1)(b): amended, on 1 March 2024, by [section 40](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842482) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 128(1)(b): amended, on 11 August 2017, by [section 105(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 128(1)(b): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 128(2): replaced, on 1 December 2009, by [section 6(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470213) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
@@ -6484,6 +6485,11 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (a) it will result in extreme hardship to the offender or undue hardship to any other person; or
 - (b) an interlock is or is to be fitted to the motor vehicle.
 
+(4A) Despite subsection (3), if the subsequent offence is against [section 52A(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM7413508) of the Land Transport Act 1998, the court must—
+
+- (a) make a confiscation order under subsection (3); or
+- (b) order that the vehicle be forfeited to the Crown under [section 142AAB](#LMS941710).
+
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in subsection (1) must be treated as a conviction for an offence specified in that subsection.
 
 1985 No 120 [s 84(2A), (2AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -6502,6 +6508,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 129(2): amended, on 11 August 2017, by [section 105(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(3): amended, on 11 August 2017, by [section 105(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(4): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(4A): inserted, on 1 March 2024, by [section 41](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842483) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -7327,6 +7334,128 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 - Section 142(1): amended, on 1 December 2009, by [section 20(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 142(2): replaced, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 142(3): inserted, on 1 December 2009, by [section 20(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470248) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
+
+</details>
+
+### Forfeiture of vehicles used in offence of failing to stop, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941707"></a>
+
+#### 142AAA Interpretation of terms used in sections 142AAB to 142AAF
+
+[Section 127](#DLM136837) applies, with all necessary modifications, to [sections 142AAB to 142AAF](#LMS941710).
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAA: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941710"></a>
+
+#### 142AAB Forfeiture of vehicle used in offence of failing to stop, etc
+
+(1) This section applies if a person is convicted of an offence against [section 52A(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM7413508) of the Land Transport Act 1998.
+
+(2) The court may make an order under subsection (3) if satisfied that, at the time of the conviction, the offender or a substitute for the offender owns or has an interest in the motor vehicle that was used in the commission of the offence.
+
+(3) The court may order that the motor vehicle be forfeited to the Crown.
+
+(4) [Section 128(3A) to (5)](#DLM136850) applies, with any necessary modifications, to the making of a forfeiture order under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAB: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941712"></a>
+
+#### 142AAC Offence to sell or dispose of motor vehicle subject to forfeiture order
+
+(1) This section applies if a motor vehicle—
+
+- (a) is subject to a forfeiture order under [section 142AAB(3)](#LMS941710) or a confiscation order under [section 142AAE(4)](#LMS941716); and
+- (b) has not yet been surrendered to, or seized by, a Registrar, bailiff, or constable.
+
+(2) A person who sells or disposes of the motor vehicle or any part of the motor vehicle commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAC: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941714"></a>
+
+#### 142AAD Offence to remove forfeited vehicle
+
+A person who removes or attempts to remove a motor vehicle surrendered to or seized by a bailiff or constable under [section 132](#DLM136861) (as modified by [section 142AAF](#LMS941718)) from the custody of that bailiff or constable, or from the custody of the Registrar of the court (without the approval of the Registrar), commits an offence and is liable on conviction to a fine not exceeding $200.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAD: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941716"></a>
+
+#### 142AAE Offender must not acquire new interest in motor vehicle for 12 months
+
+(1) This section applies if—
+
+- (a) a court makes an order for the forfeiture of a motor vehicle under [section 142AAB](#LMS941710); or
+- (b) a court has made an order under [section 131(2)(a)](#DLM136860) (as applied by [section 142AAF](#LMS941718)) prohibiting an offender from acquiring a motor vehicle for 12 months.
+
+(2) The offender must not, within 12 months after the date of the order, acquire any interest in any motor vehicle.
+
+(3) A person who acquires any interest in a motor vehicle in contravention of subsection (2) commits an offence and is liable on conviction to a fine not exceeding $500.
+
+(4) If a court convicts a person of an offence against this section, then instead of, or in addition to, imposing a fine, the court may order that the motor vehicle concerned be confiscated.
+
+(5) If a court orders the confiscation of a motor vehicle under subsection (4), [sections 129EA](#DLM4640203), [130](#DLM136859), [131 to 135](#DLM136860), [136A](#DLM2602757), [137](#DLM136866) (except section 137(3)(g)), and [138 to 142](#DLM136867) (as applied and modified by [section 142AAF](#LMS941718)) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAE: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941718"></a>
+
+#### 142AAF Modified application of confiscation scheme to forfeiture
+
+(1) If a court orders the forfeiture of a motor vehicle under [section 142AAB](#LMS941710), the provisions specified in subsection (2) apply, with all necessary modifications, to the order, the motor vehicle, the offender and other persons, and in all other respects, in the same way as they apply if a court orders the confiscation of a vehicle under [section 128](#DLM136850) or [129](#DLM136853).
+
+(2) The following provisions apply:
+
+- (a) [sections 129B to 129D](#DLM2602505) (relating to written cautions given to persons with interest in motor vehicles involved in offences):
+- (b) [sections 129E](#DLM2602508) and [129EA](#DLM4640203) (relating to appeals against confiscation):
+- (c) [section 130](#DLM136859) (court may order declaration of ownership to be completed):
+- (d) [sections 130A](#DLM2602555) and [131](#DLM136860) (relating to the effect of any disposal of a motor vehicle or ownership or other interest in it):
+- (e) [sections 132](#DLM136861), [134](#DLM136863), and [135](#DLM136864) (relating to the enforcement of a confiscation order):
+- (f) [section 136A](#DLM2602757) (Registrar must apply for deregistration of motor vehicle subject to confiscation and destruction order):
+- (g) [section 137](#DLM136866) (except section 137(3)(g)) and [sections 138 to 141C](#DLM136867) (relating to the sale of confiscated motor vehicles):
+- (h) [section 142](#DLM136872) (order may be cancelled on application by bona fide purchaser).
+
+(3) Modifications to the application of the provisions specified in subsection (2) include the following:
+
+- (a) a reference to the confiscation of a motor vehicle, or an order for the confiscation of a motor vehicle, under [section 128](#DLM136850) must be read as a reference to the forfeiture of a motor vehicle, or an order for the forfeiture of a motor vehicle, under [section 142AAB](#LMS941710):
+- (b) any other reference to the confiscation of a motor vehicle must be read as a reference to the forfeiture of a motor vehicle:
+- (c) a reference to an offence specified in [section 128(1)](#DLM136850) must be read as a reference to an offence against [section 52A(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM7413508) of the Land Transport Act 1998 (as referred to in [section 142AAB(1)](#LMS941710)):
+- (d) any reference to an offender in connection with an offence specified in [section 128](#DLM136850) or [129](#DLM136853) must be read as a reference to an offender in connection with an offence against [section 52A(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM7413508) of the Land Transport Act 1998 (as referred to in [section 142AAB(1)](#LMS941710)):
+- (e) any other reference to [section 128](#DLM136850) must be read as a reference to [section 142AAB](#LMS941710):
+- (f) any reference to any section specified in subsection (2) must be read as a reference to that section as applied and modified by this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AAF: inserted, on 1 March 2024, by [section 42](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842490) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -9058,6 +9187,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 2 [subpart 1](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS834758)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [section 10](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754024)
 
