@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/84/en/2011-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/84/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2011
+**Version as at:** 1 March 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 29th day of March 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the Land Transport Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,13 +52,13 @@ In these regulations, unless the context otherwise requires,—
 
 **approved vehicle recovery service operator** means a vehicle recovery service operator with whom the Commissioner or an authorised officer has entered into an arrangement
 
-**arrangement** means an arrangement entered into under [section 97](../../../act/public/1998/110-land-transport-act-1998.md#DLM435046) of the Act for the purpose of providing for the towage or storage of vehicles seized and impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) or [section 122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
+**arrangement** means an arrangement entered into under [section 97](../../../act/public/1998/110-land-transport-act-1998.md#DLM435046) of the Act for the purpose of providing for the towage or storage of vehicles seized and impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../../../act/public/1998/110-land-transport-act-1998.md#LMS941170), or [122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
 
 **authorised officer** means an officer authorised by the Commissioner to enter into an arrangement
 
 **employee** means an employee of an approved storage provider or an approved vehicle recovery service operator
 
-**impounded vehicle** means any motor vehicle seized and impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), [96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045), or [122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
+**impounded vehicle** means any motor vehicle seized and impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../../../act/public/1998/110-land-transport-act-1998.md#LMS941170), [96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045), or [122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
 
 **public holiday** means a day listed as a holiday in [section 44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003
 
@@ -66,6 +66,8 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **arrangement**: amended, on 1 March 2024, by [section 74(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864804) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Regulation 2 **impounded vehicle**: amended, on 1 March 2024, by [section 74(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864804) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Regulation 2 **impounded vehicle**: amended, on 1 October 2007, by [regulation 4](../2007/236-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md#DLM445772) of the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Amendment Regulations 2007 (SR 2007/236).
 - Regulation 2 **public holiday**: substituted, on 1 April 2004, by [section 91(2)](../../../act/public/2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 
@@ -168,10 +170,12 @@ Every approved storage provider, approved vehicle recovery service operator, and
 
 (1) While a vehicle is impounded, an approved storage provider must accept any payment offered on account of any fees and charges owing for the storage of that vehicle.
 
-(2) For the purposes of [section 98(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435047) of the Act, an approved storage provider must provide the owner of an impounded vehicle who is unable to pay in full the fees or charges owing in respect of that vehicle with the opportunity to make payments by instalment unless the provider considers that the provider would suffer unreasonable prejudice to the provider's financial position as a consequence, having regard to the amount owed and the owner's ability to pay and the need of the storage provider to make a reasonable profit.
+(2) For the purposes of [section 98(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435047) of the Act, an approved storage provider must provide the registered person for an impounded vehicle (or the owner of the vehicle if it is unregistered) who is unable to pay in full the fees or charges owing in respect of that vehicle with the opportunity to make payments by instalment unless the provider considers that the provider would suffer unreasonable prejudice to the provider's financial position as a consequence, having regard to the amount owed and the ability of the registered person or the owner (as applicable) to pay and the need of the storage provider to make a reasonable profit.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(2): amended, on 1 March 2024, by [section 75(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864808) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Regulation 12(2): amended, on 1 March 2024, by [section 75(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864808) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Regulation 12(2): amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
@@ -194,7 +198,7 @@ The fees prescribed by or assessed under [regulation 13](#DLM278679) are inclusi
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 April 1999.
 
@@ -202,51 +206,26 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 May 2011, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 3 [subpart 3](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864802)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
-Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Amendment Regulations 2007 (SR 2007/236)
+[Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Amendment Regulations 2007](../2007/236-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md#DLM445763) (SR 2007/236)
 
 Holidays Act 2003 (2003 No 129): [section 91(2)](../../../act/public/2003/129-holidays-act-2003.md#DLM237502)
