@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2023
+**Version as at:** 1 March 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -150,6 +150,8 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
+Electronic address:
+
 Occupation:
 
 Date of birth:
@@ -210,7 +212,7 @@ Limit exceeded by: \[*specify*\] km/h
 
 ###### Payment of infringement fee(s)
 
-The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice attached to vehicle, delivered personally, or posted*\]
+The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice attached to vehicle, delivered personally, posted, or sent by electronic means*\]
 
 ###### Procedures for payment of penalty
 
@@ -265,6 +267,8 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 March 2024, by [section 65(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865298) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 1: amended, on 1 March 2024, by [section 65(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865298) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 1: amended, on 11 March 2023, by [regulation 4(1)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
 - Schedule 1: amended, on 11 March 2023, by [regulation 4(2)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
 - Schedule 1: amended, on 11 March 2023, by [regulation 4(3)](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814329) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
@@ -302,6 +306,8 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
+Electronic address:
+
 Occupation:
 
 Date of birth:
@@ -333,7 +339,7 @@ Locality:
 
 ###### Payment of infringement fee(s)
 
-The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice delivered personally or posted*\]
+The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice delivered personally or posted, or sent by electronic means*\]
 
 ###### Procedures for payment of penalty
 
@@ -379,6 +385,13 @@ If you do not request a hearing and you do not pay the infringement fee within t
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence and your address for replies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 1 March 2024, by [section 66(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865299) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 1A: amended, on 1 March 2024, by [section 66(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865299) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
 <a id="DLM4506515"></a>
 
 ## Schedule 2 Moving vehicle offence or special vehicle lane offence infringement notice
@@ -406,6 +419,8 @@ Full name: \[*first name(s), family name*\]
 Date of birth:
 
 Full address:
+
+Electronic address:
 
 Sex:
 
@@ -441,15 +456,15 @@ Offence:
 
 The infringement fee payable is: $\[*amount*\]
 
-This infringement fee is payable within 28 days after: \[*Earliest date notice delivered personally or posted*\]
+This infringement fee is payable within 28 days after: \[*Earliest date notice delivered personally posted, or sent by electronic means*\]
 
 ###### Details of speeding offence (if applicable)
 
-Speed limit: \[*specify*\] km/h
+Speed limit (or average weighted speed limit, if applicable): \[*specify*\] km/h
 
-Alleged speed: \[*specify*\] km/h
+Alleged speed (or alleged average speed, if applicable): \[*specify*\] km/h
 
-Limit exceeded by: \[*specify*\] km/h
+Limit (or average weighted speed limit, if applicable) exceeded by: \[*specify*\] km/h
 
 ###### Procedures for payment of penalty
 
@@ -505,7 +520,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was driving the vehicle; and
   - (b) you advised the enforcement authority in writing of this immediately after becoming aware of the alleged offence; and
   - (c) you gave to the enforcement authority a statutory declaration—
-    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, and telephone number; or
+    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, and telephone number; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
 ###### Next steps
@@ -516,6 +531,12 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 March 2024, by [section 67(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 2: amended, on 1 March 2024, by [section 67(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 2: amended, on 1 March 2024, by [section 67(3)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 2: amended, on 1 March 2024, by [section 67(3)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 2: amended, on 1 March 2024, by [section 67(3)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 2: amended, on 1 March 2024, by [section 67(4)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865300) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 2: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -543,6 +564,8 @@ Address for correspondence and payment:
 Full name: \[*first name(s), family name*\]
 
 Full address:
+
+Electronic address:
 
 Date of birth:
 
@@ -628,7 +651,7 @@ Infringement fee payable: $\[*amount*\]
 
 ###### Payment of overloading infringement fee(s)
 
-The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice attached to vehicle, delivered personally, or posted*\]
+The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice attached to vehicle, delivered personally, posted, or sent by electronic means*\]
 
 ###### Procedures for payment of penalty
 
@@ -675,6 +698,13 @@ If there is anything in these notes you do not understand, you should consult a 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 March 2024, by [section 68(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871378) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 3: amended, on 1 March 2024, by [section 68(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871378) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
 
 <a id="DLM4506522"></a>
 
@@ -821,6 +851,8 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Sex:
@@ -835,7 +867,7 @@ The enforcement authority shown above alleges that you committed an infringement
 
 This is an offence against \[*specify enactment and provision applicable.*\]
 
-\[*In the case of a speeding offence, set out the applicable speed limit and the speed at which the driver was travelling at the time of the offence.*\]
+\[*In the case of a speeding offence, set out the applicable speed limit (or the average weighted speed limit, if applicable) and the speed (or the average speed, if applicable) at which the driver was travelling at the time of the offence.*\]
 
 \[*In the case of an infringement offence (other than a speeding offence) in respect of which a scale of infringement fees is prescribed depending on the extent of the offence, here set out the extent of the infringement offence alleged.*\]
 
@@ -946,7 +978,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was driving the vehicle; and
   - (b) you advised the enforcement authority in writing of this immediately after becoming aware of the alleged offence; and
   - (c) you gave to the enforcement authority a statutory declaration—
-    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, and telephone number; or
+    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, and telephone number; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
 ###### Information relating to stationary vehicle offences
@@ -966,7 +998,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was unlawfully in charge of the vehicle; and
   - (b) you advised the enforcement authority in writing of this as soon as practicable after becoming aware of the alleged offence; and
   - (c) you gave the enforcement authority a statutory declaration—
-    - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle, by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, and telephone number; or
+    - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle, by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, electronic address, and telephone number; or
     - (ii) establishing that you could not identify the other person after taking all reasonable steps to do so.
 
 <a id="LMS53009"></a>
@@ -989,6 +1021,11 @@ If you do not request a hearing and you do not pay the infringement fee or the a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 1 March 2024, by [section 69(1)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5: amended, on 1 March 2024, by [section 69(1)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5: amended, on 1 March 2024, by [section 69(1)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5: amended, on 1 March 2024, by [section 69(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5: amended, on 1 March 2024, by [section 69(3)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS871379) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 5: amended, on 11 March 2023, by [regulation 5](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814331) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023 (SL 2023/20).
 - Schedule 5: amended, on 18 June 2018, by [regulation 9(1)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 - Schedule 5: amended, on 18 June 2018, by [regulation 9(2)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
@@ -1026,6 +1063,8 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Driver licence No:
@@ -1040,7 +1079,7 @@ The enforcement authority shown above alleges that you committed an infringement
 
 - (a) the driver of the vehicle described in this notice, failed to pay the prescribed toll; or
 - (b) the person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle (the **registered person**) at the time that the driver failed to pay the toll, also failed to pay the toll and did not, within 28 days after being notified of the non-payment of the toll, supply to the toll operator, in a sworn statement in writing or a statutory declaration,—
-  - (i) the name and address of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have led to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+  - (i) the name and address (or electronic address) of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have led to the identification of the person who was in charge or control of the vehicle at the relevant time; or
   - (ii) a statement that the vehicle was a stolen vehicle at the relevant time.
 
 ###### Alleged infringement offence details
@@ -1117,6 +1156,13 @@ If you do not request a hearing and you do not pay the infringement fee within 2
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 1 March 2024, by [section 70(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865554) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 6: amended, on 1 March 2024, by [section 70(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865554) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
 <a id="DLM4506534"></a>
 
 ## Schedule 7 Toll offence infringement reminder notice
@@ -1145,6 +1191,8 @@ Full name: \[*first name(s), family name*\]
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Driver licence No:
@@ -1165,7 +1213,7 @@ The enforcement authority shown above alleges that you committed an infringement
 
 - (a) the driver of the vehicle described in this notice, failed to pay the prescribed toll; or
 - (b) the person registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle (the **registered person**) at the time that the driver failed to pay the toll, also failed to pay the toll and did not, within 28 days after being notified of the non-payment of the toll, supply to the toll operator, in a sworn statement in writing or a statutory declaration,—
-  - (i) the name and address of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have led to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+  - (i) the name and address (or electronic address) of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have led to the identification of the person who was in charge or control of the vehicle at the relevant time; or
   - (ii) a statement that the vehicle was a stolen vehicle at the relevant time.
 
 ###### Infringement offence details
@@ -1242,6 +1290,13 @@ If you do not request a hearing and you do not pay the infringement fee or the a
 
 **Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your address for replies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7: amended, on 1 March 2024, by [section 71(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865555) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 7: amended, on 1 March 2024, by [section 71(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865555) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
 <a id="DLM4506517"></a>
 
 ## Schedule 8 Special vehicle lane offence infringement notice
@@ -1265,6 +1320,8 @@ Address for correspondence and payment:
 Full name: \[*first name(s), family name*\]
 
 Full address:
+
+Electronic address:
 
 Occupation:
 
@@ -1365,7 +1422,7 @@ If there is anything in these notes you do not understand, you should consult a 
     - (ii) another person was driving the vehicle; and
   - (b) you advised the enforcement authority in writing of this immediately after becoming aware of the alleged offence; and
   - (c) you gave to the enforcement authority a statutory declaration—
-    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, and telephone number; or
+    - (i) identifying the driver, by giving the full name and full address of the driver and any other identifying particulars, so far as they are within your knowledge, such as the driver's date of birth, occupation, electronic address, and telephone number; or
     - (ii) establishing that you could not identify the driver, after taking all reasonable steps to do so.
 
 ###### Next steps
@@ -1376,6 +1433,8 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8: amended, on 1 March 2024, by [section 72(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865556) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 8: amended, on 1 March 2024, by [section 72(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865556) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 8: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -1403,6 +1462,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 3 [subpart 2](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865297)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2023](../2023/20-land-transport-infringement-and-reminder-notices-amendment-regulations-2023.md#LMS814322) (SL 2023/20)
 
