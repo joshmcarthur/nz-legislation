@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 March 2024
 
 **Assent:** 21 June 2005
 
@@ -4831,7 +4831,7 @@ A statutory manager has, and may exercise, all of the powers conferred on a liqu
 - (b) a covered bond SPV (within the meaning of [section 139B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828722) of the Banking (Prudential Supervision) Act 1989):
 - (c) a licensed insurer (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010):
 - (d) a non-bank deposit taker (within the meaning of NBDT in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013):
-- (e) an operator of a designated settlement system (within the meaning of [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989).
+- (e) an operator of a designated FMI (within the meaning of [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021).
 
 (2) The Minister must consult the Reserve Bank before making a recommendation under [section 96](#LMS358859).
 
@@ -4860,7 +4860,7 @@ A statutory manager has, and may exercise, all of the powers conferred on a liqu
 - Section 111: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 111(1)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 111(1)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 111(1)(e): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)(e): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -7953,6 +7953,8 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Par
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Overseas Investment Amendment Act 2021](../2021/17-overseas-investment-amendment-act-2021.md#LMS342654) (2021 No 17)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
