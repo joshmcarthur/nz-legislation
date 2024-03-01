@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2023-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2023
+**Version as at:** 1 March 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -249,14 +249,16 @@ A notice telling a person that his or her driver licence is suspended for 28 day
 
 <a id="DLM280156"></a>
 
-#### 8 Impoundment of motor vehicles under section 96 of Act
+#### 8 Impoundment of motor vehicles under section 96, 96AAA, or 96AAB of Act
 
-A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act, must be in the form set out in [Schedule 4](#DLM280543) or [4A](#DLM2666038) (whichever is appropriate), or a form to the same effect.
+A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given or sent to a person under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) (including as applied by [sections 96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145) and [96AAB](../../../act/public/1998/110-land-transport-act-1998.md#LMS941170)) of the Act must be in the form set out in [Schedule 4](#DLM280543), [4AAA](#LMS941862), or [4A](#DLM2666038) (whichever is appropriate), or a form to the same effect.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8 heading: amended, on 1 March 2024, by [section 57(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832695) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Regulation 8 heading: amended, on 1 October 2007, by [regulation 5](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972669) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Regulation 8: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Regulation 8: amended, on 1 March 2024, by [section 57(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832695) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Regulation 8: amended, on 1 March 2024, by [section 57(3)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832695) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Regulation 8: amended, on 17 December 2009, by [regulation 4](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2633920) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009 (SR 2009/398).
 
 </details>
@@ -265,12 +267,12 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 
 #### 8A Impoundment of motor vehicles under section 96A of Act
 
-A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045) of the Act, must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
+A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given or sent to a person under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045) of the Act must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 1 October 2007, by [regulation 6](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972670) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Regulation 8A: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Regulation 8A: amended, on 1 March 2024, by [section 58](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869828) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -1627,13 +1629,14 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <a id="DLM280543"></a>
 
-## Schedule 4 Vehicle seizure and impoundment notice (illegal street racing offence/failure to stop)
+## Schedule 4 Vehicle seizure and impoundment notice (illegal street racing offence/failure to give information)
 
 [r 8](#DLM280156)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4: substituted, on 17 December 2009, by [regulation 6](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2625714) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009 (SR 2009/398).
+- Schedule 4 heading: amended, on 1 March 2024, by [section 59(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -1647,9 +1650,13 @@ Notice No:
 
 ###### Part 1
 
+*Do not include in notice to registered person unless registered person is also driver*
+
 Driver’s full name:
 
 Full address:
+
+Electronic address:
 
 Telephone number:
 
@@ -1658,11 +1665,15 @@ Date of birth:
 Occupation:
 
 Driver licence number:
+
+*Do not include in notice to driver unless driver is also registered person*
 
 Registered person’s full name:
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Occupation:
@@ -1670,6 +1681,8 @@ Occupation:
 Telephone number:
 
 Driver licence number:
+
+*Include in all notices*
 
 Date of offence:
 
@@ -1688,7 +1701,9 @@ I am seizing and impounding, or seizing and authorising the impoundment of, the 
 - (\_\_(a) you operated that vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Land Transport Act 1998 (the **Act**).
 - (\_\_(b) without reasonable excuse, you operated that vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act.
 - (\_\_(c) you operated that vehicle in circumstances referred to in [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
-- (\_\_(d) the driver failed to stop or to remain stopped in the circumstances referred to in [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
+- (d) in the circumstances referred to in [section 96AAB(1)](../../../act/public/1998/110-land-transport-act-1998.md#LMS941170) of the Act, you,—
+  - (\_\_(i) as driver of the vehicle, failed or refused to provide information or provided false or misleading information in response to a demand for information made under [section 114(3)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+  - (\_\_(ii) as the registered person for, or the hirer of, the motor vehicle, without reasonable excuse, failed or refused to provide information or provided false or misleading information in response to a request under [section 118(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435112) of the Act.
 
 ###### The vehicle is seized and impounded for 28 days.
 
@@ -1706,7 +1721,7 @@ Enforcement officer ID:
 
 Station:
 
-Part 2 of this form outlines rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
+Part 2 of this form outlines rights (including an outline of the rights of appeal given to the registered person for, or hirer of, an impounded vehicle (or the owner of the vehicle, if it is not registered) under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
 
 ###### Part 2
 
@@ -1722,7 +1737,7 @@ Part 2 of this form outlines rights (including an outline of the rights of appea
 
 ###### What are my appeal rights?
 
-- (3) If you are the registered person of the motor vehicle that has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police; if that appeal is unsuccessful, you may then appeal to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist that prevented you from appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+- (3) If you are the registered person of the motor vehicle that has been seized and impounded (or the owner of the vehicle, if it is not registered), you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police; if that appeal is unsuccessful, you may then appeal to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist that prevented you from appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
 
 ###### What are the grounds for appeal?
 
@@ -1732,11 +1747,16 @@ Part 2 of this form outlines rights (including an outline of the rights of appea
     - (i) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (ii) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle without reasonable excuse in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (iii) if [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the driver operated the vehicle in a manner that breached a qualifying bylaw and the vehicle was subject to a warning notice issued under [section 22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710) of the Act; or
-    - (iv) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, a person driving the vehicle had failed to stop (or remain stopped) as signalled, requested, or required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+    - (iv) *\[Revoked\]*
+  - (ba) the enforcement officer who seized the motor vehicle did not believe on reasonable grounds that—
+    - (i) either—
+      - (A) the driver of the vehicle failed or refused to provide information or provided false or misleading information in response to a demand for information made by the officer under [section 114(3)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105); or
+      - (B) the registered person for, or the hirer of, the motor vehicle, without reasonable excuse, failed or refused to provide information or provided false or misleading information in response to a request under [section 118(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435112); and
+    - (ii) impounding the vehicle is necessary to prevent a serious threat to road safety; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
-  - (d) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
-  - (e) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
-  - (f) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person (not being the driver who failed to stop (or remain stopped)) either—
+  - (d) if [section 96(1A) or (1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) or [96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145) of the Act applies, the registered person or vehicle owner did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
+  - (e) if [section 96(1A) or (1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) or [96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145) of the Act applies, the registered person or vehicle owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
+  - (f) if [section 96AAB](../../../act/public/1998/110-land-transport-act-1998.md#LMS941170) of the Act applies, the registered person or vehicle owner (not being the driver who failed to stop (or remain stopped)) either—
     - (i) did not know, and could not reasonably have been expected to know, the identity of the driver; or
     - (ii) has otherwise provided the information requested under [section 118(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435112) of the Act.
 
@@ -1770,7 +1790,198 @@ Part 2 of this form outlines rights (including an outline of the rights of appea
 
 ###### Release of vehicle
 
-- (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle (*or* operated the vehicle), or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the 28-day impoundment period if the registered person or authorised person—
+- (12) The storage provider must release the impounded vehicle to the registered person (or the owner of the vehicle, if it is not registered) or a person authorised by the registered person (or owner) if your appeal is successful. The storage provider must release the impounded vehicle to the registered person (or owner) if the Police finally decide not to take proceedings against the person who drove the vehicle (*or* operated the vehicle), or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person (or owner) of the vehicle, or a person authorised by the registered person (or owner), on or after the close of the 28-day impoundment period if the registered person (or owner) or authorised person—
+  - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person’s copy of this notice; and
+  - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person (or owner) may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
+
+###### Vehicle may be seized under warrant
+
+- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+
+###### Vehicle and personal property may be sold by storage provider
+
+- (14) The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle, and any personal property found in the vehicle, if—
+  - (a) 10 days have elapsed since the close of the impoundment period; and
+  - (b) the registered person for the vehicle (or the owner of the vehicle, if it is not registered) or a person authorised by the registered person (or owner) has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
+  - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(3)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(4)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(5)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(6)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(7)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(8)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(9)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(10)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(11)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(12)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(13)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(14)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(14)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(14)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(14)(d)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 1 March 2024, by [section 59(15)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832698) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4 form: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 4 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
+
+</details>
+
+<a id="LMS941862"></a>
+
+## Schedule 4AAA Vehicle seizure and impoundment notice (failure to stop or remain stopped)
+
+[r 8](#DLM280156)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4AAA: inserted, on 1 March 2024, by [section 60](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS882310) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941863"></a>
+
+### Form Form of vehicle seizure and impoundment notice (failure to stop or remain stopped)
+
+Section 96AAA, Land Transport Act 1998
+
+Notice No:
+
+###### Part 1
+
+###### *Do not include in notice to registered person unless registered person is also driver*
+
+Driver’s full name:
+
+Full address:
+
+Electronic address:
+
+Telephone number:
+
+Date of birth:
+
+Occupation:
+
+Driver licence number:
+
+###### *Do not include in notice to driver unless driver is also registered person*
+
+Registered person’s full name:
+
+Full address:
+
+Date of birth:
+
+Occupation:
+
+Telephone number:
+
+Driver licence number:
+
+###### *Include in all notices*
+
+Date of offence:
+
+Time of offence:
+
+Date of seizure:
+
+Time of seizure:
+
+###### **Advice to driver or operator or owner or registered person**
+
+I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 6 months because I believe, on reasonable grounds, that the vehicle was driven on a road while the driver failed to stop or to remain stopped in the circumstances referred to in [section 96AAA](../../../act/public/1998/110-land-transport-act-1998.md#LMS941145) of the Land Transport Act 1998 (the **Act**).
+
+###### **The vehicle is seized and impounded for 6 months**.
+
+Registration number or VIN:
+
+Make:
+
+Model:
+
+Vehicle year:
+
+It is to be impounded at:
+
+Enforcement officer ID:
+
+Station:
+
+Part 2 of this form outlines rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
+
+###### Part 2
+
+###### Outline of rights relating to impoundment of vehicle referred to in this notice
+
+###### What about personal property in the vehicle?
+
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release, or they will be released to a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957.
+
+###### Will my trailer be impounded?
+
+- (2) A trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle at the time of seizure and impoundment will not be seized or impounded.
+
+###### What are my appeal rights?
+
+- (3) If you are the registered person of the motor vehicle that has been seized and impounded (or the owner of the vehicle, if it is not registered), you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police; if that appeal is unsuccessful, you may then appeal to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days after the date on which the vehicle was seized and impounded. After that time, you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist that prevented you from appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+
+###### What are the grounds for appeal?
+
+- (4) The grounds for appeal are that—
+  - (a) the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
+  - (b) the enforcement officer who seized the vehicle did not believe on reasonable grounds that, at the time of driving (*or* operating) the vehicle on a road, a person driving the vehicle had failed to stop (or remain stopped) as signalled, requested, or required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+  - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
+  - (d) the registered person (or the owner of the vehicle, if it is not registered) did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+  - (e) the registered person (or the owner) took all reasonable steps to prevent the operator of the vehicle from contravening [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+  - (f) the registered person (or owner)—
+    - (i) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
+    - (ii) either—
+      - (A) did not know, and could not reasonably have been expected to know, the identity of the driver; or
+      - (B) has otherwise provided the information requested under [section 118(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435112); or
+  - (g) release of the vehicle to the registered person (or the owner) is appropriate because—
+    - (i) the seizure and impoundment of the vehicle have resulted or will result in—
+      - (A) extreme hardship to that person (whether in relation to employment or otherwise); or
+      - (B) undue hardship to a person other than that person (whether in relation to employment or otherwise); and
+    - (ii) release of the vehicle is not contrary to the interests of road safety; or
+  - (h) the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth).
+
+###### How do I lodge an appeal?
+
+- (5) If you believe you have grounds for appealing against the impoundment of the vehicle, you should go to the Police station nearest to where the vehicle was impounded and pick up a copy of the appeal documents. The appeal must be in writing and set out in a statutory declaration. It must clearly state the grounds for the appeal. The declaration must be taken in front of someone entitled to take statutory declarations. You must lodge your appeal with the Police within 14 days after the date on which the vehicle was seized and impounded.
+
+###### Who will determine my appeal?
+
+- (6) The initial appeal against the impoundment of a vehicle will be determined by an enforcement officer authorised for the purpose by the Commissioner of Police.
+
+###### Is there a time limit within which an appeal must be determined?
+
+- (7) The officer who determines your appeal must do so as soon as is reasonably practicable and not later than 2 working days after the day of lodgement, in the case of an appeal lodged on the ground that the impounded vehicle was a stolen or converted vehicle at the time of seizure and impoundment, and not later than 5 working days after the day of lodgement, in any other case.
+
+###### Results of appeal to Police
+
+- (8) The officer who determines your appeal will either allow the appeal or dismiss it. They may refuse to consider your appeal if satisfied that the appeal is frivolous or vexatious, or that you have provided insufficient information. If your appeal is not dismissed on those grounds, the officer who considers it will allow it if satisfied that one of the grounds listed in paragraph 4 is established. If they are not satisfied that one of the grounds listed in paragraph 4 is established, the appeal will be dismissed.
+
+###### Appeal to District Court
+
+- (9) If your appeal is dismissed, you may appeal to the District Court where a District Court Judge will decide whether your appeal should be allowed. An appeal to a District Court must be made not later than 28 days after the date on which you were notified of the decision appealed against, or within such further period as the court may allow. Requirements about the way in which the appeal is to be made and determined are specified in [section 111](../../../act/public/1998/110-land-transport-act-1998.md#DLM435092) of the Act. The District Court must determine the appeal only on the grounds specified in the Act.
+
+###### Towage and storage fees
+
+- (10) The fees for towage and storage are set out in regulations. You can obtain a copy of the fees from your nearest Police station.
+
+###### How do I go about paying the fees?
+
+- (11) If you are the registered person, you are required to do 1 of the following **within 38 days after the vehicle was seized and impounded**:
+  - (a) pay the fees and charges for towage and storage:
+  - (b) enter into an arrangement with the vehicle recovery operator (for towage) or the storage provider (for storage) for the payment of those fees and charges (for example, an arrangement for payment by instalments).
+
+###### Release of vehicle
+
+- (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle (*or* operated the vehicle), or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the impoundment period if the registered person or authorised person—
   - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person’s copy of this notice; and
   - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
@@ -1781,16 +1992,9 @@ Part 2 of this form outlines rights (including an outline of the rights of appea
 ###### Vehicle and personal property may be sold by storage provider
 
 - (14) The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle, and any personal property found in the vehicle, if—
-  - (a) 10 days have elapsed since the close of the impoundment period; and
-  - (b) the registered person of the vehicle or a person authorised by the registered person has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
+  - (a) 38 days have elapsed since the vehicle was seized and impounded; and
+  - (b) the registered person for the vehicle (or the owner, if the vehicle is not registered) or a person authorised by the registered person (or owner) has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
   - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 form: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Schedule 4 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
-
-</details>
 
 <a id="DLM2666038"></a>
 
@@ -1814,9 +2018,13 @@ Notice No:
 
 ###### Part 1
 
+*Do not include in notice to registered person unless registered person is also driver*
+
 Driver’s full name:
 
 Full address:
+
+Electronic address:
 
 Telephone number:
 
@@ -1825,11 +2033,15 @@ Date of birth:
 Occupation:
 
 Driver licence number:
+
+*Do not include in notice to driver unless driver is also registered person*
 
 Registered person’s full name:
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Occupation:
@@ -1837,6 +2049,8 @@ Occupation:
 Telephone number:
 
 Driver licence number:
+
+*Include in all notices*
 
 Date of offence:
 
@@ -1876,7 +2090,7 @@ Enforcement officer ID:
 
 Station:
 
-Part 2 of this form outlines your rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
+Part 2 of this form outlines your rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle (or the owner of the vehicle, if it is not registered) under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
 
 If a blood sample has been taken, the impounded vehicle will be released to you when you are notified of the result of the blood test, but only if—
 
@@ -1897,7 +2111,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### What are my appeal rights?
 
-- (3) If you are the registered person of the motor vehicle that has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+- (3) If you are the registered person of the motor vehicle that has been seized and impounded (or the vehicle’s owner, if the vehicle is not registered), you may appeal against the seizure and impoundment of the vehicle. In the first instance you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time you may appeal to the District Court only with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
 
 ###### What are the grounds for appeal?
 
@@ -1912,8 +2126,8 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
       - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57AA](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
     - (v) the driver was driving contrary to the conditions of an alcohol interlock licence; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
-  - (d) the registered person did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
-  - (e) the registered person took all reasonable steps to prevent the driver from driving the vehicle; or
+  - (d) the registered person (or the vehicle’s owner, if the vehicle is not registered) did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
+  - (e) the registered person (or the vehicle’s owner, if the vehicle is not registered) took all reasonable steps to prevent the driver from driving the vehicle; or
   - (f) the driver drove the vehicle in a serious medical emergency (including carrying a person who was about to give birth to a child).
 
 ###### How do I lodge an appeal?
@@ -1946,9 +2160,9 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### Release of vehicle
 
-- (12) The storage provider must release the impounded vehicle to the registered person or a person authorised by the registered person if your appeal is successful. The storage provider must release the impounded vehicle to the registered person if the Police finally decide not to take proceedings against the person who drove the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person of the vehicle, or a person authorised by the registered person, on or after the close of the 28-day impoundment period if the registered person or authorised person—
+- (12) The storage provider must release the impounded vehicle to the registered person (or the owner of the vehicle, if it is not registered) or a person authorised by the registered person (or owner) if your appeal is successful. The storage provider must release the impounded vehicle to the registered person (or owner) if the Police finally decide not to take proceedings against the person who drove the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person (or owner) of the vehicle, or a person authorised by the registered person (or owner), on or after the close of the 28-day impoundment period if the registered person (or owner) or authorised person—
   - (a) shows proof of identity and either proof of ownership of the vehicle or the registered person’s copy of this notice; and
-  - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
+  - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person (or owner) may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
 ###### Vehicle may be seized under warrant
 
@@ -1958,11 +2172,24 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 - (14) The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle, and any personal property found in the vehicle, if—
   - (a) 10 days have elapsed since the close of the impoundment period; and
-  - (b) the registered person of the vehicle or a person authorised by the registered person has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
+  - (b) the registered person for the vehicle (or the owner of the vehicle, if it is not registered) or a person authorised by the registered person (or owner) has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
   - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(3)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(4)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(5)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(6)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(7)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(8)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(9)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(9)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(9)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(9)(d)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 4A form: amended, on 1 March 2024, by [section 61(10)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS839363) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 4A form: amended, on 1 November 2013, by [regulation 6(1)](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635126) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 4A form: amended, on 1 November 2013, by [regulation 6(2)](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635126) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 4A form: amended, on 1 October 2012, by [regulation 6(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678909) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
@@ -1995,6 +2222,8 @@ Driver’s full name:
 
 Full address:
 
+Electronic address:
+
 Date of birth:
 
 Occupation:
@@ -2006,6 +2235,8 @@ Driver licence No:
 Transport Service Operator’s full name:
 
 Full address:
+
+Electronic address:
 
 Date of birth:
 
@@ -2047,7 +2278,7 @@ Enforcement officer ID:
 
 Station:
 
-An outline of rights (including an outline of the rights of appeal given to the owner of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act) is printed on the reverse of this page.
+An outline of rights (including an outline of the rights of appeal given to the registered person for an impounded vehicle, or the owner of an impounded vehicle that is not registered, under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act) is printed on the reverse of this page.
 
 ###### Outline of rights relating to impoundment of vehicle referred to in this notice
 
@@ -2061,7 +2292,7 @@ Trailers and any other vehicle without motive power that is being towed by or is
 
 ###### What are my appeal rights?
 
-If you are the owner of the motor vehicle that has been seized and impounded, you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
+If you are the registered person for the motor vehicle that has been seized and impounded (or the owner of that vehicle if it is not registered), you may appeal against the seizure and impoundment of the vehicle. In the first instance, you may appeal to the Police and, if that appeal is unsuccessful, to the District Court. These appeal rights are set out in full in [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act.
 
 ###### What are the grounds for appeal?
 
@@ -2106,10 +2337,12 @@ If you are liable to pay fees for towage or storage, the law, in general, requir
 
 ###### Release of vehicle
 
-The storage provider must release the impounded vehicle to the owner or a person authorised by the owner if your appeal is successful. The storage provider must release the impounded vehicle to the owner if the Police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the owner of the vehicle, or a person authorised by the owner, on or after the close of the 28-day impoundment period if the owner or authorised person—
+The storage provider must release the impounded vehicle to the registered person (or the owner if the vehicle is not registered) or a person authorised by the registered person (or owner) if your appeal is successful. The storage provider must release the impounded vehicle to the registered person (or the owner) if the Police finally decide not to take proceedings against the person who drove the vehicle or operated the vehicle, or if proceedings have been taken and the person is acquitted. The Act specifies other circumstances in which an impounded vehicle may be released before the close of the 28-day impoundment period. The storage provider must release the impounded vehicle to the registered person (or the owner) or a person authorised by the registered person (or owner) on or after the 28-day impoundment period if the registered person (or owner) or authorised person—
 
-- (a) shows proof of identity and either proof of ownership of the vehicle or the owner’s copy of this notice; and
-- (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that an owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
+- (a) shows proof of identity and,—
+  - (i) in the case of the registered person, proof of registration of the vehicle in their name; or
+  - (ii) in the case of the owner, proof of ownership of the vehicle; and
+- (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that a registered person or an owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
 If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
@@ -2118,13 +2351,22 @@ If you decide to appeal to the Police, you must lodge your appeal with the Polic
 The storage provider may apply to an enforcement officer authorised by the Commissioner of Police for approval to dispose of the impounded vehicle if, and any personal property found in the vehicle,—
 
 - (a) 10 days have elapsed since the close of the impoundment period; and
-- (b) the vehicle owner or a person authorised by the owner has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
+- (b) the registered person (or the owner if the vehicle is not registered) or a person authorised by the registered person (or owner) has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
 - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(1)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(2)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(3)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(4)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(5)(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(5)(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(5)(c)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(5)(d)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(5)(e)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 5 form: amended, on 1 March 2024, by [section 62(6)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869836) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Schedule 5 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
-- Schedule 5 form: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5 form: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
@@ -2253,8 +2495,8 @@ Under [section 98A(4)(a)](../../../act/public/1998/110-land-transport-act-1998.m
 Alternatively, under [section 98A(4)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2611437) of the Act, the Commissioner may cancel this notice if—
 
 - (a) the vehicle was stolen or converted at the time the person named in Part 1 used it in a way that gave rise to the charge; or
-- (b) the owner of the vehicle named in Part 2 took all reasonable steps to prevent the person named in Part 1 from using the vehicle in a way that gave rise to the charge; or
-- (c) the Commissioner is satisfied that prohibiting the sale of the vehicle would entail undue hardship to the person named in Part 1, the owner of the motor vehicle named in Part 2, or any other person.
+- (b) the registered person for the vehicle named in Part 2 took all reasonable steps to prevent the person named in Part 1 from using the vehicle in a way that gave rise to the charge; or
+- (c) the Commissioner is satisfied that prohibiting the sale of the vehicle would entail undue hardship to the person named in Part 1, the registered person for the motor vehicle named in Part 2, or any other person.
 
 ###### Appeal of notice to District Court
 
@@ -2265,6 +2507,13 @@ The court must determine the appeal on 1 or more of the grounds specified in [se
 The court may confirm or cancel the notice.
 
 Every notice appealed against continues in force pending the determination of the appeal, and no person is excused from complying with the notice on the ground that an appeal is pending.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form: amended, on 1 March 2024, by [section 63(a)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869840) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Schedule 6 form: amended, on 1 March 2024, by [section 63(b)](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS869840) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
 
 <a id="DLM3787469"></a>
 
@@ -2316,6 +2565,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 3 [subpart 1](../../../act/public/2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832700)
+
 Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5): [section 44](../../../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378955)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2021](../2021/57-land-transport-offences-and-penalties-amendment-regulations-2021.md#LMS458257) (LI 2021/57)
@@ -2365,8 +2616,6 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2009](../2009/398-land-transport-offences-and-penalties-amendment-regulations-no-2-2009.md#DLM2633913) (SR 2009/398)
 
 Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36): [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564)
-
-Land Transport Amendment Act 2009 (2009 No 17): [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2009](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379434) (SR 2009/290)
 
