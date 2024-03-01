@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 26 June 1975
 
@@ -1105,6 +1105,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Regulation
+
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -1187,6 +1189,7 @@ Treasury
 - Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
 - Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+- Schedule 1 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/6-ombudsmen-ministry-for-regulation-order-2024.md#LMS936819) of the Ombudsmen (Ministry for Regulation) Order 2024 (SL 2024/6).
 - Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: repealed, on 18 January 2018, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518316) of the Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301).
 - Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
@@ -2264,6 +2267,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Ombudsmen (Ministry for Regulation) Order 2024](../../../secondary-legislation/pco-drafted/2024/6-ombudsmen-ministry-for-regulation-order-2024.md#LMS936813) (SL 2024/6)
 
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md)
 
