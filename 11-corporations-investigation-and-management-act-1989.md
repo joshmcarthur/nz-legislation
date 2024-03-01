@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 1 March 2024
 
 **Assent:** 22 March 1989
 
@@ -185,15 +185,19 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, 
 
 **covered bond SPV** has the meaning given to it by [section 139B](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828722) of the Banking (Prudential Supervision) Act 1989
 
+**designated FMI** means a designated FMI within the meaning of the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904)
+
 **licensed insurer** means a licensed insurer within the meaning of the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
+
+**operator** means an operator within the meaning of the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904)
 
 **registered bank** means a registered bank within the meaning of [section 2(1)](157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
 
 (2) The Registrar must consult the Reserve Bank of New Zealand before—
 
-- (a) giving a written notice requiring any licensed insurer or registered bank to supply any information under [section 9](#DLM144907):
-- (b) appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under [section 19](#DLM144920):
-- (c) giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
+- (a) giving a written notice requiring any licensed insurer, registered bank, or operator of a designated FMI to supply any information under [section 9](#DLM144907):
+- (b) appointing any person to carry out an investigation of the affairs of any licensed insurer, registered bank, or operator of a designated FMI under [section 19](#DLM144920):
+- (c) giving a written notice to any licensed insurer, registered bank, or operator of a designated FMI that it is considered to be a corporation at risk.
 
 (3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer, non-bank deposit taker licensed under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), registered bank, or covered bond SPV.
 
@@ -202,7 +206,12 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, 
 - Section 8: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 8(1) **covered bond SPV**: inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(1) **covered bond SPV**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 8(1) **designated FMI**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 8(1) **operator**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 8(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 8(2)(a): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 8(2)(b): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 8(2)(c): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 8(3): amended, on 1 May 2014, by [section 90](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919123) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 8(3): amended, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -725,6 +734,10 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 
 (5) Subsections (1)(a) and (2) are subject to [section 139J(4)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Banking (Prudential Supervision) Act 1989.
 
+(6) The FMA must consult the Reserve Bank of New Zealand before making a recommendation under this section that would lead to an operator of a designated FMI being subject to statutory management.
+
+(7) In subsection (6), **designated FMI** and **operator** have the meanings given in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021.
+
 (8) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1964 No 134 s 38R(2), (3); 1986 No 131 s 10
@@ -746,6 +759,8 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 - Section 38(4): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(5): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 38(5): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 38(6): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 38(7): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 38(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -839,16 +854,20 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
   - (ii) the taking of an account, in accordance with the netting agreement, of all money due between the parties to the netting agreement in respect of transactions affected by the termination; and
 - (c) nothing in subsection (1) limits or prevents the exercise by a recognised clearing house (within the meaning of [section 310A](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993), of any right referred to in subsection (1)(d) to (f) in respect of any property of that corporation if the right that is exercised has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under a recognised multilateral netting agreement (within the meaning of that section).
 
-(8) In the case of netting under the rules of a settlement system that is declared to be a designated settlement system under [Part 5C](157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989,—
+(8) In the case of netting under the rules of a designated FMI to which [subpart 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS103061) of Part 3 of the Financial Market Infrastructures Act 2021 applies,—
 
 - (a) nothing in subsection (1) limits or prevents the exercise of any rights relating to the calculation of a netted balance under those rules; and
 - (b) nothing in subsection (1) limits or prevents the exercise of any right referred to in paragraphs (d) to (f) of that subsection in respect of any property of that corporation if the right that is exercised—
-  - (i) is provided under the rules of the designated settlement system; and
+  - (i) is provided under the rules of the designated FMI; and
   - (ii) has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
 (8A) Subsection (1) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Banking (Prudential Supervision) Act 1989.
 
-(9) For the purpose of subsection (8), **netted balance**, **netting**, and **rules** have the meanings set out in [section 156M](157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989.
+(9) In subsection (8) and this subsection,—
+
+- (a) **designated FMI**, **netting**, and **participant** have the meanings given in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021; and
+- (b) **netted balance** means any amount calculated in accordance with the rules of a designated FMI as the net debit payable by, or on behalf of, a participant of the designated FMI to, or on behalf of, another participant of that designated FMI for all or any claims or obligations to which those rules apply; and
+- (c) **rules** is to be read in accordance with [section 35](../2021/13-financial-market-infrastructures-act-2021.md#LMS103026) of the Financial Market Infrastructures Act 2021.
 
 (10) Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
 
@@ -876,14 +895,12 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 - Section 42(7): added, on 26 April 1999, by [section 3(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 42(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 42(8): added, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 42(8): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(8): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 42(8)(b)(i): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 42(8)(b)(i): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8A): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 42(8A): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(9): added, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 42(9): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 42(9): amended, on 24 November 2009, by [section 13(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(9): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 42(10): inserted, on 31 August 2019, by [section 16](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158568) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 42(11): inserted, on 31 August 2019, by [section 16](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158568) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 42(11): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
@@ -927,7 +944,7 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (3) Nothing in subsection (1) shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, to any person where the obligation to repay the deposit, or to pay the debt, or to discharge the obligation, was incurred by the corporation or by the statutory manager after the date upon which, and the time at which, the corporation became subject to statutory management.
 
-(4) Nothing in subsection (1) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 156T](157-reserve-bank-of-new-zealand-act-1989.md#DLM202038) of the Banking (Prudential Supervision) Act 1989, as the case may be. However, subsection (1) applies to the payment of the netted balance.
+(4) Nothing in subsection (1) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 57(1) and (2)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103050) of the Financial Market Infrastructures Act 2021, as the case may be. However, subsection (1) applies to the payment of the netted balance.
 
 (5) Subsection (1) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Banking (Prudential Supervision) Act 1989.
 
@@ -937,8 +954,7 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 - Section 44(3): amended, on 26 April 1999, by [section 4(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 44(4): added, on 26 April 1999, by [section 4(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
-- Section 44(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Section 44(4): amended, on 24 November 2009, by [section 14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 44(4): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 44(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 44(4): amended, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 44(5): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
@@ -1759,6 +1775,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
