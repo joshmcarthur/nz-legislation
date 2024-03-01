@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2022
+**Version as at:** 1 March 2024
 
 **Assent:** 18 April 2011
 
@@ -1881,8 +1881,6 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
-[Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989
-
 [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642)
 
 [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
@@ -1893,7 +1891,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 Part 2: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Schedule 1 Part 2: amended, on 30 January 2021, by [section 180](../2019/38-trusts-act-2019.md#DLM7383134) of the Trusts Act 2019 (2019 No 38).
 - Schedule 1 Part 2: amended, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 1 Part 2: amended, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -3940,7 +3938,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [reg
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
-Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
+Financial Market Infrastructures Act 2021 (2021 No 13): [sections 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809), [163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
