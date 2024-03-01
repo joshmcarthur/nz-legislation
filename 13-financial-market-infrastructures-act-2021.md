@@ -9,9 +9,9 @@ assent: "2021-05-10"
 
 # Financial Market Infrastructures Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/13/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/13/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 March 2024
 
 **Assent:** 10 May 2021
 
@@ -39,7 +39,7 @@ This Act is the Financial Market Infrastructures Act 2021.
 
 - (a) [Part 1](#LMS103001) (preliminary provisions and the regulator):
 - (b) [Part 2](#LMS103005) (regulator’s powers to require information, reviews, and independent reports):
-- (c) [sections 20](#LMS155985) to [29](#LMS155999) (making, revoking, and amending designations):
+- (c) [sections 20 to 29](#LMS155985) (making, revoking, and amending designations):
 - (d) [subpart 2](#LMS103025) of Part 3 (standards for designated FMIs):
 - (e) [Part 5](#LMS103150) (offences and pecuniary penalties), other than [sections 127(4)(b)(ii), (c)(ii) and (iii), (d)(i) to (iii), and (e)](#LMS103128) and [130(1)(a), (b), and (d) to (f) and (2)](#LMS103137):
 - (f) [Part 6](#LMS103182) (regulations, amendments, and other miscellaneous provisions), other than [section 163](#LMS103180):
@@ -61,6 +61,12 @@ This Act is the Financial Market Infrastructures Act 2021.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): the rest of this Act brought into force, on 1 March 2024, by [clause 2](../../../secondary-legislation/pco-drafted/2023/90-financial-market-infrastructures-act-2021-commencement-order-2023.md#LMS832118) of the Financial Market Infrastructures Act 2021 Commencement Order 2023 (SL 2023/90).
+
+</details>
 
 <a id="LMS103001"></a>
 
@@ -3596,5 +3602,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Financial Market Infrastructures Act 2021 Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/90-financial-market-infrastructures-act-2021-commencement-order-2023.md#LMS832114) (SL 2023/90)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
