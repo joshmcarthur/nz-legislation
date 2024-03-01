@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 March 2024
 
 Jerry Mateparae, Governor-General
 
@@ -7234,7 +7234,7 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
 
 - (a) a specified bank:
 - (b) a licensed derivatives issuer:
-- (c) an operator of a designated settlement system within the meaning of [Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989:
+- (c) an operator of a designated FMI:
 - (d) a company that is registered as a BIPRU 730k firm (a BIPRU investment firm that is not a collective portfolio management investment firm, a BIPRU 50K firm, or a BIPRU 125K firm) with the UK Financial Conduct Authority:
 - (e) a Futures Commission Merchant that is registered with the U.S. Commodity Futures Trading Commission under the Commodity Exchange Act (USA):
 - (f) any person who the derivatives issuer considers, on reasonable grounds, is unlikely to default on obligations under derivatives
@@ -7245,17 +7245,24 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
 
 **trust account** means an account at a specified bank that is in the name of the derivatives issuer and that is designated as a trust account.
 
-(2) [Regulations 239 to 250](#DLM6293663) do not apply to a person to the extent that the person is acting as the operator of—
+(2) [Regulations 239 to 250](#DLM6293663) do not apply to a person to the extent that the person is acting as—
 
-- (a) a designated settlement system (within the meaning of [Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989); or
-- (b) a clearing house of a licensed market.
+- (a) an operator of a designated FMI; or
+- (b) an operator of a clearing house of a licensed market.
+
+(3) In this regulation,—
+
+**designated FMI** has the meaning given in [section 5](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021
+
+**operator**, in relation to a designated FMI, has the meaning given in that section.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 238(1) **derivatives investor money**: amended, on 7 June 2018, by [regulation 14(1)](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14212) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 - Regulation 238(1) **derivatives investor property**: amended, on 7 June 2018, by [regulation 14(2)](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14212) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
-- Regulation 238(1) **hedging counterparty** paragraph (c): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
-- Regulation 238(2)(a): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Regulation 238(1) **hedging counterparty** paragraph (c): replaced, on 1 March 2024, by [section 163(2)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Regulation 238(2): replaced, on 1 March 2024, by [section 163(2)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Regulation 238(3): inserted, on 1 March 2024, by [section 163(2)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -24367,6 +24374,8 @@ Financial Markets Conduct (Climate-related Disclosures and Fees) Amendment Regul
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(2)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 [Financial Markets Conduct (Licensing of Administrators of Financial Benchmarks) Amendment Regulations 2020](../2020/319-financial-markets-conduct-licensing-of-administrators-of-financial-benchmarks.md#LMS432095) (LI 2020/319)
 
