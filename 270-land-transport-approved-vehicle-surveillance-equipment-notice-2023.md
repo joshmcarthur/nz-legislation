@@ -10,7 +10,15 @@ gazetted: "2023-09-21"
 
 # Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/270/en/2023-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/270-land-transport-approved-vehicle-surveillance-equipment-notice-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/270/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2024
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Transport and the New Zealand Police.
 
 This notice is made by the Minister of Transport under [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
@@ -46,12 +54,20 @@ This notice is the Land Transport (Approved Vehicle Surveillance Equipment) Noti
 
 - (a) with any 1 or more housing or mounting systems of any kind; and
 - (b) with or without any 1 or more items of supplementary equipment of any kind; and
-- (c) configured as a Redflex Halo red light and speed camera system; and
+- (c) whether configured as—
+  - (i) a Redflex Halo red light and speed camera system; or
+  - (ii) a Redflex Halo speed and average speed camera system; and
 - (d) however it is otherwise owned or operated as a kind of vehicle surveillance equipment for the purposes of the Act.
 
 (3) Examples of supplementary equipment (*see* subclause (2)(b)) include applicable speed limit data equipment, camera equipment, camera flash equipment, computer network equipment, data storage equipment, data transmission equipment, software or power supply equipment (for the camera system, 1 or more other items of supplementary equipment, or both), radar equipment (for example, mapping radar equipment), and time-synchonising equipment.
 
 (4) An example of how the camera system may be otherwise owned or operated as a kind of vehicle surveillance equipment for the purposes of the Act (*see* subclause (2)(d)) is the camera system operated in fixed or mobile application.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(2)(c): replaced, on 1 March 2024, by [clause 5](#LMS896546).
+
+</details>
 
 ### Amendment commencing on 1 March 2024
 
@@ -166,37 +182,26 @@ Dated at Auckland this 2nd day of September 2023.
 
 Hon David Parker,<br>Minister of Transport.
 
-<a id="LMS896559"></a>
-
-## Explanatory note
-
-**This note is not part of the notice, but is intended to indicate its general effect.**
-
-This notice is made under, and relates to kinds of vehicle surveillance equipment approved for the purposes of, the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) (the **Act**).
-
-#### Approval of Redflex Halo camera system
-
-*[Part 1](#LMS896547)* of this notice, most of which comes into force on 1 November 2023,—
-
-- approves the Redflex Halo camera system configured as a Redflex Halo red light and speed camera system as a kind of vehicle surveillance equipment for the purposes of the Act; and
-- amends the approval (*see [clause 5](#LMS896546)*) so that, on and after 1 March 2024, the approval covers the camera system whether configured as—
-  - a Redflex Halo red light and speed camera system; or
-  - a Redflex Halo speed and average speed camera system.
-
-#### Amendments and revocations
-
-*[Part 2](#LMS896556)* of this notice, which comes into force on 1 November 2023,—
-
-- amends 2015 and 2021 approval notices to ensure that 2 specified kinds of vehicle surveillance equipment (namely, the REDFLEXred-radar NK7 red light/speed camera system, and the REDFLEXspeed radar NK7 speed camera system) are approved with or without a device for transmitting data directly or indirectly to a computer system, even if that computer system is not maintained by or on behalf of the Police (for example, because it is maintained by or on behalf of the New Zealand Transport Agency); and
-- amends the 2021 approval notice to ensure that a specified kind of vehicle surveillance equipment (namely, the REDFLEXspeed radar NK7 speed camera system) is approved—
-  - together with 1 or more housing or mounting systems of any kind; and
-  - with or without any 1 or more items of supplementary equipment of any kind, for example, with or without all or any of the following:
-    - any supplementary camera equipment:
-    - a power supply device for the camera system, 1 or more other items of supplementary equipment, or both; and
-- revokes 1994, 2008, and 2013 approval notices that are spent because they approve kinds of vehicle surveillance equipment that are no longer in use.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 September 2023.
 
-This notice is administered by the Ministry of Transport and the New Zealand Police.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport (Approved Vehicle Surveillance Equipment) Notice 2023 (SL 2023/270): [clause 5](#LMS896546)
