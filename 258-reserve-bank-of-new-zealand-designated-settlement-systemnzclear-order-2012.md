@@ -10,9 +10,9 @@ gazetted: "2012-09-06"
 
 # Reserve Bank of New Zealand (Designated Settlement System—NZClear) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/258/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/258/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 March 2024
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Reserve Bank of New Zealand (Designated Settlement System—NZClear) Order 2012: revoked, on 1 March 2024, by [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+
+</details>
 
 Pursuant to [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance and the Minister of Commerce given in accordance with a joint recommendation of the Reserve Bank of New Zealand and the Financial Markets Authority, makes the following order.
 
@@ -193,3 +199,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
