@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 1 November 2007
 
@@ -105594,7 +105594,17 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 **When this section does not apply**
 
-(2) This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
+(2) This section does not apply to a custodial institution that is the specified operator of a designated FMI to the extent that the designated FMI is a settlement system. The exclusion extends to a nominee or agent of the specified operator.
+
+**Meaning of settlement system and other terms**
+
+(2B) For the purposes of subsection (2) and this subsection,—
+
+- (a) **FMI settlement** means a settlement within the meaning of [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021:
+- (b) **settlement system**—
+  - (i) means a system or arrangement for effecting FMI settlements or processing settlement instructions in accordance with rules; and
+  - (ii) includes a payment system:
+- (c) **designated FMI**, **rules**, **settlement instruction**, and **specified operator** have the same meanings as in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021.
 
 **Obligation to withhold**
 
@@ -105613,7 +105623,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 (6) For the purposes of this section and [sections RE 4](#DLM1520200) and [RF 4](#DLM1520318), a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -105640,18 +105650,27 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 (9) This section overrides [sections RE 7](#DLM1520210) and [RE 8](#DLM1520214) (which relate to amounts paid to trustees and nominees).
 
-amount, amount of tax, attributed PIE income, business, Commissioner, custodial institution, end investor, fixed establishment, investment income, New Zealand, non-resident, non-resident passive income, pay, portfolio investment entity, resident, resident passive income, RWT, RWT-exempt status
+amount, amount of tax, attributed PIE income, business, Commissioner, custodial institution, designated FMI, end investor, fixed establishment, FMI settlement, investment income, New Zealand, non-resident, non-resident passive income, pay, portfolio investment entity, resident, resident passive income, rules, RWT, RWT-exempt status, settlement instruction, settlement system, specified operator
 
 <details><summary>Amendment history</summary>
 
 - Section RE 10C: inserted, on 1 April 2020, by [section 181](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268096) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section RE 10C(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section RE 10C(2): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C(2B) heading: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C(2B): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by [section 132(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 10C(6)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 132(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)(b): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section RE 10C(6)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(7)(a)(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 161(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by [section 161(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 161(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 10C list of defined terms **designated FMI**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms **FMI settlement**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms **rules**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms **settlement instruction**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms **settlement system**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section RE 10C list of defined terms **specified operator**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -111672,6 +111691,8 @@ In this Act, unless the context requires otherwise,—
 
 **design registration application** means an application for a design registration
 
+**designated FMI** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **designated group investment fund** is defined in [section HR 3(6)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **designated source investments** is defined in [section HR 3(7)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
@@ -112452,6 +112473,8 @@ In this Act, unless the context requires otherwise,—
 **flat-owning company** is defined in [section CD 31(2)](#DLM1512643) (Flat-owning companies) for the purposes of that section, [section HA 6](#DLM1517141) (Corporate requirements), and the definition of **look-through company**
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
+
+**FMI settlement** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **foreign account information-sharing agreement** means a double tax agreement that facilitates the automatic exchange by the parties of information relating to financial accounts, including—
 
@@ -115353,6 +115376,8 @@ In this Act, unless the context requires otherwise,—
 
 **RSCT rules** is defined in [section RH 1](#DLM1690707) (RSCT rules and their application)
 
+**rules** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **RWT** means resident withholding tax and refers to an amount payable as income tax under the RWT rules
 
 **RWT-exempt status** means the status of an eligible person under [section RE 27](#DLM1520294) (RWT-exempt status) relating to the treatment of resident passive income derived by the person
@@ -115475,11 +115500,15 @@ In this Act, unless the context requires otherwise,—
   - (iv) a person with a contingent interest in the trust property, in the case that the trust fails:
   - (v) a decision-maker under the trust
 
+**settlement instruction** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
+
 **settlement of relationship property** is defined in [section FB 1B(a)](#DLM6759410) (Meaning of settlement of relationship property and property) for the purposes of [subpart FB](#DLM1516327) (Transfers of relationship property)
 
 **settlement of relationship property**
 
 **settlement of relationship property**
+
+**settlement system** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **settlor**,—
 
@@ -115718,6 +115747,8 @@ In this Act, unless the context requires otherwise,—
 **specified living allowance**
 
 **specified mineral**
+
+**specified operator** is defined in [section RE 10C(2B)](#LMS341106) (Obligations of custodial institutions in relation to certain payments of investment income) for the purposes of that section
 
 **specified option**,—
 
@@ -116670,6 +116701,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **descended associate**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(14)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **design registration application**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **designated FMI**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **detached tax credit**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 243(13)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **development**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(10)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -116876,6 +116908,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **fixed-rate share** paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **flat-owning company**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(14)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 **FMI settlement**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **foreign account information-sharing agreement**: replaced, on 1 July 2017, by [section 7](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912425) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **foreign ASAP**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(16)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -117623,6 +117656,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **routine government action**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **rules**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **RWT-exempt status**: inserted, on 1 April 2020, by [section 243(65)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **RWT exemption certificate**: repealed, on 1 April 2020, by [section 243(66)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **RWT proxy**: amended, on 23 March 2020, by [section 185(20)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -117662,9 +117696,11 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **settlement** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **settlement** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **settlement** paragraph (c): amended (with effect on 27 March 2021), on 31 March 2023, by [section 114(29)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 **settlement instruction**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **settlement of relationship property** first definition: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by [section 235(59)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **settlement of relationship property** second definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(72)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **settlement of relationship property** third definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(72)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **settlement system**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **settlor**: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(41)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **settlor** paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(51)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -117703,6 +117739,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **specified activity net loss**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified living allowance**: repealed, on 30 March 2021, by [section 135(40)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **specified operator**: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section YA 1 **specified period** paragraph (b): repealed, on 18 March 2019, by [section 278(36)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **spouse**: amended, on 1 July 2018, by [section 23(25)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -140746,6 +140783,8 @@ Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-r
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 1](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496042)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [Part 2](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352697)
 
