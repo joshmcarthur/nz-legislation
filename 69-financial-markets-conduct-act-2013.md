@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 13 September 2013
 
@@ -5274,17 +5274,20 @@ A person (**A**) has a relevant interest in a financial product that another per
 - (e) A is a bare trustee of a trust to which the product is subject; or
 - (f) A is a director of a body corporate and the body corporate has a relevant interest in the product; or
 - (g) A is a product holder of a body corporate and the body corporate's constitution gives the product holder pre-emptive rights on the transfer of the product, if all product holders of the products have pre-emptive rights on the same terms; or
-- (h) A is an operator of a designated settlement system (as defined in [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989) and is acting in the ordinary course of that business.
+- (h) A is an operator of a designated FMI and is acting in the ordinary course of that business.
 
 (2) Subsection (1)(a) to (h) do not apply to a person if the person is currently declared by the FMA, by notice under [section 562(1)(i)](#DLM4091827), to be a person that is not exempt under any of those paragraphs.
 
 (3) For the purposes of subsection (1)(e), a trustee may be a bare trustee even if he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
 
+(4) In subsection (1)(h), **designated FMI** and **operator** have the meanings given in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021.
+
 1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 238(1)(h): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 238(1)(h): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 238(4): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -6814,13 +6817,13 @@ To avoid doubt, market rules are not—
 - (a) may, in carrying out the review, take into account the most recent report and other information provided under [section 337](#DLM4091492) and any other information it considers appropriate; and
 - (b) must, after carrying out the review, provide a draft written report on its review to the licensed market operator and take into account any submissions made by the licensed market operator within the reasonable period for submissions specified by the FMA.
 
-(4) The FMA must not carry out a review of a designated settlement system (within the meaning of [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
+(4) The FMA must not carry out a review of a designated FMI (as defined in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
 
 1988 No 234 [s 36YB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 338(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 338(4): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -7800,8 +7803,10 @@ A person must not provide any of the following market services without holding, 
 (1) A person is exempt from the licensing requirement under [section 388](#DLM4091564) to the extent that the person—
 
 - (a) carries out activities that are covered by a financial product market licence:
-- (b) acts as the operator of a designated settlement system (within the meaning of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989):
+- (b) acts as an operator of a designated FMI:
 - (c) carries out activities as a participant in a licensed market, or in another prescribed overseas market, in the prescribed circumstances.
+
+(1A) In subsection (1)(b), **designated FMI** and **operator** have the meanings given in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021.
 
 **Exemptions for financial advice service**
 
@@ -7834,7 +7839,8 @@ A person must not provide any of the following market services without holding, 
 <details><summary>Amendment history</summary>
 
 - Section 389(1) heading: inserted, on 15 March 2021, by [section 17(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
-- Section 389(1)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 389(1)(b): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 389(1A): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 389(2) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(2): replaced, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -18567,17 +18573,25 @@ If an exclusion under [clauses 8 to 17](#LMS465864) applies to a person (**A**),
 
 #### 21 Other exclusions
 
-A client money or property service is not a regulated client money or property service if—
+(1) A client money or property service is not a regulated client money or property service if—
 
-- (a) the person giving the service is an operator of a designated settlement system under [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 and the service is provided by the receipt, holding, payment, or transfer of money or property in accordance with the rules of that settlement system; or
+- (a) the person giving the service is an operator of a designated FMI and the service is provided by the receipt, holding, payment, or transfer of money or property in accordance with the designated FMI’s rules; or
 - (b) the service is provided by a derivatives issuer in the ordinary course of acting as a derivatives issuer under a licence under [Part 6](#DLM4091561); or
 - (c) the service is provided by an employer to an employee in connection with a financial product made available through the person’s workplace.
+
+(2) In subclause (1)(a),—
+
+**designated FMI** and **operator** have the meanings given in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021
+
+**rules** is to be read in accordance with [section 35](../2021/13-financial-market-infrastructures-act-2021.md#LMS103026) of that Act.
 
 2008 No 91 [s 77C(1)(c)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 21: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 5 clause 21(1)(a): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Schedule 5 clause 21(2): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 
 </details>
 
@@ -19584,6 +19598,8 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 11
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 1](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479757)
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) (as amended by [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) (2021 No 31))
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
