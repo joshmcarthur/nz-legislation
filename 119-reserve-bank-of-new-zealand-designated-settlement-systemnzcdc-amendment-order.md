@@ -10,7 +10,9 @@ gazetted: "2017-06-08"
 
 # Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/119/en/2017-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/119/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 6th day of June 2017
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-This order is made under [section 156ZD](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202062) of the Reserve Bank of New Zealand Act 1989—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017: revoked, on 1 March 2024, pursuant to [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+
+</details>
+
+This order is made under [section 156ZD](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202062) of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the advice of the Minister of Finance and the Minister of Commerce and Consumer Affairs given in accordance with a joint recommendation of the Reserve Bank of New Zealand and the Financial Markets Authority.
@@ -174,8 +188,26 @@ This order, which comes into force on 7 July 2017, amends the [Reserve Bank of N
 - requiring the NZCDC contact person to notify the joint regulators a reasonable time in advance of changes to certain governance arrangements:
 - requiring NZCDC to publish information about observance of international standards (*Principles for financial market infrastructures*) that have been introduced since the principal order was first made.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 June 2017.
 
-This order is administered by the Reserve Bank of New Zealand.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
