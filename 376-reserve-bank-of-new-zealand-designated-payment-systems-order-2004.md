@@ -10,9 +10,9 @@ gazetted: "2004-11-04"
 
 # Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/376/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/376/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 March 2024
 
 **Former title:** Reserve Bank of New Zealand (Designated Payment Systems) Order 2004
 
@@ -32,6 +32,7 @@ This order is administered by the Reserve Bank of New Zealand.
 
 <details><summary>Amendment history</summary>
 
+- Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004: revoked, on 1 March 2024, by [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Order name: amended, on 28 November 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
 
 </details>
@@ -441,5 +442,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(3)](../../../act/public/2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 [Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) (SR 2013/439)
