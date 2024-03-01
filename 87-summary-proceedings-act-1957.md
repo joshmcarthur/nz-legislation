@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 January 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 24 October 1957
 
@@ -86,6 +86,11 @@ Title
 - (a) in relation to an infringement offence for which an infringement notice has been issued, any person served with a reminder notice in respect of the offence, or any person who gives notice requesting a hearing in respect of the offence, pursuant to [section 21](#DLM311346); and
 - (b) a Crown organisation, if proceedings are brought against that organisation for an offence referred to in [section 6](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462) of the Crown Organisations (Criminal Liability) Act 2002
 
+**impoundment period**, in relation to a motor vehicle that is impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), means,—
+
+- (a) for a vehicle impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of that Act, the 28-day period for which the vehicle would otherwise be required to be impounded:
+- (b) for a vehicle impounded under [section 96AAA](../1998/110-land-transport-act-1998.md#LMS941145) of that Act, the 6-month period for which the vehicle would otherwise be required to be impounded
+
 **informant**, in relation to an infringement offence for which an infringement notice has been issued, includes the department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
 **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
@@ -159,6 +164,7 @@ Title
 - Section 2(1) **court nearest to the committing court**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **Crown organisation**: inserted, on 18 October 2002, by [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) **defendant**: replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 2(1) **impoundment period**: inserted, on 1 March 2024, by [section 44](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS836285) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **informant**: replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **infringement fee**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -4069,13 +4075,14 @@ The purposes of [sections 98 to 100T](#DLM312558) are—
 
 #### 100 Seizure of motor vehicles impounded under Land Transport Act 1998
 
-(1) Any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest may be seized under a warrant to seize property even if it is impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, as long as it has been impounded under that Act for at least 14 days.
+(1) Any motor vehicle in which the defendant or a substitute for the defendant appears to have an ownership interest or other interest may be seized under a warrant to seize property even if it is impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, as long as it has been impounded under that Act for at least 14 days.
 
 (2) The power to seize a motor vehicle described in subsection (1) is not limited by any appeal pending under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
 
 - Section 100: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100(1): amended, on 1 March 2024, by [section 45](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835452) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4182,18 +4189,18 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 (1) Any property (whether real property or personal property) that has been seized and is retained by the Registrar may be returned to the person from whom it was seized or to the person apparently lawfully entitled to it if the following are paid:
 
 - (a) the fine:
-- (b) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
+- (b) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
 - (c) all costs incurred in seizing, transporting, and storing the property.
 
 (2) Subsection (1) applies even though claims under any of [sections 100F](#DLM2603832), [100H](#DLM2603834), and [100J](#DLM2603836) are pending in respect of the property.
 
 (3) If the property is a motor vehicle that has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
 
-(4) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act.
+(4) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the impoundment period.
 
 (5) Subsection (4) is subject to [section 100L(1)(a) and (3)](#DLM2603838).
 
-(6) If an appeal under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of that Act,—
+(6) If an appeal under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the impoundment period,—
 
 - (a) the Registrar must release the motor vehicle to the person who is registered in respect of that vehicle; and
 - (b) that person is not liable for any fees and costs payable under an enactment in respect of the motor vehicle.
@@ -4207,6 +4214,10 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 - Section 100E: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100E(1): amended, on 29 October 2019, by [section 73](../2018/50-courts-matters-act-2018.md#DLM7371769) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100E(1)(b): amended, on 1 March 2024, by [section 46(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835453) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(4): amended, on 1 March 2024, by [section 46(2)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835453) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(4): amended, on 1 March 2024, by [section 46(2)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835453) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100E(6): amended, on 1 March 2024, by [section 46(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835453) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4228,10 +4239,10 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 - (a) the value of the seized property; or
 - (b) the fine in default, including the costs incurred in seizing, transporting, and storing the property, and any impoundment costs.
 
-(5) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
+(5) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
 
 - (a) may not be released under this section unless—
-  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
+  - (i) the impoundment period has expired; and
   - (ii) any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 - (b) may be sold under [section 100P](#DLM2603842) if those costs are not paid in accordance with paragraph (a)(ii).
 
@@ -4239,6 +4250,8 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 - Section 100F: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100F(1): amended, on 29 October 2019, by [section 74](../2018/50-courts-matters-act-2018.md#DLM7371770) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100F(5): amended, on 1 March 2024, by [section 47(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864786) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100F(5)(a)(i): amended, on 1 March 2024, by [section 47(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864786) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4262,10 +4275,10 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 (4) A person who claims to have acquired property from the defendant after the commission of any offence or after the taking of any enforcement action against the defendant must satisfy the Judge that the transaction on which the acquisition was based was genuine.
 
-(5) In any case where the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
+(5) In any case where the motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle—
 
 - (a) may not be released under this section unless—
-  - (i) the 28-day period for which the vehicle would otherwise be required to be impounded under that Act has expired; and
+  - (i) the impoundment period has expired; and
   - (ii) any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 - (b) may be sold under [section 100P](#DLM2603842) if those costs are not paid in accordance with paragraph (a)(ii).
 
@@ -4279,6 +4292,8 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100G: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100G(5): amended, on 1 March 2024, by [section 48(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864787) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100G(5)(a)(i): amended, on 1 March 2024, by [section 48(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864787) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4296,7 +4311,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 (3) On an application under subsection (2), the Registrar or a District Court Judge may release the property to the lessor.
 
-(4) Property that is a motor vehicle may also be released under subsection (3) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
+(4) Property that is a motor vehicle may also be released under subsection (3) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the impoundment period has not yet expired.
 
 (5) On the release of a motor vehicle under subsection (3) to the lessor, the lease is cancelled.
 
@@ -4309,6 +4324,8 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 - Section 100H: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100H(1)(a): amended, on 29 October 2019, by [section 75(1)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100H(1)(c): replaced, on 14 November 2018, by [section 75(2)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100H(4): amended, on 1 March 2024, by [section 49(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864788) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100H(4): amended, on 1 March 2024, by [section 49(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864788) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 100H(5): amended, on 14 November 2018, by [section 75(3)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
@@ -4437,7 +4454,7 @@ the Registrar must certify that the secured party's security interest is subject
 
 (2) If the Judge or Registrar takes action under subsection (1)(a) and 2 or more secured parties have requested the taking of that action, then the Judge or Registrar must release the property to the secured party with the highest-ranking security interest under the order of priority determined by [Part 7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the Personal Property Securities Act 1999.
 
-(3) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may also be released under subsection (1)(a) even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
+(3) If the property is a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the motor vehicle may also be released under subsection (1)(a) even though the impoundment period has not yet expired.
 
 (4) A purchaser of property that is sold to the purchaser under a direction given under subsection (1)(a) obtains, by virtue of this section, good title to the property free of all ownership interests and other proprietary interests held in the property before that sale.
 
@@ -4447,6 +4464,8 @@ the Registrar must certify that the secured party's security interest is subject
 
 - Section 100L: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100L(1): amended, on 29 October 2019, by [section 78](../2018/50-courts-matters-act-2018.md#DLM7371774) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100L(3): amended, on 1 March 2024, by [section 50(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864789) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100L(3): amended, on 1 March 2024, by [section 50(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864789) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4456,7 +4475,7 @@ the Registrar must certify that the secured party's security interest is subject
 
 (1) An order for the release of property under [section 100H(3)](#DLM2603834) or [100L(1)(a)](#DLM2603838) does not take effect unless the following costs have been paid into court:
 
-- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
+- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, any impoundment costs:
 - (b) any costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part:
 - (c) in the case of a secured party claiming under a security agreement, any applicable default balance certified under [section 100K](#DLM2603837) in respect of that agreement.
 
@@ -4467,6 +4486,7 @@ the Registrar must certify that the secured party's security interest is subject
 <details><summary>Amendment history</summary>
 
 - Section 100M: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100M(1)(a): amended, on 1 March 2024, by [section 51](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864790) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4524,9 +4544,9 @@ the Registrar must certify that the secured party's security interest is subject
 - (b) in the case of a negotiable instrument, that the Registrar obtain payment under, assign, or otherwise dispose of the negotiable instrument; or
 - (c) in the case of money, that the Registrar apply the money in accordance with [section 100R](#DLM2603845).
 
-(2) The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
+(2) The relevant period referred to in subsection (1) is 7 days after the day on which the property was seized or a sale order was issued or, if the property is a motor vehicle that was seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the later of—
 
-- (a) the day after the close of the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act; or
+- (a) the day after the close of the impoundment period; or
 - (b) the expiry of 8 days after the day on which the motor vehicle was seized.
 
 (3) A motor vehicle may be sold under this section even though it fails to comply in any respect with [section 242](../1998/110-land-transport-act-1998.md#DLM3701427) of the Land Transport Act 1998, and the purchaser of that motor vehicle—
@@ -4539,11 +4559,11 @@ the Registrar must certify that the secured party's security interest is subject
 
 (5) If the Registrar considers that a motor vehicle is not roadworthy and that it would be uneconomic to render it roadworthy, the Registrar must, before the motor vehicle is sold or disposed of under this section, apply, under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), to have the registration of the motor vehicle cancelled as if the Registrar were the person who, under that Act, is entitled to apply for that cancellation.
 
-(6) The sale of a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 is not affected by any appeal that is pending after the 28-day period for which the motor vehicle would otherwise be required to be impounded under that Act, or by any appeal that is determined after that period.
+(6) The sale of a motor vehicle that has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 is not affected by any appeal that is pending after the impoundment period, or by any appeal that is determined after that period.
 
-(7) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
+(7) In any case where a motor vehicle has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, the vehicle may be sold under this section (even if the fine and all costs incurred in seizing, towing, and storing the vehicle have been paid) if any impoundment costs are not paid within—
 
-- (a) 7 days after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act; or
+- (a) 7 days after the close of the impoundment period; or
 - (b) any longer period specified by the Registrar in writing.
 
 (7A) If real property is sold under this section, a District Court Judge or Community Magistrate must issue an order vesting the property in the person who bought it.
@@ -4565,7 +4585,13 @@ the Registrar must certify that the secured party's security interest is subject
 - Section 100P: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100P heading: amended, on 29 October 2019, by [section 81(1)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100P(1): amended, on 29 October 2019, by [section 81(2)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2): amended, on 1 March 2024, by [section 52(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 100P(2): amended, on 29 October 2019, by [section 81(3)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100P(2)(a): amended, on 1 March 2024, by [section 52(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(6): amended, on 1 March 2024, by [section 52(3)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(6): amended, on 1 March 2024, by [section 52(3)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(7): amended, on 1 March 2024, by [section 52(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 100P(7)(a): amended, on 1 March 2024, by [section 52(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864791) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 100P(7A): inserted, on 29 October 2019, by [section 81(4)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100P(10): replaced, on 29 October 2019, by [section 81(5)](../2018/50-courts-matters-act-2018.md#DLM7371777) of the Courts Matters Act 2018 (2018 No 50).
 
@@ -4591,7 +4617,7 @@ the Registrar must certify that the secured party's security interest is subject
 
 (1) When personal property is sold under [section 100P](#DLM2603842), the proceeds of the sale must be applied in the following manner and order of priority:
 
-- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
+- (a) if the property is a motor vehicle that has been impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033), [96AAA](../1998/110-land-transport-act-1998.md#LMS941145), [96AAB](../1998/110-land-transport-act-1998.md#LMS941170), or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998, in payment of any impoundment costs:
 - (b) in payment of the costs of the sale (including all costs incurred in seizing, transporting, and storing the property and in complying with the provisions of this Part preliminary to sale):
 - (c) if 1 or more security agreements have been recognised under [section 100J](#DLM2603836) before the proceeds of the sale are fully applied, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement less any applicable default balance certified, under [section 100K](#DLM2603837), in respect of that agreement:
 - (d) in payment of any amount of reparation payable by the defendant:
@@ -4615,6 +4641,7 @@ the Registrar must certify that the secured party's security interest is subject
 - Section 100R: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 100R heading: amended, on 29 October 2019, by [section 82(1)](../2018/50-courts-matters-act-2018.md#DLM7371778) of the Courts Matters Act 2018 (2018 No 50).
 - Section 100R(1): amended, on 29 October 2019, by [section 82(2)](../2018/50-courts-matters-act-2018.md#DLM7371778) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100R(1)(a): amended, on 1 March 2024, by [section 53](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS864792) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -7967,6 +7994,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): Part 2 [subpart 2](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS834761)
 
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [section 15](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761179)
 
