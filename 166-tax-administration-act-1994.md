@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 20 December 1994
 
@@ -6526,9 +6526,18 @@ A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investme
 - (a) a person who is a custodial institution receives a payment of investment income; and
 - (b) the institution pays on or transfers the amount received to an end investor.
 
-**Specified operators of designated settlement systems**
+**Specified operators of designated FMIs**
 
-(2) Despite subsection (1) and [section 25E(1)](#LMS336628), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
+(2) Despite subsection (1) and [section 25E(1)](#LMS336628), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated FMI to the extent that the FMI is a settlement system. The exclusion extends to a nominee or agent of the specified operator.
+
+**Meaning of settlement system and other terms**
+
+(2B) For the purposes of subsection (2) and this subsection,—
+
+- (a) **settlement system**—
+  - (i) means a system or arrangement for effecting settlements or processing settlement instructions in accordance with rules; and
+  - (ii) includes a payment system:
+- (b) **designated FMI**, **FMI**, **rules**, **settlement**, **settlement instruction**, and **specified operator** have the same meanings as in [section 5](../2021/13-financial-market-infrastructures-act-2021.md#LMS102992) of the Financial Market Infrastructures Act 2021.
 
 **Providing investment income information**
 
@@ -6554,7 +6563,7 @@ A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investme
 (7) For the purposes of this subpart, a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Market Infrastructures Act 2021](../2021/13-financial-market-infrastructures-act-2021.md#LMS102904), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -6572,8 +6581,12 @@ A payer referred to in [section 25E(1)(h)](#LMS336628) must deliver the investme
 <details><summary>Amendment history</summary>
 
 - Section 25MB: inserted, on 1 April 2020, by [section 201](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263031) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 25MB(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 25MB(2) heading: replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2): replaced, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2B) heading: inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
+- Section 25MB(2B): inserted, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 25MB(7)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 157](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352709) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25MB(7)(b): amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Section 25MB(7)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(8)(a)(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 189(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) (and see [section 189(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 189(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -30317,6 +30330,8 @@ Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 20
 Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Overseas Investment Amendment Act 2021 (2021 No 17): [section 40](../2021/17-overseas-investment-amendment-act-2021.md#LMS343215)
+
+Financial Market Infrastructures Act 2021 (2021 No 13): [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696), [144–180](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703)
 
