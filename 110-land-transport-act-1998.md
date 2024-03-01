@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 March 2024
 
 **Assent:** 8 December 1998
 
@@ -112,6 +112,8 @@ An Act—
 
 **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
+**automated infringement system** means a device or a system of devices that has been approved by the Minister of Transport under [section 139AAB](#LMS942889)
+
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules:
 
 - (a) if 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all those wheels are to be treated as 1 axle:
@@ -159,6 +161,8 @@ An Act—
 
 **control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
+**convert**, in relation to a motor vehicle, means to dishonestly and without claim of right, but not so as to be guilty of theft, take or use the vehicle for one’s own purposes or another person’s purposes (*see* Crimes Act 1961, [section 226](../1961/43-crimes-act-1961.md#DLM330215)), and **converted** has a corresponding meaning
+
 **court** means the District Court
 
 **cruising** means driving repeatedly in the same direction over the same section of a road in a motor vehicle in a manner that—
@@ -183,6 +187,8 @@ An Act—
 
 **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
+**detection point**, in relation to a point-to-point average speed system, means a point on a road at which an item of approved vehicle surveillance equipment that is part of the system detects the presence of a motor vehicle
+
 **Director** or **Director of Land Transport** means the Director of Land Transport appointed under [section 104A](../2003/118-land-transport-management-act-2003.md#LMS475458) of the Land Transport Management Act 2003
 
 **drink** means alcoholic drink
@@ -192,6 +198,8 @@ An Act—
 **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
 
 **driver licence stop order** means an order imposed under [section 91E](#DLM5706325)
+
+**electronic address** includes an email address
 
 **enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
 
@@ -290,6 +298,8 @@ An Act—
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
+
+**information system**, in relation to electronic communications, means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications
 
 **infringement offence** means—
 
@@ -409,12 +419,14 @@ An Act—
 - (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Director; but
 - (c) does not include a moped
 
-**moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
+**moving vehicle offence** means—
 
-- (a) a speeding offence; or
-- (b) an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
-- (c) any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
-- (d) a toll offence
+- (a) an offence detected by approved vehicle surveillance equipment that is—
+  - (i) a speeding offence; or
+  - (ii) an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
+  - (iii) any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this paragraph; or
+  - (iv) a toll offence; or
+- (b) a speeding offence detected by a point-to-point average speed system
 
 **non-serviced area** means an area that is identified on an Internet site maintained by or on behalf of the Agency and—
 
@@ -490,6 +502,14 @@ in which case **owner** means the person who, but for the bailment or letting on
 **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice (*see* subsection (6))
 
 **permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
+
+**point-to-point average speed system** means a system that—
+
+- (a) consists of 2 items of approved vehicle surveillance equipment that operate in combination and with the support of associated software; and
+- (b) has the ability to—
+  - (i) detect a speeding offence; and
+  - (ii) calculate the average speed of a motor vehicle between 2 detection points; and
+- (c) has been approved by the Minister by notice (*see* subsection (6))
 
 **positive**,—
 
@@ -813,6 +833,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **approved vehicle surveillance equipment**: amended, on 1 September 2020, by [section 24(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **automated infringement system**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **blood concentration level**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **blood specimen collecting instrument** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -840,13 +861,16 @@ used on a road for the purpose of traffic control
 - Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(c)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **controlled drug**: repealed (without coming into force), on 1 November 2009, by [section 4(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1) **convert**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **cruising**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **detection point**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **Director** or **Director of Land Transport**: inserted, on 1 April 2021, by [section 24(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor’s surgery**: repealed, on 7 November 2018, by [section 4(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 2(1) **electronic address**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): replaced, on 1 September 2020, by [section 24(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -883,6 +907,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **heavy traffic** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **high-risk level**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) **hospital**: substituted, on 10 May 2011, by [section 4(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **information system**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **infringement offence** paragraph (ab): inserted, on 10 May 2011, by [section 4(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (b): amended, on 11 August 2017, by [section 46(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **infringement offence** paragraph (ba): inserted, on 1 October 2007, by [section 4(6)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -927,10 +952,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motorcycle**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **motorcycle** paragraph (b): amended, on 1 April 2021, by [section 24(10)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) **moving vehicle offence** paragraph (b): amended, on 11 August 2017, by [section 89(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 2(1) **moving vehicle offence** paragraph (c): amended, on 10 May 2011, by [section 4(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **moving vehicle offence** paragraph (c): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
-- Section 2(1) **moving vehicle offence** paragraph (d): added, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) **moving vehicle offence**: replaced, on 1 March 2024, by [section 4(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **national land transport strategy** or **strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **non-serviced area**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -953,6 +975,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **passive breath-testing device**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: replaced, on 1 September 2020, by [section 24(12)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **point-to-point average speed system**: inserted, on 1 March 2024, by [section 4(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 2(1) **positive**: replaced, on 11 March 2023, by [section 4(3)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **premises**: amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -1512,14 +1535,17 @@ If an enforcement officer, acting in the course of his or her official duties, b
 (2) The driver or rider of the vehicle must, if required by an enforcement officer or any other person involved in the accident, give the officer or other person—
 
 - (a) the driver's or rider's name and address; and
+- (aa) the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
 - (b) the name and address of the owner of the vehicle; and
+- (ba) the owner’s electronic address (if the owner has an electronic address); and
 - (c) if the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
-(3) If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained by him or her in the accident.
+(3) If the accident involves an injury to or the death of a person, the driver or rider must report the accident to an enforcement officer as soon as reasonably practicable, and in any case not later than 24 hours after the time of the accident, unless the driver or rider is incapable of doing so by reason of injuries sustained in the accident.
 
-(4) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless he or she is incapable of doing so by reason of injuries sustained by him or her in the accident), not later than 48 hours after the time of the accident, report to the owner—
+(4) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless is incapable of doing so by reason of injuries sustained in the accident), not later than 48 hours after the time of the accident, report to the owner—
 
 - (a) the driver's or rider's name and address; and
+- (aa) the driver’s or rider’s electronic address (if the driver or rider has an electronic address); and
 - (b) the number on the registration plates assigned to the motor vehicle; and
 - (c) the location of the accident.
 
@@ -1535,7 +1561,13 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 <details><summary>Amendment history</summary>
 
+- Section 22(2)(aa): inserted, on 1 March 2024, by [section 5(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(2)(ba): inserted, on 1 March 2024, by [section 5(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(3): amended, on 1 March 2024, by [section 5(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(3): amended, on 1 October 2008, by [section 124(2)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
+- Section 22(4): amended, on 1 March 2024, by [section 5(4)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4): amended, on 1 March 2024, by [section 5(4)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 22(4)(aa): inserted, on 1 March 2024, by [section 5(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832361) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 22(5): amended, on 1 October 2008, by [section 124(3)](../2008/72-policing-act-2008.md#DLM1102363) of the Policing Act 2008 (2008 No 72).
 - Section 22(8): added, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 
@@ -3929,17 +3961,17 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) A person commits an offence if—
 
-- (a) the person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of [sections 96](#DLM435033), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442); or
-- (b) the person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of [sections 96](#DLM435033), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442) to the owner or a person authorised by the owner.
+- (a) the person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of [sections 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442); or
+- (b) the person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of [sections 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), [122](#DLM435117), [123](#DLM435118), and [249](#DLM3701442) to the owner or a person authorised by the owner.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1)(a): amended, on 1 March 2024, by [section 6](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832349) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 49(1)(a): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 49(1)(a): amended, on 1 October 2007, by [section 29(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352562) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 49(1)(b): amended, on 1 March 2024, by [section 6](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832349) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 49(1)(b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 49(1)(b): amended, on 1 October 2007, by [section 29(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352562) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -4022,7 +4054,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3) If a person is convicted of a first offence against subsection (1)(a) or (b) and committed the offence while exceeding the applicable speed limit or operating a motor vehicle in an otherwise dangerous manner, a court must order the person to be disqualified from holding or obtaining a driver licence for 6 months.
 
-(4) If a person is convicted of a second offence against subsection (1), a court must order the person to be disqualified from holding or obtaining a driver licence for 1 year.
+(4) If a person is convicted of a second offence against subsection (1), a court must order the person to be disqualified from holding or obtaining a driver licence for a period of not less than 1 year and not more than 2 years.
 
 (5) If a person is convicted for a third or subsequent offence against subsection (1),—
 
@@ -4041,6 +4073,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 52A: inserted, on 11 August 2017, by [section 41](../2017/34-land-transport-amendment-act-2017.md#DLM6960786) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52A(4): amended, on 1 March 2024, by [section 7](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842461) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -4074,18 +4107,27 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <a id="DLM434689"></a>
 
-#### 55 Tampering with vehicle surveillance equipment
+#### 55 Tampering with vehicle surveillance equipment or point-to-point average speed system
 
 (1) A person commits an offence if the person—
 
-- (a) tampers with approved vehicle surveillance equipment; or
+- (a) tampers with approved vehicle surveillance equipment or a point-to-point average speed system; or
 - (b) interferes with—
-  - (i) approved vehicle surveillance equipment; or
-  - (ii) the operation of approved vehicle surveillance equipment.
+  - (i) approved vehicle surveillance equipment or a point-to-point average speed system; or
+  - (ii) the operation of approved vehicle surveillance equipment or a point-to-point average speed system.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
 
 1962 No 135 [s 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 55 heading: amended, on 1 March 2024, by [section 8(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883721) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 55(1)(a): amended, on 1 March 2024, by [section 8(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883721) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 55(1)(b)(i): amended, on 1 March 2024, by [section 8(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883721) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 55(1)(b)(ii): amended, on 1 March 2024, by [section 8(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883721) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
 
 <a id="DLM4738716"></a>
 
@@ -7107,7 +7149,7 @@ If the Director revokes a transport service licence, the Director may disqualify
 
 #### 88 Demerit points to be recorded by Director
 
-(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
+(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment or a point-to-point average speed system) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
 (2) The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
 
@@ -7133,6 +7175,7 @@ If the Director revokes a transport service licence, the Director may disqualify
 <details><summary>Amendment history</summary>
 
 - Section 88 heading: amended, on 1 April 2021, by [section 79(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 88(1): amended, on 1 March 2024, by [section 9](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883722) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 88(1): amended, on 1 April 2021, by [section 79(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(2): amended, on 1 April 2021, by [section 79(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286752) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 88(5): substituted, on 23 July 2011, by [section 6](../2011/31-land-transport-amendment-act-2011.md#DLM3556211) of the Land Transport Amendment Act 2011 (2011 No 31).
@@ -7282,7 +7325,7 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 (1) A warning notice or a driver licence stop order, or notice of details of the fines to which that order relates, must be served on a defendant in 1 of the following ways:
 
 - (a) by an employee or agent of the Ministry of Justice or an enforcement officer delivering it to the defendant personally or bringing it to the defendant's notice if the defendant refuses to accept it:
-- (b) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at his or her place of residence, with another person who appears to be of or over the age of 14 years:
+- (b) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of residence, with another person who appears to be of or over the age of 14 years:
 - (c) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of business or place of work, with another person:
 - (d) by the chief executive of the Ministry of Justice sending it to the defendant by prepaid post addressed to the defendant at the defendant's last known place of residence or business or place of work:
 - (e) if the defendant has a known electronic address, by the chief executive of the Ministry of Justice sending it to the defendant at that address in electronic form.
@@ -7296,17 +7339,18 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 - (a) the notice or order, or notice of details, is served at the time the electronic communication containing the notice or order, or notice of details, first enters an information system outside the control of its originator; and
 - (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
-(5) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 91B: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 91B heading: amended, on 14 November 2018, by [section 149(1)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(1): amended, on 14 November 2018, by [section 149(2)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(1)(b): amended, on 1 March 2024, by [section 10(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832362) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 91B(2): amended, on 14 November 2018, by [section 149(3)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(3): amended, on 14 November 2018, by [section 149(4)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91B(4): inserted, on 14 November 2018, by [section 149(5)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
-- Section 91B(5): inserted, on 14 November 2018, by [section 149(5)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(5): repealed, on 1 March 2024, by [section 10(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832362) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -7630,8 +7674,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
     - (B) to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; or
 - (b) failed or refused to undergo a blood test, after having been required or requested to do so under [section 72](#DLM434833) or [section 73](#DLM434836); or
 - (c) driven a motor vehicle on a road at a speed exceeding—
-  - (i) the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
-  - (ii) any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
+  - (i) the permanent speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment or a point-to-point average speed system); or
+  - (ii) any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment or a point-to-point average speed system).
 
 (1A) If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
 
@@ -7677,7 +7721,9 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 95(1)(a)(i)(D): inserted, on 11 March 2023, by [section 28(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378925) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 95(1)(a)(ii)(B): amended, on 10 May 2011, by [section 57(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231229) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)(c): substituted, on 16 January 2006, by [section 49(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(c)(i): amended, on 1 March 2024, by [section 11](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883723) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 95(1)(c)(i): amended, on 1 April 2021, by [section 89](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS352007) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 95(1)(c)(ii): amended, on 1 March 2024, by [section 11](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS883723) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 95(1A): inserted, on 29 December 2001, by [section 10(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by [section 49(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)(b): amended, on 16 January 2006, by [section 49(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -7726,7 +7772,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) the person was disqualified from holding or obtaining a driver licence authorising the person to drive that vehicle; or
 - (b) the person's driver licence is for the time being suspended or was revoked; or
 - (ba) in the case of a person who is the holder of an alcohol interlock licence, the person operated that vehicle contrary to the conditions of that licence; or
-- (c) in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
+- (c) in the case of a person who was previously forbidden to drive because the person was an unlicensed driver or their driver licence had expired, the person did not hold a driver licence; or
 - (d) the person, if they had previously been convicted of 2 or more offences against any of [sections 56(1) and (2)](#DLM434692), [57](#DLM434696), [57AA](#DLM4738719), [57A(1)](#DLM2507342), [57B(1)](#LMS822214), [57C(1)](#LMS822216), [58(1)](#DLM434697), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) within the last 4 years,—
   - (i) had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
   - (ii) had a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
@@ -7746,7 +7792,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](#DLM434542); or
 - (b) without reasonable excuse, operated the vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](#DLM434542).
 
-(1AB) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105).
+(1AB) *\[Repealed\]*
 
 (1B) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under subsection (1A) must, by means of a notice in the form approved for the purposes of [section 115(1)](#DLM435107), direct that the vehicle is not to be driven on a road.
 
@@ -7754,30 +7800,40 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (1D) A notice under subsection (1B) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise, unless the direction referred to in that subsection has been cancelled.
 
-(1E) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle because he or she believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath,—
+(1E) An enforcement officer who seizes and impounds, or seizes and authorises the impoundment of, a motor vehicle because the enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath,—
 
 - (a) must give the person a notice under subsection (2) even though the person has the right under [section 70A](#DLM434830) to elect to have a blood test; and
 - (b) a further notice is not required and must not be given under subsection (2) if the person undergoes a blood test and is found to have a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood.
 
-(2) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under this section must—
+(2) An enforcement officer who seizes and impounds, or seizes and authorises the impoundment of, a motor vehicle under this section must—
 
 - (a) complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
   - (i) the full name and full address of the driver; and
+  - (ia) the driver’s electronic address (if the driver has an electronic address); and
   - (ii) the year and make of the vehicle, and its registration plate details or vehicle identification number; and
   - (iia) if subsection (1A) applies, the date and time of the alleged offence; and
   - (iii) the date and time of the seizure; and
   - (iv) the place where the vehicle is to be impounded; and
   - (v) an outline of the person's rights of appeal under [sections 102](#DLM435070) and [110](#DLM435089); and
 - (b) give the driver a copy of the notice, unless the driver has left the scene; and
-- (c) give the person registered under [Part 17](#DLM2214226) in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
-- (d) cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
+- (c) if the driver has left the scene, give a copy of the notice to the registered person, if that person is present at the time of the seizure, or send a copy of the notice to that person in accordance with subsection (2AAA); and
+- (d) give or send a copy of the notice to the vehicle recovery service operator who tows or carries the impounded motor vehicle to the place where it is to be stored; and
+- (da) give or send a copy of the notice to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
+
+(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+
+- (a) by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+- (b) by electronic means addressed to that person at—
+  - (i) an electronic address that the person has given to an enforcement authority; or
+  - (ii) otherwise, the person’s last known electronic address.
 
 (2A) The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
 - (a) provide the driver's—
   - (i) full name; and
   - (ii) full address; and
+  - (iia) electronic address (if the driver has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
   - (v) telephone number; and
@@ -7785,42 +7841,43 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (b) provide, if known to the driver and the driver is not the registered person, the registered person's—
   - (i) full name; and
   - (ii) full address; and
+  - (iia) electronic address (if the person has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
   - (v) telephone number.
 
-(3) The owner of an impounded vehicle has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
+(3) The relevant person specified in subsection (6B) has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
 
-(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
+(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that they were lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
 
 (4A) Personal property present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to—
 
 - (a) a bailiff or constable who is executing a warrant to seize property:
 - (b) a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
 
-(5) An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
+(5) An enforcement officer does not have to seize and impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
-(6) A vehicle to which a notice under this section relates must be released to the owner if—
+(6) A vehicle to which a notice under this section relates must be released to the relevant person specified in subsection (6B) if—
 
 - (a) the Police have decided not to take any of the following proceedings (or if proceedings have been taken and the person is acquitted):
   - (i) proceedings against a person who drove the vehicle in circumstances referred to in subsection (1):
-  - (ii) proceedings against a person who operated the vehicle in circumstances referred to in subsection (1AA) or (1A):
-  - (iii) in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against that person:
-  - (iv) in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against a person (if any) who has not provided the information requested under [section 118(4)](#DLM435112); and
+  - (ii) proceedings against a person who operated the vehicle in circumstances referred to in subsection (1AA) or (1A); and
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 - (b) the vehicle has not been—
   - (i) released; or
   - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
-  - (iii) confiscated under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+  - (iii) confiscated or forfeited under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
-(6A) A vehicle to which a notice under this section relates must be released to the owner when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection (1)(d) if—
+(6A) A vehicle to which a notice under this section relates must be released to the relevant person specified in subsection (6B) when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection (1)(d) if—
 
-- (a) the blood test shows that he or she had a blood alcohol concentration of, or less than, 80 milligrams of alcohol per 100 millilitres of blood; and
+- (a) the blood test shows that the driver had a blood alcohol concentration of, or less than, 80 milligrams of alcohol per 100 millilitres of blood; and
 - (b) the vehicle has not already been released.
 
-(6B) A vehicle to which subsection (1AB) applies may be released to the owner if the owner—
+(6B) In subsections (3), (6), and (6A), the relevant person is—
 
-- (a) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
-- (b) has provided the information requested under [section 118(4)](#DLM435112).
+- (a) the registered person, if the vehicle is registered; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
 
 (7) Nothing in this section authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -7837,35 +7894,144 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 - Section 96 heading: amended, on 2 May 2003, by [section 8(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1)(ba): inserted, on 10 September 2012, by [section 59(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231233) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 96(1)(c): amended, on 1 March 2024, by [section 12(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(1)(c): amended, on 16 January 2006, by [section 50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(1)(d): replaced, on 11 March 2023, by [section 29](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378927) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 96(1AA): inserted, on 1 December 2009, by [section 22(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AAB): inserted, on 5 April 2023, by [section 16](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754035) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
 - Section 96(1A): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by [section 22(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(1AB): inserted, on 1 December 2009, by [section 22(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(1AB): amended, on 11 August 2017, by [section 42(1)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 96(1AB): amended, on 11 August 2017, by [section 42(1)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(1AB): repealed, on 1 March 2024, by [section 12(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(1B): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1C): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1D): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1E): inserted, on 16 January 2006, by [section 50(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(1E): amended, on 1 March 2024, by [section 12(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(1E): amended, on 1 March 2024, by [section 12(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2): amended, on 1 March 2024, by [section 12(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)(a)(i): amended, on 1 December 2009, by [section 22(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(2)(a)(ia): inserted, on 1 March 2024, by [section 12(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2)(a)(iia): inserted, on 2 May 2003 by [section 8(3)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 96(2)(c): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 96(2)(c): replaced, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2)(d): replaced, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2)(da): inserted, on 1 March 2024, by [section 12(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2AAA): inserted, on 1 March 2024, by [section 12(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(2A): inserted, on 1 December 2009, by [section 22(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(2A)(a)(iia): inserted, on 1 March 2024, by [section 12(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(2A)(b)(iia): inserted, on 1 March 2024, by [section 12(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(3): amended, on 1 March 2024, by [section 12(10)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(4): substituted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(4): amended, on 1 March 2024, by [section 12(11)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(4A): inserted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(5): amended, on 1 March 2024, by [section 12(12)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(6): amended, on 1 March 2024, by [section 12(13)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(6)(a): replaced, on 11 August 2017, by [section 42(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(6)(a)(iii): repealed, on 1 March 2024, by [section 12(14)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(6)(a)(iv): repealed, on 1 March 2024, by [section 12(14)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(6)(b): substituted, on 23 July 2011, by [section 8](../2011/31-land-transport-amendment-act-2011.md#DLM3556234) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 96(6)(b)(iii): amended, on 1 March 2024, by [section 12(15)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(6A): inserted, on 16 January 2006, by [section 50(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96(6B): inserted, on 11 August 2017, by [section 42(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(6A): amended, on 1 March 2024, by [section 12(13)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(6A)(a): amended, on 1 March 2024, by [section 12(16)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96(6B): replaced, on 1 March 2024, by [section 12(17)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842462) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96(8)(a): amended, on 1 April 2021, by [section 90(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)(a): amended, on 16 January 2006, by [section 50(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b): amended, on 1 April 2021, by [section 90(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(8)(b): amended, on 16 January 2006, by [section 50(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b)(i): amended, on 1 April 2021, by [section 90(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286762) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96(9): added, on 2 May 2003, by [section 8(5)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
+
+<a id="LMS941145"></a>
+
+#### 96AAA Impoundment of motor vehicle used in offence of failing to stop, etc
+
+(1) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 6 months if the officer believes on reasonable grounds that—
+
+- (a) the person driving the vehicle has failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105) (*see* [section 52A(1)(a) and (b)](#DLM7413508) for the offence); and
+- (b) the vehicle—
+  - (i) is not a stolen vehicle; and
+  - (ii) has not been converted; and
+  - (iii) is not a write-off; and
+  - (iv) has not suffered severe damage.
+
+(2) If an enforcement officer seizes and impounds, or seizes and authorises the impoundment of, a vehicle under this section, the following provisions apply, with any necessary modifications, as if the vehicle were seized and impounded under [section 96](#DLM435033):
+
+- (a) [section 96(2) to (4A), (7), and (8)](#DLM435033):
+- (b) [section 97](#DLM435046):
+- (c) [section 98](#DLM435047).
+
+(3) A vehicle to which this section applies and a notice under [section 96(2)](#DLM435033) relates must be released to the relevant person specified in subsection (5) if—
+
+- (a) the Police have decided not to take any of the following proceedings (or proceedings have been taken and the person against whom they are taken is acquitted):
+  - (i) proceedings against the driver who failed to stop (or remain stopped) (*see* [section 52A(1)(a) or (b)](#DLM7413508) for the offence):
+  - (ii) proceedings against the registered person for, or hirer of, the motor vehicle who, without reasonable excuse, failed or refused to provide information or provided false or misleading information in response to a request under [section 118(4)](#DLM435112) (*see* [section 52(6)](#DLM434682) for the offence); and
+- (b) the vehicle has not been—
+  - (i) released; or
+  - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+  - (iii) confiscated under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+
+(4) A vehicle to which this section applies and a notice under [section 96(2)](#DLM435033) relates may be released to the relevant person specified in subsection (5) if that person—
+
+- (a) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
+- (b) has provided the information requested under [section 118(4)](#DLM435112).
+
+(5) For the purposes of subsections (3) and (4), the relevant person is,—
+
+- (a) if the vehicle is registered,—
+  - (i) the hirer (if any) of the vehicle; or
+  - (ii) otherwise, the registered person for the vehicle; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 96AAA: inserted, on 1 March 2024, by [section 13](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842465) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS941170"></a>
+
+#### 96AAB Impoundment of motor vehicle for failure to give information about offence of failing to stop, etc
+
+(1) This section applies if a vehicle—
+
+- (a) is involved in the commission of an offence against [section 52A(1)(a) or (b)](#DLM7413508); and
+- (b) has not been seized and impounded under [section 96AAA](#LMS941145).
+
+(2) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that—
+
+- (a) either—
+  - (i) the driver of the vehicle failed or refused to provide information or provided false or misleading information in response to a demand for information made by the officer under [section 114(3)(b)](#DLM435105) (*see* [section 52A(1)(c)](#DLM7413508) for the offence); or
+  - (ii) the registered person for, or the hirer of, the motor vehicle, without reasonable excuse, failed or refused to provide information or provided false or misleading information in response to a request under [section 118(4)](#DLM435112) (*see* [section 52(6)](#DLM434682) for the offence); and
+- (b) impounding the vehicle is necessary to prevent a serious threat to road safety.
+
+(3) If an enforcement officer seizes and impounds, or seizes and authorises the impoundment of, a vehicle under this section, the following provisions apply, with any necessary modifications, as if the vehicle were seized and impounded under [section 96](#DLM435033):
+
+- (a) [section 96(2) to (4A), (7), and (8)](#DLM435033):
+- (b) [section 97](#DLM435046):
+- (c) [section 98](#DLM435047).
+
+(4) A vehicle to which this section applies and a notice under [section 96(2)](#DLM435033) relates must be released to the relevant person specified in subsection (6) if the Police have decided not to take any of the following proceedings (or if proceedings have been taken and the person against whom they are taken is acquitted):
+
+- (a) proceedings against the driver for a matter referred to in subsection (2)(a)(i):
+- (b) proceedings against the registered person or hirer for a matter referred to in subsection (2)(a)(ii).
+
+(5) A vehicle to which this section applies and a notice under [section 96(2)](#DLM435033) relates may be released to the relevant person specified in subsection (6) if—
+
+- (a) the driver has given the information demanded under [section 114(3)(b)](#DLM435105); or
+- (b) the registered person or hirer has given the information requested under [section 118(4)](#DLM435112).
+
+(6) For the purposes of subsections (4) and (5), the relevant person is,—
+
+- (a) if the vehicle is registered,—
+  - (i) the hirer (if any) of the vehicle; or
+  - (ii) otherwise, the registered person for the vehicle; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 96AAB: inserted, on 1 March 2024, by [section 13](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842465) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -7885,21 +8051,32 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 - (a) complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
   - (i) the full name and full address of the driver; and
+  - (ia) the driver’s electronic address (if the driver has an electronic address); and
   - (ii) the full name and full address of the transport service operator, if different from the driver; and
+  - (iia) the transport service operator’s electronic address (if the transport service operator is different from the driver and has an electronic address); and
   - (iii) the year of manufacture and make of the vehicle, and its registration plate details or vehicle identification number; and
   - (iv) the date and time of the seizure; and
   - (v) the place where the vehicle is to be impounded; and
   - (vi) an outline of the person's rights of appeal under [sections 102](#DLM435070) and [110](#DLM435089); and
 - (b) give the driver a copy of the notice, unless the driver has left the scene; and
-- (c) give the person registered under [Part 17](#DLM2214226) in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
-- (d) cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
+- (c) if the driver has left the scene, give a copy of the notice to the registered person, if that person is present at the time of the seizure, or send a copy of the notice to that person in accordance with subsection (2AAA); and
+- (d) give or send a copy of the notice to the vehicle recovery service operator who tows or carries the impounded motor vehicle to the place where it is to be stored; and
+- (da) give or send a copy of the notice to the storage provider who stores the motor vehicle; and
 - (e) retain a copy of the notice for 12 months.
+
+(2AAA) For the purposes of subsection (2)(c), if the registered person is not present at the time of the seizure, the enforcement officer must, as soon as practicable, send a copy of the notice to the registered person—
+
+- (a) by post addressed to that person at their last known place of residence or business, their last known postal address, or their address as recorded on the register of motor vehicles or any other register administered by the Agency; or
+- (b) by electronic means addressed to that person at—
+  - (i) an electronic address that the person has given to an enforcement authority; or
+  - (ii) otherwise, the person’s last known electronic address.
 
 (2A) The driver of a motor vehicle seized or impounded under this section must, if requested to do so by an enforcement officer,—
 
 - (a) provide the driver’s—
   - (i) full name; and
   - (ii) full address; and
+  - (iia) electronic address (if the driver has an electronic address); and
   - (iii) date of birth; and
   - (iv) occupation; and
   - (v) telephone number; and
@@ -7907,12 +8084,13 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (b) provide, if known to the driver and different from the driver, the transport service operator’s—
   - (i) full name; and
   - (ii) full address; and
+  - (iia) electronic address (if the transport service operator has an electronic address); and
   - (iii) date of birth (if an individual); and
   - (iv) telephone number.
 
-(3) The owner of an impounded vehicle has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
+(3) The relevant person specified in subsection (7) has the rights of appeal provided in [sections 102](#DLM435070) and [110](#DLM435089).
 
-(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
+(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that they were lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved.
 
 (4A) Personal property present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to—
 
@@ -7921,13 +8099,18 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (5) An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
-(6) A vehicle to which a notice under this section relates must be released to the owner if—
+(6) A vehicle to which a notice under this section relates must be released to the relevant person specified in subsection (7) if—
 
 - (a) the Director or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
 - (b) the vehicle has not been—
   - (i) released; or
   - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
   - (iii) confiscated under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+
+(6A) For the purposes of subsections (3) and (6), the relevant person is,—
+
+- (a) if the vehicle is registered, the registered person for the vehicle; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
 
 (7) Nothing in subsection (1) authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -7937,51 +8120,97 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 - Section 96A: inserted, on 1 October 2007, by [section 51](../2005/77-land-transport-amendment-act-2005.md#DLM352932) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96A(2)(a)(i): amended, on 1 December 2009, by [section 23(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)(a)(ia): inserted, on 1 March 2024, by [section 14(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2)(a)(ii): amended, on 1 December 2009, by [section 23(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96A(2)(c): substituted, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 96A(2)(a)(iia): inserted, on 1 March 2024, by [section 14(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)(c): replaced, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)(d): replaced, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2)(da): inserted, on 1 March 2024, by [section 14(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2AAA): inserted, on 1 March 2024, by [section 14(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(2A): inserted, on 1 December 2009, by [section 23(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2A)(a)(iia): inserted, on 1 March 2024, by [section 14(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(2A)(b)(iia): inserted, on 1 March 2024, by [section 14(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 96A(3): amended, on 1 March 2024, by [section 14(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4): substituted, on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(4): amended, on 1 March 2024, by [section 14(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by [section 23(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095545) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by [section 60](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231234) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 96A(6): amended, on 1 March 2024, by [section 14(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 96A(6)(a): amended, on 1 April 2021, by [section 91](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286763) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 96A(6)(b): substituted, on 23 July 2011, by [section 9](../2011/31-land-transport-amendment-act-2011.md#DLM3556235) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 96A(6A): inserted, on 1 March 2024, by [section 14(10)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832364) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
 <a id="DLM435046"></a>
 
-#### 97 Storage of impounded vehicles
+#### 97 Storage of impounded vehicles: generally
 
-(1) A motor vehicle seized and impounded under [section 96](#DLM435033) must be stored where the enforcement officer directs.
+(1) A motor vehicle seized and impounded under [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), or [96A](#DLM435045) must be stored where the enforcement officer directs.
 
-(2) The owner of the impounded vehicle is liable to pay the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](#DLM435407).
+(2) The registered person for the impounded vehicle is liable to pay the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under [section 167](#DLM435407).
 
-(2A) For the purposes of subsection (2), **owner**, in relation to an impounded vehicle, means the person who is the registered person in respect of the vehicle at the time that the vehicle is impounded.
+(2A) Subsection (2) does not apply if—
 
-(3) The fees and charges referred to in subsection (2) are recoverable from the owner of the impounded vehicle by the vehicle recovery service operator or storage provider.
+- (a) the registered person, or a person authorised by them, has not claimed the vehicle; or
+- (b) the vehicle is released under [section 96(6) or (6A)](#DLM435033), [96AAA(3) or (4)](#LMS941145), or [96AAB(4) or (5)](#LMS941170); or
+- (c) in the case of a vehicle seized and impounded under [section 96AAA](#LMS941145), the registered person is a person who—
+  - (i) held a security interest in the vehicle before its seizure for impoundment; and
+  - (ii) since the impoundment,—
+    - (A) repossessed the vehicle under [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003 or [section 109](../1999/126-personal-property-securities-act-1999.md#DLM47103) of the Personal Property Securities Act 1999; and
+    - (B) became the registered person.
 
-(3A) The fees and charges referred to in subsection (2) are recoverable from the chief executive of the Ministry of Justice by the vehicle recovery service operator or storage provider if an impounded vehicle is seized or confiscated from impoundment under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+(3) The fees and charges referred to in subsection (2) are recoverable from the registered person for the impounded vehicle by the vehicle recovery service operator or storage provider.
 
-(4) Nothing in subsection (3) limits or affects any rights against the owner of the vehicle, or in respect of the vehicle, that may be exercised by the vehicle recovery service operator or storage provider.
+(3AAA) The registered person for a motor vehicle impounded under [section 96AAA](#LMS941145) must, within 38 days after the vehicle is seized and impounded,—
+
+- (a) pay the fees and charges for towage and storage referred to in subsection (2); or
+- (b) enter into an arrangement with the vehicle recovery operator and the storage provider for the payment of those fees and charges (for example, an arrangement for payment by instalments).
+
+(3A) The fees and charges referred to in subsection (2) are recoverable from the chief executive of the Ministry of Justice by the vehicle recovery service operator or storage provider if an impounded vehicle is seized, confiscated, or forfeited from impoundment under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+
+(3B) The fees and charges referred to in subsection (2) are recoverable from the Commissioner by the vehicle recovery service operator or storage provider if the vehicle is released under—
+
+- (a) [section 96(6) or (6A)](#DLM435033), [96AAA(3) or (4)](#LMS941145), or [96AAB(4) or (5)](#LMS941170); or
+- (b) [section 102(3)](#DLM435070) (unless the ground of appeal is the ground set out in section 102(1)(gb)).
+
+(3C) Subsection (3D) applies to a vehicle recovery service operator or a storage provider who is entitled to recover fees or charges under subsection (3A) or (3B).
+
+(3D) The vehicle recovery operator or storage provider must repay to the registered person any fees or charges previously recovered from that person in relation to the impoundment within 10 working days after becoming aware of the seizure, confiscation, or forfeiture referred to in subsection (3A) or the direction to release under subsection (3B) (as applicable).
+
+(4) Nothing in subsection (3) limits or affects any rights against the registered person for the vehicle, or in respect of the vehicle, that may be exercised by the vehicle recovery service operator or storage provider.
 
 (5) A person may not remove or release from storage an impounded motor vehicle, unless allowed to do so under this Act.
 
 (6) The storage provider must immediately comply with—
 
-- (a) a direction given under this Act to release the vehicle to the owner or a person authorised for the purpose by the owner; or
+- (a) a direction given under this Act to release the vehicle to the registered person (or the owner, if the vehicle is not registered) or a person authorised for the purpose by the registered person (or owner); or
 - (b) a warrant to seize property executed by a bailiff or constable under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957; or
-- (c) a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002 executed by a Registrar, bailiff, or constable.
+- (c) a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002 executed by a Registrar, bailiff, or constable; or
+- (d) an order of forfeiture made under [section 142AAB](../2002/9-sentencing-act-2002.md#LMS941710) of the Sentencing Act 2002.
 
-(7) The Commissioner, the chief executive of the Ministry of Justice, or a Registrar, or an enforcement officer authorised for the purpose by the Commissioner, may enter into such arrangements with vehicle recovery service operators and storage providers as he or she thinks necessary for the purposes of this section.
+(7) The Commissioner, the chief executive of the Ministry of Justice, or a Registrar, or an enforcement officer authorised for the purpose by the Commissioner, may enter into such arrangements with vehicle recovery service operators and storage providers as they think necessary for the purposes of this section.
 
 (8) For the purposes of subsection (7), **Registrar** means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Section 97(2A): inserted, on 10 May 2011, by [section 61](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231235) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 97(3): amended, on 1 December 2009, by [section 24(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 97 heading: amended, on 1 March 2024, by [section 15(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(1): amended, on 1 March 2024, by [section 15(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(2): amended, on 1 March 2024, by [section 15(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(2A): replaced, on 1 March 2024, by [section 15(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(3): amended, on 1 March 2024, by [section 15(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(3AAA): inserted, on 1 March 2024, by [section 15(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 97(3A): inserted, on 1 December 2009, by [section 24(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 97(3A): amended, on 1 March 2024, by [section 15(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(3B): inserted, on 1 March 2024, by [section 15(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(3C): inserted, on 1 March 2024, by [section 15(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(3D): inserted, on 1 March 2024, by [section 15(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(4): amended, on 1 March 2024, by [section 15(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 97(6): substituted, on 1 December 2009, by [section 24(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 97(6)(a): amended, on 1 March 2024, by [section 15(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(6)(d): inserted, on 1 March 2024, by [section 15(10)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 97(7): amended, on 1 March 2024, by [section 15(11)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842466) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 97(7): amended, on 1 December 2009, by [section 24(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(8): added, on 1 December 2009, by [section 24(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -7990,29 +8219,45 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 <a id="DLM435047"></a>
 
-#### 98 Release of vehicle after 28 days
+#### 98 Release of impounded vehicle
 
-(1) On or after the close of the 28-day impoundment period, the owner of the vehicle, or a person authorised for the purpose by the owner, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
+(1) On or after the close of the impoundment period, the relevant person specified in subsection (10), or a person authorised for the purpose by the relevant person, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
 
 - (a) showing the storage provider proof of identity and either,—
-  - (i) in the case of the owner of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
+  - (i) in the case of the relevant person specified in subsection (10), or a person authorised for the purpose by the relevant person, either the relevant person’s copy of the notice of acknowledgement of seizure and impoundment or 1 of the following:
+    - (A) if the relevant person is the registered person for the vehicle, proof of registration of the vehicle in their name:
+    - (B) if the relevant person is the owner of the vehicle, proof of ownership of the vehicle; or
   - (ii) in the case of a Registrar, bailiff, or constable, the warrant; and
 - (b) paying the fees and charges for towage and storage of the vehicle, or entering into an arrangement to pay those fees and charges.
 
 (2) The storage provider is directed to release the vehicle as soon as practicable after subsections (1), (6), and (7) are satisfied.
 
-(3) An enforcement officer authorised for the purpose by the Commissioner may order the release of an impounded vehicle at any time before the close of the 28-day impoundment period if—
+(3) An enforcement officer authorised for the purpose by the Commissioner may order the release of an impounded vehicle at any time before the close of the impoundment period if—
 
 - (a) the vehicle was impounded from an unlicensed driver; and
-- (b) that person has paid the fees and charges due for towage and storage of the vehicle as at the time of payment and produces to the officer his or her current driver licence.
+- (b) that person has paid the fees and charges due for towage and storage of the vehicle as at the time of payment and produces their current driver licence to the officer.
+
+(3A) In addition to the early release allowed by subsection (3), an enforcement officer authorised for the purpose by the Commissioner may order the release of a vehicle impounded under [section 96AAA](#LMS941145) to the registered person at any time before the close of the impoundment period if the registered person is a person who—
+
+- (a) held a security interest in the vehicle before its seizure for impoundment; and
+- (b) since the impoundment,—
+  - (i) repossessed the vehicle under [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003 or [section 109](../1999/126-personal-property-securities-act-1999.md#DLM47103) of the Personal Property Securities Act 1999; and
+  - (ii) became the registered person.
 
 (4) If—
 
-- (a) a further 10 days has elapsed since the close of the 28-day impoundment period; and
-- (b) the owner, or a person authorised for the purpose by the owner, has not claimed the vehicle and has not paid the fees and charges for towage and storage of the vehicle or entered into an arrangement to pay those fees and charges; and
+- (a) 38 days have passed since the vehicle was impounded (whether it was impounded for 28 days or 6 months); and
+- (b) the relevant person specified in subsection (10), or a person authorised for the purpose by the relevant person, has not claimed the vehicle and has not paid the fees and charges for towage and storage of the vehicle or entered into an arrangement to pay those fees and charges; and
 - (c) no other person has, within that period, established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle,—
 
 the storage provider may apply to an enforcement officer authorised for the purpose by the Commissioner for approval to dispose of the vehicle, and any personal property found in the vehicle, and may, with the officer's approval, dispose of the vehicle, and any personal property found in the vehicle, on the terms and conditions that the officer thinks fit.
+
+(4A) In making a decision under subsection (4) in relation to a vehicle impounded under [section 96AAA](#LMS941145) (and any personal property found in the vehicle), the enforcement officer must have regard to whether the Police intend to take any of the following proceedings:
+
+- (a) proceedings against the driver of the vehicle who failed to stop (or remain stopped):
+- (b) proceedings against the registered person for, or hirer of, the motor vehicle who, without reasonable excuse, failed or refused to provide information or provided false or misleading information in response to a request under [section 118(4)](#DLM435112).
+
+(4B) If the relevant person specified in subsection (10) has lodged an appeal under [section 102](#DLM435070) or [110](#DLM435089), the enforcement officer must not approve the disposal of the vehicle (and any personal property found in it) before the appeal is determined.
 
 (5) On obtaining approval under subsection (4), the storage provider becomes the owner of the vehicle, and any personal property found in the vehicle, for all purposes.
 
@@ -8024,7 +8269,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 (7) Before removing a vehicle under subsection (1), a bailiff or constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, must—
 
 - (a) pay any unpaid fees and charges referred to in [section 97(2)](#DLM435046) related to the vehicle to be removed; or
-- (b) enter into an arrangement with the storage provider for the payment of any unpaid fees and charges that the owner of the impounded vehicle is liable to pay under [section 97(2)](#DLM435046) in relation to the vehicle to be removed.
+- (b) enter into an arrangement with the storage provider for the payment of any unpaid fees and charges that the registered person for the impounded vehicle is liable to pay under [section 97(2)](#DLM435046) in relation to the vehicle to be removed.
 
 (8) For the purposes of subsection (6), **security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
 
@@ -8041,23 +8286,44 @@ the storage provider may apply to an enforcement officer authorised for the purp
     - (A) the vehicle is released under subsection (1); or
     - (B) the storage provider becomes the owner of the vehicle under subsection (5).
 
+(10) For the purposes of subsections (1) and (4)(b), the **relevant person** is—
+
+- (a) the registered person, if the vehicle is registered; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
+
+(11) In this section, unless the context otherwise requires, **impoundment period** means,—
+
+- (a) for a vehicle impounded under [section 96](#DLM435033), [96AAB](#LMS941170), or [96A](#DLM435045), the 28-day period for which the vehicle was impounded:
+- (b) for a vehicle impounded under [section 96AAA](#LMS941145), the 6-month period for which the vehicle was impounded.
+
 <details><summary>Amendment history</summary>
 
+- Section 98 heading: amended, on 1 March 2024, by [section 16(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(1): substituted, on 1 December 2009, by [section 25(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 98(1): amended, on 17 December 2016, by [section 60(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623829) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 98(1)(a)(i): amended, on 17 December 2016, by [section 60(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623829) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 98(1): amended, on 1 March 2024, by [section 16(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(1)(a)(i): replaced, on 1 March 2024, by [section 16(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(2): amended, on 1 December 2009, by [section 25(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98(3): amended, on 1 March 2024, by [section 16(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(3)(b): editorial change made by the PCO, on 21 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 98(3)(b): amended, on 1 March 2024, by [section 16(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(3A): inserted, on 1 March 2024, by [section 16(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(4): amended, on 1 December 2009, by [section 25(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 98(4)(a): amended, on 16 January 2006, by [section 52](../2005/77-land-transport-amendment-act-2005.md#DLM352934) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 98(4)(a): replaced, on 1 March 2024, by [section 16(7)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(4)(b): amended, on 1 March 2024, by [section 16(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(4A): inserted, on 1 March 2024, by [section 16(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(4B): inserted, on 1 March 2024, by [section 16(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(5): amended, on 1 December 2009, by [section 25(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(6): added, on 1 November 2009, by [section 21](../2009/17-land-transport-amendment-act-2009.md#DLM2014944) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 98(7): added, as section 98(6), on 1 December 2009, by [section 25(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(7) subsection number: substituted, on 10 May 2011, by [section 62(2)(a)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231237) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 98(7)(b): amended, on 1 March 2024, by [section 16(10)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(8): added, as section 98(7), on 1 November 2009, by [section 21](../2009/17-land-transport-amendment-act-2009.md#DLM2014944) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 98(8) subsection number: substituted, on 10 May 2011, by [section 62(2)(b)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231237) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 98(9): added, as section 98(7), on 1 December 2009, by [section 25(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(9) subsection number: substituted, on 10 May 2011, by [section 62(2)(c)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231237) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 98(9): amended, on 10 May 2011, by [section 62(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231237) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 98(10): inserted, on 1 March 2024, by [section 16(11)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98(11): inserted, on 1 March 2024, by [section 16(11)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -8075,8 +8341,10 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (1) This section applies if—
 
-- (a) a person is charged with an offence under this Act or any other enactment that would, if the person is convicted of the offence, permit or require a court to order the confiscation of the person's motor vehicle under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); and
-- (b) the Commissioner believes, on reasonable grounds in the circumstances, that the court would, if the person is convicted of the offence, order the confiscation of the person's motor vehicle under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+- (a) a person is charged with an offence under this Act or any other enactment that would, if the person is convicted of the offence, permit or require a court to order—
+  - (i) the confiscation of the person’s motor vehicle under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
+  - (ii) the forfeiture of the vehicle under [section 142AAB](../2002/9-sentencing-act-2002.md#LMS941710) of that Act; and
+- (b) the Commissioner believes, on reasonable grounds in the circumstances, that the court would, if the person is convicted of the offence, order that confiscation or forfeiture.
 
 (2) If this section applies, the Commissioner may prohibit the sale or disposal of the motor vehicle by giving notice in the prescribed form to—
 
@@ -8096,12 +8364,15 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (iii) is convicted of such an offence but a court does not order the confiscation of the person's motor vehicle under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
 - (b) may cancel the notice given under subsection (2) if—
   - (i) the motor vehicle specified in the notice was stolen or converted at the time the person charged used it in a way that gave rise to the charge; or
-  - (ii) the owner of the vehicle specified in the notice took all reasonable steps to prevent the person charged from using the vehicle in a way that gave rise to the charge; or
-  - (iii) the Commissioner is satisfied that prohibiting the sale of the motor vehicle specified in the notice would entail undue hardship to the person charged, the owner of the motor vehicle, or any other person.
+  - (ii) the registered person for the motor vehicle specified in the notice took all reasonable steps to prevent the person charged from using the vehicle in a way that gave rise to the charge; or
+  - (iii) the Commissioner is satisfied that prohibiting the sale of the motor vehicle specified in the notice would entail undue hardship to the person charged, registered person for the motor vehicle, or any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 98A: inserted, on 1 December 2009, by [section 26](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095549) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98A(1): replaced, on 1 March 2024, by [section 17(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842469) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98A(4)(b)(ii): amended, on 1 March 2024, by [section 17(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842469) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 98A(4)(b)(iii): amended, on 1 March 2024, by [section 17(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842469) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -8442,21 +8713,28 @@ In this Part,—
 
 #### 102 Appeal to Police against impoundment of vehicle
 
-(1) An owner whose motor vehicle has been seized and impounded under [section 96](#DLM435033) or [section 96A](#DLM435045) may appeal to the Police against the seizure and impoundment on the grounds that—
+(1) A relevant person specified in subsection (6) whose motor vehicle has been seized and impounded under [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), or [96A](#DLM435045) may appeal to the Police against the seizure and impoundment on the grounds that—
 
 - (a) the impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
-- (b) the enforcement officer who seized the vehicle did not have reasonable grounds of belief as required by [section 96](#DLM435033) or [section 96A](#DLM435045) or did not comply with the notice requirements in subsection (2) of those sections; or
-- (c) the owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
-- (d) the owner took all reasonable steps to prevent the driver from driving the vehicle; or
+- (b) the enforcement officer who seized the vehicle did not—
+  - (i) have reasonable grounds of belief as required by [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), or [96A](#DLM435045); or
+  - (ii) comply with the notice requirements in [section 96(2)](#DLM435033) (including as applied by [section 96AAA(2)](#LMS941145) or [96AAB(3)](#LMS941170)) or [96A(2)](#DLM435045) (whichever applies); or
+- (c) the relevant person did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
+- (d) the relevant person took all reasonable steps to prevent the driver from driving the vehicle; or
 - (e) the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
-- (f) if [section 96(1A), (1AA), (1AAB), or (1AB)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [35(1)(a) or (b)](#DLM434650), [39(1)](#DLM434662), or [114](#DLM435105) (whichever applies); or
-- (g) if [section 96(1A), (1AA), (1AAB), or (1AB)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [35(1)(a) or (b)](#DLM434650), [39(1)](#DLM434662), or [114](#DLM435105) (whichever applies); or
-- (ga) if [section 96(1AB)](#DLM435033) applies, the owner—
+- (f) if [section 96(1AA) or (1A)](#DLM435033), [96AAA](#LMS941145), or [96AAB](#LMS941170) applies, the relevant person did not know and could not reasonably be expected to know that the operator or hirer of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [114](#DLM435105), or [118(4)](#DLM435112) (whichever applies); or
+- (g) if [section 96(1AA) or (1A)](#DLM435033), [96AAA](#LMS941145), or [96AAB](#LMS941170) applies, the relevant person took all reasonable steps to prevent the operator or hirer of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), [114](#DLM435105), or [118(4)](#DLM435112) (whichever applies); or
+- (ga) if [section 96AAA](#LMS941145) applies, the relevant person specified in subsection (6)—
   - (i) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
   - (ii) either—
     - (A) did not know, and could not reasonably have been expected to know, the identity of the driver; or
     - (B) has otherwise provided the information requested under [section 118(4)](#DLM435112); or
-- (h) if [section 96A](#DLM435045) applies, the owner did not know, and could not reasonably have been expected to know, that the operator of the transport service in which the vehicle was being used—
+- (gb) if [section 96AAA](#LMS941145) applies, release of the vehicle to the relevant person is appropriate because—
+  - (i) the seizure and impoundment of the vehicle have resulted or will result in—
+    - (A) extreme hardship to the relevant person (whether in relation to employment or otherwise); or
+    - (B) undue hardship to a person other than the relevant person (whether in relation to employment or otherwise); and
+  - (ii) release of the vehicle is not contrary to the interests of road safety; or
+- (h) if [section 96A](#DLM435045) applies, the relevant person did not know, and could not reasonably have been expected to know, that the operator of the transport service in which the vehicle was being used—
   - (i) was disqualified from holding a transport service licence; or
   - (ii) had the relevant transport service licence suspended or revoked; or
   - (iii) did not hold a transport service licence and had previously been forbidden to operate a transport service.
@@ -8465,8 +8743,8 @@ In this Part,—
 
 (3) An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and, if satisfied that a ground referred to in subsection (1) has been established,—
 
-- (a) the authorised officer must direct that the vehicle be released immediately to the owner or a person authorised by the owner; and
-- (b) if a direction in respect of the vehicle has been given under [section 96(1B)](#DLM435033), the authorised officer must cancel the direction unless he or she believes on reasonable grounds that the vehicle does not comply with the provisions of the regulations or the rules.
+- (a) the authorised officer must direct that the vehicle be released immediately to the relevant person specified in subsection (6) or a person authorised by the relevant person; and
+- (b) if a direction in respect of the vehicle has been given under [section 96(1B)](#DLM435033), the authorised officer must cancel the direction unless they believe on reasonable grounds that the vehicle does not comply with the provisions of the regulations or the rules.
 
 (4) The authorised officer must consider and determine the appeal as soon as reasonably practicable, and,—
 
@@ -8475,18 +8753,31 @@ In this Part,—
 
 (5) The authorised officer may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 
+(6) For the purposes of subsections (1) and (3)(a), the relevant person is—
+
+- (a) the registered person for the vehicle, if the vehicle is registered; or
+- (b) if the vehicle is not registered, a person who the enforcement officer is satisfied is the owner of the vehicle.
+
 <details><summary>Amendment history</summary>
 
-- Section 102(1): amended, on 1 October 2007, by [section 56(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(b): amended, on 1 October 2007, by [section 56(2)(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(b): amended, on 1 October 2007, by [section 56(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1): amended, on 1 March 2024, by [section 18(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(1)(b): replaced, on 1 March 2024, by [section 18(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(1)(c): amended, on 1 March 2024, by [section 18(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(1)(d): amended, on 1 March 2024, by [section 18(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)(e): amended, on 2 May 2003, by [section 9(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 102(1)(f): replaced, on 5 April 2023, by [section 17](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754036) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
-- Section 102(1)(g): replaced, on 5 April 2023, by [section 17](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754036) of the Criminal Activity Intervention Legislation Act 2023 (2023 No 7).
+- Section 102(1)(f): replaced, on 1 March 2024, by [section 18(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(1)(g): replaced, on 1 March 2024, by [section 18(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)(ga): inserted, on 11 August 2017, by [section 43(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 102(1)(ga): amended, on 1 March 2024, by [section 18(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(1)(gb): inserted, on 1 March 2024, by [section 18(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(1)(h): added, on 1 October 2007, by [section 56(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1)(h): amended, on 1 March 2024, by [section 18(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 102(2): amended, on 1 December 2009, by [section 27(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(3): substituted, on 2 May 2003, by [section 9(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(3)(a): amended, on 1 March 2024, by [section 18(7)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(3)(a): amended, on 1 March 2024, by [section 18(7)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(3)(b): amended, on 1 March 2024, by [section 18(8)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 102(6): inserted, on 1 March 2024, by [section 18(9)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842470) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -9033,14 +9324,14 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 
 #### 113 Enforcement officers may enforce transport legislation
 
-(1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
+(1) An enforcement officer in uniform or in possession of a warrant or other evidence of their authority as an enforcement officer may enforce the provisions of—
 
 - (a) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
 - (b) regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 (2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
 
-- (a) direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
+- (a) direct a person on a road (whether or not in charge of a vehicle) to give the person's full name, full address, electronic address (if the person has an electronic address), date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
 - (b) inspect, test, and examine—
   - (i) the brakes or any other part of a vehicle on a road or any associated equipment; or
   - (ii) a land transport document, or a document resembling a land transport document, displayed or carried on the vehicle:
@@ -9062,6 +9353,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1): amended, on 1 March 2024, by [section 19(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832365) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(1)(a): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 113(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 113(1)(a): amended, on 10 May 2011, by [section 67](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231243) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -9071,6 +9363,7 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 - Section 113(1)(a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 113(1)(a): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 113(1)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 113(2)(a): amended, on 1 March 2024, by [section 19(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832365) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 113(2)(a): amended, on 1 December 2009, by [section 29](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095555) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 113(2)(f): added, on 1 October 2007, by [section 62](../2005/77-land-transport-amendment-act-2005.md#DLM352950) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -9107,9 +9400,9 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 
 - (a) remain stopped for as long as is reasonably necessary for an enforcement officer to obtain the particulars referred to in paragraph (b), or to complete the exercise of any other power conferred on an enforcement officer by this Act; and
 - (b) on demand by an enforcement officer,—
-  - (i) give his or her full name, full address, date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify; and
-  - (ii) state whether or not he or she is the owner of the vehicle; and
-  - (iii) if the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver's knowledge as may lead to the identification of the owner.
+  - (i) give their full name, full address, electronic address (if they have an electronic address), date of birth, occupation, and telephone number, or such of those particulars as the enforcement officer may specify; and
+  - (ii) state whether or not he or she is the registered person for the vehicle; and
+  - (iii) if the driver is not the registered person for the vehicle, give the name and address of the registered person or such particulars within the driver’s knowledge as may lead to the identification of the registered person.
 
 (4) The driver of a vehicle that is stopped under subsection (2) is not obliged to remain stopped if the vehicle with flashing lights and siren does not itself stop in the near vicinity of the place where the driver has stopped.
 
@@ -9125,7 +9418,10 @@ An enforceable undertaking takes effect and becomes enforceable when the Directo
 <details><summary>Amendment history</summary>
 
 - Section 114(2A): inserted, on 22 June 2005, by [section 64](../2005/77-land-transport-amendment-act-2005.md#DLM352953) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 114(3)(b)(i): amended, on 1 March 2024, by [section 20(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842471) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 114(3)(b)(i): amended, on 1 December 2009, by [section 30](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095556) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 114(3)(b)(ii): amended, on 1 March 2024, by [section 20(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842471) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 114(3)(b)(iii): replaced, on 1 March 2024, by [section 20(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842471) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -9229,29 +9525,34 @@ must release the vehicle to that person immediately.
 
 #### 118 Requirement to give information as to identity of driver or passenger
 
-(1) If an enforcement officer has reasonable cause to believe that the driver of a vehicle has committed an offence while in charge of the vehicle, the officer may request the owner or hirer of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver of the vehicle.
+(1) If an enforcement officer has reasonable cause to believe that the driver of a vehicle has committed an offence while in charge of the vehicle, the officer may request the registered person for, or the hirer of, the vehicle to give all information in the registered person’s or hirer’s possession or obtainable by the registered person or hirer which may lead to the identification and apprehension of the driver of the vehicle.
 
-(2) If an enforcement officer has reasonable cause to believe that a passenger of a vehicle has committed an offence in or through the use of the vehicle where that use relates to the commission of the offence or the aiding of the commission of the offence or the assisting of that passenger to avoid arrest in connection with or conviction for that offence, the officer may request the owner or hirer of the vehicle to give all information which may lead to the identification and apprehension of the passenger.
+(2) If an enforcement officer has reasonable cause to believe that a passenger of a vehicle has committed an offence in or through the use of the vehicle where that use relates to the commission of the offence or the aiding of the commission of the offence or the assisting of that passenger to avoid arrest in connection with or conviction for that offence, the officer may request the registered person for, or the hirer of, the vehicle to give all information which may lead to the identification and apprehension of the passenger.
 
-(3) A request under subsection (1) or subsection (2) or subsection (6) may be made orally or in writing and the owner or hirer or licence holder (as the case may be) must comply with the request within 14 days.
+(3) A request under subsection (1) or subsection (2) or subsection (6) may be made orally or in writing and the registered person or hirer or licence holder (as the case may be) must comply with the request within 14 days.
 
-(4) If a vehicle failed to stop or remain stopped in contravention of [section 114](#DLM435105), an enforcement officer may request the owner or hirer of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver, and the owner or hirer must give the officer that information immediately.
+(4) If a vehicle failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105), an enforcement officer may request the registered person for, or the hirer of, the vehicle to give all information in the registered person’s or hirer’s possession or obtainable by the registered person or hirer that may lead to the identification and apprehension of the driver, and the registered person or hirer must give the officer that information immediately.
 
-(5) Subsection (4) does not apply if the owner or hirer has been arrested or detained in relation to the suspected offence.
+(5) Subsection (4) does not apply if the registered person or hirer has been arrested or detained in relation to the suspected offence.
 
-(6) If the holder of a transport service licence employs any person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing the full name and address of the driver.
+(6) If the holder of a transport service licence employs any person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing the driver’s full name, full address, and electronic address (if the driver has an electronic address).
 
 1962 No 135 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1989 No 74 [s 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 118 heading: replaced, on 11 August 2017, by [section 44(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 118(1): amended, on 1 March 2024, by [section 21(1)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(1): amended, on 1 March 2024, by [section 21(1)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(1): amended, on 1 March 2024, by [section 21(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(2): amended, on 1 March 2024, by [section 21(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(3): amended, on 1 March 2024, by [section 21(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 118(3): amended, on 1 October 2007, by [section 66(2)(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118(3): amended, on 1 October 2007, by [section 66(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 118(4): amended, on 11 August 2017, by [section 44(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 118(4): amended, on 11 August 2017, by [section 44(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 118(5): amended, on 11 August 2017, by [section 44(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 118(4): replaced, on 1 March 2024, by [section 21(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 118(5): amended, on 1 March 2024, by [section 21(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 118(6): added, on 1 October 2007, by [section 66(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 118(6): amended, on 1 March 2024, by [section 21(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842472) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 118 compare note: substituted, on 1 October 2007, by [section 66(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -9265,7 +9566,7 @@ must release the vehicle to that person immediately.
 (1) An enforcement officer may exercise the powers conferred by subsection (2) if the enforcement officer—
 
 - (a) has good cause to suspect that a person—
-  - (i) has contravened a request or requirement or demand made under [section 114](#DLM435105) (other than subsection (1)); and
+  - (i) has failed to comply with a requirement under [section 114(2) or (3)](#DLM435105) (relating to stopping a vehicle, remaining stopped, or giving information to an enforcement officer); and
   - (ii) has also committed or is committing an offence against [section 35(1)(a)](#DLM434650) or section 35(1)(b) (which relate to reckless or dangerous driving offences), or is, or has recently been, driving under the influence of drink or a drug, or both; and
 - (b) is freshly pursuing that person.
 
@@ -9276,7 +9577,7 @@ must release the vehicle to that person immediately.
 
 (2A) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770)of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power in subsection (2).
 
-(3) An enforcement officer may, without warrant, enter, by force if necessary, a building or place where a vehicle to which [section 96](#DLM435033), [96A](#DLM435045), or [123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle,—
+(3) An enforcement officer may, without warrant, enter, by force if necessary, a building or place where a vehicle to which [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), or [123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle,—
 
 - (a) if—
   - (i) an enforcement officer has been freshly pursuing the vehicle; or
@@ -9284,9 +9585,9 @@ must release the vehicle to that person immediately.
   - (iii) an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of an imprisonable offence (within the meaning of [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011); and
 - (b) if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)(ii) or (iii).
 
-(4) For the purposes of seizing and impounding a vehicle under [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
+(4) For the purposes of seizing and impounding a vehicle under [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), or [123](#DLM435118) in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
 
-(5) An enforcement officer may apply, in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept in the building or place, the issuing officer may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
+(5) An enforcement officer may apply, in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033), [96AAA](#LMS941145), [96AAB](#LMS941170), [96A](#DLM435045), or [123](#DLM435118) applies is being stored or kept in the building or place, the issuing officer may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
 
 (6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply in respect of the powers in subsections (3) and (5) (except for [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of that Part in relation to subsection (3)).
 
@@ -9296,11 +9597,15 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
+- Section 119(1)(a)(i): replaced, on 1 March 2024, by [section 22(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842473) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 119(2)(a): amended, on 11 March 2023, by [section 33](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378931) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 119(2A): inserted, on 1 October 2012, by [section 268(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(3): replaced, on 1 October 2012, by [section 268(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(3): amended, on 1 March 2024, by [section 22(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842473) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 119(3)(a)(iii): amended, on 17 December 2016, by [section 61(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623830) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 119(4): amended, on 1 March 2024, by [section 22(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842473) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 119(4): amended, on 1 October 2007, by [section 67(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(5): amended, on 1 March 2024, by [section 22(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842473) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 119(5): amended, on 17 December 2016, by [section 61(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623830) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 119(5): amended, on 1 October 2012, by [section 268(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(5): amended, on 1 October 2007, by [section 67(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -9875,11 +10180,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) at the time the alleged offence was committed,—
   - (i) the person was not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
   - (ii) another person was driving the vehicle; and
-- (b) immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
+- (b) immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, they were not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
 - (c) the person has given the enforcement authority a statutory declaration—
   - (i) identifying the driver, by giving—
     - (A) the full name and full address of the driver; and
-    - (B) any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number; or
+    - (B) any other identifying particulars, so far as they are within the person’s knowledge, such as the driver’s date of birth, occupation, telephone number, or electronic address; or
   - (ii) establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
 (5) In proceedings for a moving vehicle offence or a special vehicle lane offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
@@ -9893,7 +10198,9 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 133(2)(a): amended, on 10 May 2011, by [section 72(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 133(3): amended, on 10 May 2011, by [section 72(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 133(4)(b): amended, on 1 March 2024, by [section 23(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842474) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(4)(c)(i): replaced, on 1 August 2012, by [section 13](../2011/31-land-transport-amendment-act-2011.md#DLM3556238) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133(4)(c)(i)(B): amended, on 1 March 2024, by [section 23(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842474) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133(5): amended, on 10 May 2011, by [section 72(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231250) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -9920,13 +10227,13 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 (4) It is a defence to proceedings taken against a person under subsection (1)(b) or (c) if—
 
 - (a) the person proves that, at the time the alleged offence was committed,—
-  - (i) he or she was not lawfully entitled to possession of the vehicle (either jointly with any other person or individually); or
+  - (i) they were was not lawfully entitled to possession of the vehicle (either jointly with any other person or individually); or
   - (ii) another person was unlawfully in charge of the vehicle; and
 - (b) as soon as practicable after becoming aware of the alleged offence, he or she advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person unlawfully had charge of the vehicle, as the case may be; and
 - (c) he or she has given the enforcement authority a statutory declaration that—
   - (i) identifies another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge, of the vehicle by providing—
     - (A) the full name and full address of the other person; and
-    - (B) any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, and telephone number); or
+    - (B) any other identifying particulars of the other person that are known to the person making the declaration (for example, the other person's date of birth, occupation, telephone number, or electronic address); or
   - (ii) establishes that the person making the declaration was unable to identify the other person after taking all reasonable steps to do so.
 
 (5) In the case of any stationary vehicle offence, any defence available under subsection (3) or (4) is in addition to and not in substitution for any defences available under the enactment creating the offence.
@@ -9937,7 +10244,9 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 - Section 133A: inserted, on 10 May 2011, by [section 73](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231251) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 133A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 133A(4)(a)(i): amended, on 1 March 2024, by [section 24(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842475) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 133A(4)(c): replaced, on 1 August 2012, by [section 14](../2011/31-land-transport-amendment-act-2011.md#DLM3850901) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 133A(4)(c)(i)(B): amended, on 1 March 2024, by [section 24(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842475) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -10076,13 +10385,18 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) by attaching it, or a copy of it, to the vehicle to which the notice relates; or
 - (b) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
 - (ba) by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
-- (c) by sending it, or a copy of it, by post addressed to the person who appears to have committed the infringement offence at the person’s last known place of residence or business or postal address; or
-- (d) if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
+- (c) by sending it, or a copy of it, to the person who appears to have committed the infringement offence—
+  - (i) by post addressed to the person at their last known place of residence or business or last known postal address; or
+  - (ii) by electronic means addressed to the person at their electronic address; or
+- (d) if the person is the holder of a land transport document, by serving it, or a copy of it, on that person—
+  - (i) by post at the last address the person provided for service for the purposes of that land transport document; or
+  - (ii) by electronic means at their electronic address.
 
 (3) An infringement notice that—
 
-- (a) is attached to a vehicle under subsection (2)(a) or personally delivered under subsection (2)(ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
-- (b) is sent to a person by post under subsection (2)(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+- (a) is attached to a vehicle under subsection (2)(a) or personally delivered under subsection (2)(b) or (ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
+- (b) is sent to a person by post under subsection (2)(c)(i) or (d)(i) must be treated as having been served on the person when it would have been delivered in the ordinary course of post:
+- (c) is sent electronically to a person under subsection (2)(c)(ii) or (d)(ii) must, unless the contrary is shown, be treated as having been sent to, or served on, the person at the time the electronic communication containing the notice first enters an information system that is outside the control of the enforcement officer.
 
 (4) *\[Repealed\]*
 
@@ -10093,7 +10407,16 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) the user of the vehicle may be proceeded against for the alleged offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); or
 - (b) the parking warden may issue an infringement notice in respect of the alleged offence.
 
+**Service of reminder notice**
+
+(6A) Despite [section 24(1)(e)](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, a reminder notice may be served on a person for the purposes of [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act by serving the notice in accordance with subsection (2)(c)(ii) or (d)(ii) in addition to the other modes of service set out in section 24(1) of that Act and without otherwise limiting or affecting the operation of section 24 of that Act.
+
 (7) For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under [section 9(1)(e) or (g)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+
+(8) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
+
+- (a) an electronic address that the person has given to an enforcement authority; or
+- (b) otherwise, the person’s last known electronic address.
 
 (8) *\[Repealed\]*
 
@@ -10118,14 +10441,21 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 <details><summary>Amendment history</summary>
 
 - Section 139(2)(ba): inserted, on 11 August 2017, by [section 96(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
-- Section 139(2)(c): amended, on 11 August 2017, by [section 96(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(2)(c): replaced, on 1 March 2024, by [section 25(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(2)(d): replaced, on 1 March 2024, by [section 25(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(3)(a): replaced, on 11 August 2017, by [section 96(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(3)(a): amended, on 1 March 2024, by [section 25(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)(b): amended, on 1 March 2024, by [section 25(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(3)(c): inserted, on 1 March 2024, by [section 25(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(4): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 139(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139(6A) heading: inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 139(6A): inserted, on 1 March 2024, by [section 25(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(7): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(8): inserted, on 1 March 2024, by [section 25(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842476) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 139(8) heading: repealed, on 20 October 2022, by section 139(13).
 - Section 139(8): repealed, on 20 October 2022, by section 139(13).
 - Section 139(9): repealed, on 20 October 2022, by section 139(13).
@@ -10133,6 +10463,75 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 - Section 139(11): repealed, on 20 October 2022, by section 139(13).
 - Section 139(12): repealed, on 20 October 2022, by section 139(13).
 - Section 139(13): repealed, on 20 October 2022, by section 139(13).
+
+</details>
+
+<a id="LMS942886"></a>
+
+#### 139AAA Infringement offence verified by automated infringement system
+
+(1) This section applies if an automated infringement system that is linked to information on the register of motor vehicles verifies, on the basis of data provided by approved vehicle surveillance equipment or a point-to-point average speed system,—
+
+- (a) the commission of an infringement offence, that is a moving vehicle offence, detected by the equipment or system; and
+- (b) the following data in connection with the offence:
+  - (i) 1 or more electronic images (or sequences of electronic images) connected with the infringement offence:
+  - (ii) the registration plate of the vehicle involved in the infringement offence:
+  - (iii) the registered person for the vehicle; and
+- (c) that the images referred to in paragraph (b)(i) are of sufficient quality to be used as evidence in relation to the offence.
+
+(2) The automated infringement system produces an infringement notice in relation to the verified infringement offence that the Agency issues as enforcement officer under [section 139](#DLM435155).
+
+(3) For the purposes of [section 139(1)](#DLM435155), the Agency as enforcement officer (*see* [section 208A](#LMS411620)) is treated as having reasonable cause to believe the infringement offence has been committed if the automated infringement system verifies the matters set out in subsection (1) in relation to the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAA: inserted, on 1 March 2024, by [section 26](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832374) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS942889"></a>
+
+#### 139AAB Approval of automated infringement system
+
+(1) The Minister of Transport may approve an automated infringement system for the purposes of [section 139AAA](#LMS942886) if satisfied that the system is capable of verifying the matters set out in section 139AAA(1).
+
+(2) Before approving an automated infringement system, the Minister must consult the Privacy Commissioner about—
+
+- (a) how the system is proposed to operate; and
+- (b) any privacy implications of its operation.
+
+(3) The Minister of Transport may issue a certificate of approval.
+
+(4) A certificate of approval issued under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAB: inserted, on 1 March 2024, by [section 26](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832374) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943059"></a>
+
+#### 139AAC Annual quality assurance of automated infringement system
+
+The Agency must ensure that an automated infringement system undergoes annually a quality assurance process to ensure the ongoing capability of the system—
+
+- (a) to verify the matters set out in [section 139AAA(1)](#LMS942886); and
+- (b) to collect, hold, use, and disclose personal information in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAC: inserted, on 1 March 2024, by [section 26](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832374) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -10174,6 +10573,13 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 - (j) a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
 - (k) any other particulars as are prescribed.
 
+(1A) For the purposes of subsection (1)(a) and (b), in the case of a speeding offence where the person issuing the infringement notice relies on [section 146A](#LMS943108),—
+
+- (a) the place of the offence is the length of road between the 2 detection points in relation to which the point-to-point average speed system operated; and
+- (b) the time of the offence is the whole time during which the vehicle was travelling between the 2 detection points; and
+- (c) the speed at which it is alleged the driver was travelling is the average speed calculated under [section 146A](#LMS943108); and
+- (d) if more than 1 speed limit applies between the 2 detection points, the applicable speed limit is the average weighted speed limit calculated under [section 146B](#LMS943111).
+
 (2) A reminder notice must—
 
 - (a) be in the form prescribed by regulations made under this Act; and
@@ -10187,6 +10593,7 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 
 - Section 140: replaced, on 1 August 2012, by [section 16](../2011/31-land-transport-amendment-act-2011.md#DLM3556239) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 140(1)(ha): inserted, on 11 August 2017, by [section 97](../2017/34-land-transport-amendment-act-2017.md#DLM6960904) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 140(1A): inserted, on 1 March 2024, by [section 27](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863749) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 140(2)(c): amended, on 26 March 2015, by [section 7(1)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 140(2)(d): inserted, on 26 March 2015, by [section 7(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
 
@@ -10229,6 +10636,29 @@ Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by
 </details>
 
 ### Evidence
+
+<a id="LMS943064"></a>
+
+#### 141A Evidence of ongoing capability of automated infringement system
+
+(1) In proceedings relating to an infringement offence verified by an automated infringement system, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a person authorised for the purpose by the Agency, as to the capability of the automated infringement system referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that—
+
+- (a) the system had, within the preceding 12 months, undergone a quality assurance process as required by [section 139AAC](#LMS943059); and
+- (b) the system was verifying the matters set out in [section 139AAA(1)](#LMS942886); and
+- (c) the system was being operated in a way that collects, holds, uses, and discloses personal information in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+(2) A certificate under subsection (1)—
+
+- (a) must be, or have been, current on the date of the alleged offence; and
+- (b) is not valid if it was given more than 12 months before the date of the alleged offence.
+
+(3) In any proceedings where a certificate has been produced under this section, the court may, on application made not less than 14 days before the hearing of the charge concerned, and if satisfied that there is good cause to do so, set aside the certificate and require the capability of the automated infringement system to be established by evidence other than the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 141A: inserted, on 1 March 2024, by [section 28](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832376) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
 
 <a id="DLM435161"></a>
 
@@ -10368,6 +10798,142 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 - Section 146(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 146(1): amended, on 22 June 2005, by [section 74](../2005/77-land-transport-amendment-act-2005.md#DLM352967) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 146(1): amended, on 19 December 2001, by [section 11](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128665) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+
+</details>
+
+<a id="LMS943108"></a>
+
+#### 146A Average speed treated as actual speed
+
+(1) In proceedings against a person for a speeding offence, the average speed of the relevant vehicle between 2 detection points on a road calculated by a point-to-point average speed system must, in the absence of proof to the contrary, be treated as being the speed at which the vehicle was actually travelling between those 2 detection points.
+
+(2) The average speed of a vehicle between 2 detection points on a road is to be calculated using the following formula (and expressed in kilometres per hour rounded down to the next whole number):
+
+(d × 3.6) ÷ t
+
+where—
+
+*d* is the surveyed distance (expressed in metres and rounded down to the next whole number)
+
+*t* is the period (expressed in seconds) between the time when the vehicle passes the first detection point and the time when it passes the second detection point.
+
+(3) In this section and [sections 146B to 146D](#LMS943111), unless the context otherwise requires,—
+
+**data**, in relation to a speeding offence detected by a point-to-point average speed system, means any form of data (including electronic images or a sequence of electronic images) about any 1 or more of the following:
+
+- (a) the time of any event recorded (including the time a vehicle passed a detection point):
+- (b) the position of a vehicle on a road at any given time:
+- (c) the direction in which a vehicle is moving:
+- (d) the characters on a vehicle’s registration plate:
+- (e) the average speed of a vehicle between 2 detection points:
+- (f) any speed limit or speed limits between 2 detection points:
+- (g) any self-test, diagnostic, or other data about how the system is operating
+
+**element**, of a point-to-point average speed system, means any 1 or more of the following:
+
+- (a) the 2 items of approved vehicle surveillance equipment at the detection points:
+- (b) the location of the 2 detection points:
+- (c) the surveyed distance between those 2 detection points:
+- (d) if only 1 speed limit applies between those 2 detection points, that speed limit:
+- (e) if more than 1 speed limit applies between those 2 detection points,—
+  - (i) those speed limits; and
+  - (ii) when those speed limits apply; and
+  - (iii) the intermediate surveyed distance for each speed limit; and
+  - (iv) the weighted average speed limit between those 2 detection points, as calculated under [section 146B](#LMS943111)
+
+**intermediate surveyed distance**, in a case where 2 or more speed limits apply between 2 detection points, means the distance along the length of road where each speed limit applies—
+
+- (a) measured by a cadastral surveyor licensed under the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) in accordance with the method determined and published by the Director after consulting with the Surveyor-General appointed under that Act; and
+- (b) published by the Director under [section 146D](#LMS943138)
+
+**surveyed distance** means the distance between 2 detection points to which 1 or more speed limits apply—
+
+- (a) measured by a cadastral surveyor licensed under the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) in accordance with the method determined and published by the Director after consulting the Surveyor-General appointed under that Act; and
+- (b) published by the Director under [section 146D](#LMS943138).
+
+<details><summary>Amendment history</summary>
+
+- Section 146A: inserted, on 1 March 2024, by [section 30](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832398) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943111"></a>
+
+#### 146B Weighted average speed limit between 2 detection points
+
+(1) This section applies if more than 1 speed limit applies between 2 detection points on a length of road along which the average speed of a vehicle is to be calculated for the purposes of [section 146A](#LMS943108).
+
+(2) The speed limit for the purpose of that calculation is the average weighted speed limit calculated under subsection (3).
+
+(3) The average weighted speed limit for a length of road between 2 detection points is to be calculated using the following formula (and expressed in kilometres per hour rounded up to the next whole number):
+
+d<sub>t</sub> ÷ ((d<sub>1</sub> ÷ s<sub>1</sub>) + (d<sub>2</sub> ÷ s<sub>2</sub>) + ... (d<sub>n</sub> ÷ s<sub>n</sub>))
+
+where—
+
+*d<sub>t</sub>* is the surveyed distance (expressed in metres and rounded down to the next whole number)
+
+*d<sub>1</sub>, d<sub>2</sub> ... d<sub>n</sub>* are the intermediate surveyed distances (expressed in metres and rounded down to the next whole number) over which the speed limits between the 2 detection points apply
+
+*s<sub>1</sub>, s<sub>2</sub> ... s<sub>n</sub>* are the speed limits that apply between the 2 detection points.
+
+<details><summary>Amendment history</summary>
+
+- Section 146B: inserted, on 1 March 2024, by [section 30](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832398) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943136"></a>
+
+#### 146C Evidence relating to average speed
+
+(1) This section applies to proceedings for a speeding offence in which the average speed of the vehicle under [section 146A](#LMS943108) is relied on.
+
+(2) In those proceedings, the production of data relating to the alleged speeding offence and purporting to be generated by a point-to-point average speed system is, in the absence of proof to the contrary, sufficient evidence of the accuracy of that data.
+
+(3) In those proceedings, the production of a notice published under [section 146D](#LMS943138) describing an element of a point-to-point average speed system is, in the absence of proof to the contrary, sufficient evidence of that element.
+
+(4) In cases to which [section 146B](#LMS943111) applies, the weighted average speed limit calculated under that section must be treated as a speed limit in provisions in or under this Act that impose different penalties for speeding offences depending on the degree to which a speed limit is exceeded, and those provisions apply accordingly.
+
+(5) This section does not limit or affect any other evidence of the speed of a motor vehicle in proceedings for a speeding offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 146C: inserted, on 1 March 2024, by [section 30](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832398) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943138"></a>
+
+#### 146D Publication of matters relating to point-to-point average speed system
+
+(1) The Director must publish—
+
+- (a) the elements of a point-to-point average speed system; and
+- (b) the method by which surveyed distances and intermediate surveyed distances are to be measured for the purpose of the operation of any point-to-point average speed system.
+
+(2) The Director must publish those matters by notice—
+
+- (a) in the *Gazette*; and
+- (b) on an Internet site maintained by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 146D: inserted, on 1 March 2024, by [section 30](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832398) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943140"></a>
+
+#### 146E Traffic control devices informing drivers of system
+
+(1) If the Agency installs a point-to-point average speed system on a road, it must ensure that, while the system is being operated, 1 or more traffic control devices are in place that inform drivers passing the first detection point of the presence of the system.
+
+(2) In proceedings for a speeding offence in which the average speed of the vehicle under [section 146A](#LMS943108) is relied on, a certificate purporting to be signed by a constable, a Police employee who is not a constable, or an employee of the Agency, that states that 1 or more traffic control devices were in place on a date no more than 1 year before the date of the alleged offence, is, in the absence of proof to the contrary, sufficient evidence that the device or devices were in place as stated.
+
+<details><summary>Amendment history</summary>
+
+- Section 146E: inserted, on 1 March 2024, by [section 30](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832398) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -13363,7 +13929,7 @@ Every person has the same privileges in relation to providing information and do
 
 (2) The national register must show for each driver licence the following information:
 
-- (a) the holder's full name, address, gender, date of birth, place of birth (if known to the Agency), and signature:
+- (a) the holder's full name, address, electronic address (if they have an electronic address that is known to the Agency), gender, date of birth, place of birth (if known to the Agency), and signature:
 - (b) the number of the licence:
 - (c) the original date of issue of the licence and the date of issue of the current licence:
 - (d) the date of expiry of the licence:
@@ -13409,6 +13975,7 @@ Every person has the same privileges in relation to providing information and do
 
 - Section 199 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)(a): amended, on 1 March 2024, by [section 31](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS837132) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199(2)(a): amended, on 10 May 2011, by [section 90(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231276) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(2)(c): substituted, on 16 January 2006, by [section 82(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -13441,7 +14008,9 @@ Every person has the same privileges in relation to providing information and do
 - (a) the holder's full name:
 - (b) if the holder is a natural person, the holder's date of birth:
 - (c) the holder's business or residential address:
+- (ca) the holder’s business or personal electronic address (if they have an electronic address that is known to the Agency):
 - (d) the full name and address of any person in control:
+- (da) the business or personal electronic address of any person in control (if they have an electronic address that is known to the Agency):
 - (e) the number of the licence:
 - (f) the date of issue of the licence:
 - (g) the class or classes of transport services to which the licence applies:
@@ -13472,6 +14041,8 @@ Every person has the same privileges in relation to providing information and do
 
 - Section 199A: inserted, on 1 October 2007, by [section 83](../2005/77-land-transport-amendment-act-2005.md#DLM352979) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(2)(ca): inserted, on 1 March 2024, by [section 32(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842477) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 199A(2)(da): inserted, on 1 March 2024, by [section 32(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842477) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 199A(3): repealed, on 1 October 2017, by [section 88(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(4)(b): replaced, on 1 October 2017, by [section 88(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -13970,14 +14541,15 @@ Once a land transport record is created, the Registrar must notify the person th
 
 #### 208A Agency is enforcement officer for certain infringement offences
 
-For the purposes of issuing an infringement notice under [section 139](#DLM435155), the Agency is an enforcement officer where—
+(1) This section applies to an infringement offence that is a moving vehicle offence.
 
-- (a) the infringement offence to which the notice relates is a moving vehicle offence; and
-- (b) the alleged offence was detected by approved vehicle surveillance equipment (whether the equipment is owned or operated by the Agency or some other person).
+(2) The Agency is an enforcement officer for the purposes of issuing an infringement notice under [section 139](#DLM435155).
+
+(3) This section applies whether the approved vehicle surveillance equipment or the point-to-point average speed system that detected the offence was operated by the Agency or another person.
 
 <details><summary>Amendment history</summary>
 
-- Section 208A: inserted, on 1 September 2020, by [section 125](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286827) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 208A: replaced, on 1 March 2024, by [section 33](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863956) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -14065,37 +14637,36 @@ OIC
 
 <a id="DLM435644"></a>
 
-#### 210 Service of notices
+#### 210 How notices and requests are given, served, or made
 
-(1) A notice required to be given to a person for the purposes of this Act, or a request in writing under [section 118](#DLM435112), may be given or made by causing it to be delivered to that person, or to be left at the person's usual or last known place of residence or business or at the address specified by the person in any application or other document under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or to be posted in a letter addressed to the person at that place of residence or business or address.
+(1) This section describes—
 
-(2) If any such notice or request is sent to a person by post, then, unless the contrary is shown, it is to be treated as having been delivered to him or her when it would have been delivered in the ordinary course of post, and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
+- (a) how a notice required to be given or sent to a person, or served on a person, under this Act (other than an infringement notice) may be given, sent, or served; and
+- (b) how a request in writing to a person under [section 118](#DLM435112) may be made.
 
-(3) This section does not apply to an infringement notice or a copy of the notice.
+(2) The notice or request may be given, sent, served, or made by—
 
-(4) *\[Repealed\]*
+- (a) delivering it to the person; or
+- (b) leaving it at—
+  - (i) the person’s usual or last known place of residence or business; or
+  - (ii) at the address specified by the person in any application or other document under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); or
+- (c) sending it—
+  - (i) by post addressed to the person at the place or address referred to in paragraph (b); or
+  - (ii) by electronic means addressed to the person at their electronic address.
 
-(5) *\[Repealed\]*
+(3) A notice or request that is, in accordance with subsection (2)(c), sent to a person—
 
-(6) *\[Repealed\]*
+- (a) by post must, unless the contrary is shown, be treated as having been given, sent, served, or made when it would have been delivered in the ordinary course of post and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
+- (b) by electronic means must, unless the contrary is shown, be treated as having been given, sent, served, or made at the time the electronic communication first enters an information system that is outside the control of the person giving or serving the notice or making the request and, in proving the sending, it is sufficient to prove that the electronic communication was properly addressed and sent.
 
-(7) *\[Repealed\]*
+(4) In this section, unless the context otherwise requires, **electronic address**, in relation to a person, means—
 
-1962 No 135 [s 192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
-
-2022-10-20
-
-[Land Transport Act 1998](#DLM433612)
-
-Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by section 210(7)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+- (a) an electronic address that the person has given to an enforcement authority; or
+- (b) otherwise, the person’s last known electronic address.
 
 <details><summary>Amendment history</summary>
 
-- Section 210(4) heading: repealed, on 20 October 2022, by section 210(7).
-- Section 210(4): repealed, on 20 October 2022, by section 210(7).
-- Section 210(5): repealed, on 20 October 2022, by section 210(7).
-- Section 210(6): repealed, on 20 October 2022, by section 210(7).
-- Section 210(7): repealed, on 20 October 2022, by section 210(7).
+- Section 210: replaced, on 1 March 2024, by [section 34](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832369) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -14596,7 +15167,13 @@ An application pending under any provision of the [Transport Act 1962](https://g
 
 **ordinary plate** means a registration plate that must be displayed on a motor vehicle unless a personalised plate or a trade plate is issued for display on the motor vehicle
 
-**personal information** means the name and address (and, in the case of an individual, the date of birth and driver licence number) and any other information about a person registered or previously registered in respect of a motor vehicle
+**personal information** means the following information about a person registered or previously registered in respect of a motor vehicle:
+
+- (a) their name:
+- (b) their physical address:
+- (c) an electronic address that the person has given to an enforcement authority (or, otherwise, the person’s last known electronic address):
+- (d) if the person is an individual, their date of birth and driver licence number:
+- (e) any other information about the person that is on the register
 
 **personalised plate** means a registration plate with a single letter or number or combination of letters, numbers, or letters and numbers allocated under [section 259](#DLM3701468)
 
@@ -14642,6 +15219,7 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - Section 233(1) **moped**: repealed, on 10 May 2011, by [section 96(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 233(1) **motor vehicle (synthetic greenhouse gas) levy**: inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 233(1) **motorcycle**: repealed, on 10 May 2011, by [section 96(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231289) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) **personal information**: replaced, on 1 March 2024, by [section 35](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842479) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 233(1) **trade plate**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14828,27 +15406,27 @@ The purposes of the register are to facilitate—
 
 #### 241 Authorised access to name and address only
 
-(1) After consulting with the Privacy Commissioner, the Chief Ombudsman, and the Commissioner of Police, the Secretary may, by notice in the *Gazette*, authorise specified persons or classes of persons to have access to the names and addresses of persons registered in respect of motor vehicles and information on those vehicles—
+(1) After consulting with the Privacy Commissioner, the Chief Ombudsman, and the Commissioner of Police, the Secretary may, by notice in the *Gazette*, authorise specified persons or classes of persons to have access to the names, addresses, and electronic addresses (if any) of persons registered in respect of motor vehicles and information on those vehicles—
 
 - (a) for specified purposes (in addition to the purposes recognised by [section 235](#DLM3701406)); and
 - (b) on conditions that the Secretary thinks fit; and
 - (c) for a specified event or specified period of time not exceeding 5 years.
 
-(2) The Secretary may, as he or she thinks fit, cancel or amend by notice in the *Gazette* a notice published under subsection (1).
+(2) The Secretary may, as the Secretary thinks fit, cancel or amend by notice in the *Gazette* a notice published under subsection (1).
 
 (3) An application for authorisation under subsection (1) must be—
 
 - (a) made to the Secretary in accordance with any regulations made under this Part; and
 - (b) accompanied by the prescribed fee.
 
-(4) The Secretary must decide whether to approve the application, and must inform the applicant of his or her decision, within a reasonable time after receiving the information reasonably required by him or her to make the decision.
+(4) The Secretary must decide whether to approve the application, and must inform the applicant of the Secretary’s decision, within a reasonable time after receiving the information reasonably required to make the decision.
 
 (5) The Secretary may refuse to consider the application if the Secretary believes that it is vexatious or frivolous.
 
 (6) The Registrar may withhold the names and addresses of registered persons from a person authorised by a notice published under subsection (1) until the Registrar is satisfied that—
 
 - (a) the names and addresses will be—
-  - (i) kept secure by that person and his or her agents, if any; and
+  - (i) kept secure by that person and the person’s agents, if any; and
   - (ii) used only for the purpose specified in the notice published under subsection (1); and
 - (b) provision of the names and addresses will not compromise the purpose of any confidential status granted under [section 239](#DLM3701415); and
 - (c) any conditions specified in that notice will be complied with.
@@ -14861,6 +15439,11 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 241: added, on 29 June 2009, by [section 32(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 241(1): amended, on 1 March 2024, by [section 36(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842480) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(2): amended, on 1 March 2024, by [section 36(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842480) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(4): amended, on 1 March 2024, by [section 36(3)(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842480) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(4): amended, on 1 March 2024, by [section 36(3)(b)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842480) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 241(6)(a)(i): amended, on 1 March 2024, by [section 36(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842480) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -15063,6 +15646,7 @@ Except as otherwise prescribed by regulations made under this Part, a licence co
 - (a) acknowledges that the specified motor vehicle has been seized and impounded; and
 - (b) sets out the following matters (if the particulars are reasonably ascertainable):
   - (i) the name and address of the driver; and
+  - (ia) the electronic address of the driver (if the driver has an electronic address); and
   - (ii) the year and make of the motor vehicle, and the details of its registration plates or vehicle identification number; and
   - (iii) the date and time of the seizure; and
   - (iv) the place where the motor vehicle is, or is to be, impounded; and
@@ -15071,6 +15655,7 @@ Except as otherwise prescribed by regulations made under this Part, a licence co
 <details><summary>Amendment history</summary>
 
 - Section 249: inserted, on 1 May 2011, by [section 32(7)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 249(2)(b)(ia): inserted, on 1 March 2024, by [section 37](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS842481) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 
 </details>
 
@@ -16423,6 +17008,28 @@ This Act continues to apply, as if it had not been amended by [sections 4](../20
 
 </details>
 
+<a id="LMS943662"></a>
+
+## Part 8 Provision relating to Land Transport (Road Safety) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 1 March 2024, by [section 38(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS837186) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
+<a id="LMS943664"></a>
+
+#### 28 Increased penalty for second offence under section 52A
+
+[Section 52A(4)](#DLM7413508), as amended by the [Land Transport (Road Safety) Amendment Act 2023](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS812594), applies only if the relevant first offence is committed on or after the day on which that Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28: inserted, on 1 March 2024, by [section 38(a)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS837186) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -16902,7 +17509,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
-Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 29](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887)
+Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [Part 1](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS812663)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): [Part 2](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754037)
 
