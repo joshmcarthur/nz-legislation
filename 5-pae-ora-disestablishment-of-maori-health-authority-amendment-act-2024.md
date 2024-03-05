@@ -9,7 +9,7 @@ assent: "2024-03-05"
 
 # Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/5/en/2024-03-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/5/en/2024-03-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 March 2024
 
@@ -578,6 +578,12 @@ Amend the legislation specified in [Schedule 2](#LMS939953) as set out in that s
 
 ### Part 1 Amendments to Acts
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: editorial change made by the PCO, on 19 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
 <a id="LMS939906"></a>
 
 #### Accident Compensation Act 2001 (2001 No 49)
@@ -739,7 +745,7 @@ In [section 4](../2016/2-home-and-community-support-payment-for-travel-between-c
 
 #### Income Tax Act 2007 (2007 No 97)
 
-In [section CW 52B(1)](../2007/97-income-tax-act-2007.md#LMS176818), delete “or the Māori Health Authority”.
+In [section CW 52B(1)](../2007/97-income-tax-act-2007.md#LMS176818), delete “the Māori Health Authority,”.
 
 <a id="LMS939932"></a>
 
