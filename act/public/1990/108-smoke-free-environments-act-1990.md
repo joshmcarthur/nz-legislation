@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2023-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2024-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2023
+**Version as at:** 6 March 2024
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -80,10 +80,6 @@ Title
 
 **approved Internet site** means an Internet site to which a person’s approval as a specialist vape retailer applies
 
-**approved smoked tobacco retail premises** means premises from which an approved smoked tobacco retailer is approved to sell smoked tobacco products
-
-**approved smoked tobacco retailer** means a person who is approved by the Director-General as an approved smoked tobacco retailer under [section 20H](#LMS809009)
-
 **approved vaping premises** means premises to which a person’s approval as a specialist vape retailer applies
 
 **automatic vending machine** means any machine that,—
@@ -132,15 +128,6 @@ Title
 
 **enforcement officer** means a person appointed under [section 91](#LMS428810)
 
-**entity** includes—
-
-- (a) a body corporate:
-- (b) a corporation sole:
-- (c) in the case of a trust that has—
-  - (i) only 1 trustee, the trustee acting in that capacity as trustee:
-  - (ii) more than 1 trustee, the trustees acting jointly in their capacity as trustees:
-- (d) an unincorporated body (including a partnership)
-
 **flavour**, in relation to a notifiable product, means a clearly noticeable smell or taste—
 
 - (a) resulting from an additive or a combination of additives; and
@@ -184,8 +171,6 @@ Title
   - (ii) a person (whether the purchaser or a person acting on the purchaser's behalf) who is at a distance from the seller's place of business; and
 - (b) contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
 
-**iwi-Māori partnership board** has the same meaning as in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
-
 **large retailer**, in relation to a person that is alleged to have committed an offence in a certain accounting period, means a retailer whose total turnover in the prior accounting period exceeded $50 million (as accounting period and turnover are defined by [section 2(1)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986, except that in those definitions body corporate is to be read as any retailer)
 
 **licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
@@ -193,8 +178,6 @@ Title
 **managers**, in relation to a school, or premises to which [section 7A(4)](#DLM223933) applies, means all the people who control and manage the school or premises, whether or not they have a proprietary interest in the school or premises
 
 **manufacturer** includes any company with which a manufacturer is associated within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007
-
-**Māori Health Authority** means the health entity established under [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
 **Minister** means the Minister of Health
 
@@ -283,11 +266,6 @@ Title
 **regulations** means regulations made under this Act
 
 **residential disability care institution** has the meaning given to that term by [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
-
-**responsible person**, in relation to an entity, means—
-
-- (a) a director, partner, or trustee of the entity; or
-- (b) if the entity does not have directors, partners, or trustees, a person who acts in relation to the entity in the same or a similar way as a director, partner, or trustee would were the entity a company, partnership, or trust
 
 **rest home** has the meaning given to it by [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
@@ -447,8 +425,8 @@ Title
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **approved Internet site**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) **approved smoked tobacco retail premises**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 2(1) **approved smoked tobacco retailer**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) **approved smoked tobacco retail premises**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(1) **approved smoked tobacco retailer**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) **approved vaping premises**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **area health board**: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **automatic vending machine**: inserted, on 29 July 1997, by [section 2(1)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409915) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
@@ -476,7 +454,7 @@ Title
 - Section 2(1) **emissions**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **employer**: substituted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **enforcement officer**: replaced, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) **entity**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) **entity**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) **face**: repealed, on 23 July 2012, by [section 7(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) **flavour**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) **foreign ship**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -494,13 +472,13 @@ Title
 - Section 2(1) **internal area** paragraph (a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **Internet sale**: inserted, on 23 July 2012, by [section 7(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) **Internet sale**: amended, on 11 November 2020, by [section 5(5)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 2(1) **iwi-Māori partnership board**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) **iwi-Māori partnership board**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) **large retailer**: inserted, on 14 March 2018, by [section 4](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821016) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 2(1) **licensed premises**: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **managers**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **manufacturer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **Māori Health Authority**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) **Māori Health Authority**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) **Ministry**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 2(1) **New Zealand continental waters**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **New Zealand resident** paragraph (b): amended, on 1 July 1994, pursuant to [section 284](../1993/87-electoral-act-1993.md#DLM310833) of the Electoral Act 1993 (1993 No 87).
@@ -530,7 +508,7 @@ Title
 - Section 2(1) **regulated product advertisement**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **regulations**: inserted, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **residential disability care institution**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) **responsible person**: inserted, on 1 January 2023, by [section 4(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708192) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 2(1) **responsible person**: repealed, on 6 March 2024, by [section 4](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939057) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 2(1) **rest home**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **retailer**: replaced, on 11 November 2020, by [section 5(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313913) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **school premises**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -578,24 +556,25 @@ This Act shall bind the Crown.
 
 #### 3A Purposes of this Act
 
-(1) The purposes of this Act are—
+The purposes of this Act are, in general, as follows:
 
-- (a) to provide for the regulation of smoked tobacco products—
-  - (i) to reduce disparities in smoking rates and smoking-related illnesses between New Zealand population groups and, in particular, between Māori and other groups; and
-  - (ii) to prevent the harmful effect of other people’s smoking on the health of others, and especially on young people and children; and
-  - (iii) to significantly reduce the retail availability of smoked tobacco products; and
-  - (iv) to prevent young people, and successive generations, from ever taking up smoking; and
-  - (v) to reduce the appeal and addictiveness of smoked tobacco products; and
-  - (vi) to restrict all forms of advertising and promotion; and
-- (b) to provide for the regulation of notifiable products in a way that seeks to minimise harm, especially harm to young people and children; and
-- (c) to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
-
-(2) *\[Repealed\]*
+- (a) to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
+- (b) to prevent the normalisation of vaping; and
+- (c) to reduce the appeal of regulated products to children and young people; and
+- (d) to minimise harm from regulated products, in particular to children and young people; and
+- (e) to regulate and control the marketing, advertising, and promotion of regulated products (whether directly, including through the appearance of regulated products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
+  - (i) discouraging people, especially children and young people, from taking up smoking; and
+  - (ii) discouraging non-smokers, especially children and young people, from taking up vaping or using smokeless tobacco products; and
+  - (iii) encouraging people to stop smoking, vaping, or otherwise using regulated products; and
+  - (iv) discouraging people who have stopped smoking, vaping, or otherwise using regulated products from resuming smoking, vaping, or using regulated products; and
+- (f) to support smokers to switch to regulated products that are significantly less harmful than smoking; and
+- (g) to regulate the safety of regulated products; and
+- (h) to monitor and regulate the presence of the constituents of regulated products and their emissions; and
+- (i) to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 3A(1): replaced, on 1 January 2023, by [section 5](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708193) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 3A(2): repealed, on 1 January 2023, by [section 5](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708193) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3A: replaced, on 6 March 2024, by [section 5](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939059) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -607,16 +586,13 @@ This Act shall bind the Crown.
 
 (2) [Part 1A](#LMS629061) prohibits smoking and vaping in vehicles carrying children.
 
-(3) [Part 1B](#LMS809025) regulates entry into the smoked tobacco and vaping products markets.
+(3) [Part 1B](#LMS809025) regulates entry into the vaping products market.
 
 (4) [Part 2](#LMS428483) regulates and controls the advertising, promotion, sale, and distribution of regulated products.
 
 (5) [Part 3](#LMS428644) regulates the packaging and labelling of regulated products.
 
-(6) [Part 3A](#LMS809298) provides for—
-
-- (a) the approval of smoked tobacco products; and
-- (b) the regulation of constituents of smoked tobacco products.
+(6) [Part 3A](#LMS809298) provides for the regulation of constituents of smoked tobacco products.
 
 (7) [Part 4](#LMS428707) regulates the safety of notifiable products.
 
@@ -626,13 +602,16 @@ This Act shall bind the Crown.
 - (b) contains provisions relating to—
   - (i) the enforcement of this Act; and
   - (ii) reporting requirements relating to regulated products; and
-  - (iii) appeals against product approval and notification decisions.
+  - (iii) appeals against notifiable product decisions.
 
 (9) This section is intended as a guide only.
 
 <details><summary>Amendment history</summary>
 
 - Section 3AA: inserted, on 1 January 2023, by [section 6](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708196) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3AA(3): replaced, on 6 March 2024, by [section 6(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AA(6): replaced, on 6 March 2024, by [section 6(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AA(8)(b)(iii): amended, on 6 March 2024, by [section 6(3)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939060) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -642,23 +621,17 @@ This Act shall bind the Crown.
 
 In order to provide for the Crown’s intention to give effect to the principles of te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)), this Act—
 
-- (a) requires the Director-General, before determining an application process for the approval of smoked tobacco retailers, to consult—
-  - (i) the Māori Health Authority; and
-  - (ii) each iwi-Māori partnership board; and
-  - (iii) any iwi or other Māori who the Director-General considers have an interest in the application process; and
-- (b) requires the Director-General, before determining the maximum number of approved smoked tobacco retailers and the area to which that number applies, to consult—
-  - (i) the Māori Health Authority; and
-  - (ii) any iwi-Māori partnership board for all or part of the proposed area; and
-  - (iii) any iwi whose rohe includes all or part of the proposed area; and
-  - (iv) any other Māori who the Director-General considers will be affected; and
-- (c) requires the Director-General to—
-  - (i) have systems in place for the purposes of carrying out the consultation referred to in paragraphs (a) and (b); and
-  - (ii) consult the Māori Health Authority before determining the iwi or other Māori to consult; and
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) requires the Minister, before preparing regulations relating to requirements for smoked tobacco products, to consider the risks and benefits to Māori of regulating a constituent (including both users and non-users of smoked tobacco products).
 
 <details><summary>Amendment history</summary>
 
 - Section 3AB: inserted, on 1 January 2023, by [section 6](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708196) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 3AB(a): repealed, on 6 March 2024, by [section 7](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939061) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AB(b): repealed, on 6 March 2024, by [section 7](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939061) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 3AB(c): repealed, on 6 March 2024, by [section 7](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939061) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -1408,11 +1381,12 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 <a id="LMS809025"></a>
 
-## Part 1B Regulation of entry into smoked tobacco and vaping products markets
+## Part 1B Regulation of entry into vaping products market
 
 <details><summary>Amendment history</summary>
 
 - Part 1B: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Part 1B heading: amended, on 6 March 2024, by [section 8](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939062) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -1422,7 +1396,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Subpart 1: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -1430,251 +1404,109 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 #### 20G Sale of smoked tobacco products other than by approved smoked tobacco retailer prohibited
 
-(1) A person must not sell or offer for sale a smoked tobacco product unless the person is an approved smoked tobacco retailer.
-
-(2) Subsection (1) does not apply to a person who sells or offers for sale a smoked tobacco product—
-
-- (a) for export; or
-- (b) to an approved smoked tobacco retailer; or
-- (c) to a distributor of smoked tobacco products who has complied with [section 20S](#LMS809023).
-
-(3) A person who, without reasonable excuse, contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $400,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 20G: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20G: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809009"></a>
 
 #### 20H Application for approval as smoked tobacco retailer
 
-(1) A person may apply to the Director-General, in accordance with the application process determined under [section 20L](#LMS809013), to be an approved smoked tobacco retailer in relation to—
-
-- (a) specified retail premises; and
-- (b) if applicable, a specified Internet site that is or will be operated together with the specified retail premises.
-
-(2) A person who, without reasonable excuse, provides false or misleading information in an application for approval to be an approved smoked tobacco retailer commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 20H: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20H: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809010"></a>
 
 #### 20I Grant of approval as smoked tobacco retailer
 
-(1) The Director-General must not give a person approval to be an approved smoked tobacco retailer unless satisfied that,—
-
-- (a) for an individual, the applicant is—
-  - (i) a fit and proper person; and
-  - (ii) a New Zealand resident; and
-- (b) for an entity,—
-  - (i) each responsible person is a fit and proper person; and
-  - (ii) the applicant is—
-    - (A) carrying on business in New Zealand; or
-    - (B) incorporated or registered under New Zealand law; and
-- (c) any retail premises in which the products are or will be sold are—
-  - (i) a fixed permanent structure; and
-  - (ii) appropriate premises from which to operate; and
-- (d) for a specified Internet site,—
-  - (i) the Internet site is or will be operated together with the specified retail premises for which approval is sought; and
-  - (ii) there is no reasonable access to retail premises in which smoked tobacco products are or will be sold—
-    - (A) in an identifiable geographic area; or
-    - (B) by an identifiable part of the population who smoke the products; and
-- (e) the applicant’s security, training, sales, delivery, and other business systems meet any requirements in regulations; and
-- (f) any other requirements in regulations have been met.
-
-(2) Despite subsection (1)(d), the Director-General may decline to give any person or class of person approval to be an approved smoked tobacco retailer for a specified Internet site if the Director-General is satisfied that giving the approval would be inconsistent with the purpose set out in [section 3A(a)(iii)](#DLM3913904).
-
-(3) When considering a matter in subsection (1)(a)(i) or (b)(i), the Director-General must have regard to any criteria or requirements specified in regulations.
-
-(4) It is a condition of an approval that the criteria in subsection (1)(a) to (f) continue to be complied with.
-
-(5) It is a condition of an approval in respect of a specified Internet site that the holder must not sell or offer for sale at retail smoked tobacco products—
-
-- (a) at a URL other than the approved URL; and
-- (b) outside the approved geographic area (if any).
-
-(6) The Director-General may, in accordance with regulations, impose any other conditions on an approval, or on a class of approval, including the expiry date of the approval.
-
-(7) An approval expires on the date specified in the approval unless it is earlier cancelled.
-
-(8) An approval is not transferable.
-
 <details><summary>Amendment history</summary>
 
-- Section 20I: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20I: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809011"></a>
 
 #### 20J Director-General may suspend approval
 
-(1) The Director-General may suspend an approval granted under [section 20I](#LMS809010) for 1 month if the Director-General has reasonable grounds to believe that—
-
-- (a) any condition of the approval is not being complied with; or
-- (b) an applicable requirement under this Act or regulations is not being complied with.
-
-(2) Before suspending an approval, the Director-General must give the holder of the approval a reasonable opportunity to be heard.
-
-(3) The Director-General may extend the period of suspension—
-
-- (a) for a further month:
-- (b) more than once.
-
-(4) The Director-General must tell the holder of the approval in writing of the suspension and give reasons.
-
-(5) Before the period of suspension ends, the Director-General must—
-
-- (a) decide whether to cancel or reinstate the approval; and
-- (b) tell the holder of the approval in writing of the decision and give reasons.
-
-(6) A cancellation or reinstatement takes effect immediately after the end of the period of suspension.
-
-(7) A person whose approval is suspended must not sell a smoked tobacco product during the period of suspension.
-
-(8) A person who, without reasonable excuse, contravenes subsection (7) commits an offence and is liable on conviction to a fine not exceeding $400,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 20J: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20J: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809012"></a>
 
 #### 20K Director-General may cancel approval
 
-(1) The Director-General may cancel an approval without any prior suspension if the Director-General is satisfied that 1 or more of the following are not being complied with:
-
-- (a) a condition of the approval:
-- (b) a requirement in this Act or regulations.
-
-(2) Before cancelling an approval without prior suspension, the Director-General must give the holder of the approval a reasonable opportunity to be heard.
-
-(3) The Director-General must tell the holder of the approval in writing of the cancellation and give reasons.
-
 <details><summary>Amendment history</summary>
 
-- Section 20K: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20K: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809013"></a>
 
 #### 20L Director-General to determine and publish application process
 
-(1) The Director-General must determine an application process for the approval of smoked tobacco retailers that—
-
-- (a) ensures that any maximum number of approved smoked tobacco retail premises declared for the relevant area under [section 20M](#LMS809014) is not exceeded; and
-- (b) includes a system for ranking applications, including relative weighting of criteria; and
-- (c) meets any requirements set out in regulations.
-
-(2) Before determining the application process, the Director-General—
-
-- (a) may consult any person whom the Director-General considers appropriate; and
-- (b) must consult Māori in accordance with [section 20N](#LMS809015).
-
-(3) The Director-General must set out the application process in writing and publish it on an Internet site maintained by, or on behalf of, the Ministry.
-
-(4) The published application process must include—
-
-- (a) any additional assessment criteria set out in regulations; and
-- (b) a description of the system for ranking applications determined by the Director-General.
-
 <details><summary>Amendment history</summary>
 
-- Section 20L: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20L: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809014"></a>
 
 #### 20M Director-General must set maximum numbers of approved smoked tobacco retail premises
 
-(1) The Director-General must, by written notice, determine the maximum number of approved smoked tobacco retail premises permitted in 1 or more areas described in the notice (which may include all of New Zealand).
-
-(2) The maximum number of approved smoked tobacco retail premises in New Zealand must not exceed 600.
-
-(3) The maximum number for each area may be a single current maximum or a series of reducing maximum numbers over time.
-
-(4) Before determining the maximum number and the area to which that number applies, the Director-General—
-
-- (a) may consult any person whom the Director-General considers appropriate; and
-- (b) must consult Māori in accordance with [section 20N](#LMS809015).
-
-(5) In determining the maximum number and the area to which that number applies, the Director-General must take into account—
-
-- (a) the population size in the area and the estimated number of people in the area who smoke; and
-- (b) the geographic nature of the area, including the estimated average travel time required to purchase smoked tobacco products; and
-- (c) the views of those consulted under subsection (4).
-
-(6) The Director-General may amend or replace a notice made under this section in accordance with subsections (1) to (5).
-
-(7) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 20M: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20M: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809015"></a>
 
 #### 20N Consultation with Māori
 
-(1) For the purposes of [section 20L(2)](#LMS809013), the Director-General must consult—
-
-- (a) the Māori Health Authority; and
-- (b) each iwi-Māori partnership board; and
-- (c) any iwi or other Māori who the Director-General considers have an interest in the application process.
-
-(2) For the purposes of [section 20M(4)](#LMS809014), the Director-General must consult—
-
-- (a) the Māori Health Authority; and
-- (b) any iwi-Māori partnership board for all or part of a proposed area; and
-- (c) any iwi whose rohe includes all or part of a proposed area; and
-- (d) any other Māori who the Director-General considers will be affected.
-
-(3) The Director-General must consult the Māori Health Authority before determining whom to consult for the purposes of subsections (1)(c) and (2)(c) and (d).
-
-(4) The Director-General must have systems in place for the purposes of—
-
-- (a) carrying out the consultation under subsections (1) and (2); and
-- (b) enabling that consultation to inform the Director-General’s decisions under [sections 20L(1)](#LMS809013) and [20M(1)](#LMS809014).
-
 <details><summary>Amendment history</summary>
 
-- Section 20N: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20N: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809016"></a>
 
 #### 20O Director-General to ensure maximum numbers of approved smoked tobacco retail premises not exceeded
 
-The Director-General must ensure, when granting a person approval to be an approved smoked tobacco retailer, that any maximum number of approved smoked tobacco retail premises determined for the relevant area under [section 20M](#LMS809014) is not exceeded.
-
 <details><summary>Amendment history</summary>
 
-- Section 20O: inserted, on 1 January 2023, by [section 14](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708221) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 20O: repealed, on 6 March 2024, by [section 9](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939063) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809021"></a>
 
@@ -3933,7 +3765,7 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Heading: repealed, on 6 March 2024, by [section 10](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939064) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -3953,126 +3785,49 @@ In this Part, **manufacture** does not include the making of 1 or more smoked to
 
 #### 57B Smoked tobacco products must be approved
 
-(1) A person must not sell, offer for sale, manufacture, import, or supply a smoked tobacco product unless the product has been approved by the Director-General.
-
-(2) A person who knowingly or recklessly contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $600,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 57B: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 57B: repealed, on 6 March 2024, by [section 11](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939065) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809290"></a>
 
 #### 57C Application for approval for sale or import of smoked tobacco products
 
-(1) A person may apply to the Director-General for approval of a smoked tobacco product intended for sale, manufacture, import, or supply in New Zealand in accordance with any requirements in regulations.
-
-(2) The Director-General must not grant approval of a smoked tobacco product for sale, manufacture, import, or supply unless satisfied that—
-
-- (a) the applicant is,—
-  - (i) for an individual, a New Zealand resident:
-  - (ii) for an entity,—
-    - (A) carrying on business in New Zealand; or
-    - (B) incorporated or registered under New Zealand law; and
-- (b) the product has been tested in accordance with regulations; and
-- (c) the product does not contain a constituent—
-  - (i) prohibited by this Act or regulations; or
-  - (ii) in a quantity that exceeds any limits in this Act or regulations; and
-- (d) any other criteria in regulations have been met.
-
-(3) However, the Director-General may grant a specified smoked tobacco product that does not meet 1 or more of the requirements listed in subsection (2) temporary approval for sale, manufacture, import, or supply in New Zealand if the Director-General is satisfied—
-
-- (a) that—
-  - (i) the specified product is not a cigarette; and
-  - (ii) no similar compliant product can be sourced; and
-  - (iii) the sale and supply of the specified product will not result in a significant increase in the appeal and addictiveness of smoked tobacco products; and
-  - (iv) any other criteria specified in regulations are met; or
-- (b) that—
-  - (i) the specified product will be manufactured in, or imported into, New Zealand for research purposes only and will not be offered for sale or supply; and
-  - (ii) any other criteria specified in regulations are met.
-
-(4) A temporary approval granted under subsection (3)—
-
-- (a) is subject to review by the Director-General in accordance with any requirements in regulations; and
-- (b) may be revoked following a review under paragraph (a); and
-- (c) expires on the date that is 12 months after the date on which it is granted unless earlier revoked; and
-- (d) may be renewed for a further period of up to 12 months.
-
-(5) It is a condition of any approval granted under subsection (2) that—
-
-- (a) the product continues to meet the requirements in subsection (2); and
-- (b) there is no significant change to the product.
-
-(6) In this section, **significant change** means any of the following changes (as applicable):
-
-- (a) a change that produces different results in any testing of the product required by this Act or regulations made under this Act:
-- (b) any other change to the product that is specified in regulations.
-
-(7) The Director-General may, in accordance with regulations, impose any other conditions on an approval or a temporary approval.
-
-(8) A person who, without reasonable excuse, provides false or misleading information in an application for approval or temporary approval under this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 57C: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 57C: repealed, on 6 March 2024, by [section 11](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939065) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809291"></a>
 
 #### 57D Director-General may suspend approval or temporary approval
 
-(1) The Director-General may suspend an approval or a temporary approval granted under [section 57C](#LMS809290) for 1 month if the Director-General has reasonable grounds to believe that—
-
-- (a) any condition of the approval is not being complied with; or
-- (b) an applicable requirement under this Act or regulations is not being complied with.
-
-(2) Before suspending an approval or a temporary approval, the Director-General must give the holder of the approval or temporary approval a reasonable opportunity to be heard.
-
-(3) The Director-General may extend the period of suspension—
-
-- (a) for a further month:
-- (b) more than once.
-
-(4) The Director-General must tell the holder of the approval or temporary approval in writing of the suspension and give reasons.
-
-(5) Before the period of suspension ends, the Director-General must—
-
-- (a) decide whether to cancel or reinstate the approval or temporary approval; and
-- (b) tell the holder of the approval or temporary approval in writing of the decision and give reasons.
-
-(6) A cancellation or reinstatement takes effect immediately after the end of the period of suspension.
-
-(7) A person must not sell, offer for sale, manufacture, import, or supply a smoked tobacco product whose approval is suspended during the period of suspension.
-
-(8) A person who, without reasonable excuse, contravenes subsection (7) commits an offence and is liable on conviction to a fine not exceeding $400,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 57D: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 57D: repealed, on 6 March 2024, by [section 11](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939065) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809292"></a>
 
 #### 57E Director-General may cancel approval or temporary approval
 
-(1) The Director-General may cancel an approval or a temporary approval without any prior suspension if the Director-General is satisfied that—
-
-- (a) any condition of the approval is not being complied with; or
-- (b) an applicable requirement under this Act or regulations is not being complied with.
-
-(2) Before cancelling an approval or a temporary approval without prior suspension, the Director-General must give the holder of the approval or temporary approval a reasonable opportunity to be heard.
-
-(3) The Director-General must tell the holder of the approval or temporary approval in writing of the cancellation and give reasons.
-
 <details><summary>Amendment history</summary>
 
-- Section 57E: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 57E: repealed, on 6 March 2024, by [section 11](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939065) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 ### Constituents of smoked tobacco products
 
@@ -4154,15 +3909,13 @@ In this Part, **manufacture** does not include the making of 1 or more smoked to
 
 #### 57I Limits on nicotine for smoked tobacco products
 
-(1) The limit for the nicotine content in the tobacco in an individual smoked tobacco product is 0.8 mg/g.
-
-(2) Nicotine must not be present in any other constituent of an individual smoked tobacco product, unless it is derived from the tobacco in the product.
-
 <details><summary>Amendment history</summary>
 
-- Section 57I: inserted, on 1 January 2023, by [section 33](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708262) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 57I: repealed, on 6 March 2024, by [section 12](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939066) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS428707"></a>
 
@@ -4785,25 +4538,19 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 **Infringement notices**
 
 - (19) prescribing for the purposes of [section 89](#LMS428806) (and for the purposes of the procedure in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 as modified and applied by section 89) the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
-
-**Approval of smoked tobacco products**
-
-- (20) prescribing requirements for the purposes of [section 57C(1)](#LMS809290):
-- (20A) prescribing criteria that the Director-General must have regard to for the purpose of [section 57C(2)(d) or (4)](#LMS809290):
-- (20B) prescribing criteria that a smoked tobacco product or class of smoked tobacco product must meet for temporary approval by the Director-General under [section 57C(3)](#LMS809290):
-- (20C) prescribing the circumstances in which a temporary approval granted under [section 57C(3)](#LMS809290) may be reviewed or revoked:
-- (20D) providing conditions that may be imposed by the Director-General when granting an approval or a temporary approval under [section 57C](#LMS809290) or criteria that apply when imposing a condition:
-- (21) specifying the class or classes of regulated products to which [section 56](#LMS428641) is to apply:
-
-**Testing requirements**
-
-- (21A) prescribing standards and requirements for testing for the purpose of [section 57C(2)(b)](#LMS809290):
+- (20) *\[Repealed\]*
+- (20A) *\[Repealed\]*
+- (20B) *\[Repealed\]*
+- (20C) *\[Repealed\]*
+- (20D) *\[Repealed\]*
+- (21) *\[Repealed\]*
+- (21A) *\[Repealed\]*
 
 **Annual returns, reports, and records**
 
 - (22) prescribing for the purposes of [section 100](#LMS428822)—
-  - (i) sales-related information that manufacturers, importers, approved smoked tobacco retailers, and specialist vape retailers must provide in the annual return required under that section:
-  - (ia) reporting requirements for distributors of smoked tobacco products and general vape retailers:
+  - (i) sales-related information that manufacturers, importers, and retailers of regulated products must provide in the annual return required under that section:
+  - (ia) *\[Repealed\]*
   - (ii) the form and manner in which returns and reports required under that section must be prepared and filed:
 - (22A) prescribing for the purposes of [section 101](#LMS810890) the constituents of a regulated product that the manufacturer must record:
 
@@ -4841,17 +4588,18 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 <details><summary>Amendment history</summary>
 
 - Section 81: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 81(1)(20) heading: replaced, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(20): replaced, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(20A): inserted, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(20B): inserted, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(20C): inserted, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(20D): inserted, on 1 January 2023, by [section 41(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(21A) heading: inserted, on 1 January 2023, by [section 41(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(21A): inserted, on 1 January 2023, by [section 41(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 81(1)(20) heading: repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(20): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(20A): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(20B): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(20C): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(20D): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(21A) heading: repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(21A): repealed, on 6 March 2024, by [section 13(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 81(1)(22) heading: amended, on 1 January 2023, by [section 41(5)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)(22)(i): replaced, on 1 January 2023, by [section 41(6)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 81(1)(22)(ia): inserted, on 1 January 2023, by [section 41(6)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 81(1)(22)(i): amended, on 6 March 2024, by [section 13(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 81(1)(22)(ia): repealed, on 6 March 2024, by [section 13(3)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939067) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 81(1)(22A): inserted, on 1 January 2023, by [section 41(7)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)(25): amended, on 1 January 2023, by [section 41(8)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 81(1)(26): amended, on 1 January 2023, by [section 41(9)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708272) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -4930,32 +4678,13 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 #### 82A Regulations for sale and distribution of smoked tobacco products
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing requirements for the purposes of [sections 20H](#LMS809009), [20I](#LMS809010), and [20L](#LMS809013), which may include setting—
-
-- (a) criteria for the approval of—
-  - (i) a person as an approved smoked tobacco retailer; and
-  - (ii) retail premises to which an application for approval applies; and
-- (b) fit and proper person criteria; and
-- (c) requirements for business systems; and
-- (d) criteria for imposing conditions on approvals or classes of approval.
-
-(2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 82A: inserted, on 1 January 2023, by [section 42](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708275) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 82A: repealed, on 6 March 2024, by [section 14](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939068) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS809896"></a>
 
@@ -4964,14 +4693,14 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) prescribing safety standards for smoked tobacco products:
-- (b) specifying changes to a smoked tobacco product for the purposes of the definition of significant change in [section 57C(6)](#LMS809290):
+- (b) *\[Repealed\]*
 - (c) for the purposes of [section 57F(1)](#LMS809294),—
   - (i) prohibiting constituents of smoked tobacco products:
   - (ii) prescribing limits for the quantities of constituents in smoked tobacco products or their emissions and a method of determining whether those limits have been exceeded:
-- (d) prescribing standards and requirements for testing for the purposes of [section 57G(3)](#LMS809295) or [57H(3)](#LMS809296):
-- (e) prescribing requirements for the method used to determine whether the limit and the prohibition specified in [section 57I](#LMS809297) for the nicotine content in an individual smoked tobacco product has been complied with.
+- (d) prescribing standards and requirements for testing for the purposes of [section 57G(3)](#LMS809295) or [57H(3)](#LMS809296).
+- (e) *\[Repealed\]*
 
-(2) Before preparing regulations under subsection (1)(a), (c), or (e), the Minister must consider—
+(2) Before preparing regulations under subsection (1)(a) or (c), the Minister must consider—
 
 - (a) the risks and benefits to the population (including both users and non-users of smoked tobacco products) of regulating the constituent; and
 - (b) the risks and benefits to Māori (including both users and non-users of smoked tobacco products) of regulating the constituent; and
@@ -4994,6 +4723,9 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 <details><summary>Amendment history</summary>
 
 - Section 82B: inserted, on 1 January 2023, by [section 42](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708275) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 82B(1)(b): repealed, on 6 March 2024, by [section 15(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939069) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 82B(1)(e): repealed, on 6 March 2024, by [section 15(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939069) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 82B(2): amended, on 6 March 2024, by [section 15(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939069) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -5115,8 +4847,8 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
   - (iii) by an applicant in relation to an application for approval as a specialist vape retailer under [Part 1B](#LMS809025); and
   - (iv) by a person in respect of the notification of, or the renewal of a notification of, a notifiable product under [section 20R](#LMS809022); and
   - (v) by a distributor in respect of the notification of, or the renewal of a notification of, smoked tobacco products under [section 20S](#LMS809023); and
-  - (vi) by an applicant in relation to an application for approval as an approved smoked tobacco retailer under [Part 1B](#LMS809025); and
-  - (vii) by an applicant in relation to an application for approval or temporary approval of a smoked tobacco product under [Part 3A](#LMS809298); and
+  - (vi) *\[Repealed\]*
+  - (vii) *\[Repealed\]*
 - (b) prescribing the amounts of those fees and charges or the manner in which those fees are to be calculated.
 
 (2) Any Order in Council made under subsection (1) may authorise the Director-General to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee, charge, or cost payable in relation to a notifier or a class of notifier or a retailer or a class of retailer.
@@ -5156,8 +4888,8 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 - Section 85(1)(a)(iii): replaced, on 1 January 2023, by [section 45](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708278) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 85(1)(a)(iv): inserted, on 1 January 2023, by [section 45](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708278) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 85(1)(a)(v): inserted, on 1 January 2023, by [section 45](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708278) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 85(1)(a)(vi): inserted, on 1 January 2023, by [section 45](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708278) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 85(1)(a)(vii): inserted, on 1 January 2023, by [section 45](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708278) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 85(1)(a)(vi): repealed, on 6 March 2024, by [section 16](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939070) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 85(1)(a)(vii): repealed, on 6 March 2024, by [section 16](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939070) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 85(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -5167,15 +4899,12 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 
 #### 86 Regulations imposing levies
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies that must be paid by a retailer, distributor, importer, or manufacturer of—
-
-- (a) a notifiable product under [Part 4](#LMS428707); or
-- (b) a smoked tobacco product.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies that must be paid by a retailer, distributor, importer, or manufacturer of a notifiable product under [Part 4](#LMS428707).
 
 (2) Levies may be prescribed on the basis of—
 
 - (a) the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under [Part 4](#LMS428707), where the size of the portion to be met by levies under that Part is determined by the Minister; and
-- (b) the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under [Parts 1B](#LMS809025) and [3A](#LMS809298), to the extent that the costs are not met by fees imposed by regulations made under [section 85](#LMS428797); and
+- (b) the costs of the Director-General in performing or exercising the Director-General’s functions, powers, and duties under [Part 1B](#LMS809025), to the extent that the costs are not met by fees imposed by regulations made under [section 85](#LMS428797); and
 - (c) the costs of collecting the levy money.
 
 (3) Levies may be prescribed on the basis that any actual cost that could have been, but has not been, recovered as a levy shortfall for a year may be recovered (along with any financing charge) over any period of up to 5 years.
@@ -5212,8 +4941,9 @@ Before notifying a notifiable product that is intended for sale in New Zealand, 
 <details><summary>Amendment history</summary>
 
 - Section 86: inserted, on 11 November 2020, by [section 27](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314075) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 86(1): replaced, on 1 January 2023, by [section 46(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708279) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 86(1): replaced, on 6 March 2024, by [section 17(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939071) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 86(2): replaced, on 1 January 2023, by [section 46(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708279) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 86(2)(b): amended, on 6 March 2024, by [section 17(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939071) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 86(4)(a): replaced, on 1 January 2023, by [section 46(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708279) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 86(4)(f): replaced, on 1 January 2023, by [section 46(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708279) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 86(5): replaced, on 1 January 2023, by [section 46(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708279) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
@@ -5342,7 +5072,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 90A Liability for action of employee
 
-(1) This section applies to an offence against [section 20G(3)](#LMS809008), [20H(2)](#LMS809009), [20J(8)](#LMS809011), [40(2)](#LMS428470), 40A(2), 40B(2), [43(4)](#LMS428474), [44(4)](#LMS428475),[57B(2)](#LMS809288), [57C(8)](#LMS809290), [57D(8)](#LMS809291), [57F(2)](#LMS809294), [57H(6)](#LMS809296), or [69B(7)](#LMS810002).
+(1) This section applies to an offence against [section 40(2)](#LMS428470), [43(3)](#LMS428474), [44(4)](#LMS428475), [57F(2)](#LMS809294), [57H(6)](#LMS809296), or [69B(7)](#LMS810002).
 
 (2) Anything done by a person (**A**) as the employee of another person (**B**) is, for the purposes of an offence, to be treated as done by B as well as by A, whether or not it was done with B’s knowledge or approval.
 
@@ -5351,6 +5081,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 <details><summary>Amendment history</summary>
 
 - Section 90A: inserted, on 1 January 2023, by [section 50](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708295) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 90A(1): replaced, on 6 March 2024, by [section 18](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939072) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -5358,7 +5089,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 #### 90B Burden of proof of reasonable excuse
 
-In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#DLM223968), [20G(3)](#LMS809008), [20H(2)](#LMS809009), [20J(8)](#LMS809011), [20P(5)](#LMS809018), [20R(4)](#LMS809022), [20S(4)](#LMS809023), [23(5)](#LMS428436), [27(2)](#LMS428440), [29(2)](#LMS428447), [30(5)](#LMS428448), [31(5)](#LMS428450), [33(6)](#LMS428454), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [43(4)](#LMS428474), [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [48(2)(b)](#LMS428481), [53(4)](#LMS428636), [54(4)](#LMS428638), [55(2)](#LMS428640), [57(6)](#LMS428642), [57C(8)](#LMS809290), [57D(8)](#LMS809291), [57G(4)](#LMS809295), [57H(6)](#LMS809296), [60(3)](#LMS428685), [63(2)](#LMS428688), [65(6)](#LMS428690), [66(2)](#LMS428692), [69B(7)](#LMS810002), [73(4)](#LMS428700), [75(5) and (6)](#LMS428702), and [101(6)](#LMS810890),—
+In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#DLM223968), [20P(5)](#LMS809018), [20R(4)](#LMS809022), [20S(4)](#LMS809023), [23(5)](#LMS428436), [27(2)](#LMS428440), [29(2)](#LMS428447), [30(5)](#LMS428448), [31(5)](#LMS428450), [33(6)](#LMS428454), [34(4)](#LMS428456), [36(5)](#LMS428459), [37(4)](#LMS428461), [38(3)](#LMS428463), [39(3)](#LMS428464), [43(3)](#LMS428474), [44(4)](#LMS428475), [46(3)](#LMS428479), [47(4)](#LMS428480), [48(2)(b)](#LMS428481), [53(4)](#LMS428636), [54(4)](#LMS428638), [57G(4)](#LMS809295), [57H(6)](#LMS809296), [60(3)](#LMS428685), [63(2)](#LMS428688), [65(6)](#LMS428690), [66(2)](#LMS428692), [69B(7)](#LMS810002), [73(4)](#LMS428700), [75(5) and (6)](#LMS428702), and [101(6)](#LMS810890),—
 
 - (a) the prosecutor need not assert absence of reasonable excuse in the charging document; and
 - (b) the burden of proving that the defendant had a reasonable excuse lies on the defendant.
@@ -5368,6 +5099,8 @@ In proceedings for an offence against any of [sections 17(3) to (6) and (8C)](#D
 <details><summary>Amendment history</summary>
 
 - Section 90B: inserted, on 1 January 2023, by [section 50](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708295) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 90B: amended, on 6 March 2024, by [section 19(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939073) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 90B: amended, on 6 March 2024, by [section 19(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939073) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -5620,7 +5353,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - (a) prepare a return showing sales-related information required by regulations in respect of the regulated products or class of regulated products sold by the retailer; and
 - (b) file the return with the Director-General no later than 31 January.
 
-(2A) A distributor of smoked tobacco products must report to the Director-General on their distribution activities in accordance with regulations.
+(2A) *\[Repealed\]*
 
 (3) The Director-General—
 
@@ -5638,7 +5371,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 - Section 100 heading: amended, on 1 January 2023, by [section 53(1)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708297) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 100(1)(a)(ii): amended, on 1 January 2023, by [section 53(2)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708297) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 - Section 100(2): amended, on 1 January 2023, by [section 53(3)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708297) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
-- Section 100(2A): inserted, on 1 January 2023, by [section 53(4)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708297) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 100(2A): repealed, on 6 March 2024, by [section 20](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939074) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 - Section 100(4): amended, on 1 January 2023, by [section 53(5)](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708297) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
 
 </details>
@@ -5685,12 +5418,9 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 #### 102 Appeals against decision to suspend or cancel product approval or notification
 
-(1) If the Director-General decides to suspend or cancel the approval of a smoked tobacco product or a notification of a notifiable product, the following persons may appeal to the appeals committee against the decision:
+(1) If the Director-General decides to suspend or cancel a notification of a notifiable product, the notifier may appeal to the appeals committee against the decision.
 
-- (a) in the case of an approval of a smoked tobacco product, the holder of the approval:
-- (b) in the case of a notification of a notifiable product, the notifier.
-
-(2) The holder of the approval or the notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
+(2) The  notifier may lodge the appeal within 60 days after the Director-General’s decision or within any further period that the appeals committee may allow.
 
 (3) The decision being appealed against continues in force unless the appeals committee orders otherwise.
 
@@ -5711,6 +5441,8 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 <details><summary>Amendment history</summary>
 
 - Section 102: inserted, on 1 January 2023, by [section 55](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708309) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 102(1): replaced, on 6 March 2024, by [section 21(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939075) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 102(2): amended, on 6 March 2024, by [section 21(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939075) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -5720,7 +5452,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 (1) The appeals committee established under [section 79](#LMS428706) of this Act is continued.
 
-(2) The appeals committee may determine appeals against decisions of the Director-General to cancel or suspend an approval of a smoked tobacco product or a product notification.
+(2) The appeals committee may determine appeals against decisions of the Director-General to cancel or suspend  a product notification.
 
 (3) The appeals committee must consist of 3 members, each appointed by the Minister on any terms and conditions that the Minister thinks fit.
 
@@ -5734,6 +5466,7 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 <details><summary>Amendment history</summary>
 
 - Section 103: inserted, on 1 January 2023, by [section 55](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708309) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 103(2): amended, on 6 March 2024, by [section 22](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939076) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -5808,21 +5541,13 @@ A person commits an offence, and is liable on conviction to a fine not exceeding
 
 #### 105 Ministry must review certain provisions of Act
 
-(1) The Ministry must, no later than 1 January 2029,—
-
-- (a) conduct a review of the policy and operation of the following:
-  - (i) [Part 1B](#LMS809025):
-  - (ii) sections 40A and 40B:
-  - (iii) [Part 3A](#LMS809298); and
-- (b) prepare and provide to the Minister a report on the review.
-
-(2) As soon as practicable after receiving the report, the Minister must present a copy to the House of Representatives.
-
 <details><summary>Amendment history</summary>
 
-- Section 105: inserted, on 1 January 2023, by [section 55](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708309) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Section 105: repealed, on 6 March 2024, by [section 23](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939077) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS24296"></a>
 
@@ -6109,18 +5834,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 17 Sale of smoked tobacco products other than by approved smoked tobacco retailer
 
-(1) [Section 20G](#LMS809008) (which prohibits the sale of smoked tobacco products other than by an approved smoked tobacco retailer) does not apply until the date that is 18 months after the commencement date.
-
-(2) [Section 20H](#LMS809009) (which provides for applications for approval to be an approved smoked tobacco retailer) does not apply until the earlier of the following:
-
-- (a) the date on which regulations made under [section 82A](#LMS809889) commence:
-- (b) the date that is 18 months after the commencement date.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 17: inserted, on 1 January 2023, by [section 56](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708310) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Schedule 1 clause 17: repealed, on 6 March 2024, by [section 24(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939078) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS811044"></a>
 
@@ -6128,18 +5848,18 @@ In this Part, unless the context otherwise requires,—
 
 (1) The following provisions do not apply until the date that is 27 months after the commencement date:
 
-- (a) [section 57B](#LMS809288) (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product, unless it is approved):
-- (b) [section 57F](#LMS809294) (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product that contains a prohibited constituent or a constituent in excess of prescribed limits):
-- (c) [section 57I](#LMS809297) (which sets a limit and a prohibition in respect of the nicotine content in an individual smoked tobacco product).
+- (a) *\[Repealed\]*
+- (b) [section 57F](#LMS809294) (which prohibits the sale, manufacture, import, or supply of a smoked tobacco product that contains a prohibited constituent or a constituent in excess of prescribed limits).
+- (c) *\[Repealed\]*
 
-(2) [Section 57C](#LMS809290) (which provides for applications for approval for sale or import of smoked tobacco products) does not apply until the earlier of the following:
-
-- (a) the date on which regulations made under [section 81(1)(20)](#LMS428791) (relating to approval of smoked tobacco products) commence:
-- (b) the date that is 27 months after the commencement date.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 18: inserted, on 1 January 2023, by [section 56](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708310) of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 (2022 No 79).
+- Schedule 1 clause 18(1)(a): repealed, on 6 March 2024, by [section 24(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939078) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Schedule 1 clause 18(1)(c): repealed, on 6 March 2024, by [section 24(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939078) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Schedule 1 clause 18(2): repealed, on 6 March 2024, by [section 24(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939078) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
 </details>
 
@@ -6210,6 +5930,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): [Part 1](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939079)
 
 [Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022](../2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md#LMS708150) (2022 No 79)
 
