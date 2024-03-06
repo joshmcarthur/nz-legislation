@@ -10,7 +10,9 @@ gazetted: "2023-08-24"
 
 # Smokefree Environments and Regulated Products Amendment Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/201/en/2023-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/201/en/2024-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 March 2024
 
 Cindy Kiro, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of August 2023
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under sections [81](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428791), [82A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809889), [82B](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809896), 84, and [85](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428797) of the [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190)—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Health.
+
+These regulations are made under [sections 81](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428791), [82A](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809889), [82B](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809896), [84](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428796), and [85](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS428797) of the [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to new subparts 2A and 2B of [Part 3](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525137) of the principal regulations (as inserted by [regulation 6](#LMS878861)) and new subpart 4 of [Part 3](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525137) of the principal regulations (as inserted by [regulation 8](#LMS878868)), on the recommendation of the Minister of Health, having considered the matters set out in [section 82B(2)](../../../act/public/1990/108-smoke-free-environments-act-1990.md#LMS809896) of that Act.
@@ -39,7 +47,13 @@ These regulations are the Smokefree Environments and Regulated Products Amendmen
 
 (1) Except as provided in subclause (2), these regulations come into force on 21 September 2023.
 
-(2) [Regulation 7](#LMS878862) comes into force on 1 April 2025.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): revoked, on 6 March 2024, by [section 43](../../../act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939100) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
 
 <a id="LMS878823"></a>
 
@@ -160,7 +174,13 @@ After [regulation 61](../2021/204-smokefree-environments-and-regulated-products-
 
 #### 7 Regulation 63 revoked (Conduct of tests of manufactured cigarettes)
 
-Revoke [regulation 63](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525135).
+<details><summary>Amendment history</summary>
+
+- Regulation 7: revoked, on 6 March 2024, by [section 44](../../../act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939101) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS878868"></a>
 
@@ -520,46 +540,26 @@ In [Schedule 8](../2021/204-smokefree-environments-and-regulated-products-regula
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS878913"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations amend the [Smokefree Environments and Regulated Products Regulations 2021](../2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS524980). The amendments strengthen the regulation of tobacco, smoked tobacco, and vaping products. The amendments relating to tobacco products and smoked tobacco products—
-
-- provide that a tobacco product may smell only of manufactured tobacco or menthol and may no longer include the smell of an additive or a flavouring:
-- place limits on constituents of smoked tobacco products, including limits relating to nicotine and other addictive substances:
-- extend to smoked tobacco products some of the existing product safety systems for notifiable products relating to investigation and resolution of complaints about products, recall of products, and notification of recalls to the Ministry of Health:
-- require importers and manufacturers of smoked tobacco products to include certain information as part of their application for approval or temporary approval of a smoked tobacco product or a niche smoked tobacco product:
-- provide for new analytical testing methods and requirements for all smoked tobacco products:
-- provide additional requirements for approval of a person or an entity as a smoked tobacco retailer, including requirements relating to a fit and proper person test, security measures for retail premises, business systems relating to training and sales, systems to ensure that delivery is not made to minors and to persons born on or after 1 January 2009, the proximity and location of the retail premises to areas of community interest, and the type of business the applicant operates:
-- list fees relating to applications for approval as a smoked tobacco retailer and notifications by smoked tobacco distributors, general vape retailers, and retailers of other notifiable products.
-
-The amendments relating to vaping—
-
-- limit flavour descriptions on vaping products and their packages to 1 or 2 flavour names listed in *new Schedule 4A*:
-- prohibit the depiction of a cartoon or toy on a vaping product, its package, and any insert in the package:
-- set out requirements for approval as a specialist vape retailer, including a requirement that retail premises are at least 300 metres from a registered school or a marae:
-- include additional product safety requirements for vaping products, including a requirement that a vaping device must have a child safety mechanism and a removable battery and restrictions relating to the nicotine content in vaping substances.
-
-The regulations include amendments to require retailers of notifiable products and distributors of smoked tobacco products to include certain information as part of their annual renewal of their notification.
-
-Also included is an amendment to prohibit the depiction of a cartoon or toy on a smokeless tobacco product, its package, or any insert in the package.
-
-The regulations come into force on 21 September 2023, except for [regulation 7](#LMS878862), which revokes the regulation providing for testing requirements for manufactured cigarettes. That revocation takes effect on 1 April 2025 and the new analytical testing requirements for all smoked tobacco products will apply.
-
-The regulations contain several transitional provisions as follows:
-
-- the new analytical testing methods will apply to applications for approval of smoked tobacco products on and from 21 September 2023 and to all smoked tobacco products on and from 1 April 2025:
-- the amendments that prohibit the depiction of a cartoon or toy on both vaping products and smokeless tobacco products apply on and from 21 March 2024 and products that do not comply with those new requirements must not be sold on and from that date:
-- the limit on vaping flavours applies to all new vaping product notifications on and from 21 October 2023 and vaping products that do not comply with those limits must not be sold on and from 21 March 2024:
-- the new product safety requirements apply to new product notifications for single-use and reusable vaping devices on and from 21 October 2023:
-- single-use vaping products that do not meet the new product safety requirements must not be sold on and from 21 December 2023:
-- resuable vaping products that do not meet the new product safety requirements must not be sold on and from 21 March 2024.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 August 2023.
 
-These regulations are administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Smokefree Environments and Regulated Products Amendment Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): Part 2 [subpart 3](../../../act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939102)
