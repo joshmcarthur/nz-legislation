@@ -9,11 +9,19 @@ assent: "2022-12-16"
 
 # Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/79/en/2022-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/79-smokefree-environments-and-regulated-products-smoked-tobacco-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/79/en/2024-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 March 2024
 
 **Assent:** 16 December 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,19 +35,25 @@ This Act is the Smokefree Environments and Regulated Products (Smoked Tobacco) A
 
 #### 2 Commencement
 
-(1) [Sections 20](#LMS708227), [21(1) and (2)](#LMS708228), [22 to 26](#LMS708232), [41(1) and (2)](#LMS708272), [52(3)](#LMS708296), and [61 to 63](#LMS708317) come into force on 1 January 2027.
+(1) *\[Repealed\]*
 
-(2) [Section 52(1)](#LMS708296) comes into force 18 months after the commencement of the rest of this Act under subsection (4).
+(2) *\[Repealed\]*
 
-(3) The following provisions come into force 27 months after the commencement of the rest of this Act under subsection (4):
+(3) *\[Repealed\]*
 
-- (a) [section 52(2)](#LMS708296):
-- (b) [subpart 1](#LMS708315) of Part 2.
-
-(4) The rest of this Act comes into force on the later of the following:
+(4) This Act comes into force on the later of the following:
 
 - (a) 1 January 2023:
 - (b) the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): repealed, on 6 March 2024, by [section 26(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939081) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(2): repealed, on 6 March 2024, by [section 26(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939081) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(3): repealed, on 6 March 2024, by [section 26(1)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939081) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 2(4): amended, on 6 March 2024, by [section 26(2)](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939081) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
 
 <a id="LMS708158"></a>
 
@@ -51,25 +65,25 @@ This Act amends the [Smokefree Environments and Regulated Products Act 1990](../
 
 [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190)
 
-Except for sections 20, 21(1) and (2), 22 to 26, 41(1) and (2), 52(1), (2) and (3)—see section 2(1), (2) and (3)
+Commencement amended, all of this Act now comes into force on the same day
 
-2027-01-01
-
-[Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190)
-
-Sections 20, 21(1) and (2), 22 to 26, 41(1) and (2), and 52(3) come into force on 1 January 2027—see section 2(1).
-
-2024-07-01
+2023-01-01
 
 [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190)
 
-Section 52(1) comes into force 18 months after the commencement of the rest of this Act—see section 2(2) and (4)
+Commencement amended, all of this Act now comes into force on the same day. This amends note has been updated
 
-2025-04-01
+2023-01-01
 
 [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190)
 
-Section 52(2) comes into force 27 months after the commencement of the rest of this Act—see section 2(3) and (4)
+Commencement amended, all of this Act now comes into force on the same day. This amends note has been updated
+
+2023-01-01
+
+[Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190)
+
+Commencement amended, all of this Act now comes into force on the same day. This amends note has been updated
 
 <a id="LMS708311"></a>
 
@@ -558,15 +572,21 @@ Replace [section 33(4)](../1990/108-smoke-free-environments-act-1990.md#LMS42845
 
 #### 20 Subpart 7 heading in Part 2 amended
 
-In [Part 2](../1990/108-smoke-free-environments-act-1990.md#LMS428483), in the subpart 7 heading, delete “to people under 18 years”.
+<details><summary>Amendment history</summary>
+
+- Section 20: repealed, on 6 March 2024, by [section 27](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939082) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708228"></a>
 
 #### 21 Section 40 amended (Sale and delivery of regulated product to people younger than 18 years prohibited)
 
-(1) In the heading to [section 40](../1990/108-smoke-free-environments-act-1990.md#LMS428470), replace “**regulated product**” with “**notifiable product**”.
+(1) *\[Repealed\]*
 
-(2) In [section 40(1)(a) and (b)](../1990/108-smoke-free-environments-act-1990.md#LMS428470), replace “regulated product” with “notifiable product”.
+(2) *\[Repealed\]*
 
 (3) After [section 40(4)](../1990/108-smoke-free-environments-act-1990.md#LMS428470), insert:
 
@@ -574,89 +594,72 @@ In [Part 2](../1990/108-smoke-free-environments-act-1990.md#LMS428483), in the s
 
 (4) Repeal [section 40(7) and (8)](../1990/108-smoke-free-environments-act-1990.md#LMS428470).
 
+<details><summary>Amendment history</summary>
+
+- Section 21(1): repealed, on 6 March 2024, by [section 28](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939083) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 21(2): repealed, on 6 March 2024, by [section 28](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939083) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
 <a id="LMS708232"></a>
 
 #### 22 New sections 40A and 40B inserted
 
-After [section 40](../1990/108-smoke-free-environments-act-1990.md#LMS428470), insert:
+<details><summary>Amendment history</summary>
 
-> #### 40A Sale and delivery of smoked tobacco product to smokefree generation
->
-> (1) A person—
->
-> - (a) must not sell a smoked tobacco product to a person born on or after 1 January 2009; or
-> - (b) having sold a smoked tobacco product to a person of any age, must not deliver it, or arrange for it to be delivered, to a person born on or after 1 January 2009.
->
-> (2) A person who knowingly or recklessly contravenes subsection (1)(a) or (b) commits an offence and is liable on conviction to a fine not exceeding $150,000.
->
-> #### 40B Supplying smoked tobacco product to smokefree generation prohibited
->
-> (1) A person must not, in a public place,—
->
-> - (a) supply a smoked tobacco product to a person born on or after 1 January 2009; or
-> - (b) supply a smoked tobacco product to a person with the intention that it be supplied (directly or indirectly) to a person born on or after 1 January 2009.
->
-> (2) A person who knowingly or recklessly contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
->
-> (3) In this section, **public place** has the same meaning as in section 2(1) of the Summary Offences Act 1981.
+- Section 22: repealed, on 6 March 2024, by [section 29](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939084) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708233"></a>
 
 #### 23 Section 41 amended (Supplying regulated product to people younger than 18 years prohibited)
 
-(1) In the heading to [section 41](../1990/108-smoke-free-environments-act-1990.md#LMS428472), replace “**regulated product**” with “**notifiable product**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 41(1)(a) and (b)](../1990/108-smoke-free-environments-act-1990.md#LMS428472), replace “regulated product” with “notifiable product”.
+- Section 23: repealed, on 6 March 2024, by [section 29](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939084) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708235"></a>
 
 #### 24 Section 43 replaced (Point-of-sale purchase age information)
 
-Replace [section 43](../1990/108-smoke-free-environments-act-1990.md#LMS428474) with:
+<details><summary>Amendment history</summary>
 
-> #### 43 Point-of-sale purchase prohibition information or warnings
->
-> (1) This section applies if regulations made under section 81(1)(17) requiring point-of-sale prohibition information or warnings are in force.
->
-> (2) A person to whom those regulations apply who offers a notifiable product for sale by retail must display clearly at each point of sale, at the outside of or inside the person’s place of business, a notice for the public that—
->
-> - (a) does no more than communicate information or warnings to the effect that the sale of notifiable products to people who are younger than 18 years is prohibited; and
-> - (b) complies with any requirements of those regulations.
->
-> (3) A person to whom those regulations apply who offers a smoked tobacco product for sale by retail must display clearly, at each point of sale at the outside of or inside the person’s place of business, a notice for the public that—
->
-> - (a) does no more than communicate information or warnings to the effect that the sale of smoked tobacco products to a person born on or after 1 January 2009 is prohibited; and
-> - (b) complies with any requirements of those regulations.
->
-> (4) A person who, without reasonable excuse, contravenes subsection (2) or (3) commits an offence and is liable to a fine not exceeding $2,000.
+- Section 24: repealed, on 6 March 2024, by [section 29](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939084) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708237"></a>
 
 #### 25 Section 44 replaced (Internet-sales purchase age information or warnings)
 
-Replace [section 44](../1990/108-smoke-free-environments-act-1990.md#LMS428475) with:
+<details><summary>Amendment history</summary>
 
-> #### 44 Internet purchase prohibition information or warnings
->
-> (1) This section applies if regulations made under section 81(1)(18) are in force requiring prohibition information or warnings to be visible on a person’s Internet site when people access it.
->
-> (2) A person to whom those regulations apply who offers regulated products for sale must comply with those regulations.
->
-> (3) The health warning information or warnings that are required to be visible must,—
->
-> - (a) for the sale of notifiable products, do no more than communicate information or warnings to the effect that the sale of those products to people who are younger than 18 years is prohibited; and
-> - (b) for the sale of smoked tobacco products, do no more than communicate information or warnings to the effect that the sale of those products to a person born on or after 1 January 2009 is prohibited; and
-> - (c) comply with any requirements of those regulations.
->
-> (4) A person who, without reasonable excuse, contravenes subsection (2) commits an offence and is liable to a fine not exceeding $2,000.
+- Section 25: repealed, on 6 March 2024, by [section 29](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939084) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708238"></a>
 
 #### 26 Section 45 amended (Court may order certain repeat offenders not to sell regulated product)
 
-(1) In the heading to [section 45](../1990/108-smoke-free-environments-act-1990.md#LMS428477), replace “**regulated product**” with “**notifiable product**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 45(2)(a)(i) and (ii), (b)(i) and (ii), and (c)(i) and (ii)](../1990/108-smoke-free-environments-act-1990.md#LMS428477), replace “regulated products” with “notifiable products”.
+- Section 26: repealed, on 6 March 2024, by [section 29](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939084) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708241"></a>
 
@@ -982,13 +985,9 @@ Repeal [section 79](../1990/108-smoke-free-environments-act-1990.md#LMS428706).
 
 #### 41 Section 81 amended (Regulations)
 
-(1) Replace [section 81(1)(17)](../1990/108-smoke-free-environments-act-1990.md#LMS428791) with:
+(1) *\[Repealed\]*
 
-> - (17) prescribing, for the purposes of section 43(2)(b) and (3)(b), requirements with which the following notices for the public must comply:
->   - (i) a notice to the effect that the sale of notifiable products to people who are younger than 18 years is prohibited:
->   - (ii) a notice to the effect that the sale of smoked tobacco products to a person born on or after 1 January 2009 is prohibited:
-
-(2) In [section 81(1)(18)](../1990/108-smoke-free-environments-act-1990.md#LMS428791), replace “purchase age information” with “purchase prohibition information”.
+(2) *\[Repealed\]*
 
 (3) Replace [section 81(1)(20)](../1990/108-smoke-free-environments-act-1990.md#LMS428791) and the heading above section 81(1)(20) with:
 
@@ -1020,6 +1019,13 @@ Repeal [section 79](../1990/108-smoke-free-environments-act-1990.md#LMS428706).
 (8) In [section 81(1)(25)](../1990/108-smoke-free-environments-act-1990.md#LMS428791), replace “section 14A(4)” with “section 20P(4)”.
 
 (9) In [section 81(1)(26)](../1990/108-smoke-free-environments-act-1990.md#LMS428791), replace “section 14A(4)” with “section 20P(4)”.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): repealed, on 6 March 2024, by [section 30](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939085) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+- Section 41(2): repealed, on 6 March 2024, by [section 30](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939085) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
 
 <a id="LMS708275"></a>
 
@@ -1208,26 +1214,13 @@ In [section 91(1)(a)](../1990/108-smoke-free-environments-act-1990.md#LMS428810)
 
 #### 52 Section 94 amended (Enforcement officer may require identifying information)
 
-(1) After [section 94(1)(c)](../1990/108-smoke-free-environments-act-1990.md#LMS428813), insert:
+<details><summary>Amendment history</summary>
 
-> - (d) smoked tobacco products have been sold or offered for sale by a person who is not an approved smoked tobacco retailer.
+- Section 52: repealed, on 6 March 2024, by [section 31](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939086) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
-(2) After [section 94(1)(d)](../1990/108-smoke-free-environments-act-1990.md#LMS428813), insert:
+</details>
 
-> - (e) smoked tobacco products that are not currently approved by the Director-General have been sold or offered for sale at retail.
-
-(3) Replace [section 94(1)](../1990/108-smoke-free-environments-act-1990.md#LMS428813) with:
-
-> (1) An enforcement officer may at any time require information under subsection (2) if the officer believes on reasonable grounds that within the previous 14 days—
->
-> - (a) notifiable products have been sold to a person younger than 18 years in and from a place where those products are sold; or
-> - (b) smoked tobacco products have been sold to a person born on or after 1 January 2009 in and from a place where those products are sold; or
-> - (c) notifiable products have, after they are sold, been delivered to a person younger than 18 years in and from a place where those products are sold; or
-> - (d) smoked tobacco products have, after they are sold, been delivered to a person born on or after 1 January 2009 in and from a place where those products are sold; or
-> - (e) notifiable products have been delivered to a person younger than 18 years after being sold at that place (where the products were sold) or at another place; or
-> - (f) smoked tobacco products have been delivered to a person born on or after 1 January 2009 after being sold at that place (where the products were sold) or at another place; or
-> - (g) smoked tobacco products have been sold or offered for sale by a person who is not an approved smoked tobacco retailer; or
-> - (h) smoked tobacco products that are not currently approved by the Director-General have been sold or offered for sale at retail.
+*\[Repealed\]*
 
 <a id="LMS708297"></a>
 
@@ -1391,65 +1384,53 @@ In [Schedule 1](../1990/108-smoke-free-environments-act-1990.md#LMS24296),—
 
 ### Subpart 1 Amendments to Customs and Excise Act 2018
 
+<details><summary>Amendment history</summary>
+
+- Part 2 subpart 1: repealed, on 6 March 2024, by [section 32](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939087) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
 <a id="LMS708312"></a>
 
 #### 57 Principal Act
-
-[Sections 58 and 59](#LMS708313) amend the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 2025-04-01
 
 [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
-Subpart 1 of Part 2 comes into force 27 months after the commencement of the rest of this Act—see section 2(3) and (4)
+This amendment is repealed and now closed off
+
+<details><summary>Amendment history</summary>
+
+- Section 57: repealed, on 6 March 2024, by [section 32](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939087) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708313"></a>
 
 #### 58 Section 95A amended (Prohibition on importation of tobacco and certain tobacco products)
 
-(1) Replace [section 95A(2)](../2018/4-customs-and-excise-act-2018.md#LMS373879) with:
+<details><summary>Amendment history</summary>
 
-> (2) The prohibition in subsection (1) does not apply to the following goods:
->
-> - (a) chewing tobacco:
-> - (b) snuff:
-> - (c) snus.
+- Section 58: repealed, on 6 March 2024, by [section 32](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939087) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
 
-(2) Replace [section 95A(3)](../2018/4-customs-and-excise-act-2018.md#LMS373879) with:
+</details>
 
-> (3) The prohibition in subsection (1) does not apply if—
->
-> - (a) the person importing the goods (whether or not the goods are intended for commercial or personal use)—
->   - (i) has a permit granted by the chief executive under Schedule 3A, allowing the goods to be imported; and
->   - (ii) complies with any conditions of the permit; and
->   - (iii) completes a declaration that they understand and will comply with the approval requirements for smoked tobacco products under the Smokefree Environments and Regulated Products Act 1990; and
-> - (b) for manufactured tobacco, the goods have been approved by the Director-General of Health for sale, supply, or import into New Zealand under the Smokefree Environments and Regulated Products Act 1990.
->
-> (4) The prohibition in subsection (1) does not apply if the goods are in the possession or under the control of a person specified in section 30(1)(a), and the goods,—
->
-> - (a) in the case of cigarettes, do not exceed 250 cigarettes; and
-> - (b) in the case of loose tobacco, cigars, cigarillos, water-pipe tobacco, or other smoked tobacco items, do not exceed 200 grams.
->
-> (5) The prohibition in subsection (1) does not apply if the goods—
->
-> - (a) are not unloaded in New Zealand and are destined for a point outside New Zealand; or
-> - (b) are to be, or are being, transhipped internationally, and are covered by a transhipment request made under section 87(2) and granted by the chief executive.
+*\[Repealed\]*
 
 <a id="LMS708314"></a>
 
 #### 59 Schedule 3A amended
 
-In [Schedule 3A](../2018/4-customs-and-excise-act-2018.md#LMS373980), replace clause 3(2) with:
+<details><summary>Amendment history</summary>
 
-> (2) The chief executive must not grant a permit to import the goods unless the chief executive is satisfied—
->
-> - (a) that the applicant has provided the declaration required by section 95A(3)(a)(iii) and—
->   - (i) holds a current licence to use an area as a Customs-controlled area for one of the purposes specified in subclause (3); or
->   - (ii) intends to use the goods for a legitimate purpose unrelated to the manufacture of tobacco for smoking; or
-> - (b) that the applicant—
->   - (i) intends to import manufactured tobacco only, either for commercial resale or personal use; and
->   - (ii) has provided the declaration required by section 95A(3)(a)(iii); and
->   - (iii) has provided evidence that the goods have been approved by the Director-General of Health for sale, supply, or import in New Zealand under the Smokefree Environments and Regulated Products Act 1990.
+- Section 59: repealed, on 6 March 2024, by [section 32](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939087) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708325"></a>
 
@@ -1465,31 +1446,49 @@ In [Schedule 3A](../2018/4-customs-and-excise-act-2018.md#LMS373980), replace cl
 
 [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS524980)
 
-Except sections 61 to 63—see section 2(1)
+Commencement amended, all of this Act now comes into force on the same day.
 
-2027-01-01
+2023-01-01
 
 [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS524980)
 
-Sections 61 to 63 come into force on 1 January 2027—see section 2(1)
+Commencement amended, all of this Act now comes into force on the same day. This amends note has been updated
 
 <a id="LMS708317"></a>
 
 #### 61 Regulation 56 amended (Notice indicating availability of tobacco products)
 
-In [regulation 56(2)(b)](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525125), replace “persons under the age of 18” with “persons born on or after 1 January 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 61: repealed, on 6 March 2024, by [section 33](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939088) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708318"></a>
 
 #### 62 Regulation 57 amended (How information about tobacco products offered for Internet sale must be provided)
 
-In [regulation 57(6)](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525126), replace “persons under the age of 18” with “persons born on or after 1 January 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 62: repealed, on 6 March 2024, by [section 33](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939088) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708319"></a>
 
 #### 63 Regulation 58 amended (Information that must be provided inside retailer’s place of business in response to request)
 
-In [regulation 58(5)](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md#LMS525127), replace “persons under the age of 18” with “persons born on or after 1 January 2009”.
+<details><summary>Amendment history</summary>
+
+- Section 63: repealed, on 6 March 2024, by [section 33](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939088) of the Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS708321"></a>
 
@@ -1571,20 +1570,22 @@ In Schedule 10, [form 2](../../../secondary-legislation/pco-drafted/2021/204-smo
 >
 > The requirement in section 60 on a notifier of a notifiable product does not apply in respect of a herbal smoking product until the date that is 9 months after the commencement date.
 
-**Legislative history**
+**Notes**
 
-2022-06-21 Introduction (Bill 143–1)
+### 1 General
 
-2022-07-26 First reading and referral to Health Committee
+This is a consolidation of the Smokefree Environments and Regulated Products (Smoked Tobacco) Amendment Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-11-28 Reported from Health Committee (Bill 143–2)
+### 2 Legal status
 
-2022-12-06 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2022-12-08 Committee of the whole House (Bill 143–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-12-13 Third reading
+### 3 Editorial and format changes
 
-2022-12-16 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Health.
+### 4 Amendments incorporated in this consolidation
+
+Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): Part 2 [subpart 1](../2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939089)
