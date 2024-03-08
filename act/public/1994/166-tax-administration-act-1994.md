@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 8 March 2024
 
 **Assent:** 20 December 1994
 
@@ -28421,16 +28421,13 @@ This schedule contains the following parts:
 
 #### 25B Business, Innovation, and Employment: Registrar of Business Payment Practices
 
-[Section 18](#DLM350412) does not prevent the Commissioner disclosing information to the Registrar of Business Payment Practices for the following purposes:
-
-- (a) establishing and maintaining the register under the [Business Payment Practices Act 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md):
-- (b) monitoring compliance with the requirements of that Act (under which certain entities must disclose their payment practices information).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 25B: inserted, on 27 July 2023, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/40-business-payment-practices-act-2023.md) of the Business Payment Practices Act 2023 (2023 No 40).
+- Schedule 7 clause 25B: repealed, on 8 March 2024, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) of the Business Payment Practices Act Repeal Act 2024 (2024 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS185634"></a>
 
@@ -30300,6 +30297,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Business Payment Practices Act Repeal Act 2024 (2024 No 8): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md)
 
 Taxation Principles Reporting Act Repeal Act 2023 (2023 No 70): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/70-taxation-principles-reporting-act-repeal-act-2023.md)
 
