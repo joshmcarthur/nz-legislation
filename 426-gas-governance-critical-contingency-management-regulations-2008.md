@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Gas Governance (Critical Contingency Management) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2022-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2024-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 January 2022
+**Version as at:** 8 March 2024
 
 Anand Satyanand, Governor-General
 
@@ -2682,14 +2682,23 @@ In accordance with [regulation 25(1)(a)](#DLM1683352), the permissible limits fo
 | Hawkes Bay lateral | 6 hours | 3 hours | 30 (±2.5) bar g | Hastings HST05210 |
 | Frankley Rd to Kapuni | 6 hours | 3 hours | 35 (±2.5) bar g | Kapuni (GTP) KAP09612 |
 | Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Gisborne GIS07810 |
-| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Taupo TAU07001 |
 | Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Tauranga TRG07701 |
-| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Whakatane WHK32101 |
+| Bay of Plenty | 6 hours | 3 hours | 30 (±2.5) bar g | Whakatāne WHK32101 |
 | Morrinsville lateral | 6 hours | 3 hours | 30 (±2.5) bar g | Cambridge CAM17201 |
 | Central (North) | 6 hours | 3 hours | 40 (±2.5) bar g | Westfield WST03610 |
-| North | 6 hours | 3 hours | 25 (±2.5) bar g | Whangarei WHG07501 |
-| For any other gas gate on the Maui or Vector pipeline | 6 hours | 3 hours | 30 (±2.5) bar g | Gas gate not specified elsewhere |
-| \*The codes specified in the fifth column of this table refer to the gas gate codes determined under the Gas (Switching Arrangements) Rules 2008. |  |  |  |  |
+| North | 6 hours | 3 hours | 25 (±2.5) bar g | Whangārei WHG07501 |
+| For any other gas gate on the Maui or Vector pipeline, excluding Taupō TAU07001 and Broadlands BRO36301 | 6 hours | 3 hours | 30 (±2.5) bar g | Gas gate not specified elsewhere |
+| \*The codes specified in the first and fifth columns of this table refer to the gas gate codes determined under the Gas (Switching Arrangements) Rules 2008. |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(a)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(b)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(c)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(d)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+- Schedule 1 table: amended, on 8 March 2024, by [regulation 4(e)](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936777) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2024 (SL 2024/7).
+
+</details>
 
 <a id="DLM1681830"></a>
 
@@ -2934,6 +2943,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gas Governance (Critical Contingency Management) Amendment Regulations 2024](../2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md#LMS936771) (SL 2024/7)
 
 [Gas Governance (Critical Contingency Management) Amendment Regulations 2021](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586147) (SL 2021/368)
 
