@@ -10,9 +10,9 @@ gazetted: "2020-12-17"
 
 # Financial Service Providers (Registration) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2021-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/316/en/2024-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2021
+**Version as at:** 15 March 2024
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 14th day of December 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -643,98 +643,83 @@ The [Financial Service Providers (Registration) Regulations 2010](https://github
 
 ## Part 1 Transitional, savings, and related provisions relating to Financial Services Legislation Amendment Act 2019 and these regulations
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
+
+</details>
+
 <a id="LMS322722"></a>
 
 #### 1 Overview
 
-This Part provides for transitional, savings, and related provisions relating to the coming into force of the [Financial Services Legislation Amendment Act 2019](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302) and these regulations.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS320395"></a>
 
 #### 2 Registrar may act on notice of change given before 15 March 2021
 
-(1) This clause applies if the Registrar has received, on or after 25 November 2019 but before 15 March 2021, a notification of changes relating to the registration of a financial service provider that are connected with the replacement of [section 5(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act by [section 63](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386562) of the Financial Services Legislation Amendment Act 2019.
+<details><summary>Amendment history</summary>
 
-(2) The Registrar may treat the notification as having been made under [section 17](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109516) of the Act.
+- Schedule 1 clause 2: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS414182"></a>
 
 #### 3 Registrar may transfer registration of authorised financial advisers and registered financial advisers
 
-(1) This clause applies in relation to an individual (**A**) if,—
+<details><summary>Amendment history</summary>
 
-- (a) immediately before 15 March 2021, A is—
-  - (i) registered as a financial service provider for a financial adviser service; and
-  - (ii) a financial adviser of the type referred to in [section 16(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (that is, an authorised financial adviser or an individual who is registered but not authorised); and
-- (b) the Registrar has, on at least 2 occasions, sent a notice to A at the address contained in the register for A; and
-- (c) the notice contains a brief description of the effect of subclause (2); and
-- (d) the notice informs A about what A should do if A does not want the Registrar to act under subclause (2).
+- Schedule 1 clause 3: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
 
-(2) The Registrar may, on or as soon as practicable after 15 March 2021, transfer A’s registration to a financial advice service (*see* [section 5(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act as in force on 15 March 2021) together with the additional information that A is registered under section 22C of the Act.
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS320396"></a>
 
 #### 4 Registrar may transfer other registration to equivalent service
 
-(1) If, immediately before 15 March 2021, a financial service provider is registered for—
+<details><summary>Amendment history</summary>
 
-- (a) a broking service (including a custodial service), the Registrar may transfer the provider’s registration to a regulated client money or property service (including a custodial service) (*see* [section 5(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act as in force on 15 March 2021):
-- (b) the financial service of issuing and managing means of payment, the Registrar may transfer the provider’s registration to the service of issuing or managing the means of payment (*see* [section 5(1)(g)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act as in force on 15 March 2021):
-- (c) the financial service of participating in an FMC offer as the issuer or offeror of the financial products, the Registrar may transfer the provider’s registration to the service of acting as an offeror of financial products offered under an FMC offer (*see* [section 5(1)(i)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act as in force on 15 March 2021):
-- (d) a licensed market service, the Registrar may transfer the provider’s registration to 1 or more of the market services listed in [section 5(1)(ib)(i) to (v)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act (as in force on 15 March 2021).
+- Schedule 1 clause 4: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
 
-(2) The Registrar may act under subclause (1) only on, or as soon as practicable after, 15 March 2021.
+</details>
 
-(3) For the purposes of subclause (1)(d), the Registrar may act on the basis of the information that the Registrar holds about the financial service provider that is of the kind specified in column 2 of the table in [clause 5](#LMS320442).
-
-**Example**
-
-**Example**
-
-The FMA has informed the Registrar that a person (**M**) holds a market services licence that covers the service of acting as a manager of a registered scheme.
-
-The Registrar may act on that information to ensure that the register identifies M as a financial service provider who is registered for that service.
-
-Under clause 5, the Registrar may also amend the register to state that M holds a market services licence for that service.
+*\[Revoked\]*
 
 <a id="LMS320442"></a>
 
 #### 5 Registrar may add information to registration
 
-If, immediately before 15 March 2021, a financial service provider is registered for a financial service listed in column 1 of the following table and the Registrar holds information about the provider of the kind specified in column 2 of the table, the Registrar may on, or as soon as practicable after, that date amend the register to include that information.
+<details><summary>Amendment history</summary>
 
-| **Column 1**<br>**Financial service** | **Column 2**<br>**Required information** |
-| --- | --- |
-| Acting as a supervisor in respect of regulated products or financial products offered under an FMC offer ([section 5(1)(ia)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the provider provides the financial service in respect of either or both of the following:<br>- (a) debt securities:<br>- (b) managed investment schemes. |
-| Acting as a manager of a registered scheme (other than a restricted scheme) ([section 5(1)(ib)(i)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as a manager of a registered scheme:<br>- (b) the provider is authorised to provide that service as an authorised body. |
-| Acting as an independent trustee of a restricted scheme ([section 5(1)(ib)(ii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as an independent trustee of a restricted scheme:<br>- (b) the provider is authorised to provide that service as an authorised body. |
-| Acting as a provider of a discretionary investment management service ([section 5(1)(ib)(iii)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as a provider of a discretionary investment management service:<br>- (b) the provider is authorised to provide that service as an authorised body. |
-| Acting as a derivatives issuer ([section 5(1)(ib)(iv)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider holds a market services licence that covers the service of acting as a derivatives issuer:<br>- (b) the provider is authorised to provide that service as an authorised body. |
-| Acting as a provider of prescribed intermediary services ([section 5(1)(ib)(v)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether 1 or more of the following apply:<br>- (a) the provider holds a market services licence that covers a crowd funding service:<br>- (b) the provider is authorised to provide a crowd funding service as an authorised body:<br>- (c) the provider holds a market services licence that covers a peer-to-peer lending service:<br>- (d) the provider is authorised to provide a peer-to-peer lending service as an authorised body. |
-| Acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee ([section 5(1)(ic)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether the provider provides the financial service in respect of either or both of the following:<br>- (a) 1 or more registered schemes:<br>- (b) 1 or more discretionary investment management services. |
-| Operating a financial product market ([section 5(1)(id)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether 1 or more of the following apply:<br>- (a) the provider holds a licence issued under [section 316](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091466) of the FMC Act:<br>- (b) the provider holds a licence issued under [section 317](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091467) of the FMC Act:<br>- (c) the provider operates a wholesale market that is exempt under [section 312(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091460) of the FMC Act:<br>- (d) the provider operates under an exemption under [section 312(1)(a) or (c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091460) of the FMC Act or under an FMA exemption. |
-| Trading financial products or foreign exchange on behalf of other persons ([section 5(1)(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either or both of the following apply:<br>- (a) the provider undertakes trading activities on 1 or more licensed markets:<br>- (b) the provider provides the financial service other than by undertaking trading activities on a licensed market. |
-| Acting as an insurer ([section 5(1)(m)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act) | Whether either of the following apply:<br>- (a) the provider holds a licence issued under the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):<br>- (b) the provider provides the financial service without holding a licence issued under that Act. |
+- Schedule 1 clause 5: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS358230"></a>
 
 #### 6 Existing financial service providers must update information in annual confirmation after commencement
 
-(1) This clause applies to an annual confirmation supplied by an existing provider on or after 15 March 2021.
+<details><summary>Amendment history</summary>
 
-(2) The following is prescribed for the purposes of [section 28(2)(c)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Act:
+- Schedule 1 clause 6: revoked, on the close of 14 March 2024, by [regulation 26](#LMS429567).
 
-- (a) the information set out in [Part 2](#LMS252730) of Schedule 2 that applies to a financial service that is provided by the existing provider:
-- (b) if the existing provider is an individual, an email address at which the Registrar may contact the provider (not being an email address that is used in connection with providing the financial service).
+</details>
 
-(3) However, the information referred to in subclause (2) is only required to be contained in, or to accompany, the annual confirmation to the extent that the information is not already contained in the register (for example, it is not required if it has been added to the register under [clause 5](#LMS320442)).
-
-(4) [Part 2](#LMS252730) of Schedule 2 applies with all necessary modifications for the purposes of this clause, including—
-
-- (a) treating references to the applicant as references to the existing provider; and
-- (b) treating the reference to applying for registration under section 22C of the Act as a reference to registration under that section.
-
-(5) In this clause, **existing provider** means a registered financial service provider that was registered for a financial service under the Act before 15 March 2021.
+*\[Revoked\]*
 
 <a id="LMS252731"></a>
 
@@ -1131,24 +1116,28 @@ rr [8](#LMS252686), [14 to 17](#LMS322386), [19](#LMS252703), [20](#LMS360241)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 December 2020.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Service Providers (Registration) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Financial Service Providers (Registration) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Financial Service Providers (Registration) Amendment Regulations 2021](../2021/89-financial-service-providers-registration-amendment-regulations-2021.md#LMS478752) (LI 2021/89)
+
+Financial Service Providers (Registration) Regulations 2020 (LI 2020/316): [regulation 26](#LMS429567)
