@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2024-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 15 March 2024
 
 Jerry Mateparae, Governor-General
 
@@ -9085,25 +9085,7 @@ The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-a
 
 #### 40 Interpretation
 
-(1) In this Part,—
-
-**former AFA** means a person who—
-
-- (a) was, immediately before 15 March 2021, an authorised financial adviser under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md); and
-- (b) on 15 March 2021, is—
-  - (i) a financial adviser; or
-  - (ii) a nominated representative; or
-  - (iii) a financial advice provider; or
-  - (iv) a director or senior manager of a financial advice provider
-
-**former code** means the code of professional conduct in force under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-**former QFE** means an entity that—
-
-- (a) was, immediately before 15 March 2021, a QFE or qualifying financial entity under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md); and
-- (b) on 15 March 2021, is a financial advice provider
-
-**transitional period** means the period starting on 15 March 2021 and ending on the close of 14 March 2024.
+(1) *\[Revoked\]*
 
 (2) In this Part,—
 
@@ -9113,6 +9095,7 @@ The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-a
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 40: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 1 clause 40(1): revoked, on the close of 14 March 2024, by [regulation 27(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
 
@@ -9120,62 +9103,37 @@ The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-a
 
 #### 41 Duty of former authorised financial advisers to retain existing records for at least 7 years continues
 
-(1) This clause applies to a former AFA in relation to the records (the **existing records**) that the former AFA was required to ensure were kept under code standard 13 of the former code.
-
-(2) The former AFA must, during the transitional period, continue to comply with code standard 13 of the former code in relation to the existing records as if that standard were still in force and the former AFA were still an authorised financial adviser.
-
-(3) Nothing in this clause applies to records created on or after 15 March 2021.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 41: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 1 clause 41: revoked, on the close of 14 March 2024, by [regulation 27(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS469860"></a>
 
 #### 42 Duty of former QFEs relating to existing records continues
 
-(1) This clause applies to a former QFE in relation to the records (the **existing records**) that the former QFE was required to ensure were kept under the terms and conditions of the QFE’s grant of QFE status.
-
-(2) The former QFE must, during the transitional period, continue to comply with those terms and conditions in relation to the existing records as if the terms and conditions were still in force and the former QFE were still a QFE.
-
-(3) The records referred to in this clause include records relating to the financial adviser services of the former QFE, the former QFE’s QFE group (including previous members of the QFE group), or the nominated representatives of any of those entities.
-
-(4) Nothing in this clause applies to records created on or after 15 March 2021.
-
-(5) In this clause, **financial adviser services**, **QFE group**, and **nominated representatives** have the same meanings as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 immediately before its repeal.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 42: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 1 clause 42: revoked, on the close of 14 March 2024, by [regulation 27(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS469863"></a>
 
 #### 43 Complaints after 15 March 2021 about financial adviser conduct under former code of conduct
 
-(1) This clause applies to a complaint that is made on or after 15 March 2021 if—
-
-- (a) the complaint is about—
-  - (i) the conduct of a person (**A**) in that person’s capacity as a financial adviser under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), where that conduct occurred before 15 March 2021; or
-  - (ii) a breach of code standard 13 of the former code (to the extent continued by [clause 41](#LMS469855)) by a person to whom clause 41 applies (**A**); and
-- (b) the conduct or the breach is not the subject of a proceeding to which [clause 89](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS466700) of Schedule 4 of the Act applies; and
-- (c) the complaint is initiated by the FMA or is made by any other person.
-
-(2) The FMA and the disciplinary committee established under [clause 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465939) of Schedule 5 of the Act may deal with the complaint under [Part 5](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465956) of Schedule 5 of the Act.
-
-(3) However, the disciplinary committee—
-
-- (a) may only do any 1 or more of the actions referred to in [section 101(3)(d) and (f) to (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (as in force immediately before its repeal); and
-- (b) may only do 1 or more of those actions if it is satisfied that A breached the code of professional conduct in force under [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (or as continued in effect under [clause 41](#LMS469855)).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 43: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 1 clause 43: revoked, on the close of 14 March 2024, by [regulation 27(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS469867"></a>
 
@@ -9273,11 +9231,12 @@ The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-a
 
 (3) [Regulation 229U](#LMS469610) of these regulations applies to the custodian in relation to relevant periods (as defined in [regulation 229V(3)](#LMS469613)) that end on or after 15 March 2021 (and [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) of the 2014 regulations continue to apply to the custodian in relation to any relevant period that ends before that date).
 
-(4) The [Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) continues to apply to a custodian in relation to a relevant period to which [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) of the 2014 regulations continue to apply as if the [Financial Services Legislation Amendment Act 2019](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302) had not been enacted.
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 47: inserted, on 15 March 2021, by [regulation 27(1)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+- Schedule 1 clause 47(4): revoked, on the close of 14 March 2024, by [regulation 27(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314256) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
 
@@ -13401,7 +13360,7 @@ The PDS—
 
 (2) For the purposes of subclause (1)(ea), (ga)(iv), and (h)(iv), the status of a fund or option must be described as—
 
-- (a) registered if the name of the fund or option has been entered on the register entry under [clause 53(1)(a)](#DLM6294273) or [52(1)(ga)(ii) or (h)(ii)](#DLM6294268) and the offeror intends to make a regulated offer in respect of the fund or option but is not yet accepting contributions to, or investments in, the fund or option; or
+- (a) registered if the name of the fund or option has been entered on the register entry under [clause 53(1)(a)](#DLM6294273) or subclause (1)(ga)(ii) or (h)(ii) and the offeror intends to make a regulated offer in respect of the fund or option but is not yet accepting contributions to, or investments in, the fund or option; or
 - (b) open if—
   - (i) the offeror is accepting contributions to, or investments in, the fund or option; and
   - (ii) the fund or option does not have a status under paragraph (c); or
@@ -13421,6 +13380,7 @@ The PDS—
 - Schedule 4 clause 51(2): inserted, on 1 June 2016, by [regulation 41(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 51(2): amended, on 9 August 2017, by [regulation 10(5)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 4 clause 51(2): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(a): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule 4 clause 51(2)(a): amended, on 9 August 2017, by [regulation 10(6)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 4 clause 51(2)(a): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 4 clause 51(2)(b)(i): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
