@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2024-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 16 March 2024
 
 **Assent:** 13 September 2013
 
@@ -17759,52 +17759,31 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 #### 90 Transitional and savings regulations
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister made in accordance with [section 549](#DLM4702294), make regulations for any of the following purposes:
-
-- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the amending Act (in addition to, or in substitution for, any provisions in this Part or [Part 1](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS286278) of Schedule 1AA of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) apply during the whole or any part of the period ending on the 3-year date:
-- (b) providing that, during the whole or any part of the period ending on the 3-year date and subject to any conditions stated in the regulations, specified provisions of this Act, of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), or of other enactments amended, revoked, or repealed by the amending Act—
-  - (i) do not apply; or
-  - (ii) continue to apply; or
-  - (iii) apply with modifications or additions, or both.
-
-(2) The Minister must not recommend the making of regulations under this clause unless the Minister is satisfied that the regulations—
-
-- (a) are necessary or desirable for the orderly implementation of the amending Act; and
-- (b) are consistent with the purposes of this Act and the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) as amended by the amending Act.
-
-(3) This clause is repealed on the close of the 3-year date.
-
-(4) Any regulations made under this clause that are in force on the 3-year date are revoked on the close of that day.
-
-(5) In this clause,—
-
-**3-year date** means the date that is 3 years after the commencement of [section 16](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386393) of the amending Act
-
-**amending Act** means the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302).
-
-2024-05-02
+2024-03-16
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
-See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
+See 90(3)-(5). OIC 2020/131: came into force 2021–03–15, to commence 2019 No 8 on the same day. 2024–03–16 is 3 years after on the close of the commencement date.
 
-2024-05-02
+2024-03-16
 
 [Financial Markets Conduct Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314184)
 
-See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
+See 90(3)-(5). OIC 2020/131: came into force 2021–03–15, to commence 2019 No 8 on the same day. 2024–03–16 is 3 years after on the close of the commencement date.
 
-2024-05-02
+2024-03-16
 
 [Financial Service Providers (Registration) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md#LMS252643)
 
-See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
+See 90(3)-(5). OIC 2020/131: came into force 2021–03–15, to commence 2019 No 8 on the same day. 2024–03–16 is 3 years after on the close of the commencement date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 90: inserted, on 9 April 2019, by [section 59(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 4 clause 90: repealed, on the close of 15 March 2024, by clause 90(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS775591"></a>
 
@@ -19633,4 +19612,4 @@ Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-depos
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46–61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
 
-Financial Markets Conduct Act 2013 (2013 No 69): [section 547(3)](#DLM4091808), [section 548(3)](#DLM4091810), Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
+Financial Markets Conduct Act 2013 (2013 No 69): [section 547(3)](#DLM4091808), [section 548(3)](#DLM4091810), Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409), [90(3)](#LMS189563)
