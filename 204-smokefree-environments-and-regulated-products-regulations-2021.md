@@ -10,9 +10,9 @@ gazetted: "2021-08-10"
 
 # Smokefree Environments and Regulated Products Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2024-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/204/en/2024-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2024
+**Version as at:** 20 March 2024
 
 Patsy Reddy, Governor-General
 
@@ -640,7 +640,7 @@ This Part applies to tobacco products other than smokeless tobacco products.
 
 The colour of tobacco in a tobacco product must be the natural colour of dried tobacco.
 
-LI 2017/123[r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+LI 2017/123 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
 
 <a id="LMS525089"></a>
 
@@ -821,7 +821,7 @@ LI 2017/123 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (e) removable tabs:
 - (f) fold-out panels.
 
-LI 2017/123[r 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
+LI 2017/123 [r 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/123-smoke-free-environments-regulations-2017.md)
 
 <a id="LMS525103"></a>
 
@@ -2135,11 +2135,12 @@ Vaping products that do not meet the new requirement in [regulation 70](#LMS5251
 
 #### 14 Transitional provision relating to Schedule 5 (product safety requirements for vaping products)
 
-[Schedule 5](#LMS525256), as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, applies on and from 21 October 2023 to all new product notifications for single-use and resuable vaping devices.
+[Schedule 5](#LMS525256), as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, applies on and from 21 October 2023 to all new product notifications for single-use and reusable vaping devices.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 1 clause 14: editorial change made by the PCO, on 19 November 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(ii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -2149,11 +2150,15 @@ Vaping products that do not meet the new requirement in [regulation 70](#LMS5251
 
 (1) Single-use vaping products that do not meet the product safety requirements, as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, must not be sold on and from 21 December 2023.
 
-(2) Reusable vaping products that do not meet the product safety requirements, as amended by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, must not be sold on and from 21 March 2024.
+(2) Reusable vaping products that do not meet the product safety requirements, as amended by [regulation 16(2)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the amendment regulations, must not be sold on and from 21 March 2024.
+
+(3) The product safety requirements in clause 19A of [Schedule 5](#LMS525256) (as inserted by [regulation 16](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878891) of the Smokefree Environments and Regulated Products Amendment Regulations 2023) do not apply to reusable vaping products until 1 October 2024.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 15: inserted, on 21 September 2023, by [regulation 14(a)](../2023/201-smokefree-environments-and-regulated-products-amendment-regulations-2023.md#LMS878889) of the Smokefree Environments and Regulated Products Amendment Regulations 2023 (SL 2023/201).
+- Schedule 1 clause 15(2): amended, on 20 March 2024, by [regulation 4(1)](../2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md#LMS945678) of the Smokefree Environments and Regulated Products Amendment Regulations 2024 (SL 2024/19).
+- Schedule 1 clause 15(3): inserted, on 20 March 2024, by [regulation 4(2)](../2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md#LMS945678)of the Smokefree Environments and Regulated Products Amendment Regulations 2024 (SL 2024/19).
 
 </details>
 
@@ -3459,6 +3464,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Smokefree Environments and Regulated Products Amendment Regulations 2024](../2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md#LMS945672) (SL 2024/19)
 
 Smokefree Environments and Regulated Products Amendment Act 2024 (2024 No 6): Part 2, [subpart 2](../../../act/public/2024/6-smokefree-environments-and-regulated-products-amendment-act-2024.md#LMS939098)
 
