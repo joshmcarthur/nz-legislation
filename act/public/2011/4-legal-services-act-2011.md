@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2024-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 21 March 2024
 
 **Assent:** 11 April 2011
 
@@ -2692,6 +2692,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 - (a) any claim to the extent that it exceeds the maximum grant specified in the grant; and
 - (b) where a claim or part of a claim is for, or is determined by the Commissioner to be for, work of a kind for which a fee is prescribed by regulations pursuant to [section 114(1)(ca)](#DLM3142961) or authorised pursuant to section 114(1)(cc), so much of that claim as exceeds the fee so prescribed or authorised; and
 - (c) any claim to the extent to which it is for a disbursement of a type not approved for payment by the Commissioner; and
+- (ca) any claim to the extent to which it is for a disbursement incurred in relation to a report or statement (whether oral or written) of a person called by an offender under [section 27](../2002/9-sentencing-act-2002.md#DLM135583) of the Sentencing Act 2002; and
 - (d) any claim or any part of a claim that has been determined to be excessive or inaccurate by an examination under subsection (2); and
 - (e) *\[Repealed\]*
 
@@ -2702,6 +2703,7 @@ The Commissioner may examine a claim or part of a claim by a provider of legal a
 <details><summary>Amendment history</summary>
 
 - Section 99(4): replaced, on 2 September 2013, by [section 22](../2013/43-legal-services-amendment-act-2013.md#DLM4942405) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 99(4)(ca): inserted, on 21 March 2024, by [section 4](../2024/7-legal-services-amendment-act-2024.md#LMS936563) of the Legal Services Amendment Act 2024 (2024 No 7).
 - Section 99(4)(e): repealed, on 31 August 2023, by [section 7](../2023/61-legal-services-amendment-act-2023.md#LMS784880) of the Legal Services Amendment Act 2023 (2023 No 61).
 - Section 99(5): inserted, on 2 September 2013, by [section 22](../2013/43-legal-services-amendment-act-2013.md#DLM4942405) of the Legal Services Amendment Act 2013 (2013 No 43).
 
@@ -3641,6 +3643,51 @@ In this Part,—
 
 </details>
 
+<a id="LMS946076"></a>
+
+## Part 3 Provisions relating to Legal Services Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 21 March 2024, by [section 5(a)](../2024/7-legal-services-amendment-act-2024.md#LMS936564) of the Legal Services Amendment Act 2024 (2024 No 7).
+
+</details>
+
+<a id="LMS946079"></a>
+
+#### 6 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Legal Services Amendment Act 2024](../2024/7-legal-services-amendment-act-2024.md#LMS936553)
+
+**commencement** means the commencement of the amendment Act
+
+**disbursement** means a disbursement relating to a report or statement (whether oral or written) of a person called by an offender under [section 27](../2002/9-sentencing-act-2002.md#DLM135583) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 21 March 2024, by [section 5(a)](../2024/7-legal-services-amendment-act-2024.md#LMS936564) of the Legal Services Amendment Act 2024 (2024 No 7).
+
+</details>
+
+<a id="LMS946081"></a>
+
+#### 7 Grant for disbursement approved but claim not determined before commencement of amendment Act
+
+(1) This clause applies if, before commencement,—
+
+- (a) the lead provider has obtained the Commissioner’s approval to incur a disbursement as part of a grant of legal aid; but
+- (b) the Commissioner has not approved, deferred, or declined payment of a claim for payment in respect of legal aid services or specified legal services that includes the disbursement.
+
+(2) The Commissioner must approve, defer, or decline payment of the claim as if [section 99(4)(ca)](#DLM3142942) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 21 March 2024, by [section 5(a)](../2024/7-legal-services-amendment-act-2024.md#LMS936564) of the Legal Services Amendment Act 2024 (2024 No 7).
+
+</details>
+
 <a id="DLM3143019"></a>
 
 ## Schedule 1 Definition of income and disposable capital
@@ -4278,6 +4325,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Legal Services Amendment Act 2024](../2024/7-legal-services-amendment-act-2024.md#LMS936553) (2024 No 7)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
