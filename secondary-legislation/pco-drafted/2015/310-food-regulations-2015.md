@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2024-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 21 March 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -1780,7 +1780,7 @@ In this Part, the frequency of verification is calculated from the date that the
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2B: inserted, on 21 March 2023, by [section 12](../../../act/public/2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822467) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Subpart 2B: revoked, on 21 March 2024, by [regulation 94D](#LMS824238).
 
 </details>
 
@@ -1788,56 +1788,29 @@ In this Part, the frequency of verification is calculated from the date that the
 
 #### 94B Interpretation
 
-In this subpart,—
-
-**affected food business** means a food business located wholly or partly in any of the following regions and districts impacted by a severe weather event:
-
-- (a) the regions of Northland, Auckland, Waikato, Bay of Plenty, Gisborne, and Hawke’s Bay:
-- (b) the districts of Tararua, Masterton, Carterton, and South Wairarapa
-
-**severe weather event** means any of the following weather events:
-
-- (a) Cyclone Hale, which crossed the North Island during the period commencing on 8 January 2023 and ending on 12 January 2023:
-- (b) heavy rainfall commencing on 26 January 2023 and ending on 3 February 2023 in the Northland, Auckland, Waikato, and Bay of Plenty regions:
-- (c) Cyclone Gabrielle, which crossed the North Island during the period commencing on 12 February 2023 and ending on 16 February 2023.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 94B: inserted, on 21 March 2023, by [section 12](../../../act/public/2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822467) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Regulation 94B: revoked, on 21 March 2024, by [regulation 94D](#LMS824238).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS824237"></a>
 
 #### 94C Temporary exemption from verification requirements for affected food businesses because of severe weather event
 
-(1) This regulation applies to an operator of an affected food business who—
-
-- (a) is due to comply with the verification requirements in accordance with [regulation 87(1)](#DLM6684101), [88(1)](#DLM6684103), or [90](#DLM6684105) during the period—
-  - (i) commencing on 8 January 2023; and
-  - (ii) ending on the close of 16 May 2023; or
-- (b) is due to comply with the verification requirements in accordance with [regulation 91(1)](#DLM6684438), [92(1)](#DLM6684439), [93(1)](#DLM6684440), or [94](#DLM6684110) during the period—
-  - (i) commencing on 8 January 2023; and
-  - (ii) ending on the close of 16 August 2023.
-
-(2) An operator of an affected food business to whom this regulation applies—
-
-- (a) is exempt from the compliance referred to in subclause (1); but
-- (b) must comply with the verification requirements when compliance with those requirements is next due in accordance with [regulation 87(1)](#DLM6684101), [88(1)](#DLM6684103), [90](#DLM6684105), [91(1)](#DLM6684438), [92(1)](#DLM6684439), [93(1)](#DLM6684440), or [94](#DLM6684110).
-
-(3) The exemption in subclause (2) applies to an affected food business whether compliance is due before, on, or after the date this regulation comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 94C: inserted, on 21 March 2023, by [section 12](../../../act/public/2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822467) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Regulation 94C: revoked, on 21 March 2024, by [regulation 94D](#LMS824238).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS824238"></a>
 
 #### 94D Revocation
-
-This subpart is revoked 12 months after the date on which it comes into force.
 
 2024-03-21
 
@@ -1847,9 +1820,11 @@ Subpart 2B of Part 3 revoked on the 21st of March 2024
 
 <details><summary>Amendment history</summary>
 
-- Regulation 94D: inserted, on 21 March 2023, by [section 12](../../../act/public/2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822467) of the Severe Weather Emergency Legislation Act 2023 (2023 No 4).
+- Regulation 94D: revoked, on 21 March 2024, by regulation 94D.
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6684448"></a>
 
@@ -3727,3 +3702,5 @@ Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Food Amendment Regulations 2017](../2017/99-food-amendment-regulations-2017.md#DLM7247770) (LI 2017/99)
+
+Food Regulations 2015 (LI 2015/310): [regulation 94D](#LMS824238)
