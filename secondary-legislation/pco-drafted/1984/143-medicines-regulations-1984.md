@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2023-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2024-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2023
+**Version as at:** 21 March 2024
 
 David Beattie, Governor-General
 
@@ -4012,7 +4012,7 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (1760) Protriptyline
 - (1770) Proxymetacaine; except when used in practice by an optometrist registered with the Optometrists and Dispensing Opticians Board
 - (1771) Prucalopride
-- (1772) Pseudoephedrine
+- (1772) Pseudoephedrine; except when specified elsewhere in this schedule
 - (1773) Pulmonaria spp; at all strengths
 - (1774) Pyrazinamide
 - (1775) Pyridinolcarbamate
@@ -4517,7 +4517,8 @@ Amending or replacing this Part may affect designated prescriber regulations und
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1, Part 1 item 1090: amended, on 19 May 2022, by [regulation 7](../2022/116-medicines-amendment-regulations-2022.md#LMS676367) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Schedule 1 Part 1 item 1090: amended, on 19 May 2022, by [regulation 7](../2022/116-medicines-amendment-regulations-2022.md#LMS676367) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Schedule 1 Part 1 item 1772: amended, on 21 March 2024, by [regulation 4(1)](../2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md#LMS936872) of the Medicines (Pseudoephedrine) Amendment Regulations 2024 (SL 2024/4).
 
 </details>
 
@@ -4594,6 +4595,7 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (67) Podophyllum peltatum; for external use for the treatment of warts other than anogenital warts in medicines containing 20% or less and more than 10% of podophyllin; except in medicines containing 1 milligram or less of podophyllin per litre or per kilogram
 - (68) Prochlorperazine; in packs containing not more than 10 tablets or capsules for the treatment of nausea associated with migraine
 - (69) Promethazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
+- (69A) Pseudoephedrine; in solid-dose cough or decongestant medicines containing not more than 60 milligrams per recommended dose and not more than 240 milligrams per recommended daily dose, in a pack size of 720 milligrams or less; in liquid-dose cough or decongestant medicines containing not more than 60 milligrams per recommended dose and not more than 240 milligrams per recommended daily dose, in a pack size of 800 milligrams or less
 - (70) Rizatriptan; for oral use in medicines for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms, when in wafers containing 5 milligrams or less per wafer and when sold in a pack containing not more than 2 wafers approved by the Minister or the Director-General for distribution as a restricted medicine
 - (71) Salicylic acid; except in medicines for dermal use containing 40% or less
 - (72) Santonin
@@ -4610,6 +4612,12 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (83) Trimeprazine; for oral use in medicines for adults or children over 2 years of age other than in medicines used for the treatment of insomnia; for oral use for the treatment of insomnia when sold in the manufacturer’s original pack containing not more than 10 dosage units
 - (84) Triprolidine; for oral use in medicines for adults and children over 2 years of age; except when specified elsewhere in this schedule
 - (85) Zolmitriptan; in a pre-filled nasal spray device containing not more than 5 milligrams of zolmitriptan, for the acute relief of migraine attacks with or without aura in patients who have a stable, well-established pattern of symptoms and when sold in a pack of not more than 2 devices approved by the Minister or the Director-General for distribution as a restricted medicine
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 item 69A: inserted, on 21 March 2024, by [regulation 4(2)](../2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md#LMS936872) of the Medicines (Pseudoephedrine) Amendment Regulations 2024 (SL 2024/4).
+
+</details>
 
 <a id="LMS542064"></a>
 
@@ -5765,6 +5773,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines (Pseudoephedrine) Amendment Regulations 2024](../2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md#LMS936865) (SL 2024/4)
 
 [Medicines Amendment Regulations 2023](../2023/130-medicines-amendment-regulations-2023.md#LMS851725) (SL 2023/130)
 
