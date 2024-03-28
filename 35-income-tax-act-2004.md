@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 28 March 2024
 
 **Assent:** 7 May 2004
 
@@ -12571,8 +12571,8 @@ amount, benefit, bribe, business, deduction, foreign country, foreign public off
 
 - (a) carries on a business in New Zealand; and
 - (b) the person incurs, in the business or in ending the operations of the business, expenditure that is—
-  - (i) of a type listed in schedule [6B](#DLM277636) (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 6B, [part C](#DLM277641); and
-  - (ii) not incurred in relation to revenue account property other than land that is subject to section [CB 6B](#DLM245945) (Disposal: land used for landfill, if notice of election); and
+  - (i) of a type listed in [schedule 6B](#DLM277636) (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 6B, part C; and
+  - (ii) not incurred in relation to revenue account property other than land that is subject to [section CB 6B](#DLM245945) (Disposal: land used for landfill, if notice of election); and
 - (c) no other provision allows a deduction for the expenditure.
 
 **Amount and timing of deduction**
@@ -12581,62 +12581,83 @@ amount, benefit, bribe, business, deduction, foreign country, foreign public off
 
 - (a) if paragraphs (b) and (c) do not apply, an amount that is calculated using the formula—
 
-  rate x value:
+  rate × value:
 
-- (b) if the operations of the business for which the expenditure was incurred come to an end in the income year, the diminished value or adjusted tax value of the expenditure for the income year:
-- (c) if an improvement on which the expenditure was incurred is destroyed, or is rendered useless for the purposes for which the expenditure was incurred, and paragraph (b) does not apply, the diminished value or adjusted tax value of the expenditure for the income year.
+- (b) if the operations of the business for which the expenditure was incurred come to an end in the income year, the diminished value or adjusted value of the expenditure for the income year:
+- (c) if an improvement to land described in [schedule 6B](#DLM277636) on which the expenditure was incurred is destroyed, or is rendered useless for the purposes for which the expenditure was incurred, and paragraph (b) does not apply, the diminished value or adjusted value of the expenditure for the income year.
 
 **Definition of items in formula**
 
-(3) The items in the formula in subsection (2)(a) are defined in subsections (4) and (5).
+(3) The items in the formula in subsection (2)(a) are defined in subsections (4) and (6).
 
 **Rate**
 
 (4) **Rate** is—
 
-- (a) 100%, if the expenditure is of a type listed in schedule 6B, [part A](#DLM277638), item 1, or [part B](#DLM277639) (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and the rate is not given by paragraph (b) or (c):
-- (b) the appropriate rate given by subsection (5) if—
-  - (i) the expenditure is of a type listed in schedule 6B, [part A](#DLM277638), items 2 to 5; and
-  - (ii) no applicable rate is given by paragraph (c):
-- (c) the rate for the type of expenditure, the income year, the valuation method adopted under subsection (6), and the person, determined by the Commissioner under section [91AAN](../1994/166-tax-administration-act-1994.md#DLM353672) of the Tax Administration Act 1994, if such a rate is determined.
+- (a) 100% if the expenditure is of a type listed in [schedule 6B](#DLM277636), part A, item 1, or part B and neither paragraph (b) nor (c) applies:
+- (b) the appropriate rate under subsection (5) if—
+  - (i) the expenditure is of a type listed in [schedule 6B](#DLM277636), part A, items 2 to 5; and
+  - (ii) paragraph (c) does not apply:
+- (c) the rate for the type of expenditure, the income year, the valuation method adopted under subsection (6), and the person determined by the Commissioner under [section 91AAN](../1994/166-tax-administration-act-1994.md#DLM353672) of the Tax Administration Act 1994 if such a rate is determined.
 
-**Banded straight-line rate or corresponding diminishing value rate**
+**Schedule 11 rates**
 
-(5) The rate for expenditure if subsection (4)(b) is satisfied is—
+(5) The rate for expenditure if the requirements of subsection (4)(b) are met is—
 
-- (a) the straight-line rate given in schedule [11](#DLM277655), column 2 that is nearest to the rate calculated for the expenditure using the formula in subsection (7), if the person elects to use the straight-line method:
-- (b) the diminishing value rate given in schedule [11](#DLM277655), column 1 that corresponds to the straight-line rate given by paragraph (a), if the person elects to use the diminishing value method.
+- (a) the rate set out in [schedule 11](#DLM277655), column 2 (Banded rates of depreciation) that is nearest to the rate calculated for the expenditure using the formula in subsection (7) if the person chooses to use the straight-line equivalent method:
+- (b) the rate set out in [schedule 11](#DLM277655), column 1 that corresponds to the rate under paragraph (a) if the person chooses to use the diminishing value equivalent method.
 
 **Value**
 
 (6) **Value** is—
 
-- (a) the adjusted tax value of the expenditure, if the person elects to use the straight-line method:
-- (b) the diminished value of the expenditure for the income year, if the person elects to use the diminishing value method.
+- (a) the amount of the expenditure incurred if the person chooses to use the straight-line equivalent method:
+- (b) the diminished value of the expenditure for the income year if the person chooses to use the diminishing value equivalent method.
 
 **Formula for rate for expenditure with assumed life**
 
-(7) The formula for the straight-line rate for a type of expenditure to which subsection (4)(b) applies is—
+(7) The formula for the rate referred to in subsection (5)(a) for a kind of expenditure to which subsection (4)(b) applies is—
 
-![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.19_ss.1_gph.11_v1.jpg)
+100% ÷ assumed life.
 
 **Definition of item in formula**
 
 (8) In the formula in subsection (7), **assumed life** for expenditure and an income year is,—
 
 - (a) for expenditure associated with a business activity that does not require a resource consent, 35:
-- (b) for expenditure associated with a business activity that requires a resource consent, the lesser of 35 and the number of the years in the period of the resource consent that include or follow the time at which the expenditure is incurred.
+- (b) for expenditure associated with a business activity that requires a resource consent, the lesser of 35 and the number of years in the period of the resource consent that include or follow the time at which the expenditure is incurred.
+
+**Adjusted value**
+
+(9) In this section, **adjusted value** means, where the person chooses to use the straight-line equivalent method, the amount calculated using the formula—
+
+amount of expenditure − deductions allowed + income derived.
+
+**Definition of items in formula**
+
+(10) In the formula in subsection (9),—
+
+- (a) **amount of expenditure** is the total amount of the expenditure incurred:
+- (b) **deductions allowed** is the total amount of the expenditure allowed as a deduction in previous income years:
+- (c) **income derived** is the total amount of income derived under [section CB 24B(8)](#DLM246112) (Environmental restoration accounts) in relation to the expenditure.
+
+**Diminishing value equivalent method**
+
+(11) In this section, **diminishing value equivalent method** means the method of calculating an amount of deduction under this section by subtracting, in each income year, a constant percentage of the diminished value of the expenditure from the diminished value of the expenditure.
+
+**Straight-line equivalent method**
+
+(12) In this section, **straight-line equivalent method** means the method of calculating an amount of deduction under this section by subtracting, in each income year, a constant percentage of the amount of the expenditure incurred from the adjusted value of the expenditure.
 
 **Link with subpart DA**
 
-(9) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+(13) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , business , capital limitation , deduction , diminished value , general limitation , general permission. income year , New Zealand
+adjusted value, amount, business, capital limitation, deduction, diminished value, diminishing value equivalent method, general limitation, general permission, income, income year, New Zealand, revenue account property, straight-line equivalent method
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 October 2005, by [section 18(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM353797) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “waste” for “industrial waste” with application for expenditure incurred by a person in the 2005–06 income year if the income year starts before 10 June 2005.
-- Section DB 37 was substituted, as from 1 October 2005, by [section 19(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM353798) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
+- Section DB 37: replaced (with effect on 1 October 2005), on 28 March 2024, by [section 176](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS927529) (and see [section 176(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS927529) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -61456,6 +61477,8 @@ For the purposes of this Act, unless the context otherwise requires,—
 - (b) for software acquired before 1 April 1993, is defined in section [EZ 19](#DLM260731) (Adjusted tax value for software acquired before 1 April 1993):
 - (c) in section [FE 6](#DLM262029) (Acquisition of property by amalgamated company on qualifying amalgamation), is defined in paragraphs (a) and (b) and sections [EE 21 to EE 24](#DLM254936) (which relate to depreciation)
 
+**adjusted value** is defined in [section DB 37](#DLM250872) (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
+
 **adverse event deposit** is defined in section [EH 64](#DLM256949) (Other definitions)
 
 **adverse event income equalisation account** is defined in section [EH 64](#DLM256949) (Other definitions)
@@ -62512,6 +62535,8 @@ where—
 </details>
 
 **diminishing value equivalent** is defined in section [EC 34(4)](#DLM254272) (General rule) for the purposes of that section
+
+**diminishing value equivalent method** is defined in [section DB 37](#DLM250872) (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
 
 **diminishing value method**, for depreciation, is defined in section [EE 58](#DLM255582) (Other definitions)
 
@@ -66909,6 +66934,8 @@ short-term agreement for the sale and purchase of property or services means an 
   - (iii) a primary producer board or marketing board established by an Act; and
 - (b) in sections [HF 1](#DLM263935) (Profits of mutual associations in respect of transactions with members) and [OC 3](#DLM276580) (Statutory producer boards), and in the definition of **special corporate entity**, does not include a body that derives only exempt income
 
+**straight-line equivalent method** is defined in [section DB 37](#DLM250872) (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the purposes of that section
+
 **straight-line method**, for depreciation, is defined in section [EE 58](#DLM255582) (Other definitions)
 
 **straight-line rate** is defined in section [EE 58](#DLM255582) (Other definitions)
@@ -67536,6 +67563,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - Section OB 1 **accommodation**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 844(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **actuarially determined**: inserted (with effect on 1 April 2006), on 6 October 2009, by [section 844(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **adjusted value**: inserted (with effect on 1 October 2005), on 28 March 2024, by [section 177(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) (and see [section 177(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 **air transport to New Zealand**: inserted (with effect on 1 April 2005), on 23 March 2020, by [section 259](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217913) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section OB 1 **allowable rebates** paragraph (a): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 182(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - allowable rebates: paragraph (a) of this definition was amended, as from 1 July 2007, by [section 49(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408182) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting “of money) and excluding tax credits allowed under subpart KJ (KiwiSaver scheme and complying superannuation fund tax credits)” for “of money)”.
@@ -67574,6 +67602,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **debt security**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **dependent child** paragraph (da): inserted, on 24 August 2010 (applying for the 2005–06 and later income years and only for the purpose of validating payments of credits of tax made under subpart KD of the Income Tax Act 2004 made in relation to any of those income years), by [section 6(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170217) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section OB 1 **derivative instrument**: inserted (with effect on 1 April 2007), on 6 October 2009, by [section 844(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **diminishing value equivalent method**: inserted (with effect on 1 October 2005), on 28 March 2024, by [section 177(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) (and see [section 177(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 **elected period**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by [section 3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11).
 - eligible period: paragraph (d) of this definition was amended, as from 1 April 2005, by [section 11(3)](52-taxation-working-for-families-act-2004.md#DLM299552) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting “day; and” for “day”.
@@ -67800,6 +67829,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **spouse**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(54)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **stapled**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(30)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **stapled debt security**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(30)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 **straight-line equivalent method**: inserted (with effect on 1 October 2005), on 28 March 2024, by [section 177(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) (and see [section 177(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section OB 1 **superannuation scheme** paragraph (a)(ib): repealed, on 19 December 2007, by [section 12(10)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107163) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 - Section OB 1 **superannuation scheme** paragraph (a)(iv): amended (with effect on 1 April 2005), on 27 February 2014, by [section 142](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747979) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -83362,6 +83392,8 @@ This is a consolidation of the Income Tax Act 2004 that incorporates all the ame
 This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 ### 3 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 176](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS927529), [177](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928787)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [section 221](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749974)
 
