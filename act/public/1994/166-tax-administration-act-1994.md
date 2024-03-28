@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2024
+**Version as at:** 28 March 2024
 
 **Assent:** 20 December 1994
 
@@ -188,7 +188,7 @@ as the context requires
 - (b) a late payment penalty; or
 - (c) a shortfall penalty; or
 - (cb) a promoter penalty; or
-- (cc) a penalty under [section 142H](#DLM7328820), [142I](#DLM7328821), 142J, or 142K; or
+- (cc) a penalty under [section 142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
 - (cd) a penalty under [section 141EE](#LMS676092); or
 - (d) a non-electronic filing penalty; or
 - (e) a civil penalty under [section 215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the KiwiSaver Act 2006
@@ -462,7 +462,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **incremental late payment penalty** means a late payment penalty imposed under [section 139B(2)(b)](#DLM356138)
 
-**individual**, for a person, is defined in [section 22D(1)](#LMS191588) of the Tax Administration Act 1994 for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [38](#DLM351171), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), and the definitions of **final account**, **pre-populated account**, **tax return**, and **taxpayer’s tax position**
+**individual**, for a person, is defined in [section 22D(1)](#LMS191588) of the Tax Administration Act 1994 for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 4A](#DLM350116), [22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), and the definitions of **final account**, **pre-populated account**, **tax return**, and **taxpayer’s tax position**
 
 **inflation-indexed instrument** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -713,7 +713,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **public services** is defined in [section 18E(5)](#LMS181144) for the purposes of that section and [sections 16B](#DLM350193) and [18F](#LMS181148)
 
-**qualifying individual** is defined in [section 22D(2)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 4A](#DLM350116), [22](#DLM350462), and [120C](#DLM354996), in the definition of **date interest starts**, paragraph (a), and [schedule 8](#LMS198013)
+**qualifying individual** is defined in [section 22D(2)](#LMS191588) for the purposes of [Part 3](#DLM350180), [subpart 3B](#LMS191574), [sections 22](#DLM350462), [38](#DLM351171), [89C](#DLM353145), and [120C](#DLM354996), in the definition of **date interest starts**, paragraph (a), and [schedule 8](#LMS198013)
 
 **ratio instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -1069,7 +1069,8 @@ under the tax law
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **civil penalty** paragraph (cc): inserted, on 1 July 2017, by [section 9(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) **civil penalty** paragraph (cc): amended, on 1 April 2023, by [section 162(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749896) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by [section 129(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by [section 129(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **civil penalty** paragraph (cd): inserted, on 30 March 2022, by [section 180(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) **civil penalty** paragraph (d): replaced, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **civil penalty** paragraph (e): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -1213,6 +1214,7 @@ under the tax law
 - Section 3(1) **incremental late payment penalty**: amended, on 19 December 2007, by [section 188(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **incremental tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(27)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **individual**: inserted, on 1 April 2019, by [section 5(27)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **individual**: amended (with effect on 1 April 2019), on 28 March 2024, by [section 129(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 151(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **inform**: inserted, on 2 June 2016, by [section 76(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **information**: inserted, on 1 July 2017, by [section 9(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1338,6 +1340,7 @@ under the tax law
 - Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **public services**: inserted, on 18 March 2019, by [section 5(49)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **qualifying individual**: inserted, on 1 April 2019, by [section 5(50)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **qualifying individual**: amended (with effect on 1 April 2019), on 28 March 2024, by [section 129(8)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **qualifying person**: repealed, on 31 August 2017, by [section 299(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **qualifying resident foreign trustee**: repealed, on 21 February 2017, by [section 9(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **qualifying tax in dispute**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(48)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -4479,7 +4482,7 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (m) the financial position of the foreign trust; and
 - (n) adjusted net income under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
-and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
+and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), or (for paragraph (lf)) the calendar year, to which they relate.
 
 (2BA) A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
 
@@ -4625,6 +4628,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(m): amended, on 14 May 2016, by [section 77(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(n): inserted, on 14 May 2016, by [section 77(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)(n): amended (with effect on 1 January 2024), on 28 March 2024, by [section 130](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936792) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA)(a): amended, on 26 June 2019, by [section 92(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137014) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -4865,7 +4869,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Meaning of individual**
 
-(1) For the purposes of this subpart and [sections 22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [38](#DLM351171), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [142AC](#LMS337552), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), **individual**—
+(1) For the purposes of this subpart and [sections 4A](#DLM350116), [22](#DLM350462), [33](#DLM351027), [37](#DLM351161), [42C](#DLM7212423), [89D](#DLM353160), [92](#DLM354189), [106](#DLM354673), [110](#DLM354929), [142AC](#LMS337552), [143](#DLM356684), and [227G](#LMS197994), and [schedule 8](#LMS198013), **individual**—
 
 - (a) means a natural person; and
 - (b) includes a natural person who is non-resident, other than a person whose only income for the corresponding income year is non-residents’ foreign-sourced income; and
@@ -4873,7 +4877,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 **Meaning of qualifying individual**
 
-(2) For the purposes of this subpart and [sections 4A](#DLM350116), [22](#DLM350462), and [120C](#DLM354996), definition of **date interest starts**, paragraph (a), and [schedule 8](#LMS198013), **qualifying individual** means—
+(2) For the purposes of this subpart and [sections 22](#DLM350462), [38](#DLM351171), [89C](#DLM353145), and [120C](#DLM354996), definition of **date interest starts**, paragraph (a), and [schedule 8](#LMS198013), **qualifying individual** means—
 
 - (a) an individual who derives only reportable income for an income year; and
 - (b) has no other income information that must be provided to the Commissioner under this subpart for the income year.
@@ -4916,7 +4920,9 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 22D: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22D(1): amended (with effect on 1 April 2019), on 28 March 2024, by [section 131(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS925518) (and see [section 131(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS925518) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22D(1): amended, on 1 April 2020, by [section 197(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) (and see [section 197(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260403) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22D(2): amended (with effect on 1 April 2019), on 28 March 2024, by [section 131(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS925518) (and see [section 131(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS925518) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 22D(3)(a)(iiib): inserted (with effect on 1 April 2021), on 30 March 2022, by [section 188(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)(a)(iiic): inserted (with effect on 1 April 2021), on 30 March 2022, by [section 188(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 22D(3)(a)(iiid): inserted (with effect on 1 April 2021), on 30 March 2022, by [section 188(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -5059,7 +5065,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (4) The adjustment, correction, or confirmation is due to be made by—
 
-- (a) 7 July in the following tax year, as set out in [section 37(1)](#DLM351161):
+- (a) the date set out in [section 37(1)](#DLM351161):
 - (b) for an individual who has, under [section 37(3) to (5)](#DLM351161), an extension of time to file a return of income, by the later date in the next tax year.
 
 <details><summary>Amendment history</summary>
@@ -5067,6 +5073,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22H: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22H(2): amended (with effect on 1 April 2019), on 23 March 2020, by [section 198(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275104) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 22H(4): amended (with effect on 1 April 2019), on 23 March 2020, by [section 198(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275104) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 22H(4)(a): replaced (with effect on 1 April 2019), on 28 March 2024, by [section 132(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924716) (and see [section 132(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924716) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -7379,7 +7386,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 
 #### 32E Applications for RWT-exempt status
 
-(1A) A person who is registered as a charitable trust under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is treated as having RWT-exempt status for the duration of the registration.
+(1A) A person who is registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is treated as having RWT-exempt status for the duration of the registration.
 
 (1) A person listed in subsection (2) may apply to the Commissioner for RWT-exempt status.
 
@@ -7424,6 +7431,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32E heading: amended, on 1 April 2020, by [section 293(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(1A): inserted, on 1 April 2020, by [section 98](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS176349) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 32E(1A): amended (with effect on 1 April 2020), on 28 March 2024, by [section 134](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844386) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 32E(1A): amended, on 1 April 2020, by [section 202](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS227032) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 32E(1): amended, on 1 April 2020, by [section 293(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)(d): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -8174,11 +8182,11 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 
 #### 38 Returns to annual balance date
 
-(1) Instead of furnishing a tax year return under [section 33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than an individual referred to in subsection (1C)) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
+(1) Instead of furnishing a tax year return under [section 33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
 
 (1B) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must not make an election under subsection (1).
 
-(1C) The person is an individual whose final account for the tax year is treated under [section 22I(1)(b)](#LMS191595) as an assessment under [section 92](#DLM354189).
+(1C) Subsection (1) does not apply to a qualifying individual whose final account for the tax year is treated under [section 22I(1)(b)](#LMS191595) as an assessment.
 
 (2) *\[Repealed\]*
 
@@ -8189,9 +8197,9 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 <details><summary>Amendment history</summary>
 
 - Section 38(1): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 38(1): amended, on 1 April 2019, by [section 37(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55360) (and see [section 37(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55360) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 38(1): amended (with effect on 1 April 2019), on 28 March 2024, by [section 135(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924745) (and see [section 135(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924745) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 38(1B): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 38(1C): inserted, on 1 April 2019, by [section 37(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55360) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 38(1C): replaced (with effect on 1 April 2019), on 28 March 2024, by [section 135(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924745) (and see [section 135(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS924745) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 38(2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 38(3): amended, on 2 June 2016, by [section 109](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516157) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
@@ -9548,7 +9556,8 @@ that person shall disclose to the Commissioner in the prescribed form and within
 (3) A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
 - (a) the trustee is excluded from the requirement to make a return by [section 43B](#DLM6661704):
-- (b) the trust is a foreign exemption trust:
+- (b) the trust is a foreign trust:
+- (bb) the trust is a foreign exemption trust:
 - (c) the trustees of the trust are incorporated as a board under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
 - (d) the trust is a charitable trust registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (e) the trustee is eligible under [section HF 2](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority:
@@ -9582,8 +9591,9 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59BA(2)(db): inserted, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(3): replaced, on 30 March 2021, by [section 162(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(3)(a): amended (with effect on 1 April 2021), on 31 March 2023, by [section 175(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) (and see [section 175(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section 59BA(3)(b): replaced, on 31 March 2022, by [section 194(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 59BA(3)(b): amended (with effect on 1 April 2021), on 31 March 2023, by [section 175(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) (and see [section 175(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749910) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 59BA(3)(b): replaced (with effect on 1 April 2023), on 28 March 2024, by [section 137(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) (and see [section 137(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 59BA(3)(b): replaced (with effect on 1 April 2021), on 28 March 2024, by [section 137(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) (and see [section 137(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 59BA(3)(bb): inserted (with effect on 1 April 2023), on 28 March 2024, by [section 137(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) (and see [section 137(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935169) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 59BA(5): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
@@ -10373,7 +10383,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 69B Annual Maori authority credit account return required by Maori authority
 
-(1) A Maori authority must, no later than the time allowed by [section 37](#DLM351161) for furnishing a return of income for a tax year, furnish to the Commissioner an annual Maori authority credit account return in the prescribed form for the tax year.
+(1) Subject to subsection (3), a Maori authority must, no later than the time allowed by [section 37](#DLM351161) for furnishing a return of income for a tax year, furnish to the Commissioner an annual Maori authority credit account return in the prescribed form for the tax year.
 
 (2) The annual Maori authority credit account return must show—
 
@@ -10383,15 +10393,19 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - (d) the amount of any Maori authority distribution penalty tax payable for the tax year:
 - (e) such further information as the Commissioner may prescribe or require.
 
+(3) Subsection (1) does not apply to a Maori authority that is a member of a consolidated imputation group if the ICA for the Maori authority has a nil balance at all times during the relevant tax year.
+
 <details><summary>Amendment history</summary>
 
 - Section 69B: inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 100(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186716) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 69B(1): amended (with effect on 1 April 2020), on 28 March 2024, by [section 138(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS881991) (and see [section 138(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS881991) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 69B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 69B(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69B(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69B(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69B(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 69B(3): inserted (with effect on 1 April 2020), on 28 March 2024, by [section 138(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS881991) (and see [section 138(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS881991) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -10771,12 +10785,13 @@ A taxpayer who has not provided their investment income payer with their tax fil
 
 #### 79 Other annual returns
 
-In addition to the returns required by [sections 33](#DLM351027) and [41 to 44](#DLM351186), every person, whether a taxpayer or not, shall make to the Commissioner such annual returns as may be prescribed for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+In addition to the returns required by [sections 33](#DLM351027), [41 to 44](#DLM351186), and [59BA](#LMS437234), every person, whether a taxpayer or not, shall make to the Commissioner such annual returns as may be prescribed for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 1976 No 65 s 13
 
 <details><summary>Amendment history</summary>
 
+- Section 79: amended (with effect on 7 December 2020), on 28 March 2024, by [section 141(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844392) (and see [section 141(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844392) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 79: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -10785,12 +10800,13 @@ In addition to the returns required by [sections 33](#DLM351027) and [41 to 44](
 
 #### 80 Commissioner may require other returns to be made
 
-In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#DLM351186), [63](#DLM351816), and [79](#DLM352122), every person, whether a taxpayer or not, shall, as and when required by the Commissioner, make such further or other returns as the Commissioner requires for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#DLM351186), [59BA](#LMS437234), [63](#DLM351816), and [79](#DLM352122), every person, whether a taxpayer or not, shall, as and when required by the Commissioner, make such further or other returns as the Commissioner requires for the purposes of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 1976 No 65 s 14
 
 <details><summary>Amendment history</summary>
 
+- Section 80: amended (with effect on 7 December 2020), on 28 March 2024, by [section 142(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844393) (and see [section 142(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844393) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 80: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -13919,17 +13935,20 @@ This subsection is overridden by subsection (4).
 
 #### 91AAS Declaration of emergency event for purposes of family scheme income
 
-(1) The Commissioner may determine that an event is an emergency event, for the purposes of [section MB 13(2)(r)(i)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, if the event meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(1) The Commissioner may determine that an event is an emergency event, for the purposes of [section MB 13(2)(r)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, if the event meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
 
-(2) The determination must set a period relating to the event, for the purposes of [section MB 13(2)(r)(ii)](../2007/97-income-tax-act-2007.md#DLM3661999) of the Income Tax Act 2007, equal to or less than 12 months and beginning on the day of the event.
+(2) The determination must set a period relating to the event that begins on the day of the event.
 
-(3) The determination may provide for the extension, limitation, variation, cancellation, or repeal of an earlier determination, except that the total period relating to an event may not exceed 12 months.
+(3) The determination may provide for the extension, limitation, variation, cancellation, or repeal of an earlier determination.
 
 (4) As soon as possible after issuing or changing a determination under this section, the Commissioner must publish the new or changed determination in a publication chosen by the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAS: inserted (with effect on 1 April 2011), on 24 May 2011, by [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section 91AAS(1): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 91AAS(2): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 91AAS(3): amended (with effect on 1 September 2023), on 28 March 2024, by [section 144(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS926788) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -17540,7 +17559,7 @@ Except where a tax law provides otherwise, interest payable by a taxpayer to the
 
 (1) This section applies if, for a tax year and a provisional taxpayer (the **person**),—
 
-- (a) [section 120KE](#DLM355315) does not apply for the person for the tax year (*for example*: a person does not make a required payment, so section 120KE does not apply); and
+- (a) [section 120KE](#DLM355315) does not apply for the person for the tax year; and
 - (b) the person is an interest concession provisional taxpayer; and
 - (c) the provisional tax associates of the person that are liable to pay provisional tax—
   - (i) are interest concession provisional taxpayers:
@@ -17578,6 +17597,7 @@ Except where a tax law provides otherwise, interest payable by a taxpayer to the
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KBB heading: amended, on 30 March 2021, by [section 170](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS429908) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 120KBB(1)(a): amended (with effect on 30 March 2022), on 28 March 2024, by [section 150(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844396) (and see [section 150(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844396) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 120KBB(1)(c): replaced (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) (and see [section 80(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -22166,7 +22186,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 
 - (a) provide false or misleading information to the reporting platform operator about either themselves or another person or entity:
 - (b) do not provide information to the reporting platform operator about either themselves or another person or entity within a reasonable time after having received a request for the information:
-- (c) do not provide information that they are required to provide to the reporting platform operator as a seller operating on the digital platform under—
+- (c) do not provide information that the reporting platform operator requires them to provide to enable the reporting platform operator to meet its obligations as an operator on the digital platform under—
   - (i) the model reporting standard for digital platforms:
   - (ii) the extended model reporting standard for digital platforms.
 
@@ -22178,6 +22198,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 <details><summary>Amendment history</summary>
 
 - Section 142K: inserted, on 1 January 2024, by [section 201](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749943) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 142K(2)(c): amended (with effect on 1 January 2024), on 28 March 2024, by [section 156](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938491) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -27159,20 +27180,24 @@ This section and any unexpired regulations made under this section expire and ar
 
 #### 227F Transitional provisions related to information disclosures
 
-(1) [Subpart 3A](#LMS179474), [sections 16 to 17K](#DLM350182) are sections 16 to 19, 21 and 21BA of the Tax Administration Act 1994 in rewritten form and are intended to have the same effect. Subsection (3) overrides this subsection.
+(1) [Sections 16 to 17K](#DLM350182) are [sections 16 to 19](#DLM350182), [21](#DLM350437), and [21BA](#LMS57670) of this Act, as they read on 17 March 2019, in rewritten form and are intended to have the same effect. Subsection (3) overrides this subsection.
 
-(2) Unless a limit in subsection (3) applies, in circumstances where the meaning of a taxation law that comes into force at the commencement of this Act (the **new law**) is unclear or gives rise to absurdity,—
+(2) Unless a limit in subsection (3) applies, in circumstances where the meaning of a taxation law that comes into force on 18 March 2019 (the **new law**) is unclear or gives rise to absurdity,—
 
-- (a) the wording of a taxation law that is replaced in part by [section 13C](#DLM350168) of this Act and that corresponds to a new law (the **old law**) must be used to determine the correct meaning of the new law; and
+- (a) the wording of a taxation law that is replaced in part by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 and that corresponds to a new law (the **old law**) must be used to determine the correct meaning of the new law; and
 - (b) it can be assumed that a corresponding old law provision exists for each new law provision.
 
-(3) Subsections (1) and (2) do not apply in the case of a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+(3) Subsections (1) and (2) do not apply in the case of a new law that is amended after 18 March 2019, with effect from the date on which the amendment comes into force.
 
 (4) For the avoidance of doubt, in relation to permitted disclosures under [schedule 7](#LMS185719), the authorisation of a specific disclosure under an exception set out in the schedule does not affect the general rule that confidentiality, as set out in [section 18](#DLM350412), applies only to sensitive revenue information.
 
 <details><summary>Amendment history</summary>
 
 - Section 227F: inserted, on 18 March 2019, by [section 106](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55452) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 227F(1): replaced (with effect on 18 March 2019), on 28 March 2024, by [section 159(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933621) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 227F(2): amended (with effect on 18 March 2019), on 28 March 2024, by [section 159(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933621) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 227F(2)(a): amended (with effect on 18 March 2019), on 28 March 2024, by [section 159(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933621) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 227F(3): amended (with effect on 18 March 2019), on 28 March 2024, by [section 159(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS933621) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -30297,6 +30322,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 3](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844404)
 
 Business Payment Practices Act Repeal Act 2024 (2024 No 8): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md)
 
