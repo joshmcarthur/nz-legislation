@@ -10,9 +10,9 @@ gazetted: "2018-11-12"
 
 # Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2023-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/223/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2023
+**Version as at:** 28 March 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -495,11 +495,12 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 
 </details>
 
-- (32B.) The inquiry is to present the recommendations required by clause 32, and any recommendations under clause 32A, in writing to the appropriate Minister by 30 November 2023.
+- (32B.) The inquiry is to present the recommendations required by clause 32, and any recommendations under clause 32A, in writing to the appropriate Minister by 30 May 2024.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 32B: inserted, on 15 June 2023, by [clause 6(2)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+- Schedule clause 32B: amended, on 28 March 2024, by [clause 4(1)](../2024/23-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS944725) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2024 (SL 2024/23).
 
 </details>
 
@@ -578,22 +579,23 @@ The [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care)
 
 </details>
 
-- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 28 March 2024. The process for tabling the final report will follow the process provided in [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Act. Once tabled in the House of Representatives, the final report may also be published on the inquiry’s website.
+- (39.) The inquiry is to issue its final report, in writing and containing its final findings and recommendations on the matters in clauses 31 and 32, to the Governor-General by 26 June 2024. The process for tabling the final report will follow the process provided in [section 12](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566145) of the Act. Once tabled in the House of Representatives, the final report may also be published on the inquiry’s website.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 39: amended, on 15 June 2023, by [clause 6(4)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+- Schedule clause 39: amended, on 28 March 2024, by [clause 4(2)](../2024/23-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS944725) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2024 (SL 2024/23).
 - Schedule clause 39: amended, on 5 August 2021, by [clause 5(16)(b)](../2021/179-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS511791) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2021 (LI 2021/179).
 
 </details>
 
-- (39A.) If any of the inquiry’s recommendations under clauses 32 and 32A made to the appropriate Minister by 30 November 2023 (*see* clause 32B) differ from the inquiry’s recommendations on those matters made in its final report to the Governor-General, the inquiry must ensure that the final report includes—
+- (39A.) If any of the inquiry’s recommendations under clauses 32 and 32A made to the appropriate Minister by 30 May 2024 (*see* clause 32B) differ from the inquiry’s recommendations on those matters made in its final report to the Governor-General, the inquiry must ensure that the final report includes—
   - (a) an explanation of the changes made to the recommendations; and
   - (b) the reasons for the changes.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 39A: inserted, on 15 June 2023, by [clause 6(5)](../2023/141-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS851394) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2023 (SL 2023/141).
+- Schedule clause 39A: amended, on 28 March 2024, by [clause 4(1)](../2024/23-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS944725) of the Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2024 (SL 2024/23).
 
 </details>
 
@@ -666,6 +668,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order 2024](../2024/23-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS944718) (SL 2024/23)
 
 [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Amendment Order (No 2) 2023](../2023/250-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md#LMS891698) (SL 2023/250)
 
