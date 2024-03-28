@@ -9,9 +9,9 @@ assent: "2022-03-30"
 
 # Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 28 March 2024
 
 **Assent:** 30 March 2022
 
@@ -1649,10 +1649,16 @@ In [section BC 5](../2007/97-income-tax-act-2007.md#DLM1512344), list of defined
 >
 > bright-line acquisition date, dispose, disallowed residential property, Maori authority, residential land, trust, trustee
 
-(2) Subsection (1) applies to a person’s disposal of residential land, if the person acquires an estate or interest in the land on or after 27 March 2021. However, subsection (1) does not apply if the person makes an offer for the acquisition of the land, on or before 23 March 2021, that is irrevocable before 27 March 2021 and the person acquires an estate or interest in the land on or after 27 March 2021 as a result of that offer. Further, subsection (1) does not apply to—
+(2) Section CB 6A, as inserted by subsection (1), applies to a person’s disposal of residential land, if the person acquires an estate or interest in the land on or after 27 March 2021. However, section CB 6A, as inserted by subsection (1), does not apply if the person makes an offer for the acquisition of the land, on or before 23 March 2021, that is irrevocable before 27 March 2021 and the person acquires an estate or interest in the land on or after 27 March 2021 as a result of that offer. Further, section CB 6A, as inserted by subsection (1), does not apply to—
 
 - (a) a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 27 March 2021:
 - (b) a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 27 March 2021 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2): amended (with effect on 1 April 2022), on 28 March 2024, by [section 182](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938960) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS566690"></a>
 
@@ -4987,7 +4993,13 @@ Replace [section 183ABAB(4)](../1994/166-tax-administration-act-1994.md#LMS33509
 - (a) replace “terminal tax” with “residual income tax”:
 - (b) replace “2020–21 tax year” with “affected tax year”.
 
-(8) Subsections (1)(b), (2), (3), (5), (6), and (7) apply for the 2020–21 and 2021–22 tax years.
+(8) Subsections (1)(b), (2), (3), (5), (6), and (7)(b) apply for the 2020–21 and 2021–22 tax years.
+
+<details><summary>Amendment history</summary>
+
+- Section 227(8): amended (with effect on 30 March 2022), on 28 March 2024, by [section 183](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938972) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS544253"></a>
 
@@ -5609,5 +5621,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 182](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938960), [183](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS938972)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [sections 215–220](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749965)
