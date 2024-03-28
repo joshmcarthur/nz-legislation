@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 28 March 2024
 
 **Assent:** 18 December 1991
 
@@ -3016,7 +3016,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 - (a) the Commissioner is of the opinion that information provided by a person is fraudulent or wilfully misleading; or
 - (b) the Commissioner is of the opinion that information provided by a person does not mention income that is of a particular nature, or that was derived from a particular source, and in respect of which information is required to be provided; or
-- (c) an assessment is made under [subpart 4](#DLM254798) of Part 5A (which relates to victims of sex offences).
+- (c) an amended assessment is required to give effect to a decision, determination, or exemption made under [Part 5A](#DLM254712) (which relates to exemptions for hospital patients, persons suffering from long-term periods of illness, prisoners, persons under 16 years, and victims of sex offences).
 
 (3) An exception also applies if—
 
@@ -3036,6 +3036,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 - Section 87A: inserted, on 26 October 2021, by [section 20](../2021/6-child-support-amendment-act-2021.md#LMS301943) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 87A(1)(a): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 87A(2)(c): replaced (with effect on 26 October 2021), on 28 March 2024, by [section 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 87A(3)(c): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 87A(3)(f): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 87A(3)(g): inserted (with effect on 26 October 2021), on 30 March 2022, by [section 238(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -11230,6 +11231,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [section 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419)
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825291)
 
