@@ -9,7 +9,7 @@ assent: "2024-03-28"
 
 # Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/11/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/11/en/2024-03-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 28 March 2024
 
@@ -4085,11 +4085,17 @@ In [section 227(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial
 
 #### 184 Amendments to Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[Sections 185 to 200](#LMS928645) amend the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642).
+[Sections 185 to 201](#LMS928645) amend the [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642).
 
 2024-03-31
 
 [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749642)
+
+<details><summary>Amendment history</summary>
+
+- Section 184: editorial change made by the PCO, on 16 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS928645"></a>
 
