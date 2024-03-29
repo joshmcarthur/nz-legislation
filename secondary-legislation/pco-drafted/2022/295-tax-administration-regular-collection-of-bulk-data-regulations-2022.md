@@ -10,7 +10,9 @@ gazetted: "2022-11-17"
 
 # Tax Administration (Regular Collection of Bulk Data) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/295/en/2022-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/295-tax-administration-regular-collection-of-bulk-data-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/295/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 March 2024
 
 Cindy Kiro, Governor-General
 
@@ -18,7 +20,13 @@ Cindy Kiro, Governor-General
 
 At Wellington this 14th day of November 2022
 
-Present:<br> Her Excellency the Governor-General in Council
+Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Inland Revenue Department.
 
 These regulations are made under [section 17L(2)](../../../act/public/1994/166-tax-administration-act-1994.md#LMS181112) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)—
 
@@ -198,10 +206,13 @@ A payment service provider must provide the information using a secure electroni
 
 #### 13 Defences in any proceedings relating to failure to comply with this order
 
-If a payment service provider proves that they took all reasonable steps to provide correct and complete information required by these regulations to the Commissioner,—
+<details><summary>Amendment history</summary>
 
-- (a) they have a defence in any criminal proceedings relating to a failure to provide information or complete information under these regulations; and
-- (b) no penalty may be imposed in relation to the failure to provide information or complete information under these regulations.
+- Regulation 13: revoked, on 29 March 2024, by [section 202(2)](../../../act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS911689) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS774151"></a>
 
@@ -227,36 +238,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS774155"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, enable the collection of merchant sales information from payment service providers under [section 17L](../../../act/public/1994/166-tax-administration-act-1994.md#LMS181112) of the Tax Administration Act 1994.
-
-*[Regulation 4](#LMS774139)* (interpretation) defines terms used in the regulations. Key terms include merchant, payment, and payment service provider.
-
-*[Regulation 5](#LMS774140) and [Schedule 1](#LMS774154)* relate to transitional, savings, and related provisions.
-
-*[Regulation 6](#LMS774141)* enables the bulk collection, in the form of datasets, of the information referred to in *[regulation 8](#LMS774143)* by the Commissioner of Inland Revenue (the **Commissioner**) from payment service providers on a regular and continuing basis.
-
-*[Regulation 7](#LMS774142)* sets out the obligations of the Commissioner to payment service providers and others.
-
-*[Regulation 9](#LMS774144)* sets out rules about frequency of reporting by payment service providers to the Commissioner.
-
-*[Regulation 10](#LMS774145)* describes the form in which information is to be provided.
-
-*[Regulation 11](#LMS774146)* sets out rules about the reporting method to be used.
-
-*[Regulation 12](#LMS774149)* allows the Commissioner to grant exemptions from the requirement for payment service providers to provide information in certain circumstances.
-
-*[Regulation 13](#LMS774150)* provides defences available to payment service providers in criminal proceedings if they take all reasonable steps to provide correct and complete information required by these regulations.
-
-*[Regulation 14](#LMS774151)* requires the Commissioner to take certain preliminary steps before deciding whether criminal proceedings should be brought for a failure to comply with these regulations.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 November 2022.
 
-These regulations are administered by the Inland Revenue Department.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Tax Administration (Regular Collection of Bulk Data) Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [section 202(2)](../../../act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS911689)
