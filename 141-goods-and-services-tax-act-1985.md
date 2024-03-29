@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2024
+**Version as at:** 29 March 2024
 
 **Assent:** 3 December 1985
 
@@ -2022,14 +2022,14 @@ amounts received from residents − prizes paid to residents.
 
 (15B) For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
 
-(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, or [section 20(3JC)](#DLM83479) applies, the value of the supply is determined as if the consideration for the supply did not include—
+(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, or [section 20(3JC)](#DLM83479) applies, the value of the supply is determined as if the consideration for the supply did not include—
 
 - (a) the amount of the consideration for the supply that represents salary or wages paid to an employee of—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007; and
+  - (ii) a company that is in a wholly-owned group with the non-resident under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (b) the amount of the consideration for the supply that represents interest incurred by—
   - (i) the non-resident:
-  - (ii) a company that is in a wholly-owned group with the non-resident under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007.
+  - (ii) a company that is in a wholly-owned group with the non-resident under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 (16) *\[Repealed\]*
 
@@ -2116,9 +2116,12 @@ amounts received from residents − prizes paid to residents.
 - Section 10(15A): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by [section 148(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(15C): amended, on 29 March 2024, by [section 163](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844407) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C): amended, on 1 October 2016, by [section 57(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(a)(ii): amended, on 29 March 2024, by [section 163](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844407) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(b)(ii): amended, on 29 March 2024, by [section 163](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844407) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 10(15C)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(16): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(16A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 89(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70883) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -2462,7 +2465,7 @@ amounts received from residents − prizes paid to residents.
 - (q) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a registered person who makes supplies of goods and services such that taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (r) make up not less than 75% of the total value of the supplies in respect of—
   - (i) a 12-month period that includes the taxable period; or
   - (ii) a period acceptable to the Commissioner; or
-- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a person who is a member of a group of companies for the purposes of [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 and—
+- (r) the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under [section 20F](#DLM83894), to a person who is a member of a group of companies under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and—
   - (i) the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
@@ -2538,6 +2541,7 @@ amounts received from residents − prizes paid to residents.
 - Section 11A(1)(p): amended, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(q): added, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(r): added, on 1 January 2005, by [section 149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(r): amended, on 29 March 2024, by [section 164](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844408) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 11A(1)(r): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11A(1)(r)(ii): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 191(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -9129,7 +9133,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 165–168](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844409)
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 163–168](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844407)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
