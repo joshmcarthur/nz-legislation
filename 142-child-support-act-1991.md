@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2024
+**Version as at:** 29 March 2024
 
 **Assent:** 18 December 1991
 
@@ -10658,6 +10658,28 @@ The amendment to [section 152B](#DLM6439592) made by [section 241](../2022/10-ta
 
 </details>
 
+<a id="LMS952136"></a>
+
+## Part 8 Provisions relating to Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 29 March 2024, by [section 174](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844420) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS952135"></a>
+
+#### 33 Amendment to section 87A (Four-year time bar for amendment of certain assessments)
+
+The amendment to [section 87A](#LMS580782) made by [section 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 applies in respect of all child support years, whether ending before, on, or after 26 October 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: inserted, on 29 March 2024, by [section 174](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844420) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM6439599"></a>
 
 ## Schedule 2 Care cost percentage
@@ -11232,7 +11254,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [section 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419)
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 173](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844419), [174](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844420)
 
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 1](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825291)
 
@@ -11330,7 +11352,7 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 
 [Child Support Amendment Act 2001](../2001/90-child-support-amendment-act-2001.md#DLM119901) (2001 No 90)
 
-Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [sections 258(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874), [260(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116876), [261(1)–(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877), [262(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116878), [263(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116879)
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): [sections 258(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116874), [260(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116876), [261(1)–(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877), [262(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116878)
 
 New Zealand Superannuation Act 2001 (2001 No 84): [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875)
 
