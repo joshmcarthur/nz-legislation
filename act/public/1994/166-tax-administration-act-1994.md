@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2024
+**Version as at:** 29 March 2024
 
 **Assent:** 20 December 1994
 
@@ -188,6 +188,7 @@ as the context requires
 - (b) a late payment penalty; or
 - (c) a shortfall penalty; or
 - (cb) a promoter penalty; or
+- (cbb) a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), or [139AC](#LMS835665); or
 - (cc) a penalty under [section 142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
 - (cd) a penalty under [section 141EE](#LMS676092); or
 - (d) a non-electronic filing penalty; or
@@ -1068,6 +1069,7 @@ under the tax law
 - Section 3(1) **civil penalty**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) **civil penalty** paragraph (cbb): inserted, on 29 March 2024, by [section 129(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **civil penalty** paragraph (cc): inserted, on 1 July 2017, by [section 9(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 January 2024), on 28 March 2024, by [section 129(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3(1) **civil penalty** paragraph (cc): amended (with effect on 1 April 2023), on 28 March 2024, by [section 129(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844385) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -12147,8 +12149,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (ka) the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under [section 42B](#DLM3632508), and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 - (l) the assessment results from an amendment made under [section 22G(6)](#LMS191593); or
 - (lbaa) the Commissioner is making an amendment before finalising the account of a qualifying individual under [section 22H](#LMS191594); or
-- (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
-- (lbab) the assessment is of a penalty under [section 142J](#LMS935422) or [142K](#LMS935443); or
+- (lba) the assessment is of a penalty under [section 139AAB](#LMS952001), [139AB](#LMS57676), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443); or
+- (lbab) *\[Repealed\]*
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
 - (lbb) the assessment extinguishes all or part of a taxpayer’s excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007 in accordance with [section 177C(5BA)](#DLM358357); or
 - (m) the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
@@ -12169,8 +12171,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(ka): inserted, on 1 April 2011, by [section 152](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425828) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89C(l): replaced, on 1 April 2019, by [section 51](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55371) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89C(lbaa): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 211](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275146) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 89C(lbab): inserted, on 1 January 2024, by [section 188(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 89C(lba): replaced, on 29 March 2024, by [section 143(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936444) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 89C(lbab): repealed, on 29 March 2024, by [section 143(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936444) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(lbb): inserted, on 1 April 2023, by [section 188(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749925) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -15981,7 +15983,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 #### 94A Assessment of shortfall penalties
 
-(1) The Commissioner may make or amend an assessment of a civil penalty other than under [section 142H](#DLM7328820) or [142I](#DLM7328821) in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
+(1) The Commissioner may make or amend an assessment of a civil penalty other than under section [139AAB](#LMS952001), [139AB](#LMS57676), [139AC](#LMS835665), [142H](#DLM7328820), [142I](#DLM7328821), [142J](#LMS935422), or [142K](#LMS935443) in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
 
 (2) The Commissioner must assess a shortfall penalty in the same way as the tax to which it relates, but separately from the tax. However, this subsection does not apply to a penalty under [section 141ED](#DLM1191236).
 
@@ -15994,6 +15996,7 @@ The fact that there has been an application for a private ruling or a product ru
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 26 July 1996, by [section 17](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392969) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94A(1): amended, on 29 March 2024, by [section 147(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936445) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 94A(1): amended, on 1 July 2017, by [section 15](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034412) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 94A(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 654(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -16024,6 +16027,48 @@ by the partnership or the other group of persons, as the case may be.
 
 - Section 94B: inserted, on 26 July 1996, by [section 17](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392969) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 94B(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 454 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+
+</details>
+
+<a id="LMS951996"></a>
+
+#### 94BB Assessment of penalty for large multinational group failing to meet country-by-country reporting requirements
+
+(1) The Commissioner may make an assessment for an ultimate owner of a large multinational group of the amount of a penalty under [section 139AAB](#LMS952001) that, in the Commissioner’s opinion, ought to be imposed, and the ultimate owner is liable to pay the penalty assessed.
+
+(2) Despite subsection (1), this section does not apply in so far as the ultimate owner establishes in proceedings challenging the assessment that the assessment is excessive or that the ultimate owner is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94BB: inserted, on 29 March 2024, by [section 148](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936397) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS952055"></a>
+
+#### 94BC Assessment of penalty for member of large multinational group failing to provide information
+
+(1) The Commissioner may make an assessment for a member of a large multinational group of the amount of a penalty under [section 139AB](#LMS57676) that, in the Commissioner’s opinion, ought to be imposed, and the member is liable to pay the penalty assessed.
+
+(2) Despite subsection (1), this section does not apply in so far as the member establishes in proceedings challenging the assessment that the assessment is excessive or that the member is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94BC: inserted, on 29 March 2024, by [section 148](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936397) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS952056"></a>
+
+#### 94BD Assessment of penalty for trustee failing to register, or provide information for, foreign exemption trust
+
+(1) The Commissioner may make an assessment for a trustee of a foreign exemption trust of the amount of a penalty payable under [section 139AC](#LMS835665) that, in the Commissioner’s opinion, ought to be imposed, and the trustee is liable to pay the penalty assessed.
+
+(2) Despite subsection (1), this section does not apply in so far as the trustee establishes in proceedings challenging the assessment that the assessment is excessive or that the trustee is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94BD: inserted, on 29 March 2024, by [section 148](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936397) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -20404,6 +20449,27 @@ The purposes of this Part are—
 - Section 139AA(5): inserted, on 29 March 2018, by [section 353(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(6): inserted, on 1 April 2020, by [section 353(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(7): repealed, on 1 April 2022, by [section 212(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544237) (and see [section 212(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544237) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS952001"></a>
+
+#### 139AAB Penalty for large multinational group failing to meet country-by-country reporting requirements
+
+(1) This section applies when a large multinational group with an ultimate owner that is a New Zealand resident fails to comply with the requirements of [section 78G](#LMS57673).
+
+(2) The ultimate owner is liable to pay a penalty under this section.
+
+(3) The penalty under this section is the amount specified by the Commissioner, which must not exceed $100,000.
+
+(4) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner issues the notice of assessment for the penalty:
+- (b) the date specified by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AAB: inserted, on 29 March 2024, by [section 152(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844398) (and see [section 152(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844398) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -28395,7 +28461,8 @@ This schedule contains the following parts:
 - (b) the New Zealand Police:
 - (c) the Accident Compensation Corporation:
 - (d) Kāinga Ora–Homes and Communities:
-- (e) Callaghan Innovation.
+- (e) Callaghan Innovation:
+- (f) Health New Zealand.
 
 <details><summary>Amendment history</summary>
 
@@ -28406,6 +28473,7 @@ This schedule contains the following parts:
 - Schedule 7 clause 23B(5): repealed, on 30 March 2022, by [section 231(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 7 clause 23B(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Schedule 7 clause 23B(6)(f): inserted, on 29 March 2024, by [section 160](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS863176) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
