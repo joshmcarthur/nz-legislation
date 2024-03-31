@@ -10,9 +10,9 @@ gazetted: "2017-06-08"
 
 # Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2023-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2024-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2023
+**Version as at:** 31 March 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -129,6 +129,8 @@ Finland
 
 France
 
+Georgia (1 April 2024)
+
 Germany
 
 Ghana (1 April 2018)
@@ -169,6 +171,8 @@ Jersey
 
 Kazakhstan (1 April 2019)
 
+Kenya (1 April 2024)
+
 Korea
 
 Latvia
@@ -193,9 +197,15 @@ Mauritius
 
 Mexico
 
+Moldova (1 April 2024)
+
 Monaco
 
+Montenegro (1 April 2024)
+
 Montserrat (1 April 2018)
+
+Morocco (1 April 2024)
 
 Netherlands
 
@@ -253,9 +263,15 @@ Sweden
 
 Switzerland (1 April 2018)
 
+Thailand (1 April 2024)
+
 Trinidad and Tobago (1 April 2018)
 
 Turkey (1 April 2018)
+
+Uganda (1 April 2024)
+
+Ukraine (1 April 2024)
 
 United Kingdom
 
@@ -265,6 +281,7 @@ Vanuatu (1 April 2018)
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 31 March 2024, by [regulation 4](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937120) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024 (SL 2024/17).
 - Schedule: amended, on 31 March 2023, by [regulation 4](../2023/21-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS816529) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2023 (SL 2023/21).
 - Schedule: amended, on 25 March 2021, by [regulation 4](../2021/22-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS448892) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2021 (LI 2021/22).
 - Schedule: amended, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
@@ -296,6 +313,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2024](../2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS937114) (SL 2024/17)
 
 [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2023](../2023/21-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS816523) (SL 2023/21)
 
