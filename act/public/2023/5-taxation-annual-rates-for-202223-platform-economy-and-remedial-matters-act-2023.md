@@ -9,11 +9,19 @@ assent: "2023-03-31"
 
 # Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2023-03-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2024-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2024
 
 **Assent:** 31 March 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -103,13 +111,26 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 
 (38) [Sections 162(4), (7), and (9)](#LMS749896), [165](#LMS749898), [188(1)](#LMS749925), [189](#LMS812384), [191](#LMS749928), [201](#LMS749943), [202(3)](#LMS749944), [210](#LMS749949), [211](#LMS749952), and [212](#LMS749954) come into force on 1 January 2024.
 
-(39) [Sections 18](#LMS749672), [24](#LMS804801), [28](#LMS749684), [36](#LMS804802), [100](#LMS749763), [103](#LMS749768), [104](#LMS749769), [106](#LMS813605), [114(18)](#LMS749816), [121(2), (3), (4), (5), (6), and (7)](#LMS749830), [124(5)](#LMS749832), [126(1)](#LMS749833), [130](#LMS749837), [131](#LMS749838), [132(1), (4), and (5)](#LMS749839), [134](#LMS804800), [135](#LMS749844), [136](#LMS749845), [137(4), (5), (14), (15), (16), (17), (23), (27), and (28)](#LMS749846), [138](#LMS749847), [140](#LMS749849), [141](#LMS749850), [144(1), (3), and (5)](#LMS749859), [146](#LMS749861), [147](#LMS749862), [151](#LMS749866), [152(1), (3), (4), and (5)](#LMS749867), [153](#LMS749869), [154](#LMS749870), [155](#LMS749871), [167](#LMS811269), [168](#LMS749903), [169](#LMS749905), [199](#LMS749939), [208(3)](#LMS749948), and [213(1)](#LMS749960) come into force on 1 April 2024.
+(39) [Sections 18](#LMS749672), [24B](#LMS951223), [28](#LMS749684), [36](#LMS804802), [100](#LMS749763), [103](#LMS749768), [104](#LMS749769), [106](#LMS813605), [114(18)](#LMS749816), [121(2), (3), (4), (5), (6), and (7)](#LMS749830), [123(1A)](#LMS804766), [124(5)](#LMS749832), [126(1)](#LMS749833), [130](#LMS749837), [132(1), (4), and (5)](#LMS749839), [134](#LMS804800), [135](#LMS749844), [136B](#LMS951500), [137(4), (5), (14), (15), (16), (17), (23), and (28)](#LMS749846), [138](#LMS749847), [140](#LMS749849), [141](#LMS749850), [144(1), (3), and (5)](#LMS749859), [145B](#LMS951592), [146](#LMS749861), [147](#LMS749862), [151](#LMS749866), [152(1), (3), (4), (5), and (5B),](#LMS749867) [152B](#LMS951643), [153](#LMS749869), [154](#LMS749870), [155](#LMS749871), [157B](#LMS951651), [167](#LMS811269), [168](#LMS749903), [169](#LMS749905), [199](#LMS749939), [208(3)](#LMS749948), and [213(1)](#LMS749960) come into force on 1 April 2024.
 
 (40) [Section 119(3)](#LMS749820) comes into force on 1 April 2026.
 
 (41) [Sections 124(1) and (2)](#LMS749832) and [158(2)](#LMS749877) come into force on 30 June 2026.
 
 (42) [Section 119(7)](#LMS749820) comes into force on 1 April 2027.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(39): amended, on 31 March 2024, by [section 185(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(c)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(d)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(e)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(f)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(g)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(39): amended, on 31 March 2024, by [section 185(h)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749654"></a>
 
@@ -528,9 +549,31 @@ After [section CW 3](../2007/97-income-tax-act-2007.md#DLM1513131), insert:
 
 #### 24 Section CX 1 amended (Goods and services tax)
 
-After [section CX 1(b)](../2007/97-income-tax-act-2007.md#DLM1513328), insert:
+<details><summary>Amendment history</summary>
 
-> - (c) a flat-rate credit referred to in sections 8C(3) and (4) and 20(3)(de), (3JD), (3N), and (4E).
+- Section 24: repealed, on 31 March 2024, by [section 186](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928646) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS951223"></a>
+
+#### 24B New section CX 1B inserted (Treatment of flat-rate credits under platform economy rules)
+
+After [section CX 1](../2007/97-income-tax-act-2007.md#DLM1513328), insert:
+
+> #### CX 1B Treatment of flat-rate credits under platform economy rules
+>
+> For the purposes of the flat-rate credit, as defined in section 2(1) of the Goods and Services Tax Act 1985, the amount of the credit is excluded income of the person receiving the credit, whether or not the person is a registered person.
+>
+> amount, excluded income, registered person
+
+<details><summary>Amendment history</summary>
+
+- Section 24B: inserted, on 31 March 2024, by [section 187](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928647) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749677"></a>
 
@@ -2206,9 +2249,9 @@ section 124(1) and (2) and 158(2) (s s2(41))
 
 (2) In the definition of **electronic marketplace**, replace paragraph (a) with:
 
-> - (a) means a marketplace that is operated by electronic means by which a person (the underlying supplier) makes 1 or more of the following supplies by electronic means through another person (the operator of the marketplace) to a third person (the recipient):
+> - (a) means a marketplace that is operated by electronic means by which a person (the underlying supplier) makes 1 or more of the following supplies through another person (the operator of the marketplace) to a third person (the recipient):
 >   - (i) a supply of goods:
->   - (ii) a supply of remote services:
+>   - (ii) a supply of remote services by electronic means:
 >   - (iii) a supply of listed services; and
 
 (3) Insert, in appropriate alphabetical order:
@@ -2231,6 +2274,13 @@ section 124(1) and (2) and 158(2) (s s2(41))
 
 (9) Subsections (2), (3), and (4) apply for taxable periods starting on or after 1 April 2024.
 
+<details><summary>Amendment history</summary>
+
+- Section 121(2): amended, on 31 March 2024, by [section 188(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928656) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 121(2): amended, on 31 March 2024, by [section 188(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928656) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="LMS749831"></a>
 
 #### 122 Section 2A amended (Meaning of associated persons)
@@ -2245,6 +2295,10 @@ section 124(1) and (2) and 158(2) (s s2(41))
 
 #### 123 Section 3A amended (Meaning of input tax)
 
+(1A) After [section 3A(1)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM81865), insert:
+
+> - (d) an amount equal to the flat-rate credit that an operator of an electronic marketplace or listing intermediary passes on under section 8C(3)(b)(ii) to an underlying supplier.
+
 (1) Replace [section 3A(3)(a)(i) and (ib)](../1985/141-goods-and-services-tax-act-1985.md#DLM81865) with:
 
 > - (i) the tax fraction of the original purchase price of the goods when they were received by the supplier; and
@@ -2253,6 +2307,12 @@ section 124(1) and (2) and 158(2) (s s2(41))
 
 - (a) made in a taxable period starting on or after 30 March 2022:
 - (b) made under an agreement entered after 8 September 2021 and paid for on or after the start of the first taxable period starting on or after 30 March 2022.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(1A): inserted, on 31 March 2024, by [section 189](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928658) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749832"></a>
 
@@ -2462,6 +2522,8 @@ After [section 8BB](../1985/141-goods-and-services-tax-act-1985.md#LMS288999), i
 >
 > (4) For the amount of the input tax and the flat-rate credit, *see* section 20(3)(de) and (3N).
 >
+> (4B) The amount of a flat-rate credit when passed on by an operator of an electronic marketplace to an underlying supplier does not constitute consideration for a supply of goods or services.
+>
 > (5) If the Commissioner notifies the operator of the electronic marketplace as to the registration status of an underlying supplier to enable the correct tax treatment for both the operator and the underlying supplier, the operator must act on the notification as soon as practicable.
 >
 > (6) The operator must provide the underlying supplier with a statement showing the flat-rate credit passed on to the underlying supplier. The statement may be provided periodically in a way consistent with the operator’s usual reporting practices, but must be provided at least once a month.
@@ -2471,17 +2533,30 @@ After [section 8BB](../1985/141-goods-and-services-tax-act-1985.md#LMS288999), i
 > - (a) are closely connected to the listed service supplied by the underlying supplier, other than a supply of services made directly by the operator to the recipient, ignoring for this purpose the effect of section 60C which treats the operator as a supplier of certain services that they themselves have not supplied; and
 > - (b) are advertised, listed, or otherwise made available through the electronic marketplace.
 >
+> (7B) Subsection (7) does not apply to a supply of services connected to a listed service when the supply is made by a listing intermediary directly to a recipient, ignoring for this purpose the effect of section 60CB(3)(a), which treats a supply of other services by the listing intermediary to a recipient of listed services as instead being made to the operator of the marketplace.
+>
 > (8) In this section, **ride-sharing or ride-hailing services** means services provided through an electronic marketplace that involve the engagement of a personal driver to transport a person to their chosen destination.
 
 (2) Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 31 March 2024, by [section 190(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928659) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 130(1): amended, on 31 March 2024, by [section 190(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928659) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749838"></a>
 
 #### 131 Section 9 amended (Time of supply)
 
-(1) In [section 9(9)](../1985/141-goods-and-services-tax-act-1985.md#DLM82419), replace “a supply of services” with “a supply of services including listed services”.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+- Section 131: repealed, on 31 March 2024, by [section 191](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928660) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS749839"></a>
 
@@ -2519,9 +2594,15 @@ After [section 8BB](../1985/141-goods-and-services-tax-act-1985.md#LMS288999), i
 
 #### 134 Section 11A amended (Zero-rating of services)
 
-In [section 11A(1)(x)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012), replace “.” with “; or” and insert:
+After [section 11A(1)(jc)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012), insert—
 
-> - (y) the services are listed services that consist of a supply of services from 1 operator of an electronic marketplace to another operator of an electronic marketplace.
+> - (jd) the services are a supply of services to which section 60(1D)(a) and (b) applies, being supplies made by an underlying supplier to a listing intermediary and by a listing intermediary to an operator of an electronic marketplace, including a supply referred to in section 60CB(3)(a); or
+
+<details><summary>Amendment history</summary>
+
+- Section 134: replaced, on 31 March 2024, by [section 192](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928661) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749844"></a>
 
@@ -2535,9 +2616,29 @@ In [section 11A(1)(x)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 
 #### 136 Section 19K amended (Taxable supply information: supplies by registered person)
 
-(1) In section 19K(3), replace “request for the taxable supply information.” with “request for the taxable supply information. However, in relation to a supply of listed services, the taxable supply information must be provided to the recipient without the need for a request.”
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+- Section 136: repealed, on 31 March 2024, by [section 193](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928664) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS951500"></a>
+
+#### 136B New section 19NB inserted (Taxable supply information and supply correction information for listed services)
+
+After [section 19N](../1985/141-goods-and-services-tax-act-1985.md#LMS849297), insert:
+
+> #### 19NB Taxable supply information and supply correction information for listed services
+>
+> Despite sections 19K to 19N, in relation to a supply of listed services made by an operator of an electronic marketplace, taxable supply information and supply correction information, as applicable, must be provided to the recipient of the supply without the need for a request. For the avoidance of doubt, when section 60CB(7) applies to treat a listing intermediary as if they were the operator of an electronic marketplace, the responsibility for providing the information remains with the operator of the electronic marketplace.
+
+<details><summary>Amendment history</summary>
+
+- Section 136B: inserted, on 31 March 2024, by [section 194](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928666) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749846"></a>
 
@@ -2644,7 +2745,7 @@ In [section 11A(1)(x)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 
 (23) After [section 20(3M)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), insert:
 
-> (3N) For the purposes of subsection (3)(de), the amount of input tax to be deducted by the operator of the electronic marketplace corresponding to the flat-rate credit passed on under section 8C(3)(b)(ii) to the underlying supplier is equal to 8.5% of the value of the supply of the listed services.
+> (3N) For the purposes of subsection (3)(de), the amount of input tax to be deducted by the operator of the electronic marketplace corresponding to the flat-rate credit passed on under section 8C(3)(b)(ii) to the underlying supplier is equal to 8.5% of the value of the supply of the listed services. For the purposes of calculation of the amount under this subsection, the special valuation rule in section 10(7D) is ignored.
 
 (24) In [section 20(4)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), replace “21FB(4)” with “21FB(4)(b)”.
 
@@ -2654,7 +2755,7 @@ In [section 11A(1)(x)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 
 (26) In [section 20(4B)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), replace “section 5(23)” with “section 5(23B)” in each place.
 
-(27) In [section 20(4C)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), replace “section 8(3)(ab) applies or a supply of remote services to which section 8(3)(c) applies,” with “section 8(3)(ab) applies, or a supply of remote services to which section 8(3)(c) applies, or a supply of listed services referred to in section 8C,”.
+(27) *\[Repealed\]*
 
 (28) After [section 20(4D)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), insert:
 
@@ -2665,6 +2766,13 @@ In [section 11A(1)(x)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012),
 (30) Subsections (7), (10), (13), (18), and (22) apply to goods and services acquired on or after 1 April 2023.
 
 (31) Subsection (24) applies from a registered person’s adjustment period starting on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 137(23): amended, on 31 March 2024, by [section 195(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928669) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 137(27): repealed, on 31 March 2024, by [section 195(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928669) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749847"></a>
 
@@ -2728,11 +2836,11 @@ In [section 21D(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83936), de
 
 #### 143 Section 21FB replaced and amended (Treatment when use changes to total taxable or non-taxable use)
 
-(1) Replace [section 21FB(3)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM6183228) with:
+(1) Replace [section 21FB(3)(b)](../1985/141-goods-and-services-tax-act-1985.md#LMS851151) with:
 
 > - (b) **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the end of the adjustment period referred to in subsection (1)(c)(ii) and including any nominal GST component chargeable under section 20(3J)(a)(i) which has not previously been returned as output tax under section 20(3J)(a)(iv).
 
-(2) Replace [section 21FB](../1985/141-goods-and-services-tax-act-1985.md#DLM6183228) with:
+(2) Replace [section 21FB](../1985/141-goods-and-services-tax-act-1985.md#LMS851151) with:
 
 > #### 21FB Treatment when percentage of taxable use permanently changes
 >
@@ -2784,6 +2892,36 @@ In [section 21D(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83936), de
 
 In [section 21HB(7)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM4008991), replace “21FB(4)” with “21FB(4)(b)”.
 
+<a id="LMS951592"></a>
+
+#### 145B New section 25AAA inserted (Corrections of inaccuracies by marketplace operators)
+
+After [section 25](../1985/141-goods-and-services-tax-act-1985.md#DLM83995), insert:
+
+> #### 25AAA Corrections of inaccuracies by marketplace operators
+>
+> (1) This section applies when an operator of an electronic marketplace—
+>
+> - (a) is required to deduct input tax for a flat-rate credit to pass on under section 20(3)(de) to an underlying supplier; and
+> - (b) discovers, after having deducted the amount, that the amount is incorrect.
+>
+> (2) The operator of the electronic marketplace must correct the amount of input tax or output tax, as applicable, as follows:
+>
+> - (a) if the amount of input tax is more than the correct amount, the operator must return an amount of output tax that is equal to the excess input tax:
+> - (b) if the amount of input tax is less than the correct amount, the operator must deduct input tax of an amount equal to the deficiency in the input tax.
+>
+> (3) The adjustments referred to in subsection (2)(a) and (b) must be made for the taxable period in which the inaccuracy is discovered.
+>
+> (4) For the purposes of subsection (2)(a), if the requirement to pass on the flat-rate credit to the underlying supplier has been met, the amount of the excess may be offset in relation to another amount of flat-rate credit required to be passed on.
+>
+> (5) The operator of the electronic marketplace must pass on any amount of the deficiency referred to in subsection (2)(b) to the underlying supplier under section 8C(3)(b)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 145B: inserted, on 31 March 2024, by [section 196](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928670) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="LMS749861"></a>
 
 #### 146 Section 26AA amended (Marketplace operators: bad debts for amounts of tax)
@@ -2834,9 +2972,30 @@ In [section 21HB(7)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM400899
 
 #### 151 Section 60 amended (Agents and auctioneers)
 
-(1) In [section 60(1A)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM85221), replace “goods or remote services” with “goods, remote services, or listed services”.
+(1) Replace [section 60(1A)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM85221) with:
 
-(2) Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+> - (b) makes supplies for and on behalf of a non-resident principal of—
+>   - (i) remote services to a person resident in New Zealand:
+>   - (ii) distantly taxable goods:
+>   - (iii) listed services.
+
+(1B) After [section 60(1C)](../1985/141-goods-and-services-tax-act-1985.md#DLM85221), insert:
+
+> (1D) For the purposes of sections 60C and 60CB, when a listing intermediary is interposed between an operator of an electronic marketplace and an underlying supplier, the operator, supplier, and listing intermediary must treat the supply as 3 separate supplies, being—
+>
+> - (a) a supply from the underlying supplier to the listing intermediary:
+> - (b) a supply from the listing intermediary to the operator:
+> - (c) a supply from the operator to the recipient of the supply.
+
+(2) Subsections (1) and (1B) apply for taxable periods starting on or after 1 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 151(1): replaced, on 31 March 2024, by [section 197(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928673) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 151(1B): inserted, on 31 March 2024, by [section 197(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928673) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 151(2): amended, on 31 March 2024, by [section 197(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928673) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749867"></a>
 
@@ -2872,23 +3031,82 @@ In [section 21HB(7)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM400899
 >
 > (2BD) In making the determination under subsection (2BC), the Commissioner must have regard to—
 >
-> - (a) the compliance costs that would arise for underlying suppliers in making changes to their accounting systems and practices:
+> - (a) the compliance costs that would arise for underlying suppliers in making changes to their accounting systems and practices; and
 > - (b) the size, scale, and nature of the services and activities undertaken by underlying suppliers.
 >
-> (2BE) Despite a determination made under subsection (2BC), a person who is an underlying supplier may enter into an agreement with the operator of the electronic marketplace if they have, or they are part of a group of companies as defined in section IA 6 of the Income Tax Act 2007 that has,—
+> (2BE) Despite a determination made under subsection (2BC), a person who is an underlying supplier may enter into an agreement with the operator of the electronic marketplace if they have, or they are part of a group of companies under the Income Tax Act 2007 that has,—
 >
 > - (a) 2,000 nights’ accommodation listed as available on 1 electronic marketplace in a 12-month period:
 > - (b) a reasonable expectation that they can meet the threshold in paragraph (a) for any 12-month period.
 >
 > (2BF) Subsection (2) does not apply to a supply of listed services provided through an electronic marketplace if—
 >
-> - (a) the underlying supplier is a person that is required to maintain a 2-month or a 1-month taxable period under section 15; and
+> - (a) the underlying supplier is a person, other than a natural person, that does not meet the requirement in section 15(2)(a) for a 6-month taxable period; and
 > - (b) they choose to be liable for the payment of tax in relation to the supply and will continue to remain responsible for their tax obligations under the Act; and
 > - (c) they have notified the marketplace operator of their election.
 
 (5) In [section 60C(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM6977012), replace “goods or supply of remote services,” with “goods, remote services, or listed services,”.
 
-(6) Subsections (1), (3), (4), and (5) apply for taxable periods starting on or after 1 April 2024.
+(5B) In [section 60C(3B)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM6977012), replace “remote services or distantly taxable goods” with “remote services, distantly taxable goods, or listed services”.
+
+(6) Subsections (1), (3), (4), (5), and (5B) apply for taxable periods starting on or after 1 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(4): amended, on 31 March 2024, by [section 198(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928674) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(4): amended, on 31 March 2024, by [section 198(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928674) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(4): amended, on 31 March 2024, by [section 198(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928674) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(5B): inserted, on 31 March 2024, by [section 198(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928674) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 152(6): amended, on 31 March 2024, by [section 198(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928674) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS951643"></a>
+
+#### 152B New section 60CB inserted (Listing intermediaries and supply of listed services)
+
+After [section 60C](../1985/141-goods-and-services-tax-act-1985.md#DLM6977012), insert:
+
+> #### 60CB Listing intermediaries and supply of listed services
+>
+> (1) This section applies for the purposes of the rules related to the supply of listed services through an electronic marketplace when a listing intermediary is interposed between—
+>
+> - (a) the underlying supplier of the services; and
+> - (b) the operator of the electronic marketplace.
+>
+> (2) The supply of the listed services is treated as 3 separate supplies as follows:
+>
+> - (a) a supply by the underlying supplier to the listing intermediary that is zero-rated under section 11A(1)(jd) if the underlying supplier is a registered person; and
+> - (b) a supply from the listing intermediary to the operator of the electronic marketplace that is zero-rated under section 11A(1)(jd); and
+> - (c) a supply of listed services under section 8C by the operator to the recipient of the services, treating the operator as if they were the underlying supplier of the listed services.
+>
+> (3) When subsection (2) applies to a supply of listed services, a supply of other services by the listing intermediary to the recipient through the electronic marketplace is treated as 2 separate supplies as follows:
+>
+> - (a) a supply from the listing intermediary to the operator of the electronic marketplace that is zero-rated under section 11A(1)(jd); and
+> - (b) a supply by the operator, in the course or furtherance of its taxable activity, to the recipient.
+>
+> (4) In relation to a supply described in subsection (2)(b) or (3)(a), the supply of listed services facilitated by a listing intermediary or a supply of other services by a listing intermediary does not create a requirement to provide taxable supply information.
+>
+> (5) For a supply described in subsection (2)(c), the listing intermediary is treated for the purposes of the definition of **flat-rate credit** and sections 8C(3)(b)(ii) and (6), 20(3)(de) and (3N), 25AAA, and 60H as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator in relation to the flat-rate credit under those provisions for that supply.
+>
+> (6) Subsection (7) applies, in relation to an operator of an electronic marketplace, when a listing intermediary resident in New Zealand—
+>
+> - (a) enters into agreements with more than one operator of an electronic marketplace to list or advertise the listed services provided by an underlying supplier on those marketplaces; and
+> - (b) enables or facilitates the supply of the listed services through the use of an electronic system that can facilitate and manage automatically the bookings made by recipients of the services; and
+> - (c) has agreed with the operator of the electronic marketplace, recording their agreement in a document, that the listing intermediary is liable for the payment of tax in relation to the supplies of listed services on that electronic marketplace.
+>
+> (7) Despite subsections (2) and (3), the listing intermediary is treated for the purposes of this section, the definition of **flat-rate credit**, and sections 8C, 20(3)(de) and (3N), 25AAA, 60(1C), 60C(2)(ab), (2BB), (2BE), (2BF), (3B), and (3C), 60H, and 85E as if they were the operator of the electronic marketplace and must meet all the requirements placed on the operator. The operator has no liability under this Act in relation to the supply of the listed services other than the provision of taxable supply information and supply correction information, as applicable, to the recipient as required under section 19NB. For the avoidance of doubt, the operator is treated as the supplier for the provision of that information.
+>
+> (8) A **listing intermediary** means a registered person who—
+>
+> - (a) lists services referred to in section 8C(2)(a) on an electronic marketplace on behalf of the underlying supplier who makes those supplies through the electronic marketplace; and
+> - (b) enters into an agreement with an operator of an electronic marketplace to list or advertise the listed services provided by the underlying supplier.
+
+<details><summary>Amendment history</summary>
+
+- Section 152B: inserted, on 31 March 2024, by [section 199](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928675) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749869"></a>
 
@@ -2903,6 +3121,8 @@ In [section 21HB(7)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM400899
 > - (a) their name and tax file number:
 > - (b) their GST registration status.
 >
+> (1B) If a listing intermediary is treated as if they were the operator of the electronic marketplace under section 60CB(5) or (7), the underlying supplier must also treat the listing intermediary as if they were the operator for the purposes of subsections (1), (2), and (4).
+>
 > (2) For the purposes of subsection (1)(b), if the GST registration status of an underlying supplier changes, the underlying supplier must notify the operator of the electronic marketplace as soon as practicable.
 >
 > (3) For the purposes of section 60C(2BF), an underlying supplier who chooses to be liable for the payment of tax on a supply of listed services must notify the operator of the electronic marketplace of the election.
@@ -2912,6 +3132,12 @@ In [section 21HB(7)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM400899
 > (5) In addition to the information required to be provided under subsections (1), (2), and (3), an underlying supplier must also comply with the obligations imposed on them under sections 185S(3) and 185T(2) of the Tax Administration Act 1994 in relation to their obligation to provide information to a reporting platform operator under Part 11B of that Act.
 
 (2) Subsection (1) applies for taxable periods starting on or after 1 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 153(1): amended, on 31 March 2024, by [section 200](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS936215) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749870"></a>
 
@@ -2953,6 +3179,39 @@ After [section 85C](../1985/141-goods-and-services-tax-act-1985.md#LMS290258), i
 > - (b) an underlying supplier who meets the criteria set out in section 60C(2BF) chooses to be liable for the payment of tax in relation to the supplies of listed services and to continue to remain responsible for their tax obligations under this Act.
 >
 > (2) Despite the commencement provisions in the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (the **amendment Act**), the underlying supplier may choose to enter into an opt-out agreement described in section 60C(2BB) to (2BE) or choose to be liable for the tax obligations in relation to the supply as set out in section 60C(2BF). For the purpose of determining whether the supplier can enter into the agreement or make the election, as applicable, the provisions of the amendment Act relating to a supply of listed services are treated as if they commenced on the date of Royal assent for the amendment Act.
+
+<a id="LMS951651"></a>
+
+#### 157B New section 85E inserted (Certain contracts entered into before 1 April 2024)
+
+After [section 85D](../1985/141-goods-and-services-tax-act-1985.md#LMS852864), insert:
+
+> #### 85E Certain contracts entered into before 1 April 2024
+>
+> (1) This section applies to a supply of listed services described in section 8C(2)(a) when—
+>
+> - (a) the supply is made through an electronic marketplace; and
+> - (b) the contract under which the supply is made was entered into before 1 April 2024; and
+> - (c) the time of supply for that supply takes place on or after 1 April 2024; and
+> - (d) section 60C(2)(ab) would apply to the supply in the absence of this section.
+>
+> (2) Subject to subsections (3) and (4), the operator of the electronic marketplace may choose that section 60C(2)(ab) will not apply to the supply. For the purposes of this subsection and subsection (3), a listing intermediary is treated as if they were the operator of the electronic marketplace if section 60CB(7) applies.
+>
+> (3) If the underlying supplier is a registered person, the operator of the electronic marketplace may only apply subsection (2) if they take reasonable steps within a reasonable time to—
+>
+> - (a) notify the underlying supplier that the operator chooses not to apply section 60C(2)(ab) to that supply; and
+> - (b) provide sufficient information to the underlying supplier to enable the underlying supplier to correctly account for output tax on the supply.
+>
+> (4) If section 60CB(7) does not apply and a listing intermediary is interposed between the underlying supplier and the operator of the electronic marketplace, the operator may only apply subsection (2) if they take reasonable steps within a reasonable time to—
+>
+> - (a) notify the listing intermediary that the operator chooses not to apply section 60C(2)(ab) to that supply; and
+> - (b) provide sufficient information to the listing intermediary for the listing intermediary to provide to the underlying supplier to enable the underlying supplier to correctly account for output tax on the supply.
+
+<details><summary>Amendment history</summary>
+
+- Section 157B: inserted, on 31 March 2024, by [section 201](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945233) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="LMS749877"></a>
 
@@ -4284,20 +4543,22 @@ After [section 58](../1986/120-residential-tenancies-act-1986.md#DLM95526), inse
 >
 > ss 5(6ED), 90
 
-**Legislative history**
+**Notes**
 
-2022-09-08 Introduction (Bill 164–1)
+### 1 General
 
-2022-09-21 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-03-01 Reported from Finance and Expenditure Committee (Bill 164–2)
+### 2 Legal status
 
-2023-03-08 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-03-14 Committee of the whole House (Bill 164–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-03-28 Third reading
+### 3 Editorial and format changes
 
-2023-03-31 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Inland Revenue Department.
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 184–201](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844424)
