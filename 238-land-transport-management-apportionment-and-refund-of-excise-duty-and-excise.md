@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 April 2024
 
 Silvia Cartwright, Governor-General
 
@@ -79,7 +79,10 @@ These regulations come into force on 9 September 2004.
 
 **garage** means any place, whether a building or other structure or not, in which a motor vehicle is usually kept when not in use
 
-**licensed vehicle** means a motor vehicle that is required to be licensed under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) and to which a licence within the meaning of that Act relates at all times during any period in respect of which a refund is applied for under [section 41](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003
+**licensed vehicle** means a motor vehicle—
+
+- (a) that is required to be licensed under the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) (other than a plug-in hybrid electric RUC vehicle within the meaning of that Act); and
+- (b) to which a licence within the meaning of that Act relates at all times during any period in respect of which a refund is applied for under [section 41](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003
 
 **plants** includes hops, peas, potatoes, tobacco, and other crops of any kind whatsoever.
 
@@ -88,7 +91,7 @@ These regulations come into force on 9 September 2004.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **exempted vehicle**: substituted, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Regulation 3(1) **licensed vehicle**: amended, on 1 August 2012, by [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Regulation 3(1) **licensed vehicle**: replaced, on 1 April 2024, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 3(2): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -348,11 +351,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
+
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022](../2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS659507) (SL 2022/64)
 
 Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013 (2013 No 24): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md)
-
-Road User Charges Act 2012 (2012 No 1): [section 94](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
