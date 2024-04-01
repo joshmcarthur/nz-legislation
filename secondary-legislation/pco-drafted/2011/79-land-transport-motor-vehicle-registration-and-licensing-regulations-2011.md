@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 April 2024
 
 Anand Satyanand, Governor-General
 
@@ -63,7 +63,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) provides specified services on behalf of the Registrar; and
 - (b) is recognised as an agent by the Registrar because they hold a delegation from the Registrar to deliver the specified services
 
-**all-terrain vehicle** has the meaning given in Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002
+**all-terrain vehicle** has the meaning given for All-terrain vehicle in Part 2 of the Land Transport Rule: Vehicle Standards Compliance 2002
 
 **continuous licensing requirement** means the requirement under [section 242(2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701427) of the Act and, in relation to a particular motor vehicle, means the requirement as it relates to that motor vehicle
 
@@ -117,6 +117,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **agent**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
+- Regulation 3 **all-terrain vehicle**: amended, on 1 April 2024, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 3 **Direct Connect**: inserted, on 1 October 2023, by [regulation 4](../2023/213-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS881186) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2023 (SL 2023/213).
 - Regulation 3 **logging trailer**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 3 **logging truck**: inserted, on 1 October 2012, by [regulation 4(3)](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687627) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
@@ -1271,11 +1272,11 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 (1A) The fees specified in [Part 1A](#LMS914924) of Schedule 5 are in addition to the fees specified in [Parts 1](#DLM2938473) and [5](#LMS915546) of Schedule 5.
 
-(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938333) and [4](#DLM2938348) of Schedule 5.
+(2) The fees payable for the licensing of a motor vehicle are specified in [Parts 2](#DLM2938475) and [4](#LMS915536) of Schedule 5.
 
 (2A) The fees specified in [Part 4](#LMS915536) of Schedule 5 are in addition to the fees specified in [Part 2](#DLM2938475) of Schedule 5.
 
-(3) The fees specified in [Parts 1](#DLM2938321) and [2](#DLM2938333) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
+(3) The fees specified in [Parts 1](#DLM2938473) and [2](#DLM2938475) of Schedule 5 that are payable under this regulation (excluding applicable refunds, and goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)) are land transport revenue for the purposes of [section 6](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227124) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
@@ -1383,7 +1384,7 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 66 Fees for information from register
 
-(1) The fee payable for each request for information under [section 236(1)(a)(ii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act is the fee specified in [Part 6](#DLM2938387) of Schedule 5.
+(1) The fee payable for each request for information under [section 236(1)(a)(ii)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701404) of the Act is the fee specified in [Part 6](#LMS915548) of Schedule 5.
 
 (2) The fees payable for information that is supplied about a specified motor vehicle under [section 237(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3701412) of the Act or under an authorisation granted under [section 241](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214272) of the Act are specified in [Part 6](#LMS915548) of Schedule 5.
 
@@ -1597,7 +1598,7 @@ For the purposes of any application or notification under [Part 17](../../../act
   - (i) proceeding to or from a farm; or
   - (ii) being inspected, serviced, or repaired.
 
-(3A) However, the defence provided by [regulation (3)(d) or (f)(i)](#DLM2938306) is not available if the trailer—
+(3A) However, the defence provided by regulation (3)(d) or (f)(i) is not available if the trailer—
 
 - (a) is a—
   - (i) heavy agricultural trailer designed principally for the carriage of goods; or
@@ -2450,6 +2451,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [section 19](../../../act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927092)
 
