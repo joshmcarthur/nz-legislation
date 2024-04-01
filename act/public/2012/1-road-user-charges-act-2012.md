@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2023-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2023
+**Version as at:** 1 April 2024
 
 **Assent:** 20 February 2012
 
@@ -181,13 +181,14 @@ The purpose of this Act is to—
 
 **light electric RUC vehicle** means a RUC vehicle with—
 
-- (a) a gross vehicle mass of 3 500 kilograms or less; and
+- (a) a gross vehicle mass of more than 1 000 kilograms but not more than 3 500 kilograms; and
 - (b) motive power wholly or partly derived from an external source of electricity
 
 **light RUC vehicle**—
 
 - (a) means a motor vehicle with a gross vehicle mass of 3 500 kilograms or less and with motive power that is not wholly derived from petrol; and
-- (b) includes a light electric RUC vehicle
+- (b) includes a light electric RUC vehicle; and
+- (c) does not include a very light electric RUC vehicle
 
 **mass** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
@@ -213,6 +214,8 @@ The purpose of this Act is to—
 
 - (a) means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); but
 - (b) does not include diesel or electricity
+
+**plug-in hybrid electric RUC vehicle** means a light electric RUC vehicle with motive power partly derived from petrol and partly derived from an external source of electricity
 
 **reading**, in relation to a distance recorder, means the reading of distance recorded on the distance recorder at any particular time
 
@@ -297,6 +300,17 @@ The purpose of this Act is to—
 - (c) controls 1 or more functions of the RUC vehicle; and
 - (d) stores data relating to the operation of the RUC vehicle
 
+**very light electric RUC vehicle** means a RUC vehicle with—
+
+- (a) a gross vehicle mass of 1 000 kilograms or less; and
+- (b) motive power wholly or partly derived from an external source of electricity
+
+**Example**
+
+**Examples**
+
+An electric motorcycle or an electric moped.
+
 **working day** means a day of the week except a Saturday, Sunday, or a public holiday (as specified in the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386)).
 
 (2) For the purposes of this Act, a trailer (whether attached to another motor vehicle or not) must be treated as a separate RUC vehicle, except for the purpose of issuing an additional licence.
@@ -306,10 +320,14 @@ The purpose of this Act is to—
 - Section 5(1) **exempt vehicle** paragraph (b)(ia): inserted, on 1 July 2017, by [section 21(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) **gross vehicle mass**: amended, on 11 August 2017, by [section 110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **heavy electric RUC vehicle**: inserted, on 1 July 2017, by [section 21(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) **light electric RUC vehicle** paragraph (a): replaced, on 1 April 2024, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Section 5(1) **light RUC vehicle** paragraph (c): inserted, on 1 April 2024, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 5(1) **motor spirits**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **permit**: amended, on 5 December 2013, by [section 4](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624208) of the Road User Charges Amendment Act 2013 (2013 No 130).
 - Section 5(1) **petrol** paragraph (a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 5(1) **plug-in hybrid electric RUC vehicle**: inserted, on 1 April 2024, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 5(1) **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5(1) **very light electric RUC vehicle**: inserted, on 1 April 2024, by section 5(1) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 
 </details>
 
@@ -318,6 +336,18 @@ The purpose of this Act is to—
 #### 6 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS949734"></a>
+
+#### 6AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS949757) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6AA: inserted, on 1 April 2024, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
 
 <a id="LMS482705"></a>
 
@@ -2217,6 +2247,8 @@ In this subpart,—
 - (a) different RUC vehicle types and RUC weights; and
 - (b) distance licences and additional licences.
 
+(2A) For the purposes of subsection (2)(a), regulations made under subsection (1) may specify, for plug-in hybrid electric RUC vehicles, a reduced rate that takes into account any excise duty or excise-equivalent duty payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to the amount of petrol likely to be used by the vehicle type.
+
 (3) Regulations made under subsection (1)—
 
 - (aa) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
@@ -2243,6 +2275,7 @@ In this subpart,—
 
 <details><summary>Amendment history</summary>
 
+- Section 85(2A): inserted, on 1 April 2024, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Section 85(3)(aa): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 85(3)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -2622,6 +2655,78 @@ OIC 2012/137 2012-08-01
 
 (4) All proceedings in respect of an offence committed or alleged to have been committed under the former Act may, despite the repeal of those provisions, be enforced, continued, or completed (as the case may be) as if this Act had not been passed.
 
+<a id="LMS949757"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6AA](#LMS949734)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949756"></a>
+
+## Part 1 Provisions relating to Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 April 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949753"></a>
+
+#### 1 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**exempt light electric RUC vehicle** means a light electric RUC vehicle—
+
+- (a) registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 on or before 31 March 2024; and
+- (b) for which a distance licence has not previously been issued
+
+**transition period** means the period between 1 April 2024 and 31 May 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 April 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949754"></a>
+
+#### 2 No licence held
+
+(1) This clause applies to a person who, during the transition period, operates a light electric RUC vehicle that—
+
+- (a) is an exempt light electric RUC vehicle; and
+- (b) does not have a distance licence that complies with [section 9(2)](#DLM3394956).
+
+(2) The person does not commit an offence against [section 9(4)(a)](#DLM3394956) if a distance licence that complies with section 9(2) is issued by the end of the transition period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 April 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949755"></a>
+
+#### 3 No licence displayed or carried
+
+(1) This clause applies to a person who, during the transition period, operates a light electric RUC vehicle that was an exempt light electric RUC vehicle without displaying or carrying a RUC licence in accordance with [section 19(1)](#DLM3394968).
+
+(2) The person does not commit an offence against [section 19(2)](#DLM3394968) if a RUC licence is displayed or carried in accordance with section 19(1) by the end of the transition period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 April 2024, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
 <a id="DLM3395083"></a>
 
 ## Schedule 1 Duties relating to management of RUC information by electronic system providers
@@ -2919,6 +3024,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Road User Charges (Temporary RUC Reduction Scheme) Amendment Act 2023](../2023/2-road-user-charges-temporary-ruc-reduction-scheme-amendment-act-2023.md#LMS817580) (2023 No 2)
 
