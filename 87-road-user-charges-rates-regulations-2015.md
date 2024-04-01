@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Road User Charges (Rates) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2021-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2021
+**Version as at:** 1 April 2024
 
 Jerry Mateparae, Governor-General
 
@@ -166,10 +166,11 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 
 | **RUC vehicle type number** | **Description of RUC vehicle** |  | **RUC weight band** |  | **Rates**<br> **($ per**<br> **1,000 km, including GST)** |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Powered vehicle with 2 axles (except type 2 or type 299 RUC vehicle) |  | RUC weight of not more than 3,500 kg |  | 76 |
+| 1 | Powered vehicle with 2 axles (except type 12, 2, or 299 RUC vehicle) |  | RUC weight of not more than 3,500 kg |  | 76 |
 |  |  | RUC weight of more than 3,500 kg but not more than 6,000 kg |  | 82 |  |
 |  |  | RUC weight of more than 6,000 kg but not more than 9,000 kg |  | 167 |  |
 |  |  | RUC weight of more than 9,000 kg |  | 352 |  |
+| 12 | Powered plug-in hybrid electric RUC vehicle with 2 axles |  | RUC weight of not more than 3,500 kg |  | 38 |
 | 2 | Powered vehicle with 1 single-tyred spaced axle and 1 twin-tyred spaced axle |  | RUC weight of not more than 6,000 kg |  | 80 |
 |  |  | RUC weight of more than 6,000 kg but not more than 9,000 kg |  | 126 |  |
 |  |  | RUC weight of more than 9,000 kg but not more than 12,000 kg |  | 172 |  |
@@ -192,6 +193,13 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 | 308 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 431 |
 | 309 | Towing vehicle with 3 axles that is part of a combination vehicle with a total of at least 9 axles |  | Any RUC weight |  | 346 |
 | 408 | Towing vehicle with 4 axles that is part of a combination vehicle with a total of at least 8 axles |  | Any RUC weight |  | 401 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 1: amended, on 1 April 2024, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Schedule 1 item 12: inserted, on 1 April 2024, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
 
 <a id="DLM6465739"></a>
 
@@ -463,6 +471,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Road User Charges (Rates) Amendment Regulations 2021](../2021/306-road-user-charges-rates-amendment-regulations-2021.md#LMS552624) (LI 2021/306)
 
