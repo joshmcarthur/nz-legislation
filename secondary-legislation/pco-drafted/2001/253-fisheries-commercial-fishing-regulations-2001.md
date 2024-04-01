@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 April 2024
 
 Silvia Cartwright, Governor-General
 
@@ -994,17 +994,25 @@ SR 1986/215 r 26
 
 - (a) less than 60 mm wide, in the case of a female spiny rock lobster, when measured in accordance with [regulation 38](#DLM77075):
 - (b) less than 54 mm wide, in the case of a male spiny rock lobster, when measured in accordance with [regulation 38](#DLM77075):
-- (c) less than 216 mm long, in the case of a packhorse rock lobster of either sex, when measured in accordance with [regulation 40](#DLM77079).
+- (c) less than 90 mm wide, in the case of a female packhorse rock lobster, when measured in accordance with [regulation 38](#DLM77075):
+- (d) less than 84 mm wide, in the case of a male packhorse rock lobster, when measured in accordance with [regulation 38](#DLM77075).
 
 SR 1986/215 r 27
 
+<details><summary>Amendment history</summary>
+
+- Regulation 37(3)(c): replaced, on 1 April 2024, by [regulation 70(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892012) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 37(3)(d): inserted, on 1 April 2024, by [regulation 70(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892012) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM77075"></a>
 
-#### 38 Method of measurement of spiny rock lobster tail
+#### 38 Method of measurement of rock lobster tail
 
-(1) For the purposes of these regulations, the width of the tail of a spiny rock lobster is the distance measured in a straight line from the tip of one primary pleural spine on the second abdominal segment of the tail to the tip of the other primary pleural spine on that segment.
+(1) For the purposes of these regulations, the width of the tail of a rock lobster is the distance measured in a straight line from the tip of one primary pleural spine on the second abdominal segment of the tail to the tip of the other primary pleural spine on that segment.
 
-(2) In a dispute as to whether or not a spiny rock lobster is undersize, the matter must be determined by measuring the width of the tail—
+(2) In a dispute as to whether or not a rock lobster is undersize, the matter must be determined by measuring the width of the tail—
 
 - (a) in accordance with this regulation; and
 - (b) using the tail-width measuring device described in subclause (3) and depicted in [Schedule 1](#DLM78080).
@@ -1014,67 +1022,63 @@ SR 1986/215 r 27
 - (a) supplied by the chief executive and must bear the letters “DSIR”, “MAF”, or a Ministry mark and an identifying number; and
 - (b) consisting of a handle with an attachment comprising 2 sets of rigid caliper-type arms, as follows:
   - (i) each set of arms must have one arm with a raised projection (the **measuring bar**); and
-  - (ii) the second arm must be marked with a line 2 mm away from, and parallel to, the projected edge of the central column of the device, and be marked with either—
+  - (ii) the second arm must be marked with a line 2 mm away from, and parallel to, the projected edge of the central column of the device, and be marked with—
     - (A) the expressions “60” and “F”, for measuring the tail of a female spiny rock lobster; or
-    - (B) the expressions “54” and “M”, for measuring the tail of a male spiny rock lobster.
+    - (B) the expressions “54” and “M”, for measuring the tail of a male spiny rock lobster; or
+    - (C) the expressions “90” and “F”, for measuring the tail of a female packhorse rock lobster; or
+    - (D) the expressions “84” and “M”, for measuring the tail of a male packhorse rock lobster.
 
 (4) In every case, the tail width must be measured with the relevant set of caliper-type arms in the following manner:
 
-- (a) the spiny rock lobster or tail must be held with the ventral side uppermost:
+- (a) the rock lobster or tail must be held with the ventral side uppermost:
 - (b) the tip of one of the primary pleural spines on the second abdominal segment must be brought into contact with the inside face of the longer section of the measuring bar (in this position the measuring bar being used will not normally be visible to the person measuring):
 - (c) with the tip of the spine in this position, the measuring device must be rotated to determine whether or not there is a position in which the tip of the other primary pleural spine on the second abdominal segment will reach that part of the inside edge of the other arm of the device that extends from the line referred to in subclause (3)(b)(ii) to the unattached end of the arm (the **measuring edge**).
 
 (5) No more pressure must be applied to the tail or to the measuring device than is necessary to make the measurement specified in subclause (4).
 
-(6) The spiny rock lobster will be undersize if, when the tip of one spine is in contact with the inside face of the longer section of the measuring bar, the tip of the other spine fails to reach the measuring edge of the other relevant arm of the measuring device.
-
-SR 1986/215 r 28(1), (2)
+(6) The rock lobster will be undersize if, when the tip of one spine is in contact with the inside face of the longer section of the measuring bar, the tip of the other spine fails to reach the measuring edge of the other relevant arm of the measuring device.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 38(2)(a): amended, on 1 June 2009, by [regulation 4](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943307) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Regulation 38: replaced, on 1 April 2024, by [regulation 71](../2023/243-fisheries-amendment-regulations-2023.md#LMS892016) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
 
 <a id="DLM77078"></a>
 
-#### 39 Instruments used for measuring spiny rock lobster
+#### 39 Instruments used for measuring rock lobster
 
-(1) Measurement of the tail width of a spiny rock lobster does not comply with [regulation 38](#DLM77075) if the tail-width measuring device is altered, added to, or adapted so that it decreases the distance between the relevant measuring bar and measuring edge after the device was supplied by the chief executive.
+(1) Measurement of the tail width of a rock lobster does not comply with [regulation 38](#DLM77075) if the tail-width measuring device is altered, added to, or adapted so that it decreases the distance between the relevant measuring bar and measuring edge after the device was supplied by the chief executive.
 
-(2) Measurement of the tail width of a spiny rock lobster by a tail-width measuring device described in [regulation 38(3)](#DLM77075) does not comply with this regulation unless the device is referred to in a report—
+(2) Measurement of the tail width of a rock lobster by a tail-width measuring device described in [regulation 38(3)](#DLM77075) does not comply with this regulation unless the device is referred to in a report—
 
 - (a) issued by either the Measurement Standards Laboratory of New Zealand (as defined in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) of the National Standards Regulations 1976) or by an inspector or an accredited person (as those terms are defined in [section 2](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102247) of the Weights and Measures Act 1987); and
 - (b) certifying the device as an accurate tail-width measuring device.
 
-(3) The diagrams in [Schedule 1](#DLM78080) depict the tail-width measuring device and the parts of the body of the spiny rock lobster (other than the exoskeleton), and the physical features by which male and female spiny rock lobsters may be distinguished.
+(3) The diagrams in [Schedule 1](#DLM78080) depict the tail-width measuring device and the parts of the body of the rock lobster (other than the exoskeleton), and the physical features by which male and female rock lobsters may be distinguished.
 
 SR 1986/215 r 28(5), (5A), (6), Schedule 1
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39 heading: amended, on 1 April 2024, by [regulation 72(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892017) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 39(1): amended, on 1 April 2024, by [regulation 72(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892017) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 39(2): amended, on 1 April 2024, by [regulation 72(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892017) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Regulation 39(3): amended, on 1 April 2024, by [regulation 72(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892017) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM77079"></a>
 
 #### 40 Method of measurement of packhorse rock lobster
 
-(1) For the purposes of this regulation, the length of the tail of a packhorse rock lobster is the distance measured in a straight line, with the tail laid flat, from the posterior side of the calcified bar on the underside of the first abdominal segment of the tail to the posterior edge of the telson of the tail fan.
+<details><summary>Amendment history</summary>
 
-(2) In a dispute as to whether a packhorse rock lobster is undersize, the matter must be determined by measuring the length of the tail with a tail-length measuring device in accordance with this regulation.
+- Regulation 40: revoked, on 1 April 2024, by [regulation 73](../2023/243-fisheries-amendment-regulations-2023.md#LMS892018) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
-(3) The tail-length measuring device must—
+</details>
 
-- (a) be supplied by the chief executive; and
-- (b) consist of a rigid metal bar with a pin set in it.
-
-(4) The tail length must be measured in the following manner:
-
-- (a) the pin of the measuring device must be placed against the mid-point on the posterior side of the calcified bar on the first abdominal segment of the tail:
-- (b) with the pin in that position and the tail laid flat, the measuring device must be brought into line with the posterior edge of the telson of the tail fan:
-- (c) when measuring that distance, no more pressure must be applied to the tail and the measuring device than is necessary to—
-  - (i) cause the calcified bars on the ventral surface of the tail to just touch the measuring device; and
-  - (ii) bring the pin and the bar of the device into contact with the relevant points of measurement.
-
-(5) The length of the tail is the distance indicated on the bar of the measuring device from the pin to the posterior edge referred to in subclause (4)(b).
-
-SR 1986/215 r 28(3), (4)
+*\[Revoked\]*
 
 <a id="DLM77080"></a>
 
@@ -2610,15 +2614,19 @@ The Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) are revoked.
 
 <a id="DLM78080"></a>
 
-## Schedule 1 Diagrams relating to method of measurement of spiny rock lobster
+## Schedule 1 Diagrams relating to method of measurement of rock lobster
 
 [r 39](#DLM77078)
 
-- (1) Tail-width measuring device
+- (1) Tail-width measuring device for spiny rock lobster
 
 ![Graphic of Tailwidth measuring device](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g1.jpg)
 
-- (2) Male and female spiny rock lobster
+- (1A) Tail-width measuring device for packhorse rock lobster
+
+![Tail-width measuring device for packhorse rock lobster](253-fisheries-commercial-fishing-regulations-2001/fishamesch1cl1ag1v1.jpg)
+
+- (2) Male and female rock lobster
 
 <a id="DLM1810333"></a>
 
@@ -2631,6 +2639,15 @@ The Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) are revoked.
 ##### Female (ventral view)
 
 ![Graphic of Female (ventral view) spiny rock lobster](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g3.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 1 April 2024, by [regulation 87(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892037) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 1 item 1: amended, on 1 April 2024, by [regulation 87(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892037) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 1 item 1A: inserted, on 1 April 2024, by [regulation 87(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892037) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 1 item 2: amended, on 1 April 2024, by [regulation 87(4)](../2023/243-fisheries-amendment-regulations-2023.md#LMS892037) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM78084"></a>
 
