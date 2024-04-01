@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2021-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/143/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2021
+**Version as at:** 1 April 2024
 
 Jerry Mateparae, Governor-General
 
@@ -132,17 +132,29 @@ These regulations come into force on 1 August 2012.
 
 </details>
 
+<a id="LMS949716"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS949801) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 April 2024, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
 ### RUC vehicle types and RUC weight bands
 
 <a id="DLM4506421"></a>
 
 #### 4 RUC vehicle types and RUC weight bands
 
-(1) For the purposes of the Act, the RUC vehicle types and RUC weight bands for RUC vehicles (except type H vehicles and overweight specialist RUC vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of the Schedule.
+(1) For the purposes of the Act, the RUC vehicle types and RUC weight bands for RUC vehicles (except type H vehicles and overweight specialist RUC vehicles) are the types and weight bands specified in [Part 1](#DLM4506417) of Schedule 2.
 
-(2) For the purposes of the Act, the RUC vehicle types and RUC weight bands for type H vehicles are the types and weight bands specified in [Part 2](#DLM4506419) of the Schedule.
+(2) For the purposes of the Act, the RUC vehicle types and RUC weight bands for type H vehicles are the types and weight bands specified in [Part 2](#DLM4506419) of Schedule 2.
 
-(2A) For the purposes of the Act, the RUC vehicle types and RUC vehicle weight bands for overweight specialist RUC vehicles are the types and weight bands specified in [Part 3](#LMS372533) of the Schedule.
+(2A) For the purposes of the Act, the RUC vehicle types and RUC vehicle weight bands for overweight specialist RUC vehicles are the types and weight bands specified in [Part 3](#LMS372533) of Schedule 2.
 
 (3) Despite subclause (2), a type H vehicle that is carrying, rather than towing, a RUC vehicle that ordinarily forms part of the relevant combination vehicle—
 
@@ -156,8 +168,11 @@ These regulations come into force on 1 August 2012.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 1 April 2024, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 4(1): amended, on 1 July 2020, by [regulation 5(1)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 4(2): amended, on 1 April 2024, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 4(2A): inserted, on 1 July 2020, by [regulation 5(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Regulation 4(2A): amended, on 1 April 2024, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Regulation 4(3): inserted, on 1 July 2013, by [regulation 5](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178916) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 - Regulation 4(3): amended, on 1 July 2020, by [regulation 5(3)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337129) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 - Regulation 4(4): inserted, on 1 July 2013, by [regulation 5](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178916) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
@@ -435,11 +450,56 @@ The following information must be included on an additional licence:
 
 (6) For the purposes of subclauses (2) to (5), an adjustable bracket may be used to affix the hubodometer to the axle or wheel of the RUC vehicle but the bracket must be welded, riveted, or otherwise modified to ensure that once secured it is rigid and not adjustable.
 
+<a id="LMS949801"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS949716)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 April 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949800"></a>
+
+## Part 1 Provisions relating to Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 April 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
+<a id="LMS949799"></a>
+
+#### 1 Application for distance licence for light electric RUC vehicle
+
+(1) This clause applies to an application for a distance licence made on or after 1 April 2024 in relation to a light electric RUC vehicle—
+
+- (a) registered under [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 on or before 31 March 2024; and
+- (b) for which a distance licence has not previously been issued.
+
+(2) The application must, in addition to containing the information required by [regulation 7](#DLM4506477), specify the distance travelled by the vehicle as recorded by the vehicle’s distance recorder on the date of the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 April 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
+
 <a id="DLM4506490"></a>
 
-## Schedule RUC vehicle types and RUC weight bands
+## Schedule 2 RUC vehicle types and RUC weight bands
 
 [r 4](#DLM4506421)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: replaced, on 1 April 2024, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
 
 <a id="DLM4506417"></a>
 
@@ -456,7 +516,8 @@ The following information must be included on an additional licence:
 | **RUC vehicle type number** | **RUC weight band** | **Description of RUC vehicle** |
 | --- | --- | --- |
 | *Powered vehicles* |  |  |
-| 1 | RUC weight of not more than 3 500 kg<br>RUC weight of more than 3 500 kg but not more than 6 000 kg<br>RUC weight of more than 6 000 kg but not more than 9 000 kg<br>RUC weight of more than 9 000 kg | Powered vehicle with 2 axles (except type 2 or 299 RUC vehicles) |
+| 1 | RUC weight of not more than 3 500 kg<br>RUC weight of more than 3 500 kg but not more than 6 000 kg<br>RUC weight of more than 6 000 kg but not more than 9 000 kg<br>RUC weight of more than 9 000 kg | Powered vehicle with 2 axles (except type 12, 2, or 299 RUC vehicles) |
+| 12 | RUC weight of not more than 3 500 kg | Powered plug-in hybrid electric RUC vehicle with 2 axles |
 | 2 | RUC weight of not more than 6 000 kg<br>RUC weight of more than 6 000 kg but not more than 9 000 kg<br>RUC weight of more than 9 000 kg but not more than 12 000 kg<br>RUC weight of more than 12 000 kg | Powered vehicle with 1 single-tyred spaced axle and 1 twin-tyred spaced axle |
 | 311 | RUC weight of not more than 18 000 kg<br>RUC weight of more than 18 000 kg | Powered passenger service vehicle with 3 axles |
 | 6 | RUC weight of not more than 12 000 kg<br>RUC weight of more than 12 000 kg but not more than 18 000 kg<br>RUC weight of more than 18 000 kg | Powered vehicle with 3 axles (except type 308, 309, 311, 399, or 413 RUC vehicles) |
@@ -494,20 +555,22 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(1)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(2)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule Part 1: amended, on 1 July 2014, by [regulation 5(3)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(a)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(b)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(c)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(d)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(e)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(f)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(g)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(h)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(j)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 1: amended, on 1 July 2013, by [regulation 8(1)(k)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 April 2024, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Schedule 2 Part 1: amended, on 1 April 2024, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+- Schedule 2 Part 1: amended, on 1 July 2014, by [regulation 5(1)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 2 Part 1: amended, on 1 July 2014, by [regulation 5(2)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 2 Part 1: amended, on 1 July 2014, by [regulation 5(3)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(a)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(b)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(c)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(d)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(e)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(f)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(g)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(h)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(j)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 1: amended, on 1 July 2013, by [regulation 8(1)(k)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 
 </details>
 
@@ -573,39 +636,39 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2: amended, on 10 December 2021, by [regulation 4](../2021/305-road-user-charges-amendment-regulations-2021.md#LMS552878) of the Road User Charges Amendment Regulations 2021 (LI 2021/305).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(3)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(4)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(5)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(6)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2020, by [regulation 6(7)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
-- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(1)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(2)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule Part 2: amended, on 1 July 2015, by [regulation 4(3)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
-- Schedule Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(2)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(3)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(4)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(5)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(a)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(b)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(b)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(c)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(d)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(e)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(e)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(f)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(g)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(h)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(h)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(6)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(7)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(8)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(9)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(10)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
-- Schedule Part 2: amended, on 1 July 2013, by [regulation 8(11)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 10 December 2021, by [regulation 4](../2021/305-road-user-charges-amendment-regulations-2021.md#LMS552878) of the Road User Charges Amendment Regulations 2021 (LI 2021/305).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(2)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(3)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(4)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(5)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(6)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2020, by [regulation 6(7)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 2: amended, on 1 July 2015, by [regulation 4(1)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule 2 Part 2: amended, on 1 July 2015, by [regulation 4(2)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule 2 Part 2: amended, on 1 July 2015, by [regulation 4(3)](../2015/86-road-user-charges-amendment-regulations-2015.md#DLM6465782) of the Road User Charges Amendment Regulations 2015 (LI 2015/86).
+- Schedule 2 Part 2: amended, on 1 July 2014, by [regulation 5(4)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 2 Part 2: amended, on 1 July 2014, by [regulation 5(5)](../2014/145-road-user-charges-amendment-regulations-2014.md#DLM6088253) of the Road User Charges Amendment Regulations 2014 (LI 2014/145).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(2)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(3)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(4)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(5)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(a)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(b)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(b)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(c)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(d)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(e)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(e)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(f)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(g)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(h)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(h)(ii)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(6)(i)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(7)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(8)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(9)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(10)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
+- Schedule 2 Part 2: amended, on 1 July 2013, by [regulation 8(11)](../2013/133-road-user-charges-amendment-regulations-2013.md#DLM5178919) of the Road User Charges Amendment Regulations 2013 (SR 2013/133).
 
 </details>
 
@@ -617,7 +680,7 @@ The following information must be included on an additional licence:
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: inserted, on 1 July 2020, by [regulation 6(8)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
+- Schedule 2 Part 3: inserted, on 1 July 2020, by [regulation 6(8)](../2020/74-road-user-charges-amendment-regulations-2020.md#LMS337133) of the Road User Charges Amendment Regulations 2020 (LI 2020/74).
 
 </details>
 
@@ -654,6 +717,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Road User Charges Amendment Regulations 2021](../2021/305-road-user-charges-amendment-regulations-2021.md#LMS552871) (LI 2021/305)
 
