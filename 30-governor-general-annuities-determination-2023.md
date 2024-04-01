@@ -10,9 +10,9 @@ gazetted: "2023-03-16"
 
 # Governor-General (Annuities) Determination 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/30/en/2024-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/30/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2024
+**Version as at:** 1 April 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -22,7 +22,7 @@ This determination is administered by the Remuneration Authority.
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Annuities) Determination 2023: expired, on 31 March 2024, by [clause 3](#LMS821161).
+- Governor-General (Annuities) Determination 2023: revoked, on 1 April 2024 (after expiring on 31 March 2024), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/21-governor-general-annuities-determination-2024.md) of the Governor-General (Annuities) Determination 2024 (SL 2024/21).
 
 </details>
 
@@ -122,5 +122,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Governor-General (Annuities) Determination 2024 (SL 2024/21): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/21-governor-general-annuities-determination-2024.md)
 
 Governor-General (Annuities) Determination 2023 (SL 2023/30): [clause 3](#LMS821161)
