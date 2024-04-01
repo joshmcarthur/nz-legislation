@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 1 April 2024
 
 Jerry Mateparae, Governor-General
 
@@ -5076,26 +5076,46 @@ SR 1986/221 [r 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 The diagrams in [clauses 6 to 8](#DLM5790134) depict—
 
-- (a) the tail-width measuring device and the parts of the body of a spiny rock lobster (except the exoskeleton) referred to in this schedule; and
-- (b) the physical features by which male and female spiny rock lobsters may be distinguished.
+- (a) the tail-width measuring device and the parts of the body of a rock lobster (except the exoskeleton) referred to in this schedule; and
+- (b) the physical features by which male and female rock lobsters may be distinguished.
 
 SR 1986/221 r 25A(7)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(a): amended, on 1 April 2024, by [regulation 16(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 1(b): amended, on 1 April 2024, by [regulation 16(1)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 ### Measuring spiny rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 April 2024, by [regulation 16(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM5790127"></a>
 
-#### 2 Width of tail of spiny rock lobster
+#### 2 Width of tail of rock lobster
 
-The width of the tail of a spiny rock lobster is the distance measured in a straight line from the tip of one primary pleural spine on the second abdominal segment of the tail to the tip of the other primary pleural spine on that segment.
+The width of the tail of a rock lobster is the distance measured in a straight line from the tip of one primary pleural spine on the second abdominal segment of the tail to the tip of the other primary pleural spine on that segment.
 
 SR 1986/221 [r 25A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2 heading: amended, on 1 April 2024, by [regulation 16(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 2: amended, on 1 April 2024, by [regulation 16(4)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM5790128"></a>
 
-#### 3 Disputes about width of tail of spiny rock lobster
+#### 3 Disputes about width of tail of rock lobster
 
-(1) If there is a dispute about whether a spiny rock lobster is undersize, the matter must be determined by measuring the width of the tail—
+(1) If there is a dispute about whether a rock lobster is undersize, the matter must be determined by measuring the width of the tail—
 
 - (a) in accordance with this clause; and
 - (b) using the tail-width measuring device described in subclause (2) and depicted in [clause 6](#DLM5790134).
@@ -5107,79 +5127,116 @@ SR 1986/221 [r 25A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
   - (i) each set of arms must have one arm with a raised L-shaped projection (the **measuring bar**); and
   - (ii) the second arm must be marked with a line 2 mm away from, and parallel to, the projected edge of the central column of the device, and be marked with—
     - (A) “60” and “F”, for measuring the tail of a female spiny rock lobster; or
-    - (B) “54” and “M”, for measuring the tail of a male spiny rock lobster.
+    - (B) “54” and “M”, for measuring the tail of a male spiny rock lobster; or
+    - (C) “90” and “F”, for measuring the tail of a female packhorse rock lobster; or
+    - (D) “84” and “M”, for measuring the tail of a male packhorse rock lobster.
 
 (3) In each case, the tail must be measured, using the relevant set of caliper-type arms, in the following manner:
 
-- (a) the spiny rock lobster or tail must be held with the ventral side uppermost; and
+- (a) the rock lobster or tail must be held with the ventral side uppermost; and
 - (b) the tip of one of the primary pleural spines on the second abdominal segment must be brought into contact with the inside face of the longer section of the measuring bar (in this position the measuring bar being used will not normally be visible to the person measuring); and
 - (c) with the tip of the spine in this position, the measuring device must be rotated to determine whether or not there is a position in which the tip of the other primary pleural spine on the second abdominal segment will reach that part of the inside edge of the other arm of the device that extends from the line referred to in subclause (2)(b)(ii) to the unattached end of the arm (the **measuring edge**).
 
 (4) No more pressure must be applied to the tail or to the measuring device than is necessary to make the measurement specified in subclause (3).
 
-(5) The spiny rock lobster is undersize if, when the tip of one spine is in contact with the inside face of the longer section of the measuring bar, the tip of the other spine fails to reach the measuring edge of the other relevant arm of the measuring device.
+(5) The rock lobster is undersize if, when the tip of one spine is in contact with the inside face of the longer section of the measuring bar, the tip of the other spine fails to reach the measuring edge of the other relevant arm of the measuring device.
 
-(6) The measurement of the tail width of a spiny rock lobster is to be treated as not complying with subclause (3) if it is carried out by means of a tail-width measuring device that, since having been supplied by the chief executive, has been altered or added to or adapted in such a way as to decrease the distance between the relevant measuring bar and measuring edge.
+(6) The measurement of the tail width of a rock lobster is to be treated as not complying with subclause (3) if it is carried out by means of a tail-width measuring device that, since having been supplied by the chief executive, has been altered or added to or adapted in such a way as to decrease the distance between the relevant measuring bar and measuring edge.
 
 SR 1986/221 [r 25A(3), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3 heading: amended, on 1 April 2024, by [regulation 16(5)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(1): amended, on 1 April 2024, by [regulation 16(6)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(2)(b)(ii)(C): inserted, on 1 April 2024, by [regulation 16(7)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(2)(b)(ii)(D): inserted, on 1 April 2024, by [regulation 16(7)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(3)(a): amended, on 1 April 2024, by [regulation 16(6)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(5): amended, on 1 April 2024, by [regulation 16(6)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 3(6): amended, on 1 April 2024, by[regulation 16(6)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 ### Measuring packhorse rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 April 2024, by [regulation 16(8)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 <a id="DLM5790132"></a>
 
 #### 4 Length of packhorse rock lobster tail
 
-The length of the tail of a packhorse rock lobster is the distance measured in a straight line, with the tail laid flat, from the posterior side of the calcified bar on the underside of the first abdominal segment of the tail to the posterior edge of the telson of the tail fan.
+<details><summary>Amendment history</summary>
 
-SR 1986/221 [r 25A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+- Schedule 4 clause 4: revoked, on 1 April 2024, by [regulation 16(9)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5790133"></a>
 
 #### 5 Disputes about length of packhorse rock lobster
 
-(1) If there is a dispute about whether a packhorse rock lobster is undersize, the matter must be determined by measuring the length of the tail—
+<details><summary>Amendment history</summary>
 
-- (a) in accordance with this clause; and
-- (b) using the tail-length measuring device described in subclause (2).
+- Schedule 4 clause 5: revoked, on 1 April 2024, by [regulation 16(9)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
-(2) The tail-length measuring device must be a device—
+</details>
 
-- (a) supplied by the chief executive; and
-- (b) consisting of a rigid metal bar with a pin set in it.
-
-(3) The tail length must be measured in the following manner:
-
-- (a) the pin of the measuring device must be placed against the mid-point on the posterior side of the calcified bar on the first abdominal segment of the tail; and
-- (b) with the pin in that position and the tail laid flat, the measuring device must be brought into line with the posterior edge of the telson of the tail fan and the length of the tail is the distance indicated on the bar of the measuring device from the pin to that posterior edge; and
-- (c) no more pressure must be applied to the tail and the measuring device than is necessary to—
-  - (i) cause the calcified bars on the ventral surface of the tail to just touch the measuring device; and
-  - (ii) bring the pin and the bar of the device into contact with the relevant points of measurement.
-
-SR 1986/221 [r 25A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790134"></a>
 
-#### 6 Tail-width measuring device for spiny rock lobster
+#### 6 Tail-width measuring device for rock lobster
 
-The following diagram depicts the tail-width measuring device for spiny rock lobster:
+(1) The following diagram depicts the tail-width measuring device for spiny rock lobster:
 
 ![Tail-width measuring device for spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g1.jpg)
 
+(2) The following diagram depicts the tail-width measuring device for packhorse rock lobster:
+
+![tail-width measuring device for packhorse rock lobster](482-fisheries-amateur-fishing-regulations-2013/fishamesch4cl2g1v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6 heading: amended, on 1 April 2024, by [regulation 16(10)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 6(2): inserted, on 1 April 2024, by [regulation 16(11)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM5790136"></a>
 
-#### 7 Ventral view of male spiny rock lobster
+#### 7 Ventral view of male rock lobster
 
-The following diagram depicts the ventral view of a male spiny rock lobster:
+The following diagram depicts the ventral view of a male rock lobster:
 
 ![Ventral view of male spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g2.jpg)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 7 heading: amended, on 1 April 2024, by [regulation 16(12)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 7: amended, on 1 April 2024, by [regulation 16(13)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
 <a id="DLM5790138"></a>
 
-#### 8 Ventral view of female spiny rock lobster
+#### 8 Ventral view of female rock lobster
 
-The following diagram depicts the ventral view of a female spiny rock lobster:
+The following diagram depicts the ventral view of a female rock lobster:
 
 ![Ventral view of female spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g3.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8 heading: amended, on 1 April 2024, by [regulation 16(14)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+- Schedule 4 clause 8: amended, on 1 April 2024, by [regulation 16(15)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891933) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
 
 SR 2001/253 [Schedule 1](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78080)
 
