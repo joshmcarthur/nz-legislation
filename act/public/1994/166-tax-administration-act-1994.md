@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2024
+**Version as at:** 1 April 2024
 
 **Assent:** 20 December 1994
 
@@ -5529,6 +5529,18 @@ An employee who is required to provide employment income information relating to
 
 </details>
 
+<a id="LMS952717"></a>
+
+#### 23IB Employment income information requirements in relation to certain cross-border employees
+
+A person that is required to provide employment income information relating to a PAYE income payment to the Commissioner under [section RA 15(4B)](../2007/97-income-tax-act-2007.md#DLM1519761) of the Income Tax Act 2007 must deliver the information in the prescribed format by 31 May after the end of the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 23IB: inserted, on 1 April 2024, by [section 167](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS811269) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 <a id="LMS191844"></a>
 
 #### 23J Delivery of employment income information for certain special payments
@@ -6037,7 +6049,7 @@ A payee, other than a non-resident entertainer, may apply to the Commissioner, u
 
 **Notifying payee of exempt payment**
 
-(1) The Commissioner may notify a payee under [schedule 5](#LMS195590), part C, clause 6 that 1 or more schedular payments that they are entitled to receive are payments for which no amount of tax is to be withheld.
+(1) The Commissioner may notify a payee under [schedule 5](#LMS195590), part C, clause 6 that 1 or more schedular payments that they are entitled to receive are payments for which no amount of tax is to be withheld. For this purpose, the Commissioner may include in the notification a retroactive period of up to 92 days before the date of their application in which to include a schedular payment.
 
 **What this section does not apply to**
 
@@ -6050,7 +6062,47 @@ A payee, other than a non-resident entertainer, may apply to the Commissioner, u
 
 - Section 24H: replaced, on 1 April 2019, by [section 279](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175693) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 24H(1) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 24H(1): amended, on 1 April 2024, by [section 168](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749903) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 24H(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS952728"></a>
+
+#### 24HB Schedular payments: tax obligations undertaken by nominated persons
+
+**When this section applies**
+
+(1) This section applies in relation to a non-resident contractor that has a schedular payment under [schedule 4](../2007/97-income-tax-act-2007.md#DLM1523257), part A of the Income Tax Act 2007 for a tax year, if the non-resident contractor has made an arrangement with a person resident in New Zealand in relation to their PAYE, FBT, and ESCT obligations.
+
+**Nominating person to carry out tax obligations**
+
+(2) The contractor may nominate the person to carry out the contractor’s tax obligations under [section 124F](#LMS184699).
+
+**Notifying Commissioner**
+
+(3) The nominated person must notify the Commissioner that they act on behalf of the contractor in discharging the contractor’s tax obligations for the tax year in relation to unpaid tax.
+
+**Compliance history**
+
+(4) The actions of the nominated person or a party to the arrangement with the contractor may provide a compliance history for the purposes of [section RD 24(1)(c)](../2007/97-income-tax-act-2007.md#DLM1519993) of the Income Tax Act 2007, and for an application under [section 24H](#DLM1252607) for an exempt payment.
+
+**No separate return**
+
+(5) The contractor may not make a separate assessment or return for the tax year in relation to the arrangement unless they are, for part of the corresponding income year, not part of the arrangement.
+
+**Joint and several liability**
+
+(6) Each person who is part of the arrangement is jointly and severally liable for the contractor’s unpaid tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 24HB: inserted, on 1 April 2024, by [section 169](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749905) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 24HB(1): amended, on 1 April 2024, by [section 133(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935851) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 24HB(3): amended, on 1 April 2024, by [section 133(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935851) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 24HB(5): amended, on 1 April 2024, by [section 133(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935851) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 24HB(6): amended, on 1 April 2024, by [section 133(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935851) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 24HB(6): amended, on 1 April 2024, by [section 133(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS935851) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -8817,9 +8869,8 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 (1) The question whether trees are ornamental or incidental arises under the following provisions of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 
 - (a) [section CB 25](../2007/97-income-tax-act-2007.md#DLM1512470):
-- (c) [section EB 24](../2007/97-income-tax-act-2007.md#DLM1514338):
-- (c) [sections FB 6](../2007/97-income-tax-act-2007.md#DLM1516339) and [FB 7](../2007/97-income-tax-act-2007.md#DLM1516341):
-- (d) [sections GC 1](../2007/97-income-tax-act-2007.md#DLM1517069) and [GC 2](../2007/97-income-tax-act-2007.md#DLM1517074).
+- (b) [sections FB 6](../2007/97-income-tax-act-2007.md#DLM1516339) and [FB 7](../2007/97-income-tax-act-2007.md#DLM1516341):
+- (c) [sections GC 1](../2007/97-income-tax-act-2007.md#DLM1517069) and [GC 2](../2007/97-income-tax-act-2007.md#DLM1517074).
 
 (2) A certificate as to whether trees are ornamental or incidental provides conclusive evidence on the question if it is given by—
 
@@ -8839,7 +8890,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 <details><summary>Amendment history</summary>
 
 - Section 44C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 44C(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44C(1): replaced, on 1 April 2024, by [section 136](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945181) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 44C(2)(a): amended, on 1 April 2005, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(2)(a): amended, on 1 April 2005, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 44C(3): amended (with effect on 1 April 2008), on 8 December 2009 (applying for 2008–09 and later income years), by [section 135(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517746) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -21632,6 +21683,30 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 </details>
 
+<a id="LMS952732"></a>
+
+#### 141GC Grace periods for certain schedular payments
+
+(1) This section applies when—
+
+- (a) a person (the **payer**) makes a schedular payment referred to in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) and [schedule 4](../2007/97-income-tax-act-2007.md#DLM1523257), part A of the Income Tax Act 2007 to a non-resident contractor; and
+- (b) at the time of the payment, it is unclear whether the payer is liable to withhold an amount of tax for the schedular payment, whether because of the application of an exemption threshold or otherwise; and
+- (c) some or all of the amount of tax is underpaid at the due date for payment of the tax; and
+- (d) the payer is able to demonstrate that they have taken reasonable measures to comply with their tax obligations for the schedular payment.
+
+(2) When a threshold under [section RD 8](../2007/97-income-tax-act-2007.md#DLM1519955) of that Act has been breached, the payer has a 60-day period (the **grace period**) during which they must make a reasonable effort to meet or correct their tax obligations relating to the schedular payments made to the person in relation to the time the person was in New Zealand. The grace period starts to run from the earlier of—
+
+- (a) the date of the breach:
+- (b) the date on which the employer could reasonably foresee that a breach will occur.
+
+(3) To the extent to which the payer remedies the underpayment of the amount of tax by the end of the grace period, the payer is not liable to pay interest under [Part 7](#DLM354985) or a penalty under [Part 9](#DLM356110).
+
+<details><summary>Amendment history</summary>
+
+- Section 141GC: inserted, on 1 April 2024, by [section 199](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749939) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 <a id="DLM356609"></a>
 
 #### 141H Reduction for disclosure of unacceptable tax position
@@ -24669,7 +24744,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) dividing the amount written off by 0.33 and reducing the tax loss by that amount, if the taxpayer is not a company; or
 - (b) dividing the amount written off by 0.28 and reducing the tax loss by that amount, if the taxpayer is a company.
 
-(5BA) If the Commissioner writes off outstanding tax for a taxpayer who has an excess amount under [section EL 4](../2007/97-income-tax-act-2007.md#LMS223669) of the Income Tax Act 2007, the Commissioner must extinguish all or part of the taxpayer’s excess amount by—
+(5BA) If the Commissioner writes off outstanding tax for a taxpayer who has an excess amount under section [EL 4](../2007/97-income-tax-act-2007.md#LMS223669) or [EL 20](../2007/97-income-tax-act-2007.md#LMS223711) of the Income Tax Act 2007, the Commissioner must extinguish all or part of the taxpayer’s excess amount by—
 
 - (a) dividing the amount written off by 0.33 and reducing the excess amount by that amount, if the taxpayer is not a company; or
 - (b) dividing the amount written off by 0.28 and reducing the excess amount by that amount, if the taxpayer is a company.
@@ -24700,6 +24775,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 177C(5): replaced, on 2 November 2012, by [section 204](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986009) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 177C(5): amended (with effect on 1 April 2018), on 31 March 2023, by [section 208(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) (and see [section 208(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5BA) inserted, on 1 April 2023, by [section 208(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 177C(5BA): amended, on 1 April 2024, by [section 208(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(5B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C) replaced, on 1 April 2023, by [section 208(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749948) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section 177C(6): replaced, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by [section 135(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326429) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -26691,44 +26767,13 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 #### 225ABA Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock
 
-(1) This section provides a power to extend the period, or specify another later period, during which certain provisions of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) apply in relation to certain disposals of trading stock.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue,—
-
-- (a) replace the date on which the period specified in 1 or more of [sections FZ 9(c)(i)](../2007/97-income-tax-act-2007.md#LMS484618), [GZ 4(b)(i)](../2007/97-income-tax-act-2007.md#LMS483809), and [GZ 5(1)(b)(i)](../2007/97-income-tax-act-2007.md#LMS483812) of the Income Tax Act 2007 ends with another date that is later than the one it replaces:
-- (b) specify a period for the purposes of 1 or more of [sections FZ 9(c)(ii)](../2007/97-income-tax-act-2007.md#LMS484618), [GZ 4(b)(ii)](../2007/97-income-tax-act-2007.md#LMS483809), and [GZ 5(1)(b)(ii)](../2007/97-income-tax-act-2007.md#LMS483812) of that Act.
-
-(3) An Order in Council under subsection (2)(a) to replace the existing end date of a period must be made before that date.
-
-(4) The Minister of Revenue may recommend the making of an Order in Council under subsection (2)(a) only if satisfied that people in New Zealand are likely to continue, beyond the expiry of the existing period, to be significantly adversely affected by COVID-19.
-
-(5) The period specified by an Order in Council made under subsection (2)(b) may begin before the date on which the Order in Council comes into force.
-
-(6) The Minister of Revenue may recommend the making of an Order in Council under subsection (2)(b) only if satisfied that—
-
-- (a) an event has occurred that meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
-- (b) people in New Zealand were being significantly adversely affected as a consequence of the event at the beginning of the period that is to be recommended is specified; and
-- (c) people in New Zealand—
-  - (i) were being significantly adversely affected as a consequence of the event at the end of the period that is to be recommended is specified; or
-  - (ii) are likely to continue to be significantly adversely affected as a consequence of the event at least until the end of the period that is to be recommended is specified.
-
-(7) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 225ABA: inserted, on 30 March 2021, by [section 176](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468349) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 225ABA: repealed, on 1 April 2024, by [section 157](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945182) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS188859"></a>
 
@@ -28063,6 +28108,18 @@ This schedule contains the following parts:
 - Schedule 7 clause 3: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 7 clause 3 heading: replaced, on 23 March 2020, by [section 239(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule 7 clause 3(3): inserted, on 23 March 2020, by [section 239(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+
+</details>
+
+<a id="LMS952740"></a>
+
+#### 3B GST registration status
+
+Despite [section 18](#DLM350412), the Commissioner may supply information to an operator of an electronic marketplace about the registration status of a person under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) for the purposes of enabling the operator to determine whether they are required to make a deduction under [section 20(3)(de)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act for a flat-rate credit that is required to be passed on to an underlying supplier of listed services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3B: inserted, on 1 April 2024, by [section 213(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749960) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
