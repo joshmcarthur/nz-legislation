@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 1 April 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -112,7 +112,9 @@ In this rule, unless the context otherwise requires,—
 
 - (a) is principally designed for off-road use; and
 - (b) has 3 or more wheels; and
-- (c) has an engine capacity exceeding 50 ml; and
+- (c) is powered by either or both of the following:
+  - (i) an internal combustion engine with an engine capacity exceeding 50 ml:
+  - (ii) an electric motor with an output exceeding 4 kW; and
 - (d) has a gross weight of less than 1 000 kg
 
 **alley lamp** means a work lamp designed primarily to provide a fixed or movable beam of light to the side of a vehicle to which it is fitted
@@ -587,6 +589,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **agricultural tractor**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 1.6 **agricultural trailer**: inserted, on 1 June 2013, by [clause 6(1)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 1.6 **all terrain vehicle**: amended, on 1 June 2013, by [clause 6(2)](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102730) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
+- Clause 1.6 **all terrain vehicle** paragraph (c): replaced, on 1 April 2024, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
 - Clause 1.6 **approved**: amended, on 1 November 2013, by [clause 6(1)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
@@ -3257,6 +3260,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Land Transport (Road User) Amendment Rule 2023](../2023/268-land-transport-road-user-amendment-rule-2023.md#LMS881934) (SL 2023/268)
 
