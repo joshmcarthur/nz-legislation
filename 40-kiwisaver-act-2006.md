@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2023-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2023
+**Version as at:** 1 April 2024
 
 **Assent:** 6 September 2006
 
@@ -6021,13 +6021,15 @@ For the avoidance of doubt, the Crown or any other person does not provide a fin
   - (ii) the effective date of the transfer:
   - (iii) details of the new scheme or old scheme such as the scheme’s registered name and number, address, and tax file number:
   - (iv) the date on which the person first became a member of a KiwiSaver scheme, if the old scheme is a KiwiSaver scheme:
-  - (v) information about claims made under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994 for the person.
+  - (v) information about claims made under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994 for the person:
+- (d) information relating to the administration of the estate of a person who is a deceased member of a scheme.
 
 (2) Nothing in subsection (1) removes an obligation imposed on a provider under this Act to communicate information.
 
 <details><summary>Amendment history</summary>
 
 - Section 220B: replaced, on 2 June 2016, by [section 218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516277) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 220B(1)(d): inserted, on 1 April 2024, by [section 171](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844416) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -7560,6 +7562,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [section 171](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844416)
 
 Criminal Proceeds (Recovery) Amendment Act 2023 (2023 No 6): Part 2 [subpart 1](../2023/6-criminal-proceeds-recovery-amendment-act-2023.md#LMS748184)
 
