@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 April 2024
 
 **Assent:** 22 July 1991
 
@@ -1380,6 +1380,27 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 24 May 2013, by [section 24](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756212) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+
+</details>
+
+<a id="LMS948555"></a>
+
+#### 29C Minister’s functions in relation to feedback from iwi or hapū when considering application
+
+(1) This section applies if—
+
+- (a) the applicant is a previous or current permit holder or a previous or existing privilege holder; and
+- (b) the applicant, in their capacity as a previous or current permit holder or a previous or existing privilege holder, is or was required to submit an iwi engagement report or reports under [section 33C](#DLM5228915); and
+- (c) the applicant is applying for a permit for which an iwi engagement report is required under [section 33C](#DLM5228915).
+
+(2) If this section applies, before granting a permit, the Minister—
+
+- (a) must have regard to feedback provided in iwi engagement reports and at annual review meetings about the quality of the applicant’s previous engagement with iwi or hapū in the applicant’s capacity as a previous or current permit holder or a previous or existing privilege holder; and
+- (b) may have regard to any other feedback from iwi or hapū about the quality of the applicant’s previous engagement with iwi or hapū, in the applicant’s capacity as a previous or current permit holder or a previous or existing privilege holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 1 April 2024, by [section 11](../2023/53-crown-minerals-amendment-act-2023.md#LMS788113) of the Crown Minerals Amendment Act 2023 (2023 No 53).
 
 </details>
 
