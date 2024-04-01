@@ -10,9 +10,9 @@ gazetted: "2012-06-14"
 
 # Road User Charges (Exemption Period for Light Electric RUC Vehicles) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/140/en/2021-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/140-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/140/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2021
+**Version as at:** 1 April 2024
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges (Exemption Period for Light Electric RUC Vehicles) Order 2012: revoked, on 1 April 2024, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12).
+
+</details>
 
 Pursuant to [section 37](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM4075211) of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -88,5 +94,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): Part 2 [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md)
 
 [Road User Charges (Exemption Period for Light Electric RUC Vehicles) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/304-road-user-charges-exemption-period-for-light-electric-ruc-vehicles-amendment.md) (LI 2021/304)
