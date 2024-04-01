@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2024
+**Version as at:** 1 April 2024
 
 **Assent:** 1 November 2007
 
@@ -5348,6 +5348,7 @@ This subsection is overridden by subsection (6).
 - (c) an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of [section CD 26(2)(b)](#DLM1512630) and this section; or
 - (d) an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or [section EC 16](#DLM1514379) (Valuation under herd scheme) or [EC 20](#DLM1514392) (Herd livestock disposed of before values determined); or
 - (db) an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under [section EC 4C](#DLM5498096) (Value and timing of transfers); or
+- (dc) an amount is derived by the company that is subject to [section HC 38(3)](#LMS960436) (Beneficiary income of certain close companies); or
 - (e) the amount is described in [section CZ 9(1)](#DLM1513521) (Available capital distribution amount: 1965 and 1985–1992).
 
 **Disposal of shares received in a share-for-share exchange**
@@ -5475,6 +5476,7 @@ adjusted tax value, amalgamated company, amalgamating company, amalgamation, amo
 
 - Section CD 44(7)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 4(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819601) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)(db): inserted (with effect on 28 March 2012), on 24 February 2016, by [section 75(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391618) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(7)(dc): inserted, on 1 April 2024, by [section 15(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844231) (and see [section 15(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844231) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CD 44(7B) heading: inserted, on 30 March 2022, by [section 54(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544059) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(7B): inserted, on 30 March 2022, by [section 54(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544059) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) (and see [section 23(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -6045,20 +6047,54 @@ accommodation, amount, business, income year, minister of religion
 
 (3) When an amount of tax is not withheld or when payment is insufficient as described in [section RD 21](#DLM1519986), [RD 62B](#LMS851117), or [RD 71B](#LMS851122), as applicable, and the employee must undertake the relevant tax obligations in relation to employment, they must do so as if an employer, and, for this purpose, may pay the initial amount of tax for the payment as a lump sum.
 
+**Meeting or correcting employment-related tax obligations**
+
+(3B) Subsection (3C) applies when the employer or other person that the PAYE rules apply to under [section RD 2(2)](#DLM1519938) has taken reasonable measures to manage their employment-related tax obligations, and—
+
+- (a) the employee is a New Zealand resident working outside New Zealand for a period, and during that period the employee receives an unexpected PAYE income payment:
+- (b) the employee is present in New Zealand for a period during which they—
+  - (i) have breached a threshold under [section CW 19](#DLM1513188) (Amounts derived during short-term visits):
+  - (ii) have breached a threshold set out in a double tax agreement:
+  - (iii) have received an unexpected PAYE income payment in the period.
+
+**Grace period**
+
+(3C) The employer or other person that the PAYE rules apply to has a 60-day period within which they must make a reasonable effort to meet or correct their tax obligations relating to the PAYE income payments, employer superannuation cash contributions, or fringe benefits made or provided to the employee for the time the employee was in New Zealand.
+
+**Timing**
+
+(3D) The 60-day period referred to in subsection (3C) starts to run from the earlier of—
+
+- (a) the date of the breach or the payment, as applicable:
+- (b) the date on which the employer could reasonably foresee that a breach or a payment, as applicable, will occur.
+
+**Grace period when employee has undertaken obligations**
+
+(3E) When the employee has undertaken to meet their employment-related tax obligations under subsection (3) for the period during which they are in New Zealand, the employee may be treated as the employer for the purposes of subsection (3C), making the grace period available to the employee.
+
 **Meaning of cross-border employee**
 
-(4) For the purposes of this section and [sections CE 1(3B)](#DLM1512779), [RA 15(4B)](#DLM1519761), [RD 62B](#LMS851117), [RD 65](#DLM1520142), and [RD 71B](#LMS851122), and sections 23IB, [120B](../1994/166-tax-administration-act-1994.md#DLM354993), and [141ED](../1994/166-tax-administration-act-1994.md#DLM1191236) of the Tax Administration Act 1994, a **cross-border employee**—
+(4) For the purposes of this section and [sections CE 1(3B)](#DLM1512779), [RA 15(4B)](#DLM1519761), [RD 62B](#LMS851117), [RD 65](#DLM1520142), and [RD 71B](#LMS851122), and [sections 23IB](../1994/166-tax-administration-act-1994.md#LMS952717), [120B](../1994/166-tax-administration-act-1994.md#DLM354993), and [141ED](../1994/166-tax-administration-act-1994.md#DLM1191236) of the Tax Administration Act 1994, a **cross-border employee**—
 
 - (a) means—
   - (i) for a person providing a service in New Zealand, an employee of a non-resident employer:
   - (ii) for a person providing a service outside New Zealand, a resident employee; and
 - (b) includes a secondee or a person who provides a service for or on behalf of a person who is not resident in New Zealand.
 
-amount of tax, cross-border employee, employee, employer, employment income information, fringe benefit, New Zealand, non-resident, pay, PAYE income payment, resident
+amount of tax, cross-border employee, double tax agreement, employee, employer, employment income information, fringe benefit, New Zealand, non-resident, pay, PAYE income payment, resident
 
 <details><summary>Amendment history</summary>
 
 - Section CE 1F: inserted, on 1 April 2023, by [section 17](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749671) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3B) heading: inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3B): inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3C) heading: inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3C): inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3D) heading: inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3D): inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3E) heading: inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F(3E): inserted, on 1 April 2024, by [section 18(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CE 1F list of defined terms **double tax agreement**: inserted, on 1 April 2024, by [section 18(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749672) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
 
@@ -7576,7 +7612,7 @@ amount, arrangement, Commissioner, income, relative
 
 (2) A person may be treated as deriving an amount—
 
-- (a) on disposal of trading stock under [section GC 1](#DLM1517069) (Disposals of trading stock at below market value):
+- (a) on disposal of trading stock under [section GC 1](#DLM1517069) (Certain disposals of trading stock at below market value):
 - (b) on the lease of a property under [section GC 5](#DLM1517081) (Leases for inadequate rent).
 
 amount, income, lease, trading stock
@@ -7584,6 +7620,7 @@ amount, income, lease, trading stock
 <details><summary>Amendment history</summary>
 
 - Section CH 8(1): amended (with effect on 1 April 2008), on 28 March 2024, by [section 17(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844233) (and see [section 17(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844233) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CH 8(2)(a): amended, on 1 April 2024, by [section 17(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844233) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -10104,6 +10141,10 @@ company, dividend, deductible foreign equity distribution, exempt income, fixed-
 
 (6) The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
+**Relationship with other provisions**
+
+(7) This section overrides [section HC 38](#LMS960436) (Beneficiary income of certain close companies).
+
 amount, company, council-controlled organisation, dividend, double tax agreement, exempt income, foreign company, friendly society, fully imputed, local authority, New Zealand, New Zealand resident, New Zealand tax, resident in New Zealand, shareholder, sickness, accident, or death benefit fund, trustee, wholly-owned group of companies
 
 2004 No 35 [s CW 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -10123,6 +10164,8 @@ amount, company, council-controlled organisation, dividend, double tax agreement
 - Section CW 10(3): repealed, on 1 April 2022, by [section 55(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) (and see [section 55(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 10(7) heading: inserted, on 1 April 2024, by [section 19(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844234) (and see [section 19(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844234) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section CW 10(7): inserted, on 1 April 2024, by [section 19(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844234) (and see [section 19(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844234) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 10 list of defined terms **amount**: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 23(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749676) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section CW 10 list of defined terms **deduction**: repealed, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 10 list of defined terms **double tax agreement**: inserted (with effect on 30 August 2022), on 31 March 2023, by [section 23(6)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749676) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -11707,7 +11750,7 @@ accident insurance contract, exempt income, friendly society, interest, lease, p
 
 **Meaning of reimbursement payment**
 
-(2) For the purposes of this section, [sections CZ 36](#LMS223390), [DF 4](#DLM1513890), and [LB 7](#DLM1777050), **reimbursement payment** means a personal service rehabilitation payment that—
+(2) For the purposes of this section, [sections DF 4](#DLM1513890), [LB 7](#DLM1777050), and [RD 20B](#LMS960469), **reimbursement payment** means a personal service rehabilitation payment that—
 
 - (a) relates to a key aspect of social rehabilitation that is provided to a person in an income year; and
 - (b) is paid to them in an income year that is later than the income year in which they were provided the rehabilitation.
@@ -11725,6 +11768,7 @@ amount, amount of tax, exempt income, income year, pay, personal service rehabil
 - Section CW 35(1)(c): amended (with effect on 1 April 2018), on 18 March 2019, by [section 138(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 35(2): amended, on 1 April 2024, by [section 22](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS912254) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section CW 35(2): amended (with effect on 1 July 2008), on 26 June 2019, by [section 48](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184456) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 35 list of defined terms **reimbursement payment**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
@@ -13041,6 +13085,20 @@ Commissioner, excluded income, goods, GST, GST payable, output tax, pay, registe
 
 2004 No 35 s [CX 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS961221"></a>
+
+#### CX 1B Treatment of flat-rate credits under platform economy rules
+
+For the purposes of the flat-rate credit, as defined in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985, the amount of the credit is excluded income of the person receiving the credit, whether or not the person is a registered person.
+
+amount, excluded income, registered person
+
+<details><summary>Amendment history</summary>
+
+- Section CX 1B: inserted, on 1 April 2024, by [section 24B](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS951223) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
 ### Fringe benefits
 
 ### Introductory provisions
@@ -13850,11 +13908,27 @@ business, charitable organisation, employee, employer, employment, fringe benefi
 
 #### CX 26 Non-liable payments
 
-A benefit received by an employee is not a fringe benefit to the extent to which it is received in a quarter or in an income year in which they derive 1 or more pay-as-you-earn (PAYE) income payments, all of which are not liable for income tax.
+**Employees’ PAYE income payments**
 
-employee, fringe benefit, income tax, income year, PAYE income payment, quarter
+(1) A benefit received by an employee is not a fringe benefit to the extent to which it is received in a quarter or in an income year in which they derive 1 or more pay-as-you-earn (PAYE) income payments, all of which are not liable for income tax.
+
+**Benefit provided during time spent in New Zealand**
+
+(2) Despite subsection (1), some or all of a benefit received by an employee who is not resident in New Zealand but derives a PAYE income payment that is taxable in New Zealand is a fringe benefit only to the extent to which the benefit relates to time spent by the employee in New Zealand.
+
+employee, fringe benefit, income tax, income year, New Zealand, PAYE income payment, quarter, resident
 
 2004 No 35 s [CX 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 26(1) heading: inserted, on 1 April 2024, by [section 28(1)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749684) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 26(2) heading: inserted, on 1 April 2024, by [section 28(1)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749684) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 26(2): inserted, on 1 April 2024, by [section 28(1)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749684) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 26 list of defined terms **New Zealand**: inserted, on 1 April 2024, by [section 28(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749684) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section CX 26 list of defined terms **resident**: inserted, on 1 April 2024, by [section 28(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749684) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
 
 <a id="DLM1513389"></a>
 
@@ -14853,6 +14927,28 @@ To the extent to which [section HC 35](#DLM1517360) (Beneficiary income of minor
 amount, beneficiary income, excluded income, minor
 
 2004 No 35 ss HH 3A–3F
+
+### Certain amounts from trusts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2024, by [section 27(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844241) (and see [section 27(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844241) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960782"></a>
+
+#### CX 58B Amounts derived by certain close companies from trusts
+
+To the extent to which [section HC 38](#LMS960436) (Beneficiary income of certain close companies) applies to an amount of beneficiary income of a close company, the amount is excluded income of the close company.
+
+amount, beneficiary income, close company, excluded income
+
+<details><summary>Amendment history</summary>
+
+- Section CX 58B: inserted, on 1 April 2024, by [section 27(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844241) (and see [section 27(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844241) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="DLM1513484"></a>
 
@@ -16476,15 +16572,13 @@ excluded income, income, income year, interest, pay
 
 #### CZ 38 Disposals of trading stock to non-associates without business purpose
 
-An amount that a person is treated as deriving in an income year under [section GZ 5](#LMS483812) (Disposals of trading stock to non-associates) is income of the person for the income year.
-
-amount, income, income year
-
 <details><summary>Amendment history</summary>
 
-- Section CZ 38: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 25](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468165) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section CZ 38: repealed, on 1 April 2024, by [section 32](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945091) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS478297"></a>
 
@@ -16932,6 +17026,10 @@ ancillary tax, deduction, ESCT, FBT, general permission, global anti-base erosio
 - (a) they are allowed a deduction for expenditure that they incur in acquiring or producing the goods or services; or
 - (b) they are allowed a deduction for an amount of depreciation loss for the goods or services.
 
+**Treatment of flat-rate credit**
+
+(2B) For the purposes of subsections (1) and (2), an underlying supplier referred to in [section 8C](../1985/141-goods-and-services-tax-act-1985.md#LMS952241) of the Goods and Services Tax Act 1985 who is not a registered person is treated as if they were a registered person for the purposes of this section in relation to a deduction for expenditure to the extent to which the expenditure is attributable to a supply of listed services.
+
 **Exclusion**
 
 (3) Subsection (2) does not apply to an adjustment made in relation to a capital asset.
@@ -16956,6 +17054,8 @@ amount, Commissioner, deductible output tax, deduction, depreciable property, de
 - Section DB 2(2): amended, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by [section 37(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 37(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by [section 10](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226517) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DB (2B) heading: inserted, on 1 April 2024, by [section 36](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804802) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section DB (2B): inserted, on 1 April 2024, by [section 36](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS804802) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section DB 2(3): substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by [section 37(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2 list of defined terms **deductible output tax**: inserted, on 21 December 2010, by [section 37(4)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DB 2 list of defined terms **taxable supply**: repealed, on 21 December 2010, by [section 37(4)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123489) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -19632,7 +19732,7 @@ amount, arrangement, close company, Commissioner, deduction, depreciation loss, 
 
 (2) A person may be treated as providing an amount—
 
-- (a) for acquisition of trading stock, under [section GC 1](#DLM1517069) (Disposals of trading stock at below market value):
+- (a) for acquisition of trading stock, under [section GC 1](#DLM1517069) (Certain disposals of trading stock at below market value):
 - (b) for lease of a property, under [section GC 5](#DLM1517081) (Leases for inadequate rent).
 
 **Link with subpart DA**
@@ -19642,6 +19742,12 @@ amount, arrangement, close company, Commissioner, deduction, depreciation loss, 
 deduction, general limitations, general permission, lease, trading stock
 
 2004 No 35 ss [GD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 59(2)(a): amended, on 1 April 2024, by [section 39](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945093) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 ### Emissions units and liabilities under Climate Change Response Act 2002
 
@@ -19898,6 +20004,74 @@ adjusted tax value, amount, capital contribution, capital contribution property,
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS959607"></a>
+
+#### DB 65B Allowance for embedded fit-out of certain commercial buildings
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person owns a commercial building and the building is depreciable property with an annual rate of 0% in an income year; and
+- (b) the building was acquired in the 2010–11 or an earlier income year; and
+- (c) the person has never had a deduction for commercial fit-out that was acquired at the same time as the building and relates to the building other than under—
+  - (i) this section:
+  - (ii) [section DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020.
+
+**Deduction for commercial fit-out**
+
+(2) Except as provided in subsection (4), the person is treated as having a loss for the income year equal to the amount calculated using the formula—
+
+starting pool × 0.015 × whole months ÷ 12.
+
+**Calculation of starting pool**
+
+(3) Starting pool is the amount given by the formula—
+
+(0.15 × building atv) − fit-out atv.
+
+**Deduction limited to value of starting pool**
+
+(4) Despite subsection (2), if the amount given by the formula in subsection (2) is more than the amount given by the formula in subsection (5), then the person is treated as having a loss for the income year equal to the amount given by the formula in subsection (5).
+
+**Calculation of deduction limit**
+
+(5) For the purposes of subsection (4), the formula is—
+
+starting pool − historical fit-out deductions − fit-out deductions − imputed deductions.
+
+**Imputed deductions**
+
+(6) The amount of the imputed deductions is—
+
+starting pool × 0.015 × 4.
+
+**Definition of items in formulas**
+
+(7) In the formulas in subsections (2), (3), (5), and (6), as applicable, —
+
+- (a) **starting pool** is the amount given by the formula in subsection (3):
+- (b) **whole months** is the number of whole months in the income year in which the building is used, or is available for use, by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income:
+- (c) **building atv** is the adjusted tax value of the building that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under [subpart EE](#DLM1514489) (Depreciation):
+- (d) **fit-out atv** is the total adjusted tax value of all items of commercial fit-out that results for the 2010–11 income year after all relevant amounts for that income year have been subtracted under [subpart EE](#DLM1514489) if—
+  - (i) the items of commercial fit-out relate to the building and were acquired after the building was acquired; and
+  - (ii) the person has had a deduction for an amount of depreciation loss for the items of commercial fit-out:
+- (e) **historical fit-out deductions** is the total amount of a person’s deductions allowed under [section DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, for income years before the 2020–21 income year:
+- (f) **fit-out deductions** is the total amount of deductions the person has claimed under this section for all income years:
+- (g) **imputed deductions** is the amount given by the formula in subsection (6), being the total amount of deductions the person would have received for the 2020–21 to 2023–24 income years if this section applied from the beginning of the 2020–21 income year to the end of the 2023–24 income year.
+
+**Treatment of amounts under specific and general rules for deductions**
+
+(8) The capital limitation does not apply to a loss under this section merely because the item of property is itself of a capital nature.
+
+adjusted tax value, amount, assessable income, capital limitation, commercial building, commercial fit-out, deduction, depreciable property, depreciation loss, income year
+
+<details><summary>Amendment history</summary>
+
+- Section DB 65B: inserted, on 1 April 2024, by [section 40(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945284) (and see [section 40(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945284) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 ### Feasibility expenditure
 
@@ -23008,37 +23182,38 @@ assessable income, disallowed residential property, grandparented transitional l
 - (c) incurred to acquire an ownership interest in, or become a beneficiary of, an interposed residential property holder:
 - (d) incurred to refinance a loan, interest for which is described in paragraph (a) or (c).
 
-**Denial limited: grandparented residential interest**
+**Denial limited**
 
-(2) The amount of the deduction denied for grandparented residential interest is limited to the following percentages for the following periods:
+(2) The amount of the deduction denied for interest described in subsection (1) is limited to the following percentage for the following period:
 
 |  |  |
 | --- | --- |
-| **Period that grandparented residential interest is incurred** | **Percentage denied** |
-| 1 October 2021 to 31 March 2022 | 25% |
-| 1 April 2022 to 31 March 2023 | 25% |
-| 1 April 2023 to 31 March 2024 | 50% |
-| 1 April 2024 to 31 March 2025 | 75% |
-| On and after 1 April 2025 | 100% |
+| **Period that interest is incurred** | **Percentage denied** |
+| 1 April 2024 – 31 March 2025 | 20% |
 
 **Denial limited using quarterly calculation periods: owners of interposed residential property holders**
 
 (3) The amount of the deduction denied for interest (the **interest**) incurred as the owner or to become an owner of an interposed residential property holder that is a close company is limited, for an income year, to the amount calculated quarterly using the following formula and summed for the entire income year:
 
-interposed interest × quarterly interposed residential property percentage.
+interposed interest × quarterly interposed residential property percentage × denial percentage.
 
 **Definition of items in formula**
 
 (4) In the formula in subsection (3)—
 
 - (a) **interposed interest** is the interest, to the extent to which it is incurred in the relevant quarterly calculation period:
-- (b) **quarterly interposed residential property percentage** is the interposed residential property percentage for the interposed residential property holder, calculated, as described in [section DH 6](#LMS675460), at the end of the relevant quarterly calculation period.
+- (b) **quarterly interposed residential property percentage** is the interposed residential property percentage for the interposed residential property holder, calculated, as described in [section DH 6](#LMS675460), at the end of the relevant quarterly calculation period:
+- (c) **denial percentage** is the percentage denied in the table in subsection (2) for the period.
 
 close company, disallowed residential property, deduction, grandparented residential interest, grandparented transitional loan, income year, interest, interposed residential property holder, interposed residential property percentage
 
 <details><summary>Amendment history</summary>
 
 - Section DH 8: inserted (with effect on 27 March 2021), on 30 March 2022, by [section 75](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS566937) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DH 8(2) heading: replaced, on 1 April 2024, by [section 47(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945143) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DH 8(2): replaced, on 1 April 2024, by [section 47(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945143) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DH 8(3) formula: amended, on 1 April 2024, by [section 47(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945143) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DH 8(4)(c): inserted, on 1 April 2024, by [section 47(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945143) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -24444,11 +24619,11 @@ exempt income, land, person, right to take timber
 
 **Recharacterisation or avoidance**
 
-(2) For a person acquiring timber or a right to take timber in a disposal or distribution to which [section EB 24](#DLM1514338), [FB 6](#DLM1516339), [FB 7](#DLM1516341), [GC 1](#DLM1517069), or [GC 2](#DLM1517074) (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
+(2) For a person acquiring timber or a right to take timber in a disposal or distribution to which section [FB 6](#DLM1516339), [FB 7](#DLM1516341), [GC 1](#DLM1517069), or [GC 2](#DLM1517074) (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
 
-- (a) the price paid or realised under [section EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock); or
+- (a) *\[Repealed\]*
 - (b) the consideration under [sections FB 6](#DLM1516339) and [FB 7](#DLM1516341) (which relate to the disposal of timber under a relationship agreement); or
-- (c) the price realised under [section GC 1](#DLM1517069) (Disposals of trading stock at below market value); or
+- (c) the price realised under [section GC 1](#DLM1517069) (Certain disposals of trading stock at below market value); or
 - (d) the price realised under [section GC 2](#DLM1517074) (Disposals of timber rights or standing timber).
 
 **Transfers between associated persons**
@@ -24469,13 +24644,17 @@ exempt income, land, person, right to take timber
 - (a) the cost to the transferee of acquiring the timber; and
 - (b) the amount, if any, for which the transferor is denied a deduction under subsection (4).
 
-amount, associated person, dispose, income, pay, right to take timber, standing timber, timber
+amount, associated person, dispose, income, right to take timber, standing timber, timber
 
 2004 No 35 ss [DP 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GD 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DP 10(2): amended, on 1 April 2024, by [section 50(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945144) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DP 10(2)(a): repealed, on 1 April 2024, by [section 50(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945144) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section DP 10(2)(c): amended, on 1 April 2024, by [section 50(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945144) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section DP 10(5): amended (with effect on 1 April 2008), on 7 December 2009, by [section 14(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516218) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DP 10 list of defined terms **pay**: repealed, on 1 April 2024, by [section 50(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945144) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -29278,46 +29457,23 @@ closing stock, income year, low-turnover trader, trading stock, turnover
 
 ### Disposal of business assets
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2024, by [section 54](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945290) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM1514338"></a>
 
 #### EB 24 Apportionment on disposal of business assets that include trading stock
 
-**When this section applies**
-
-(1) This section applies when a person disposes of trading stock together with other assets of a business to another person. This section also applies if a person disposes of an interest in trading stock together with other assets of a business or an interest in those other assets, whether or not the disposal of the partial interest is to another person.
-
-**Apportionment**
-
-(2) The total amount received on disposal must be apportioned between the trading stock and the other assets in a way that reflects their respective market values.
-
-**Purchase price**
-
-(3) The amount apportioned to the trading stock under subsection (2) is treated as the price paid for it by the buyer.
-
-**Disposals of timber**
-
-(4) For the purposes of this section, a disposal of timber is treated as—
-
-- (a) including the creation or grant of a right to take timber:
-- (b) including a disposal of land with standing timber except to the extent to which the timber is any of the following:
-  - (i) trees that are ornamental or incidental, as evidenced by a certificate given under [section 44C](../1994/166-tax-administration-act-1994.md#DLM351394) of the Tax Administration Act 1994; or
-  - (ii) timber subject to a forestry right, as defined in [section 2](../1983/42-forestry-rights-registration-act-1983.md#DLM72454) of the Forestry Rights Registration Act 1983, registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
-  - (iii) timber subject to a profit a prendre granted before 1 January 1984.
-
-**Transfers under settlement of relationship property**
-
-(5) A disposal under this section includes a transfer under a settlement of relationship property.
-
-amount, business, dispose, financial arrangement, financial arrangements rules, land, market value, registered bank, right to take timber, settlement of relationship property, timber, trading stock
-
-2004 No 35 ss [FB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FF 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section EB 24(1): amended (with effect on 1 April 2008), on 7 September 2010, by [section 27(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955117) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EB 24(4)(b)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section EB 24: repealed, on 1 April 2024, by [section 54](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945290) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1514340"></a>
 
@@ -32722,7 +32878,7 @@ building, Commissioner, depreciable property, diminishing value rate, economic r
   - (iii) is not a used imported car; and
   - (iv) is not an international aircraft:
 - (c) a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft:
-- (d) 0% for a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+- (d) 0% for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 **Requirements for subsection (3) rate**
 
@@ -32739,7 +32895,7 @@ building, Commissioner, depreciable property, diminishing value rate, economic r
 
 - (a) the item's economic rate, special rate, or provisional rate, for an item not described in paragraph (b) or (c):
 - (b) a diminishing value rate of 15% or a straight-line rate of 10% for an international aircraft:
-- (c) 0%, for a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+- (c) 0%, for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 **Administrative requirements**
 
@@ -32748,7 +32904,7 @@ building, Commissioner, depreciable property, diminishing value rate, economic r
 - (a) have available for the Commissioner documents dated on or before 20 May 2010 that evidence that the person had, on or before 20 May 2010, decided to acquire or construct the relevant item:
 - (b) send to the Commissioner a statutory declaration that the person had, on or before 20 May 2010, decided to acquire or construct the relevant item.
 
-acquire, annual rate, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, residential building, straight-line rate
+acquire, annual rate, building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate
 
 2004 No 35 s [EE 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -32770,7 +32926,7 @@ acquire, annual rate, Commissioner, depreciable property, diminishing value rate
 - Section EE 31(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 119(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400290) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EE 31(2)(c): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(4)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2)(d): added, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(4)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31(2)(d): amended, on 1 April 2020, by [section 5(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) (and see [section 5(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31(2)(d): amended, on 1 April 2024, by [section 55(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) (and see [section 55(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31(3A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by [section 49(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3A): inserted (with effect on 20 May 2010), on 21 December 2010, by [section 49(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3A)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -32782,15 +32938,16 @@ acquire, annual rate, Commissioner, depreciable property, diminishing value rate
 - Section EE 31(3)(a): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(4)(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3)(b): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(4)(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3)(c): added, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(4)(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31(3)(c): amended, on 1 April 2020, by [section 5(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) (and see [section 5(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31(3)(c): amended, on 1 April 2024, by [section 55(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) (and see [section 55(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31(4) heading: added (with effect on 20 May 2010), on 21 December 2010, by [section 49(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(4): added (with effect on 20 May 2010), on 21 December 2010, by [section 49(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(4)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 31(4)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31 list of defined terms **building**: inserted, on 1 April 2024, by [section 55(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) (and see [section 55(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 31 list of defined terms **building**: repealed, on 1 April 2020, by [section 5(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) (and see [section 5(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 31 list of defined terms **Commissioner**: inserted (with effect on 20 May 2010), on 21 December 2010, by [section 49(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425543) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31 list of defined terms **estimated useful life**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 77(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981149) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 31 list of defined terms **residential building**: inserted, on 1 April 2020, by [section 5(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) (and see [section 5(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327179) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 31 list of defined terms **residential building**: repealed, on 1 April 2024, by [section 55(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) (and see [section 55(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945291) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -32975,9 +33132,9 @@ deduction, depreciation loss, design registration, design registration applicati
 
 (1) A special rate or a provisional rate is set for an item of depreciable property under [sections 91AAG to 91AAJ](../1994/166-tax-administration-act-1994.md#DLM353648) of the Tax Administration Act 1994.
 
-**No special rate for excluded depreciable property or residential building**
+**No special rate for excluded depreciable property, special excluded depreciable property, or building**
 
-(2) A special rate may not be set for an item of excluded depreciable property or a residential building.
+(2) A special rate may not be set for an item of excluded depreciable property, an item of special excluded depreciable property, or a building.
 
 **No provisional rate for fixed life intangible property or excluded depreciable property**
 
@@ -32987,20 +33144,20 @@ deduction, depreciation loss, design registration, design registration applicati
 
 (4) [Section FA 11B(7)](#DLM1695906) (Adjustments for certain operating leases) overrides this section.
 
-depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, residential building, special rate
+building, depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special excluded depreciable property, special rate
 
 2004 No 35 s [EE 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section EE 35(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 78(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 35(2) heading: amended, on 1 April 2020, by [section 6(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) (and see [section 6(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
-- Section EE 35(2): substituted (with effect on 20 May 2010), on 28 May 2010, by [section 78(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981150) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 35(2): amended, on 1 April 2020, by [section 6(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) (and see [section 6(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 35(2) heading: replaced, on 1 April 2024, by [section 56(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) (and see [section 56(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 35(2): replaced, on 1 April 2024, by [section 56(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) (and see [section 56(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 35(4) heading: inserted, on 1 April 2008, by [section 356](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172448) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 35(4): inserted, on 1 April 2008, by [section 356](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172448) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 35 list of defined terms **building**: inserted, on 1 April 2024, by [section 56(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) (and see [section 56(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 35 list of defined terms **building**: repealed, on 1 April 2020, by [section 6(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) (and see [section 6(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
-- Section EE 35 list of defined terms **residential building**: inserted, on 1 April 2020, by [section 6(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) (and see [section 6(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 35 list of defined terms **residential building**: repealed, on 1 April 2024, by [section 56(2)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) (and see [section 56(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 35 list of defined terms **special excluded depreciable property**: inserted, on 1 April 2024, by [section 56(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) (and see [section 56(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945292) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 35 list of defined terms **special excluded depreciable property**: repealed, on 1 April 2020, by [section 6(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) (and see [section 6(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327180) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 
 </details>
@@ -33694,7 +33851,9 @@ item depreciation loss + CZ 11 item amount + DB 64 item amount.
 
 (1C) In the formula in subsection (1B),—
 
-- (a) **item depreciation loss** is the total of the amounts of depreciation loss for which the person has been allowed deductions for the item:
+- (a) **item depreciation loss** is the total of the amounts of—
+  - (i) depreciation loss for which the person has been allowed deductions for the item; and
+  - (ii) if the item is a building, the total amount of deductions allowed under [sections DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and [DB 65B](#LMS959607) (which deal with allowances for commercial buildings):
 - (b) **CZ 11 item amount** is the amount of any deduction allowed for the acquisition of the item, for the person, if the item is one to which [section CZ 11](#DLM1513526) (Recovery of deductions for software acquired before 1 April 1993) applies:
 - (c) **DB 64 item amount** is the amount of the capital contribution for the item, for the person, if the item is one to which [section DB 64](#DLM3019326) (Capital contributions) applies.
 
@@ -33728,6 +33887,7 @@ acquire, adjusted tax value, amount, building, capital contribution, considerati
 - Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 80(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981152) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C)(a): replaced, on 1 April 2024, by [section 58(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945294) (and see [section 58(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 48(2): amended (with effect on 4 September 2010), on 29 August 2011, by [section 27(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B) heading: inserted (with effect on 4 September 2010), on 29 August 2011, by [section 27(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B): inserted (with effect on 4 September 2010), on 29 August 2011, by [section 27(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945114) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -34185,7 +34345,7 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
 - (a) the amount described in subsection (2); and
 - (b) the amount described in subsection (3); and
 - (c) the amount of a deduction under [section EE 25](#DLM1514578); and
-- (d) the total amount of previous deductions under [section DB 65](#DLM3683702) (Allowance for certain commercial buildings).
+- (d) the total amount of deductions allowed under [sections DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and [DB 65B](#LMS959607) (which deal with allowances for commercial buildings).
 
 **First amount for purposes of subsection (1)**
 
@@ -34241,6 +34401,7 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 <details><summary>Amendment history</summary>
 
 - Section EE 60(1)(d): inserted, on 1 April 2020, by [section 9](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327183) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 60(1)(d): amended, on 1 April 2024, by [section 59(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945295) (and see [section 59(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945295) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 60(2)(d): amended, on 1 April 2017, by [section 67(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(2)(e): inserted, on 1 April 2017, by [section 67(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(2)(e): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 69(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12296) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -34279,9 +34440,9 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 
 (3) The rate is the rate set by [section EE 31(2)(c)](#DLM1514607), or by section EE 31(3)(b), as applicable, if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
 
-**1995–1996 income year or later: residential buildings with estimated useful lives of 50 years or more**
+**1995–1996 income year or later: buildings with estimated useful lives of 50 years or more**
 
-(3B) The rate is the rate set by [section EE 31(2)(d)](#DLM1514607), or by section EE 31(3)(c), as applicable, if the item is a residential building that—
+(3B) The rate is the rate set by [section EE 31(2)(d)](#DLM1514607), or by section EE 31(3)(c), as applicable, if the item is a building that—
 
 - (a) has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; and
 - (b) the person acquires in their 1995–96 income year or a later income year.
@@ -34313,15 +34474,15 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 
 (7) The rate is the rate set by [section EZ 15](#DLM1516035) (Annual rate for excluded depreciable property: 1992–93 tax year) if the item is an item of excluded depreciable property.
 
-**Residential buildings**
+**Special excluded depreciable property**
 
-(7B) The rate is 0% for all depreciation methods, if the item is a residential building.
+(7B) The rate is 0% for all depreciation methods if the item is an item of special excluded depreciable property that would be an item of excluded depreciable property but for the exclusion in [section EE 64(3)](#DLM1514731).
 
 **Exception**
 
 (8) [Section FA 11B(7)](#DLM1695906) (Adjustments for certain operating leases) overrides this section.
 
-acquire, annual rate, depreciable property, design registration, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, own, provisional rate, residential building
+acquire, annual rate, building, depreciable property, design registration, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, own, provisional rate, special excluded depreciable property
 
 2004 No 35 s [EE 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -34331,21 +34492,23 @@ acquire, annual rate, depreciable property, design registration, economic rate, 
 - Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by [section 81(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by [section 81(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3B) heading: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 81(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 61(3B) heading: amended, on 1 April 2020, by [section 10(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 61(3B) heading: amended, on 1 April 2024, by [section 60(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 61(3B): inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 81(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 61(3B): amended, on 1 April 2020, by [section 10(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 61(3B): amended, on 1 April 2024, by [section 60(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 61(5B) heading: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 127(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391700) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 61(5B): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 127(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391700) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EE 61(7B) heading: replaced, on 1 April 2020, by [section 10(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
-- Section EE 61(7B): replaced, on 1 April 2020, by [section 10(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 61(7B) heading: replaced, on 1 April 2024, by [section 60(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 61(7B): replaced, on 1 April 2024, by [section 60(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 61(8) heading: inserted, on 1 April 2008, by [section 358](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172450) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 61(8): inserted, on 1 April 2008, by [section 358](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172450) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61 list of defined terms **building**: inserted, on 1 April 2024, by [section 60(4)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 61 list of defined terms **building**: repealed, on 1 April 2020, by [section 10(4)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 61 list of defined terms **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 127(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391700) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 61 list of defined terms **economic rate**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 81(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms **estimated useful life**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 81(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms **provisional rate**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 81(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981157) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 61 list of defined terms **residential building**: inserted, on 1 April 2020, by [section 10(4)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 61 list of defined terms **residential building**: repealed, on 1 April 2024, by [section 60(4)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 61 list of defined terms **special excluded depreciable property**: inserted, on 1 April 2024, by [section 60(4)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) (and see [section 60(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945296) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 61 list of defined terms **special excluded depreciable property**: repealed, on 1 April 2020, by [section 10(4)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) (and see [section 10(5)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327184) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 
 </details>
@@ -34415,17 +34578,24 @@ assessable income, business, depreciable property, estimated useful life, income
 
 **Another exclusion**
 
+(3) **Excluded depreciable property** does not include special excluded depreciable property.
+
+**Another exclusion**
+
 (3) *\[Repealed\]*
 
-Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, trading stock
+Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, special excluded depreciable property, trading stock
 
 2004 No 35 s [EE 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EE 64(1)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 64(3) heading: inserted, on 1 April 2024, by [section 61(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) (and see [section 61(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EE 64(3): inserted, on 1 April 2024, by [section 61(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) (and see [section 61(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 64(3) heading: repealed, on 1 April 2020, pursuant to [section 11(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) (and see [section 11(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 64(3): repealed, on 1 April 2020, by [section 11(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) (and see [section 11(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EE 64 list of defined terms **special excluded depreciable property**: inserted, on 1 April 2024, by [section 61(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) (and see [section 61(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945298) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 64 list of defined terms **special excluded depreciable property**: repealed, on 1 April 2020, by [section 11(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) (and see [section 11(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327185) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 
 </details>
@@ -34557,6 +34727,8 @@ In this Act,—
 
 **provisional rate** means a provisional rate as described in [section EE 35](#DLM1514625)
 
+**special excluded depreciable property** means all buildings that are not items specified in [schedule 39](#DLM3683728) (Items for purposes of definition of special excluded depreciable property)
+
 **special excluded depreciable property**
 
 **special rate** means a special rate as described in [section EE 35](#DLM1514625)
@@ -34576,6 +34748,7 @@ acquire, adjusted tax value, amount, building, depreciable intangible property, 
 - Section EE 67 **legal life** paragraph (bb): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 128(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391701) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 67 **legal life** paragraph (c)(ii): amended, on 1 April 2015, by [section 68(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736053) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 **legal life** paragraph (d): inserted, on 1 April 2015, by [section 68(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736053) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 **special excluded depreciable property**: inserted, on 1 April 2024, by [section 62(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945301) (and see [section 62(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945301) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EE 67 **special excluded depreciable property**: repealed, on 1 April 2020, by [section 12(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327186) (and see [section 12(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327186) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EE 67 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 128(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391701) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -51662,11 +51835,11 @@ amount, associated person, Commissioner, depreciation loss, pay, relationship ag
 
 (2) The rate is—
 
-- (a) the item's economic rate, if the item is not a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; or
+- (a) the item's economic rate, if the item is not a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; or
 - (b) the pre-1993 depreciation rate described in [section EZ 14](#DLM1516029), if the person chooses under that section; or
-- (c) 0%, for a residential building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+- (c) 0%, for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
-annual rate, depreciable property, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, provisional rate, residential building
+annual rate, building, depreciable property, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, provisional rate
 
 2004 No 35 s [EZ 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -51674,12 +51847,13 @@ annual rate, depreciable property, economic rate, estimated useful life, exclude
 
 - Section EZ 13(2) heading: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 85(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981165) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 13(2): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 85(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981165) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EZ 13(2)(a): amended, on 1 April 2020, by [section 13(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) (and see [section 13(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
-- Section EZ 13(2)(c): amended, on 1 April 2020, by [section 13(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) (and see [section 13(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 13(2)(a): amended, on 1 April 2024, by [section 69(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) (and see [section 69(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EZ 13(2)(c): amended, on 1 April 2024, by [section 69(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) (and see [section 69(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section EZ 13 list of defined terms **building**: inserted, on 1 April 2024, by [section 69(3)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) (and see [section 69(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EZ 13 list of defined terms **building**: repealed, on 1 April 2020, by [section 13(3)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) (and see [section 13(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EZ 13 list of defined terms **estimated useful life**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 85(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981165) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 13 list of defined terms **provisional rate**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 85(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981165) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EZ 13 list of defined terms **residential building**: inserted, on 1 April 2020, by [section 13(3)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) (and see [section 13(4)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327187) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 13 list of defined terms **residential building**: repealed, on 1 April 2024, by [section 69(3)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) (and see [section 69(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945148) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -51689,7 +51863,7 @@ annual rate, depreciable property, economic rate, estimated useful life, exclude
 
 **Scope of election**
 
-(1) A person may choose the pre-1993 depreciation rate for all items, or any item, that they acquire before the end of their 1994–95 income year excluding residential buildings that have an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
+(1) A person may choose the pre-1993 depreciation rate for all items, or any item, that they acquire before the end of their 1994–95 income year excluding buildings that have an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 
 **How election made**
 
@@ -51732,19 +51906,20 @@ section 108 rate + section 108A rate + section 113A rate.
 
 (9) **Section 113A rate** is the rate of supplementary deduction under section 113A of the Income Tax Act 1976 for which the item was eligible for the 1992–93 tax year.
 
-Commissioner, diminishing value rate, economic rate, estimated useful life, income year, provisional rate, residential building, return of income, standard balance date, straight-line rate, tax year
+building, Commissioner, diminishing value rate, economic rate, estimated useful life, income year, provisional rate, return of income, standard balance date, straight-line rate, tax year
 
 2004 No 35 s [EZ 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section EZ 14(1): amended, on 1 April 2020, by [section 14(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) (and see [section 14(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 14(1): amended, on 1 April 2024, by [section 70(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) (and see [section 70(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EZ 14(1): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 86(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981166) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EZ 14 list of defined terms **building**: inserted, on 1 April 2024, by [section 70(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) (and see [section 70(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section EZ 14 list of defined terms **building**: repealed, on 1 April 2020, by [section 14(2)(a)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) (and see [section 14(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section EZ 14 list of defined terms **economic rate**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 86(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981166) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 14 list of defined terms **estimated useful life**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 86(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981166) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EZ 14 list of defined terms **provisional rate**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 86(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981166) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EZ 14 list of defined terms **residential building**: inserted, on 1 April 2020, by [section 14(2)(b)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) (and see [section 14(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327188) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section EZ 14 list of defined terms **residential building**: repealed, on 1 April 2024, by [section 70(2)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) (and see [section 70(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945302) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -56945,7 +57120,7 @@ acquire, adjusted tax value, amount, date of transfer, deduction, depreciable pr
 - (b) the transfer of property on a distribution by an executor, administrator, or trustee of a deceased person’s estate to a beneficiary who is beneficially entitled to receive the property under the will or the rules governing intestacy:
 - (c) the transfer of property on a distribution by a trustee of a trust to a beneficiary of the trust, unless the distribution is part of an arrangement under which the beneficiary pays an amount for the property that would reasonably be expected to be paid on a disposal at arm’s length:
 - (d) the transfer of property on a distribution in kind by a company in a transfer of company value caused by a shareholding in the company under [section CD 6](#DLM1512553) (When is a transfer caused by a shareholding relationship?):
-- (e) the transfer of property on the making of a gift:
+- (e) the transfer of property on the making of a gift, other than a gift of trading stock or an interest in trading stock:
 - (f) the transfer of property on a settlement by the trustee of a trust on the trustee of another trust, if authorised under—
   - (i) a trust instrument as a power of advancement or resettlement:
   - (ii) [section 64](../2019/38-trusts-act-2019.md#DLM7382959) of the Trusts Act 2019 as the payment or application of capital money or other capital assets.
@@ -56968,7 +57143,7 @@ acquire, adjusted tax value, amount, date of transfer, deduction, depreciable pr
 - (c) a financial arrangement other than an arrangement for which the deceased person, or their trustee, was a cash basis person:
 - (d) an item for which a deduction for an amount of depreciation loss arises.
 
-amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, look-through company, look-through interest, property, revenue account property, settlement, transfer of company value, trustee
+amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, look-through company, look-through interest, property, revenue account property, settlement, trading stock, transfer of company value, trustee
 
 2004 No 35 s [FI 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -56978,11 +57153,13 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 - Section FC 1(1): amended, on 30 March 2017, by [section 98](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832439) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 1(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 166(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FC 1(1)(d): amended, on 23 March 2020, by [section 116(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FC 1(1)(e): amended, on 1 April 2024, by [section 74(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945149) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section FC 1(1)(f)(ii): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section FC 1(2) **property**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 63(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through company**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through interest**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **property**: inserted (with effect on 1 April 2008), on 24 February 2016, by [section 166(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 1 list of defined terms **trading stock**: inserted, on 1 April 2024, by [section 74(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945149) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section FC 1 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 116(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FC 1 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 116(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
@@ -57932,7 +58109,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 - (a) the total amount of deductions that the company has for interest in the income year, except if paragraph (b) applies; or
 - (b) the total amount of the company’s interest, incurred under financial arrangements meeting the requirements of [section FE 18(3B)](#DLM1516461), if the excess debt entity has a worldwide group given by [section FE 31D](#DLM6441801).
 
-amount, company, deduction, dividend, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, resident in New Zealand, total group debt, total worldwide debt, trustee, wholly owned group of companies
+amount, company, deduction, dividend, excess debt entity, excess debt outbound company, financial arrangement, fixed establishment, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, New Zealand resident, pay, related-party debt, resident in New Zealand, total group debt, total worldwide debttrustee, wholly owned group of companies
 
 2004 No 35 s [FG 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -63844,7 +64021,7 @@ company, excess debt entity, income year, return of income
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 74](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468374) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Heading: repealed, on 1 April 2024, by [section 79](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945160) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -63852,24 +64029,13 @@ company, excess debt entity, income year, return of income
 
 #### FZ 9 Transfers of trading stock to non-associates, donee organisations, or public authorities
 
-[Section FC 2(1)](#DLM1516380) (Transfer at market value) does not apply to a transfer of property if—
-
-- (a) the property is trading stock of the transferor; and
-- (b) the transferee—
-  - (i) is not associated with the transferor; or
-  - (ii) is associated with the transferor, but is a donee organisation or a public authority; and
-- (c) the transfer is made in—
-  - (i) the period that begins on 17 March 2020 and ends on 31 March 2024; or
-  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
-
-associated, donee organisation, property, public authority, trading stock
-
 <details><summary>Amendment history</summary>
 
-- Section FZ 9: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 74](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468374) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section FZ 9(c)(i): amended, on 1 April 2023, by [section 72](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS822174) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section FZ 9: repealed, on 1 April 2024, by [section 79](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945160) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1516862"></a>
 
@@ -66331,22 +66497,27 @@ arrangement, eligible research and development expenditure, goods, research and 
 
 <a id="DLM1517069"></a>
 
-#### GC 1 Disposals of trading stock at below market value
+#### GC 1 Certain disposals of trading stock at below market value
 
 **When this section applies**
 
-(1) This section applies when a person disposes of trading stock for—
+(1) This section applies when—
 
-- (a) no consideration:
-- (b) an amount that is less than the market value of the trading stock at the time of disposal.
+- (a) a person (**person A**) disposes of trading stock for—
+  - (i) no consideration; or
+  - (ii) an amount that is less than the market value of the trading stock at the time of the disposal; and
+- (b) 1 or more of the following apply:
+  - (i) the disposal is effected by person A taking the trading stock for their own use or consumption:
+  - (ii) the disposal is not made by person A in the course of carrying on a business for the purpose of deriving their assessable income, or their excluded income, or a combination of their assessable income and excluded income:
+  - (iii) the disposal is to an associated person.
 
 **Market value consideration**
 
-(2) The person is treated as deriving an amount equal to the market value of the trading stock at the time of disposal.
+(2) Person A is treated as deriving an amount equal to the market value of the trading stock at the time of the disposal.
 
 **Market value expenditure**
 
-(3) If the person disposes of the trading stock to another person, an amount equal to the market value of the trading stock at the time of disposal is treated as expenditure incurred by the other person in acquiring the trading stock.
+(3) If person A disposes of the trading stock to another person, an amount equal to the market value of the trading stock at the time of the disposal is treated as expenditure incurred by the other person in acquiring the trading stock.
 
 **Shares in trading stock**
 
@@ -66356,22 +66527,17 @@ arrangement, eligible research and development expenditure, goods, research and 
 
 (5) This section does not apply to a disposal of trading stock—
 
-- (a) under a relationship agreement:
-- (b) by the person to another person who is not associated with them, for use by the other person in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event:
-- (c) under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user.
+- (a) to a donee organisation:
+- (b) under a relationship agreement:
+- (c) by a person to another person, who is not associated with them, for use by the other person in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event:
+- (d) under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user:
+- (e) to which [section GC 20(2)](#LMS519816) or [GC 21(7)](#LMS519623) applies.
 
-amount, associated person, business, relationship agreement, self-assessed adverse event, share, share-lending arrangement, share supplier, share user, trading stock
-
-2004 No 35 s [GD 1(1), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount, assessable income, associated person, business, donee organisation, excluded income, relationship agreement, self-assessed adverse event, share-lending arrangement, share supplier, share user, trading stock
 
 <details><summary>Amendment history</summary>
 
-- Section GC 1(4)(c): amended (with effect on 26 September 2008), on 6 October 2009, by [section 243(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1(4)(d): added (with effect on 26 September 2008), on 6 October 2009, by [section 243(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms **emissions unit**: inserted (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms **qualifying event**: repealed (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms **surrender**: inserted (with effect on 26 September 2008), on 6 October 2009, by [section 243(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178558) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 54(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955135) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section GC 1: replaced, on 1 April 2024, by [section 82(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945309) (and see [section 82(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945309) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -67277,6 +67443,13 @@ financial arrangement, income year, loan, return of income
 - (a) is treated as disposed of and acquired for the relevant allocated amount; or
 - (b) may be treated by the Commissioner as disposed of and acquired for an amount that reflects the relative market value of the class of purchased property, proportional to the other classes of purchased property, if the Commissioner considers the allocated amount does not reflect that value.
 
+**Exception: trading stock disposed of at below market value to associate**
+
+(2B) Subsection (2) does not apply to a class of purchased property described in subsection (1)(a)(i) or (ii) if—
+
+- (a) person A and person B are associated persons at the time of the disposal; and
+- (b) the allocated amount for the class of purchased property is less than the total market value of the items of purchased property in the class of purchased property at the time of the disposal.
+
 **Exception: low value depreciable property**
 
 (3) Subsection (2)(b) does not apply to an item of purchased property that is an item of depreciable property, if—
@@ -67287,11 +67460,14 @@ financial arrangement, income year, loan, return of income
   - (i) no greater than its original cost for person A; and
   - (ii) no less than its tax book value as described in [section GC 21(13)(c)](#LMS519623).
 
-adjusted tax value, Commissioner, deduction, depreciable property, depreciation loss, dispose, financial arrangement, income, return of income, revenue account property, tax position, trading stock
+adjusted tax value, associated person, Commissioner, deduction, depreciable property, depreciation loss, dispose, financial arrangement, income, return of income, revenue account property, tax position, trading stock
 
 <details><summary>Amendment history</summary>
 
 - Section GC 20: inserted, on 1 July 2021, by [section 83(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) (and see [section 83(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 20(2B) heading: inserted, on 1 April 2024, by [section 83(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945310) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 20(2B): inserted, on 1 April 2024, by [section 83(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945310) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 20 list of defined terms **associated person**: inserted, on 1 April 2024, by [section 83(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945310) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -67373,6 +67549,13 @@ adjusted tax value, Commissioner, deduction, depreciable property, depreciation 
   - (i) no greater than its original cost for person A; and
   - (ii) no less than its tax book value.
 
+**Exception: trading stock disposed of at below market value to associate**
+
+(11B) Subsection (7) does not apply to a class of purchased property described in subsection (1)(a)(i) or (ii) if—
+
+- (a) person A and person B are associated persons at the time of the disposal; and
+- (b) the relevant allocated amount provided by subsections (3) to (6) for the class of purchased property is less than the total market value of the items of purchased property in the class of purchased property at the time of the disposal.
+
 **Relationship with subject matter**
 
 (12) This section overrides a provision of this Act that expressly requires the use of the market value for purchased property, to the extent to which subsection (7) treats the relevant class of purchased property as disposed of and acquired for an amount that is provided by this section.
@@ -67387,11 +67570,14 @@ adjusted tax value, Commissioner, deduction, depreciable property, depreciation 
 - (b) **pre-allocation deduction** means person B’s deductions in relation to consideration for purchased property that, ignoring this section, would be allocated to an income year before the income year that allocation notification occurs:
 - (c) **tax book value**, for a class of property, means the total amount that person A uses or would use, for purchased property in the class of property, in calculating person A’s tax position for their income year in which the change in ownership of the purchased property occurs. The tax book value is adjusted, part-year, for a change in ownership that occurs part-year. *Example:* the tax book value of a financial arrangement is the consideration that would give an amount of income or expenditure under [section EW 31](#DLM1515304) (Base price adjustment formula) equal to the income or expenditure that person A would have for the purchased property in the year of disposal for the period before the change in ownership of the purchased property (the **part-year period**) using the relevant spreading method for the purchased property for the part-year period, pro rata.
 
-adjusted tax value, Commissioner, deduction, diminished value, depreciable property, depreciation loss, dispose, financial arrangement, income, residential land, return of income, revenue account property, tax position, trading stock
+adjusted tax value, associated person, Commissioner, deduction, diminished value, depreciable property, depreciation loss, dispose, financial arrangement, income, residential land, return of income, revenue account property, tax position, trading stock
 
 <details><summary>Amendment history</summary>
 
 - Section GC 21: inserted, on 1 July 2021, by [section 83(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) (and see [section 83(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352653) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GC 21(11B) heading: inserted, on 1 April 2024, by [section 84(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945311) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 21(11B): inserted, on 1 April 2024, by [section 84(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945311) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section GC 21 list of defined terms **associated person**: inserted, on 1 April 2024, by [section 84(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945311) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -67441,96 +67627,37 @@ arrangement, dispose, farm-out arrangement, petroleum exploration expenditure, p
 
 #### GZ 3 Donations of trading stock for relief of Canterbury earthquakes
 
-[Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to the disposal of trading stock by a person to a person who is not an associated person—
-
-- (a) for the purpose of relief from the adverse effects of a Canterbury earthquake, as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
-- (b) in the period beginning on 4 September 2010 and ending on 31 March 2012.
-
-associated person, trading stock
-
 <details><summary>Amendment history</summary>
 
-- Section GZ 3: added (with effect on 4 September 2010), on 24 May 2011, by [section 5](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691718) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section GZ 3: repealed, on 1 April 2024, by [section 85](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945312) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS483809"></a>
 
 #### GZ 4 Disposals of trading stock to donee organisations or public authorities
 
-[Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to a disposal of trading stock by a person—
-
-- (a) to a donee organisation or a public authority; and
-- (b) in—
-  - (i) the period that begins on 17 March 2020 and ends on 31 March 2024; or
-  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
-
-donee organisation, public authority, trading stock
-
 <details><summary>Amendment history</summary>
 
-- Section GZ 4: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section GZ 4(b)(i): amended, on 31 March 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/16-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023 (SL 2023/16).
-- Section GZ 4(b)(i): amended, on 16 March 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022 (SL 2022/55).
+- Section GZ 4: repealed, on 1 April 2024, by [section 85](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945312) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS483812"></a>
 
 #### GZ 5 Disposals of trading stock to non-associates
 
-**When this section applies**
-
-(1) This section applies when a person (**person A**) disposes of trading stock—
-
-- (a) to another person (**person B**) that—
-  - (i) is not associated with person A; and
-  - (ii) is not a donee organisation or a public authority; and
-- (b) in—
-  - (i) the period that begins on 17 March 2020 and ends on 31 March 2024; or
-  - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
-
-**Exclusion from section GC 1**
-
-(2) [Section GC 1](#DLM1517069) (Disposals of trading stock at below market value) does not apply to the disposal.
-
-**When subsection (4) applies**
-
-(3) Subsection (4) applies if—
-
-- (a) person A does not have a business purpose for the disposal; and
-- (b) the disposal is for no consideration, or an amount that is less than,—
-  - (i) for trading stock held by person A at the beginning of the income year of person A in which the disposal occurs, the value of the trading stock under [section EB 3](#DLM1514289) (Valuation of trading stock) at the end of the previous income year; or
-  - (ii) otherwise, the cost of the trading stock to person A.
-
-**Income**
-
-(4) Person A is treated as deriving, in the income year of person A in which the disposal occurs, an amount calculated using the formula in subsection (5).
-
-**Formula**
-
-(5) The formula is—
-
-value – consideration received.
-
-**Definition of items in formula**
-
-(6) In the formula,—
-
-- (a) **value** is,—
-  - (i) for trading stock held by person A at the beginning of the income year of person A in which the disposal occurs, the value of the trading stock under [section EB 3](#DLM1514289) at the end of the previous income year; or
-  - (ii) otherwise, the cost of the trading stock to person A:
-- (b) **consideration received** is the amount of consideration paid or payable to person A in relation to the disposal.
-
-amount, associated, donee organisation, income year, pay, public authority, trading stock
-
 <details><summary>Amendment history</summary>
 
-- Section GZ 5: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section GZ 5(1)(b)(i): amended, on 31 March 2023, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/16-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023 (SL 2023/16).
-- Section GZ 5(1)(b)(i): amended, on 16 March 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022 (SL 2022/55).
+- Section GZ 5: repealed, on 1 April 2024, by [section 85](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945312) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517125"></a>
 
@@ -68088,7 +68215,7 @@ attached imputation credit ÷ tax rate.
 
 - (a) **attached imputation credit** is the amount determined under subsection (4), and the amount is zero if no imputation credit is attached:
 - (b) *\[Repealed\]*
-- (c) **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the shareholder derives the dividend, modified as applicable by [section OZ 14](#DLM1632287) (Dividends from qualifying companies).
+- (c) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the shareholder derives the dividend, modified as applicable by [section OZ 14](#DLM1632287) (Dividends from qualifying companies).
 
 **ICA companies**
 
@@ -69579,7 +69706,10 @@ settlement, trustee
 
 **Settlements on other trusts**
 
-(3) A property settlement by a trustee of another trust is excluded from corpus to the extent to which, if the property were distributed to a beneficiary of the other trust, and the beneficiary was resident in New Zealand, the distribution would be beneficiary income or a taxable distribution to that beneficiary.
+(3) A property settlement by a trustee of another trust is excluded from corpus to the extent to which the property—
+
+- (a) is not first distributed to a beneficiary, resident in New Zealand, of the other trust; and
+- (b) if it were first distributed to a beneficiary, resident in New Zealand, of the other trust, the property would be beneficiary income or a taxable distribution to that beneficiary.
 
 **Deductions**
 
@@ -69603,6 +69733,7 @@ amount, beneficiary income, corpus, deduction, distribution, dividend, income, r
 - Section HC 4(1): replaced, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(1B) heading: inserted, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HC 4(1B): inserted, on 23 March 2020, by [section 133](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217829) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 4(3): replaced, on 1 April 2024, by [section 87(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844276) (and see [section 87(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844276) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 4(5)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 260(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4(5)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 260(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 260(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400607) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -69703,24 +69834,33 @@ amount, beneficiary income, income, income year, pay, return of income, superann
 
 **Minors’ beneficiary income**
 
-(2) An amount of beneficiary income to which [section HC 35](#DLM1517360) applies that is derived in an income year by a person who is a minor is treated as if it were trustee income for the purposes of—
+(2) An amount of beneficiary income to which [section HC 35](#DLM1517360) applies that is derived in an income year by a person who is a minor is—
 
-- (a) determining the tax rate that applies; and
-- (b) paying the tax; and
-- (c) providing returns of income.
+- (a) treated as trustee income for the purposes of who pays the tax and who provides the return of income; and
+- (b) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
+
+**Close companies’ beneficiary income**
+
+(2B) An amount of beneficiary income to which [section HC 38](#LMS960436) applies is—
+
+- (a) treated as trustee income for the purposes of who pays the tax and who provides the return of income; and
+- (b) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
 
 **Exclusions from corpus**
 
 (3) The trustee of a trust has, from a property settlement that is referred to in [section HC 4(3) to (5)](#DLM1517257) and made in an income year, an amount of trustee income for the income year equal to the market value of the property settlement reduced by the amount of the market value that the trustee treats as beneficiary income, or as a taxable distribution made by the trustee, in the income year.
 
-amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, taxable distribution, trustee, trustee income
+amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, tax, taxable distribution, trustee, trustee income
 
 2004 No 35 ss [HH 1(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “trustee income”
 
 <details><summary>Amendment history</summary>
 
-- Section HC 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 261(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178565) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 7(2): replaced, on 1 April 2024, by [section 88(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) (and see [section 88(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 7(2B) heading: inserted, on 1 April 2024, by [section 88(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) (and see [section 88(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 7(2B): inserted, on 1 April 2024, by [section 88(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) (and see [section 88(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 7(3): replaced (with effect on 1 April 2008), on 23 March 2020, by [section 134(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) (and see [section 134(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section HC 7 list of defined terms **tax**: inserted, on 1 April 2024, by [section 88(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844277) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 7 list of defined terms **taxable distribution**: inserted (with effect on 1 April 2008), on 23 March 2020, by [section 134(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217830) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
@@ -69741,7 +69881,7 @@ amount, beneficiary income, corpus, income, income year, minor, pay, return of i
 
 (2) An amount not treated as being derived by the person under subsection (1B) is treated under [section CV 12](#DLM1513113) (Trustees: amounts received after person’s death) as income derived by the trustee in the income year.
 
-amount, income, income year, reportable incometrustee
+amount, income, income year, reportable income, trustee
 
 2004 No 35 s [HH 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -69751,6 +69891,26 @@ amount, income, income year, reportable incometrustee
 - Section HC 8(1B): inserted (with effect on 1 April 2022), on 31 March 2023, by [section 77(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749738) (and see [section 77(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749738) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 8(2): amended (with effect on 1 April 2022), on 31 March 2023, by [section 77(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749738) (and see [section 77(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749738) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section HC 8 list of defined terms **reportable income**: inserted (with effect on 1 April 2022), on 31 March 2023, by [section 77(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749738) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+
+</details>
+
+<a id="LMS960422"></a>
+
+#### HC 8B Trustee income in income year of person’s death and following 3 income years
+
+**When this section applies**
+
+(1) This section applies to a trustee of an estate of a deceased person for the income year in which the person died and the subsequent 3 income years.
+
+**Basic rate of tax for trustee**
+
+(2) For an income year in which the trustee derives trustee income, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is set out in schedule 1, part A, [clause 6B](#LMS960761) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+income tax, income year, taxable income, trustee, trustee income
+
+<details><summary>Amendment history</summary>
+
+- Section HC 8B: inserted, on 1 April 2024, by [section 89(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844281) (and see [section 89(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844281) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -70080,17 +70240,31 @@ amount, beneficiary income, complying trust, corpus, deduction, distribution, ex
 
 #### HC 17 Amounts derived as beneficiary income
 
-**Non-minor beneficiaries**
+**Beneficiaries other than minors or close companies**
 
-(1) An amount that a person derives in an income year as beneficiary income is income of the person under [section CV 13(a)](#DLM1513115) (Amounts derived from trusts), except to the extent to which it is beneficiary income to which [section HC 35](#DLM1517360) applies.
+(1) An amount that a person derives in an income year as beneficiary income is income of the person under [section CV 13(a)](#DLM1513115) (Amounts derived from trusts), except to the extent to which it is beneficiary income to which [section HC 35](#DLM1517360) or [HC 38](#LMS960436) applies.
 
 **Minor beneficiaries**
 
 (2) Subsection (1) does not apply to beneficiary income derived by a minor. The beneficiary income is excluded income of the minor, and treated as trustee income under [sections CX 58](#DLM1513482) (Amounts derived by minors from trusts) and [HC 35](#DLM1517360).
 
-amount, beneficiary income, excluded income, income year, minor, trustee income
+**Beneficiaries that are close companies**
+
+(3) Subsection (1) does not apply to beneficiary income derived by a close company to which [section HC 38](#LMS960436) applies. The beneficiary income is excluded income of the company under [section CX 58B](#LMS960782) (Amounts derived by certain close companies from trusts) and treated as trustee income under section HC 38.
+
+amount, beneficiary income, close company, excluded income, income year, minor, trustee income
 
 2004 No 35 ss [HH 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HC 17(1) heading: replaced, on 1 April 2024, by [section 91(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) (and see [section 91(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 17(1): amended, on 1 April 2024, by [section 91(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) (and see [section 91(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 17(3) heading: inserted, on 1 April 2024, by [section 91(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) (and see [section 91(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 17(3): inserted, on 1 April 2024, by [section 91(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) (and see [section 91(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 17 list of defined terms **close company**: inserted, on 1 April 2024, by [section 91(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844283) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="DLM1517302"></a>
 
@@ -70192,8 +70366,8 @@ tax loss × tax rate ÷ distribution rate.
 (3) In the formula,—
 
 - (a) **tax loss** is the amount of a tax loss component or loss balance that the person chooses to use:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 3 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
-- (c) **distribution rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 4.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (c) **distribution rate** is the basic rate of income tax set out in schedule 1, part A, [clause 4](#DLM1523203).
 
 **Loss no longer available**
 
@@ -70250,6 +70424,10 @@ amount, beneficiary income, foreign trust, income, non-complying trust, resident
 
 (3) [Section HC 35](#DLM1517360) applies to treat beneficiary income derived by a minor as if it were trustee income.
 
+**Beneficiary income of certain close companies**
+
+(3B) [Section HC 38](#LMS960436) applies to treat beneficiary income derived by a close company that meets the requirements of the section as if it were trustee income.
+
 **Calculating trustees’ deductions**
 
 (4) [Section DV 9(2)](#DLM1514159) (Trusts) applies for the purposes of calculating a trustee’s deductions.
@@ -70258,7 +70436,7 @@ amount, beneficiary income, foreign trust, income, non-complying trust, resident
 
 (5) [Sections CX 40](#DLM1513427), and [DV 1 to DV 4](#DLM1514133) (which relate to superannuation funds) override this section.
 
-beneficiary income, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income
+beneficiary income, close company, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income
 
 2004 No 35 ss [DV 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 4(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -70266,7 +70444,10 @@ beneficiary income, deduction, income tax liability, minor, tax credit, taxable 
 
 - Section HC 24(2) heading: replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by [section 83(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505131) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HC 24(2): replaced (with effect on 1 April 2009), on 2 November 2012 (applying for the 2009–10 and later income years), by [section 83(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505131) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HC 24(3B) heading: inserted, on 1 April 2024, by [section 92(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844284) (and see [section 92(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844284) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section HC 24(3B): inserted, on 1 April 2024, by [section 92(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844284) (and see [section 92(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844284) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HC 24 list of defined terms **cash basis person**: repealed (with effect on 1 April 2009), on 30 March 2021, by [section 87](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352655) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HC 24 list of defined terms **close company**: inserted, on 1 April 2024, by [section 92(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844284) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -71005,7 +71186,7 @@ income tax, income year, non-complying trust, pay, taxable distribution, termina
 
 - (a) excluded income of the minor under [section CX 58](#DLM1513482) (Amounts derived by minors from trusts); and
 - (b) treated as trustee income for the purposes of who pays the relevant tax and who provides the return of income; and
-- (c) subject to the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 3.
+- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
 
 **Meaning of minor**
 
@@ -71123,6 +71304,98 @@ amount, beneficiary income, minor, settlement, settlor
 <details><summary>Amendment history</summary>
 
 - Section HC 37(1): amended, on 18 March 2019, by [section 214](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55531) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS960436"></a>
+
+#### HC 38 Beneficiary income of certain close companies
+
+**When this section applies**
+
+(1) This section applies when a close company derives an amount of beneficiary income from a trust (**trust A**) in an income year and a voting interest or market value interest in the close company is held, directly or indirectly, by 1 or more of the following:
+
+- (a) a settlor of trust A:
+- (b) the trustees of trust A:
+- (c) a person for whom a settlor of trust A has natural love and affection:
+- (d) the trustees of a trust (**trust B**), if a settlor of trust A has natural love and affection for a settlor or beneficiary of trust B.
+
+**When this section does not apply**
+
+(2) This section does not apply to a close company that is a—
+
+- (a) Maori authority:
+- (b) tax charity:
+- (c) securitisation trust beneficiary.
+
+**Treatment of amount derived**
+
+(3) The amount is—
+
+- (a) excluded income of the close company under [section CX 58B](#LMS960782) (Amounts derived by certain close companies from trusts); and
+- (b) treated as trustee income for the purposes of who pays the relevant tax and who provides the return of income; and
+- (c) subject to the basic rate of income tax set out in schedule 1, part A, [clause 3](#DLM1523202).
+
+**Relationship with other provisions**
+
+(4) This section—
+
+- (a) overrides [sections HC 5](#DLM1517261), [HC 22](#DLM1517310), [HC 23](#DLM1517317), and [HC 32](#DLM1517354); and
+- (b) is overridden by [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group).
+
+amount, beneficiary income, close company, excluded income, income year, Maori authority, market value interest, pay, return of income, securitisation trust beneficiary, settlor, tax, tax charity, trustee, trustee income, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section HC 38: inserted, on 1 April 2024, by [section 97(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) (and see [section 97(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960440"></a>
+
+#### HC 39 Trustee income: disabled beneficiary trusts
+
+**Basic rate of tax for trustee of disabled beneficiary trust**
+
+(1) When a trustee of a disabled beneficiary trust derives trustee income in an income year, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is set out in schedule 1, part A, [clause 6B](#LMS960761) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+**Definition of disabled beneficiary trust**
+
+(2) A **disabled beneficiary trust** is a trust—
+
+- (a) with 1 or more beneficiaries who are all disabled beneficiaries; and
+- (b) from which no person other than a disabled beneficiary may ever receive distributions, except on the dissolution of the trust if no disabled beneficiaries are alive.
+
+**Definition of disabled beneficiary**
+
+(3) A **disabled beneficiary**, for an income year, is a person who—
+
+- (a) derives for the income year, under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), 1 or more of the following:
+  - (i) a supported living payment on the ground of restricted work capacity:
+  - (ii) a child disability allowance:
+  - (iii) jobseeker support on the ground of health condition, injury, or disability:
+  - (iv) a disability allowance; or
+- (b) satisfied 1 or more of paragraph (a)(i), (iii), or (iv) for the income year in which the person turned 65 years of age or the income year before that income year.
+
+disabled beneficiary, disabled beneficiary trust, distribution, income year, taxable income, trustee, trustee income
+
+<details><summary>Amendment history</summary>
+
+- Section HC 39: inserted, on 1 April 2024, by [section 97(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) (and see [section 97(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960443"></a>
+
+#### HC 40 De minimis trust
+
+A trust is a **de minimis trust** in an income year if the net income of the trustee for that income year, excluding any income treated as trustee income under [section HC 35](#DLM1517360) or [HC 38](#LMS960436), is $10,000 or less.
+
+de minimis trust, distribution, income, income year, net income, trustee, trustee income
+
+<details><summary>Amendment history</summary>
+
+- Section HC 40: inserted, on 1 April 2024, by [section 97(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) (and see [section 97(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844294) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -76805,7 +77078,7 @@ class net income − (credits ÷ rate).
   - (ii) Maori authority credits:
   - (iii) RWT credits:
   - (iv) *\[Repealed\]*
-- (c) **rate** is the basic rate for companies set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (c) **rate** is the basic rate for companies set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount, attribution period, company, formation loss, imputation credit, investor class, Maori authority credit, net income, RWT
 
@@ -77652,9 +77925,9 @@ charitable purposes, consideration, financial arrangement, financial arrangement
 
 (3) The person has an amount of income derived on the day that is 1 year after the end date that is equal to the current market value, on the end date, of assets that the person has on the end date less the current market value, on the end date, of liabilities that the person has on the end date, but ignoring:
 
-- (a) assets that are disposed of or transferred within 1 year of the end date, together with any rights and obligations, to another person—
-  - (i) for charitable purposes:
-  - (ii) in accordance with the person’s rules set out in the register of charitable entities immediately before the person’s removal from the register:
+- (a) assets that are disposed of or transferred for charitable purposes within 1 year of the end date, together with any rights and obligations, to—
+  - (i) a tax charity, other than a tax charity as defined in paragraph (c) of the definition of tax charity:
+  - (ii) a New Zealand resident person, other than a natural person, that derives exempt income under any of [sections CW 38 to CW 52](#DLM1513260), [CW 55BA](#DLM1777033), or [CW 64](#DLM1513324) (which relate to exempt income of certain entities):
 - (b) assets received from the Crown—
   - (i) to settle a Treaty of Waitangi claim:
   - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
@@ -77702,7 +77975,7 @@ amount, asset, charitable purpose, current market value, day of final decision, 
 - Section HR 12(2) heading: replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(2): replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3): amended, on 1 April 2019, by [section 226(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section HR 12(3)(a)(ii): replaced, on 1 April 2019, by [section 226(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)(a): replaced, on 1 April 2024, by [section 103(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) (and see [section 103(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844312) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section HR 12(3)(c): amended, on 1 April 2019, by [section 226(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): inserted (with effect on 14 April 2014), on 18 March 2019, by [section 226(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): amended, on 1 April 2023, by [section 82](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749745) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -82694,6 +82967,26 @@ beneficiary income, minor, tax credit, trustee
 
 2004 No 35 ss [LB 1(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LB 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS960457"></a>
+
+#### LE 4B Trustees for certain close companies
+
+**When this section applies**
+
+(1) This section applies when a person who has a tax credit under [section LE 1](#DLM1518026) (the **tax credit**) is the trustee of a trust and a close company derives beneficiary income from the trust.
+
+**Trustee treated as beneficiary**
+
+(2) To the extent to which [section HC 38](#LMS960436) (Beneficiary income of certain close companies) applies, the person is treated as deriving the company’s beneficiary income as a beneficiary.
+
+agent, beneficiary income, close company, tax credit, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section LE 4B: inserted, on 1 April 2024, by [section 104(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844315) (and see [section 104(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844315) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM1518038"></a>
 
 #### LE 5 Beneficiaries of trusts
@@ -87489,8 +87782,8 @@ prescribed amount × days ÷ 365.
 
 (4) **Prescribed amount** is the sum of the following amounts:
 
-- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $7,121; and
-- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $5,802.
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $7,524; and
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $6,130.
 
 **Days**
 
@@ -87513,9 +87806,9 @@ amount, child, dependent child, entitlement period, family tax credit, principal
 - Section MD 3 heading: amended, on 1 April 2008, by [section 468(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by [section 468(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(4)(a): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 234(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section MD 3(4)(a): amended, on 1 April 2023, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) (and see [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) for application) of the Income Tax (Tax Credit) Order 2022 (SL 2022/296).
+- Section MD 3(4)(a): amended, on 1 April 2024, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) (and see [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).
 - Section MD 3(4)(b): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 234(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section MD 3(4)(b): amended, on 1 April 2023, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) (and see [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) for application) of the Income Tax (Tax Credit) Order 2022 (SL 2022/296).
+- Section MD 3(4)(b): amended, on 1 April 2024, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) (and see [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).
 - Section MD 3(6): amended (with effect on 1 July 2018), on 18 March 2019, by [section 234(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 3(7): amended, on 1 April 2008, by [section 468(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms **family support**: repealed, on 1 April 2008, by [section 468(5)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -88202,7 +88495,7 @@ amount, entitlement period, family credit abatement, parental entitlement period
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $34,216:
+- (a) **prescribed amount** is $35,204:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -88226,7 +88519,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2023, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) (and see [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) for application) of the Income Tax (Tax Credit) Order 2022 (SL 2022/296).
+- Section ME 1(3)(a): amended, on 1 April 2024, by [section 10(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937108) (and see [section 10(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937108) for application) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -88917,7 +89210,7 @@ prescribed amount × days ÷ 365.
 
 (2) In the formula,—
 
-- (a) **prescribed amount** is, for the dependent child, $3,632:
+- (a) **prescribed amount** is, for the dependent child, $3,838:
 - (b) **days** is the number of days in the entitlement period.
 
 **If dependent child dies during entitlement period**
@@ -88937,7 +89230,7 @@ amount, Best Start tax credit, dependent child, entitlement period
 <details><summary>Amendment history</summary>
 
 - Section MG 2: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MG 2(2)(a): amended, on 1 April 2023, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) (and see [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) for application) of the Income Tax (Tax Credit) Order 2022 (SL 2022/296).
+- Section MG 2(2)(a): amended, on 1 April 2024, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) (and see [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) for application) of the Income Tax (Tax Credit) Order 2023 (SL 2023/288).
 
 </details>
 
@@ -90456,8 +90749,8 @@ tax rate ÷ (1 − tax rate).
 
 (3) In the formula, **tax rate** is—
 
-- (a) for subsection (1)(a) to (e), the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT and attributed fringe benefits) for the income year in which the dividend is paid:
-- (b) for subsection (1)(f), the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 7 for the income year in which the distribution is paid.
+- (a) for subsection (1)(a) to (e), the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT and attributed fringe benefits) for the income year in which the dividend is paid:
+- (b) for subsection (1)(f), the basic rate of income tax set out in schedule 1, part A, [clause 7](#DLM1523206) for the income year in which the distribution is paid.
 
 **Relationship with sections OZ 8 and OZ 9**
 
@@ -91144,7 +91437,7 @@ expenditure transferred × tax rate.
 (2) In the formula,—
 
 - (a) **expenditure transferred** is the amount of expenditure transferred under [sections DV 5 to DV 7](#DLM1514147) (which relate to the expenditure of investment funds) to the company as a master fund:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Table reference**
 
@@ -91935,7 +92228,7 @@ ASC per share excess × tax rate ÷ (1 − tax rate).
 (2) In the formula,—
 
 - (a) **ASC per share excess** is the amount distributed on the on-market cancellation that is more than the amount of the available subscribed capital per share calculated under the ordering rule:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the acquisition occurs.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the acquisition occurs.
 
 **Table reference**
 
@@ -92118,8 +92411,8 @@ expenditure transferred × tax rate.
 
 (2) In the formula,—
 
-- (a) **expenditure transferred** is the amount of expenditure transferred under sections [DV 5](#DLM1514147) to DV 7 (which relate to expenditure related to investment funds) by the company, as a member fund, to a master fund:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (a) **expenditure transferred** is the amount of expenditure transferred under [sections DV 5 to DV 7](#DLM1514147) (which relate to expenditure related to investment funds) by the company, as a member fund, to a master fund:
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Table reference**
 
@@ -92908,7 +93201,7 @@ further income tax paid ÷ tax rate.
 (8) In the formula,—
 
 - (a) **further income tax paid** is the amount of further income tax paid that is not credited against an income tax liability:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
 
 **Benefit of the loss**
 
@@ -93255,7 +93548,7 @@ total net dividend × tax rate ÷ (1 − tax rate).
 (5) In the formula in subsection (4),—
 
 - (a) **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 **Member’s credits**
 
@@ -93372,7 +93665,7 @@ amount, Commissioner, dividend, ICA company, imputation credit, income year, lev
 (3) In the formula,—
 
 - (a) **credit attached** is the amount of imputation credit attached to the member’s distribution:
-- (b) **tax rate** is the basic rate of income tax for companies set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+- (b) **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 **When derived**
 
@@ -93468,7 +93761,7 @@ total net dividend × tax rate ÷ (1 − tax rate).
 (4) In the formula in subsection (3),—
 
 - (a) **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 **Shareholder’s credit**
 
@@ -93617,7 +93910,7 @@ amount, co-operative company, dividend, ICA company, imputation credit, income y
 (3) In the formula,—
 
 - (a) **credit attached** is the amount of imputation credit attached to the shareholder’s distribution:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 **When derived**
 
@@ -100584,6 +100877,10 @@ pay, provisional tax, tax year
 
 (4) Despite subsection (2), for the purposes of this section and the payment of PAYE and ESCT to the Commissioner, if the month referred to in subsection (3)(a)(ii) is December, the payment is due by 15 January.
 
+**Treatment of certain cross-border employees**
+
+(4B) Despite subsections (2)(a) and (b) and (3)(a) and (b), and on application by an employer, the Commissioner may, in special circumstances, agree with the employer that the payment of amounts of tax for PAYE income payments made to a class of cross-border employees for a tax year is due by 31 May after the end of the tax year.
+
 **Discrepancies**
 
 (5) *\[Repealed\]*
@@ -100596,7 +100893,7 @@ pay, provisional tax, tax year
 
 (7) The Commissioner may extend the time for payment of NRWT.
 
-amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax
+amount of tax, assessment, close company, Commissioner, cross-border employees, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, PAYE income payment, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax
 
 2004 No 35 ss [NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 9(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NEB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -100616,11 +100913,15 @@ amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, fir
 - Section RA 15(3)(b): amended, on 1 July 2016, by [section 48(2)(b)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 492(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(4): amended, on 1 April 2020, by [section 180(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175430) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15(4B) heading: inserted, on 1 April 2024, by [section 100(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749763) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section RA 15(4B): inserted, on 1 April 2024, by [section 100(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749763) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15(5) heading: repealed, on 1 April 2020, pursuant to [section 180(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175430) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(5): repealed, on 1 April 2020, by [section 180(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175430) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(6) heading: repealed, on 1 April 2020, pursuant to [section 180(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175430) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RA 15(6): repealed, on 1 April 2020, by [section 180(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175430) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RA 15 list of defined terms **cross-border employees**: inserted, on 1 April 2024, by [section 100(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749763) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 492(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15 list of defined terms **PAYE income payment**: inserted, on 1 April 2024, by [section 100(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749763) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RA 15 list of defined terms **residential land purchase amount**: inserted, on 1 July 2016, by [section 48(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 524(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15 list of defined terms **RLWT**: inserted, on 1 July 2016, by [section 48(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -102774,7 +103075,7 @@ assessable income, business, early-payment discount, income year, pay, provision
 
 (4) The discount rate is—
 
-- (a) the rate that is 2% greater than the highest Commissioner’s paying rate set by an Order in Council under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994 that applied at any time during the tax year if no rate is set under paragraph (b):
+- (a) the rate that is 2% greater than the Commissioner’s paying rate set by an Order in Council under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994 that applied at the end of the preceding tax year if no rate is set under paragraph (b):
 - (b) the rate set by the Governor-General by Order in Council.
 
 **Secondary legislation**
@@ -102797,7 +103098,7 @@ amount, apply, balance date, Commissioner, corresponding income year, early-paym
 
 <details><summary>Amendment history</summary>
 
-- Section RC 38(4)(a): replaced (with effect on 1 April 2022), on 28 March 2024, by [section 113(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS904656) (and see [section 113(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS904656) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section RC 38(4)(a): replaced, on 1 April 2024, by [section 113(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS904656) (and see [section 113(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS904656) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section RC 38(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -103552,7 +103853,7 @@ amount of tax, pay, PAYE income payment
 
 **PAYE income payments other than schedular payments**
 
-(1) The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes) is the relevant amount under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments). Subsections (2), (2B), (2C), (2D), and (3) and [sections RD 12 to RD 20](#DLM1519966) override this subsection.
+(1) The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes) is the relevant amount under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments). Subsections (2), (2B), (2C), (2D), and (3) and [sections RD 12 to RD 20C](#DLM1519966) override this subsection.
 
 **Choosing rate for extra pay**
 
@@ -103594,6 +103895,7 @@ amount, amount of tax, Commissioner, employee, employer, extra pay, gross, incom
 
 <details><summary>Amendment history</summary>
 
+- Section RD 10(1): amended, on 1 April 2024, by [section 114](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS912229) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section RD 10(1): amended, on 29 March 2018, by [section 198(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2): replaced, on 1 April 2021, by [section 5(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430750) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -104032,6 +104334,94 @@ pay, PAYE rules, schedular payment
 
 Income Tax (Withholding Payments) Regulations 1979, regulation 12
 
+<a id="LMS960469"></a>
+
+#### RD 20B Payments of accident compensation for period of more than 1 year
+
+**What this section applies to**
+
+(1) This section applies to a person for a payment (the **multi-year compensation payment**) that is made in a lump sum and relates to a period of more than 1 income year for the person and is—
+
+- (a) an accident compensation earnings-related payment, except to the extent to which the payment is the conversion of weekly compensation to an aggregated payment under schedule 1, part 4, [clause 67](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105436) of the Accident Compensation Act 2001; or
+- (b) a personal service rehabilitation payment, except to the extent to which the payment is a reimbursement payment to which [section CW 35](#DLM1513252) (Personal service rehabilitation payments) applies.
+
+**Tax rate for payment and income year**
+
+(2) The tax rate given by subsection (3) applies to the multi-year compensation payment for the income year in which the person derives the payment.
+
+**Tax rate**
+
+(3) The tax rate referred to in subsection (2) is—
+
+- (a) 10.5%, if the rate given by the formula in subsection (4) (the **average basic tax rate**) is less than 10.5% and paragraph (c) does not apply; or
+- (b) the person’s average basic tax rate, if neither of paragraphs (a) and (c) apply; or
+- (c) the person’s basic tax rate for the income year in which the person derives the multi-year compensation payment, if that basic tax rate is less than the average basic tax rate.
+
+**Formula for average basic tax rate**
+
+(4) The person’s average basic tax rate for this section is calculated over the period of the 4 income years (the **rate averaging period**) ending before the income year in which the person derives the multi-year compensation payment using the formula—
+
+total basic rates ÷ number of income years.
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4),—
+
+- (a) **total basic rates** is the sum of the person’s basic tax rate calculated under schedule 1, part A, [clause 1](#DLM1523194) for each of the income years in the rate averaging period for which that rate is known by the Commissioner:
+- (b) **number of income years** is the number of income years within the rate averaging period for which the person’s basic tax rate is known by the Commissioner and included in the total basic rates.
+
+**Withholding from payment**
+
+(6) For the purposes of [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes), if the multi-year compensation payment is an accident compensation earnings-related payment, the person making the payment must withhold an amount of tax from the payment at the rate given by subsection (7).
+
+**Rate of withholding**
+
+(7) The rate referred to in subsection (6) is,—
+
+- (a) if the person’s average basic tax rate is less than 10.5%, 10.5%; or
+- (b) in any other case, the person’s average basic tax rate.
+
+accident compensation earnings-related payment, amount, amount of tax, basic tax rate, Commissioner, income year, pay, personal service rehabilitation payment, reimbursement payment
+
+<details><summary>Amendment history</summary>
+
+- Section RD 20B: inserted, on 1 April 2024, by [section 116(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) (and see [section 116(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960476"></a>
+
+#### RD 20C Payments of recalculated main benefit
+
+**What this section applies to**
+
+(1) This section applies to a person for a payment (the **recalculated main benefit payment**) that is made in a lump sum in an income year and arises from a recalculation of the amount of main benefit payable to the person for 1 or more earlier income years.
+
+**Tax rate for payment**
+
+(2) The rate of income tax given by subsection (3) applies to the recalculated main benefit payment for the income year in which the person derives the payment.
+
+**Formula for tax rate**
+
+(3) The rate of income tax referred to in subsection (2) is the rate calculated using the formula—
+
+tax deduction ÷ (received amount + tax deduction).
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **tax deduction** is the amount paid to the Commissioner by the department of State responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **MSD**) as the amount for income tax payable on the recalculated main benefit payment:
+- (b) **received amount** is the amount paid to the person by the MSD as the amount of the recalculated main benefit payment after the withholding of income tax.
+
+amount, Commissioner, income tax, income year, main benefit, pay
+
+<details><summary>Amendment history</summary>
+
+- Section RD 20C: inserted, on 1 April 2024, by [section 116(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) (and see [section 116(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844341) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 ### Paying amounts of tax
 
 <a id="DLM1519986"></a>
@@ -104108,49 +104498,13 @@ amount of tax, Commissioner, employee share scheme, employee share scheme benefi
 
 #### RD 23 Bonds given by employers of certain non-resident employees
 
-**When this section applies**
-
-(1) This section applies if it cannot reasonably be determined at the time an employer or PAYE intermediary is required to withhold the amount of tax for a PAYE income payment whether the payment will be exempt income of an employee under either [section CW 19](#DLM1513188) (Amounts derived during short-term visits) or a double tax agreement.
-
-**Providing bond**
-
-(2) The employer or PAYE intermediary may apply to the Commissioner to be released from their obligation to withhold the amount by providing a bond or other security for the amount that would be required to be withheld but for this section.
-
-**Consequences of acceptance of bond**
-
-(3) If the Commissioner accepts the bond or security referred to in subsection (2),—
-
-- (a) the employer or PAYE intermediary must not withhold the amount of tax for a PAYE income payment to the employee; and
-- (b) information concerning the employee must not be included in employment income information; and
-- (c) a non-notified tax code under [section 24E](../1994/166-tax-administration-act-1994.md#DLM1253915) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
-
-**When subsection (3) no longer applies**
-
-(4) If the employee later becomes liable to pay income tax because of an event provided for in an arrangement made under [section BH 1](#DLM1512385) (Double tax agreements) or [CW 19](#DLM1513188), the application of subsection (3) ends, and the employer or PAYE intermediary must withhold the amount of tax for a PAYE income payment made to the employee.
-
-**Employee’s liability**
-
-(5) If the Commissioner considers that the employee is liable for income tax in relation to a PAYE income payment from which no amount of tax is withheld because of the application of subsection (3), the Commissioner must notify the employer or PAYE intermediary, as applicable. The employer or intermediary must then account for and pay the total amount of tax for all PAYE income payments that would have been due, or a lesser amount as the Commissioner determines.
-
-**Treatment of amount paid under subsection (5)**
-
-(6) An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice. [Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395) of the Tax Administration Act 1994 overrides this subsection.
-
-amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employment income information, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary
-
-2004 No 35 s [NC 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section RD 23(3)(b): amended, on 1 April 2019, by [section 209(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 23(3)(c): amended, on 1 April 2019, by [section 209(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RD 23 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RD 23 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 209(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 23 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 209(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 23 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 23: repealed, on 1 April 2024, by [section 103](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749768) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519993"></a>
 
@@ -104161,7 +104515,7 @@ amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, e
 (1) This section applies when—
 
 - (a) a non-resident contractor derives an amount from a contract activity or service that is not assessable income, whether because of a double tax agreement or for another reason; or
-- (b) the contractor provides a bond or other security for the payment of any income tax payable on an amount derived by them from a contract activity or service; or
+- (b) *\[Repealed\]*
 - (c) the contractor has in the period of 24 months before the date of the application referred to in subsection (2) paid all income tax payable by them and complied with their obligations under the Inland Revenue Acts, and the Commissioner is satisfied that the contractor will continue to do this.
 
 **Exemptions**
@@ -104176,6 +104530,7 @@ amount, amount of tax, apply, assessable income, Commissioner, contract activity
 
 - Section RD 24 heading: amended, on 1 April 2019, by [section 210(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24(1)(a): amended, on 30 March 2021, by [section 130(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352672) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RD 24(1)(b): repealed, on 1 April 2024, by [section 104](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749769) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RD 24(2) heading: replaced, on 1 April 2019, by [section 210(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24(2): amended, on 1 April 2019, by [section 210(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -105145,7 +105500,7 @@ cash pay − tax on cash pay + taxable value of all fringe benefits.
 - (a) **cash pay** is the cash pay of the employee for the income year in which the fringe benefit is attributed that is paid to the employee by the employer or a related employer, and includes—
   - (i) a dividend and interest derived by the employee from their employer; and
   - (ii) a dividend and interest derived by the employee from a related employer:
-- (b) **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits),—
+- (b) **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, [clause 1](#DLM1523194) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits),—
   - (i) treating the cash pay as if it were the only taxable income of the employee:
   - (ii) *\[Repealed\]*
 - (c) **taxable value of all fringe benefits** is—
@@ -105157,7 +105512,7 @@ cash pay − tax on cash pay + taxable value of all fringe benefits.
 (4) If the employee is not a major shareholder, the items in the formula are—
 
 - (a) **cash pay** is the cash pay of the employee for the tax year in which the fringe benefit is attributed that is paid to the employee by the employer or a related employer:
-- (b) **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in [schedule 1](#DLM1523192), part A, clause 1,—
+- (b) **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, [clause 1](#DLM1523194),—
   - (i) treating the cash pay as if it were the only taxable income of the employee:
   - (ii) *\[Repealed\]*
 - (c) **taxable value of all fringe benefits** is the taxable value of all fringe benefits attributed to the employee in the tax year.
@@ -105720,10 +106075,11 @@ employer, employer's superannuation cash contribution, ESCT rules
 
 **Contribution in money for benefit of employees or past employees**
 
-(1) An **employer's superannuation cash contribution** means a superannuation contribution paid in money either to a superannuation fund or under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) to the Commissioner for later payment to a superannuation fund, if the contribution is—
+(1) An **employer’s superannuation cash contribution** means a superannuation contribution that is an employer’s superannuation contribution or made by a person for the benefit of 1 or more of their past employees, if the contribution is paid in money—
 
-- (a) an employer's superannuation contribution:
-- (b) made by a person for the benefit of 1 or more of their past employees.
+- (a) to a superannuation fund:
+- (b) by an employer of a cross-border employee to a foreign superannuation scheme and the employer chooses to apply this subsection to the contribution:
+- (c) under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) to the Commissioner for later payment to a superannuation fund.
 
 **Determining amount of contribution**
 
@@ -105776,14 +106132,14 @@ employer, employer's superannuation cash contribution, ESCT rules
 
 (13) *\[Repealed\]*
 
-amount, amount of tax, Commissioner, employee, employer, employer's superannuation cash contribution, ESCT, pay, superannuation fund
+amount, amount of tax, Commissioner, cross-border employee, employee, employer, employer's superannuation cash contribution, ESCT, foreign superannuation scheme, pay, superannuation fund
 
 2004 No 35 ss [NE 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “employer’s superannuation contribution”, “specified superannuation contribution”
 
 <details><summary>Amendment history</summary>
 
 - Section RD 65(1) heading: replaced (with effect on 1 April 2008), on 2 November 2012, by [section 140(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RD 65(1): replaced (with effect on 1 April 2008), on 2 November 2012, by [section 140(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 65(1): replaced, on 1 April 2024, by [section 106(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS813605) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RD 65(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 519(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 519(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(3): amended, on 1 April 2019, by [section 216](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12351) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -105813,8 +106169,10 @@ amount, amount of tax, Commissioner, employee, employer, employer's superannuati
 - Section RD 65 list of defined terms **complying fund rules**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65 list of defined terms **complying superannuation fund**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65 list of defined terms **compulsory employer contribution**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section RD 65 list of defined terms **cross-border employee**: inserted, on 1 April 2024, by [section 106(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS813605) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RD 65 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 519(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65 list of defined terms **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 519(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65 list of defined terms **foreign superannuation scheme**: inserted, on 1 April 2024, by [section 106(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS813605) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section RD 65 list of defined terms **KiwiSaver calculation period**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65 list of defined terms **KiwiSaver contribution**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65 list of defined terms **KiwiSaver scheme**: repealed, on 1 April 2012, by [section 9(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -105842,7 +106200,7 @@ amount, amount of tax, Commissioner, employee, employer, employer's superannuati
 
 The amount of tax for an employer’s superannuation cash contribution is—
 
-- (a) the amount determined under [schedule 1](#DLM1523192), part D, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), unless paragraph (b) or (c) applies; or
+- (a) the amount determined under schedule 1, part D, [clause 1](#DLM1523216) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), unless paragraph (b) or (c) applies; or
 - (b) 33% of the employer’s superannuation cash contribution, if the contribution is made by a person for the benefit of 1 or more of their past employees and paragraph (c) does not apply; or
 - (c) 39% of the employer’s superannuation cash contribution, if an employer chooses 39% and the contribution is to a defined benefit fund.
 
@@ -106861,7 +107219,7 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, foreign withh
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **dividends** is the total amount of the cash dividend and the non-cash dividend paid before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if a dividend is paid in relation to shares issued by an ICA company, the total amount of imputation credits attached to the dividends:
@@ -107042,12 +107400,12 @@ tax rate × amount paid ÷ (1 − tax rate).
 
 (2) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, clause 3 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 3](#DLM1523202) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **amount paid** is the amount of the dividend paid.
 
 amount, amount of tax, dividend, pay, resident passive income, RWT proxy
 
-2004 No 35 s [NF 2(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s NF 2(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -107078,7 +107436,7 @@ CV increase × tax rate.
 (3) In the formula in subsection (2),—
 
 - (a) **CV increase** is the amount calculated under the formula in subsection (4), if it is positive:
-- (b) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, clause 3 or 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (b) **tax rate** is the basic rate set out in schedule 1, part D, [clause 3](#DLM1523221) or [4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Formula for subsection (3)(a)**
 
@@ -108940,7 +109298,7 @@ close company, company, income year, Maori authority, pay, retirement savings sc
 
 #### RH 5 Calculating amounts of tax for retirement scheme contribution
 
-The amount of tax for a retirement scheme contribution is the amount determined under [schedule 1](#DLM1523192), part D, clause 7 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+The amount of tax for a retirement scheme contribution is the amount determined under schedule 1, part D, [clause 7](#DLM1772161) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount of tax, retirement scheme contribution
 
@@ -108970,7 +109328,7 @@ amount of tax, retirement scheme contribution
 
 (3) In the formula,—
 
-- (a) **tax rate** is the rate of RSCT for the person set out in [schedule 1](#DLM1523192), part D, clause 7 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the rate of RSCT for the person set out in schedule 1, part D, [clause 7](#DLM1772161) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **contribution to scheme** is the amount of the retirement scheme contribution received by the retirement savings scheme excluding the amount of tax:
 - (c) **tax already paid** is any amount of tax for the contribution that has already been paid.
 
@@ -111648,7 +112006,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) includes an amount in money’s worth:
 - (b) in [sections CB 24](#DLM1512468) (Disposal of timber or right to take timber), [CB 25](#DLM1512470) (Disposal of land with standing timber), and [CB 29](#DLM1512489) (Disposal of minerals), includes the amount treated as—
-  - (i) the price paid or realised under [section EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock):
+  - (i) *\[Repealed\]*
   - (ii) the consideration under [sections FB 6](#DLM1516339) and [FB 7](#DLM1516341) (which relate to the disposal of timber on a settlement of relationship property):
   - (iii) the price realised under [sections GC 1](#DLM1517069) and [GC 2](#DLM1517074) (which relate to the disposal of trading stock for inadequate consideration):
 - (c) is defined in [section EH 35(2)](#DLM1514898) (Meaning of main maximum deposit) for the purposes of that section:
@@ -111962,7 +112320,10 @@ In this Act, unless the context requires otherwise,—
   - (iv) the tenancy agreement provides that a tenant may terminate the tenancy with 56 days’ notice, as provided by [section 58A](../1986/120-residential-tenancies-act-1986.md#LMS832231) of the Residential Tenancies Act 1986:
 - (b) does not include land that at any time after it first meets the requirements of paragraph (a) fails to meet those requirements
 
-**building**, in [subpart EE](#DLM1514489), includes part of a building, to the extent to which it is a unit in a unit title development under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), but, in [subparts EE](#DLM1514489) and [EZ](#DLM1515972), does not include a grandparented structure
+**building**, in [subpart EE](#DLM1514489), includes part of a building, to the extent to which it is a unit in a unit title development under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400), but, in [subparts EE](#DLM1514489) and [EZ](#DLM1515972), does not include—
+
+- (a) a grandparented structure:
+- (b) commercial fit-out, except for commercial fit-out acquired as part of a building in the 2010–11 or an earlier income year for which the person has never had any deductions under any provisions other than [sections DB 65](#DLM3683702), as in force before its repeal by [section 4](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327178) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020, and [DB 65B](#LMS959607) (Allowance for embedded fit-out of certain commercial buildings)
 
 **building**
 
@@ -112550,6 +112911,8 @@ In this Act, unless the context requires otherwise,—
 
 **de facto partner** means a person who is party to a de facto relationship
 
+**de minimis trust** is defined in [section HC 40](#LMS960443) (De minimis trust)
+
 **debenture** includes debenture stock
 
 **debenture holder** includes the owner of debenture stock
@@ -112715,6 +113078,10 @@ In this Act, unless the context requires otherwise,—
   - (iv) in the case of an entity that does not have directors and that is treated as, or assumed to be, a company by a provision of this Act, any trustee, manager, or other person who acts in relation to the entity in the same way as a director would act, or in a similar way to that in which a director would act, were the entity a company incorporated in New Zealand under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (b) is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section
 
+**disabled beneficiary** is defined in [section HC 39(3)](#LMS960440) (Trustee income: disabled beneficiary trusts)
+
+**disabled beneficiary trust** is defined in [section HC 39(2)](#LMS960440) (Trustee income: disabled beneficiary trusts)
+
 **disabled workshop payment** is defined in [section CW 33(2)](#DLM1513240) (Allowances and benefits) for the purposes of that section
 
 **disallowed residential property** is defined in [section DH 5](#LMS675456) (Key terms)
@@ -112804,7 +113171,7 @@ In this Act, unless the context requires otherwise,—
 **dwelling**—
 
 - (a) means any place configured as a residence or abode, whether or not it is used as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
-- (ab) despite paragraph (a), for the purposes of [subpart EE](#DLM1514489) and the definitions of commercial building, commercial fit-out, and residential building, means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
+- (ab) despite paragraph (a), for the purposes of [subpart EE](#DLM1514489) and the definitions of commercial building and commercial fit-out, means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
 - (b) does not include any of the following, in whole or part:
   - (i) a hospital:
   - (ii) a hotel, motel, inn, hostel, or boarding establishment:
@@ -114301,6 +114668,11 @@ In this Act, unless the context requires otherwise,—
 
 **leasehold estate** includes any estate, however created, other than a freehold estate
 
+**legacy superannuation fund** means a scheme that previously qualified as a widely-held superannuation fund and is either—
+
+- (a) a restricted workplace savings scheme as designated by the [Financial Markets Conduct (Designation of Restricted Schemes) Order 2016](../../../secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md#DLM6925331); or
+- (b) treated as a registered scheme that is a superannuation fund by [section 59A(1)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM6344746) of the National Provident Fund Restructuring Act 1990
+
 **legal and equitable rights** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
 
 **legal defeasance** means a defeasance in which the release of a party to a financial arrangement or an excepted financial arrangement from the primary obligation of the financial arrangement or the excepted financial arrangement is—
@@ -114312,6 +114684,11 @@ In this Act, unless the context requires otherwise,—
 **legal expenses** is defined in [section DB 62](#DLM1952984) (Deduction for legal expenses) for the purposes of that section
 
 **legal life** is defined in [section EE 67](#DLM1514741) (Other definitions)
+
+**lending person** means a person—
+
+- (a) whose main business activity is lending funds or leasing personal property to persons who are not associated with the person; or
+- (b) who is a member of a group whose main business activity is lending funds or leasing personal property to persons who are not associated with any member of the group
 
 **less than 10% holder** is defined in [section YC 15(3)](#DLM1523108) (Directors’ knowledge of failure to meet requirements of continuity provision) for the purposes of that section
 
@@ -114941,7 +115318,7 @@ In this Act, unless the context requires otherwise,—
 - (b) includes, for the purposes of [subpart OZ](#DLM1519709) (Terminating provisions), a multi-rate PIE:
 - (c) does not include, for the purposes of [subpart RZ](#DLM1520547) (Terminating provisions), a multi-rate PIE
 
-**new personal tax rate person** means a person whose basic rate of income tax is calculated under [schedule 1](#DLM1523192), part A, clause 1 for the 2010–11 income year or a later income year
+**new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, [clause 1](#DLM1523194) for the 2010–11 income year or a later income year
 
 **new reporting standard** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of [section DB 34](#DLM1513660) (Research or development)
 
@@ -115096,7 +115473,8 @@ In this Act, unless the context requires otherwise,—
 - (a) is not resident in New Zealand under [subpart YD](#DLM1523132) (Residence and source in New Zealand); and
 - (b) undertakes under a contract, agreement, or arrangement (other than a contract of service or apprenticeship)—
   - (i) to perform services of any kind in New Zealand:
-  - (ii) to supply the use, or right to use, in New Zealand any personal property or services of another person
+  - (ii) to supply the use, or right to use, in New Zealand any personal property or services of another person; and
+- (c) is not a non-resident entertainer
 
 **non-resident crew member** is defined in [section CW 21(2)](#DLM1513194) (Amounts derived by visiting crew of pleasure craft) for the purposes of that section
 
@@ -115136,7 +115514,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is in New Zealand; and
 - (b) carries on business here without having a fixed and permanent place of business or home here
 
-**non-residential building** means a building that is not a residential building
+**non-residential building**
 
 **non-residents’ foreign-sourced income** is defined in [section BD 1(4)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
@@ -116089,7 +116467,7 @@ In this Act, unless the context requires otherwise,—
 
 **regulatory value** is defined in [section FE 20(2)](#DLM1516469) (Financial value and regulatory value) for the purposes of [section FE 19](#DLM1516464) (Banking group’s equity threshold)
 
-**reimbursement payment** is defined in [section CW 35(2)](#DLM1513252) (Personal service rehabilitation payments) for the purposes of that section and [sections DF 4](#DLM1513890) and [LB 7](#DLM1777050) (which relate to personal service rehabilitation payments)
+**reimbursement payment** is defined in [section CW 35(2)](#DLM1513252) (Personal service rehabilitation payments) for the purposes of that section and [sections DF 4](#DLM1513890), [LB 7](#DLM1777050), and [RD 20B](#LMS960469) (which relate to personal service rehabilitation payments)
 
 **reinsurance contract** includes—
 
@@ -116228,10 +116606,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section RE 2(1)](#DLM1520194) (Resident passive income); and
 - (b) unless the context otherwise requires, includes RWT required to be withheld under the RWT rules
 
-**residential building**—
-
-- (a) means a dwelling; and
-- (b) includes a building intended to ordinarily provide accommodation for periods of less than 28 days at a time, if the building, together with other buildings on the same land, has less than 4 units for separate accommodation
+**residential building**
 
 **residential income** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
 
@@ -116415,7 +116790,9 @@ In this Act, unless the context requires otherwise,—
 - (h) *\[Repealed\]*
 - (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies:
 - (j) income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums):
-- (k) income to which [section GB 3BAB](#LMS482913) (Arrangements to inject income into companies carrying forward loss balances) applies
+- (k) income to which [section GB 3BAB](#LMS482913) (Arrangements to inject income into companies carrying forward loss balances) applies:
+- (l) income to which [section RD 20B](#LMS960469) (Payments of accident compensation for period of more than 1 year) applies:
+- (m) income to which [section RD 20C](#LMS960476) (Payments of recalculated main benefit) applies
 
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
 
@@ -116444,6 +116821,26 @@ In this Act, unless the context requires otherwise,—
 
 - (a) in the financial arrangements rules, and in the definitions of **security arrangement** and **security payment**, means an arrangement whose non-performance is secured against by a financial arrangement:
 - (b) is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
+
+**securitisation trust**, for an income year, means a trust that, from the establishment of the trust to the end of the relevant income year, only has one beneficiary and that beneficiary is a company, and at all times during the income year—
+
+- (a) operates to do 1 or more of the following:
+  - (i) guarantee liabilities of a financial institution (**person A**), who transferred some or all of their assets to the trust:
+  - (ii) guarantee liabilities of a company, incorporated in and resident in New Zealand, that is a member of a wholly-owned group of companies that includes person A:
+  - (iii) raise funds by issuing securities backed by its assets:
+  - (iv) raise funds by borrowing money backed by its assets; and
+- (b) has interests in assets for the sole purpose of carrying out the trust’s operations described in paragraph (a); and
+- (c) receives only funds that—
+  - (i) are used to acquire assets as described in paragraph (b):
+  - (ii) are derived from assets described in paragraph (b):
+  - (iii) are incidental to the trust’s sole purpose described in paragraph (b); and
+- (d) derives no exempt income; and
+- (e) is a New Zealand resident; and
+- (f) meets at least one of the following requirements:
+  - (i) the beneficiary of the trust is a lending person:
+  - (ii) the trust has its assets included in financial statements that are prepared using IFRSs
+
+**securitisation trust beneficiary** means a beneficiary of a securitisation trust
 
 **security arrangement**,—
 
@@ -116701,6 +117098,8 @@ In this Act, unless the context requires otherwise,—
   - (i) the statutory body is established by an Act of the Parliament of New Zealand or by a statute of the legislature, whether federal or state or provincial, of any territory outside New Zealand; and
   - (ii) the Commissioner, having regard to the terms of the statute by which the body is established, is satisfied that it would be appropriate to treat the body as a special corporate entity for the purposes of those provisions of this Act whose application is dependent on the measurement of voting and market value interests:
 - (j) any body incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), for an income year in which the body on no day in the income year has shares on issue to the members of the body
+
+**special excluded depreciable property** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
 **special excluded depreciable property**
 
@@ -117079,9 +117478,9 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section DP 11(4)](#DLM1514001) (Cost of timber) for the purposes of that section:
 - (b) includes standing timber in—
   - (i) [section DP 11](#DLM1514001):
-  - (ii) [section EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock):
+  - (ii) *\[Repealed\]*
   - (iii) [section FB 6](#DLM1516339) (Timber or right to take timber):
-  - (iv) [section GC 1](#DLM1517069) (Disposals of trading stock at below market value):
+  - (iv) [section GC 1](#DLM1517069) (Certain disposals of trading stock at below market value):
   - (v) the definition of **dispose**, paragraph (b):
   - (vi) the definition of **right to take timber**:
   - (vii) the definition of **trading stock**, paragraph (b)(iv)
@@ -117117,11 +117516,11 @@ In this Act, unless the context requires otherwise,—
 
 **trading stock**—
 
-- (a) is defined in [section EB 2](#DLM1514284) (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), (bb), (bc), and (d) apply:
+- (a) is defined in [section EB 2](#DLM1514284) (Meaning of trading stock) except for the provisions to which paragraphs (ab), (b), and (d) apply:
 - (ab) in [sections CB 2](#DLM1512401), [FE 16](#DLM1516455), and [FO 10](#DLM1516801) (which apply to livestock), means property that is—
   - (i) trading stock under [section EB 2](#DLM1514284):
   - (ii) livestock:
-- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), [EB 24](#DLM1514338) (Apportionment on disposal of business assets that include trading stock), [FB 13](#DLM1516353) (Trading stock),  [GC 1 to GC 3](#DLM1517069) (which relate to the disposal of trading stock for inadequate consideration), and [GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation),—
+- (b) in [sections CG 6](#DLM1512840) (Receipts from insurance, indemnity, or compensation for trading stock), [FB 13](#DLM1516353) (Trading stock), [FC 1](#DLM1516374) (Disposals to which this subpart applies), [GC 1 to GC 3](#DLM1517069) (which relate to the disposal of trading stock for inadequate consideration), and [GC 20](#LMS519816) and [GC 21](#LMS519623) (which relate to purchase price allocation),—
   - (i) includes anything produced or manufactured:
   - (ii) includes anything acquired for the purposes of manufacture or disposal:
   - (iii) includes livestock:
@@ -117129,13 +117528,9 @@ In this Act, unless the context requires otherwise,—
   - (v) includes land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300) and [CZ 39](#LMS478297) (which relate to income from land):
   - (vi) includes any thing for which expenditure is incurred and which would be trading stock if possession of it were taken:
   - (vii) does not include a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
-- (bb) in [section FZ 9](#LMS484618) (Transfers of trading stock to non-associates, donee organisations, or public authorities), means property that is trading stock under [section EB 2](#DLM1514284) except that it includes—
-  - (i) livestock not used in a dealing business:
-  - (ii) consumable aids to be used in the process of producing trading stock:
-- (bc) in [sections GZ 4](#LMS483809) and [GZ 5](#LMS483812) (which relate to the disposal of trading stock to non-associates, donee organisations, or public authorities), has the meaning given in paragraph (b) except that it does not include—
-  - (i) timber or a right to take timber:
-  - (ii) land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300):
-- (c) for the purposes of [section GC 1](#DLM1517069) (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
+- (bb) *\[Repealed\]*
+- (bc) *\[Repealed\]*
+- (c) for the purposes of [section GC 1](#DLM1517069) (Certain disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
 - (d) in the old financial arrangements rules, is defined in [section EZ 48](#DLM1516137) (Definitions)
 
 **trading transactions**—
@@ -117204,13 +117599,13 @@ and **trustee** has a corresponding meaning and includes—
 
 - (aa) [section BD 1(4)(c)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income):
 - (a) *\[Repealed\]*
-- (ab) [sections CV 13](#DLM1513115), [CW 53](#DLM1513293), [CW 54](#DLM1513295), and [CX 59](#DLM1513484) (which relate to distributions by trusts and amounts derived by trustees):
+- (ab) [sections CV 13](#DLM1513115), [CW 53](#DLM1513293), [CW 54](#DLM1513295), [CX 58](#DLM1513482), [CX 58B](#LMS960782), and [CX 59](#DLM1513484) (which relate to distributions by trusts and amounts derived by trustees):
 - (b) [sections DV 1 to DV 7](#DLM1514133) (which relate to superannuation funds):
 - (c) [section DV 9](#DLM1514159) (Trusts):
 - (d) [section GB 22](#DLM1516956) (Arrangements involving trust beneficiary income):
 - (e) [subpart HC](#DLM1517249) (Trusts):
 - (f) [subpart HZ](#DLM1517678) (Terminating provisions):
-- (g) [sections LE 4](#DLM1518036), [LE 5](#DLM1518038), [LF 2](#DLM1518068), [LF 3](#DLM1518070), and [LO 2](#DLM1518263) (which relate to tax credits for beneficiary minors):
+- (g) [sections LE 4 to LE 5](#DLM1518036) and [LO 2](#DLM1518263) (which relate to tax credits for beneficiary minors):
 - (gb) the definitions of **look-through company** and **look-through counted owner**:
 - (gc) [section YD 3BA](#LMS332339) (Country of residence of joint trustees):
 - (h) [sections 43B](../1994/166-tax-administration-act-1994.md#DLM6661704), [59](../1994/166-tax-administration-act-1994.md#DLM351597), [59BA](../1994/166-tax-administration-act-1994.md#LMS437234), [59BAB](../1994/166-tax-administration-act-1994.md#LMS437240), [59B](../1994/166-tax-administration-act-1994.md#DLM351802), [59C](../1994/166-tax-administration-act-1994.md#DLM7127020), [59D](../1994/166-tax-administration-act-1994.md#DLM7127021), [59DB](../1994/166-tax-administration-act-1994.md#LMS835582), [93B](../1994/166-tax-administration-act-1994.md#DLM1264858), and [139AC](../1994/166-tax-administration-act-1994.md#LMS835665) of the Tax Administration Act 1994
@@ -117466,6 +117861,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **amalgamating company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amalgamation**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amortising property** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **amount** paragraph (b)(i): repealed, on 1 April 2024, by [section 118(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **amount of tax**: amended, on 1 July 2016, by [section 50(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -117539,7 +117935,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **bright-line period**: inserted (with effect on 27 March 2021), on 30 March 2021, by [section 135(7)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **bright-line period** paragraph (a): amended (with effect on 27 March 2021), on 30 March 2022, by [section 171(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **build-to-rent land**: inserted (with effect on 1 October 2021), on 31 March 2023, by [section 114(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
-- Section YA 1 **building**: inserted (with effect on 1 April 2020), on 28 March 2024, by [section 118(12)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **building**: replaced, on 1 April 2024, by [section 118(13)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **building**: repealed, on 1 April 2020, by [section 29(2)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **bus service**: inserted, on 1 April 2023, by [section 114(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **business premises**: replaced (with effect on 27 March 2021), on 31 March 2023, by [section 114(5)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
@@ -117550,8 +117946,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **capital contribution**: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 96(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **capital contribution** paragraph (a): amended (with effect on 1 April 2015), on 30 March 2022, by [section 171(8)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) (and see [section 171(48)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **capital contribution** paragraph (a)(i): amended (with effect on 1 October 2010), on 2 November 2012, by [section 154(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **capital contribution** paragraph (a)(iii): amended (with effect on 1 April 2015), on 30 March 2022, by [section 171(8)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) (and see [section 171(48)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **capital contribution** paragraph (a)(iii): replaced (with effect on 1 April 2013), on 17 July 2013, by [section 98(8)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **capital contribution** paragraph (a)(iii): amended (with effect on 1 April 2015), on 30 March 2022, by [section 171(8)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) (and see [section 171(48)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **capital contribution** paragraph (a)(iii): amended, on 1 April 2015, by [section 144(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **capital contribution** paragraph (a)(iv): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(9)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **capital contribution** paragraph (a)(v): inserted (with effect on 1 October 2010), on 2 November 2012, by [section 154(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -117681,6 +118077,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **date of acquisition**: replaced (with effect on 27 March 2021), on 30 March 2022, by [section 171(12)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **date the deposit ends** paragraph (b): repealed, on 18 March 2019, by [section 278(8)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **de minimis trust**: inserted, on 1 April 2024, by [section 118(18)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **debt funding special purpose vehicle**: inserted, on 18 March 2019, by [section 278(9)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) (and see [section 278(43)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -117721,6 +118118,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **diminished value**: replaced (with effect on 1 April 2008), on 28 March 2024, by [section 118(19)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(54)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **diminishing value equivalent method**: inserted (with effect on 1 April 2008), on 28 March 2024, by [section 118(20)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(54)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **disabled beneficiary**: inserted, on 1 April 2024, by [section 118(21)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **disabled beneficiary trust**: inserted, on 1 April 2024, by [section 118(22)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **disallowed residential property**: inserted (with effect on 27 March 2021), on 30 March 2022, by [section 171(14)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 27 March 2021), on 31 March 2023, by [section 114(11)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(20)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -117756,6 +118155,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **dwelling** paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dwelling** paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **dwelling** paragraph (ab): amended, on 1 April 2024, by [section 118(23)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dwelling** paragraph (b)(ii): amended, on 1 April 2022, by [section 171(15)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) (and see [section 171(52)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **dwelling** paragraph (b)(vi): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -118130,8 +118530,10 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lease** paragraph (d)(vii): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lease** paragraph (f): replaced, on 1 April 2015 (applying, for a person and an occupation right agreement, to an occupation right agreement entered by the person on or after that date), by [section 144(26)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **legacy superannuation fund**: inserted, on 1 April 2024, by [section 118(28)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **legal and equitable rights**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(23)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **legal expenses**: inserted, on 1 April 2009, by [section 22(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section YA 1 **lending person**: inserted, on 1 April 2024, by [section 118(29)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **lessee** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(11)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessee** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(11)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -118317,6 +118719,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **non-refundable tax credit** paragraph (fb): amended (with effect on 1 April 2020), on 30 March 2021, by [section 135(32)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (g): amended, on 17 July 2013, by [section 98(30)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **non-resident contractor** paragraph (b)(ii): amended, on 1 April 2024, by [section 114(18)(a)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section YA 1 **non-resident contractor** paragraph (c): inserted, on 1 April 2024, by [section 114(18)(b)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident financial arrangement income**: inserted, on 30 March 2017, by [section 288(72)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -118324,7 +118728,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **non-resident mining operator**: repealed, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **non-resident owning body**: replaced, on 30 March 2017, by [section 288(73)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **non-resident seasonal worker**: replaced, on 1 October 2014, by [section 144(32)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section YA 1 **non-residential building**: inserted, on 1 April 2020, by [section 29(6)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section YA 1 **non-residential building**: repealed, on 1 April 2024, by [section 118(33)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **normal retiring age**: replaced, on 29 March 2018, by [section 243(49)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **North Island adverse weather event**: inserted (with effect on 1 April 2022), on 28 March 2024, by [section 118(34)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **North Island flooding events**: replaced (with effect on 8 January 2023), on 28 March 2024, by [section 118(35)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -118597,6 +119001,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section YA 1 **reimbursement payment**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 278(32)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **reimbursement payment**: amended, on 1 April 2024, by [section 118(39)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **reinvestment profit**: repealed, on 1 April 2014, by [section 127(46)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **related**: inserted, on 1 July 2018, by [section 49(22)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -118636,7 +119041,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **resident group member**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 **residential building**: inserted, on 1 April 2020, by [section 29(7)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section YA 1 **residential building**: repealed, on 1 April 2024, by [section 118(41)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **residential income**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **residential land**: replaced (with effect on 27 March 2021), on 30 March 2021, by [section 135(37)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(47)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **residential land** paragraph (a)(i): amended (with effect on 27 March 2021), on 28 March 2024, by [section 118(42)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(56)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -118698,10 +119103,14 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **schedular income** paragraph (h): repealed, on 2 November 2012, by [section 154(36)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **schedular income** paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(69)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **schedular income** paragraph (k): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 135(39)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) (and see [section 135(46)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **schedular income** paragraph (l): inserted, on 1 April 2024, by [section 118(43)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(57)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **schedular income** paragraph (m): inserted, on 1 April 2024, by [section 118(43)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(57)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scheduled overhaul period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(101)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **scientific or technological uncertainty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(102)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **securitisation trust**: inserted, on 1 April 2024, by [section 118(44)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **securitisation trust beneficiary**: inserted, on 1 April 2024, by [section 118(45)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 288(103)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **self-remission** paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(70)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **separated person**: amended, on 1 July 2018, by [section 23(23)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -118754,6 +119163,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **special account**: repealed, on 2 June 2016, by [section 71(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **special excluded depreciable property**: inserted, on 1 April 2024, by [section 118(46)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **special excluded depreciable property**: repealed, on 1 April 2020, by [section 29(8)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(10)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **special home ownership account**: repealed, on 2 June 2016, by [section 71(12)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **specified activity**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -118822,6 +119232,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **tertiary education subsidiary**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tertiary institution**: repealed, on 1 October 2009, by [section 20(7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **timber** paragraph (b)(ii): repealed, on 1 April 2024, by [section 118(49)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **timber** paragraph (b)(iv): amended, on 1 April 2024, by [section 118(49)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **time bar**: amended, on 29 March 2018, by [section 243(85)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **time of emigration**: replaced (with effect on 30 August 2022), on 31 March 2023, by [section 114(30)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749816) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
 - Section YA 1 **time of the disposal**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(64)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -118830,17 +119242,19 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 49(28)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **tracking account**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(212)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tracking associate**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(213)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading stock** paragraph (a): amended, on 1 April 2024, by [section 118(50)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **trading stock** paragraph (a): amended (with effect on 17 March 2020), on 30 March 2021, by [section 135(41)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(113)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 288(114)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trading stock** paragraph (ab): amended (with effect on 1 July 2009 and applying for income years beginning on or after 1 July 2009), on 30 March 2017, by [section 288(115)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **trading stock** paragraph (b): amended, on 1 April 2024, by [section 118(50)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **trading stock** paragraph (b): amended, on 1 July 2021, by [section 135(42)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 27 March 2021), on 30 March 2021, by [section 135(44)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(14)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section YA 1 **trading stock** paragraph (bb): inserted (with effect on 17 March 2020), on 30 March 2021, by [section 135(43)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section YA 1 **trading stock** paragraph (bc): inserted (with effect on 17 March 2020), on 30 March 2021, by [section 135(43)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section YA 1 **trading stock** paragraph (bb): repealed, on 1 April 2024, by [section 118(50)(c)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **trading stock** paragraph (bc): repealed, on 1 April 2024, by [section 118(50)(c)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **trading stock** paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(214)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading stock** paragraph (c): amended, on 1 April 2024, by [section 118(50)(d)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **trading stock** paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading transactions**: replaced (with effect on 1 July 2022), on 28 March 2024, by [section 118(51)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **transaction shares**: replaced (with effect on 1 July 2022), on 28 March 2024, by [section 118(52)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
@@ -118857,6 +119271,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **trust rules** paragraph (aa): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 185(29)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trust rules** paragraph (ab): inserted, on 23 March 2020, by [section 185(30)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **trust rules** paragraph (ab): amended, on 1 April 2024, by [section 118(53)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section YA 1 **trust rules** paragraph (g): amended, on 1 April 2024, by [section 118(53)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) (and see [section 118(55)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844368) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section YA 1 **trust rules** paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(116)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trust rules** paragraph (gc): inserted, on 23 March 2020, by [section 185(30)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(15)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
@@ -121749,7 +122165,7 @@ commencement of this Act
 
 #### 1 Taxable income: general
 
-To the extent to which a person does not have a basic rate under clauses 2 to 10, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
+To the extent to which a person does not have a basic rate under [clauses 2 to 14](#DLM1523201), the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
 
 tax under table 1 ÷ taxable income:
 
@@ -121774,6 +122190,7 @@ tax under table 1 ÷ taxable income:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 part A clause 1: amended, on 1 April 2024, by [section 121(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by [section 128(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198423) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1 part A table 1: replaced, on 1 April 2021, by [section 16](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430762) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
@@ -121796,7 +122213,14 @@ To the extent to which a company does not have a basic rate under [clauses 3 to 
 
 #### 3 Taxable income: trustees
 
-To the extent to which a trustee does not have a basic rate under [clause 4](#DLM1523203), [5](#DLM1523204) or [6](#DLM1523205), the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is 0.33.
+To the extent to which a trustee does not have a basic rate under [clause 4](#DLM1523203), [5](#DLM1523204), [6](#DLM1523205), or [6B](#LMS960761), the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is 0.39.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 3: amended, on 1 April 2024, by [section 121(2)(a)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 1 part A clause 3: amended, on 1 April 2024, by [section 121(2)(b)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
 
 <a id="DLM1523203"></a>
 
@@ -121824,12 +122248,32 @@ To the extent to which a trustee does not have a basic rate under [clause 4](#DL
 
 - (a) an approved unit trust to which the Income Tax Act (Exempt Unit Trusts) Order 1990 applies:
 - (b) a widely-held GIF:
-- (c) a widely-held superannuation fund.
+- (c) a widely-held superannuation fund:
+- (d) a legacy superannuation fund.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 6 heading: inserted, on 1 April 2008, by [section 554(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 1 part A clause 6: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 97(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981200) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part A clause 6(c): replaced, on 1 April 2024, by [section 121(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Schedule 1 part A clause 6(d): inserted, on 1 April 2024, by [section 121(3)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960761"></a>
+
+#### 6B Taxable income: trustees of certain trusts and estates
+
+To the extent to which a trustee does not have a basic rate under [clause 4](#DLM1523203), the basic rate of income tax on each dollar of the trustee’s taxable income is 0.33 if the trustee is a trustee of—
+
+- (a) a disabled beneficiary trust:
+- (b) an estate referred to in [section HC 8B](#LMS960422) (Trustee income in income year of person’s death and following 3 income years):
+- (c) a lines trust:
+- (d) a de minimis trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 6B: inserted, on 1 April 2024, by [section 121(4)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(6)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -121906,6 +122350,30 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part A clause 12: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+
+</details>
+
+<a id="LMS960763"></a>
+
+#### 13 Schedular taxable income: accident compensation payments for period of more than 1 year
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which [section RD 20B](#LMS960469) (Payments of accident compensation for periods of more than 1 year) applies is the tax rate given by section RD 20B(3) for the payment and the tax year in which the person derives the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 13: inserted, on 1 April 2024, by [section 121(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(7)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS960764"></a>
+
+#### 14 Schedular taxable income: recalculated main benefit payments
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income from a payment to which [section RD 20C](#LMS960476) (Payments of recalculated main benefit) applies is the rate of income tax given by section RD 20C(3) for the payment and the tax year in which the person derives the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 14: inserted, on 1 April 2024, by [section 121(5)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) (and see [section 121(7)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 
 </details>
 
@@ -125355,6 +125823,48 @@ New Zealand Pork Industry Board
 - (3) [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495)
 - (4) [International Finance Agreements Act 1961](../1961/3-international-finance-agreements-act-1961.md#DLM325998)
 - (5) [Pitcairn Trials Act 2002](../2002/83-pitcairn-trials-act-2002.md#DLM169864)
+
+<a id="LMS960776"></a>
+
+## Schedule 39 Items for purposes of definition of special excluded depreciable property
+
+[s EE 67](#DLM1514741)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 39: inserted, on 1 April 2024, by [section 126(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945180) (and see [section 126(2)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945180) for application) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+Carports (hired out to householders)
+
+Portable huts
+
+Cool-stores and freezing chambers
+
+Slaughterhouses on farms
+
+Fowl houses
+
+Plastic hothouses and PVC tunnel houses
+
+Glasshouses
+
+Buildings affected by acid
+
+Milking sheds
+
+Roofed livestock yards
+
+Wintering barns and simple loafing barns
+
+Milk powder buildings
+
+Temporary buildings
+
+Fish processing buildings
+
+Tannery buildings affected by acid
 
 <a id="DLM3683728"></a>
 
@@ -141790,9 +142300,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
+Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3): [Part 2](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937109)
+
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
+
+[Income Tax (Tax Credit) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) (SL 2023/288)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977)
 
@@ -141800,11 +142314,7 @@ Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 2](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749821)
 
-[Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/16-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) (SL 2023/16)
-
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
-
-[Income Tax (Tax Credit) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) (SL 2022/296)
 
 Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
@@ -141815,8 +142325,6 @@ Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 2](../2022/25-ta
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [Part 3](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544199)
-
-[Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) (SL 2022/55)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405), [27](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406)
 
