@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2023-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2023
+**Version as at:** 1 April 2024
 
 Patsy Reddy, Governor-General
 
@@ -1218,13 +1218,13 @@ A payment made under [section 90](../../../act/public/2018/32-social-security-ac
 
 #### 55 Funeral grants: amounts
 
-A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,445.37, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
+A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,559.20, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
 
 1964 No 136 [ss 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 55: amended, on 1 April 2023, by [regulation 4](../2023/37-social-security-amendment-regulations-2023.md#LMS821713) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Regulation 55: amended, on 1 April 2024, by [regulation 4](../2024/10-social-security-amendment-regulations-2024.md#LMS937610) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 
 </details>
 
@@ -1290,12 +1290,16 @@ In this subpart, unless the context otherwise requires,—
 
 **non-beneficiary** means a person who is not a beneficiary
 
-**qualifying tenancy**, in relation to a person, means a tenancy granted by a tenancy agreement—
+**qualifying temporary accommodation**, in relation to a person who requires temporary accommodation until such time as they have an inhabitable home, means premises—
 
-- (a) that the person has entered into—
-  - (i) as a tenant; and
-  - (ii) with or without any other tenant or tenants under the tenancy agreement; and
-- (b) to which the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) applies
+- (a) that are occupied by the person and by any members of their family who usually reside with the person; and
+- (b) that are occupied by the person because premises owned by the person and that the person usually occupied as their home at the time of the severe weather events are uninhabitable because of those events; and
+- (c) for which MSD is satisfied that temporary accommodation costs are payable by the person under an agreement for temporary accommodation, for example,—
+  - (i) a tenancy to which the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) applies; or
+  - (ii) a flat- or house-sharing agreement; or
+  - (iii) a hire or rental agreement for a cabin, mobile home, or caravan; or
+  - (iv) a lodging or boarding arrangement; or
+  - (v) a commercial accommodation arrangement such as a hotel, motel, or homestay
 
 **revolving credit contract** has the meaning given to it by [section 5](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) of the Credit Contracts and Consumer Finance Act 2003
 
@@ -1322,10 +1326,18 @@ In this subpart, unless the context otherwise requires,—
 
 **standard tax** has the meaning given to it by [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001 or by [section 170](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538034) of the Veterans’ Support Act 2014, whichever is applicable
 
-**temporary accommodation costs**, of a person, means rent payable by the person in respect of a qualifying tenancy in respect of premises—
+**temporary accommodation costs**, in relation to a person,—
 
-- (a) occupied by the person and by any members of the person’s family who usually reside with the person; and
-- (b) occupied by the person because premises owned by the person, and that the person usually occupied as their home at the time of the severe weather events, were made uninhabitable by those events
+- (a) means the following repeated and regular, or lump sum, costs of the person payable for the provision of qualifying temporary accommodation:
+  - (i) for premises subject to a tenancy, flat-sharing, or house-sharing agreement, the amount payable by the person for rent of the premises:
+  - (ii) for a cabin, mobile home, or caravan subject to a hire or rental agreement, the amount payable by the person to hire or rent the cabin, mobile home, or caravan:
+  - (iii) for premises subject to a private lodging or boarding arrangement, the amount payable by the person for board and lodging:
+  - (iv) for premises subject to a commercial accommodation arrangement, the amount payable by the person for that accommodation:
+  - (v) for premises subject to any other arrangement, an amount payable by the person in exchange for the right to occupy the premises; but
+- (b) excludes the following costs, unless MSD is satisfied that they cannot be separated from the amount that is payable for the provision of the qualifying temporary accommodation:
+  - (i) any arrears:
+  - (ii) any general living expenses, for example, food, electricity, gas, laundry, cleaning, parking, phone, Internet, and insurance:
+  - (iii) costs related to the securing of the temporary accommodation, for example, any deposit, booking fees, bond, insurance, or delivery fees
 
 **temporary additional support** means support of that kind under [section 96](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act
 
@@ -1341,11 +1353,12 @@ SR 2005/334 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 57 **North Island weather events**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **North Island weather events-related temporary accommodation costs**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **North Island Weather Events TAA Programme**: revoked, on 25 September 2023, by [regulation 4(1)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
-- Regulation 57 **qualifying tenancy**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **qualifying temporary accommodation**: inserted, on 1 April 2024, by [regulation 4(2)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945647) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
+- Regulation 57 **qualifying tenancy**: revoked, on 1 April 2024, by [regulation 4(1)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945647) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
 - Regulation 57 **severe weather events**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **severe weather events-related temporary accommodation costs**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 57 **Severe Weather Events TAA Programme**: inserted, on 25 September 2023, by [regulation 4(2)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
-- Regulation 57 **temporary accommodation costs**: replaced, on 25 September 2023, by [regulation 4(3)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904687) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
+- Regulation 57 **temporary accommodation costs**: replaced, on 1 April 2024, by [regulation 4(3)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945647) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
 
 </details>
 
@@ -1379,7 +1392,7 @@ SR 2005/334 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - (a) a person who is 15 years old or younger:
 - (b) a person to whom [section 230(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783611) of the Act applies:
-- (c) a person to whom a special benefit continues to be payable under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as saved by [clause 19 of Schedule 1](#LMS96266) of the Act) and that person’s spouse or partner:
+- (c) a person to whom a special benefit continues to be payable under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as saved by [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Act) and that person’s spouse or partner:
 - (d) a person who is a full-time student unless—
   - (i) the person is a beneficiary; or
   - (ii) the person, or the person’s spouse or partner, is the principal caregiver or temporary OB or UCB caregiver of 1 or more dependent children; or
@@ -1582,7 +1595,7 @@ P is a single jobseeker support beneficiary with 2 dependent children, both of w
 | 5 | P’s standard costs, $376.84, exceed P’s disposable income, $354.69, by $22.15. The deficiency is therefore $22.15. |  |
 | 6 | The upper limit is $100.22 (which is 30% of the net jobseeker support). |  |
 
-If P is eligible for temporary additional support under regulations 58 to 60, and an application form for that support is completed as required by regulation 61, then the amount of that support that P may be granted per week, under regulation 62, is $22.15, which is the lesser of the deficiency, $22.15, and the upper limit, $100.22. (Although P has disability costs included in P’s allowable costs, the disability exception amount is not available to P under regulation 64, because P’s deficiency does not exceed the upper limit.)
+If P is eligible for temporary additional support under [regulations 58 to 60](#LMS96394), and an application form for that support is completed as required by [regulation 61](#LMS96401), then the amount of that support that P may be granted per week, under [regulation 62](#LMS96404), is $22.15, which is the lesser of the deficiency, $22.15, and the upper limit, $100.22. (Although P has disability costs included in P’s allowable costs, the disability exception amount is not available to P under [regulation 64](#LMS96414), because P’s deficiency does not exceed the upper limit.)
 
 **Note:** This example is based on rates of benefits and WFF tax credits as at 26 November 2018. When using this example, readers should check the most recent rates of benefits and WFF tax credits.
 
@@ -1614,12 +1627,12 @@ S is a married jobseeker support beneficiary with 3 dependent children, all of w
 |  | $158.66 | the excess disability costs total |
 | 8 | The disability exception amount is $13.25 (which is the full amount of the applicable excess costs, as it is less than $100). |  |
 
-If S is eligible for temporary additional support under regulations 58 to 60, and an application form for that support is completed as required by regulation 61, then the amount of that support that S may be granted per week, under regulations 62 and 64, is $128.60.
+If S is eligible for temporary additional support under [regulations 58 to 60](#LMS96394), and an application form for that support is completed as required by [regulation 61](#LMS96401), then the amount of that support that S may be granted per week, under [regulations 62](#LMS96404) and [64](#LMS96414), is $128.60.
 
 That amount, $128.60, is the sum of—
 
-- (a) $115.35, which is the lesser of the deficiency, $128.60, and the upper limit, $115.35 (*see* regulation 62(1)(a)); and
-- (b) $13.25, which is the disability exception amount available to S under regulation 64 (*see* regulation 62(1)(b)).
+- (a) $115.35, which is the lesser of the deficiency, $128.60, and the upper limit, $115.35 (*see* [regulation 62(1)(a)](#LMS96404)); and
+- (b) $13.25, which is the disability exception amount available to S under [regulation 64](#LMS96414) (*see* [regulation 62(1)(b)](#LMS96404)).
 
 **Note:** This example is based on rates of benefits and WFF tax credits as at 26 November 2018. When using this example, readers should check the most recent rates of benefits and WFF tax credits.
 
@@ -1645,7 +1658,7 @@ X is a single jobseeker support beneficiary who is 26 years of age and has no de
 | 5 | X’s standard costs, $150.74, exceed X’s disposable income, $80.95, by $69.79. The deficiency is therefore $69.79. |  |
 | 6 | The upper limit is $64.60 (which is 30% of the net jobseeker support). |  |
 
-If X is eligible for temporary additional support under regulations 58 to 60, and an application form for that support is completed as required by regulation 61, then the amount of that support that X may be granted per week, under regulation 62, is $64.60, which is the lesser of the deficiency, $69.79, and the upper limit, $64.60. (Although X has disability costs included in X’s allowable costs, the disability exception amount is not available to X under regulation 64, because X’s disability costs are met by X’s disability allowance.)
+If X is eligible for temporary additional support under [regulations 58 to 60](#LMS96394), and an application form for that support is completed as required by [regulation 61](#LMS96401), then the amount of that support that X may be granted per week, under [regulation 62](#LMS96404), is $64.60, which is the lesser of the deficiency, $69.79, and the upper limit, $64.60. (Although X has disability costs included in X’s allowable costs, the disability exception amount is not available to X under [regulation 64](#LMS96414), because X’s disability costs are met by X’s disability allowance.)
 
 **Note:** This example is based on rates of benefits and WFF tax credits as at 26 November 2018. When using this example, readers should check the most recent rates of benefits and WFF tax credits.
 
@@ -1836,26 +1849,26 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (3) The kinds of expenses and limits referred to in subclause (2) are as follows:
 
-- (a) the person’s accommodation costs (as defined in subclause (5)) less $30.94:
+- (a) the person’s accommodation costs (as defined in subclause (5)) less $32.38:
 - (b) agreed period payments (as defined in subclause (6)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount ($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 36.44 |
-  | Combined refrigerator-freezer | 1 | 28.83 |
+  | Beds (including mattresses) |  | 38.14 |
+  | Combined refrigerator-freezer | 1 | 30.17 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 28.83 in total if separate items |
-  | Dining suite | 1 | 36.44 |
-  | Lounge suite | 1 | 36.44 |
-  | Portable heaters |  | 19.72 |
-  | Washing machine | 1 | 28.83 |
-  | Stove | 1 | 28.83 |
-  | Television set | 1 | 27.31 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 30.17 in total if separate items |
+  | Dining suite | 1 | 38.14 |
+  | Lounge suite | 1 | 38.14 |
+  | Portable heaters |  | 20.64 |
+  | Washing machine | 1 | 30.17 |
+  | Stove | 1 | 30.17 |
+  | Television set | 1 | 28.58 |
 
 - (c) revolving credit payments (as defined in subclause (7)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with subclause (4) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $28.83 per week:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $30.17 per week:
 - (e) disability costs (as defined in [regulation 57](#LMS96392)),—
   - (i) including any disability costs that are payments to which subclause (9) or (10) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act:
@@ -1863,14 +1876,14 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
   - (i) claimed by the person; and
   - (ii) treated by MSD as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (g) running costs, at a per kilometre rate set by MSD, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in subclause (6)) not exceeding $77.93 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in subclause (6)) not exceeding $81.56 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and the applicant’s spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of the applicant’s family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $77.93 per week:
+- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $81.56 per week:
 - (j) the costs of public transport of the applicant and the applicant’s spouse or partner to and from their places of employment:
 - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in subclause (12), minus any childcare assistance payable under [section 77](../../../act/public/2018/32-social-security-act-2018.md#DLM6783265) of the Act or by way of special assistance under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or the applicant’s spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -1894,7 +1907,8 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (b) include arrears except any that were incurred while the person or the person’s spouse or partner was in receipt of—
   - (i) an accommodation benefit under the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350); or
   - (ii) an accommodation supplement, a rent rebate allowance, or a tenure protection allowance under the Act; or
-  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992); and
+  - (iii) an income-related rent (as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992); or
+  - (iv) assistance under the Severe Weather Events TAA Programme; and
 - (c) include an emergency housing contribution (as that term is defined in [regulation 3(1)](#LMS96236)); and
 - (d) include a transitional housing contribution (as that term is defined in [regulation 3(1)](#LMS96236)).
 
@@ -1916,9 +1930,9 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (8) The **maximum monthly payment**, in relation to an item to which subclause (3)(c) or (i) or (10) applies, means 5% of the cash price of the item.
 
-(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $28.83 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $30.17 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
-(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $28.83 per week.
+(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $30.17 per week.
 
 (11) In subclause (3)(f) and (m), **telephone rental costs**—
 
@@ -1934,21 +1948,22 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71(3)(a): amended, on 1 April 2023, by [regulation 5(1)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
-- Regulation 71(3)(b) table: replaced, on 1 April 2023, by [regulation 5(2)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
-- Regulation 71(3)(d): amended, on 1 April 2023, by [regulation 5(3)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
-- Regulation 71(3)(h): amended, on 1 April 2023, by [regulation 5(4)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
-- Regulation 71(3)(i): amended, on 1 April 2023, by [regulation 5(4)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Regulation 71(3)(a): amended, on 1 April 2024, by [regulation 5(1)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(3)(b) table: replaced, on 1 April 2024, by [regulation 5(2)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(3)(d): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(3)(h): amended, on 1 April 2024, by [regulation 5(4)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(3)(i): amended, on 1 April 2024, by [regulation 5(4)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 - Regulation 71(3)(n): inserted, on 1 July 2023, by [section 53](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825435) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Regulation 71(5)(a)(ii): replaced, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(a)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 71(5)(a)(ii): amended, on 25 September 2023, by [regulation 6(b)](../2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS904689) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/255).
 - Regulation 71(5)(a)(iii): revoked, on 4 September 2023, by [regulation 6](../2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md#LMS882110) of the Social Security (Temporary Additional Support—North Island Weather Events TAA Programme) Amendment Regulations 2023 (SL 2023/208).
 - Regulation 71(5)(b)(iii): amended, on 1 October 2019, by [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Regulation 71(5)(b)(iv): inserted, on 1 April 2024, by [regulation 5](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945648) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
 - Regulation 71(5)(c): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
 - Regulation 71(5)(d): inserted, on 30 March 2020, by [regulation 5](../2020/20-social-security-emergency-housing-and-transitional-housing-amendment.md#LMS311275) of the Social Security (Emergency Housing and Transitional Housing) Amendment Regulations 2020 (LI 2020/20).
-- Regulation 71(9): amended, on 1 April 2023, by [regulation 5(3)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
-- Regulation 71(10): amended, on 1 April 2023, by [regulation 5(3)](../2023/37-social-security-amendment-regulations-2023.md#LMS821715) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Regulation 71(9): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
+- Regulation 71(10): amended, on 1 April 2024, by [regulation 5(3)](../2024/10-social-security-amendment-regulations-2024.md#LMS937612) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 
 </details>
 
@@ -3694,7 +3709,7 @@ SR 2013/249 r 9
 This regulation applies to every beneficiary who is being paid a benefit at the rate of benefit specified in—
 
 - (a) [Part 12 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784888) of the Act (which specifies rates of benefits payable to long-term hospital patients); or
-- (b) [clause 3 of Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115027) of the New Zealand Superannuation and Retirement Income Act 2001 (which specifies a hospital rate payable under [section 19](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of that Act to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or who is a single person, who receives New Zealand superannuation).
+- (b) clause 3 of [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001 (which specifies a hospital rate payable under [section 19](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of that Act to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or who is a single person, who receives New Zealand superannuation).
 
 SR 2013/249 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md)
 
@@ -3810,7 +3825,7 @@ SR 2013/253, [rr 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
   Evidence that the applicant meets, if applicable, the residential requirement
 
-  If MSD considers the appropriate benefit is a youth support payment, the supporting evidence described in regulation 173
+  If MSD considers the appropriate benefit is a youth support payment, the supporting evidence described in [regulation 173](#LMS96688)
 
 (2) An applicant’s application for a benefit lapses (*see* [regulation 169](#LMS96676)) unless MSD has received that form and evidence within the period for completing the application.
 
@@ -4621,9 +4636,9 @@ SR 2010/261 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 205 Appropriate number of weeks for calculating weekly income
 
-(1) For the purposes of the definition of appropriate number of weeks in [clause 11 of Part 3 of Schedule 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784827) of the Act and a benefit, the number of weeks is the appropriate number of weeks specified for that benefit in Schedule 6 of these regulations.
+(1) For the purposes of the definition of appropriate number of weeks in [clause 11](../../../act/public/2018/32-social-security-act-2018.md#DLM6784827) of Part 3 of Schedule 3 of the Act and a benefit, the number of weeks is the appropriate number of weeks specified for that benefit in [Schedule 6](#LMS96989) of these regulations.
 
-(2) Subclause (1) does not prevent MSD, with the agreement of a person whose income would otherwise be determined (under [clause 13 of Part 3 of Schedule 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784833) of the Act) over 52 weeks, determining that person’s income over the period of 1 week.
+(2) Subclause (1) does not prevent MSD, with the agreement of a person whose income would otherwise be determined (under [clause 13](../../../act/public/2018/32-social-security-act-2018.md#DLM6784833) of Part 3 of Schedule 3 of the Act) over 52 weeks, determining that person’s income over the period of 1 week.
 
 (3) An agreement with a person under subclause (2) may be ended by the person or by MSD at any time by notice to the other.
 
@@ -4645,9 +4660,9 @@ The following sums are debts due to the Crown:
 
   **Examples**
 
-  A penalty payable under section 354 of the Act (recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement).
+  A penalty payable under [section 354](../../../act/public/2018/32-social-security-act-2018.md#DLM6783848) of the Act (recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement).
 
-  A penalty payable under regulation 226 (payer penalty for late deductions).
+  A penalty payable under [regulation 226](#LMS96802) (payer penalty for late deductions).
 
 - (b) a benefit paid conditionally or provisionally under the Act that a person has (by direction of MSD or otherwise) become liable to repay:
 
@@ -4655,21 +4670,21 @@ The following sums are debts due to the Crown:
 
   **Examples**
 
-  An amount directed to be repayable under section 228(2) of the Act (MSD’s options in case of misconduct).
+  An amount directed to be repayable under [section 228(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783599) of the Act (MSD’s options in case of misconduct).
 
-  An amount the person granted a benefit is liable to repay under section 64 of the Act (emergency benefit: grant during epidemic in New Zealand) and to which this paragraph applies in accordance with section 64(3) of the Act.
+  An amount the person granted a benefit is liable to repay under [section 64](../../../act/public/2018/32-social-security-act-2018.md#DLM6783240) of the Act (emergency benefit: grant during epidemic in New Zealand) and to which this paragraph applies in accordance with section 64(3) of the Act.
 
-  An amount recoverable under section 186 of the Act (benefit may be subject to repayment of insurance payment).
+  An amount recoverable under [section 186](../../../act/public/2018/32-social-security-act-2018.md#DLM6783493) of the Act (benefit may be subject to repayment of insurance payment).
 
-  An amount recoverable under regulation 184 (delayed redundancy and retirement payments).
+  An amount recoverable under [regulation 184](#LMS96721) (delayed redundancy and retirement payments).
 
-  An amount recoverable under regulation 185 (seasonal workers made redundant after benefit commences).
+  An amount recoverable under [regulation 185](#LMS96722) (seasonal workers made redundant after benefit commences).
 
-  An amount the person participating in approved activities is liable to repay under section 324 of the Act (effect of participation in certain activities on non-entitlement period).
+  An amount the person participating in approved activities is liable to repay under [section 324](../../../act/public/2018/32-social-security-act-2018.md#DLM6783799) of the Act (effect of participation in certain activities on non-entitlement period).
 
-  An amount repayable under clause 8 of Part 4 or 5 of Schedule 4 of the Act (holiday allowance paid before 25 December to a person not entitled to it on 25 December).
+  An amount repayable under clause 8 of [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act (holiday allowance paid before 25 December to a person not entitled to it on 25 December).
 
-  An amount repayable under clause 13 of Part 4 or 5 of Schedule 4 of the Act (birthday allowance paid before the entitlement date to a person not entitled to it on that date).
+  An amount repayable under clause 13 of [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act (birthday allowance paid before the entitlement date to a person not entitled to it on that date).
 
 - (c) an advance payment of all or part of 1 or more instalments of a benefit made to a person under [section 347](../../../act/public/2018/32-social-security-act-2018.md#DLM6783833) of the Act:
 - (d) any money paid to or for the credit of a person as a grant of special assistance under a programme approved under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act that is—
@@ -4681,11 +4696,11 @@ The following sums are debts due to the Crown:
 
   **Examples**
 
-  An amount recoverable under section 186 of the Act (benefit may be subject to repayment of insurance payment).
+  An amount recoverable under [section 186](../../../act/public/2018/32-social-security-act-2018.md#DLM6783493) of the Act (benefit may be subject to repayment of insurance payment).
 
-  An amount recoverable under section 197(4)(b) and (c) of the Act (effect of compensation or damages on application for benefit).
+  An amount recoverable under [section 197(4)(b) and (c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783518) of the Act (effect of compensation or damages on application for benefit).
 
-  An amount recoverable under section 358 of the Act (recovery from spouse or partner who misleads MSD of excess amount beneficiary obtained).
+  An amount recoverable under [section 358](../../../act/public/2018/32-social-security-act-2018.md#DLM6783852) of the Act (recovery from spouse or partner who misleads MSD of excess amount beneficiary obtained).
 
 - (f) a sum that is an overpayment, because the sum is paid or advanced under the Act, [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001, or the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457), to or for the credit of a person, and the sum is one—
   - (i) that is in excess of the amount to which the person is entitled; or
@@ -4695,9 +4710,9 @@ The following sums are debts due to the Crown:
 
     **Examples**
 
-    An amount recoverable under regulation 222 (deductions are held in trust).
+    An amount recoverable under [regulation 222](#LMS96797) (deductions are held in trust).
 
-    An amount recoverable under regulation 226 (payer penalty for late deductions).
+    An amount recoverable under [regulation 226](#LMS96802) (payer penalty for late deductions).
 
 - (g) a debt that, under [section 260(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783676), [266(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783690), or [384(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783917) of the Act, [section 128(a)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091020) of the Public and Community Housing Management Act 1992, or any other enactment,—
   - (i) may be recovered by MSD under regulations made under [section 444](../../../act/public/2018/32-social-security-act-2018.md#DLM6784017) of the Act as if it were a debt due to the Crown; or
@@ -5012,7 +5027,7 @@ In this subpart,—
 
 MSD may issue a written deduction notice to the Accident Compensation Corporation that requires the Corporation to—
 
-- (a) deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the Accident Compensation Act 2001; and
+- (a) deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
 - (b) pay to MSD at a time, or at any times, specified in the notice the amount or amounts deducted.
 
 (2) MSD cannot issue a deduction notice unless MSD has first taken other reasonably practicable steps (but this subclause does not require MSD to take court or tribunal proceedings) to recover the debt.
@@ -5291,7 +5306,7 @@ A person complies with this regulation if MSD is satisfied that the person has e
 - (a) the person has cash assets (including the cash assets of the person’s spouse or partner, if any) of less than,—
   - (i) for a single person, the amount in clause 1 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act; or
   - (ii) for a person who is in a relationship (with or without dependent children), or is a sole parent (with 1 or more dependent children), the amount in clause 2 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act; and
-- (b) the person has income (including the income of the person’s spouse or partner, if any) of less than the appropriate amount set out in Part 2 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act; and
+- (b) the person has income (including the income of the person’s spouse or partner, if any) of less than the appropriate amount set out in [Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784893) of Schedule 5 of the Act; and
 - (c) if the person has been granted a working-age benefit that, under [section 313](../../../act/public/2018/32-social-security-act-2018.md#DLM6783785) of the Act, is subject to a stand down and commences on a date calculated in accordance with [section 316](../../../act/public/2018/32-social-security-act-2018.md#DLM6783788) of the Act, or is, or is treated as, a person receiving a working-age benefit, the person has taken all practicable steps to ensure that the grant of the benefit or, as the case may be, the benefit, is cancelled when the person commenced or is to commence employment in the permanent employment position.
 
 SR 2007/86 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md)
@@ -5401,7 +5416,7 @@ SR 2007/86 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Person A must instead be treated for the purposes of this subpart as a person who was receiving a working-age benefit that has now been cancelled if—
 
-- (a) person B elects to no longer receive New Zealand superannuation or a veteran’s pension paid at a grandparented rate (as referred to in clause 7(2)(b) of [Schedule 1AA](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001); and
+- (a) person B elects to no longer receive New Zealand superannuation or a veteran’s pension paid at a grandparented rate (as referred to in [clause 7(2)(b)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424472) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001); and
 - (b) because of that election, the appropriate rate of benefit payable to person B is the whole or a portion of New Zealand superannuation or a veteran’s pension paid at a couple rate other than a grandparented rate.
 
 (4) In this regulation,—
@@ -6146,7 +6161,7 @@ SR 2012/209 rr 3, 4
 
 The information sharing permitted by [regulations 276 and 277](#LMS96928)—
 
-- (a) is for the purpose set out in clause 19 of [Schedule 6](#LMS96989) of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
+- (a) is for the purpose set out in [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784935) of Schedule 6 of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
 - (b) is subject to [regulation 281](#LMS96935).
 
 SR 2012/210 r 6
@@ -6155,7 +6170,7 @@ SR 2012/210 r 6
 
 #### 275 Interpretation
 
-In this subpart, unless the context otherwise requires, **personal information** means personal information to which clause 20 of [Schedule 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784897) of the Act applies.
+In this subpart, unless the context otherwise requires, **personal information** means personal information to which [clause 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6784936) of Schedule 6 of the Act applies.
 
 SR 2012/210 r 3
 
@@ -6195,7 +6210,7 @@ SR 2012/210 r 8
 
 The information sharing permitted by [regulations 279](#LMS96932) and [280](#LMS96933) is—
 
-- (a) for the purpose set out in clause 19 of [Schedule 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784897) of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
+- (a) for the purpose set out in [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784935) of Schedule 6 of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
 - (b) is subject to [regulation 281](#LMS96935).
 
 SR 2012/210 r 9
@@ -6243,7 +6258,7 @@ SR 2012/210 r 11
 
 #### 281 Conditions of information sharing
 
-Personal information may be released or disclosed under clause 20 of [Schedule 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784897) of the Act if the following conditions are met:
+Personal information may be released or disclosed under [clause 20](../../../act/public/2018/32-social-security-act-2018.md#DLM6784936) of Schedule 6 of the Act if the following conditions are met:
 
 - (a) the party releasing or disclosing the information and the party receiving it comply with their obligations under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) and any other applicable legislation; and
 - (b) the contract—
@@ -7127,6 +7142,37 @@ The amendments apply, after the commencement, only to—
 
 </details>
 
+<a id="LMS949216"></a>
+
+## Part 12 Provisions relating to Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 12: inserted, on 1 April 2024, by [regulation 6(a)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945649) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
+
+</details>
+
+<a id="LMS949215"></a>
+
+#### 18 Application of amendments
+
+(1) In this clause,—
+
+**amendment regulations** means the [Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945635)
+
+**amendments** means the amendments made to these regulations by the amendment regulations.
+
+(2) The amendments apply only to—
+
+- (a) temporary additional support granted before, and payable on or after, the commencement of the amendment regulations (for example, after a recalculation under [regulation 65](#LMS96415) of the amount of support); and
+- (b) temporary additional support granted after the commencement of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 April 2024, by [regulation 6(a)](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945649) of the Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024 (SL 2024/26).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7135,30 +7181,30 @@ The amendments apply, after the commencement, only to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 April 2023, by [regulation 6](../2023/37-social-security-amendment-regulations-2023.md#LMS821716) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Schedule 2: replaced, on 1 April 2024, by [regulation 6](../2024/10-social-security-amendment-regulations-2024.md#LMS937613) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 
 </details>
 
 | **Item** | **Caregiver** |  | **Rate** |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver or temporary OB or UCB caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,009 a week | $6.10 per hour |
-|  | (b) | $1,009 or more but less than $1,837 a week | $4.86 per hour |
-|  | (c) | $1,837 or more but less than $1,990 a week | $3.40 per hour |
-|  | (d) | $1,990 or more but less than $2,144 a week | $1.90 per hour |
-|  | (e) | $2,144 or more a week | Nil |
+|  | (a) | less than $1,062 a week | $6.38 per hour |
+|  | (b) | $1,062 or more but less than $1,934 a week | $5.09 per hour |
+|  | (c) | $1,934 or more but less than $2,095 a week | $3.56 per hour |
+|  | (d) | $2,095 or more but less than $2,257 a week | $1.99 per hour |
+|  | (e) | $2,257 or more a week | Nil |
 | 2 | For a principal caregiver or temporary OB or UCB caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,160 a week | $6.10 per hour |
-|  | (b) | $1,160 or more but less than $2,113 a week | $4.86 per hour |
-|  | (c) | $2,113 or more but less than $2,281 a week | $3.40 per hour |
-|  | (d) | $2,281 or more but less than $2,450 a week | $1.90 per hour |
-|  | (e) | $2,450 or more a week | Nil |
+|  | (a) | less than $1,221 a week | $6.38 per hour |
+|  | (b) | $1,221 or more but less than $2,225 a week | $5.09 per hour |
+|  | (c) | $2,225 or more but less than $2,401 a week | $3.56 per hour |
+|  | (d) | $2,401 or more but less than $2,579 a week | $1.99 per hour |
+|  | (e) | $2,579 or more a week | Nil |
 | 3 | For a principal caregiver or temporary OB or UCB caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,299 a week | $6.10 per hour |
-|  | (b) | $1,299 or more but less than $2,358 a week | $4.86 per hour |
-|  | (c) | $2,358 or more but less than $2,557 a week | $3.40 per hour |
-|  | (d) | $2,557 or more but less than $2,756 a week | $1.90 per hour |
-|  | (e) | $2,756 or more a week | Nil |
+|  | (a) | less than $1,368 a week | $6.38 per hour |
+|  | (b) | $1,368 or more but less than $2,482 a week | $5.09 per hour |
+|  | (c) | $2,482 or more but less than $2,692 a week | $3.56 per hour |
+|  | (d) | $2,692 or more but less than $2,902 a week | $1.99 per hour |
+|  | (e) | $2,902 or more a week | Nil |
 
 <a id="LMS96982"></a>
 
@@ -7318,9 +7364,9 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 20 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 21 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 23 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
-| 24 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
-| 25 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
+| 23 | A child support payment to which [clause 62](#LMS866711) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 24 | A child support payment to which [clause 62](#LMS866711) applies if the person to whom the payment was made was in exceptional circumstances (as defined in [clause 61](#LMS866710)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 25 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7376,9 +7422,9 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 21 | An MSD lump sum payment to which [clause 54](#LMS266003) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 22 | A lump sum residential care subsidy refund to which [clause 56](#LMS505895) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 23 | A cost of living payment to which [clause 58](#LMS732267) applies | Not cash assets of the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 24 | A child support payment to which [clause 62](#LMS96404) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
-| 25 | A child support payment to which [clause 62](#LMS96404) applies if the person to whom it was made was in exceptional circumstances (as defined in [clause 61](#LMS96401)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
-| 26 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
+| 24 | A child support payment to which [clause 62](#LMS866711) applies | Not cash assets of the person to whom the payment was made | Only for the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 25 | A child support payment to which [clause 62](#LMS866711) applies if the person to whom it was made was in exceptional circumstances (as defined in [clause 61](#LMS866710)) at all or any times in the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income | Not cash assets of the person to whom the payment was made | Only for 28 days after the weeks that, under [Part 3A](../../../act/public/2018/32-social-security-act-2018.md#LMS867964) of Schedule 3 of the Act, the payment is charged as all or any of their weekly income |
+| 26 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not cash assets of the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7417,12 +7463,12 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made |  |
-| 7 | Refund of a debt repayment to which [clause 52](#LMS96336) applies | Not chargeable income of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
+| 7 | Refund of a debt repayment to which [clause 52](#LMS193130) applies | Not chargeable income of the person to whom the refund is made | Only for the first 12 months after the date on which the refund is made |
 | 8 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 9 | A clothing, holiday, and birthday allowance to which [Part 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784865) or [5](../../../act/public/2018/32-social-security-act-2018.md#LMS6013) of Schedule 4 of the Act applies | Not chargeable income for the person to whom the payment was made |  |
 | 10 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 11 | A cost of living payment to which [clause 58](#LMS96394) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 12 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not chargeable income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
+| 11 | A cost of living payment to which [clause 58](#LMS732267) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 12 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not chargeable income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7447,7 +7493,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 
 #### 4 Income exemptions (for purposes of Act)
 
-The following are exemptions for the purposes of the Act (*see* clause 9 of [Schedule 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784812) of the Act and [regulation 294](#LMS96966)):
+The following are exemptions for the purposes of the Act (*see* [clause 9](../../../act/public/2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3 of the Act and [regulation 294](#LMS96966)):
 
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
@@ -7476,14 +7522,14 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 22 | Income derived by a person (A) from letting or sale of home to which [clause 47](#LMS97185) applies | Not income of A to the extent set off by MSD under [clause 47](#LMS97185) |  |
 | 23 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 24 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not income for the person to whom the payment was made |  |
-| 25 | Refund of a debt repayment and income to which [clause 52](#LMS96336) applies | Not income for the person to whom the refund is made | Only for the first 12 months after the refund is made |
+| 25 | Refund of a debt repayment and income to which [clause 52](#LMS193130) applies | Not income for the person to whom the refund is made | Only for the first 12 months after the refund is made |
 | 26 | An MSD lump sum payment and any income to which [clause 54](#LMS266003) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 27 | A lump sum residential care subsidy refund and any income to which [clause 56](#LMS505895) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 28 | A cost of living payment to which [clause 58](#LMS96394) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 29 | A Kāinga Ora energy subsidy to which [clause 60](#LMS96399) applies | Not income for the person in relation to whom the subsidy was paid |  |
-| 30 | An information share child support payment to which [clause 63](#LMS96406) applies | Not income for the person to whom the payment was made |  |
-| 31 | A general provisions child support payment to which [clause 64](#LMS96414) applies | Not income for the person to whom the payment was made |  |
-| 32 | A relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies | Not income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS96420)) |
+| 28 | A cost of living payment to which [clause 58](#LMS732267) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 29 | A Kāinga Ora energy subsidy to which [clause 60](#LMS843522) applies | Not income for the person in relation to whom the subsidy was paid |  |
+| 30 | An information share child support payment to which [clause 63](#LMS866718) applies | Not income for the person to whom the payment was made |  |
+| 31 | A general provisions child support payment to which [clause 64](#LMS866720) applies | Not income for the person to whom the payment was made |  |
+| 32 | A relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies | Not income for the person to whom the payment was made | Only for the specified period (as defined in [clause 67](#LMS922925)) |
 
 <details><summary>Amendment history</summary>
 
@@ -7655,7 +7701,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 9 Specified time defined for payments
 
-For a payment to which [clause 8(1), (3), or (5)](#LMS97030) applies, the **specified time** (as referred to in clauses 1 and 2), in relation to a person and a payment, means,—
+For a payment to which [clause 8(1), (3), or (5)](#LMS97030) applies, the **specified time** (as referred to in [clauses 1](#LMS96992) and [2](#LMS96995)), in relation to a person and a payment, means,—
 
 - (a) if the person intends to use the payment to repair or rebuild any existing premises or to purchase any replacement residential premises, 48 months after the payment was made; or
 - (b) in any other case, 12 months after the payment was made.
@@ -7862,6 +7908,7 @@ In this Part, unless the context otherwise requires,—
   - (xi) payments received on or after 1 April 2021 but before the close of 31 March 2022, $3.67 per hour; and
   - (xii) payments received on or after 1 April 2022 but before the close of 31 March 2023, $3.89 per hour; and
   - (xiii) payments received on or after 1 April 2023 but before the close of 31 March 2024, $4.17 per hour; and
+  - (xiv) payments received on or after 1 April 2024 but before the close of 31 March 2025, $4.36 per hour; and
 - (b) the educator’s actual expenses per hour of providing a home-based education and care service to that child in accordance with the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500), verified by receipts and supporting documents that are needed to calculate those expenses and that are provided by the educator in a form acceptable to MSD.
 
 <details><summary>Amendment history</summary>
@@ -7871,6 +7918,7 @@ In this Part, unless the context otherwise requires,—
 - Schedule 8 clause 18(2)(a)(xi): inserted, on 1 April 2021, by [regulation 8](../2021/17-social-security-amendment-regulations-2021.md#LMS452795) of the Social Security Amendment Regulations 2021 (LI 2021/17).
 - Schedule 8 clause 18(2)(a)(xii): inserted, on 1 April 2022, by [regulation 7](../2022/27-social-security-amendment-regulations-2022.md#LMS645125) of the Social Security Amendment Regulations 2022 (SL 2022/27).
 - Schedule 8 clause 18(2)(a)(xiii): inserted, on 1 April 2023, by [regulation 7](../2023/37-social-security-amendment-regulations-2023.md#LMS821717) of the Social Security Amendment Regulations 2023 (SL 2023/37).
+- Schedule 8 clause 18(2)(a)(xiv): inserted, on 1 April 2024, by [regulation 7](../2024/10-social-security-amendment-regulations-2024.md#LMS937614) of the Social Security Amendment Regulations 2024 (SL 2024/10).
 
 </details>
 
@@ -7986,7 +8034,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the deed that established the relevant trust or (as the case may be) the Act of the Parliament of New Zealand that constituted the relevant arrangement:
 - (b) any rules of the scheme
 
-**qualifying lock-in clause**, in relation to a KiwiSaver scheme, means a provision of the scheme implied in its trust deed under section 116 and clause 4 (lock-in of funds to KiwiSaver end payment date) of [Schedule 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that—
+**qualifying lock-in clause**, in relation to a KiwiSaver scheme, means a provision of the scheme implied in its trust deed under [section 116](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379126) and [clause 4](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379491) (lock-in of funds to KiwiSaver end payment date) of Schedule 1 of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that—
 
 - (a) prevents a member of the scheme from making or receiving a withdrawal from the scheme until all or any of the following apply to the member:
   - (i) the member reaches the expected time of retirement:
@@ -8124,7 +8172,7 @@ In this Part, unless the context otherwise requires,—
 
 **Trust** means the trust established by the trust deed and that was, immediately before 26 November 2018, called the Viet Nam Veterans and Their Families Trust
 
-**trust deed** means the deed signed on 16 August 2007 in accordance with [clause 18](#LMS97065) of the MOU on measures related to veterans.
+**trust deed** means the deed signed on 16 August 2007 in accordance with clause 18 of the MOU on measures related to veterans.
 
 <a id="LMS97142"></a>
 
@@ -8796,7 +8844,7 @@ This clause applies to—
 
 #### 67 Specified period
 
-For a relevant severe weather event payment and interest to which [clause 66](#LMS96416) applies, the **specified period** (as referred to in [clauses 1 to 4](#LMS96992)) means the period—
+For a relevant severe weather event payment and interest to which [clause 66](#LMS922923) applies, the **specified period** (as referred to in [clauses 1 to 4](#LMS96992)) means the period—
 
 - (a) starting on 6 November 2023 or the date on which the relevant severe weather event payment is made, whichever is later; and
 - (b) ending on the date that is 12 months after the date on which that payment is made.
@@ -8830,6 +8878,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945635) (SL 2024/26)
+
+[Social Security Amendment Regulations 2024](../2024/10-social-security-amendment-regulations-2024.md#LMS937604) (SL 2024/10)
 
 [Social Security (Cash Assets and Income Exemptions—Severe Weather Events) Amendment Regulations 2023](../2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md#LMS913273) (SL 2023/274)
 
