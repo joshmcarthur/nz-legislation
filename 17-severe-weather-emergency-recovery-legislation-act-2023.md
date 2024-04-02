@@ -9,9 +9,9 @@ assent: "2023-04-12"
 
 # Severe Weather Emergency Recovery Legislation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/17/en/2024-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 2 April 2024
 
 **Assent:** 12 April 2023
 
@@ -672,25 +672,13 @@ This subpart amends the [Resource Management Act 1991](../1991/69-resource-manag
 
 #### 32 Section 331B amended (Owner or occupier of rural land may take emergency preventive or remedial measures)
 
-(1) In [section 331B(4)(b)](../1991/69-resource-management-act-1991.md#LMS824411), after “statutory acknowledgement”, insert “or specified statutory overlay”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 331B(4)(c)](../1991/69-resource-management-act-1991.md#LMS824411), after “statutory acknowledgement”, insert “or specified statutory overlay”.
+- Section 32: repealed, on the close of 1 April 2024, by [section 34(2)](#LMS825702).
 
-(3) In [section 331B(4)(e)](../1991/69-resource-management-act-1991.md#LMS824411), after “statutory acknowledgement”, insert “or specified statutory overlay”.
+</details>
 
-(4) In [section 331B(7)](../1991/69-resource-management-act-1991.md#LMS824411), definition of **culturally significant land**, paragraph (b), replace “is on, near, or adjoins” with “is on or adjoins”.
-
-(5) In [section 331B(7)](../1991/69-resource-management-act-1991.md#LMS824411), definition of **culturally significant land**, after paragraph (b), insert:
-
-> - (c) is within, is adjacent to, or directly affects the statutory overlay of ngā rohe moana and ngā rohe moana o ngā hapū o Ngāti Porou, as described in section 11 and Schedule 3 of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
-
-(6) In [section 331B(7)](../1991/69-resource-management-act-1991.md#LMS824411), insert in its appropriate alphabetical order:
-
-> **specified statutory overlay** means the statutory overlay of ngā rohe moana and ngā rohe moana o ngā hapū o Ngāti Porou in the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019, as described in section 11 and Schedule 3 of that Act
-
-(7) In [section 331B(7)](../1991/69-resource-management-act-1991.md#LMS824411), definition of **wāhi tapu** or **site of cultural significance**, after paragraph (c), insert:
-
-> - (ca) section 11 and Schedule 3 of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019:
+*\[Repealed\]*
 
 <a id="LMS825703"></a>
 
@@ -785,7 +773,7 @@ An order is not invalid because any requirements under this Act relating to enga
 
 [s 7](#LMS825642)
 
-The legislation referred to in section 7 is—
+The legislation referred to in [section 7](#LMS825642) is—
 
 - (1) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (2) the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583):
@@ -838,4 +826,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): [section 34(1)](#LMS825702)
+Severe Weather Emergency Recovery Legislation Act 2023 (2023 No 17): [section 34](#LMS825702)
