@@ -9,11 +9,25 @@ assent: "2024-03-07"
 
 # Business Payment Practices Act Repeal Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/8/en/2024-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/8/en/2024-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 April 2024
 
 **Assent:** 7 March 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Business Payment Practices Act Repeal Act 2024: repealed, on the close of 5 April 2024, by [section 7](#LMS942156).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -85,10 +99,22 @@ This Act is repealed on the close of the 28th day after the date on which it com
 
 in force 8/3/24, 28 days from that date 5/4/24 plus on the close of that date is 6/4/24
 
-**Legislative history**
+**Notes**
 
-2024-03-05 Introduction (Bill 28–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2024-03-07 Royal assent
+This is a consolidation of the Business Payment Practices Act Repeal Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Business Payment Practices Act Repeal Act 2024 (2024 No 8): [section 7](#LMS942156)
