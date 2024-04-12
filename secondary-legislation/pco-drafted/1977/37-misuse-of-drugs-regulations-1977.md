@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2023-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2024-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2023
+**Version as at:** 12 April 2024
 
 Denis Blundell, Governor-General
 
@@ -104,12 +104,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **officer** means a person for the time being authorised by the Minister to exercise the powers referred to in [section 19(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436439) of the Act
 
-**partially exempted drug** means a controlled drug that is either of the following:
-
-- (a) a controlled drug for the time being named or described in [clauses 1 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436732) of Part 3 of Schedule 3 of the Act:
-- (b) a preparation of pseudoephedrine that is—
-  - (i) named or described in [clause 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436738) of Part 3 of Schedule 3 of the Act; or
-  - (ii) in a modified or sustained release formulation that delivers no more than 240 mg of pseudoephedrine in a 24-hour period
+**partially exempted drug** means a controlled drug that is for the time being named or described in [clauses 1 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436732) of Part 3 of Schedule 3 of the Act
 
 **pharmacy** means a place where pharmacy practice is carried on
 
@@ -141,7 +136,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **medical practitioner**: revoked, on 1 July 2014, by [regulation 4(1)(d)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **midwife**: revoked, on 1 July 2014, by [regulation 4(1)(e)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **nurse**: revoked, on 20 September 2016, by [regulation 4(2)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
-- Regulation 2(1) **partially exempted drug**: replaced, on 15 October 2004, by [regulation 3](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287559) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 2(1) **partially exempted drug**: replaced, on 12 April 2024, by [section 7](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938427) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 - Regulation 2(1) **pharmacist**: revoked, on 1 July 2014, by [regulation 4(1)(f)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **pharmacy**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **pharmacy practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -647,20 +642,17 @@ Without prejudice to any provision of [section 8(1)](../../../act/public/1975/11
 
 (2) Without prejudice to any provision of [section 8](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act—
 
-- (a) any person may supply, otherwise than pursuant to a prescription, or administer, any partially exempted drug, subject to subclause (3):
+- (a) any person may supply, otherwise than pursuant to a prescription, or administer, any partially exempted drug:
 - (b) any person may administer, subject to and in accordance with [regulation 36(2)](#DLM55952), a controlled drug to a maternity patient.
 
-(3) For the purposes of subclause (2)(a), the following restrictions apply to the supply of any preparation of pseudoephedrine described in paragraph (b) of the definition of partially exempted drug:
-
-- (a) the preparation may be sold by retail, or supplied in circumstances corresponding to retail sale, only in the circumstances set out in paragraphs (a) and (b) of the definition of pharmacy-only medicine in [section 3](../../../act/public/1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981; and
-- (b) the package in which the preparation is sold or supplied must not contain more than 1.8 g of pseudoephedrine.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20(1): amended, on 22 December 2022, by [regulation 6(1)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784028) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
 - Regulation 20(1)(c): amended, on 22 December 2022, by [regulation 6(2)](../2022/303-misuse-of-drugs-amendment-regulations-2022.md#LMS784028) of the Misuse of Drugs Amendment Regulations 2022 (SL 2022/303).
-- Regulation 20(2)(a): amended, on 15 October 2004, by [regulation 5(1)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
-- Regulation 20(3): inserted, on 15 October 2004, by [regulation 5(2)](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287563) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 20(2)(a): amended, on 12 April 2024, by [section 8(1)](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938428) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
+- Regulation 20(3): revoked, on 12 April 2024, by [section 8(2)](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938428) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 </details>
 
@@ -999,7 +991,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
   - pholcodine linctus, strong:
 - (c) *\[Revoked\]*
 - (d) any controlled drug for the time being named or described in [Part 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436749) of Schedule 3 of the Act:
-- (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug:
+- (e) pseudoephedrine:
 - (f) tramadol.
 - (f) *\[Revoked\]*
 
@@ -1030,7 +1022,7 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4): replaced, on 1 June 1977, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 1 (SR 1977/135).
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
-- Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 28(4)(e): replaced, on 12 April 2024, by [section 9](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938429) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 - Regulation 28(4)(f): inserted, on 15 December 2022, by [regulation 5](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643120) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
 - Regulation 28(4)(f): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
 - Regulation 28(4AAA): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
@@ -1987,6 +1979,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13): [Part 2](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938430)
 
 [Misuse of Drugs Amendment Regulations (No 2) 2023](../2023/231-misuse-of-drugs-amendment-regulations-no-2-2023.md#LMS891810) (SL 2023/231)
 
