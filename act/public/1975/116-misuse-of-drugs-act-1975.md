@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2024-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 12 April 2024
 
 **Assent:** 10 October 1975
 
@@ -438,6 +438,12 @@ The classification of a drug under this Act is based on the risk of harm the dru
 2023-02-21
 
 [Misuse of Drugs (Classification and Presumption of Supply) Order 2022](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643097)
+
+see section 4A(4)(b)
+
+2026-03-10
+
+[Misuse of Drugs (Classification and Presumption of Supply) Order 2025](../../../secondary-legislation/pco-drafted/2025/28-misuse-of-drugs-classification-and-presumption-of-supply-order-2025.md#LMS1028771)
 
 see section 4A(4)(b)
 
@@ -2101,13 +2107,13 @@ In any proceedings against any person in respect of any offence against this Act
 
 #### 32 Forfeiture
 
-(1) Every person convicted of an offence against this Act shall, in addition to any penalty imposed pursuant to this Act, forfeit to Her Majesty, by virtue of such conviction, all articles, if any, in respect of which the offence was committed and in the possession of such person.
+(1) Every person convicted of an offence against this Act shall, in addition to any penalty imposed pursuant to this Act, forfeit to the Sovereign, by virtue of such conviction, all articles, if any, in respect of which the offence was committed and in the possession of such person.
 
 (2) Articles forfeited under the provisions of subsection (1) shall be sold, destroyed, or otherwise disposed of as the Minister directs.
 
 (3) If, on the conviction of any person for an offence against [section 6](#DLM436222), the Judge or District Court Judge is satisfied that money found in the possession of that person was received by that person in the course of or consequent upon the commission of that offence, or was in the possession of that person for the purpose of facilitating the commission of an offence against that section, the Judge or District Court Judge may, in addition to any other penalty imposed pursuant to this Act, order that that money be forfeited to the Crown.
 
-(4) If, on the conviction of any person for an offence against [section 6](#DLM436222), the court is satisfied that any motor vehicle, aircraft, or ship or boat or other vessel owned by the convicted person (whether solely or as joint tenant or tenant in common with any other person or persons) or in which he has any interest (whether pursuant to a hire purchase agreement, leasing agreement, or otherwise) at the time of his conviction was used by the convicted person in the commission of that offence (whether or not he was the driver or person in charge), the court shall, unless in the circumstances of the case the court considers that it would be unjust to do so, order, in addition to any other penalty imposed under this Act, that the motor vehicle, aircraft, or ship or boat or other vessel be forfeited to Her Majesty.
+(4) If, on the conviction of any person for an offence against [section 6](#DLM436222), the court is satisfied that any motor vehicle, aircraft, or ship or boat or other vessel owned by the convicted person (whether solely or as joint tenant or tenant in common with any other person or persons) or in which he has any interest (whether pursuant to a hire purchase agreement, leasing agreement, or otherwise) at the time of his conviction was used by the convicted person in the commission of that offence (whether or not he was the driver or person in charge), the court shall, unless in the circumstances of the case the court considers that it would be unjust to do so, order, in addition to any other penalty imposed under this Act, that the motor vehicle, aircraft, or ship or boat or other vessel be forfeited to the Sovereign.
 
 (5) If the court is considering whether to make an order for forfeiture under subsection (4), [sections 128(5)](../2002/9-sentencing-act-2002.md#DLM136850), [130](../2002/9-sentencing-act-2002.md#DLM136859), and [131](../2002/9-sentencing-act-2002.md#DLM136860) of the Sentencing Act 2002 apply to the extent that they are applicable and subject to any necessary modifications.
 
@@ -2123,8 +2129,10 @@ In any proceedings against any person in respect of any offence against this Act
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 32(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 32(4): inserted, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Section 32(4): editorial change made by the PCO, on 6 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 32(5): replaced, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 - Section 32(6): inserted, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 
@@ -3540,8 +3548,6 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **Propylhexedrine** (1-cyclohexyl-2-methylaminopropane)
 
-**Pseudoephedrine**
-
 **Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
 <details><summary>Amendment history</summary>
@@ -3559,7 +3565,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 - Schedule 2 Part 2 clause 1 **Methylone**: inserted, on 15 December 2022, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643104) of the Misuse of Drugs (Classification and Presumption of Supply) Order 2022 (SL 2022/35).
 - Schedule 2 Part 2 clause 1 **4-methylthioamphetamine**: inserted, on 30 May 2003, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: replaced, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Schedule 2 Part 2 clause 1 **Pseudoephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Schedule 2 Part 2 clause 1 **Pseudoephedrine**: repealed, on 12 April 2024, by [section 4(1)](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938420) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 </details>
 
@@ -3567,7 +3573,13 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 #### 2
 
-The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation, except pseudoephedrine.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 clause 2: amended, on 12 April 2024, by [section 4(2)](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938420) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
+
+</details>
 
 <a id="DLM436713"></a>
 
@@ -3637,7 +3649,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Diampromide** (*N*-\[2-(methylphenethylamino) propyl\] propionanilide)
 
-**Diethylthiambutene** (3-diethylamino-1,1-di-(2′-thienyl)-1-butene).
+**Diethylthiambutene** (3-diethylamino-1,1-di-(2′-thienyl)-1-butene)
 
 **Difenoxin** (1-(3-cyano-3, 3 diphenylpropyl)-4-phenylisonipecotic acid)
 
@@ -3898,9 +3910,9 @@ The following substances:
 
 **mCPP** (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine)
 
-**MBZP** (1-methyl-4-benzylpiperazine).
+**MBZP** (1-methyl-4-benzylpiperazine)
 
-**Flubromazolam**
+**Flubromazolam**.
 
 <details><summary>Amendment history</summary>
 
@@ -3965,9 +3977,9 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 **Dihydrocodeine**; its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation, or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt, other than a preparation or mixture named or described in [Part 6](#DLM436765)
 
-**Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in [clause 5A](#DLM436760) of Part 5.
+**Propoxyphene** (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutane); its isomers, esters, and ethers, if any; its salts and the salts of its isomers, esters, or ethers, if any; except in preparations of propoxyphene described in [clause 5A](#DLM436760) of Part 5
 
-**Tramadol**
+**Tramadol**.
 
 <details><summary>Amendment history</summary>
 
@@ -3998,11 +4010,14 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 **Pholcodine** (morpholinylethylmorphine)
 
-**Propiram** (*N*-(1-methyl-2-piperidinoethyl)-*N*-2-pyridylpropionamide).
+**Propiram** (*N*-(1-methyl-2-piperidinoethyl)-*N*-2-pyridylpropionamide)
+
+**Pseudoephedrine**.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 3 clause 1 **Dihydrocodeine**: repealed, on 2 September 1996, by section 8(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 3 Part 3 clause 1 **Pseudoephedrine**: inserted, on 12 April 2024, by [section 5(1)](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938421) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 
 </details>
 
@@ -4010,7 +4025,13 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 #### 2
 
-The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation, except ephedrine.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 clause 2: amended, on 12 April 2024, by [section 5(2)](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938421) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
+
+</details>
 
 <a id="DLM436735"></a>
 
@@ -4221,11 +4242,11 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Tetrazepam**
 
-**Triazolam**.
+**Triazolam**
 
 **Zolpidem**
 
-**Zopiclone**
+**Zopiclone**.
 
 <details><summary>Amendment history</summary>
 
@@ -5970,6 +5991,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13): [Part 1](../2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938422)
 
 Coroners Amendment Act 2023 (2023 No 8): [section 36](../2023/8-coroners-amendment-act-2023.md#LMS737324)
 
