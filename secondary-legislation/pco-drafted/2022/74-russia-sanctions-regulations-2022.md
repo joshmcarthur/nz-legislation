@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2024-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 14 April 2024
 
 Cindy Kiro, Governor-General
 
@@ -68,7 +68,7 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 
 - (a) the persons described in [regulations 7(1)](#LMS659631), [10(1)](#LMS659640), [10A(1)](#LMS681154), and [11(1)](#LMS659645) (who, accordingly, are **designated persons** for the purposes of the Act):
 - (b) the assets described in [regulations 8(1)](#LMS659634), [9(1)](#LMS659636), [10(2) and (3)](#LMS659640), [10A(1)(b)](#LMS681154), [13(1) to (2A)](#LMS682729), and [14A(1) to (3)](#LMS726147) (which, accordingly, are **designated assets** for the purposes of the Act):
-- (c) the services described in [regulation 11(2)(b)](#LMS659645) (which, accordingly, are **designated services** for the purposes of the Act).
+- (c) the services described in [regulation 11(2)(b) and (c)](#LMS659645) (which, accordingly, are **designated services** for the purposes of the Act).
 
 (2) To the extent that these regulations provide that a dealing with a designated asset or designated service is permitted in a particular circumstance (for example, in accordance with [regulation 12](#LMS659648)), the asset or service is not a designated asset or designated service if that circumstance applies.
 
@@ -80,6 +80,7 @@ The purpose of these regulations is to give effect to the [Russia Sanctions Act 
 - Regulation 4(1)(b): amended, on 8 July 2022, by [regulation 4(2)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 - Regulation 4(1)(b): amended, on 20 April 2022, by [regulation 4(2)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 4(1)(c): inserted, on 20 April 2022, by [regulation 4(3)](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS675399) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 4(1)(c): amended, on 14 April 2024, by [regulation 6](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938901) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 4(2): inserted, on 8 July 2022, by [regulation 4(3)](210-russia-sanctions-amendment-regulations-no-7-2022.md#LMS714324) of the Russia Sanctions Amendment Regulations (No 7) 2022 (SL 2022/210).
 
 </details>
@@ -376,21 +377,39 @@ These regulations are revoked at the close of 17 March 2025.
 
 (1) This regulation applies to a person who is, or is in a class of persons that is, listed in [Schedule 2](#LMS659655) as a person or class sanctioned by this regulation (a **sanctioned person**).
 
-(2) A New Zealand person must not deal with a service that is—
+(2) A New Zealand person must not deal with—
 
-- (a) provided by a sanctioned person; or
-- (b) provided to, or for the benefit of, a sanctioned person.
+- (a) a service that is provided by a sanctioned person; or
+- (b) a service that is provided to, or for the benefit of, a sanctioned person; or
+- (c) a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin.
 
 (3) However,—
 
 - (a) subclause (2)(b) does not apply to an online service that is available, free of charge, to the public:
-- (b) despite subclause (2)(b), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person.
+- (b) despite subclause (2)(b), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person:
+- (c) despite subclause (2)(c), a New Zealand person may deal with a specified service that is provided, directly or indirectly, in relation to the maritime transport of oil of Russian origin if—
+  - (i) the price of the oil in the most recent transaction before the oil passes through customs control of a country (other than Russia) does not exceed the specified unit price; or
+  - (ii) the dealing is in response to an emergency situation and reasonably necessary to ensure navigational safety, to minimise danger to human life, or to minimise damage to the environment; or
+  - (iii) the dealing is by an intermediary bank and relates to processing, clearing, or sending a payment.
+
+(4) If a New Zealand person deals with a specified service to which subclause (3)(c)(i) or (ii) applies, the New Zealand person must, as soon as practicable (but no later than 3 working days after the dealing has occurred), report it to the Secretary.
+
+(5) In this regulation,—
+
+**oil** means a type of oil or oil product the Harmonised System code for which is specified in [Schedule 2A](#LMS954048)
+
+**specified service** means a brokering, financing, financial assistance, or insurance service
+
+**specified unit price**, in relation to a type of oil, means the unit price specified for the type of oil in [Schedule 2A](#LMS954048).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1): amended, on 20 April 2022, by [regulation 11](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673329) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
-- Regulation 11(2): amended, on 11 May 2022, by [regulation 5(1)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Regulation 11(2): replaced, on 14 April 2024, by [regulation 7(1)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 11(3): inserted, on 11 May 2022, by [regulation 5(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Regulation 11(3)(c): inserted, on 14 April 2024, by [regulation 7(2)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 11(4): inserted, on 14 April 2024, by [regulation 7(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 11(5): inserted, on 14 April 2024, by [regulation 7(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938908) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 
 </details>
 
@@ -473,11 +492,11 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 #### 13 Prohibited exports
 
-(1) A New Zealand person must not export to Russia or Belarus an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 3](#LMS682807).
+(1) A New Zealand person must not export, directly or indirectly, to, or for use in, or for the benefit of Russia or Belarus an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 3](#LMS682807).
 
-(2) A New Zealand person must not export a luxury good to Russia.
+(2) A New Zealand person must not export, directly or indirectly, a luxury good to, or for use in, or for the benefit of Russia.
 
-(2A) A New Zealand person must not export an oil exploration or production product to Russia.
+(2A) A New Zealand person must not export, directly or indirectly, an oil exploration or production product to, or for use in, or for the benefit of Russia.
 
 (2B) In this regulation, **oil exploration or production product** means an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 4](#LMS778089).
 
@@ -492,8 +511,11 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 <details><summary>Amendment history</summary>
 
 - Regulation 13: inserted, on 25 April 2022, by [regulation 16](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676246) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 13(1): amended, on 14 April 2024, by [regulation 8(1)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938909) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 13(2): replaced, on 4 November 2022, by [regulation 11(1)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763843) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 13(2): amended, on 14 April 2024, by [regulation 8(2)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938909) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 13(2A): inserted, on 4 November 2022, by [regulation 11(1)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763843) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
+- Regulation 13(2A): amended, on 14 April 2024, by [regulation 8(3)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938909) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 - Regulation 13(2B): inserted, on 4 November 2022, by [regulation 11(1)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763843) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 - Regulation 13 guidance note: replaced, on 4 November 2022, by [regulation 11(2)](273-russia-sanctions-amendment-regulations-no-11-2022.md#LMS763843) of the Russia Sanctions Amendment Regulations (No 11) 2022 (SL 2022/273).
 
@@ -505,7 +527,7 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 **Humanitarian purposes exception**
 
-(1) A New Zealand person may export an asset if the person does so in good faith for a humanitarian purpose and doing so is consistent with the purposes of these regulations.
+(1) A New Zealand person may export, directly or indirectly, an asset to, or for use in, or for the benefit of Russia or Belarus if the person does so in good faith for a humanitarian purpose and doing so is consistent with the purposes of these regulations.
 
 **Example**
 
@@ -515,11 +537,13 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 **Personal effects exception**
 
-(2) A New Zealand person may export a luxury good to Russia if the luxury good is a personal effect.
+(2) A New Zealand person may export, directly or indirectly, a luxury good to, or for use in, or for the benefit of Russia if the luxury good is a personal effect.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14: replaced, on 13 December 2022, by [regulation 5](326-russia-sanctions-amendment-regulations-no-14-2022.md#LMS795893) of the Russia Sanctions Amendment Regulations (No 14) 2022 (SL 2022/326).
+- Regulation 14(1): amended, on 14 April 2024, by [regulation 9(1)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938910) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+- Regulation 14(2): amended, on 14 April 2024, by [regulation 9(2)](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938910) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
 
 </details>
 
@@ -1860,6 +1884,45 @@ Part 5 subpart 1
 - Schedule 2: amended, on 5 April 2022, by [regulation 5(7)](90-russia-sanctions-amendment-regulations-2022.md#LMS673055) of the Russia Sanctions Amendment Regulations 2022 (SL 2022/90).
 
 </details>
+
+<a id="LMS954048"></a>
+
+## Schedule 2A Specified unit prices of oil and oil products
+
+[r 11](#LMS659645)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 14 April 2024, by [regulation 10](../2024/9-russia-sanctions-amendment-regulations-2024.md#LMS938911) of the Russia Sanctions Amendment Regulations 2024 (SL 2024/9).
+
+</details>
+
+| **Harmonised System (HS) code** | **Unit price**<br>**(US dollars per barrel)** |
+| --- | --- |
+| 2709 | 60 |
+| 2710 12 31 | 100 |
+| 2710 12 41 | 100 |
+| 2710 12 45 | 100 |
+| 2710 12 49 | 100 |
+| 2710 12 50 | 100 |
+| 2710 12 70 | 100 |
+| 2710 12 90 | 100 |
+| 2710 19 11 | 100 |
+| 2710 19 15 | 100 |
+| 2710 19 21 | 100 |
+| 2710 19 25 | 100 |
+| 2710 19 29 | 100 |
+| 2710 19 31 | 100 |
+| 2710 19 35 | 100 |
+| 2710 19 43 | 100 |
+| 2710 19 46 | 100 |
+| 2710 19 47 | 100 |
+| 2710 19 48 | 100 |
+| 2710 19 71 | 100 |
+| 2710 20 11 | 100 |
+| 2710 20 16 | 100 |
+| 2710 20 19 | 100 |
+| All HS codes beginning with 2710 that are not otherwise listed in this schedule. | 45 |
 
 <a id="LMS682807"></a>
 
