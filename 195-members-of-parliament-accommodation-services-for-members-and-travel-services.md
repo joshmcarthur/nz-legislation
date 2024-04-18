@@ -10,9 +10,15 @@ gazetted: "2023-08-10"
 
 # Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/195/en/2023-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/195/en/2024-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This determination (to which is appended an explanatory memorandum) is made by the Remuneration Authority under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) after complying with [sections 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md).
+**Version as at:** 18 April 2024
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This determination (to which is appended an explanatory memorandum) is made by the Remuneration Authority under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) after complying with [sections 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013.
 
 **Determination**
 
@@ -64,7 +70,7 @@ This determination comes into force on 15 October 2023.
 - (f) a provision about the resolution or determination of issues relating to the interpretation, application, or operation of this determination; and
 - (g) a provision about which organisations are responsible for administering this determination.
 
-(3) [Part 2](#LMS876365) provides for accommodation services in Wellington (subpart 1), accommodation services outside Wellington (subpart 2), and an increase in non-Wellington accommodation payments in certain circumstances (subpart 3).
+(3) [Part 2](#LMS876365) provides for accommodation services in Wellington (subpart 1), accommodation services outside Wellington (subpart 2), and an increase in accommodation payments both in and outside Wellington in certain circumstances (subpart 3).
 
 (4) [Part 3](#LMS876382) provides for travel services for family members of members of Parliament and qualifying electoral candidates.
 
@@ -74,6 +80,12 @@ This determination comes into force on 15 October 2023.
 
 - (a) is only a guide to the general scheme of this determination; and
 - (b) does not limit or affect the other clauses of this determination.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(3): amended (with effect on 1 November 2023), on 18 April 2024, by [clause 4](../2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md#LMS952939) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024 (SL 2024/49).
+
+</details>
 
 <a id="LMS876242"></a>
 
@@ -726,30 +738,73 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 <a id="LMS876363"></a>
 
-#### 50 Increase in accommodation expense payment in certain circumstances
+#### 50 Increase in accommodation expense payment in Wellington in certain circumstances
 
 (1) This clause applies if—
 
-- (a) the cost of accommodation has increased since the commencement of this determination; and
-- (b) the increase is attributable to—
-  - (i) a shortage of suitable accommodation because of a cultural, sporting, or diplomatic event; or
-  - (ii) a lack of suitable available accommodation in particular centres within the amounts specified in [clause 42](#LMS876345), [44](#LMS876349), or [47](#LMS876357); or
-  - (iii) a premium payable for late booking, if the late booking is due to unexpected engagements or to unexpected travel conditions, such as flight cancellations or weather conditions; or
-  - (iv) the unavailability of accommodation, within the amounts specified in [clause 42](#LMS876345), [44](#LMS876349), or [47](#LMS876357), for a member or a member’s family member because the member or family member has a disability.
+- (a) a member of Parliament is unable to travel outside the Wellington commuting area for 1 or both of the following reasons:
+  - (i) the House agrees a motion to accord urgency to certain business:
+  - (ii) an unforeseen or unavoidable disruption occurs in the Wellington commuting area or at the member of Parliament’s destination; and
+- (b) the member of Parliament is unable to book suitable accommodation in the Wellington commuting area within the maximum amount specified in [clause 18](#LMS876304), [22](#LMS876311), [28](#LMS876319), or [34](#LMS876328) (whichever applies to the member of Parliament).
 
-(2) If this clause applies, an accommodation payment in excess of the amounts specified in [clause 42](#LMS876345), [44](#LMS876349), or [47](#LMS876357) may be authorised.
+(2) The relevant agency (*see* subclause (4)) may authorise an accommodation payment in excess of the amounts specified in [clause 18](#LMS876304), [22](#LMS876311), [28](#LMS876319), or [34](#LMS876328) (whichever applies to the member of Parliament).
 
 (3) An increase in the accommodation payment authorised under subclause (2)—
 
 - (a) may—
-  - (i) not exceed $110, in relation to [clauses 42](#LMS876345) and [44](#LMS876349); and
-  - (ii) not exceed $90, in relation to [clause 47](#LMS876357); and
+  - (i) not exceed $120, in relation to [clauses 18](#LMS876304), [22](#LMS876311), and [28](#LMS876319); and
+  - (ii) not exceed $100, in relation to [clause 34](#LMS876328); and
   - (iii) apply to 1 or more members of Parliament or 1 or more groups of members of Parliament; and
 - (b) must be specified to apply—
   - (i) on 1 or more occasions; or
   - (ii) during a period not exceeding 3 months.
 
-(4) The responsibility for granting an authorisation under this clause is to be determined in accordance with [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000.
+(4) The agency responsible for granting an authorisation under this clause and [clause 50A](#LMS954224) must be determined in accordance with [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000.
+
+(5) In this clause, an **unforeseen or unavoidable disruption** includes, but is not limited to, a disruption arising as a result of—
+
+- (a) a natural disaster:
+- (b) adverse weather conditions:
+- (c) riot or disorder, or a threat of riot or disorder:
+- (d) a terrorist act (as defined in [section 5](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002):
+- (e) an epidemic notice given under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006 being in force.
+
+<details><summary>Amendment history</summary>
+
+- Clause 50: replaced (with effect on 1 November 2023), on 18 April 2024, by [clause 5](../2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md#LMS952943) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024 (SL 2024/49).
+
+</details>
+
+<a id="LMS954224"></a>
+
+#### 50A Increase in accommodation expense payment outside Wellington in certain circumstances
+
+(1) This clause applies if—
+
+- (a) a member of Parliament is unable to book suitable accommodation within the maximum amount specified in [clause 42](#LMS876345), [44](#LMS876349), or [47](#LMS876357) (whichever applies to the member of Parliament); and
+- (b) the increased cost is attributable to 1 or more of the following:
+  - (i) a shortage of suitable accommodation because of a cultural, sporting, or diplomatic event:
+  - (ii) a lack of suitable available accommodation in the centre in which the member of Parliament wishes to book accommodation:
+  - (iii) a premium payable for late booking, if the late booking is due to unexpected engagements or to unexpected travel disruptions, such as flight cancellations or adverse weather conditions:
+  - (iv) the unavailability of accommodation for a member of Parliament or a member of Parliament’s family member because the member of Parliament or the family member has a disability.
+
+(2) The relevant agency (*see* [clause 50(4)](#LMS876363)) may authorise an accommodation payment in excess of the amounts specified in [clause 42](#LMS876345), [44](#LMS876349), or [47](#LMS876357) (whichever applies to the member of Parliament).
+
+(3) An increase in the accommodation payment authorised under subclause (2)—
+
+- (a) may—
+  - (i) not exceed $120, in relation to [clauses 42](#LMS876345) and [44](#LMS876349); and
+  - (ii) not exceed $100, in relation to [clause 47](#LMS876357); and
+  - (iii) apply to 1 or more members of Parliament or 1 or more groups of members of Parliament; and
+- (b) must be specified to apply—
+  - (i) on 1 or more occasions; or
+  - (ii) during a period not exceeding 3 months.
+
+<details><summary>Amendment history</summary>
+
+- Clause 50A: inserted (with effect on 1 November 2023), on 18 April 2024, by [clause 5](../2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md#LMS952943) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024 (SL 2024/49).
+
+</details>
 
 <a id="LMS876382"></a>
 
@@ -945,6 +1000,10 @@ Vern Walsh,<br>Member.
 
 ## Explanatory memorandum
 
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024**
+
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
 This determination comes into force on 15 October 2023.
@@ -1026,6 +1085,30 @@ A key principle ([section 16(1)(c)](https://github.com/joshmcarthur/nz-legislati
 
 This determination commences on the day after the next General Election and is intended to endure for the following 3 years. However, should the need arise, amendments to address specific new matters that may arise in the parliamentary term can be issued during the period of this determination.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024**
+
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 August 2023.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024](../2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md#LMS952933) (SL 2024/49)
