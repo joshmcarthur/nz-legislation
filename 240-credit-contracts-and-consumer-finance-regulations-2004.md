@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2023-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2024-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2023
+**Version as at:** 25 April 2024
 
 Silvia Cartwright, Governor-General
 
@@ -1570,37 +1570,27 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 <a id="DLM6504353"></a>
 
-#### 18 Exemptions from provisions relating to consumer credit contracts where local authority to provide credit
+#### 18 Exemption for credit contracts where local authority to provide credit
 
-(1) A credit contract is exempt from the application of the provisions of the Act that are listed in subclause (2) if—
+(1) A credit contract is exempt from being a consumer credit contract if—
 
 - (a) the contract provides for a local authority to provide credit in connection with the funding of an activity on a rating unit; and
 - (b) the contract provides that the creditor is to collect the amounts payable under the contract to the creditor by means of a targeted rate on the rating unit.
 
-(2) The provisions of the Act referred to in subclause (1) are as follows:
+(2) The exemption in subclause (1) applies only if—
 
-- (a) [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) (continuing disclosure):
-- (b) [section 38](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212784) (early debit or payment of interest charges prohibited):
-- (c) [section 41](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212789) (unreasonable credit fee or default fee) as it applies in relation to default fees:
-- (d) [section 51](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213103) (amount required for full prepayment):
-- (e) [subpart 8](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213107) of Part 2 (changes on grounds of unforeseen hardship).
+- (a) the local authority that sets (or is to set) the targeted rate has a rates remission policy or a rates postponement policy adopted under [section 102(3)(a) or (b)](../../../act/public/2002/84-local-government-act-2002.md#DLM172359) of the Local Government Act 2002 that applies to the targeted rate; and
+- (b) the objectives stated in the adopted policy in accordance with [section 109(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) or [110(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002 include—
+  - (i) an objective of assisting ratepayers whose ability to pay their rates is impaired because they are in financial difficulty; or
+  - (ii) an objective that is substantially the same as the objective referred to in subparagraph (i).
 
-(3) The exemptions given by subclause (1) do not apply if—
+(3) The exemption in subclause (1) does not apply if—
 
 - (a) a person other than a local authority is a creditor under the contract; or
 - (b) credit is provided under the contract otherwise than in connection with the funding of the activity on the rating unit; or
 - (c) the contract is a revolving credit contract.
 
-(4) The exemption given by subclause (1) from the application of [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) of the Act is subject to the condition that the creditor complies with section 18(1) of the Act as if the maximum period for a continuing disclosure statement were 12 months.
-
-(5) The exemption given by subclause (1) from the application of [subpart 8](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213107) of Part 2 of the Act applies only if—
-
-- (a) the local authority that sets (or is to set) the targeted rate has a rates remission policy adopted under [section 109](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002 or a rates postponement policy adopted under [section 110](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of that Act; and
-- (b) the objectives stated in the adopted policy in accordance with [section 109(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172372) or [110(1)(a)](../../../act/public/2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002 include—
-  - (i) an objective of assisting ratepayers whose ability to pay their rates is impaired because they are in financial difficulty; or
-  - (ii) an objective that is substantially the same as the objective referred to in subparagraph (i).
-
-(6) In this regulation,—
+(4) In this regulation,—
 
 **local authority** has the meaning given by [section 5](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132004) of the Local Government (Rating) Act 2002
 
@@ -1612,11 +1602,9 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 **targeted rate** means a rate set under [section 16](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132224) of the Local Government (Rating) Act 2002.
 
-(7) This regulation applies only to credit contracts entered into on or after 6 June 2015.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 18: inserted, on 6 June 2015, by [regulation 7](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409525) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+- Regulation 18: replaced, on 25 April 2024, by [regulation 4](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945581) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 
 </details>
 
@@ -2371,12 +2359,20 @@ The contract also provides that, if debt collection starts, charges of $1 per ph
 
 A person (**C**) is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act to the extent of services that C provides in the following circumstances:
 
-- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between C and a person (a **contract manager**) that meets the requirements set out in regulation 22(2); and
+- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between C and a person (a **contract manager**) that meets the requirements set out in [regulation 22(2)](#LMS626735); and
 - (b) the contract manager is either certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+### Exemptions if credit provided, on interim basis, by non-financial service business
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 April 2024, by [regulation 5](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945583) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 
 </details>
 
@@ -2395,16 +2391,27 @@ A person (**C**) is exempt from the certification requirement under [section 131
 - (e) C is registered as a creditor on the register of financial service providers, and is a member of a dispute resolution scheme, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); and
 - (f) C is certified under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act or exempt from that certification requirement under [section 131C](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564345) of the Act.
 
-(2) To the extent of services that R provides under consumer credit contracts described in subclause (1), R is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act.
+(2) To the extent of services that R provides under consumer credit contracts described in subclause (1),—
 
-(3) To the extent of services that R provides under consumer credit contracts described in subclause (1), the directors and senior managers of R are exempt from the duty under [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act.
+- (a) R is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act; and
+- (b) the directors and senior managers of R are exempt from the duty under [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act; and
+- (c) if the condition in subclause (3) is met, R is exempt from the requirement to provide an annual return under [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
+
+(3) The condition is that the information required under [regulation 29(4)(a), (b), and (d)(i)](#LMS627791) to be contained in C’s annual return must be presented in a way that—
+
+- (a) separates out the information in respect of consumer credit contracts described in subclause (1) from that of other contracts; and
+- (b) breaks down the information in respect of consumer credit contracts described in subclause (1) by assignor of the contracts.
+
+(3A) For the purposes of subclause (3), **consumer credit contracts** may include any contracts that C treats as consumer credit contracts.
 
 (4) C is a creditor under those consumer credit contracts from the time when the relevant consumer credit contract is entered into.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
-- Regulation 28(3): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 28(2): replaced, on 25 April 2024, by [regulation 6(1)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+- Regulation 28(3): replaced, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+- Regulation 28(3A): inserted, on 25 April 2024, by [regulation 6(2)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945585) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 - Regulation 28(4): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
 
 </details>
@@ -2506,11 +2513,48 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 (3) The 12-month period to which that first annual return must relate is 1 April 2023 to 31 March 2024.
 
-(4) Despite regulation 29, there are no requirements for annual returns for periods ending 31 March 2021 or 31 March 2022 or 31 March 2023.
+(4) Despite [regulation 29](#LMS627791), there are no requirements for annual returns for periods ending 31 March 2021 or 31 March 2022 or 31 March 2023.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS955408"></a>
+
+## Part 3 Provisions relating to Credit Contracts and Consumer Finance Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 25 April 2024, by [regulation 7(a)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945586) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+
+</details>
+
+<a id="LMS955406"></a>
+
+#### 3 Application of exemption under regulation 18
+
+[Regulation 18](#DLM6504353) (as replaced by the [Credit Contracts and Consumer Finance Amendment Regulations 2024](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945564)) applies only to credit contracts entered into on or after 25 April 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 25 April 2024, by [regulation 7(a)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945586) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
+
+</details>
+
+<a id="LMS955407"></a>
+
+#### 4 Application of exemption under regulation 28(2)(c)
+
+The exemption in [regulation 28(2)(c)](#LMS564061) applies to—
+
+- (a) the first annual return due on 30 June 2024; and
+- (b) subsequent annual returns.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 25 April 2024, by [regulation 7(a)](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945586) of the Credit Contracts and Consumer Finance Amendment Regulations 2024 (SL 2024/30).
 
 </details>
 
@@ -2618,6 +2662,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Credit Contracts and Consumer Finance Amendment Regulations 2024](../2024/30-credit-contracts-and-consumer-finance-amendment-regulations-2024.md#LMS945564) (SL 2024/30)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2023](../2023/47-credit-contracts-and-consumer-finance-amendment-regulations-2023.md#LMS824805) (SL 2023/47)
 
