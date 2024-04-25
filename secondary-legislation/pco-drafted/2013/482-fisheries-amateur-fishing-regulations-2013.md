@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2024-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 25 April 2024
 
 Jerry Mateparae, Governor-General
 
@@ -151,7 +151,7 @@ An instrument made by the Minister under [regulation 5A](#LMS790995) applies to 
 
 **commercial fisher** has the same meaning as in [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
 
-**daily limit**, in relation to a species of fish, finfish, or shellfish, means the maximum number of that species that a person may, on any day, take or possess from or in an FMA or other specified area
+**daily limit**, in relation to a species of fish, aquatic life, or seaweed, means the maximum number or quantity of that species that a person may, on any day, take or possess from or in an FMA or other specified area
 
 **fishing gear** includes any net, line, pot, bob, trap, dredge, apparatus, device, or other thing that is used or is capable of being used for the purposes of taking fish
 
@@ -183,6 +183,7 @@ An instrument made by the Minister under [regulation 5A](#LMS790995) applies to 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1) **daily limit**: amended, on 25 April 2024, by [regulation 9(1)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Regulation 6(1) **gutted**: inserted, on 6 October 2023, by [regulation 4](../2023/243-fisheries-amendment-regulations-2023.md#LMS891918) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 
 </details>
@@ -1069,7 +1070,7 @@ SR 1986/221 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM3630196"></a>
 
-#### 21 Return of unlawfully taken or undersize fish, shellfish, and aquatic life
+#### 21 Return of unlawfully taken or undersize fish or aquatic life
 
 (1) A person engaged in amateur fishing must, taking all reasonable care to ensure its survival, immediately return any finfish, shellfish, or aquatic life that is unlawfully taken or is of an unlawful state or size back into the waters from which it was taken.
 
@@ -1077,9 +1078,16 @@ SR 1986/221 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Any finfish of lawful size is not counted towards the maximum daily limits prescribed in these regulations or in any other regulations relating to amateur fishing made under the Act if the finfish is returned immediately to the waters from which it was taken and in a manner in which it is likely to survive.
 
-(4) Any fish, shellfish, or aquatic life that is undersize or less than the specified minimum length is not counted towards the maximum daily limits prescribed in these regulations or in any other regulations relating to amateur fishing made under the Act if the fish, shellfish, or aquatic life is returned immediately to the waters from which it was taken.
+(4) Any fish or aquatic life that is undersize or less than the specified minimum length is not counted towards the maximum daily limits prescribed in these regulations or in any other regulations relating to amateur fishing made under the Act if the fish or aquatic life is returned immediately to the waters from which it was taken.
 
 SR 1986/221 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21 heading: amended, on 25 April 2024, by [regulation 9(2)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 21(4): amended, on 25 April 2024, by [regulation 9(3)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+
+</details>
 
 ### Net mesh size
 
@@ -3390,9 +3398,9 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person must not, on any day,—
 
-- (a) take from the Akaroa Harbour taiapure more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
-- (b) possess more than the daily limit for a species of fish or shellfish in the Akaroa Harbour taiapure; or
-- (c) possess more than the daily limit for a species of fish or shellfish taken from within the Akaroa Harbour taiapure.
+- (a) take from the Akaroa Harbour taiapure more than the daily limit for a species of fish specified in an instrument made by the Minister (the **daily limit for a species of fish**); or
+- (b) possess more than the daily limit for a species of fish in the Akaroa Harbour taiapure; or
+- (c) possess more than the daily limit for a species of fish taken from within the Akaroa Harbour taiapure.
 
 (2) A person must not, on any day,—
 
@@ -3400,11 +3408,11 @@ SR 1986/225 [r 3AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) possess more than the daily limit for finfish in the Akaroa Harbour taiapure; or
 - (c) possess more than the daily limit for finfish taken from within the Akaroa Harbour taiapure.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish or the daily limit for finfish, but not more than 3 times that daily limit.
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or the daily limit for finfish, but not more than 3 times that daily limit.
 
 (4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) the daily limit for a species of fish or shellfish; or
+- (a) the daily limit for a species of fish; or
 - (b) the daily limit for finfish.
 
 (5) A person who contravenes—
@@ -3419,7 +3427,13 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Regulation 123(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123(1)(a): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123(1)(a): amended, on 25 April 2024, by [regulation 9(5)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123(1)(b): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123(1)(c): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Regulation 123(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123(3): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123(4)(a): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -3437,9 +3451,9 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person must not, on any day,—
 
-- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
-- (b) possess more than the daily limit for a species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
-- (c) possess more than the daily limit for a species of fish or shellfish taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area).
+- (a) take from Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area more than the daily limit for a species of fish specified in an instrument made by the Minister (the **daily limit for a species of fish**); or
+- (b) possess more than the daily limit for a species of fish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
+- (c) possess more than the daily limit for a species of fish taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area).
 
 (2) A person must not, on any day,—
 
@@ -3453,11 +3467,11 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) possess more than the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area; or
 - (c) possess more than the combined daily limit for game sharks taken from within Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area.
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish or the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling or the combined daily limit for game sharks, but not more than 3 times that daily limit.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling or the combined daily limit for game sharks, but not more than 3 times that daily limit.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) the daily limit for a species of fish or shellfish; or
+- (a) the daily limit for a species of fish; or
 - (b) the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling; or
 - (c) the combined daily limit for game sharks.
 
@@ -3470,8 +3484,14 @@ SR 1986/225 [r 6C(1)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - Regulation 123A: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
 - Regulation 123A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123A(1)(a): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123A(1)(a): amended, on 25 April 2024, by [regulation 9(5)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123A(1)(b): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123A(1)(c): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Regulation 123A(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 123A(3)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 123A(4): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 123A(5)(a): amended, on 25 April 2024, by [regulation 9(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -4096,7 +4116,13 @@ SR 1991/57 [r 4(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 </details>
 
-### Fiordland (Te Moana o Atawhenua) marine area and internal waters of Fiordland
+### Fiordland (Te Moana o Atawhenua) marine area
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 25 April 2024, by [regulation 4](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944750) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+
+</details>
 
 <a id="DLM3630410"></a>
 
@@ -4104,29 +4130,97 @@ SR 1991/57 [r 4(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) A person must not, on any day,—
 
-- (a) take from the Fiordland (Te Moana o Atawhenua) marine area more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
-- (b) possess more than the daily limit for a species of fish or shellfish taken from within the Fiordland (Te Moana o Atawhenua) marine area.
+- (a) take from the Fiordland (Te Moana o Atawhenua) marine area more than the combined daily limit for finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
+- (b) possess more than the combined daily limit for finfish taken from within the Fiordland (Te Moana o Atawhenua) marine area; or
+- (c) take from the Fiordland (Te Moana o Atawhenua) marine area more than the combined daily limit for shellfish specified in an instrument made by the Minister (the **combined daily limit for shellfish**); or
+- (d) possess more than the combined daily limit for shellfish taken from within the Fiordland (Te Moana o Atawhenua) marine area; or
+- (e) take from the Fiordland (Te Moana o Atawhenua) marine area more than the daily limit for a species of fish specified in an instrument made by the Minister (the **daily limit for a species of fish**); or
+- (f) possess more than the daily limit for a species of fish taken from within the Fiordland (Te Moana o Atawhenua) marine area.
 
-(2) The daily limits for a species of fish or shellfish are subject to the following conditions:
+(2) When determining whether a person has contravened subclause (1), any of the following taken from within the Fiords or the internal waters of Fiordland are to be counted:
 
-- (a) if applicable, a daily limit includes any fish taken from the internal waters of Fiordland in accordance with [regulations 147](#DLM5790096) and [147A](#DLM6702322):
-- (b) a daily limit for blue cod is subject to the prohibition set out in [regulation 149](#DLM3630416).
+- (a) in the case of the combined daily limit for finfish, any finfish:
+- (b) in the case of the combined daily limit for shellfish, any shellfish:
+- (c) in the case of the daily limit for a species of fish, any fish of that species.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
+**Example**
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for a species of fish or shellfish.
+**Guidance note**
 
-(5) A person who contravenes—
+The Fiords are within the Fiordland (Te Moana o Atawhenua) marine area.
 
-- (a) subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+The internal waters of Fiordland are within the Fiords.
 
-SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+The following are within the internal waters of Fiordland:
+
+- the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds:
+- the Milford Sound (Piopiotahi) blue cod closure area.
+
+*See*—
+
+- [regulation 146A](#LMS954911) in relation to the Fiords; and
+- [regulation 147](#DLM5790096) in relation to the internal waters of Fiordland; and
+- [regulation 147A](#DLM6702322) in relation to the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds; and
+- [regulation 149](#DLM3630416) in relation to the Milford Sound (Piopiotahi) blue cod closure area.
+
+(3) Nothing in this regulation affects [regulation 149](#DLM3630416), which prohibits a person from taking any blue cod from, or possessing any blue cod taken from within, the Milford Sound (Piopiotahi) blue cod closure area.
+
+(4) A person who contravenes subclause (1) by, on any day, taking or possessing more than, but not more than 3 times, a combined daily limit or daily limit—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $10,000.
+
+(5) A person who contravenes subclause (1) by, on any day, taking or possessing more than 3 times a combined daily limit or daily limit—
+
+- (a) commits a serious non-commercial offence; and
+- (b) is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 146(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 146(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 146: replaced, on 25 April 2024, by [regulation 4](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944750) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+
+</details>
+
+<a id="LMS954911"></a>
+
+#### 146A Daily limits in the Fiords
+
+(1) A person must not, on any day,—
+
+- (a) take from the Fiords more than the combined daily limit for finfish specified in an instrument made by the Minister (the **combined daily limit for finfish**); or
+- (b) possess more than the combined daily limit for finfish taken from within the Fiords; or
+- (c) take from the Fiords more than the combined daily limit for shellfish specified in an instrument made by the Minister (the **combined daily limit for shellfish**); or
+- (d) possess more than the combined daily limit for shellfish taken from within the Fiords; or
+- (e) take from the Fiords more than the daily limit for a species of fish specified in an instrument made by the Minister (the **daily limit for a species of fish**); or
+- (f) possess more than the daily limit for a species of fish taken from within the Fiords.
+
+(2) When determining whether a person has contravened subclause (1), any of the following taken from within the internal waters of Fiordland are to be counted:
+
+- (a) in the case of the combined daily limit for finfish, any finfish:
+- (b) in the case of the combined daily limit for shellfish, any shellfish:
+- (c) in the case of the daily limit for a species of fish, any fish of that species.
+
+**Example**
+
+**Guidance note**
+
+The internal waters of Fiordland are within the Fiords. *See* the guidance note under [regulation 146(2)](#DLM3630410).
+
+(3) Nothing in this regulation affects [regulation 149](#DLM3630416), which prohibits a person from taking any blue cod from, or possessing any blue cod taken from within, the Milford Sound (Piopiotahi) blue cod closure area.
+
+(4) A person who contravenes subclause (1) by, on any day, taking or possessing more than, but not more than 3 times, a combined daily limit or daily limit—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $10,000.
+
+(5) A person who contravenes subclause (1) by, on any day, taking or possessing more than 3 times a combined daily limit or daily limit—
+
+- (a) commits a serious non-commercial offence; and
+- (b) is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 146A: inserted, on 25 April 2024, by [regulation 4](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944750) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -4136,31 +4230,35 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take from the internal waters of Fiordland, or the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)), more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister (the **daily limit for a species of fish or shellfish**); or
-- (b) possess more than the daily limit for a species of fish or shellfish taken from within the internal waters of Fiordland.
+- (a) take from the internal waters of Fiordland more than the daily limit for a species of fish specified in an instrument made by the Minister (the **daily limit for a species of fish**); or
+- (b) possess more than the daily limit for a species of fish taken from within the internal waters of Fiordland.
 
-(1A) *\[Revoked\]*
+(2) When determining whether a person has contravened subclause (1) in relation to blue cod, any blue cod taken from within any of the following are to be counted:
 
-(2) The maximum daily limit for blue cod specified under subclause (1) is subject to the daily limit for blue cod specified under [regulation 147A](#DLM6702322) and the prohibition specified in [regulation 149](#DLM3630416).
+- (a) the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds:
+- (b) the Milford Sound (Piopiotahi) blue cod closure area.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
+**Example**
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for a species of fish or shellfish.
+**Guidance note**
 
-(5) A person who contravenes—
+The internal waters and the blue cod closure area that are referred to in subclause (2) are within the internal waters of Fiordland. *See* the guidance note under [regulation 146(2)](#DLM3630410).
 
-- (a) subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(3) Nothing in this regulation affects [regulation 149](#DLM3630416), which prohibits a person from taking any blue cod from, or possessing any blue cod taken from within, the Milford Sound (Piopiotahi) blue cod closure area.
 
-SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+(4) A person who contravenes subclause (1) by, on any day, taking or possessing more than, but not more than 3 times, that daily limit—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $10,000.
+
+(5) A person who contravenes subclause (1) by, on any day, taking or possessing more than 3 times that daily limit—
+
+- (a) commits a serious non-commercial offence; and
+- (b) is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 147(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 147(1A): revoked, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 147(2): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 147(5)(a): amended, on 21 February 2014, by [regulation 9(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
-- Regulation 147(5)(b): amended, on 21 February 2014, by [regulation 9(3)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 147: replaced, on 25 April 2024, by [regulation 4](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944750) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -4170,22 +4268,31 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not, on any day,—
 
-- (a) take from the internal waters of the Doubtful (Patea), Thompson, and Bradshaw Sounds (the **Sounds**) more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
-- (b) possess more than the daily limit for blue cod taken from the internal waters of the Sounds.
+- (a) take from the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds more than the daily limit for blue cod specified in an instrument made by the Minister (the **daily limit for blue cod**); or
+- (b) possess more than the daily limit for blue cod taken from within the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds.
 
-(2) A person who contravenes subclause (1) by taking or possessing, on any day, more than the daily limit for blue cod, but not more than 3 times that daily limit, from the internal waters of the Sounds commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(2) A person who contravenes subclause (1) by, on any day, taking or possessing more than, but not more than 3 times, the daily limit for blue cod—
 
-(3) A person who contravenes subclause (1) by taking or possessing, on any day, more than 3 times the daily limit for blue cod from the internal waters of the Sounds commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $10,000.
 
-(4) In this regulation, **internal waters of the Sounds** means the combined internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound (as described in paragraphs (g) and (h) of the definition of the internal waters of Fiordland in [clause 1(1)](#DLM5790251) of Schedule 18).
+(3) A person who contravenes subclause (1) by, on any day, taking or possessing more than 3 times that daily limit—
+
+- (a) commits a serious non-commercial offence; and
+- (b) is liable on conviction to a fine not exceeding $20,000.
+
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 147A: inserted, on 20 December 2015, by [regulation 12](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645856) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Regulation 147A(1): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 147A(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
-- Regulation 147A(2): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
-- Regulation 147A(3): replaced, on 1 July 2020, by [regulation 15](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311500) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+- Regulation 147A(1)(a): amended, on 25 April 2024, by [regulation 5(1)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944752) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 147A(1)(b): amended, on 25 April 2024, by [regulation 5(2)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944752) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 147A(2): replaced, on 25 April 2024, by [regulation 5(3)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944752) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 147A(3): replaced, on 25 April 2024, by [regulation 5(3)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944752) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 147A(4): revoked, on 25 April 2024, by [regulation 5(3)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944752) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -4582,7 +4689,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 - (b) possess more than the daily limit for blue cod in the South West blue cod management area; or
 - (c) possess more than the daily limit for blue cod taken from within the South West blue cod management area.
 
-(2) This regulation is subject to [regulations 147](#DLM5790096) and [147A](#DLM6702322).
+(2) *\[Revoked\]*
 
 (3) *See* [regulation 158A(1)](#LMS372786) for the accumulation limit for blue cod.
 
@@ -4590,6 +4697,7 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 - Regulation 155J: inserted, on 1 July 2020, by [regulation 16](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311530) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Regulation 155J(1)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 155J(2): revoked, on 25 April 2024, by [regulation 6](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944753) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -4742,11 +4850,17 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 #### 157 Defences
 
-(1) It is a defence to a charge of possessing more than the specified daily limit of any species of fish, shellfish, finfish, aquatic life, or seaweed in contravention of these regulations if the defendant satisfies the court that the number or quantity of fish, shellfish, finfish, aquatic life, or seaweed possessed in excess of the specified daily limit was not taken in breach of the regulations.
+(1) It is a defence to a charge of possessing more than the specified daily limit of any species of fish, aquatic life, or seaweed in contravention of these regulations if the defendant satisfies the court that the number or quantity of fish, aquatic life, or seaweed possessed in excess of the specified daily limit was not taken in breach of the regulations.
 
 (2) If a person is charged with taking or being in possession of scallops during a closed season, it is a defence if that person satisfies the court that the scallops were washed ashore.
 
 SR 1986/221 [r 29(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md); SR 1986/222 [r 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md); SR 1986/223 [r 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md); SR 1986/224 [r 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md); SR 1986/225 [r 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md); SR 1991/57 [r 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 157(1): amended, on 25 April 2024, by [regulation 7](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944754) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+
+</details>
 
 ### Limitations on defences for certain species or certain areas
 
@@ -4833,11 +4947,28 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 <a id="DLM5790111"></a>
 
-#### 160 Limitation on defence in Fiordland (Te Moana o Atawhenua) marine area or internal waters of Fiordland
+#### 160 Application of defence to Fiordland (Te Moana o Atawhenua) marine area
 
-(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for a species of fish or shellfish specified in an instrument made by the Minister if those fish or shellfish were taken in the Fiordland (Te Moana o Atawhenua) marine area or the internal waters of Fiordland.
+**Limitation on defence in regulation 157(1)**
 
-(2) Despite subclause (1), it is a defence to a charge of possessing more than the daily limit for rock lobster in the Fiordland (Te Moana o Atawhenua) marine area if the defendant satisfies the court that—
+(1) The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than the daily limit for a species of fish specified in an instrument made by the Minister to the extent that those fish were taken from within the Fiordland (Te Moana o Atawhenua) marine area.
+
+(1A) Nothing in subclause (1) prevents the defence set out in [regulation 157(1)](#DLM5790107) from applying in relation to any fish taken from within an area outside the Fiordland (Te Moana o Atawhenua) marine area.
+
+**Example**
+
+**Guidance note**
+
+The following waters are within the Fiordland (Te Moana o Atawhenua) marine area:
+
+- the Fiords:
+- the internal waters of Fiordland:
+- the internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds:
+- the Milford Sound (Piopiotahi) blue cod closure area.
+
+**Defence to possessing more than daily limit for rock lobster**
+
+(2) It is a defence to a charge of possessing more than the daily limit for rock lobster that were taken from the Fiordland (Te Moana o Atawhenua) marine area if the defendant satisfies the court that—
 
 - (a) the defendant possessed no more than the number of rock lobsters specified for this subclause in an instrument made by the Minister; and
 - (b) the daily limit for rock lobster specified under [regulation 146](#DLM3630410) was not exceeded; and
@@ -4860,20 +4991,28 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
   - (iii) the number of rock lobsters held in the container or bag; and
   - (iv) the number of those rock lobsters (if any) taken from within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)).
 
-(4) Despite subclause (1), any fish taken in accordance with [regulation 146](#DLM3630410) (which specifies daily limits for fish and shellfish in the Fiordland (Te Moana o Atawhenua) marine area) must, for the purposes of the defence set out in [regulation 157(1)](#DLM5790107), be included in the total number of fish possessed.
+(4) *\[Revoked\]*
 
-(5) Subclause (4) is to avoid doubt.
+(5) *\[Revoked\]*
 
 SR 1991/57 [r 7(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 160(1): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
+- Regulation 160 heading: replaced, on 25 April 2024, by [regulation 8(1)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(1) heading: inserted, on 25 April 2024, by [regulation 8(2)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(1): replaced, on 25 April 2024, by [regulation 8(2)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(1A): inserted, on 25 April 2024, by [regulation 8(2)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(2) heading: inserted, on 25 April 2024, by [regulation 8(3)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(2): amended, on 25 April 2024, by [regulation 8(4)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(2): amended, on 25 April 2024, by [regulation 8(5)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Regulation 160(2)(a): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 160(2)(b): replaced, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Regulation 160(2)(c): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 160(2)(e)(iii): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 160(3)(b)(iv): amended, on 21 February 2014, by [regulation 10](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907218) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 160(4): revoked, on 25 April 2024, by [regulation 8(6)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Regulation 160(5): revoked, on 25 April 2024, by [regulation 8(6)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944755) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 
 </details>
 
@@ -6566,6 +6705,22 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **Fiordland (Te Moana o Atawhenua) marine area** means the area established by [section 6(1)](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341252) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
+**Fiords** means the following waters:
+
+- (a) the waters of Milford Sound (Piopiotahi) and all those waters in the vicinity of Milford Sound (Piopiotahi) lying inside a straight line drawn from Saint Anne Point (at 44°34.38′S and 167°46.88′E) to Stripe Point (at 44°33.06′S and 167°49.353′E), as described in [regulation 3(1)(a)](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM112239) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986:
+- (b) the waters of the Fiords, as described in [regulation 3A(1)(b)](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM112246) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, which are the following waters:
+  - (i) all those waters of Bligh Sound (Hāwea) to the east of a line drawn from Tommy Point (at 44°45.219′S and 167°29.665′E) to Chasland Head (at 44°46.439′S and 167°28.183′E):
+  - (ii) all those waters of George Sound (Te Houhou) to the east of a line drawn from a point on the coast (at 44°49.487′S and 167°21.332′E) to a point on the southern entrance to the sound (at 44°50.709′S and 167°19.613′E):
+  - (iii) all those waters of Caswell Sound (Taitetimu) to the east of a line drawn from a point on the coast (at 44°59.43′S and 167°08.15′E) to McKerr Point (at 45°00.292′S and 167°07.474′E):
+  - (iv) all those waters of Charles Sound (Taiporoporo) to the east of a line drawn from Islet Point (at 45°01.559′S and 167°05.529′E) to Hawes Head (at 45°03.10′S and 167°04.71′E):
+  - (v) all those waters of Nancy Sound (Hinenui) to the east of a line drawn from Burnett Point (at 45°06.16′S and 167°01.60′E) to Anxiety Point (at 45°06.375′S and 167°00.833′E):
+  - (vi) all those waters of Thompson Sound (Te Awa-o-Tū) and Bradshaw Sound (Kaikiekie) to the east of a line drawn from Shanks Head (at 45°08.325′S and 166°58.495′E) to Colonial Head on Secretary Island (at 45°08.714′S and 166°57.642′E):
+  - (vii) all those waters of Doubtful Sound (Patea) to the east of a line drawn from a point on the coast of Secretary Island (at 45°14.434′S and 166°52.127′E) to Febrero Point (at 45°16.622′S and 166°50.609′E):
+  - (viii) all those waters of Dagg Sound (Te Rā) to the east of a line drawn from Cast-Off Point (at 45°22.72′S and 166°46.32′E) to Towing Head (at 45°23.944′S and 166°45.393′E):
+  - (ix) all those waters of Breaksea Sound (Te Puaitaha) to the east of a line drawn from Oliver Point (at 45°34.49′S and 166°40.31′E) to a point on Resolution Island (at 45°36.209′S and 166°36.348′E):
+  - (x) all those waters of Dusky Sound (Tamatea) to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.791′S and 166°27.305′E):
+  - (xi) all those waters of Preservation Inlet (Rakituma) and Chalky Inlet (Taiari) to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (at 46°09.38′S and 166°36.60′E)
+
 **Foveaux Strait restricted dredging area: north-east coast of Ruapuke Island** means all those waters of Foveaux Strait enclosed by a line—
 
 - (a) commencing at North Head on Ruapuke Island (at 46°44.20′S and 168°31.92′E); then
@@ -6588,6 +6743,8 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) proceeding in a southerly direction by the mean high-water mark to the south-westernmost point on Bench Island (at 46°54.82′S and 168°13.68′E); then
 - (d) proceeding in a southerly direction to East Cape on Stewart Island (at 46°00.90′S and 168°13.70′E); then
 - (e) proceeding by the mean high-water mark to the point of commencement
+
+**internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds** means the combined waters of Doubtful Sound (Patea) and Thompson and Bradshaw Sounds (as described in paragraphs (g) and (h) of the definition of the internal waters of Fiordland in this schedule)
 
 **internal waters of Fiordland** means—
 
@@ -6687,6 +6844,8 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Schedule 18 clause 1(1) **Fiordland blue cod closure area**: revoked, on 20 December 2015, by [regulation 17(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 18 clause 1(1) **Fiords**: inserted, on 25 April 2024, by [regulation 10](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944761) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Schedule 18 clause 1(1) **internal waters of Doubtful (Patea), Thompson, and Bradshaw Sounds**: inserted, on 25 April 2024, by [regulation 10](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944761) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Schedule 18 clause 1(1) **internal waters of Fiordland** paragraph (g): amended, on 20 December 2015, by [regulation 17(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Schedule 18 clause 1(1) **internal waters of Fiordland** paragraph (o): replaced, on 21 February 2014, by [regulation 14(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907229) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Schedule 18 clause 1(1) **Milford Sound (Piopiotahi) blue cod closure area**: inserted, on 20 December 2015, by [regulation 17(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
@@ -7021,12 +7180,12 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 122(2)](#DLM5790065) | Taking or possessing more than 2 times the daily limit for finfish in southern part of East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 122A(2)](#LMS372645) | Taking or possessing more than the daily limit for blue cod for East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 122A(2)](#LMS372645) | Taking or possessing more than 2 times the daily limit for blue cod for East Otago taiapure, but not more than 3 times that daily limit | 500 |
-| [r 123(3)](#DLM5790068) | Taking or possessing more than daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
-| [r 123(3)](#DLM5790068) | Taking or possessing more than 2 times daily limit for species of fish or shellfish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
+| [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for a species of fish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
+| [r 123(3)](#DLM5790068) | Taking or possessing more than 2 times the daily limit for a species of fish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for finfish in Akaroa Harbour taiapure, but not more than 2 times that daily limit | 250 |
 | [r 123(3)](#DLM5790068) | Taking or possessing more than the daily limit for finfish in Akaroa Harbour taiapure, but not more than 3 times that daily limit | 500 |
-| [r 123A(4)](#DLM6241509) | Taking or possessing more than the daily limit for species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that daily limit | 250 |
-| [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that daily limit | 500 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than the daily limit for a species of fishin Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that daily limit | 250 |
+| [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the daily limit for a species of fish in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that daily limit | 500 |
 | [r 123A(4)](#DLM6241509) | Taking or possessing more than the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that combined daily limit | 250 |
 | [r 123A(4)](#DLM6241509) | Taking or possessing more than 2 times the combined daily limit for albacore, bluenose, hapuku/bass, kingfish, and ling in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 3 times that combined daily limit | 500 |
 | [r 123A(4)](#DLM6241509) | Taking or possessing more than the combined daily limit for game sharks in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area, but not more than 2 times that combined daily limit | 250 |
@@ -7055,6 +7214,10 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 25 April 2024, by [regulation 9(6)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Schedule 19 Part 5: amended, on 25 April 2024, by [regulation 9(7)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Schedule 19 Part 5: amended, on 25 April 2024, by [regulation 9(8)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
+- Schedule 19 Part 5: amended, on 25 April 2024, by [regulation 9(9)](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944756) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Schedule 19 Part 5: amended, on 6 October 2023, by [regulation 19(2)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891940) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule 19 Part 5: amended, on 6 October 2023, by [regulation 19(3)](../2023/243-fisheries-amendment-regulations-2023.md#LMS891940) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
 - Schedule 19 Part 5: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
@@ -7088,10 +7251,20 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 145(5)](#DLM3630412) | Taking or possessing more than 2 times the daily limit for scallops in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
 | [r 145A(2)](#LMS691555) | Taking or possessing more than the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 2 times that daily limit | 250 |
 | [r 145A(2)](#LMS691555) | Taking or possessing more than 2 times the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 3 times that daily limit | 500 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than daily limit for species of fish or shellfish from Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than the combined daily limit for finfish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that combined daily limit | 250 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than the combined daily limit for shellfish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that combined daily limit | 250 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than the daily limit for a species of fish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than 2 times the combined daily limit for finfish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that combined daily limit | 500 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than 2 times the combined daily limit for shellfish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that combined daily limit | 500 |
+| [r 146(4)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for a species of fish from the Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than the combined daily limit for finfish from the Fiords, but not more than 2 times that combined daily limit | 250 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than the combined daily limit for shellfish from the Fiords, but not more than 2 times that combined daily limit | 250 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than the daily limit for a species of fish from the Fiords, but not more than 2 times that daily limit | 250 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than 2 times the combined daily limit for finfish from the Fiords, but not more than 3 times that combined daily limit | 500 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than 2 times the combined daily limit for shellfish from the Fiords, but not more than 3 times that combined daily limit | 500 |
+| [r 146A(4)](#LMS954911) | Taking or possessing more than 2 times the daily limit for a species of fish from the Fiords, but not more than 3 times that daily limit | 500 |
+| [r 147(4)](#DLM5790096) | Taking or possessing more than the daily limit for a species of fish from the internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
+| [r 147(4)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for a species of fish from the internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 1 but not more than 2 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 250 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 2 but not more than 3 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 500 |
 | [r 148(1)](#DLM5790099) | Using or possessing a set net with undersized net mesh | 250 |
@@ -7111,6 +7284,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 6: amended, on 25 April 2024, by [regulation 11](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944763) of the Fisheries (Amateur Fishing) Amendment Regulations 2024 (SL 2024/27).
 - Schedule 19 Part 6: amended, on 29 November 2022, by [section 25](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS675096) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 6: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 6: amended, on 20 December 2015, by [regulation 18(5)-(7)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
@@ -7447,6 +7621,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2024](../2024/27-fisheries-amateur-fishing-amendment-regulations-2024.md#LMS944740) (SL 2024/27)
 
 Fisheries Amendment Regulations 2023 (SL 2023/243): [Part 1](../2023/243-fisheries-amendment-regulations-2023.md#LMS891941)
 
