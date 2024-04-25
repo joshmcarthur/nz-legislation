@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2024-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 25 April 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -185,8 +185,9 @@ The allocation factor for electricity used to determine—
 - (k) 5.194, which is the allocative baseline for any 2020 final allocation:
 - (l) 2.120, which is the allocative baseline for any 2021 final allocation:
 - (m) 2.048, which is the allocative baseline for any 2022 final allocation:
-- (n) 2.034, which is the allocative baseline for any 2023 provisional allocation:
-- (o) 2.034, which is the allocative baseline for any 2024 provisional allocation.
+- (n) 2.042, which is the allocative baseline for any 2023 final allocation:
+- (o) 2.042, which is the allocative baseline for any 2024 provisional allocation:
+- (p) 2.042, which is the allocative baseline for any 2025 provisional allocation.
 
 <details><summary>Amendment history</summary>
 
@@ -200,8 +201,9 @@ The allocation factor for electricity used to determine—
 - Regulation 7(4)(k): replaced, on 30 April 2021, by [regulation 4(1)](../2021/59-climate-change-eligible-industrial-activities-amendment-regulations-2021.md#LMS461026) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2021 (LI 2021/59).
 - Regulation 7(4)(l): replaced, on 21 April 2022, by [regulation 4](../2022/81-climate-change-eligible-industrial-activities-amendment-regulations-2022.md#LMS651612) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2022 (SL 2022/81).
 - Regulation 7(4)(m): replaced, on 20 April 2023, by [regulation 4](../2023/44-climate-change-eligible-industrial-activities-amendment-regulations-2023.md#LMS821749) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2023 (SL 2023/44).
-- Regulation 7(4)(n): replaced, on 20 April 2023, by [regulation 4](../2023/44-climate-change-eligible-industrial-activities-amendment-regulations-2023.md#LMS821749) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2023 (SL 2023/44).
-- Regulation 7(4)(o): inserted, on 20 April 2023, by [regulation 4](../2023/44-climate-change-eligible-industrial-activities-amendment-regulations-2023.md#LMS821749) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2023 (SL 2023/44).
+- Regulation 7(4)(n): replaced, on 25 April 2024, by [regulation 4](../2024/28-climate-change-eligible-industrial-activities-amendment-regulations-2024.md#LMS944589) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2024 (SL 2024/28).
+- Regulation 7(4)(o): replaced, on 25 April 2024, by [regulation 4](../2024/28-climate-change-eligible-industrial-activities-amendment-regulations-2024.md#LMS944589) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2024 (SL 2024/28).
+- Regulation 7(4)(p): inserted, on 25 April 2024, by [regulation 4](../2024/28-climate-change-eligible-industrial-activities-amendment-regulations-2024.md#LMS944589) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2024 (SL 2024/28).
 
 </details>
 
@@ -1012,6 +1014,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2024](../2024/28-climate-change-eligible-industrial-activities-amendment-regulations-2024.md#LMS944583) (SL 2024/28)
 
 Climate Change Response (Late Payment Penalties and Industrial Allocation) Amendment Act 2023 (2023 No 49): [section 21](../../../act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md#LMS776352)
 
