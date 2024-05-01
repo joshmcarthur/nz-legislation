@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 May 2024
 
 **Assent:** 4 December 2002
 
@@ -234,7 +234,7 @@ In this Act,—
 
 **register** means the register of trade marks kept under [section 181](#DLM165221)
 
-**registered geographical indication** has the same meaning as in [section 7(1)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390819) of the Geographical Indications (Wine and Spirits) Registration Act 2006
+**registered geographical indication** has the same meaning as in [section 7(1)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390819) of the Geographical Indications Registration Act 2006
 
 **registered trade mark** means, subject to [section 60](#DLM164631), a trade mark that is on the register
 
@@ -313,6 +313,7 @@ In this Act,—
 - Section 5(1) **protected geographical indication**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **protected international trade mark (New Zealand)**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **registered geographical indication**: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 5(1) **registered geographical indication**: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 5(1) **registered trade mark**: amended, on 13 January 2020, by [section 123](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85747) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 5(1) **series of trade marks**: replaced, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **specified goods**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
@@ -577,15 +578,20 @@ Trade Marks Act 1998 s 7(1)–(3) (Singapore)
 
 (1) The Commissioner must not register a trade mark if—
 
-- (a) a registered geographical indication for a wine or spirit exists under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
-  - (i) the trade mark contains the registered geographical indication for a wine or spirit; and
-  - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the registered geographical indication relates; and
+- (a) a registered geographical indication for a wine, spirit, or other good exists under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
+  - (i) the trade mark contains the registered geographical indication for a wine, spirit, or other good; and
+  - (ii) the trade mark relates to a wine, spirit, or other good that does not originate in the place of geographical origin to which the registered geographical indication relates; and
   - (iii) the use of the trade mark is likely to deceive or confuse; or
-- (b) an application for registration of a geographical indication for a wine or spirit has been made in good faith under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
+- (b) an application for registration of a New Zealand or foreign geographical indication for a wine or spirit has been made in good faith under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
   - (i) the trade mark contains the geographical indication that is the subject of the application for registration; and
   - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the geographical indication relates; and
   - (iii) the use of the trade mark is likely to deceive or confuse; and
-  - (iv) if registered, the deemed date of registration of the geographical indication is earlier than the deemed date of registration of the trade mark (if registered).
+  - (iv) if registered, the deemed date of registration of the geographical indication is earlier than the deemed date of registration of the trade mark (if registered); or
+- (c) the Registrar of Geographical Indications has given public notice of the proposed registration or change to registration of an EU FTA geographical indication under [section 58(2)(a)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390888) of the Geographical Indications Registration Act 2006 and—
+  - (i) the trade mark contains the geographical indication that is the subject of the proposed registration or change to registration; and
+  - (ii) the trade mark relates to a wine, spirit, or other good that does not originate in the place of geographical origin to which the geographical indication relates; and
+  - (iii) the use of the trade mark is likely to deceive or confuse; and
+  - (iv) if the geographical indication is registered or changed, the deemed date of registration is earlier than the deemed date of registration of the trade mark (if registered).
 
 (2) This section does not apply if the Commissioner or the court, as the case may be, considers that a case of honest concurrent use exists that, in the opinion of the Commissioner or the court, makes it proper for the trade mark to be registered, subject to any conditions that the Commissioner or the court may impose.
 
@@ -594,6 +600,12 @@ Trade Marks Act 1998 s 7(1)–(3) (Singapore)
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 20(1)(a): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 20(1)(a)(i): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 20(1)(a)(ii): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 20(1)(b): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 20(1)(b)(iv): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 20(1)(c): inserted, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -1615,13 +1627,13 @@ Nothing in this Act affects—
 
 - (a) the law relating to passing off; or
 - (b) rights under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
-- (c) rights under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
+- (c) rights under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
 
 1953 No 66 s 6; Trade Marks Act 1998 s 4(2) (Singapore)
 
 <details><summary>Amendment history</summary>
 
-- Section 88(c): amended, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 88(c): amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -1811,11 +1823,12 @@ A trade mark registered in respect of goods is not infringed by its use in relat
 
 #### 98A No infringement through use of registered geographical indication
 
-A registered trade mark is not infringed by the lawful use of a registered geographical indication registered under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
+A registered trade mark is not infringed by the lawful use of a registered geographical indication registered under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
 
 <details><summary>Amendment history</summary>
 
 - Section 98A: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+- Section 98A: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -4524,6 +4537,38 @@ The Commissioner may, at the written request of the person who has made an appli
 
 1953 No 66 s 82(2)
 
+<a id="LMS956099"></a>
+
+#### 195A Use of fees under this Act
+
+(1) A fee, or a portion of a fee, payable to the Commissioner under this Act may be used to recover the costs, or a share of the costs, of the Registrar of Geographical Indications in the performance of the Registrar’s functions, powers, and duties under the [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
+
+(2) The costs recovered in accordance with subsection (1), and the functions, powers, and duties in relation to which those costs were incurred, need not be related, directly or indirectly, to the person or persons from whom the fee is collected.
+
+1993 No 105 [s 372(3C), (3D)](../1993/105-companies-act-1993.md#DLM323228) (repealed)
+
+<details><summary>Amendment history</summary>
+
+- Section 195A: inserted, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956103"></a>
+
+#### 195B Validation of fees used to recover costs of register of geographical indications
+
+(1) This section applies to a fee payable to the Commissioner under this Act that is or was payable under this Act on or before the commencement of the [European Union Free Trade Agreement Legislation Amendment Act 2024](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912418).
+
+(2) Money received by the Commissioner in payment of the fee may be applied on or after the commencement of the [European Union Free Trade Agreement Legislation Amendment Act 2024](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912418) to recover the costs or a share of the costs of the Registrar of Geographical Indications in accordance with [section 195A](#LMS956099) of this Act.
+
+2011 No 21 [s 84A](../2011/21-auditor-regulation-act-2011.md#LMS698137)
+
+<details><summary>Amendment history</summary>
+
+- Section 195B: inserted, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
 ### Service of notices
 
 <a id="DLM165248"></a>
@@ -5017,6 +5062,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
