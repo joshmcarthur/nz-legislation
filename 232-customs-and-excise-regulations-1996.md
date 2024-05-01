@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2024-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2024
+**Version as at:** 1 May 2024
 
 Michael Hardie Boys, Governor General
 
@@ -3894,6 +3894,54 @@ Particular goods are treated for the purposes of the Act and the [Tariff Act 198
 
 </details>
 
+### Provisions relating to EU FTA group
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956149"></a>
+
+#### 51ZZM Interpretation
+
+In [regulation 51ZZN](#LMS956142), unless the context otherwise requires,—
+
+**EU FTA** means the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023
+
+**EU FTA group** means the European Union (including the territory of Ceuta and Melilla), the Principality of Andorra, the Principality of Monaco, the Republic of San Marino, and the Sovereign Base Areas of Akrotiri and Dhekelia.
+
+<details><summary>Amendment history</summary>
+
+- Section 51ZZM: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956142"></a>
+
+#### 51ZZN Originating goods
+
+(1) This regulation prescribes when particular goods are treated, for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), as being the produce or manufacture of the EU FTA group.
+
+(2) Goods are the produce or manufacture of the EU FTA group if the goods meet all the applicable EU FTA requirements to qualify, be accepted, or be treated the same way for customs purposes as goods originating in the European Union.
+
+(3) The **EU FTA requirements** are the requirements set out in the following provisions of the EU FTA:
+
+- (a) Chapter 3 (Rules of origin and origin procedures):
+- (b) Annex 3-A (Introductory notes to product-specific rules of origin):
+- (c) Annex 3-B (Product-specific rules of origin):
+- (d) Annex 3-C (Text of the statement on origin):
+- (e) Annex 3-D (Supplier’s declaration referred to in Article 3.3(4) (Cumulation of origin)):
+- (f) Annex 3-E (Joint declaration concerning the Principality of Andorra):
+- (g) Annex 3-F (Joint declaration concerning the Republic of San Marino).
+
+<details><summary>Amendment history</summary>
+
+- Section 51ZZN: inserted, on 1 May 2024, by [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
 <a id="DLM221240"></a>
 
 ## Part 7 Excise and excise-equivalent duties
@@ -6872,6 +6920,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 109](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912525)
 
 [Customs and Excise (Fees) Amendment Regulations 2023](../2023/230-customs-and-excise-fees-amendment-regulations-2023.md#LMS878207) (SL 2023/230)
 
