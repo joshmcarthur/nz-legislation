@@ -9,11 +9,19 @@ assent: "2024-03-25"
 
 # European Union Free Trade Agreement Legislation Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/10/en/2024-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/10/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2024
 
 **Assent:** 25 March 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -40,6 +48,12 @@ This Act is the European Union Free Trade Agreement Legislation Amendment Act 20
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 1 May 2024, by [clause 2](../../../secondary-legislation/pco-drafted/2024/45-european-union-free-trade-agreement-legislation-amendment-act-commencement.md#LMS950293) of the European Union Free Trade Agreement Legislation Amendment Act Commencement Order 2024 (SL 2024/45).
+
+</details>
 
 <a id="LMS912442"></a>
 
@@ -3249,18 +3263,22 @@ In [Schedule 1, Category 2](../1997/60-trans-tasman-mutual-recognition-act-1997.
 >
 > No person is entitled to a refund of any fee or charge paid to the regulator for a matter under Schedule 2 on the ground that the amendments made by the European Union Free Trade Agreement Legislation Amendment Act 2024 mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
 
-**Legislative history**
+**Notes**
 
-2024-01-25 Introduction (Bill 10–1)
+### 1 General
 
-2024-01-31 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a consolidation of the European Union Free Trade Agreement Legislation Amendment Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-03-12 Reported from Foreign Affairs, Defence and Trade Committee (Bill 10–2)
+### 2 Legal status
 
-2024-03-19 Second reading, committee of the whole House (Bill 10–3)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-03-21 Third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2024-03-25 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[European Union Free Trade Agreement Legislation Amendment Act Commencement Order 2024](../../../secondary-legislation/pco-drafted/2024/45-european-union-free-trade-agreement-legislation-amendment-act-commencement.md#LMS950289) (SL 2024/45)
