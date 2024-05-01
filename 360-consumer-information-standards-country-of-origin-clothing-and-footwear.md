@@ -1,5 +1,5 @@
 ---
-title: "Consumer Information Standards (Country of Origin (Clothing and Footwear) Labelling) Regulations 1992"
+title: "Consumer Information Standards (Country or Territory of Origin (Clothing and Footwear) Labelling) Regulations 1992"
 work: "secondary-legislation/pco-drafted/1992/360"
 number: "SR 1992/360"
 made: "1992-12-14"
@@ -8,11 +8,13 @@ gazetted: "1992-12-17"
 
 <a id="DLM169616"></a>
 
-# Consumer Information Standards (Country of Origin (Clothing and Footwear) Labelling) Regulations 1992
+# Consumer Information Standards (Country or Territory of Origin (Clothing and Footwear) Labelling) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/360/en/1992-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/360-consumer-information-standards-country-of-origin-clothing-and-footwear.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/360/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 1992
+**Version as at:** 1 May 2024
+
+**Former title:** Consumer Information Standards (Country of Origin (Clothing and Footwear) Labelling) Regulations 1992
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +24,19 @@ At Wellington this 14th day of December 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Consumer Affairs.
 
-Pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs, hereby makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Regulations title: amended, on 1 May 2024, by [section 3(1)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912436) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+Pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs, hereby makes the following regulations.
 
 **Regulations**
 
@@ -36,9 +44,15 @@ Pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#D
 
 #### 1 Title and commencement
 
-(1) These regulations may be cited as the Consumer Information Standards (Country of Origin (Clothing and Footwear) Labelling) Regulations 1992.
+(1) These regulations are the Consumer Information Standards (Country or Territory of Origin (Clothing and Footwear) Labelling) Regulations 1992.
 
 (2) These regulations shall come into force on 1 July 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(1): replaced, on 1 May 2024, by [section 3(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912436) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
 
 <a id="DLM169621"></a>
 
@@ -53,23 +67,47 @@ These regulations apply to all articles of clothing and footwear other than—
 
 #### 3 Consumer information standard for clothing and footwear prescribed
 
-The following consumer information standard is hereby prescribed in relation to all articles of clothing and footwear to which these regulations apply:
+(1) The following consumer information standard is hereby prescribed in relation to all articles of clothing and footwear to which these regulations apply:
 
-- (a) every article of clothing and footwear to which these regulations apply that is supplied, offered for supply, or advertised for supply shall be labelled or marked so as to show the country in which the article was made or produced:
+- (a) every article of clothing and footwear to which these regulations apply that is supplied, offered for supply, or advertised for supply must be labelled or marked to show the country or territory of origin:
 - (b) articles of clothing shall be labelled with a permanent label that is accessible for examination by a prospective purchaser:
-- (c) where, in relation to an article of clothing, a permanent label is not accessible for examination by a prospective purchaser by reason of the manner in which the article is packaged, displayed, or folded, the country in which the article was made or produced shall, in addition, be stated—
+- (c) where, in relation to an article of clothing, a permanent label is not accessible for examination by a prospective purchaser by reason of the manner in which the article is packaged, displayed, or folded, the country or territory of origin must, in addition, be stated—
   - (i) on a removable ticket or label attached to the article; or
   - (ii) on a pamphlet accompanying the article; or
   - (iii) on a wrapper or package in which the article is contained:
-- (d) where it is not practicable for any particular article of clothing to be labelled with a permanent label, the country in which the article was made or produced shall be stated—
+- (d) where it is not practicable for any particular article of clothing to be labelled with a permanent label, the country or territory of origin must be stated—
   - (i) on a removable ticket or label attached to the article; or
   - (ii) on a pamphlet accompanying the article; or
   - (iii) on a wrapper or package in which the article is contained:
-- (e) in the case of footwear, the country in which the footwear was made or produced shall be printed, stencilled, branded, or marked on each item of footwear in a manner that is accessible for examination by a prospective purchaser but where, in relation to any particular article of footwear, it is not practicable to do so by reason of the design, composition, or construction of the footwear, the country in which it was made or produced shall be stated—
+- (e) in the case of footwear, the country or territory of origin must be printed, stencilled, branded, or marked on each item of footwear in a manner that is accessible for examination by a prospective purchaser but where, in relation to any particular article of footwear, it is not practicable to do so by reason of the design, composition, or construction of the footwear, the country or territory of origin must be stated—
   - (i) on a removable ticket or label attached to the article; or
   - (ii) on a pamphlet accompanying the article; or
   - (iii) on a wrapper or package in which the article is contained:
 - (f) for the purposes of this standard, every label or mark shall be in English and of clear medium width letters of which no individual letter shall be less than 1.5 mm in height.
+
+(2) In this regulation,—
+
+**country or territory of origin** means—
+
+- (a) the country in which the article of clothing or footwear was made or produced; or
+- (b) in the case of an article of clothing or footwear made or produced in the territory of the European Union,—
+  - (i) the country in which it was made or produced; or
+  - (ii) the European Union
+
+**EU FTA** means the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023
+
+**territory of the European Union** means the territories to which the EU FTA applies under Article 1.4(1)(a) of the EU FTA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1)(a): replaced, on 1 May 2024, by [section 4(1)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 3(1)(c): amended, on 1 May 2024, by [section 4(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 3(1)(d): amended, on 1 May 2024, by [section 4(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 3(1)(e): amended, on 1 May 2024, by [section 4(3)(a)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 3(1)(e): amended, on 1 May 2024, by [section 4(3)(b)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 3(2): inserted, on 1 May 2024, by [section 4(4)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912441) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
 
 <a id="DLM169623"></a>
 
@@ -81,23 +119,7 @@ Jewellery; handkerchiefs; handbags; wigs and hairpieces; hair accessories; compo
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-<a id="DLM169625"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 1993, prescribe, pursuant to [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986, a consumer information standard in relation to clothing and footwear.
-
-The regulations apply to clothing and footwear other than that described in the Schedule and second-hand clothing and footwear.
-
-The regulations require articles of clothing and footwear to be labelled or marked so as to show the country of origin and prescribe requirements in relation to such labelling and marking.
-
-It is an offence under [section 40](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 to supply, or offer to supply, or advertise to supply goods in respect of which a consumer information standard has been prescribed unless that standard is complied with.
-
-In addition, that Act provides for the granting of injunctions, and specifies other remedies that may be obtained, against persons who contravene [Part 2](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96958) of the Act.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 December 1992.
 
@@ -105,43 +127,18 @@ Date of notification in *Gazette*: 17 December 1992.
 
 ### 1 General
 
-This is a reprint of the Consumer Information Standards (Country of Origin (Clothing and Footwear) Labelling) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 18 December 1992, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Consumer Information Standards (Country or Territory of Origin (Clothing and Footwear) Labelling) Regulations 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [Part 1](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912442)
