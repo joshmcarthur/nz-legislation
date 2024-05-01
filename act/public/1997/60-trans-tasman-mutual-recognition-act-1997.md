@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 1 May 2024
 
 **Assent:** 20 August 1997
 
@@ -1852,7 +1852,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001)
 
-[Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755)
+[Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755)
 
 [Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480)
 
@@ -1899,11 +1899,11 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Schedule 1: amended, on 24 January 2023, by [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274) of the Plant Variety Rights Act 2022 (2022 No 61).
 - Schedule 1: amended, on 1 July 2020, by [section 17(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344543) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 - Schedule 1: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 1: amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Schedule 1: amended, on 27 July 2017, by [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Schedule 1: amended, on 12 November 2014, by [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 1: amended, on 16 September 2011, by [section 29(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -2016,6 +2016,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
+
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
@@ -2053,8 +2055,6 @@ Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://githu
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
-
-Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
