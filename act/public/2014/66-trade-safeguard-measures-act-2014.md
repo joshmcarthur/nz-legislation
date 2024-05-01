@@ -9,9 +9,9 @@ assent: "2014-11-11"
 
 # Trade (Safeguard Measures) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 May 2024
 
 **Assent:** 11 November 2014
 
@@ -62,14 +62,15 @@ The purpose of this Act is to enable New Zealand to apply safeguard measures and
 
 - (a) anti-dumping duties under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods that are imported into New Zealand at less than their normal value in the exporting country:
 - (b) countervailing duties under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods imported into New Zealand that are subsidised by a foreign government:
-- (c) transitional safeguard measures (including provisional ones) under [sections 15A to 15H](../1988/155-tariff-act-1988.md#DLM137500) of the Tariff Act 1988 in relation to imports from a country that is a party to certain free trade agreements with New Zealand.
+- (c) transitional safeguard measures (including provisional ones) under [sections 15A to 15H](../1988/155-tariff-act-1988.md#DLM137500) of the Tariff Act 1988 in relation to imports from a country or group of countries that is a party to certain free trade agreements with New Zealand.
 
 (4) This section is intended as a guide only.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(3)(a): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21)
-- Section 4(3)(b): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21)
+- Section 4(3)(a): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 4(3)(b): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 4(3)(c): amended, on 1 May 2024, by [section 102](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS923934) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -703,6 +704,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 102](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS923934)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
