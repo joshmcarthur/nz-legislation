@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 May 2024
 
 Silvia Cartwright, Governor-General
 
@@ -3375,26 +3375,30 @@ In this subpart, **Singaporean investor**—
 
 (3) [Subpart 2](#LMS151327) relates to the following:
 
-- (a) the Trans-Pacific Strategic Economic Partnership Agreement, done at Wellington on 18 July 2005 (the **P4 Agreement**):
+- (a) *\[Revoked\]*
 - (b) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China, done at Beijing on 7 April 2008 (the **China FTA**):
 - (c) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement, done at Hong Kong on 29 March 2010 (the **Hong Kong CEP**):
 - (d) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu on Economic Cooperation, done at Wellington on 10 July 2013 (**ANZTEC**):
 - (e) the Free Trade Agreement between New Zealand and the Republic of Korea, done at Seoul on 23 March 2015 (the **Korea FTA**):
+- (ea) the Pacific Agreement on Closer Economic Relations Plus, done at Nuku’alofa on 14 June 2017 (**PACER Plus**):
 - (f) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago on 8 March 2018 (the **CPTPP Agreement**):
-- (g) the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022 (the **UK FTA**).
+- (g) the Free Trade Agreement between New Zealand and the United Kingdom of Great Britain and Northern Ireland, done at London on 28 February 2022 (the **UK FTA**):
+- (h) the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023 (the **EU FTA**).
 
 (4) [Subpart 3](#LMS151368) relates to the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011 (the **Australian CER Investment Protocol**).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 84(3)(a): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 84(3)(a): revoked, on 1 May 2024, by [section 91(1)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912483) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Regulation 84(3)(b): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(c): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(d): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(e): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 84(3)(ea): inserted, on 1 May 2024, by [regulation 4](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920761) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 84(3)(f): replaced, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 84(3)(g): inserted, on 31 May 2023, by [section 16](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701552) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
-- Regulation 84: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 84(3)(h): inserted, on 1 May 2024, by [section 91(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912483) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -3485,7 +3489,18 @@ In this subpart, **Singaporean investor**—
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (c) the Republic of Korea:
-- (d) the United Kingdom of Great Britain and Northern Ireland
+- (d) the United Kingdom of Great Britain and Northern Ireland:
+- (e) the European Union:
+- (f) any of the following parties to PACER Plus:
+  - (i) Australia:
+  - (ii) Cook Islands:
+  - (iii) Kiribati:
+  - (iv) Niue:
+  - (v) Samoa:
+  - (vi) Solomon Islands:
+  - (vii) Tonga:
+  - (viii) Tuvalu:
+  - (ix) Vanuatu
 
 **type A individual** means a natural person who is any of the following:
 
@@ -3503,7 +3518,18 @@ In this subpart, **Singaporean investor**—
 - (b) a person who is a permanent resident of a party to the CPTPP Agreement listed in paragraph (a):
 - (c) a person who is a citizen or permanent resident under the laws of the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (d) a national of the Republic of Korea as defined by paragraph (a) of the definition of national in Article 1.5 of the Korea FTA:
-- (e) a person who is a British citizen or permanent resident described in paragraph (b) of the definition of national in Article 1.3 of the UK FTA
+- (e) a person who is a British citizen or permanent resident described in paragraph (b) of the definition of national in Article 1.3 of the UK FTA:
+- (f) a person who is a national of one of the Member States of the European Union as defined by subparagraph (i) of the definition of natural person of a Party in Article 1.2(r) of the EU FTA:
+- (g) a natural person of any of the following parties to PACER Plus as defined by the definition of natural person of a Party in Article 2 of Chapter 1 of PACER Plus:
+  - (i) Australia:
+  - (ii) Cook Islands:
+  - (iii) Kiribati:
+  - (iv) Niue:
+  - (v) Samoa:
+  - (vi) Solomon Islands:
+  - (vii) Tonga:
+  - (viii) Tuvalu:
+  - (ix) Vanuatu
 
 **type A territory** means any of the following:
 
@@ -3520,9 +3546,20 @@ In this subpart, **Singaporean investor**—
   - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (c) the territory for the Republic of Korea as defined by paragraph (a) of the definition of territory in Article 1.5 of the Korea FTA:
-- (d) the territory of the United Kingdom of Great Britain and Northern Ireland.
+- (d) the territory of the United Kingdom of Great Britain and Northern Ireland:
+- (e) the territories to which the EU FTA applies under Article 1.4(1)(a) of the EU FTA:
+- (f) the territory for any of the following parties to PACER Plus:
+  - (i) Australia:
+  - (ii) Cook Islands:
+  - (iii) Kiribati:
+  - (iv) Niue:
+  - (v) Samoa:
+  - (vi) Solomon Islands:
+  - (vii) Tonga:
+  - (viii) Tuvalu:
+  - (ix) Vanuatu.
 
-(1A) *See* [regulation 84(3)](#LMS151192) for the meanings of **ANZTEC**, **Australian CER Investment Protocol**, **China FTA**, **CPTPP Agreement**, **Hong Kong CEP**, **Korea FTA**, **P4 Agreement**, and **UK FTA**.
+(1A) *See* [regulation 84(3)](#LMS151192) for the meanings of **ANZTEC**, **Australian CER Investment Protocol**, **China FTA**, **CPTPP Agreement**, **Hong Kong CEP**, **Korea FTA**, **UK FTA**, **EU FTA**, and **PACER Plus**.
 
 (2) *See* [regulation 98](#LMS151348) for further definitions that apply in [subpart 3](#LMS151368).
 
@@ -3552,19 +3589,28 @@ In this subpart, **Singaporean investor**—
 - Regulation 85(1) **type A enterprise** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(1)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A enterprise** paragraph (d): inserted, on 31 May 2023, by [section 17(1)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **type A enterprise** paragraph (e): inserted, on 1 May 2024, by [section 92(1)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 85(1) **type A enterprise** paragraph (f): inserted, on 1 May 2024, by [regulation 5(1)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 85(1) **type A individual** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(3)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A individual** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(3)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A individual** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(2)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A individual** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(2)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A individual** paragraph (e): inserted, on 31 May 2023, by [section 17(2)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **type A individual** paragraph (f): inserted, on 1 May 2024, by [section 92(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 85(1) **type A individual** paragraph (g): inserted, on 1 May 2024, by [regulation 5(2)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 85(1) **type A territory** paragraph (a)(ia): inserted, on 12 July 2023, by [regulation 4(4)](../2023/127-overseas-investment-cptppbrunei-darussalam-amendment-regulations-2023.md#LMS853681) of the Overseas Investment (CPTPP—Brunei Darussalam) Amendment Regulations 2023 (SL 2023/127).
 - Regulation 85(1) **type A territory** paragraph (a)(iia): inserted, on 21 February 2023, by [regulation 4(4)](../2023/4-overseas-investment-cptppchile-amendment-regulations-2023.md#LMS812993) of the Overseas Investment (CPTPP—Chile) Amendment Regulations 2023 (SL 2023/4).
 - Regulation 85(1) **type A territory** paragraph (a)(iiia): inserted, on 29 November 2022, by [regulation 4(3)](../2022/284-overseas-investment-cptppmalaysia-amendment-regulations-2022.md#LMS772176) of the Overseas Investment (CPTPP—Malaysia) Amendment Regulations 2022 (SL 2022/284).
 - Regulation 85(1) **type A territory** paragraph (a)(iva): inserted, on 19 September 2021, by [regulation 4(3)](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533129) of the Overseas Investment (CPTPP—Peru) Amendment Regulations 2021 (LI 2021/218).
 - Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 - Regulation 85(1) **type A territory** paragraph (d): inserted, on 31 May 2023, by [section 17(3)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1) **type A territory** paragraph (e): inserted, on 1 May 2024, by [section 92(3)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 85(1) **type A territory** paragraph (f): inserted, on 1 May 2024, by [regulation 5(3)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
 - Regulation 85(1A): inserted, on 31 May 2023, by [section 17(5)](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701571) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 85(1A): amended, on 1 May 2024, by [regulation 5(4)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920772) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+- Regulation 85(1A): amended, on 1 May 2024, by [section 92(4)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 85(1A): amended, on 1 May 2024, by [section 92(5)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912487) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -3657,13 +3703,15 @@ In this subpart, **Singaporean investor**—
 
 (2) For that purpose, this subpart is to be applied subject to the exclusions contained in the following provisions:
 
-- (a) Article 12.3 of the P4 Agreement:
+- (a) *\[Revoked\]*
 - (b) Articles 105 and 137.5 of the China FTA:
 - (c) Article 2 of Chapter 13 of the Hong Kong CEP:
 - (d) Articles 3.3 and 9.5 of Chapter 12 of ANZTEC:
 - (e) Articles 10.3.3 and 10.15.5 of the Korea FTA:
+- (ea) Article 2 of Chapter 7 and Article 3.2 of Chapter 9 of PACER Plus:
 - (f) Article 9.12.6 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
-- (g) Articles 14.3.3, 14.3.5, 14.10.5, and 14.10.6 of the UK FTA.
+- (g) Articles 14.3.3, 14.3.5, 14.10.5, and 14.10.6 of the UK FTA:
+- (h) Article 10.4(2) and (3) of the EU FTA.
 
 (3) This subpart is subject to [regulation 97(2) and (3)](#LMS151328) (which deals with the interaction between this subpart and [subpart 3](#LMS151368)).
 
@@ -3672,6 +3720,9 @@ In this subpart, **Singaporean investor**—
 - Regulation 88: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 - Regulation 88(1): replaced, on 31 May 2023, by [section 19](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701574) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Regulation 88(2): replaced, on 31 May 2023, by [section 19](../../../act/public/2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701574) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Regulation 88(2)(a): revoked, on 1 May 2024, by [section 93(1)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912488) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Regulation 88(2)(ea): inserted, on 1 May 2024, by [regulation 6](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920774) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+- Regulation 88(2)(h): inserted, on 1 May 2024, by [section 93(2)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912488) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -4739,6 +4790,74 @@ In this Part,—
 
 </details>
 
+<a id="LMS956266"></a>
+
+## Part 11 Provisions relating to European Union Free Trade Agreement Legislation Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 11: inserted, on 1 May 2024, by [section 94(a)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912489) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956264"></a>
+
+#### 25 Application
+
+The amendments made by the [European Union Free Trade Agreement Legislation Amendment Act 2024](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912418) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 1 May 2024, by [section 94(a)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912489) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956265"></a>
+
+#### 26 No refunds
+
+No person is entitled to a refund of any fee or charge paid to the regulator for a matter under [Schedule 2](#DLM341960) on the ground that the amendments made by the [European Union Free Trade Agreement Legislation Amendment Act 2024](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912418) mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 1 May 2024, by [section 94(a)](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912489) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+
+</details>
+
+<a id="LMS956302"></a>
+
+## Part 12 Provisions relating to Overseas Investment (PACER Plus) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 12: inserted, on 1 May 2024, by [regulation 7(a)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920789) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+
+</details>
+
+<a id="LMS956300"></a>
+
+#### 27 Application
+
+The amendments made by the [Overseas Investment (PACER Plus) Amendment Regulations 2024](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920754) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 1 May 2024, by [regulation 7(a)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920789) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+
+</details>
+
+<a id="LMS956301"></a>
+
+#### 28 No refunds
+
+No person is entitled to a refund of any fee or charge paid to the regulator for a matter under [Schedule 2](#DLM341960) on the ground that the amendments made by the [Overseas Investment (PACER Plus) Amendment Regulations 2024](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920754) mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 1 May 2024, by [regulation 7(a)](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920789) of the Overseas Investment (PACER Plus) Amendment Regulations 2024 (SL 2024/47).
+
+</details>
+
 <a id="LMS619223"></a>
 
 ## Schedule 1 Prescribed terms of acquisition of fresh or seawater area, and prescribed terms and form of water areas covenant
@@ -5622,6 +5741,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment (PACER Plus) Amendment Regulations 2024](../2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md#LMS920754) (SL 2024/47)
+
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): Part 4 [subpart 2](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912490)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
