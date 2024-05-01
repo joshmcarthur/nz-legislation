@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2023-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2023
+**Version as at:** 1 May 2024
 
 **Assent:** 29 November 1988
 
@@ -78,6 +78,8 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 **preferential abbreviation** has the meaning given to it by [section 7(3)](#DLM137077)
 
 **preferential country** has the meaning given to it by [section 7(3)](#DLM137077)
+
+**preferential group of countries** has the meaning given to it by [section 7(3)](#DLM137077)
 
 **Preferential Tariff** means the rates of duty and the exemptions from duty specified in the column headed Preferential Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -152,6 +154,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **PACER Plus**: inserted, on 13 December 2020, by [section 4](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18353) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 2(1) **preferential abbreviation**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **preferential country**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) **preferential group of countries**: inserted, on 1 May 2024, by [section 96](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912495) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 2(1) **Preferential Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **prescribed**: amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) **RCEP**: inserted, on 1 January 2022, by [section 6](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488294) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
@@ -268,26 +271,35 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 #### 7 Application of Tariff
 
-(1) The Tariff applies to goods in a Tariff item that are the produce or manufacture of a preferential country at the rate—
+(1) The Tariff applies to goods in a Tariff item that are the produce or manufacture of a preferential country or preferential group of countries at the rate—
 
 - (a) specified after the preferential abbreviation (if any) in the column of the Tariff headed Preferential Tariff; or
-- (b) specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or the preferential abbreviation; or
-- (c) specified in an agreement or document incorporated into an Order in Council in reliance on [section 7C](#DLM2680789) by reference to the preferential abbreviation or to the preferential country.
+- (b) specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or group of countries or the preferential abbreviation; or
+- (c) specified in an agreement or document incorporated into an Order in Council in reliance on [section 7C](#DLM2680789) by reference to the preferential abbreviation or to the preferential country or group of countries.
 
-(2) The liability to duty of any goods that are the produce or manufacture of a country must, for the purposes of this section, be determined according to the status of that country at the time when the goods are imported into New Zealand.
+(2) The liability to duty of any goods that are the produce or manufacture of a country or group of countries must, for the purposes of this section, be determined according to the status of that country or group of countries at the time when the goods are imported into New Zealand.
 
 (3) In this section, unless the context otherwise requires,—
 
-**preferential abbreviation**, in relation to a preferential country listed or described in the first column of note 3 of the Tariff, means the abbreviation specified opposite that country in the second column of that note
+**preferential abbreviation**, in relation to a preferential country or preferential group of countries listed or described in the first column of note 3 of the Tariff, means the abbreviation specified opposite that country or group of countries in the second column of that note
 
-**preferential country** means a country listed or described in the first column of note 3 of the Tariff.
+**preferential country** means a country listed or described in the first column of note 3 of the Tariff
+
+**preferential group of countries** means a group of countries listed or described in the first column of note 3 of the Tariff.
 
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 1 January 2010, by [section 6](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176053) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 7(1): amended, on 1 May 2024, by [section 97(1)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 7(1)(b): amended, on 1 May 2024, by [section 97(2)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 7(1)(c): added, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 5](../2009/62-tariff-amendment-act-2009.md#DLM2584115) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(1)(c): amended, on 1 May 2024, by [section 97(2)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 7(2): amended, on 1 May 2024, by [section 97(3)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 7(3) **preferential abbreviation**: amended, on 1 May 2024, by [section 97(4)(a)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
+- Section 7(3) **preferential abbreviation**: amended, on 1 May 2024, by [section 97(4)(b)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 7(3) **preferential abbreviation**: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 7(3) **preferential country**: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by [section 9(4)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(3) **preferential group of countries**: inserted, on 1 May 2024, by [section 97(5)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912500) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 
 </details>
 
@@ -507,7 +519,7 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 (2) The Governor-General shall not make an Order in Council under this section which has the effect of imposing on any goods a higher duty than specified in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that such an order is necessary or advisable in the public interest and is in conformity with New Zealand's international obligations.
 
-(3) Any Order in Council under this section may relate generally to all goods or to goods of any specified class or classes or to goods imported from any specified country or from any specified person.
+(3) Any Order in Council under this section may relate generally to all goods or to goods of any specified class or classes or to goods imported from any specified country or group of countries, or from any specified person.
 
 (4) [Section 9C](#DLM2681031) applies to an order under this section.
 
@@ -515,6 +527,7 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(3): amended, on 1 May 2024, by [section 98](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912501) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 9(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -849,6 +862,8 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 **emergency action measure** means an emergency action measure applied under [section 15F](#DLM137524)
 
+**EU FTA** means the Free Trade Agreement between New Zealand and the European Union, done at Brussels on 9 July 2023
+
 **free trade agreement** means—
 
 - (a) the Thai FTA; or
@@ -859,7 +874,8 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - (f) the CPTPP; or
 - (g) the TPP; or
 - (h) the RCEP; or
-- (i) the UK FTA
+- (i) the UK FTA; or
+- (j) the EU FTA
 
 **industry**, in relation to any goods, means—
 
@@ -893,6 +909,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - Section 15A **China FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A **emergency action investigation**: inserted, on 30 December 2018, by [section 82(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **emergency action measure**: inserted, on 30 December 2018, by [section 82(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A **EU FTA**: inserted, on 1 May 2024, by [section 99(1)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912505) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15A **free trade agreement**: substituted, on 1 October 2008, by [section 7(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A **free trade agreement** paragraph (b): amended, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A **free trade agreement** paragraph (c): added, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -903,6 +920,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - Section 15A **free trade agreement** paragraph (g): inserted, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **free trade agreement** paragraph (h): inserted, on 1 January 2022, by [section 8](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488297) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15A **free trade agreement** paragraph (i): inserted, on 31 May 2023, by [section 22(1)](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701583) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
+- Section 15A **free trade agreement** paragraph (j): inserted, on 1 May 2024, by [section 99(2)](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912505) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15A **Malaysia FTA**: inserted, on 1 August 2010, by [section 4(2)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A **Republic of Korea FTA**: inserted, on 20 December 2015, by [section 4(2)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A **Thai FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
@@ -1102,7 +1120,7 @@ The Minister may extend a transitional safeguard or emergency action measure app
   - (ii) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good; and
 - (b) there exist,—
   - (i) in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
-  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, the Republic of Korea FTA, the RCEP, or the UK FTA, critical circumstances; and
+  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, the Republic of Korea FTA, the RCEP, the UK FTA, or the EU FTA, critical circumstances; and
 - (c) the delay in applying a transitional safeguard measure under [section 15F](#DLM137524) would cause serious injury to the industry which would be difficult to repair.
 
 (2) A provisional transitional safeguard measure applies on and from—
@@ -1138,6 +1156,7 @@ The Minister may extend a transitional safeguard or emergency action measure app
 - Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)(a): amended, on 1 October 2008, by [section 11(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b): substituted, on 1 October 2008, by [section 11(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b)(ii): amended, on 1 May 2024, by [section 100](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912506) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Section 15H(1)(b)(ii): amended, on 31 May 2023, by [section 23](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701584) of the United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59).
 - Section 15H(1)(b)(ii): amended, on 1 January 2022, by [section 9](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488298) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15H(1)(b)(ii): amended, on 20 December 2015, by [section 5](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485216) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
@@ -1350,6 +1369,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [sections 96–100](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS912495)
 
 United Kingdom Free Trade Agreement Legislation Act 2022 (2022 No 59): [sections 22](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701583), [23](../2022/59-united-kingdom-free-trade-agreement-legislation-act-2022.md#LMS701584)
 
