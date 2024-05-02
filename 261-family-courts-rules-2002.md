@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2024-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 2 May 2024
 
 **Former title:** Family Courts Rules 2002
 
@@ -239,7 +239,9 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 **court**—
 
-- (a) means the Family Court, and includes a Family Court Judge; and
+- (a) means the Family Court and includes—
+  - (i) a Family Court Judge; and
+  - (ii) a Family Court Associate (subject to the exclusions in [rule 10A(2)](#LMS957812)); and
 - (b) in any case where the District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes the District Court and a District Court Judge; and
 - (c) in relation to proceedings,—
   - (i) means the office of the court in which they were commenced; but
@@ -257,6 +259,8 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 - (a) a state of emergency declared under [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (b) an epidemic notice given under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
+
+**Family Court Associate** means a Family Court Associate appointed under [section 7A](../../../act/public/1980/161-family-courts-act-1980.md#LMS854277) of the Family Court Act 1980
 
 **family law Act** means an Act that provides for proceedings to be heard and determined by a court
 
@@ -347,10 +351,12 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **authorised approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **court**: replaced, on 1 July 2019, by [rule 47(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **court** paragraph (a): replaced, on 2 May 2024, by [rule 4(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946706) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **DCRs**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **electronic address**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
 - Rule 8(1) **emergency**: inserted, on 5 June 2020, by [rule 4](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349050) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 8(1) **Family Court Associate**: inserted, on 2 May 2024, by [rule 4(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946706) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **HCRs** or **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -403,6 +409,41 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 </details>
 
+### Family Court Associates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 May 2024, by [rule 5](../2024/35-family-court-amendment-rules-2024.md#LMS946709) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
+<a id="LMS957812"></a>
+
+#### 10A Jurisdiction and powers of Family Court Associates
+
+(1) In addition to the jurisdiction and powers conferred on Family Court Associates by the [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253) or any other enactment, Family Court Associates have the jurisdiction and powers specified in these rules.
+
+(2) However, nothing in these rules confers, or is to be taken to confer, any jurisdiction or powers of the court or a Judge on Family Court Associates—
+
+- (a) in relation to proceedings under—
+  - (i) the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
+  - (ii) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+  - (iii) the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+  - (iv) the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../../../act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
+- (b) to take any step in a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) that is classified as a complex case (*see* [rule 416UA](#DLM6024580)):
+- (c) to hear and determine an interlocutory application that—
+  - (i) is made without notice in reliance on [rule 220(2)(a)](#DLM146788):
+  - (ii) is an application for a rehearing:
+- (d) to hear and determine a substantive application (whether made on notice or without notice) unless authorised by the Act under which the application is made:
+- (e) to commit a person to a prison or to enforce an order by committal:
+- (f) to review any decision of a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10A: inserted, on 2 May 2024, by [rule 5](../2024/35-family-court-amendment-rules-2024.md#LMS946709) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 ### Registrars' duties and powers
 
 <a id="DLM144159"></a>
@@ -423,11 +464,11 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 (2) Nothing in this rule—
 
 - (a) authorises a Registrar to commit a person to a prison or to enforce an order by committal:
-- (b) limits any right of review by a Judge of a decision of a Registrar.
+- (b) limits any right of review by a Family Court Associate or Judge of a decision of a Registrar.
 
 (3) An order made by a Registrar under these rules has the same effect, and is enforceable in the same manner, as if it were an order of a Judge.
 
-(4) An order made by a Judge may be signed by a Registrar in his or her own name and description.
+(4) An order made by a Family Court Associate or Judge may be signed by a Registrar in his or her own name and description.
 
 (5) *\[Revoked\]*
 
@@ -435,6 +476,8 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 - Rule 12(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 12(2)(a): amended, on 1 July 2005, by [rule 4](../2005/101-family-courts-amendment-rules-2005.md#DLM326610) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 12(2)(b): amended, on 2 May 2024, by [rule 6](../2024/35-family-court-amendment-rules-2024.md#LMS946710) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 12(4): amended, on 2 May 2024, by [rule 6](../2024/35-family-court-amendment-rules-2024.md#LMS946710) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 12(5): revoked, on 23 December 2022, by [rule 5](../2022/344-family-court-amendment-rules-2022.md#LMS795634) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
@@ -461,12 +504,12 @@ SR 1981/261 [r 5(1)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 #### 14 Directions in case of doubt
 
-(1) A person in doubt about any matter of procedure under these rules may make an interlocutory application without notice to the Judge for directions, and the Judge may make a decision and give directions on that matter.
+(1) A person in doubt about any matter of procedure under these rules may make an interlocutory application without notice to the court for directions, and the court may make a decision and give directions on that matter.
 
-(2) If there is a doubt about the application of a rule to any proceedings, the Judge may make a decision and give directions—
+(2) If there is a doubt about the application of a rule to any proceedings, the court may make a decision and give directions—
 
-- (a) on an interlocutory application without notice for the purpose by a person; or
-- (b) on the Judge's own initiative.
+- (a) on an interlocutory application without notice made for the purpose by any person; or
+- (b) on its own initiative.
 
 (3) A step taken in accordance with directions under this rule is in accordance with these rules.
 
@@ -474,32 +517,43 @@ SR 1981/261 [r 5(1)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 SR 1992/109 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 14(1): replaced, on 2 May 2024, by [rule 7](../2024/35-family-court-amendment-rules-2024.md#LMS946711) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 14(2): replaced, on 2 May 2024, by [rule 7](../2024/35-family-court-amendment-rules-2024.md#LMS946711) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 <a id="DLM144165"></a>
 
 #### 15 Matters not expressly provided for in rules
 
-(1) The Judge must deal with any matter not provided for by any enactment (including any of these rules)—
+(1) The court must deal with any matter not provided for by any enactment (including any of these rules)—
 
 - (a) under provisions of these rules dealing with similar matters if that can be done; or
-- (b) in a way decided by the Judge, in the light of the purpose of these rules, if the Judge considers the matter cannot be dealt with under provisions of these rules dealing with similar matters.
+- (b) in a way decided by the court, in the light of the purpose of these rules, if the court considers the matter cannot be dealt with under provisions of these rules dealing with similar matters.
 
 (2) This rule is subject to [rule 13(1)](#DLM144163).
 
 SR 1992/109 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 15(1): replaced, on 2 May 2024, by [rule 8](../2024/35-family-court-amendment-rules-2024.md#LMS946712) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 <a id="DLM144166"></a>
 
-#### 16 Judges may give directions to regulate court's business
+#### 16 Directions to regulate court’s business
 
-(1) The Judge presiding over the court may, at any time, give any directions the Judge thinks proper for regulating the court’s business.
+(1) A Family Court Associate or Judge presiding over the court may, at any time, give any directions that they think proper for regulating the court’s business.
 
 (2) This rule is subject to [rule 13(1)](#DLM144163).
 
-SR 1981/261 [r 5(6)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
-
 <details><summary>Amendment history</summary>
 
-- Rule 16(1): replaced, on 1 July 2019, by [rule 48](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194099) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 16: replaced, on 2 May 2024, by [rule 9](../2024/35-family-court-amendment-rules-2024.md#LMS946714) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -842,23 +896,26 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 (1) A Registrar who considers that the documents to be filed to make an application have been presented for filing in the wrong office of the court may decline to accept them for filing.
 
-(2) An applicant who disagrees with the Registrar about whether the office of the court is the proper office of the court in which to make the application may, by an interlocutory application for the purpose, apply for a direction from a Judge that the applicant is entitled to make the application in that office of the court.
+(2) An applicant who disagrees with the Registrar about whether the office of the court is the proper office of the court in which to make the application may, by an interlocutory application for the purpose, apply for a direction from a Family Court Associate or Judge that the applicant is entitled to make the application in that office of the court.
 
-(3) If an application is filed in the wrong office of the court, a Judge may, on his or her own initiative or an interlocutory application for the purpose, direct that the proceedings—
+(3) If an application is filed in the wrong office of the court, a Family Court Associate or Judge may, on their own initiative or an interlocutory application for the purpose, direct that the proceedings—
 
 - (a) be transferred to the proper office of the court; or
 - (b) may continue in the office of the court in which they have been commenced, in which case no later objection may be taken on the grounds that the proceedings are being conducted in the wrong office of the court.
 
-(4) A direction under subclause (3) may be subject to any terms or conditions the Judge thinks fit.
+(4) A direction under subclause (3) may be subject to any terms or conditions the Family Court Associate or Judge thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Rule 30 heading: amended, on 1 July 2019, by [rule 51(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 30(1): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(2): amended, on 2 May 2024, by [rule 10(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946715) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 30(2): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(3): amended, on 2 May 2024, by [rule 10(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946715) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 30(3): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 30(3)(a): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 30(3)(b): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(4): amended, on 2 May 2024, by [rule 10(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946715) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -873,12 +930,13 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 (1A) An information sheet required to be filed under [rule 20(1)(b)](#DLM144174) that is not on yellow paper is in order and must, when presented for filing, be accepted by a Registrar.
 
-(2) A person who is dissatisfied with a Registrar's decision under subclause (1) may make an interlocutory application without notice to a Judge to have the decision varied or rescinded.
+(2) A person who is dissatisfied with a Registrar's decision under subclause (1) may make an interlocutory application without notice to the court to have the decision varied or rescinded.
 
 <details><summary>Amendment history</summary>
 
 - Rule 31(1A): inserted, on 7 August 2008, by [rule 6](../2008/207-family-courts-amendment-rules-2008.md#DLM1425814) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 31(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 31(2): amended, on 2 May 2024, by [rule 11](../2024/35-family-court-amendment-rules-2024.md#LMS946716) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -909,7 +967,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 (4) Subclauses (2) and (3) do not apply where a Registrar accepts for filing an application on notice for a separation order made under [section 20](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40243) of the Family Proceedings Act 1980 (*see* instead [rules 341](#DLM148282) and [342](#DLM148283)).
 
-(5) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (2)(c)—
+(5) A court may, on its own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (2)(c)—
 
 - (a) not be served on any or all of the persons required or intended to be served with the application; or
 - (b) not be served on any or all of those persons for the time being.
@@ -922,6 +980,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 - Rule 32(2): replaced, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 32(4): replaced, on 1 November 2009, by [rule 5(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 32(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 32(5): amended, on 2 May 2024, by [rule 12](../2024/35-family-court-amendment-rules-2024.md#LMS946717) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 32(6): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -973,7 +1032,13 @@ If an application without notice is made, and an order is made on the applicatio
 
 #### 36 Who must be served with applications on notice
 
-If an application on notice is made, a copy of the documents issued for service under [rule 32(2)(c)](#DLM144194) in relation to the application must be served on each person who will be a party to, or interested in, or likely to be affected by, the proceedings unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
+If an application on notice is made, a copy of the documents issued for service under [rule 32(2)(c)](#DLM144194) in relation to the application must be served on each person who will be a party to, or interested in, or likely to be affected by, the proceedings unless the court or a Registrar directs otherwise on an interlocutory application for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Rule 36: amended, on 2 May 2024, by [rule 13](../2024/35-family-court-amendment-rules-2024.md#LMS946718) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM144701"></a>
 
@@ -1058,12 +1123,13 @@ A notice of defence or notice of intention to appear must be filed and served by
 - (b) if the person resides outside New Zealand, unless the court orders otherwise, within—
   - (i) 30 days if the person is served within the Commonwealth of Australia; or
   - (ii) 50 days if the person is served elsewhere; or
-- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the Judge or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
+- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the court or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
 
 <details><summary>Amendment history</summary>
 
 - Rule 41(b): replaced, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 41(c): inserted, on 7 August 2008, by [rule 7](../2008/207-family-courts-amendment-rules-2008.md#DLM1425815) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 41(c): amended, on 2 May 2024, by [rule 14](../2024/35-family-court-amendment-rules-2024.md#LMS946719) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -1116,19 +1182,19 @@ A notice of defence or notice of intention to appear must be filed and served by
 
 (3) A respondent who has filed an appearance under subclause (1) may apply to the court to dismiss the proceedings on the ground that the court has no jurisdiction to hear and determine them.
 
-(4) On hearing an application under subclause (3), the court,—
+(4) On hearing an application under subclause (3), a Judge,—
 
-- (a) if it is satisfied that it has no jurisdiction to hear and determine the proceedings, must dismiss them; but
-- (b) if it is satisfied that it has jurisdiction to hear and determine the proceedings, must dismiss the application and set aside the appearance.
+- (a) if satisfied that they have no jurisdiction to hear and determine the proceedings, must dismiss them; but
+- (b) if satisfied that they have jurisdiction to hear and determine the proceedings, must dismiss the application and set aside the appearance.
 
 (5) At any time after an appearance has been filed under subclause (1), the applicant may make an interlocutory application to have the court set aside the appearance.
 
-(6) On hearing an application under subclause (5), the court,—
+(6) On hearing an application under subclause (5), a Judge,—
 
-- (a) if it is satisfied that it has jurisdiction to hear and determine the proceedings, must set aside the appearance; but
-- (b) if it is satisfied that it has no jurisdiction to hear and determine the proceedings, must dismiss both the application and the proceedings.
+- (a) if satisfied that they have jurisdiction to hear and determine the proceedings, must set aside the appearance; but
+- (b) if satisfied that they have no jurisdiction to hear and determine the proceedings, must dismiss both the application and the proceedings.
 
-(7) The court, in exercising its powers under this rule, may do so on any terms and conditions that may be just and, in particular, on setting aside the appearance may—
+(7) The Judge, in exercising their powers under this rule, may do so on any terms and conditions that may be just and, in particular, on setting aside the appearance may—
 
 - (a) extend the time within which the respondent may file and serve a notice of defence; and
 - (b) give any directions that may appear necessary regarding any further steps in the proceedings.
@@ -1141,6 +1207,9 @@ SR 1992/109 [r 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 43(4): replaced, on 2 May 2024, by [rule 15(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946720) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 43(6): replaced, on 2 May 2024, by [rule 15(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946720) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 43(7): amended, on 2 May 2024, by [rule 15(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946720) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 43(8): inserted, on 11 October 2013, by [rule 5](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499140) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 43(8): amended, on 1 July 2014, by [rule 6(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095316) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 43(8): amended, on 1 July 2014, by [rule 6(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095316) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
@@ -1197,7 +1266,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) filing and serving on the other party interrogatories, under the provisions of the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM145668):
 - (b) issuing to the other party, under [rule 138](#DLM145669), a notice to admit facts:
 - (c) issuing to the other party, under [rule 139](#DLM145670), a notice requiring the other party to file in court and serve on each person served with the proceedings further particulars:
-- (d) applying to the Judge (*see* [rules 140 to 152](#DLM145672)) for an order for discovery of documents that—
+- (d) applying to the court (*see* [rules 140 to 152](#DLM145672)) for an order for discovery of documents that—
   - (i) are or have been in the possession or power of the other party or of the person who is not a party; and
   - (ii) relate to a matter in question in the proceedings:
 - (e) issuing to the other party, under [rule 153](#DLM145685), a notice to produce documents:
@@ -1211,13 +1280,16 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **notice to admit documents** means a notice requiring the other party to admit, for the purpose of the proceedings only, the authenticity of a document specified in the notice or, by another notice served on the party issuing the first notice, to dispute the authenticity of that document
 
-**notice to admit facts** means a notice requiring the other party to admit, for the purpose of the proceedings only, facts specified in the notice or, unless the Judge orders otherwise on an interlocutory application for the purpose, to pay the cost of proving those facts
+**notice to admit facts** means a notice requiring the other party to admit, for the purpose of the proceedings only, facts specified in the notice or, unless the court orders otherwise on an interlocutory application for the purpose, to pay the cost of proving those facts
 
-**notice to produce documents** means a notice that must be treated as an order of the court and that requires the other party, unless the Judge orders otherwise on an interlocutory application for the purpose, to produce any document or thing specified in the notice for the purpose of evidence at any hearing of the application or before a Judge or other person authorised to take evidence in the proceedings.
+**notice to produce documents** means a notice that must be treated as an order of the court and that requires the other party, unless the court orders otherwise on an interlocutory application for the purpose, to produce any document or thing specified in the notice for the purpose of evidence at any hearing of the application or before a Judge or other person authorised to take evidence in the proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Rule 47(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 47(1)(d): amended, on 2 May 2024, by [rule 16(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946721) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 47(2) **notice to admit facts**: amended, on 2 May 2024, by [rule 16(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946721) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 47(2) **notice to produce documents**: amended, on 2 May 2024, by [rule 16(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946721) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -1227,7 +1299,13 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) Evidence given in support of a party's case at any hearing of an application must be given by affidavit.
 
-(2) Subclause (1) does not apply if the court, on its own initiative or on an interlocutory application for the purpose, directs that some or all of that evidence may be given orally.
+(2) Subclause (1) does not apply if a Judge, on their own initiative or on an interlocutory application for the purpose, directs that some or all of that evidence may be given orally.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48(2): amended, on 2 May 2024, by [rule 17](../2024/35-family-court-amendment-rules-2024.md#LMS946722) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM144726"></a>
 
@@ -1236,9 +1314,15 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 The following rules apply in respect of affidavits:
 
 - (a) [rule 157](#DLM145690) (which relates to orders requiring people who refuse to make affidavits as to facts relevant to proceedings to appear and be examined on oath before the court as to those facts):
-- (b) [rules 158 to 168](#DLM145691) (which set out requirements affidavits must comply with, and permit a Judge to excuse non-compliance with some of those requirements):
+- (b) [rules 158 to 168](#DLM145691) (which set out requirements affidavits must comply with, and permit the court to excuse non-compliance with some of those requirements):
 - (c) [rule 156](#DLM145689) (which prevents affidavits from being used or read in proceedings unless they have been properly taken and filed):
 - (d) [rule 169](#DLM146702) (which relates to cross-examination of a deponent who has sworn an affidavit for an opposite party and, by witness summons, compelling the deponent to attend at any hearing in order to be cross-examined).
+
+<details><summary>Amendment history</summary>
+
+- Rule 49(b): amended, on 2 May 2024, by [rule 18](../2024/35-family-court-amendment-rules-2024.md#LMS946723) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM144727"></a>
 
@@ -1293,32 +1377,34 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 52 Conferences
 
-(1) A party to proceedings or the Judge may (under the following rules or under the provisions of the family law Acts referred to in those rules) ask a Registrar to arrange for the following conferences, chaired by a Judge, to be convened:
+(1) In proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the following conferences may be convened:
 
-- (a) ([rules 292 to 295](#DLM147597)) a [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) mediation conference or judicial conference:
-- (b) *\[Revoked\]*
-- (c) ([rule 413](#DLM150118)) a [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) pre-hearing conference.
+- (a) a mediation conference (*see* [rules 292 to 293](#DLM147597)):
+- (b) a judicial conference (*see* [rules 294 to 295B](#DLM147599)).
 
-(2) The Judge may at any time before or during the hearing of an application, either on his or her own initiative or on an interlocutory application for the purpose by a party, direct a Registrar to arrange for—
+(1A) In proceedings under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), a pre-hearing conference may be convened (*see* [rules 413](#DLM150118) and [414](#DLM150119)).
+
+(2) In any proceedings, the court may at any time before or during the hearing of an application, either on its own initiative or on an interlocutory application for the purpose by a party, direct a Registrar to arrange for—
 
 - (a) a judicial conference to be convened under [rule 174](#DLM146709); or
 - (b) a settlement conference to be convened under [rule 178](#DLM146713).
 
 (2A) A direction may be made under subclause (2)—
 
-- (a) on such terms as the Judge thinks fit; and
+- (a) on such terms as the court thinks fit; and
 - (b) whether or not a conference referred to in subclause (1) has been convened.
 
 (3) Nothing in this rule limits the court's power, on an application under [section 38](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Property (Relationships) Act 1976, to appoint a Registrar of the court, or another person the court thinks fit, to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court.
 
 <details><summary>Amendment history</summary>
 
-- Rule 52(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 52(1)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Rule 52(1)(b): revoked, on 31 March 2014, by [rule 13](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884221) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 52(1): replaced, on 2 May 2024, by [rule 19(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946724) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 52(1A): inserted, on 2 May 2024, by [rule 19(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946724) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 52(2): replaced, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 52(2): amended, on 2 May 2024, by [rule 19(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946724) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 52(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 52(2A)(a): amended, on 2 May 2024, by [rule 19(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946724) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 52(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -1333,11 +1419,11 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM3004205"></a>
 
-#### 52A Judge may require Registrar to fix date and time for hearing of application
+#### 52A Family Court Associate or Judge may require Registrar to fix date and time for hearing of application
 
-(1) A Judge may, at any time on his or her own initiative, direct a Registrar to fix a date and time for the hearing of an application.
+(1) The court may, at any time on its own initiative, direct a Registrar to fix a date and time for the hearing of an application.
 
-(2) After a Judge gives a direction under subclause (1), the Registrar must—
+(2) After the court gives a direction under subclause (1), the Registrar must—
 
 - (a) make inquiries with the parties to obtain an estimate of the duration of the hearing of the application, if an estimate is required; and
 - (b) fix a date and time for the hearing of the application; and
@@ -1348,7 +1434,10 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 52A: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 52A heading: amended, on 2 May 2024, by [rule 20(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946725) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 52A(1): amended, on 2 May 2024, by [rule 20(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946725) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 52A(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 52A(2): amended, on 2 May 2024, by [rule 20(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946725) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -1416,12 +1505,13 @@ After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#
   - (ii) further particulars in compliance with a notice issued under [rule 139](#DLM145670):
 - (c) comply with any direction or order of the court.
 
-(2) No other step in the proceeding may be taken by a party except with the leave of a Judge granted on the application of that party.
+(2) No other step in the proceeding may be taken by a party except with the leave of the court granted on the application of that party.
 
 <details><summary>Amendment history</summary>
 
 - Rule 52D: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 52D(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 52D(2): amended, on 2 May 2024, by [rule 21](../2024/35-family-court-amendment-rules-2024.md#LMS946726) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -1457,11 +1547,11 @@ If the court is required, or considers it necessary or desirable, to ascertain t
 
 #### 55 Procedure if some or all parties do not appear
 
-(1) If no party appears, the court may dismiss the application.
+(1) If no party appears, the Judge may dismiss the application.
 
 (2) If the applicant appears but no other party appears, the applicant may proceed to establish the grounds on which he or she claims to be entitled to the order or declaration sought.
 
-(3) If the applicant does not appear but another party appears and opposes the application, the court may—
+(3) If the applicant does not appear but another party appears and opposes the application, the Judge may—
 
 - (a) adjourn the hearing; or
 - (b) dismiss the application.
@@ -1472,6 +1562,8 @@ SR 1992/109 [rr 485–487](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <details><summary>Amendment history</summary>
 
+- Rule 55(1): amended, on 2 May 2024, by [rule 22](../2024/35-family-court-amendment-rules-2024.md#LMS946727) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 55(3): amended, on 2 May 2024, by [rule 22](../2024/35-family-court-amendment-rules-2024.md#LMS946727) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 55(4): inserted, on 3 August 2009, by [rule 5](../2009/185-family-courts-amendment-rules-2009.md#DLM2167022) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -1480,27 +1572,36 @@ SR 1992/109 [rr 485–487](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 56 Judgment following non-appearance may be set aside
 
-A judgment given where a party does not appear at the hearing may be set aside or varied by the court on any terms it considers just if it appears to the court that there has been, or that there may have been, a miscarriage of justice.
+A judgment given where a party does not appear at the hearing may be set aside or varied by the Judge on any terms they consider just if it appears to the Judge that there has been, or that there may have been, a miscarriage of justice.
 
 SR 1992/109 [r 488](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 56: amended, on 2 May 2024, by [rule 23](../2024/35-family-court-amendment-rules-2024.md#LMS946728) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM144737"></a>
 
 #### 57 Procedure if all parties appear
 
-(1) If all parties appear at the hearing, the applicant must state his or her case and give evidence in support unless the court directs another party to do so.
+(1) If all parties appear at the hearing, the applicant must state his or her case and give evidence in support unless the Judge directs another party to do so.
 
-(2) When that party finishes stating his or her case and giving evidence in support, the other parties must state their cases and give evidence in support in a sequence directed by the court.
+(2) When that party finishes stating his or her case and giving evidence in support, the other parties must state their cases and give evidence in support in a sequence directed by the Judge.
 
 (2A) Subclause (2) does not apply to a person to whom [rule 42](#DLM144709) applies.
 
-(3) When all parties have stated their cases and given evidence in support, the parties may address the court on the application generally in reverse sequence to that in which they stated their cases unless the court directs another sequence.
+(3) When all parties have stated their cases and given evidence in support, the parties may address the court on the application generally in reverse sequence to that in which they stated their cases unless the Judge directs another sequence.
 
 SR 1992/109 [r 489](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 57(1): amended, on 2 May 2024, by [rule 24(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946729) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 57(2): amended, on 2 May 2024, by [rule 24(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946729) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 57(2A): inserted, on 3 August 2009, by [rule 6](../2009/185-family-courts-amendment-rules-2009.md#DLM2167023) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 57(3): amended, on 2 May 2024, by [rule 24(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946729) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -1508,9 +1609,9 @@ SR 1992/109 [r 489](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM144739"></a>
 
-#### 58 What court may do at end of hearing
+#### 58 What Judge may do at end of hearing
 
-(1) At the end of a hearing of an application, the court may—
+(1) At the end of a hearing of an application, the Judge may—
 
 - (a) adjourn the proceedings:
 - (b) stay or dismiss the application:
@@ -1518,9 +1619,17 @@ SR 1992/109 [r 489](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (d) make 1 or more interim orders or interlocutory orders:
 - (e) make, or defer until some fixed or indefinite later time the making of, 1 or more orders on the application.
 
-(2) Subclause (1) does not limit or affect any power or duty of the court under these rules or any other enactment or rule of law.
+(2) Subclause (1) does not limit or affect any power or duty of the Judge under these rules or any other enactment or rule of law.
 
 (3) [Rules 196 to 206](#DLM146741) apply in respect of judgments and orders.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58 heading: amended, on 2 May 2024, by [rule 25(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946730) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 58(1): amended, on 2 May 2024, by [rule 25(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946730) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 58(2): amended, on 2 May 2024, by [rule 25(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946730) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Rehearings
 
@@ -1531,8 +1640,14 @@ SR 1992/109 [r 489](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 Under [rules 209 to 213](#DLM146763),—
 
 - (a) a party to proceedings may apply for a rehearing of all or any part of an application on the grounds that there has been a miscarriage of justice in the proceedings:
-- (b) the court may consider the application for a rehearing and order that the application, or part of it, be reheard:
+- (b) a Judge may consider the application for a rehearing and order that the application, or part of it, be reheard:
 - (c) a rehearing of the application, or part of it, may be conducted.
+
+<details><summary>Amendment history</summary>
+
+- Rule 59(b): amended, on 2 May 2024, by [rule 26](../2024/35-family-court-amendment-rules-2024.md#LMS946731) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Rights of appeal to High Court
 
@@ -2581,12 +2696,19 @@ SR 1992/109 [rr 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) the Act or these rules provide otherwise; or
 - (b) the court in a particular case directs otherwise.
 
-(2) If an application is made for an order or direction relative to the service of an application on a respondent, the court or Judge or Registrar hearing the application for the order or direction—
+(2) If an application is made for an order or direction relative to the service of an application on a respondent, the court or Registrar hearing the application for the order or direction—
 
 - (a) may require any further information or matter to be stated in the notice to the respondent; and
-- (b) may impose any conditions that seem proper to the court or Judge or Registrar in the circumstances of the particular case.
+- (b) may impose any conditions that seem proper to the court or Registrar in the circumstances of the particular case.
 
 SR 1981/261 [r 12](../1981/261-family-proceedings-rules-1981.md#DLM76045); SR 1992/58 [r 10](../1992/58-child-support-rules-1992.md#DLM153233)
+
+<details><summary>Amendment history</summary>
+
+- Rule 99(2): amended, on 2 May 2024, by [rule 27](../2024/35-family-court-amendment-rules-2024.md#LMS946732) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 99(2)(b): amended, on 2 May 2024, by [rule 27](../2024/35-family-court-amendment-rules-2024.md#LMS946732) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM144798"></a>
 
@@ -2617,7 +2739,7 @@ Unless an Act or these rules provide otherwise, a Registrar who is required to g
 - (c) any order or declaration or direction given or made under a family law Act or these rules (for example, an order made on an interlocutory application) (*see* [rule 206](#DLM146755)):
 - (d) any judgment (as defined in [rule 196](#DLM146741)) given under a family law Act or these rules:
 - (e) any notice required to be served under a family law Act or these rules:
-- (f) any other document required to be served under a family law Act or these rules, or that the Judge directs must be served.
+- (f) any other document required to be served under a family law Act or these rules, or that the court directs must be served.
 
 (2) A Registrar may serve, or cause to be served, any other document he or she considers should be served.
 
@@ -2629,6 +2751,7 @@ SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 
 - Rule 101(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 101(1)(a): amended, on 31 March 2014, by [rule 24](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884234) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 101(1)(f): amended, on 2 May 2024, by [rule 28](../2024/35-family-court-amendment-rules-2024.md#LMS946733) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 101(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 101(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -2978,9 +3101,9 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (d) the address by which the party’s lawyer will accept service that is given under [rule 82(1A)](#DLM144775); or
 - (e) the address referred to in [rule 121](#DLM145637) (address for service if lawyer no longer acting for party), if that rule applies to the party; or
 - (f) the address given by the party under [rule 122](#DLM145639) (service under agreement); or
-- (g) the address that a Judge or Registrar directs is the party's address for service under subclause (2).
+- (g) the address that the court or a Registrar directs is the party's address for service under subclause (2).
 
-(2) If a party has no address for service, the Judge or Registrar may direct that a particular address is the party's address for service.
+(2) If a party has no address for service, the court or a Registrar may direct that a particular address is the party's address for service.
 
 (3) Any other person who is given or served with a document in the proceedings must give an address for service, in accordance with [rule 82](#DLM144775), on any front page required by [rule 72](#DLM144760) to be with the first document filed by, or on behalf of, the person in the proceedings.
 
@@ -2988,6 +3111,8 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - Rule 116(1)(a): replaced, on 31 March 2014, by [rule 25](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884235) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 116(1)(d): replaced, on 1 September 2017, by [rule 10](../2017/189-family-court-amendment-rules-2017.md#DLM7377215) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 116(1)(g): amended, on 2 May 2024, by [rule 29(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946734) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 116(2): amended, on 2 May 2024, by [rule 29(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946734) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -3223,7 +3348,7 @@ SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) prompt service of the document cannot be effected; or
   - (ii) the document has come to the knowledge of the person to be served.
 
-(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c),—
+(2) In response to the application, the court may, if satisfied of the matters specified in subclause (1)(a) to (c),—
 
 - (a) make an order dispensing altogether with the service required; or
 - (b) make an order for substituted service in [form G 9](#DLM2512087) that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement in [form G 10](#DLM2512088), or by some other means).
@@ -3240,6 +3365,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 126(2): replaced, on 1 September 2017, by [rule 15](../2017/189-family-court-amendment-rules-2017.md#DLM7377221) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 126(2): amended, on 2 May 2024, by [rule 30](../2024/35-family-court-amendment-rules-2024.md#LMS946735) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 126(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -3449,26 +3575,26 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 (2) An order reducing the time may be made by—
 
-- (a) a Judge on such terms and conditions (if any) the Judge thinks fit if—
+- (a) the court on such terms and conditions (if any) it thinks fit if—
   - (i) each person or party affected consents; or
-  - (ii) whether or not an interlocutory application for the purpose is filed, the Judge considers it appropriate in the circumstances to avoid undue hardship or a risk of harm to any person; or
+  - (ii) whether or not an interlocutory application for the purpose is filed, the court considers it appropriate in the circumstances to avoid undue hardship or a risk of harm to any person; or
 - (b) a Registrar on such terms and conditions (if any) the Registrar thinks fit if—
   - (i) each person or party affected consents; or
   - (ii) an interlocutory application for the purpose is filed and the Registrar considers it appropriate in the circumstances to avoid undue hardship or a risk of harm to any person.
 
 (3) An order extending the time may be made before or after the time has expired by—
 
-- (a) a Judge on such terms and conditions (if any) the Judge thinks fit if—
+- (a) the court on such terms and conditions (if any) it thinks fit if—
   - (i) each person or party affected consents; or
-  - (ii) whether or not an interlocutory application for the purpose is filed, the Judge is satisfied that it is in the interests of justice to make the order; or
+  - (ii) whether or not an interlocutory application for the purpose is filed, the court is satisfied that it is in the interests of justice to make the order; or
 - (b) a Registrar on such terms and conditions (if any) the Registrar thinks fit if—
   - (i) each person or party affected consents; or
   - (ii) an interlocutory application for the purpose is filed and the Registrar is satisfied that it is in the interests of justice to make the order.
 
-(4) An order varying an order made under subclause (2) or (3) may be made by a Judge or Registrar on such terms and conditions (if any) the Judge or Registrar thinks fit if—
+(4) An order varying an order made under subclause (2) or (3) may be made by the court or a Registrar on such terms and conditions (if any) the court or Registrar thinks fit if—
 
 - (a) each person or party affected consents; or
-- (b) an interlocutory application for the purpose is filed (whether before or after the time has expired) and the Judge or Registrar considers it appropriate in the circumstances.
+- (b) an interlocutory application for the purpose is filed (whether before or after the time has expired) and the court or Registrar considers it appropriate in the circumstances.
 
 (5) An interlocutory application filed under this rule may be made without notice.
 
@@ -3479,8 +3605,10 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 132(2): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(2)(a): replaced, on 2 May 2024, by [rule 31(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946736) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 132(3): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
-- Rule 132(4): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
+- Rule 132(3)(a): replaced, on 2 May 2024, by [rule 31(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946736) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 132(4): replaced, on 2 May 2024, by [rule 31(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946736) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 132(5): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 - Rule 132(6): replaced, on 22 November 2010, by [rule 4](../2010/368-family-courts-amendment-rules-no-3-2010.md#DLM3298507) of the Family Courts Amendment Rules (No 3) 2010 (SR 2010/368).
 
@@ -3637,9 +3765,9 @@ SR 1992/109 [r 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A notice given under subclause (1) may require only further particulars that are specified in the notice and that are sufficient to ensure that the court and the party giving the notice are fully and fairly informed of the matters relied on by the party given the notice.
 
-(3) Whether or not a notice has been given under subclause (1), a Judge may, at any time, order a party to file and serve—
+(3) Whether or not a notice has been given under subclause (1), the court may, at any time, order a party to file and serve—
 
-- (a) a statement of any particulars that may be necessary to ensure that the Judge hearing the proceedings and the parties to the proceedings are fully and fairly informed of the matters relied on by the party who is the subject of the order:
+- (a) a statement of any particulars that may be necessary to ensure that the court hearing the proceedings and the parties to the proceedings are fully and fairly informed of the matters relied on by the party who is the subject of the order:
 - (b) if the proceedings include an application for maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), an affidavit in [form FP 18](#DLM2512617) (affidavit of financial means and their sources):
 - (c) if the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), an affidavit in [form CS 28](#DLM2512543) (affidavit of financial means and their sources).
 
@@ -3657,6 +3785,8 @@ SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
 
 <details><summary>Amendment history</summary>
 
+- Rule 139(3): amended, on 2 May 2024, by [rule 32(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946737) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 139(3)(a): amended, on 2 May 2024, by [rule 32(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946737) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 139(5)(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
@@ -3915,7 +4045,7 @@ SR 1992/109 [r 336(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob
 (1) A party may serve a notice on another party requiring the other party to produce a document or thing—
 
 - (a) for the purpose of evidence at any hearing in the proceedings; or
-- (b) before a Judge, officer, examiner, or other person authorised to take evidence in the proceedings.
+- (b) before a Family Court Associate, Judge, officer, examiner, or other person authorised to take evidence in the proceedings.
 
 (2) If the document or thing is in the possession, custody, or power of a party to whom a notice to produce is served, the party must, unless the court orders otherwise, produce the document or thing in accordance with the notice.
 
@@ -3925,6 +4055,12 @@ SR 1992/109 [r 336(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob
 - (b) does not need to be accompanied by a summons of production.
 
 SR 1992/109 [r 337](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 153(1)(b): amended, on 2 May 2024, by [rule 33](../2024/35-family-court-amendment-rules-2024.md#LMS946738) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM145686"></a>
 
@@ -4090,7 +4226,7 @@ SR 1992/109 [r 512](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) However, an affidavit filed under subclause (2) may only be read and used in proceedings if—
 
-- (a) a Judge is satisfied as to either of the matters in subclause (2)(a); and
+- (a) the court is satisfied as to either of the matters in subclause (2)(a); and
 - (b) the affidavit includes a statement referred to in subclause (2)(b).
 
 (4) If the deponent is represented by a lawyer, the lawyer must, when filing the affidavit, file a memorandum—
@@ -4109,6 +4245,7 @@ SR 1992/109 [r 512](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 162A: inserted, on 5 June 2020, by [rule 9](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349061) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 162A(3)(a): amended, on 2 May 2024, by [rule 34](../2024/35-family-court-amendment-rules-2024.md#LMS946739) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4237,7 +4374,7 @@ SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) *\[Revoked\]*
 
-(3) The fact that an examination is pending under [DCRs 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) or [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575), as applied to proceedings in the court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
+(3) The fact that an examination is pending under [DCRs 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) or [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575), as applied to proceedings in the court, does not suspend or prevent the exercise by the court or a Registrar of a power or jurisdiction that the court or Registrar would otherwise possess in respect of the application.
 
 SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
@@ -4247,6 +4384,7 @@ SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Rule 171(1): replaced, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 171(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 171(2): revoked, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(3): amended, on 2 May 2024, by [rule 35](../2024/35-family-court-amendment-rules-2024.md#LMS946740) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 171(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 171(3): amended, on 1 July 2014, by [rule 16(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
@@ -4383,13 +4521,13 @@ A certificate under [section 161](../../../act/public/2006/69-evidence-act-2006.
 
 <a id="DLM146709"></a>
 
-#### 174 Judge may direct that judicial conference be held
+#### 174 Judicial conference: direction to convene
 
-To ensure that an application is determined as fairly, inexpensively, simply, and speedily as is consistent with justice, a Judge may direct that a judicial conference be held.
+To ensure that an application is determined as fairly, inexpensively, simply, and speedily as is consistent with justice, the court may direct that a judicial conference be held.
 
 <details><summary>Amendment history</summary>
 
-- Rule 174: replaced, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 174: replaced, on 2 May 2024, by [rule 36](../2024/35-family-court-amendment-rules-2024.md#LMS946742) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4397,9 +4535,11 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 #### 175 Judicial conference: nature and purpose
 
-(1) Every judicial conference is presided over by a Judge.
+(1) A judicial conference is presided over by a Family Court Associate or Judge (the **presiding officer**).
 
-(2) The purpose of a judicial conference is to enable a Judge to make any orders and give any directions that the Judge considers—
+(1A) However, only a Judge may preside over a judicial conference convened in proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+(2) The purpose of a judicial conference is to enable the presiding officer to make orders and give directions that the presiding officer considers—
 
 - (a) are consistent with the purpose and spirit of the family law Act under which the proceedings arise; and
 - (b) are necessary to ensure that an application is determined as fairly, inexpensively, simply, and speedily as is consistent with justice.
@@ -4407,6 +4547,9 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 <details><summary>Amendment history</summary>
 
 - Rule 175: replaced, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175(1): replaced, on 2 May 2024, by [rule 37(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946744) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 175(1A): inserted, on 2 May 2024, by [rule 37(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946744) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 175(2): amended, on 2 May 2024, by [rule 37(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946744) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4414,13 +4557,14 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 #### 175A Judicial conference: how convened
 
-(1) A Registrar must convene a judicial conference if directed to do so by a Judge under [rule 52(2)(a)](#DLM144729).
+(1) A Registrar must convene a judicial conference if directed to do so under [rule 52(2)(a)](#DLM144729).
 
 (2) A Registrar may convene a judicial conference on his or her own initiative at any time before the hearing of an application if he or she considers it in the best interests of 1 or more of the parties to do so.
 
 <details><summary>Amendment history</summary>
 
 - Rule 175A: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175A(1): amended, on 2 May 2024, by [rule 38](../2024/35-family-court-amendment-rules-2024.md#LMS946745) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4450,11 +4594,11 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 #### 175C Judicial conference: adjournment
 
-The Judge presiding over a judicial conference may adjourn the judicial conference at any time and to any place.
+The presiding officer may from time to time adjourn the judicial conference to another time and place.
 
 <details><summary>Amendment history</summary>
 
-- Rule 175C: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175C: replaced, on 2 May 2024, by [rule 39](../2024/35-family-court-amendment-rules-2024.md#LMS946747) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4462,12 +4606,12 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 
 #### 175D Judicial conference: orders and directions pending determination of application
 
-(1) At a judicial conference, the presiding Judge may, pending determination of an application, make any orders and directions that the Judge is empowered to make by—
+(1) At a judicial conference, the presiding officer may, pending determination of an application, make any orders and directions that the presiding officer is authorised to make by—
 
 - (a) the family law Act under which the proceedings arise; and
 - (b) these rules.
 
-(2) Without limiting the generality of subclause (1), the Judge may do any of the following:
+(2) Without limiting the generality of subclause (1), the presiding officer may do any of the following:
 
 - (a) settle the issues to be determined at the hearing:
 - (b) direct that a person be joined as a party to the application, or that the name of a party be joined or struck out:
@@ -4485,13 +4629,19 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 - (n) if the proceedings relate to or include an application under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944),—
   - (i) appoint a person under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of that Act to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court; or
   - (ii) make an order or issue a warrant or summons authorised by any of [rules 397 to 402](#DLM150100):
-- (o) give any consequential directions the Judge considers necessary.
+- (o) give any consequential directions the presiding officer considers necessary.
+
+(3) An order under subclause (2)(j) may only be made by a Family Court Associate presiding over a judicial conference if the Act under which the application is brought authorises a Family Court Associate to make an order of that kind.
 
 <details><summary>Amendment history</summary>
 
 - Rule 175D: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175D(1): replaced, on 2 May 2024, by [rule 40(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946748) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 175D(2): amended, on 2 May 2024, by [rule 40(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946748) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 175D(2)(l): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 175D(2)(l): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 175D(2)(o): amended, on 2 May 2024, by [rule 40(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946748) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 175D(3): inserted, on 2 May 2024, by [rule 40(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946748) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4508,11 +4658,12 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
   - (ii) at any time before the judicial conference; and
 - (d) does not attend, or is not represented by his or her lawyer, at the judicial conference.
 
-(2) At the judicial conference, the presiding Judge may proceed in accordance with [rule 55(2)](#DLM144735), to hear the application. The judicial conference is then to be treated as the hearing of the application.
+(2) At the judicial conference, the presiding officer, if a Judge, may proceed in accordance with [rule 55(2)](#DLM144735), to hear the application. The judicial conference is then to be treated as the hearing of the application.
 
 <details><summary>Amendment history</summary>
 
 - Rule 175E: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175E(2): amended, on 2 May 2024, by [rule 41](../2024/35-family-court-amendment-rules-2024.md#LMS946749) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4520,16 +4671,26 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 
 #### 176 Non-compliance with orders or directions
 
-(1) If the applicant fails to comply with an order made, or a direction given, by the Judge under [rule 175](#DLM146710), the court may order—
+(1) If the applicant fails to comply with an order made, or a direction given, by the presiding officer under [rule 175D](#DLM2524740), the court may order—
 
 - (a) that the applicant may take no further step until the order or direction is complied with; or
 - (b) that the proceedings be dismissed.
 
-(2) If the respondent fails to comply with an order made, or a direction given, by the Judge under [rule 175](#DLM146710), the court may order that the respondent be allowed to appear at the hearing and defend the application only on terms that the court directs.
+(2) If the respondent fails to comply with an order made, or a direction given, by the presiding officer under [rule 175D](#DLM2524740), the court may order that the respondent be allowed to appear at the hearing and defend the application only on terms that the presiding officer directs.
 
-(3) A failure by a party to comply with an order made, or a direction given, by a Judge under [rule 175](#DLM146710) may be taken into account by the court in making an order as to costs.
+(3) A failure by a party to comply with an order made, or a direction given, by a presiding officer under [rule 175D](#DLM2524740) may be taken into account by the court in making an order as to costs.
 
 SR 1996/148 [r 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 176(1): amended, on 2 May 2024, by [rule 42(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946750) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 176(1): amended, on 2 May 2024, by [rule 42(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946750) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 176(2): replaced, on 2 May 2024, by [rule 42(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946750) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 176(3): amended, on 2 May 2024, by [rule 42(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946750) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 176(3): amended, on 2 May 2024, by [rule 42(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946750) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM146712"></a>
 
@@ -4545,12 +4706,12 @@ SR 1992/109 [r 436](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) The purpose of a settlement conference is to settle the issues in dispute between the parties.
 
-(2) A Registrar must convene a settlement conference if directed to do so by a Judge under [rule 52(2)(b)](#DLM144729) and, in accordance with the direction, require any of the following persons to attend:
+(2) A Registrar must convene a settlement conference if directed to do so under [rule 52(2)(b)](#DLM144729) and, in accordance with the direction, require any of the following persons to attend:
 
 - (a) the parties to the application:
 - (b) the lawyers representing the parties to the application.
 
-(3) The Judge presiding over a settlement conference may adjourn a settlement conference at any time and to any place.
+(3) The Family Court Associate or Judge presiding over a settlement conference (the **presiding officer**) may from time to time adjourn the conference to another time and place.
 
 (4) Except as provided in [rule 179(3)(b)](#DLM146714), no evidence of any of the following is admissible in the court, or before any person acting judicially:
 
@@ -4563,6 +4724,8 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - Rule 178(1): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 178(2): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 178(2): amended, on 2 May 2024, by [rule 43(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946752) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 178(3): replaced, on 2 May 2024, by [rule 43(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946752) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 178(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -4571,9 +4734,11 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 179 Consent order may be made at settlement conference
 
-(1) The Judge presiding over a settlement conference may, with the consent of the parties, make an order settling some or all of the issues in dispute in the proceedings.
+(1) A Judge presiding over a settlement conference may, with the consent of the parties, make an order settling some or all of the issues in dispute in the proceedings.
 
-(2) However, a Judge may not make a consent order if a party to the proposed settlement does not have a lawyer acting for the party unless—
+(1A) A Family Court Associate presiding over a settlement conference may make an order settling some or all of the issues in dispute in the proceedings if the Family Court Associate is authorised to make an order of that kind by the Act under which the proceedings are brought.
+
+(2) However, a Judge or a Family Court Associate may not make a consent order if a party to the proposed settlement does not have a lawyer acting for the party unless—
 
 - (a) the settlement conference has been adjourned to give the party a chance to take legal advice; or
 - (b) the party makes an express statement to the effect that he or she does not wish the settlement conference to be adjourned to provide him or her with the chance to take legal advice.
@@ -4585,17 +4750,25 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 SR 1992/109 [r 438(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 179(1): amended, on 2 May 2024, by [rule 44(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946753) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 179(1A): inserted, on 2 May 2024, by [rule 44(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946753) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 179(2): amended, on 2 May 2024, by [rule 44(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946753) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 <a id="DLM3004225"></a>
 
 #### 179A Settlement conference becomes judicial conference if issues in dispute cannot be settled
 
-(1) If the Judge presiding over a settlement conference is satisfied that the issues in dispute between the parties or intended parties cannot be settled, the Judge must, as soon as practicable, indicate to the persons attending the conference that he or she has formed that view.
+(1) If the presiding officer is satisfied that the issues in dispute between the parties or intended parties cannot be settled, the presiding officer must, as soon as practicable, indicate to the persons attending the settlement conference that they have formed that view.
 
-(2) When an indication has been given under subclause (1), the settlement conference becomes a judicial conference and the Judge may make any orders and directions that a Judge may make under [rule 175D](#DLM2524740).
+(2) When an indication has been given under subclause (1), the settlement conference becomes a judicial conference and the presiding officer may make any orders and directions that the presiding officer may make under [rule 175D](#DLM2524740).
 
 <details><summary>Amendment history</summary>
 
-- Rule 179A: inserted, on 27 May 2010, by [rule 8](../2010/97-family-courts-amendment-rules-2010.md#DLM2912055) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 179A: replaced, on 2 May 2024, by [rule 45](../2024/35-family-court-amendment-rules-2024.md#LMS946755) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4623,20 +4796,27 @@ SR 1992/109 [r 438](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM146719"></a>
 
-#### 181 Further powers of Judge to ensure proceedings dealt with speedily
+#### 181 Further powers of court to ensure proceedings dealt with speedily
 
 (1) To ensure proceedings are dealt with speedily, the court may do any of the following:
 
 - (a) deal with an application or hold a conference by way of a telephone conference link-up, at the expense of 1 or more of the parties:
 - (b) if facilities are available, and subject to a direction as to costs, deal with an application or hold a conference by way of video conference link-up:
 - (c) deal with an application by way of email, fax, or courier post at the expense of 1 or more of the parties:
-- (d) subject to a direction as to costs, make use in the proceedings of video tape, film projection, computers, and other equipment to the extent the Judge considers appropriate:
+- (d) subject to a direction as to costs, make use in the proceedings of video tape, film projection, computers, and other equipment to the extent the court considers appropriate:
 - (e) subject to a direction as to costs, make arrangements for the speedy and effective recording of evidence:
 - (f) appoint a person authorised by law to administer an oath to a witness giving evidence in any way envisaged by this rule.
 
 (2) This rule does not limit [rule 173](#DLM146707).
 
 SR 1989/295 [r 28](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132434)
+
+<details><summary>Amendment history</summary>
+
+- Rule 181 heading: amended, on 2 May 2024, by [rule 46(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946756) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 181(1)(d): amended, on 2 May 2024, by [rule 46(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946756) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Interlocutory injunctions
 
@@ -4844,13 +5024,20 @@ SR 1992/109 [r 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 194 Stay or dismissal
 
-The court may order that proceedings be stayed or dismissed, either generally or in relation to a particular application by which an order or declaration is sought, if the court considers, in relation to the proceedings or to the application, that—
+A Judge may order that proceedings be stayed or dismissed, either generally or in relation to a particular application by which an order or declaration is sought, if the Judge considers, in relation to the proceedings or to the application, that—
 
 - (a) there is no reasonable basis for the proceedings or application; or
 - (b) the proceedings are frivolous or vexatious; or
 - (c) the proceedings are an abuse of the court's process.
 
 SR 1992/109 [r 481](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 194: amended, on 2 May 2024, by [rule 47(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946757) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 194: amended, on 2 May 2024, by [rule 47(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946757) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM146739"></a>
 
@@ -4861,9 +5048,15 @@ SR 1992/109 [r 481](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) all or part of an applicant's proceedings, if the applicant has failed to prosecute the proceedings or part of them:
 - (b) all or part of a respondent's defence, if the respondent has failed to prosecute the defence or part of it.
 
-(2) On an application under subclause (1), the court may make any order it considers just.
+(2) On an application under subclause (1), a Judge may make any order they consider just.
 
 SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 195(2): replaced, on 2 May 2024, by [rule 48](../2024/35-family-court-amendment-rules-2024.md#LMS946758) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Discontinuance
 
@@ -4886,12 +5079,12 @@ SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) An interlocutory application made under subclause (1) must be determined by—
 
-- (a) a Registrar, if the Registrar has power to hear and determine the applicant's substantive application; or
+- (a) a Family Court Associate or Registrar, if the Family Court Associate or Registrar has power to hear and determine the applicant’s substantive application; or
 - (b) a Judge, in any other case.
 
-(3) Before determining an interlocutory application made under subclause (1), the Registrar or the Judge may, under [rule 224](#DLM146796), direct the applicant to file an affidavit in support.
+(3) Before determining an interlocutory application made under subclause (1), the Family Court Associate, Registrar, or Judge may, under [rule 224](#DLM146796), direct the applicant to file an affidavit in support.
 
-(4) When determining an interlocutory application made under subclause (1), the Registrar or Judge may—
+(4) When determining an interlocutory application made under subclause (1), the Family Court Associate, Registrar, or Judge may—
 
 - (a) make a discontinuance order on the interlocutory application discontinuing the applicant's substantive application against 1 or more specified respondents; or
 - (b) dismiss the interlocutory application.
@@ -4906,6 +5099,9 @@ SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 195A: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 195A(2)(a): replaced, on 2 May 2024, by [rule 49(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946759) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 195A(3): amended, on 2 May 2024, by [rule 49(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946759) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 195A(4): amended, on 2 May 2024, by [rule 49(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946759) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 195A(5)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -4921,13 +5117,15 @@ SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) within 21 working days after the date on which the discontinuance order was made under [rule 195A](#DLM5973482); or
 - (b) within such further time as the court, on application, allows.
 
-(3) Before hearing and determining an interlocutory application made under subclause (1), the Judge may, under [rule 224](#DLM146796), direct the respondent making the interlocutory application to file an affidavit in support.
+(3) Before hearing and determining an interlocutory application made under subclause (1), the Judge (or Family Court Associate if the discontinuance order was made by the Registrar) may, under [rule 224](#DLM146796), direct the respondent making the interlocutory application to file an affidavit in support.
 
-(4) On the hearing of an interlocutory application made under subclause (1), the Judge may make an order setting the discontinuance aside if the Judge is satisfied that in all the circumstances it is appropriate to do so.
+(4) On the hearing of an interlocutory application made under subclause (1), a Family Court Associate or Judge may make an order setting the discontinuance aside if they are satisfied that in all the circumstances it is appropriate to do so.
 
 <details><summary>Amendment history</summary>
 
 - Rule 195B: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 195B(3): amended, on 2 May 2024, by [rule 50(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946760) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 195B(4): replaced, on 2 May 2024, by [rule 50(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946760) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4946,47 +5144,62 @@ In these rules, unless the context otherwise requires,—
 
 **reasons for judgment** means—
 
-- (a) the written reasons given by the Judge for his or her decision; or
-- (b) if the Judge gives reasons orally, a proper report, approved by the Judge, of the oral statement made by him or her of the reasons for his or her decision.
+- (a) the written reasons given by the Family Court Associate or Judge for their decision; or
+- (b) if a Family Court Associate or Judge gives reasons orally, a proper report, approved by the Family Court Associate or Judge, of the oral statement made by them of the reasons for their decision.
 
 SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 196 **reasons for judgment**: replaced, on 2 May 2024, by [rule 51](../2024/35-family-court-amendment-rules-2024.md#LMS946764) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM146746"></a>
 
 #### 197 Time and mode of giving judgment
 
-(1) A Judge may give a judgment orally or in writing.
+(1) A Family Court Associate or Judge may give a judgment orally or in writing.
 
-(2) Except in the case of a judgment on an application without notice, a Judge may give a judgment orally only if the affected parties or their lawyers have been given a reasonable opportunity to—
+(2) Except in the case of a judgment on an application without notice, a Family Court Associate or Judge may give a judgment orally only if the affected parties or their lawyers have been given a reasonable opportunity to—
 
 - (a) be present when the judgment is given; or
-- (b) hear the Judge give the judgment, for example, by telephone, telephone conference call, or video link.
+- (b) hear the Family Court Associate or Judge give the judgment, for example, by telephone, telephone conference call, or video link.
 
-(3) A judgment is given orally when the Judge pronounces it, with or without reasons.
+(3) A judgment is given orally when the Family Court Associate or Judge pronounces it, with or without reasons.
 
 (4) A written judgment is given when the judgment—
 
 - (a) is—
-  - (i) signed by the Judge (or by a Registrar, in accordance with [rule 12(4)](#DLM144160)); or
-  - (ii) authenticated by the Judge in accordance with [rule 206A](#DLM7436478); and
+  - (i) signed by the Family Court Associate or Judge (or by a Registrar, in accordance with [rule 12(4)](#DLM144160)); or
+  - (ii) authenticated by the Family Court Associate or Judge in accordance with [rule 206A](#DLM7436478); and
 - (b) is endorsed with the date and time that purport to be the date on which and the time at which—
-  - (i) the Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
-  - (ii) the Judge authenticated the judgment in accordance with paragraph (a)(ii).
+  - (i) the Family Court Associate or Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
+  - (ii) the Family Court Associate or Judge authenticated the judgment in accordance with paragraph (a)(ii).
 
 (4A) *\[Revoked\]*
 
 (5) The date and time referred to in subclause (4)(b) are deemed to be the date on which and the time at which the judgment is given.
 
-(6) A judgment, whether given orally or in writing, may be recalled by the Judge at any time before a formal record of it has been drawn up and sealed.
+(6) A judgment, whether given orally or in writing, may be recalled by the Family Court Associate or Judge at any time before a formal record of it has been drawn up and sealed.
 
 SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 197(1): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 197(2): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 197(2)(b): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 197(3): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4): replaced, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 197(4)(a)(i): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4)(a)(i): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 197(4)(a)(ii): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4)(a)(ii): amended, on 29 October 2019, by [rule 4](../2019/230-family-court-amendment-rules-2019.md#LMS255128) of the Family Court Amendment Rules 2019 (LI 2019/230).
+- Rule 197(4)(b)(i): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 197(4)(b)(ii): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 197(4A): revoked, on 1 September 2017, by [rule 19](../2017/189-family-court-amendment-rules-2017.md#DLM7377225) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 197(6): amended, on 2 May 2024, by [rule 52](../2024/35-family-court-amendment-rules-2024.md#LMS946765) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -4998,7 +5211,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A judgment may be sealed—
 
-- (a) in accordance with a direction given by the Judge relating to the sealing of the judgment; or
+- (a) in accordance with a direction given by the court relating to the sealing of the judgment; or
 - (b) if no direction is given, at any time after the judgment has been given.
 
 (3) A sealed judgment must state—
@@ -5013,6 +5226,7 @@ SR 1992/109 [rr 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 198(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 198(2)(a): amended, on 2 May 2024, by [rule 53](../2024/35-family-court-amendment-rules-2024.md#LMS946766) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 198(4): revoked, on 23 December 2022, by [rule 12](../2022/344-family-court-amendment-rules-2022.md#LMS795645) of the Family Court Amendment Rules 2022 (SL 2022/344).
 
 </details>
@@ -5029,12 +5243,13 @@ Unless the court directs otherwise, it is not necessary under [rule 198](#DLM146
 - (d) an order giving leave to commence proceedings:
 - (e) an order giving directions for the service of any documents relating to an application, unless service is directed to be effected on the representative of a person (for example, by a direction under [rule 124](#DLM145643)):
 - (f) an order amending or granting leave to amend a document filed in a proceeding, or granting leave to file any document:
-- (g) an order authorising the omitting or waiving of an act by a Registrar or another officer of the court except a lawyer; but in each case of that kind a minute of the order must be made on the notice of application (if any) or other appropriate document and signed by the Judge making the order or by a Registrar.
+- (g) an order authorising the omitting or waiving of an act by a Registrar or another officer of the court except a lawyer; but in each case of that kind a minute of the order must be made on the notice of application (if any) or other appropriate document and signed by the Family Court Associate or Judge making the order or by a Registrar.
 
 SR 1992/109 [r 291](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 199(g): amended, on 2 May 2024, by [rule 54](../2024/35-family-court-amendment-rules-2024.md#LMS946767) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 199(g): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5108,17 +5323,15 @@ SR 1992/109 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM146754"></a>
 
-#### 205 Death, etc, of Judge before judgment
+#### 205 Death, etc, of Judge or Family Court Associate before judgment
 
-(1) If a Judge who has signed a judgment or reasons for judgment dies or retires or becomes otherwise incapable before the judgment is given or the reasons are delivered, another Judge or a Registrar may give that judgment or deliver those reasons.
+(1) If a Family Court Associate or Judge who has signed a judgment or reasons for a judgment dies or retires or becomes otherwise incapable before the judgment is given or the reasons are delivered, another Family Court Associate or Judge or a Registrar may give that judgment or deliver those reasons.
 
-(2) If subclause (1) does not apply and a Judge dies or retires or otherwise becomes incapable of giving judgment, the proceedings or issue must be reheard.
-
-SR 1992/109 [r 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+(2) If subclause (1) does not apply and a Family Court Associate or Judge dies or retires or otherwise becomes incapable of giving a judgment, the proceedings or issue must be reheard.
 
 <details><summary>Amendment history</summary>
 
-- Rule 205(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 205: replaced, on 2 May 2024, by [rule 55](../2024/35-family-court-amendment-rules-2024.md#LMS946769) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -5188,16 +5401,16 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 
 <a id="DLM7436478"></a>
 
-#### 206A Authentication of electronic documents transmitted by Judges
+#### 206A Authentication of electronic documents transmitted by Family Court Associates or Judges
 
-A document (including an order or direction) that is to be transmitted electronically by a Judge may be authenticated by the Judge by any means that adequately identifies—
+A document (including an order or direction) that is to be transmitted electronically by a Family Court Associate or Judge may be authenticated by the Family Court Associate or Judge by any means that adequately identifies—
 
-- (a) the Judge; and
+- (a) the Family Court Associate or Judge; and
 - (b) the date of the authentication.
 
 <details><summary>Amendment history</summary>
 
-- Rule 206A: inserted, on 1 September 2017, by [rule 21](../2017/189-family-court-amendment-rules-2017.md#DLM7377227) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206A: replaced, on 2 May 2024, by [rule 56](../2024/35-family-court-amendment-rules-2024.md#LMS946771) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -5376,7 +5589,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 (4) The application must state the circumstances that the applicant alleges resulted in a miscarriage of justice in the proceedings.
 
-(5) On the filing of the application, the court may order that the application operate as a stay of proceedings until the application is finally determined and, if the application is granted, until the rehearing is finally determined.
+(5) On the filing of the application, a Judge may order that the application operate as a stay of proceedings until the application is finally determined and, if the application is granted, until the rehearing is finally determined.
 
 (6) If an order under subclause (5) is not made, then the application does not operate as a stay of proceedings.
 
@@ -5385,14 +5598,15 @@ SR 1992/109 [r 494(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Rule 209(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 209(5): amended, on 2 May 2024, by [rule 57](../2024/35-family-court-amendment-rules-2024.md#LMS946772) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
 <a id="DLM146764"></a>
 
-#### 210 Court may order rehearing
+#### 210 Judge may order rehearing
 
-(1) On an application for a rehearing of an application, the court may order a rehearing of all or any part of the application if (and only if) it considers that there has been a miscarriage of justice in the proceedings.
+(1) On an application for a rehearing of an application, a Judge may order a rehearing of all or any part of the application if (and only if) they consider that there has been a miscarriage of justice in the proceedings.
 
 (2) Examples of a miscarriage of justice include—
 
@@ -5402,32 +5616,47 @@ SR 1992/109 [r 494(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 SR 1992/109 [r 493(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 210 heading: amended, on 2 May 2024, by [rule 58(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946773) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 210(1): replaced, on 2 May 2024, by [rule 58(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946773) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 <a id="DLM146765"></a>
 
 #### 211 Evidence by affidavit on application for rehearing
 
-(1) On an application for a rehearing, the court must not receive—
+(1) On an application for a rehearing, a Judge must not receive—
 
 - (a) an affidavit from a witness that explains or adds to oral evidence that he or she gave at the hearing; or
 - (b) an affidavit of any facts that might have been given in evidence at the hearing.
 
-(2) Subclause (1) does not prevent the court receiving an affidavit from a material witness to the effect that the witness made a serious mistake in giving his or her oral evidence at the hearing.
+(2) Subclause (1) does not prevent a Judge receiving an affidavit from a material witness to the effect that the witness made a serious mistake in giving his or her oral evidence at the hearing.
 
-(3) On an application for a rehearing, the court must not consider circumstances that do not relate to a miscarriage of justice in the proceedings.
+(3) On an application for a rehearing, the Judge must not consider circumstances that do not relate to a miscarriage of justice in the proceedings.
 
 SR 1992/109 [r 494(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 211(1): amended, on 2 May 2024, by [rule 59(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946774) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 211(2): amended, on 2 May 2024, by [rule 59(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946774) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 211(3): amended, on 2 May 2024, by [rule 59(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946774) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM146766"></a>
 
 #### 212 Order for rehearing
 
-(1) The court may order a rehearing on any terms it thinks fit.
+(1) A Judge may order a rehearing on any terms the Judge thinks fit.
 
-(2) The court may order a rehearing on any 1 or more questions in the proceedings, whatever the grounds on which the rehearing was applied for, without interfering with the judgment on any other questions.
+(2) A Judge may order a rehearing on any 1 or more questions in the proceedings, whatever the grounds on which the rehearing was applied for, without interfering with the judgment on any other questions.
 
-(3) The court may order a rehearing against any 1 or more parties to the proceedings.
+(3) A Judge may order a rehearing against any 1 or more parties to the proceedings.
 
-(4) If the court considers that the miscarriage of justice affects only part of a matter in dispute in the proceedings, it may—
+(4) If a Judge considers that the miscarriage of justice affects only part of a matter in dispute in the proceedings, they may—
 
 - (a) make an order (other than an order for a rehearing) as to the part not so affected; and
 - (b) order a rehearing as to the affected part only.
@@ -5436,14 +5665,23 @@ SR 1992/109 [r 494(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/
 
 SR 1992/109 [r 493(2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 212(1): replaced, on 2 May 2024, by [rule 60(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946775) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 212(2): amended, on 2 May 2024, by [rule 60(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946775) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 212(3): amended, on 2 May 2024, by [rule 60(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946775) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 212(4): replaced, on 2 May 2024, by [rule 60(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946775) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
+
 <a id="DLM146767"></a>
 
 #### 213 Procedure for rehearing
 
-(1) If the court orders a rehearing of all or any part of an application,—
+(1) If a Judge orders a rehearing of all or any part of an application,—
 
-- (a) the court must rehear the proceedings; and
-- (b) the court or a Registrar must fix a time and place for the rehearing.
+- (a) the Judge must rehear the proceedings; and
+- (b) the Judge or a Registrar must fix a time and place for the rehearing.
 
 (2) A Registrar must give every party notice of the time and place fixed for the rehearing.
 
@@ -5451,8 +5689,7 @@ SR 1992/109 [r 493(2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation
 
 <details><summary>Amendment history</summary>
 
-- Rule 213(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 213(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 213(1): replaced, on 2 May 2024, by [rule 61](../2024/35-family-court-amendment-rules-2024.md#LMS946776) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 213(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5531,15 +5768,17 @@ In this Part, unless the context otherwise requires,—
 (3) On the filing of a consent memorandum, a Registrar must—
 
 - (a) make and seal an order in terms of the memorandum; or
-- (b) refer the memorandum to a Judge.
+- (b) refer the memorandum to a Family Court Associate or Judge.
 
-(4) If a Registrar refers the memorandum to a Judge, the memorandum must be treated as if it were a filed and served application on notice for the order.
+(4) If a Registrar refers the memorandum to a Family Court Associate or Judge, the memorandum must be treated as if it were a filed and served application on notice for the order.
 
 SR 1992/109 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 217(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 217(3)(b): amended, on 2 May 2024, by [rule 62](../2024/35-family-court-amendment-rules-2024.md#LMS946777) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 217(4): amended, on 2 May 2024, by [rule 62](../2024/35-family-court-amendment-rules-2024.md#LMS946777) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 217(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5556,9 +5795,15 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 #### 219 Who must be served with copy of application on notice
 
-(1) A copy of an application under a family law Act or under any of these rules must, unless a Registrar or Judge directs otherwise on another application for the purpose, be served on each person who is or will be a party to, or interested in, or likely to be affected by, the proceedings.
+(1) A copy of an application under a family law Act or under any of these rules must, unless the court or a Registrar directs otherwise on another application for the purpose, be served on each person who is or will be a party to, or interested in, or likely to be affected by, the proceedings.
 
 (2) However, [Part 5](#DLM147518) contains special rules as to who must be served with a copy of certain applications under certain family law Acts, including certain applications under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rule 382](#DLM149166) – order for directions as to service or for representation).
+
+<details><summary>Amendment history</summary>
+
+- Rule 219(1): amended, on 2 May 2024, by [rule 63](../2024/35-family-court-amendment-rules-2024.md#LMS946778) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM146788"></a>
 
@@ -5566,24 +5811,28 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 (1) An application need not be made on notice if the family law Act or District Court Rule under which it is made provides, or any other of these rules provide, that the application, or an application of that kind, may be made without notice.
 
-(2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act or District Court Rule under which it is made or by any other of these rules, and the court is satisfied that—
+(2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act or District Court Rule under which it is made or by any other of these rules, and—
 
-- (a) the delay that would be caused by making the application on notice would or might entail,—
+- (a) a Judge is satisfied that the delay that would be caused by making the application on notice would or might entail,—
   - (i) in proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), serious injury or undue hardship, or risk to the personal safety of the child or young person who is the subject of the proceedings, or any person with whom that child or young person is residing, or both; and
   - (ii) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), serious injury or undue hardship, or risk to the personal safety of the applicant, or any child of the applicant's family, or both; and
   - (iii) in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), a risk of harm or undue hardship to the applicant, or any child of the applicant's family, or both; and
   - (iv) in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), irreparable injury; or
   - (v) in any other proceedings, undue delay or serious detriment to the applicant; or
-- (b) the application affects the applicant only or is in respect of a routine matter or is about a matter that does not affect the interests of any other person; or
-- (c) every person in respect of whom the order is sought has either died or cannot be found.
+- (b) a Family Court Associate or Judge is satisfied that the application affects the applicant only or is in respect of a routine matter or is about a matter that does not affect the interests of any other person; or
+- (c) a Family Court Associate or Judge is satisfied that every person in respect of whom the order is sought has either died or cannot be found.
 
 <details><summary>Amendment history</summary>
 
 - Rule 220(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 220(2): amended, on 2 May 2024, by [rule 64(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946779) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 220(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 220(2)(a): amended, on 2 May 2024, by [rule 64(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946779) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 220(2)(a)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 220(2)(a)(ii): amended, on 1 July 2005, by [rule 18](../2005/101-family-courts-amendment-rules-2005.md#DLM326625) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 220(2)(a)(iii): amended, on 1 July 2019, by [rule 35](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194006) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 220(2)(b): amended, on 2 May 2024, by [rule 64(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946779) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 220(2)(c): amended, on 2 May 2024, by [rule 64(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946779) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -5595,12 +5844,18 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 (1) Except as provided otherwise in an Act or in any other provision of these rules, the jurisdiction of a Judge to hear and determine any application may be exercised by a Registrar.
 
+(1A) However, a Registrar does not have the jurisdiction of a Judge to hear and determine an interlocutory application that—
+
+- (a) is made without notice in reliance on [rule 220(2)(a)](#DLM146788); or
+- (b) is an application for a rehearing.
+
 (2) If a Registrar has power to hear and determine an application, the application must be made to a Registrar in the first instance.
 
 (3) Subclause (2) does not apply if a Judge, on another application for the purpose, orders that the application be made to a Judge.
 
 <details><summary>Amendment history</summary>
 
+- Rule 221(1A): inserted, on 2 May 2024, by [rule 65](../2024/35-family-court-amendment-rules-2024.md#LMS946780) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 221(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5622,9 +5877,15 @@ An application must be made to a Judge if—
 
 (1) An application made on notice must be in [form G 20](#DLM2512098).
 
-(2) An application made without notice must be in [form G 21](#DLM2512099) unless, on a request by, or on behalf of, the applicant, the Judge or Registrar permits the application to be made in another form (for example, orally at a hearing).
+(2) An application made without notice must be in [form G 21](#DLM2512099) unless, on a request by, or on behalf of, the applicant, the court or Registrar permits the application to be made in another form (for example, orally at a hearing).
 
 SR 1992/109 [r 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 223(2): amended, on 2 May 2024, by [rule 66](../2024/35-family-court-amendment-rules-2024.md#LMS946781) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Evidence on interlocutory applications
 
@@ -5632,9 +5893,13 @@ SR 1992/109 [r 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 224 Evidence on applications
 
-No affidavit need be filed with an application in the first instance, but the Judge or Registrar may direct evidence to be given in any manner the Judge or Registrar thinks fit.
+No affidavit need be filed with an application in the first instance, but the court or a Registrar may direct evidence to be given in any manner the court or Registrar thinks fit.
 
-SR 1996/148 [r 64(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 224: replaced, on 2 May 2024, by [rule 67](../2024/35-family-court-amendment-rules-2024.md#LMS946783) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Where to file interlocutory applications
 
@@ -5658,7 +5923,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 227 Registrar may transfer for hearing to another court office application accepted for filing
 
-(1) If an application is presented and accepted for filing in a court office and a Registrar is satisfied that, because of the absence or availability of Judges, the application can be more speedily heard and determined in another court office, the Registrar may, on the Registrar’s own initiative or a request by any party to the application, order that the application be transferred for hearing to that other court office.
+(1) If an application is presented and accepted for filing in a court office and a Registrar is satisfied that, because of the absence or availability of Family Court Associates or Judges, the application can be more speedily heard and determined in another court office, the Registrar may, on the Registrar’s own initiative or a request by any party to the application, order that the application be transferred for hearing to that other court office.
 
 (2) [Rule 190](#DLM146731) (procedure on transfer for hearing) applies to an application transferred under subclause (1).
 
@@ -5666,6 +5931,7 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 - Rule 227 heading: amended, on 1 July 2019, by [rule 62(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194123) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 227(1): replaced, on 1 July 2019, by [rule 62(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194123) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 227(1): amended, on 2 May 2024, by [rule 68](../2024/35-family-court-amendment-rules-2024.md#LMS946784) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 227(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5676,16 +5942,23 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 228 Procedure if applications without notice accepted for filing
 
-(1) If an application made without notice is presented and accepted for filing in the court, a Judge or, as the case requires, a Registrar must,—
+(1) If an application that is made without notice in reliance on [rule 220(1) or (2)(b) or (c)](#DLM146788) is presented and accepted for filing in the court, a Judge or Family Court Associate or, as the case requires, a Registrar must,—
 
-- (a) if he or she considers that no appearance by the applicant is required, make any order on the application he or she thinks fit or dismiss the application; or
-- (b) if he or she considers that an appearance by the applicant is required, fix a date and time for the hearing of the application and inform the applicant of the date and time fixed for the hearing, under [rule 234](#DLM147510), of the application.
+- (a) if they consider that no appearance by the applicant is required, make any order on the application they think fit or dismiss the application; or
+- (b) if they consider that an appearance by the applicant is required, fix a date and time for the hearing of the application under [rule 234](#DLM147510) and inform the applicant of that date and time.
 
-(2) Promptly after an application is disposed of under subclause (1)(a), a Registrar must give notice of the result to all parties to the proceedings (or to their lawyers).
+(1A) If an application that is made without notice in reliance on [rule 220(2)(a)](#DLM146788) is presented and accepted for filing in the court, a Judge must,—
+
+- (a) if they consider that no appearance by the applicant is required, make any order on the application they think fit or dismiss the application; or
+- (b) if they consider that an appearance by the applicant is required, fix a date and time for the hearing of the application under [rule 234](#DLM147510) and inform the applicant of that date and time.
+
+(2) Promptly after an application is disposed of under subclause (1)(a) or (1A)(a), a Registrar must give notice of the result to all parties to the proceedings (or to their lawyers).
 
 <details><summary>Amendment history</summary>
 
-- Rule 228(1): amended, on 1 July 2019, by [rule 63](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194124) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 228(1): replaced, on 2 May 2024, by [rule 69(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 228(1A): inserted, on 2 May 2024, by [rule 69(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 228(2): amended, on 2 May 2024, by [rule 69(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946785) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 228(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -5852,23 +6125,38 @@ SR 1992/109 [rr 283](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM147511"></a>
 
-#### 235 Registrar may refer application to Judge
+#### 235 Registrar may refer application to Family Court Associate or Judge
 
-A Registrar to whom an application is made and who is in doubt as to the proper order to be made on the application may refer it to a Judge immediately or at the next convenient opportunity, and the Judge may hear and determine the application and make any orders the Judge thinks fit.
+(1) A Registrar to whom an application is made and who is in doubt as to the proper order to be made on the application may immediately, or at the next convenient opportunity, refer the application to—
 
-SR 1996/148 [r 64(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+- (a) a Family Court Associate, if a Family Court Associate has jurisdiction in respect of the application; or
+- (b) a Judge.
+
+(2) The Family Court Associate or Judge may hear and determine the application and make any orders they think fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 235: replaced, on 2 May 2024, by [rule 70](../2024/35-family-court-amendment-rules-2024.md#LMS946787) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Registrar's order on interlocutory application may be varied or rescinded
 
 <a id="DLM147513"></a>
 
-#### 236 Judge may vary or rescind order made by Registrar
+#### 236 Order made by Registrar may be varied or rescinded
 
 (1) This rule applies to a party if a Registrar has made an order on an application, and the party is dissatisfied with the order.
 
-(2) The party may, by another application that must be made on notice, ask a Judge (who need not be a Judge before whom other applications in the proceedings are pending) to vary or rescind the order.
+(2) The party may, by another application that must be made on notice, ask a Family Court Associate or Judge (who need not be the Family Court Associate or Judge before whom other applications in the proceedings are pending) to vary or rescind the order.
 
-(3) On hearing the other application, the Judge may vary or rescind the order.
+(3) On hearing the other application, the Family Court Associate or Judge may vary or rescind the order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 236: replaced, on 2 May 2024, by [rule 71](../2024/35-family-court-amendment-rules-2024.md#LMS946789) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 ### Enforcement of orders made on interlocutory applications
 
@@ -5878,11 +6166,11 @@ SR 1996/148 [r 64(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) If a party to proceedings defaults in complying with an interlocutory order (that is, an order made on an application),—
 
-- (a) if the party in default is the applicant in the proceedings, the court may order that the proceedings be stayed or dismissed as to the whole or any part of the relief claimed by the applicant in the proceedings:
-- (b) if the party in default is a respondent in the proceedings, the court may order that the party's defence be struck out:
-- (c) subject to [section 138](../../../act/public/2016/49-district-court-act-2016.md#DLM6942466) of the District Court Act 2016, the court may order that the party in default be committed.
+- (a) if the party in default is the applicant in the proceedings, a Judge or Family Court Associate may order that the proceedings be stayed or dismissed as to the whole or any part of the relief claimed by the applicant in the proceedings:
+- (b) if the party in default is a respondent in the proceedings, a Judge or Family Court Associate may order that the party's defence be struck out:
+- (c) subject to [section 138](../../../act/public/2016/49-district-court-act-2016.md#DLM6942466) of the District Court Act 2016, a Judge may order that the party in default be committed.
 
-(2) The court may make an order under subclause (1) on its own initiative or on another application for the purpose.
+(2) A Judge or Family Court Associate may make an order under subclause (1) on their own initiative or on another application for the purpose.
 
 (3) This rule is subject to any express provision to the contrary in any of these rules.
 
@@ -5890,10 +6178,11 @@ SR 1992/109 [r 299(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Rule 237(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 237(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 237(1)(a): amended, on 2 May 2024, by [rule 72(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946790) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 237(1)(b): amended, on 2 May 2024, by [rule 72(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946790) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 237(1)(c): amended, on 2 May 2024, by [rule 72(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946790) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 237(1)(c): amended, on 1 July 2019, by [rule 64](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194125) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 237(1)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 237(2): replaced, on 2 May 2024, by [rule 72(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946790) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -6063,7 +6352,7 @@ SR 1959/109 [r 10](../1959/109-adoption-regulations-1959.md#DLM13670)
 
 #### 250 Registrar to give notice of making of interim order
 
-If, on an application for an adoption order, the court makes an interim order in favour of the applicants, then, promptly after the making of the order, a Registrar must—
+If, on an application for an adoption order, an interim order is made in favour of the applicants, then, promptly after the making of the order, a Registrar must—
 
 - (a) send the applicants a notice of the making of the order in [form A 6](#DLM2512505) (notice of interim order); and
 - (b) give the social worker a written notice setting out the particulars of the order.
@@ -6072,6 +6361,7 @@ SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
 
 <details><summary>Amendment history</summary>
 
+- Rule 250: amended, on 2 May 2024, by [rule 73](../2024/35-family-court-amendment-rules-2024.md#LMS946791) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 250: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -6095,7 +6385,7 @@ SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
 (2) An adoption order in [form A 9](#DLM2512508) (adoption order \[*if issued by Registrar*\]) or [form A 10](#DLM2512509) (adoption order \[*if dealt with finally by the court*\]) must be drawn up and filed in the court, but no copy of an adoption order may issue out of the court except—
 
-- (a) by order of the court made on special grounds; or
+- (a) by order of a Family Court Judge or District Court Judge made on special grounds; or
 - (b) by order of the High Court made on special grounds.
 
 SR 1959/109 [r 13](../1959/109-adoption-regulations-1959.md#DLM13673)
@@ -6103,6 +6393,7 @@ SR 1959/109 [r 13](../1959/109-adoption-regulations-1959.md#DLM13673)
 <details><summary>Amendment history</summary>
 
 - Rule 252(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 252(2)(a): amended, on 2 May 2024, by [rule 74](../2024/35-family-court-amendment-rules-2024.md#LMS946792) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -6242,13 +6533,19 @@ SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM153241)
 
 #### 263 Notice by advertisement by order under section 224 of Act
 
-(1) If the court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in [form G 10](#DLM2512088) (which applies with all necessary modifications).
+(1) If an order is made under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in [form G 10](#DLM2512088) (which applies with all necessary modifications).
 
 (2) In a case of that kind, the names of the newspapers in which the advertisement is published and the respective dates of publication must be shown in an affidavit in [form G 11](#DLM2512089) (which applies with all necessary modifications).
 
 (3) The affidavit must be filed in proof of the due publication of the advertisement, and extracts showing those advertisements and taken from those newspapers must be attached to the affidavit as exhibits.
 
 SR 1992/58 [r 33(3)](../1992/58-child-support-rules-1992.md#DLM153260)
+
+<details><summary>Amendment history</summary>
+
+- Rule 263(1): amended, on 2 May 2024, by [rule 75](../2024/35-family-court-amendment-rules-2024.md#LMS946793) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM147560"></a>
 
@@ -6287,7 +6584,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 #### 267 Fixing date and time for hearing
 
-(1) Unless a Judge in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act before the time for filing a notice of defence, specified in or under [rule 41](#DLM144708), has expired.
+(1) Unless the court in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act before the time for filing a notice of defence, specified in or under [rule 41](#DLM144708), has expired.
 
 (2) A Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of, all parties to the proceedings.
 
@@ -6312,6 +6609,7 @@ SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
 
 <details><summary>Amendment history</summary>
 
+- Rule 267(1): amended, on 2 May 2024, by [rule 76](../2024/35-family-court-amendment-rules-2024.md#LMS946794) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 267(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 267(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -6329,9 +6627,15 @@ SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
 (2) However, service of the documents referred to in subclause (1) may be dispensed with if—
 
 - (a) the adding of the party takes place at a hearing and the party being added as a respondent is present at the hearing; and
-- (b) the court is satisfied that the party added will not be prejudiced.
+- (b) the Judge is satisfied that the party added will not be prejudiced.
 
 SR 1992/58 [r 45](../1992/58-child-support-rules-1992.md#DLM153274)
+
+<details><summary>Amendment history</summary>
+
+- Rule 268(2)(b): amended, on 2 May 2024, by [rule 77](../2024/35-family-court-amendment-rules-2024.md#LMS946795) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM147565"></a>
 
@@ -6398,17 +6702,17 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
 - (a) applies if a respondent is arrested and brought before the court on a warrant issued other than in respect of an offence; and
 - (b) is subject to [sections 193(3)](../../../act/public/1991/142-child-support-act-1991.md#DLM257051) and [194(6)](../../../act/public/1991/142-child-support-act-1991.md#DLM257052) of the Act.
 
-(2) The court before which the respondent is brought may adjourn the hearing to another time and place and—
+(2) The Judge before which the respondent is brought may adjourn the hearing to another time and place and—
 
 - (a) allow the respondent to go at large; or
-- (b) subject to any conditions the court thinks proper in the circumstances, grant the respondent bail—
+- (b) subject to any conditions the Judge thinks proper in the circumstances, grant the respondent bail—
   - (i) on the respondent's own recognisance; or
-  - (ii) with a number of sureties that the court thinks fit, and for an amount that the court thinks proper in the circumstances; or
-- (c) if the court considers that the attendance of the respondent at the hearing is necessary in the interests of justice but also considers that the respondent is unlikely to appear at the hearing, or may attempt to leave New Zealand with intent to defeat the course of justice, remand the respondent in custody for—
+  - (ii) with a number of sureties that the Judge thinks fit, and for an amount that the Judge thinks proper in the circumstances; or
+- (c) if the Judge considers that the attendance of the respondent at the hearing is necessary in the interests of justice but also considers that the respondent is unlikely to appear at the hearing, or may attempt to leave New Zealand with intent to defeat the course of justice, remand the respondent in custody for—
   - (i) a period of not longer than 8 days; or
   - (ii) a period longer than 8 days, but only if the respondent consents to that period.
 
-(3) The court may extend the period of an adjournment, bail, or remand under subclause (2) until the proceedings in respect of which the warrant was issued are finished.
+(3) The Judge may extend the period of an adjournment, bail, or remand under subclause (2) until the proceedings in respect of which the warrant was issued are finished.
 
 (4) A Judge may issue a warrant to arrest a respondent and bring the respondent before the court if—
 
@@ -6423,6 +6727,11 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 272(2): amended, on 2 May 2024, by [rule 78](../2024/35-family-court-amendment-rules-2024.md#LMS946796) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 272(2)(b): amended, on 2 May 2024, by [rule 78](../2024/35-family-court-amendment-rules-2024.md#LMS946796) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 272(2)(b)(ii): amended, on 2 May 2024, by [rule 78](../2024/35-family-court-amendment-rules-2024.md#LMS946796) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 272(2)(c): amended, on 2 May 2024, by [rule 78](../2024/35-family-court-amendment-rules-2024.md#LMS946796) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 272(3): amended, on 2 May 2024, by [rule 78](../2024/35-family-court-amendment-rules-2024.md#LMS946796) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 272(5): amended, on 1 July 2013, by [rule 4](../2013/181-family-courts-amendment-rules-2013.md#DLM5185518) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
 </details>
@@ -6459,11 +6768,14 @@ In this rule and [rules 275 to 303](#DLM147578), unless the context otherwise re
 
 **chief executive** means the chief executive of the department
 
+**court** does not include a Family Court Associate
+
 **department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 274 **Act**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 274 **court**: inserted, on 2 May 2024, by [rule 79](../2024/35-family-court-amendment-rules-2024.md#LMS946799) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7415,13 +7727,14 @@ SR 1996/148 [r 29(1)(b), (2)](https://github.com/joshmcarthur/nz-legislation/blo
 
 - (a) if the application is one referred to in subclause (1)(b), the reference in [rule 42(1)(b)](#DLM144709) to a notice of defence must be read as including a reference to an affidavit described in subclause (1)(b) of this rule; and
 - (b) if the hearing is to be adjourned, under [rule 42(5)(a)(ii)](#DLM144709), it must be adjourned to a time and date as soon as practicable and no later than 42 days after the date of the granting of the adjournment unless there are special circumstances; and
-- (c) the court may, at the hearing, make a decision on the application.
+- (c) a Judge may, at the hearing, make a decision on the application.
 
 SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 314: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 314(3)(c): amended, on 2 May 2024, by [rule 80](../2024/35-family-court-amendment-rules-2024.md#LMS946800) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7512,7 +7825,7 @@ If a respondent to an application under the Act for a protection order is or has
 (1) Subclause (2) applies if—
 
 - (a) an occupation order, tenancy order, or furniture order is made on an application without notice; and
-- (b) the court at the same time makes a temporary protection order; and
+- (b) a temporary protection order is made at the same time; and
 - (c) a notice of intention to appear is filed under [rule 315](#DLM148228) in respect of both orders.
 
 (2) If this subclause applies in accordance with subclause (1), the hearing date that a Registrar assigns under [section 147](../../../act/public/2018/46-family-violence-act-2018.md#LMS113220) of the Act in respect of the temporary property order referred to in subclause (1)(a) must be the same as the hearing date assigned under that section in respect of the temporary protection order referred to in subclause (1)(b).
@@ -7520,7 +7833,7 @@ If a respondent to an application under the Act for a protection order is or has
 (3) Subclause (4) applies if—
 
 - (a) an occupation order or a tenancy order is made on an application without notice while the applicant and respondent are living in the same house; and
-- (b) the court does not make a temporary protection order at the same time; and
+- (b) a temporary protection order is not made at the same time; and
 - (c) a notice of intention to appear is filed under [rule 315](#DLM148228) in respect of the occupation order or tenancy order.
 
 (4) If this subclause applies in accordance with subclause (3), the hearing date that a Registrar assigns under [section 147](../../../act/public/2018/46-family-violence-act-2018.md#LMS113220) of the Act in respect of a temporary property order referred to in paragraph (3)(a) must not be later than the seventh day after the date of the making of the order.
@@ -7530,6 +7843,8 @@ SR 1996/148 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 317: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 317(1)(b): replaced, on 2 May 2024, by [rule 81(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946801) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 317(3)(b): replaced, on 2 May 2024, by [rule 81(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946801) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7539,7 +7854,7 @@ SR 1996/148 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) If a temporary order becomes final (in whole or in part) under [section 148(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form confirming that the temporary order has become final (in whole or in part) and setting out the terms and conditions of the final order.
 
-(2) If the court confirms a temporary order (with or without variation) under [section 155](../../../act/public/2018/46-family-violence-act-2018.md#LMS113228) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form, setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
+(2) If a temporary order (with or without variation) is confirmed under [section 155](../../../act/public/2018/46-family-violence-act-2018.md#LMS113228) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form, setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
 
 (3) The court must direct a Registrar to immediately issue a final order in the appropriate prescribed form confirming that a temporary property order has become final (in whole or in part) and setting out the terms and conditions of the final order, if—
 
@@ -7559,6 +7874,7 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 318: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 318(2): amended, on 2 May 2024, by [rule 82](../2024/35-family-court-amendment-rules-2024.md#LMS946802) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7590,7 +7906,7 @@ SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (1) A Registrar may exercise the court's power under [section 190](../../../act/public/2018/46-family-violence-act-2018.md#LMS113296) of the Act, but must not discharge a direction.
 
-(2) If an objector seeks the discharge of a direction, or if a Registrar considers that the discharge of a direction may be appropriate, the Registrar must refer the objection to a Judge at the next convenient opportunity.
+(2) If an objector seeks the discharge of a direction, or if a Registrar considers that the discharge of a direction may be appropriate, the Registrar must refer the objection to a Family Court Associate or Judge at the next convenient opportunity.
 
 (3) If the objector does not wish to be heard, then, subject to subclause (1),—
 
@@ -7607,6 +7923,7 @@ SR 1996/148 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 320: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 320(2): amended, on 2 May 2024, by [rule 83](../2024/35-family-court-amendment-rules-2024.md#LMS946803) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7629,13 +7946,15 @@ As soon as practicable after a decision is made on an objection under [section 1
 
 #### 322 Witness summons calling respondent or associated respondent before court
 
-(1) If a Registrar under [section 208](../../../act/public/2018/46-family-violence-act-2018.md#LMS113316) of the Act, or a Judge under [section 209](../../../act/public/2018/46-family-violence-act-2018.md#LMS113317) of the Act, calls a respondent or an associated respondent to appear before the court, the summons must be in [form FV 3](#LMS228686).
+(1) If a Registrar under [section 208](../../../act/public/2018/46-family-violence-act-2018.md#LMS113316) of the Act, or a Family Court Associate or Judge under [section 209](../../../act/public/2018/46-family-violence-act-2018.md#LMS113317) of the Act, calls a respondent or an associated respondent to appear before the court, the summons must be in [form FV 3](#LMS228686).
 
-(2) [Rule 321](#DLM148234) applies, so far as applicable and with all modifications, to a decision of the court made under [section 210(1)](#DLM146764) of the Act to confirm, vary or replace, or discharge a direction, or change the terms of attendance at or engagement with the programme or prescribed service under [section 201](../../../act/public/2018/46-family-violence-act-2018.md#LMS113307) of the Act.
+(2) [Rule 321](#DLM148234) applies, so far as applicable and with all modifications, to a decision of a Judge made under [section 210(1)](#DLM146764) of the Act to confirm, vary or replace, or discharge a direction, or change the terms of attendance at or engagement with the programme or prescribed service under [section 201](../../../act/public/2018/46-family-violence-act-2018.md#LMS113307) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 322: inserted, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 322(1): amended, on 2 May 2024, by [rule 84(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946804) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 322(2): amended, on 2 May 2024, by [rule 84(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946804) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7662,16 +7981,19 @@ As soon as practicable after a decision is made on an objection under [section 1
   - (i) a copy of the application for the order; and
   - (ii) a copy of any accompanying affidavit.
 
-(2) However, a Judge may direct that 1 or more of the documents referred to in subclause (1)(b) not be served with the temporary order, and may also direct either or both of the following:
+(2) However, the court may direct that 1 or more of the documents referred to in subclause (1)(b) not be served with the temporary order, and may also direct either or both of the following:
 
-- (a) that service of the document or documents on that party be delayed for a period (not exceeding 5 days) after service of the temporary order the Judge directs:
-- (b) that the document or documents be served on that party in a manner the Judge directs (for example, by making the document or documents available for collection by that party from a specified place).
+- (a) that service of the document or documents on that party be delayed for a period (not exceeding 5 days) after service of the temporary order the court directs:
+- (b) that the document or documents be served on that party in a manner the court directs (for example, by making the document or documents available for collection by that party from a specified place).
 
 SR 1996/148 [r 53(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 323: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 323(2): amended, on 2 May 2024, by [rule 85(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946805) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 323(2)(a): amended, on 2 May 2024, by [rule 85(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946805) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 323(2)(b): amended, on 2 May 2024, by [rule 85(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946805) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7681,15 +8003,17 @@ SR 1996/148 [r 53(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (1) This rule applies to a temporary order made by the court if the respondent or associated respondent has not been served with a copy of the order within the 3-month period specified in [section 148(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) of the Act.
 
-(2) The court may, in accordance with [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, extend the period within which the order may be served, either on its own initiative or on an interlocutory application by a party for the purpose.
+(2) A Judge may, in accordance with [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, extend the period within which the order may be served, either on their own initiative or on an interlocutory application by a party for the purpose.
 
-(3) A Registrar may exercise the court's power, under [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, to extend the period of service.
+(3) A Registrar may exercise the Judge’s power, under [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, to extend the period of service.
 
 SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 324: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 324(2): replaced, on 2 May 2024, by [rule 86(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946806) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 324(3): amended, on 2 May 2024, by [rule 86(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946806) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -7775,7 +8099,7 @@ SR 1996/148 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) If a foreign protection order is registered under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Act, a Registrar must cause a copy of the notice of registration to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
 
-(2) If the court makes an order varying a foreign protection order under [section 221](../../../act/public/2018/46-family-violence-act-2018.md#LMS113334) of the Act, a Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or appropriate authority in the country in which the foreign protection order was made.
+(2) If a Judge makes an order varying a foreign protection order under [section 221](../../../act/public/2018/46-family-violence-act-2018.md#LMS113334) of the Act, a Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or appropriate authority in the country in which the foreign protection order was made.
 
 (3) If, under [section 223](../../../act/public/2018/46-family-violence-act-2018.md#LMS113336) of the Act, the registration of a foreign protection order is cancelled, a Registrar must cause notice of the cancellation to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
 
@@ -7786,6 +8110,7 @@ SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 329: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 329(2): amended, on 2 May 2024, by [rule 87](../2024/35-family-court-amendment-rules-2024.md#LMS946807) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -8218,12 +8543,13 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 If an application is made under either of the Acts (other than under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act), then,—
 
-- (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by a Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
+- (a) unless the court in a particular case orders otherwise, no date and time may be fixed by a Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
 - (b) all parties must give a Registrar, without delay, all available information affecting any estimated length of the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Rule 351: replaced, on 31 March 2014, by [rule 33](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884251) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 351(a): amended, on 2 May 2024, by [rule 88](../2024/35-family-court-amendment-rules-2024.md#LMS946808) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 351(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 351(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -8235,7 +8561,7 @@ If an application is made under either of the Acts (other than under [section 32
 
 (1) This rule applies where a respondent has filed a notice of defence to an application under either of the Acts (except an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980).
 
-(1A) Unless a Judge in a particular case orders otherwise, a Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
+(1A) Unless the court in a particular case orders otherwise, a Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
 
 (2) However, a Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
 
@@ -8253,6 +8579,7 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 - Rule 352(1): replaced, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 352(1A): amended, on 2 May 2024, by [rule 89](../2024/35-family-court-amendment-rules-2024.md#LMS946809) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 352(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 352(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 352(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -8394,7 +8721,7 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 - (b) an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) of the Family Proceedings Act (for an order declaring a marriage or civil union to be void *ab initio*); or
 - (c) an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (for an order dissolving a marriage or civil union) and that is not on the Registrar's list of section 37 applications.
 
-(2) The court may hear the application only if it is satisfied that—
+(2) A Judge may hear the application only if it is satisfied that—
 
 - (a) the application is a joint application for an order dissolving the marriage or civil union; or
 - (b) service on the respondent has been altogether dispensed with; or
@@ -8411,7 +8738,7 @@ SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 - Rule 357(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(1)(b): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(1)(c): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 357(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 357(2): amended, on 2 May 2024, by [rule 90](../2024/35-family-court-amendment-rules-2024.md#LMS946810) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 357(2)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(2)(e): amended, on 1 July 2004, by [rule 5](../2004/165-family-courts-amendment-rules-2004.md#DLM264704) of the Family Courts Amendment Rules 2004 (SR 2004/165).
 
@@ -8427,13 +8754,14 @@ A Registrar must not make an order dissolving a marriage or civil union to which
 - (b) service on the respondent has been altogether dispensed with; or
 - (c) the respondent has taken some step in the proceedings; or
 - (d) an affidavit in [form G 8](#DLM2512086) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
-- (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court or Judge.
+- (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court.
 
 SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
 
 <details><summary>Amendment history</summary>
 
 - Rule 358: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 358(e): amended, on 2 May 2024, by [rule 91](../2024/35-family-court-amendment-rules-2024.md#LMS946811) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -8441,7 +8769,7 @@ SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
 
 #### 359 Intervention in proceedings relating to status of marriage or civil union
 
-(1) If the Attorney-General is requested, under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act, to appear in proceedings under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of that Act, these rules apply as if the Attorney-General were a party to the proceedings unless the court or a Judge directs otherwise.
+(1) If the Attorney-General is requested, under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act, to appear in proceedings under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of that Act, these rules apply as if the Attorney-General were a party to the proceedings unless the court directs otherwise.
 
 (2) A copy of an affidavit filed by the Attorney-General under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act must be served by a Registrar on every other party to the proceedings as soon as practicable after it is filed.
 
@@ -8450,6 +8778,7 @@ SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 <details><summary>Amendment history</summary>
 
 - Rule 359 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 359(1): amended, on 2 May 2024, by [rule 92](../2024/35-family-court-amendment-rules-2024.md#LMS946812) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 359(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -8582,7 +8911,7 @@ SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 
 #### 365 Order on application for confirmation of provisional order
 
-(1) If the court has heard an application for confirmation of a provisional order, under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) or [139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of the Family Proceedings Act 1980, a Registrar must send to the office of the court that made the provisional order—
+(1) If a Judge has heard an application for confirmation of a provisional order, under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) or [139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of the Family Proceedings Act 1980, a Registrar must send to the office of the court that made the provisional order—
 
 - (a) a copy of the confirming order, if the provisional order has been confirmed (with or without modifications); or
 - (b) in any other case, a copy of the decision.
@@ -8598,6 +8927,7 @@ SR 1981/261 [r 66](../1981/261-family-proceedings-rules-1981.md#DLM76503)
 <details><summary>Amendment history</summary>
 
 - Rule 365(1): replaced, on 1 July 2019, by [rule 67](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194128) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 365(1): amended, on 2 May 2024, by [rule 93](../2024/35-family-court-amendment-rules-2024.md#LMS946813) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -8615,18 +8945,26 @@ SR 1981/261 [r 67](../1981/261-family-proceedings-rules-1981.md#DLM76504)
 
 #### 367 Joinder of other parent in proceedings under Family Proceedings Act
 
-(1) If, on the application of one parent or on the court's own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act (which relates to maintenance orders in respect of children in Convention countries), the court may adjourn the hearing for a time, and on any terms, the court considers appropriate to enable the party who has been joined to be served with—
+(1) If, on the application of one parent or on a Judge’s own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act (which relates to maintenance orders in respect of children in Convention countries), the court may adjourn the hearing for a time, and on any terms, the court considers appropriate to enable the party who has been joined to be served with—
 
 - (a) a notice to respondent in [form FP 16](#DLM2512615), which applies with all necessary modifications; and
 - (b) a copy of the application under [section 145E](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41477) of the Family Proceedings Act (that is, for a maintenance order in respect of a child in a Convention country).
 
-(2) However, the court may dispense with service of the notice and of a copy of the application if—
+(2) However, a Judge may dispense with service of the notice and of a copy of the application if—
 
 - (a) the joinder is made at the hearing; and
 - (b) the party joined is present at the hearing; and
-- (c) the court is satisfied that the party joined will not be prejudiced.
+- (c) the Judge is satisfied that the party joined will not be prejudiced.
 
 SR 1981/261 [r 54](../1981/261-family-proceedings-rules-1981.md#DLM76376)
+
+<details><summary>Amendment history</summary>
+
+- Rule 367(1): amended, on 2 May 2024, by [rule 94(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 367(2): amended, on 2 May 2024, by [rule 94(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 367(2)(c): amended, on 2 May 2024, by [rule 94(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946814) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM149144"></a>
 
@@ -8660,11 +8998,11 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
 
 (4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, a Registrar must issue a warrant in [form FP 29](#DLM2512628). If bail has been granted, a Registrar must certify on a warrant of that kind the terms of the bail.
 
-(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM2512629) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. A Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
+(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM2512629) and may be entered into before the court or a Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. A Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
 
-(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM2512630) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
+(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM2512630) may be issued by the court or a Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
 
-(7) A Judge may issue a warrant to arrest the respondent and bring the respondent before the court if—
+(7) The court may issue a warrant to arrest the respondent and bring the respondent before the court if—
 
 - (a) the respondent was allowed to go at large but failed to attend at the time and place to which the hearing had been adjourned; or
 - (b) the respondent was released on bail but—
@@ -8678,8 +9016,11 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 <details><summary>Amendment history</summary>
 
 - Rule 369(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 369(5): amended, on 2 May 2024, by [rule 95(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946815) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 369(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 369(6): amended, on 2 May 2024, by [rule 95(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946815) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 369(6): amended, on 1 July 2005, by [rule 30](../2005/101-family-courts-amendment-rules-2005.md#DLM326646) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 369(7): amended, on 2 May 2024, by [rule 95(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946815) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 369(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 369(8): amended, on 1 July 2013, by [rule 5](../2013/181-family-courts-amendment-rules-2013.md#DLM5185520) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
@@ -8689,7 +9030,7 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 #### 370 Copies of orders varying maintenance orders
 
-(1) If, in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), the court varies, extends, suspends, or discharges a maintenance order made by another court, a Registrar of the court must send a Registrar of the other court a copy of the order of variation, extension, suspension, or discharge.
+(1) If, in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), a Judge varies, extends, suspends, or discharges a maintenance order made by another court, a Registrar of the court must send a Registrar of the other court a copy of the order of variation, extension, suspension, or discharge.
 
 (2) A Registrar of the other court must note the court records accordingly.
 
@@ -8697,6 +9038,7 @@ SR 1981/261 [r 76](../1981/261-family-proceedings-rules-1981.md#DLM76523)
 
 <details><summary>Amendment history</summary>
 
+- Rule 370(1): amended, on 2 May 2024, by [rule 96](../2024/35-family-court-amendment-rules-2024.md#LMS946816) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 370(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 370(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -9090,7 +9432,7 @@ SR 1992/109 [r 447](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The affidavit may have annexed to it a copy of any document relied on by the applicant in support of the application (for example, if the survivor has chosen option A, a copy of the notice required to be lodged by [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of the Act).
 
-(3) Unless a Judge or Registrar directs otherwise, a respondent must, within 20 working days of service on the respondent of the application under the Act, file and serve on the applicant an affidavit sufficient to inform the court of the facts relied on by the respondent.
+(3) Unless the court or a Registrar directs otherwise, a respondent must, within 20 working days of service on the respondent of the application under the Act, file and serve on the applicant an affidavit sufficient to inform the court of the facts relied on by the respondent.
 
 (4) The affidavit to be filed and served by the respondent—
 
@@ -9105,6 +9447,7 @@ SR 2001/380 r 8
 - Rule 392(1)(c): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 392(1)(e): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 392(1)(e)(ii): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 392(3): amended, on 2 May 2024, by [rule 97](../2024/35-family-court-amendment-rules-2024.md#LMS946817) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9140,7 +9483,7 @@ SR 2001/380 r 12(2)
 
 (1) In [rules 398 to 404](#DLM150101),—
 
-**party A** means a party to proceedings who is required, by these rules or by a direction of a Judge, to file an affidavit of assets and liabilities
+**party A** means a party to proceedings who is required, by these rules or by a direction of the court, to file an affidavit of assets and liabilities
 
 **party B** means the other party to the proceedings.
 
@@ -9153,6 +9496,7 @@ SR 2001/380 r 12(2)
 <details><summary>Amendment history</summary>
 
 - Rule 397: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 397(1) **party A**: amended, on 2 May 2024, by [rule 98](../2024/35-family-court-amendment-rules-2024.md#LMS946819) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9170,13 +9514,15 @@ SR 2001/380 r 12(2)
 - (a) an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659); or
 - (b) an application for a direction as to the time within which he or she must file an affidavit of assets and liabilities, in which case the application must include an explanation of why the affidavit is not filed within the prescribed time.
 
-(3) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, require a party to any proceedings (not being proceedings under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act) to file, within the time specified by the Judge, an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659).
+(3) The court may, on its own initiative or on an interlocutory application for the purpose, require a party to any proceedings (not being proceedings under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Act) to file, within the time specified by the court, an affidavit of assets and liabilities in [form P(R) 1](#DLM2512659).
 
-(4) Party A must serve on party B a copy of any affidavit of assets and liabilities filed in accordance with this rule or a direction of a Judge.
+(4) Party A must serve on party B a copy of any affidavit of assets and liabilities filed in accordance with this rule or a direction of the court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 398: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 398(3): replaced, on 2 May 2024, by [rule 99(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946820) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 398(4): amended, on 2 May 2024, by [rule 99(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946820) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9184,7 +9530,7 @@ SR 2001/380 r 12(2)
 
 #### 399 Failure by applicant to file affidavit of assets and liabilities
 
-If party A is the applicant in the proceedings, and he or she fails to file an affidavit of assets and liabilities as required by these rules or a direction of a Judge, a Judge may order that the application be—
+If party A is the applicant in the proceedings, and he or she fails to file an affidavit of assets and liabilities as required by these rules or a direction of the court, the court may order that the application be—
 
 - (a) dismissed; or
 - (b) stayed until the affidavit is filed and served as required.
@@ -9192,6 +9538,7 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 <details><summary>Amendment history</summary>
 
 - Rule 399: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 399: amended, on 2 May 2024, by [rule 100](../2024/35-family-court-amendment-rules-2024.md#LMS946821) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9204,23 +9551,26 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 - (a) is incomplete; or
 - (b) fails to accurately set out the nature and value of the property of party A.
 
-(2) If party A fails to file an affidavit of assets and liabilities as required by these rules or a direction of a Judge, or if party B considers that party A has filed an inadequate affidavit of assets and liabilities, party B may apply to the court, either without notice or on notice, for—
+(2) If party A fails to file an affidavit of assets and liabilities as required by these rules or a direction of the court, or if party B considers that party A has filed an inadequate affidavit of assets and liabilities, party B may apply to the court, either without notice or on notice, for—
 
 - (a) an order requiring party A to attend at a time and place stated in the order for examination by the court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities; or
 - (b) an order, under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Act, for an inquiry into the nature and value of the property of party A that is or may be in issue in the proceedings.
 
-(3) On an application for an order under subclause (2)(a), a Judge or Registrar may make an order for the attendance and examination by the court of party A and for the production of any books or documents relating to party A's property.
+(3) On an application for an order under subclause (2)(a), the court or a Registrar may make an order for the attendance and examination by the court of party A and for the production of any books or documents relating to party A's property.
 
 (4) An order under subclause (3) must—
 
 - (a) be in [form P(R) 3](#DLM2512661); and
 - (b) be served personally on party A.
 
-(5) In exercising the court's power under section 40 of the Act to make an order as to costs, a Judge must take into account a failure by any party to file an affidavit of assets and liabilities or, as the case requires, the filing of an inadequate affidavit of assets and liabilities.
+(5) In exercising the power under [section 40](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441715) of the Act to make an order as to costs, a Judge or Family Court Associate must take into account a failure by any party to file an affidavit of assets and liabilities or, as the case requires, the filing of an inadequate affidavit of assets and liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Rule 400: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 400(2): amended, on 2 May 2024, by [rule 101(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946822) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 400(3): amended, on 2 May 2024, by [rule 101(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946822) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 400(5): replaced, on 2 May 2024, by [rule 101(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946822) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9228,20 +9578,23 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 #### 401 Failure to attend for examination or to comply with directions
 
-(1) If party A fails to attend for examination at the time and place appointed, a Judge may issue a warrant in [form P(R) 4](#DLM2512662) to arrest party A and bring him or her before the court as soon as possible.
+(1) If party A fails to attend for examination at the time and place appointed, the court may issue a warrant in [form P(R) 4](#DLM2512662) to arrest party A and bring him or her before the court as soon as possible.
 
 (2) Subclause (3) applies if party A—
 
 - (a) fails to comply with an order made under [rule 400(3)](#DLM150103); or
-- (b) on attending, or being brought before, the court for examination, wilfully and without lawful excuse disobeys a direction given to him or her by the Judge in relation to that examination (including a direction to answer questions).
+- (b) on attending, or being brought before, the court for examination, wilfully and without lawful excuse disobeys a direction given to him or her by the court in relation to that examination (including a direction to answer questions).
 
-(3) Party A may continue in the proceedings (whether as applicant or respondent) only if Judge orders that party A be allowed to continue, and the Judge may make that order on such terms as the Judge thinks fit.
+(3) Party A may continue in the proceedings (whether as applicant or respondent) only if the court orders that party A be allowed to continue, and the court may make that order on such terms as it thinks fit.
 
 (4) Nothing in subclause (3) limits [section 212](../../../act/public/2016/49-district-court-act-2016.md#DLM6942601) of the District Court Act 2016 (which relates to committal for contempt).
 
 <details><summary>Amendment history</summary>
 
 - Rule 401: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 401(1): amended, on 2 May 2024, by [rule 102(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946823) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 401(2)(b): amended, on 2 May 2024, by [rule 102(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946823) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 401(3): replaced, on 2 May 2024, by [rule 102(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946823) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 401(4): amended, on 1 July 2019, by [rule 68](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194129) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -9250,7 +9603,7 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 #### 402 Power to summon witness
 
-(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM2512663), requiring a person (other than party A) to appear before the court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
+(1) The court or Registrar may issue a summons in [form P(R) 5](#DLM2512663), requiring a person (other than party A) to appear before the court as a witness at the time and place appointed in the summons, if the court or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
 
 - (a) has possession of a book, paper, or document relating to the affairs or property of party A; or
 - (b) is capable of giving information concerning party A's property, or liabilities, or both.
@@ -9259,18 +9612,21 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 (3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356) are tendered to that person.
 
-(4) On the failure of a person to appear before the court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM2512664) to arrest the person and bring the person before the court as soon as possible.
+(4) On the failure of a person to appear before the court in answer to a summons under subclause (1), the court may issue a warrant in [form P(R) 6](#DLM2512664) to arrest the person and bring the person before the court as soon as possible.
 
 SR 2001/380 r 18
 
 <details><summary>Amendment history</summary>
 
+- Rule 402(1): amended, on 2 May 2024, by [rule 103(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946824) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 402(1): amended, on 2 May 2024, by [rule 103(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946824) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 402(1): amended, on 31 March 2014, by [rule 39(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(1): amended, on 3 August 2009, by [rule 11](../2009/185-family-courts-amendment-rules-2009.md#DLM2167028) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 402(1)(a): amended, on 31 March 2014, by [rule 39(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(1)(b): amended, on 31 March 2014, by [rule 39(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(2): amended, on 31 March 2014, by [rule 39(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884270) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 402(3): amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
+- Rule 402(4): amended, on 2 May 2024, by [rule 103(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946824) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9306,7 +9662,7 @@ SR 2001/380 r 19
 
 (3) A witness may be cross-examined by party A or his or her lawyer.
 
-(4) An examination under [rule 400](#DLM150103) may from time to time be adjourned by the Judge to a time and place then appointed.
+(4) An examination under [rule 400](#DLM150103) may from time to time be adjourned by the court to a time and place then appointed.
 
 (5) On an examination under [rule 400](#DLM150103), the following sections apply, so far as applicable and with all necessary modifications, as if the examination were the hearing of a charge:
 
@@ -9322,6 +9678,7 @@ SR 2001/380 r 20
 - Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 404(3): amended, on 31 March 2014, by [rule 41(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 404(4): amended, on 2 May 2024, by [rule 104](../2024/35-family-court-amendment-rules-2024.md#LMS946825) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 404(5)(a): amended, on 1 July 2013, by [rule 7(1)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 - Rule 404(5)(b): amended, on 1 July 2013, by [rule 7(2)](../2013/181-family-courts-amendment-rules-2013.md#DLM5185522) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
@@ -9396,19 +9753,25 @@ SR 1988/213 r 24
 
 #### 412 Service on persons other than parties
 
-(1) A party to proceedings under the Act may apply to a Registrar for a direction that a person who is not a party be served.
+(1) A party to proceedings under the Act may apply to a Registrar or Family Court Associate for a direction that a person who is not a party be served.
 
 (2) The application must state the reasons why the person specified in the application should be served.
 
-(3) If the Registrar is satisfied that the person specified in the application should be served, the Registrar must direct accordingly.
+(3) If the Registrar or Family Court Associate is satisfied that the person specified in the application should be served, the Registrar or Family Court Associate must direct accordingly.
 
-(4) If the Registrar declines to give a direction under this rule, the party seeking the direction may request that the matter be referred to a Judge, who may give or decline the direction as the Judge thinks fit.
+(4) If a Registrar declines to give a direction under this rule, the party seeking the direction may request that the matter be referred to a Family Court Associate, who may give or decline the direction as the Family Court Associate thinks fit.
+
+(5) If a Family Court Associate declines to give a direction under this rule, the party seeking the direction may request that the matter be referred to a Judge, who may give or decline the direction as the Judge thinks fit.
 
 SR 1988/213 r 32
 
 <details><summary>Amendment history</summary>
 
+- Rule 412(1): amended, on 2 May 2024, by [rule 105(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946826) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 412(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 412(3): amended, on 2 May 2024, by [rule 105(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946826) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 412(4): replaced, on 2 May 2024, by [rule 105(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946826) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 412(5): inserted, on 2 May 2024, by [rule 105(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946826) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9420,13 +9783,14 @@ SR 1988/213 r 32
 
 (2) The request may be made orally or in writing but, if made orally, must be confirmed in writing as soon as possible.
 
-(3) Under [section 66(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093) of the Act, a Judge may (at any stage of the proceedings) direct a Registrar to convene a pre-hearing conference.
+(3) Under [section 66(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093) of the Act, a Judge or Family Court Associate may (at any stage of the proceedings) direct a Registrar to convene a pre-hearing conference.
 
 SR 1988/213 r 19
 
 <details><summary>Amendment history</summary>
 
 - Rule 413(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 413(3): amended, on 2 May 2024, by [rule 106](../2024/35-family-court-amendment-rules-2024.md#LMS946827) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9442,7 +9806,7 @@ SR 1988/213 r 20
 
 #### 415 Fixing date and time for hearing
 
-(1) Unless a Judge in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act—
+(1) Unless the court in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act—
 
 - (a) before a request for the convening of a pre-hearing conference in respect of the application has been disposed of; or
 - (b) before the time for the filing of a notice of intention to appear has expired.
@@ -9468,6 +9832,7 @@ SR 1988/213 r 22
 
 <details><summary>Amendment history</summary>
 
+- Rule 415(1): amended, on 2 May 2024, by [rule 107](../2024/35-family-court-amendment-rules-2024.md#LMS946828) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 415(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 415(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 415(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -9481,11 +9846,17 @@ SR 1988/213 r 22
 (1) An application under the Act (not being an interlocutory application) may not be heard unless, in respect of each respondent on whom service is not altogether dispensed with, either—
 
 - (a) the court is satisfied that the respondent has taken some steps in the proceedings; or
-- (b) an affidavit in [form G 8](#DLM2512086) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court or a Judge.
+- (b) an affidavit in [form G 8](#DLM2512086) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court.
 
 (2) If an order in [form G 9](#DLM2512087) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM2512088)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM2512089).
 
 SR 1988/213 r 34(1), (4)
+
+<details><summary>Amendment history</summary>
+
+- Rule 416(1)(b): amended, on 2 May 2024, by [rule 108](../2024/35-family-court-amendment-rules-2024.md#LMS946829) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM6024533"></a>
 
@@ -9538,11 +9909,11 @@ In this Part, unless the context otherwise requires,—
 - (a) a defended hearing (*see* [rule 416ZF](#DLM6024596)):
 - (b) a submissions-only hearing (*see* [rule 416ZG](#DLM6024598)):
 - (c) a formal proof hearing (*see* [rule 416ZH](#DLM6024599)):
-- (d) any other form of hearing as directed by a Judge
+- (d) any other form of hearing as directed by the court
 
 **notice of response** means a notice in an approved form that serves the function of a notice of defence, a notice of intention to appear, or an appearance (as required) and that is filed and served by a respondent or other person under [rule 416K](#DLM6024569)
 
-**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 1](#DLM150160) or 10
+**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 1](#DLM150160) or [10](#DLM6026323)
 
 **track** means any one of the following procedural tracks described in this Part:
 
@@ -9554,6 +9925,7 @@ In this Part, unless the context otherwise requires,—
 
 - Rule 416B: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416B **complex case**: amended, on 1 September 2017, by [rule 23](../2017/189-family-court-amendment-rules-2017.md#DLM7377231) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416B **hearing** paragraph (d): amended, on 2 May 2024, by [rule 109](../2024/35-family-court-amendment-rules-2024.md#LMS946831) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9579,7 +9951,7 @@ In this Part, unless the context otherwise requires,—
 - (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or on an interim order or orders made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018 and required to be dealt with as if the proceedings were commenced by an application made without notice (*see* [rule 316B](#LMS228222)):
 - (c) simple track—for uncontested proceedings (ie, for proceedings commenced by an application for a consent order and proceedings in which no notice of response is filed) (*see* [rule 416V](#DLM6024583)).
 
-(4) There are 5 kinds of conferences. Except as provided in [rule 416U(2)](#DLM6024582) (which is subject to rule 416U(6)), none of the conferences are mandatory. No more than 1 of each kind of conference should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
+(4) There are 5 kinds of conferences. Except as provided in [rule 416U(2)](#DLM6024582) (which is subject to rule 416U(6)), none of the conferences are mandatory.
 
 (5) The kinds of conference available are—
 
@@ -9604,6 +9976,7 @@ In this Part, unless the context otherwise requires,—
 - Rule 416C(3)(b): amended, on 1 July 2020, by [rule 8](../2020/135-family-court-amendment-rules-2020.md#LMS358596) of the Family Court Amendment Rules 2020 (LI 2020/135).
 - Rule 416C(3)(b): amended, on 1 July 2019, by [rule 38](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194053) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416C(4): replaced, on 5 June 2020, by [rule 11](../2020/105-family-court-emergency-amendment-rules-2020.md#LMS349063) of the Family Court (Emergency) Amendment Rules 2020 (LI 2020/105).
+- Rule 416C(4): amended, on 2 May 2024, by [rule 110](../2024/35-family-court-amendment-rules-2024.md#LMS946832) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 416C(5): replaced, on 1 September 2017, by [rule 24](../2017/189-family-court-amendment-rules-2017.md#DLM7377233) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -9803,11 +10176,11 @@ If a party to any of the following applications under the Act is or has been inv
 - (d) a notice to respondent (which indicates that the application has been made and how, in general terms, it may be responded to or defended) in [form COC 1](#DLM6026324) or, if the respondent resides outside New Zealand, in [form COC 2](#DLM6026325):
 - (e) any other document required, by the Act or these rules, to be issued for service.
 
-(2) A Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
+(2) A Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or the court directs otherwise on an interlocutory application for the purpose.
 
 (3) The documents must be served as provided in [rule 35(1)](#DLM144199), and rule 35(2) applies.
 
-(4) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (1)(b)—
+(4) The court may, on its own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (1)(b)—
 
 - (a) not be served on any or all of the persons required or intended to be served with the application; or
 - (b) not be served on any or all of those persons for the time being.
@@ -9818,7 +10191,9 @@ If a party to any of the following applications under the Act is or has been inv
 - Rule 416I(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416I(1): amended, on 1 September 2017, by [rule 26(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 416I(1)(d): amended, on 1 September 2017, by [rule 26(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416I(2): amended, on 2 May 2024, by [rule 111(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946833) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 416I(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416I(4): amended, on 2 May 2024, by [rule 111(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946833) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9870,11 +10245,11 @@ If a party to any of the following applications under the Act is or has been inv
 
 (3) The notice of response must be filed and served—
 
-- (a) within 21 days after the person is served with the application or within any shorter time directed by a Judge or Registrar; or
+- (a) within 21 days after the person is served with the application or within any shorter time directed by the court or a Registrar; or
 - (b) if the person resides outside New Zealand, unless the court orders otherwise, within—
   - (i) 30 days if the person is served within the Commonwealth of Australia; or
   - (ii) 50 days if the person is served outside New Zealand or the Commonwealth of Australia; or
-- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the Judge or Registrar must fix on an interlocutory application that the applicant must make for the purpose.
+- (c) if the person is the subject of an order for substituted service (*see* [rule 126](#DLM145646)), within the time that the court or a Registrar must fix on an interlocutory application that the applicant must make for the purpose.
 
 (4) The following rules apply, with all necessary modifications (such as treating the references to a notice of defence as references to a notice of response), in relation to a person who is served with an application:
 
@@ -9885,6 +10260,8 @@ If a party to any of the following applications under the Act is or has been inv
 
 - Rule 416K: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416K(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416K(3)(a): amended, on 2 May 2024, by [rule 112(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946834) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416K(3)(c): amended, on 2 May 2024, by [rule 112(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946834) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9963,12 +10340,18 @@ If a party to any of the following applications under the Act is or has been inv
 - (i) direct the parties to attend a parenting information programme (but only in accordance with [section 46O](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027390) of the Act):
 - (j) change the track on which the proceedings are being dealt with.
 
+(3) If an application is made on notice and is proceeding on the simple track or standard track (other than in a proceeding classified as a complex case), a Family Court Associate may, at any stage of the proceeding, except as otherwise specifically provided in the Act or this Part and without limitation, do any of the following:
+
+- (a) convene a settlement conference and make 1 or more consent orders:
+- (b) do all or any of the things specified in subclause (2)(b) to (j).
+
 <details><summary>Amendment history</summary>
 
 - Rule 416P: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416P(2)(d): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416P(2)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 416P(2)(e): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416P(3): inserted, on 2 May 2024, by [rule 113](../2024/35-family-court-amendment-rules-2024.md#LMS946835) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9978,13 +10361,15 @@ If a party to any of the following applications under the Act is or has been inv
 
 A party may not, after filing an initial affidavit in support (whether with an application or with a notice of response), file a further affidavit of evidence except—
 
-- (a) as directed by a Judge; or
-- (b) with the leave of a Judge; or
+- (a) as directed by the court; or
+- (b) with the leave of the court; or
 - (c) where the party is seeking, under [rule 47](#DLM144714) (as applied by [rule 416N](#DLM6024572)), further evidence or an admission.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416Q: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Q(a): amended, on 2 May 2024, by [rule 114](../2024/35-family-court-amendment-rules-2024.md#LMS946836) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Q(b): amended, on 2 May 2024, by [rule 114](../2024/35-family-court-amendment-rules-2024.md#LMS946836) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -9992,13 +10377,21 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 #### 416R What happens when FDR is ordered
 
-(1) If the parties to proceedings under the Act are ordered under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act to attend FDR, no further steps may be taken in the proceedings, except with the leave of a Judge, until the court receives the form required by [section 13(1)](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616839) of the Family Dispute Resolution Act 2013.
+(1) If the parties to proceedings under the Act are ordered under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act to attend FDR, no further steps may be taken in the proceedings, except with the leave of the court, until the court receives the form required by [section 13(1)](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616839) of the Family Dispute Resolution Act 2013.
 
-(2) After the court receives that form, a Judge must review the application on the papers in Chambers in light of the outcome of FDR and make whatever orders or directions he or she thinks fit, including (if necessary) identifying which type of conference or hearing is to follow.
+(2) After the court receives that form, a Family Court Associate or Judge must review the application on the papers in Chambers in light of the outcome of FDR.
+
+(3) Following the review of the papers,—
+
+- (a) the Family Court Associate or Judge may make any directions they think fit, including (if necessary) identifying which type of conference or hearing is to follow (for example, a Family Court Associate may direct that a settlement conference be convened so that they may make consent orders):
+- (b) the Judge may make any orders they think fit.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416R: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416R(1): amended, on 2 May 2024, by [rule 115(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946837) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416R(2): replaced, on 2 May 2024, by [rule 115(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946837) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416R(3): inserted, on 2 May 2024, by [rule 115(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946837) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10017,29 +10410,30 @@ A party may not, after filing an initial affidavit in support (whether with an a
 (1) Proceedings must be dealt with on the standard track if—
 
 - (a) a notice of response to an application filed on notice is filed and served within the required time; or
-- (b) a Judge directs that the proceedings be dealt with on the standard track.
+- (b) the court directs that the proceedings be dealt with on the standard track.
 
-(2) When proceedings are dealt with on the standard track, as soon as practicable after a notice of response is filed and served, the application and notice must be referred to a Judge for consideration on the papers in Chambers.
+(2) When proceedings are dealt with on the standard track, as soon as practicable after a notice of response is filed and served, the application and notice must be referred to a Family Court Associate or Judge for consideration on the papers in Chambers.
 
-(3) Following that consideration, the Judge may make whatever directions and interim orders he or she thinks fit and must, unless the parties are directed to FDR, do 1 of the following:
+(3) Following that consideration,—
 
-- (a) direct that an issues conference be convened (*see* [rule 416X](#DLM6024587)), unless paragraph (b) or (c) applies:
-- (b) direct that a settlement conference be convened (*see* [rule 416Y](#DLM6024588)), but only if it appears that issues in dispute are likely, without an issues conference, to be able to be settled by way of a settlement conference:
-- (c) direct that the application proceed to a hearing (*see* [rules 416ZD to 416ZH](#DLM6024594)), but only if it appears that the issues in dispute will only be able to be resolved by way of a hearing.
+- (a) the Family Court Associate or Judge may make any directions they think fit and must, unless the parties are directed to FDR, make 1 of the following directions:
+  - (i) a direction that an issues conference be convened (*see* [rule 416X](#DLM6024587)):
+  - (ii) a direction that a settlement conference be convened (*see* [rule 416Y](#DLM6024588)), but only if it appears that issues in dispute are likely, without an issues conference, to be able to be settled by way of a settlement conference:
+  - (iii) a direction that the application proceed to a hearing (*see* [rules 416ZD to 416ZH](#DLM6024594)):
+- (b) the Judge may also make any interim orders they think fit.
 
-(4) If no notice of response is filed and served within the time required by [rule 416K(3)](#DLM6024569), the application must be dealt with on the simple track.
+(4) *\[Revoked\]*
 
-(5) At the end of an issues conference held for proceedings on the standard track, unless the Judge directs the parties to attend FDR, the judge must—
-
-- (a) identify the issues in dispute; and
-- (b) direct—
-  - (i) that a settlement conference be convened; or
-  - (ii) that the application proceed to a hearing.
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 416S: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 416S(3): amended, on 1 September 2017, by [rule 28](../2017/189-family-court-amendment-rules-2017.md#DLM7377239) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416S(1)(b): amended, on 2 May 2024, by [rule 116(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946838) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416S(2): amended, on 2 May 2024, by [rule 116(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946838) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416S(3): replaced, on 2 May 2024, by [rule 116(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946838) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416S(4): revoked, on 2 May 2024, by [rule 116(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946838) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416S(5): revoked, on 2 May 2024, by [rule 116(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946838) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10074,7 +10468,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 #### 416UA Complex case on standard track or without notice track
 
-(1) A Judge may classify as a **complex case** any proceedings that are being dealt with on the standard track or without notice track, but only if the Judge is satisfied that the proceedings require a greater degree of judicial oversight than is ordinarily provided in proceedings under the Act.
+(1) The court may classify as a **complex case** any proceedings that are being dealt with on the standard track or without notice track, but only if the court is satisfied that the proceedings require a greater degree of judicial oversight than is ordinarily provided in proceedings under the Act.
 
 (2) The kind of features that indicate that particular proceedings require a greater degree of judicial oversight than is ordinarily provided include the following:
 
@@ -10082,17 +10476,21 @@ A party may not, after filing an initial affidavit in support (whether with an a
 - (b) that the personalities or behaviour of the parties, or any of the parties, indicate that there may be a serious risk to the physical or psychological safety or well-being of any child involved in the case:
 - (c) novel or difficult legal, technical, or evidential issues.
 
-(3) If a case is classified as a complex case,—
+(3) If a case is classified as a complex case by a Judge, the Judge must personally (wherever practicable) take over all subsequent steps in the proceedings unless or until the Judge decides that it is no longer a complex case.
 
-- (a) the Judge who so classified the proceedings must personally (wherever practicable) take over all subsequent steps in the proceedings, unless or until the Judge decides that it is no longer a complex case; and
-- (b) case management conferences may be convened at any time in connection with the proceedings.
+(4) If a case is classified as a complex case by a Family Court Associate, a Judge must personally take over all subsequent steps in the proceedings unless or until the Judge decides that it is no longer a complex case.
+
+(5) A case management conference may be convened at any time in connection with any proceedings classified as a complex case.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416UA: inserted, as rule 416T, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416UA rule number: replaced, on 1 September 2017, by [rule 29(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 416UA heading: amended, on 1 September 2017, by [rule 29(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
-- Rule 416UA(1): amended, on 1 September 2017, by [rule 29(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416UA(1): replaced, on 2 May 2024, by [rule 117(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946840) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416UA(3): replaced, on 2 May 2024, by [rule 117(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946840) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416UA(4): inserted, on 2 May 2024, by [rule 117(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946840) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416UA(5): inserted, on 2 May 2024, by [rule 117(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946840) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10102,34 +10500,42 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (1) Proceedings to be dealt with on the simple track are—
 
-- (a) proceedings commenced by an application for a consent order; and
+- (a) proceedings commenced by an application for a consent order; or
 - (b) proceedings commenced by an application on notice in which no respondent has filed a notice of response within the time required for the filing of that notice.
 
-(2) When proceedings are dealt with on the simple track, a Judge must consider the application on the papers in Chambers.
+(2) When proceedings are dealt with on the simple track, a Family Court Associate or Judge must consider the application on the papers in Chambers.
 
 (3) That consideration must take place,—
 
 - (a) if the application was made by consent, within 2 weeks after it was filed (where reasonably practicable); and
 - (b) in any other case, as soon as practicable.
 
-(4) Following that consideration, the Judge must, if possible, dispose of the proceedings by making all necessary final orders.
+(4) Following that consideration,—
 
-(5) If it is not possible to dispose of the proceedings at that time, the Judge may make any directions and interim orders he or she considers appropriate, and must (whether or not any interim orders are made) do at least 1 of the following:
+- (a) the Family Court Associate must, if possible, dispose of the proceedings by convening a settlement conference (which may be held by electronic means (*see* [rule 416W](#DLM6024585))) and making orders by consent:
+- (b) the Judge must, if possible, dispose of the proceedings by making all necessary final orders.
 
-- (a) direct the parties to attend an issues conference:
-- (b) direct that the application proceed to a formal proof hearing:
-- (c) direct any party to provide further written information or evidence, in which case, on receipt of the information or evidence, a Judge (not necessarily the same Judge who originally considered the application) must again consider the matter on the papers; and subclause (4) and this subclause then apply.
+(5) If it is not possible to dispose of the proceedings at that time,—
 
-(6) The only conference that can be held for proceedings on the simple track is an issues conference.
+- (a) the Family Court Associate or Judge may make any directions they consider appropriate, but must make at least 1 of the following directions:
+  - (i) a direction that the parties attend an issues conference (*see* [rule 416X](#DLM6024587)):
+  - (ii) a direction that the application proceed to a formal proof hearing (*see* [rule 416ZH](#DLM6024599)):
+  - (iii) a direction that any party provide further written information or evidence, in which case, on receipt of the information or evidence, a Family Court Associate or Judge (not necessarily the same Family Court Associate or Judge who originally considered the application) must again consider the matter on the papers and subclause (4) and this subclause then apply; and
+- (b) a Judge who considers an application on the papers may make any interim orders they think appropriate.
 
-(7) At the end of an issues conference held for proceedings on the simple track, the Judge must—
+(6) *\[Revoked\]*
 
-- (a) direct that the application proceed to a formal proof hearing; or
-- (b) direct that the matter be dealt with on the standard track.
+(7) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 416V: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416V(1)(a): amended, on 2 May 2024, by [rule 118(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416V(2): amended, on 2 May 2024, by [rule 118(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416V(4): replaced, on 2 May 2024, by [rule 118(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416V(5): replaced, on 2 May 2024, by [rule 118(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416V(6): revoked, on 2 May 2024, by [rule 118(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416V(7): revoked, on 2 May 2024, by [rule 118(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946841) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10153,24 +10559,36 @@ A party may not, after filing an initial affidavit in support (whether with an a
 - (d) a pre-hearing conference (*see* [rule 416ZB](#DLM6024591)):
 - (e) a case management conference (*see* [rule 416ZC](#DLM6024592)).
 
-(2) When a Judge directs that a conference be held, the Judge may give the direction on such terms as the Judge thinks fit, and [rule 175B(1) and (2)](#DLM2524738) (about a Registrar giving notice of a conference) applies as if the conference were a judicial conference.
+(2) When the court directs that a conference be held, the court may give the direction on such terms as it thinks fit, and [rule 175B(1) and (2)](#DLM2524738) (about a Registrar giving notice of a conference) applies as if the conference were a judicial conference.
 
-(3) Parties must attend a conference if directed to do so by a Judge and parties’ lawyers may also attend.
+(3) Parties must attend a conference if directed to do so by the court and parties’ lawyers may also attend.
 
-(4) Every conference under this Part must be presided over by a Judge.
+(4) Every conference under this Part, other than a case management conference, must be presided over by a Family Court Associate or Judge.
 
-(5) The presiding Judge may do any of the relevant things listed in [rule 175D(2)](#DLM2524740) at any conference under this Part, other than at a settlement conference (except as provided in [rule 416Y(5)](#DLM6024588)).
+(4A) A case management conference may only be presided over by a Judge.
 
-(6) A conference may be held by way of teleconference, video conference, or any other electronic means, as directed by a Judge or Registrar.
+(5) A Judge presiding over a conference may do any of the relevant things listed in [rule 175D(2)](#DLM2524740) at any conference under this Part, other than at a settlement conference (except as provided in [rule 416Y(5)](#DLM6024588)).
 
-(7) As soon as practicable after every conference, a Registrar must provide the parties with a record of all orders made and directions given by the Judge at the conference.
+(5A) A Family Court Associate presiding over an issues conference, a directions conference, or a pre-hearing conference may make any of the orders and directions that they make under [rule 175D(2)](#DLM2524740).
+
+(6) A conference may be held by way of teleconference, video conference, or any other electronic means, as directed by the court or a Registrar.
+
+(7) As soon as practicable after every conference, a Registrar must provide the parties with a record of all orders made and directions given by the presiding officer at the conference.
 
 (8) [Rule 176](#DLM146711) (about non-compliance with orders made and directions given at a conference) applies to every conference held under this Part as if it were a judicial conference.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416W(2): replaced, on 2 May 2024, by [rule 119(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 416W(3): replaced, on 1 July 2020, by [rule 10](../2020/135-family-court-amendment-rules-2020.md#LMS358598) of the Family Court Amendment Rules 2020 (LI 2020/135).
+- Rule 416W(3): amended, on 2 May 2024, by [rule 119(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(4): replaced, on 2 May 2024, by [rule 119(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(4A): inserted, on 2 May 2024, by [rule 119(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(5): amended, on 2 May 2024, by [rule 119(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(5A): inserted, on 2 May 2024, by [rule 119(5)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(6): amended, on 2 May 2024, by [rule 119(6)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416W(7): amended, on 2 May 2024, by [rule 119(7)](../2024/35-family-court-amendment-rules-2024.md#LMS946842) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 416W(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -10187,11 +10605,25 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 #### 416X Issues conference
 
-The purpose of an issues conference is to enable a Judge, having seen and spoken with the parties to an application, to make any orders or give any directions the Judge thinks fit, and to do the things referred to in [rule 416S(5)](#DLM6024579) or [416V(7)](#DLM6024583) (as applicable).
+(1) The purpose of an issues conference is to enable the presiding Family Court Associate or Judge, having seen and spoken with the parties to an application, to give directions in accordance with subclauses (2) and (3) (as applicable) and make any other directions they think fit.
+
+(2) At the end of an issues conference held for proceedings on the simple track, the presiding Family Court Associate or Judge must—
+
+- (a) direct that the application proceed to a formal proof hearing; or
+- (b) direct that the matter be dealt with on the standard track.
+
+(3) At the end of an issues conference held for proceedings on the standard track, unless a Family Court Associate or Judge has directed the parties to attend FDR, the presiding Family Court Associate or Judge must—
+
+- (a) identify the issues in dispute; and
+- (b) direct—
+  - (i) that a settlement conference be convened (which may be convened immediately following the issues conference); or
+  - (ii) that the application proceed to a hearing.
+
+(4) A Judge presiding over an issues conference may also make any orders they think appropriate.
 
 <details><summary>Amendment history</summary>
 
-- Rule 416X: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416X: replaced, on 2 May 2024, by [rule 120](../2024/35-family-court-amendment-rules-2024.md#LMS946844) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10199,7 +10631,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416Y Settlement conference
 
-(1) Under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Act, the purpose of a settlement conference is to enable a Judge to—
+(1) Under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Act, the purpose of a settlement conference is to enable a Family Court Associate or Judge presiding over the conference (the **presiding officer**) to—
 
 - (a) ascertain whether any or all of the issues in dispute between the parties can be settled; and
 - (b) settle those issues.
@@ -10209,26 +10641,33 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 - (a) [rule 178(3) and (4)](#DLM146713) applies; and
 - (b) [rule 179(3)](#DLM146714) applies.
 
-(3) A Judge may, on request by a party, permit any person to attend a settlement conference as a support person for that party, and the Judge must agree to such a request unless he or she considers there is a good reason why the named support person should not be permitted to be present.
+(3) The presiding officer may, on request by a party, permit any person to attend a settlement conference as a support person for that party, and the presiding officer must agree to such a request unless the presiding officer considers there is a good reason why the named support person should not be permitted to be present.
 
-(4) At the conclusion of a settlement conference the Judge may make any direction that he or she thinks fit and must do 1 or more of the following:
+(4) At the conclusion of a settlement conference the presiding officer may make any directions that they think fit and must do 1 or more of the following:
 
 - (a) make a consent order (under [section 46Q(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Act) settling some or all of the issues in dispute:
 - (b) direct that the application proceed to a hearing, but only if—
-  - (i) the Judge is satisfied that all the issues in dispute between the parties cannot be settled at the settlement conference; and
-  - (ii) the Judge has indicated to the persons attending the conference that he or she has formed that view:
+  - (i) the presiding officer is satisfied that all the issues in dispute between the parties cannot be settled at the settlement conference; and
+  - (ii) the presiding officer has indicated to the persons attending the conference that the presiding officer has formed that view:
 - (c) if [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act applies, direct the parties to attend FDR.
 
-(5) If the Judge directs, under subclause (4)(b), that the application proceed to a hearing,—
+(5) If the presiding officer directs, under subclause (4)(b), that the application proceed to a hearing,—
 
-- (a) the Judge may do any of the relevant things referred to in [rule 175D(2)](#DLM2524740), and may also do anything referred to in [rule 416Z(2)](#DLM6024589); and
-- (b) if the Judge directs also that a directions conference be held, the directions conference must be convened, if reasonably practicable, within 4 weeks after the settlement conference.
+- (a) the presiding officer may do any of the relevant things referred to in [rule 175D(2)](#DLM2524740); and
+- (b) the presiding officer may do anything referred to in [rule 416Z(2)](#DLM6024589); and
+- (c) if the presiding officer directs also that a directions conference be held, the directions conference must be convened, if reasonably practicable, within 4 weeks after the settlement conference.
 
-(6) A Judge who presides over a settlement conference may also preside over any hearing that follows it, whether or not the parties consent.
+(6) A Judge who presides over a settlement conference may also preside over the hearing of the substantive application, whether or not the parties consent.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416Y: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Y(1): amended, on 2 May 2024, by [rule 121(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Y(3): replaced, on 2 May 2024, by [rule 121(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Y(4): amended, on 2 May 2024, by [rule 121(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Y(4)(b): replaced, on 2 May 2024, by [rule 121(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Y(5): replaced, on 2 May 2024, by [rule 121(5)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Y(6): amended, on 2 May 2024, by [rule 121(6)](../2024/35-family-court-amendment-rules-2024.md#LMS946846) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10236,9 +10675,9 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416Z Directions conference
 
-(1) The purpose of a directions conference is to enable a Judge to make the orders and give the directions that are necessary to ensure that the hearing takes place as early as possible and will enable the determination of the issues in dispute between the parties.
+(1) The purpose of a directions conference is to enable a Family Court Associate or Judge presiding over the conference (the **presiding officer**) to make the orders and give the directions that are necessary to ensure that the hearing takes place as early as possible and will enable the determination of the issues in dispute between the parties.
 
-(2) At the conclusion of a directions conference, unless subclause (3) applies, the Judge—
+(2) At the conclusion of a directions conference, unless subclause (3) applies, the presiding officer—
 
 - (a) must—
   - (i) settle the issues to be determined at the hearing; and
@@ -10246,18 +10685,22 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
   - (iii) approve a timetable for filing and serving any further evidence; and
 - (b) may require the applicant to prepare and file an agreed bundle of documents (which must be paginated) and direct that the costs of preparing that bundle be shared equally between the parties.
 
-(3) If no respondent (being a person who has been served with the application and required to attend the conference) has filed a notice of response within the required time,—
+(3) If no respondent (being a person who has been served with the application and required to attend the conference) has filed a notice of response within the required time, and the presiding officer is a Judge,—
 
 - (a) the Judge may treat the conference as a hearing and may determine the application at that time; and
 - (b) if a respondent attends the conference, [rule 42](#DLM144709) (which sets out when a respondent may be heard) applies as if the conference were a hearing.
 
-(4) If it appears that some or all of the issues in dispute can be determined by way of a submissions-only hearing, the Judge must direct that a submissions-only hearing be held (*see* [rule 416ZG](#DLM6024598)).
+(4) If it appears that some or all of the issues in dispute can be determined by way of a submissions-only hearing, the presiding officer must direct that a submissions-only hearing be held (*see* [rule 416ZG](#DLM6024598)).
 
 (5) If the proceedings are on the without notice track, the period between the directions conference and any subsequent hearing must, where reasonably practicable, be not more than 3 weeks.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416Z: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Z(1): amended, on 2 May 2024, by [rule 122(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946848) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Z(2): amended, on 2 May 2024, by [rule 122(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946848) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Z(3): amended, on 2 May 2024, by [rule 122(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946848) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416Z(4): amended, on 2 May 2024, by [rule 122(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946848) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10294,13 +10737,13 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416ZB Pre-hearing conference
 
-(1) After a directions conference, a Judge may, if he or she considers it necessary, direct that a pre-hearing conference be convened.
+(1) At the end of a directions conference, the presiding officer may, if they consider it necessary, direct that a pre-hearing conference be convened.
 
-(2) The purpose of a pre-hearing conference is to enable a Judge to review a proceeding that is set down for hearing and to make any orders or give any directions that the Judge considers necessary to ensure that the proceeding will be ready to be determined at the hearing.
+(2) The purpose of a pre-hearing conference is to enable the Family Court Associate or Judge presiding over the conference (the **presiding officer**) to review a proceeding that is set down for hearing and to make any orders or give any directions that the presiding officer considers necessary to ensure that the proceeding will be ready to be determined at the hearing.
 
 <details><summary>Amendment history</summary>
 
-- Rule 416ZB: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZB: replaced, on 2 May 2024, by [rule 123](../2024/35-family-court-amendment-rules-2024.md#LMS946851) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10312,9 +10755,12 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 (2) A case management conference may be convened at any time, either by a Judge on his or her own initiative or on application by a party.
 
+(3) Only a Judge may preside over a case management conference.
+
 <details><summary>Amendment history</summary>
 
 - Rule 416ZC: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZC(3): inserted, on 2 May 2024, by [rule 124](../2024/35-family-court-amendment-rules-2024.md#LMS946852) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10328,16 +10774,13 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <a id="DLM6024594"></a>
 
-#### 416ZD What happens when Judge directs that application proceed to hearing
+#### 416ZD What happens when direction is made that application proceed to hearing
 
-(1) When a Judge directs that an application proceed to a hearing, the Judge must at the same time specify what kind of hearing must be held.
-
-(2) *\[Revoked\]*
+When the court directs that an application proceed to a hearing, the court must at the same time specify what kind of hearing must be held.
 
 <details><summary>Amendment history</summary>
 
-- Rule 416ZD: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 416ZD(2): revoked, on 1 July 2020, by [rule 11](../2020/135-family-court-amendment-rules-2020.md#LMS358599) of the Family Court Amendment Rules 2020 (LI 2020/135).
+- Rule 416ZD: replaced, on 2 May 2024, by [rule 125](../2024/35-family-court-amendment-rules-2024.md#LMS946854) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10345,7 +10788,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416ZE Hearings generally
 
-(1) As soon as practicable after a Judge directs that an application proceed to a hearing, a Registrar must (unless the Judge directs otherwise) fix a date and time for the hearing.
+(1) As soon as practicable after the court directs that an application proceed to a hearing, a Registrar must (unless the court directs otherwise) fix a date and time for the hearing.
 
 (2) When a Registrar fixes the date and time for a hearing, he or she must give notice of the date, time, and place of the hearing to the parties as soon as practicable.
 
@@ -10366,7 +10809,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 <details><summary>Amendment history</summary>
 
 - Rule 416ZE: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 416ZE(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416ZE(1): replaced, on 2 May 2024, by [rule 126](../2024/35-family-court-amendment-rules-2024.md#LMS946855) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 416ZE(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -10382,9 +10825,8 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 (2) The total time allowed for a hearing must not exceed the total time calculated in accordance with this subclause and subclause (3):
 
-|  |  |  |
-| --- | --- | --- |
 |  | **Action** | **Time limit (minutes)** |
+| --- | --- | --- |
 | (a) | Examination of parties and witnesses | 10 per person examined |
 | (b) | Cross-examination of witnesses by— |  |
 |  | (i) each party | 40 per person cross-examined |
@@ -10406,7 +10848,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416ZG Submissions-only hearings
 
-(1) A Judge may direct that a hearing be a submissions-only hearing if he or she is satisfied that some or all of the issues in dispute can be determined by a hearing conducted in accordance with subclause (2).
+(1) The court may direct that a hearing be a submissions-only hearing if it is satisfied that some or all of the issues in dispute can be determined by a hearing conducted in accordance with subclause (2).
 
 (2) At a submissions-only hearing,—
 
@@ -10414,11 +10856,15 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 - (b) no witnesses may be called; and
 - (c) no cross-examination of the parties may be conducted (and therefore nothing in [rule 169](#DLM146702) applies).
 
+(2A) A submissions-only hearing must be heard by a Judge.
+
 (3) If, at the end of a submissions-only hearing, all the matters in dispute have not been determined, the Judge may do any of the relevant things referred to in [rule 175D(2)](#DLM2524740) and may also do anything referred to in [rule 416Z(2)](#DLM6024589).
 
 <details><summary>Amendment history</summary>
 
 - Rule 416ZG: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZG(1): replaced, on 2 May 2024, by [rule 127(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946856) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 416ZG(2A): inserted, on 2 May 2024, by [rule 127(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946856) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10526,13 +10972,13 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 #### 419 Sittings when court office closed
 
-(1) The court may sit on a day that is not a working day if a Judge decides that any matters need to be dealt with.
+(1) The court may sit on a day that is not a working day if the court decides that any matters need to be dealt with.
 
-(2) Despite subclause (1), the court may sit on a Sunday, New Year’s Day, Good Friday, or Christmas Day only if a Judge is satisfied that the matters to be dealt with are extremely urgent.
+(2) Despite subclause (1), the court may sit on a Sunday, New Year’s Day, Good Friday, or Christmas Day only if the court is satisfied that the matters to be dealt with are extremely urgent.
 
-(3) For the purpose of a hearing on a day that is not a working day, or of giving effect to an order made at a hearing on a day that is not a working day, the Judge may authorise the issue or receipt of any document that complies with these rules.
+(3) For the purpose of a hearing on a day that is not a working day, or of giving effect to an order made at a hearing on a day that is not a working day, the court may authorise the issue or receipt of any document that complies with these rules.
 
-(4) The Judge may authorise the service of any document issued or received under subclause (3).
+(4) The court may authorise the service of any document issued or received under subclause (3).
 
 (5) Subclauses (1) and (3) override [DCRs 2.1](../2014/179-district-courts-rules-2014.md#DLM4891426) and [2.3](../2014/179-district-courts-rules-2014.md#DLM4891428) (*see* the definition of working day in [rule 8](#DLM144114) of these rules).
 
@@ -10540,8 +10986,12 @@ SR 1992/109 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 419(1): amended, on 2 May 2024, by [rule 128(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946857) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 419(1): amended, on 1 July 2019, by [rule 70(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194132) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 419(2): replaced, on 1 July 2019, by [rule 70(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194132) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 419(2): amended, on 2 May 2024, by [rule 128(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946857) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 419(3): amended, on 2 May 2024, by [rule 128(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946857) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 419(4): amended, on 2 May 2024, by [rule 128(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946857) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 419(5): amended, on 1 July 2014, by [rule 31](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095358) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -10618,7 +11068,7 @@ SR 1992/109 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) A minute of the direction or order made as a result of an application must—
 
 - (a) be noted on the application form; and
-- (b) be signed and dated by the Judge or Registrar making the direction or order.
+- (b) be signed and dated by the Judge, Family Court Associate, or Registrar making the direction or order.
 
 (4) Nothing in this rule limits other requirements to note court records.
 
@@ -10627,6 +11077,7 @@ SR 1996/148 [r 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 424(2): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Rule 424(3)(b): amended, on 2 May 2024, by [rule 129](../2024/35-family-court-amendment-rules-2024.md#LMS946858) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10668,7 +11119,7 @@ In [rules 427 to 430](#DLM150144),—
 - (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
 - (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
 - (c) excludes—
-  - (i) notes made by or for a Judge or Registrar for his or her personal use; and
+  - (i) notes made by or for a Judge, Family Court Associate, or Registrar for his or her personal use; and
   - (ii) any document that discloses the address of an applicant who—
     - (A) is an applicant for a protection order; and
     - (B) has advised the court that he or she wishes his or her address to be kept confidential under [rule 311](#DLM148224); and
@@ -10680,7 +11131,7 @@ In [rules 427 to 430](#DLM150144),—
 - (b) commences on the date on which the proceedings are commenced; and
 - (c) ends,—
   - (i) if there is a sealed judgment or order, 6 years from the date of that sealed judgment or order; or
-  - (ii) if there is no sealed judgment or order, 6 years from the date of the Judge's reasons or minute making the order
+  - (ii) if there is no sealed judgment or order, 6 years from the date of the Judge's or Family Court Associate’s reasons or minute making the order
 
 **second access period** means the period that—
 
@@ -10691,6 +11142,8 @@ In [rules 427 to 430](#DLM150144),—
 <details><summary>Amendment history</summary>
 
 - Rule 426: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 426 **document** paragraph (c)(i): amended, on 2 May 2024, by [rule 130(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946861) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 426 **first access period** paragraph (c)(ii): amended, on 2 May 2024, by [rule 130(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946861) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10741,13 +11194,14 @@ In [rules 427 to 430](#DLM150144),—
 During the second access period—
 
 - (a) a party to a proceeding—
-  - (i) is entitled to have access to an order made in the proceeding by a Judge or Registrar; and
+  - (i) is entitled to have access to an order made in the proceeding by the court or a Registrar; and
   - (ii) may apply to the court under [rule 429](#DLM150147) for permission to access any other document or the court file; and
 - (b) any other person may apply to the court under [rule 429](#DLM150147) for permission to access a document or the court file.
 
 <details><summary>Amendment history</summary>
 
 - Rule 428: replaced, on 1 July 2014, by [rule 33](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095360) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 428(a)(i): amended, on 2 May 2024, by [rule 131](../2024/35-family-court-amendment-rules-2024.md#LMS946862) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10771,19 +11225,19 @@ During the second access period—
 - (a) if the Registrar considers that the applicant has a genuine and proper interest,—
   - (i) make an order permitting the applicant access to the document or court file; or
   - (ii) direct that the application be treated as an interlocutory application on notice; or
-- (b) if the Registrar is in doubt as to whether to make an order or direction under paragraph (a), refer the application to a Judge; or
+- (b) if the Registrar is in doubt as to whether to make an order or direction under paragraph (a), refer the application to a Family Court Associate or Judge; or
 - (c) if the Registrar considers that the applicant does not have a genuine and proper interest, decline the application.
 
-(4) When an application is referred to a Judge under subclause (3)(b), the Judge may,—
+(4) When an application is referred to a Family Court Associate or Judge under subclause (3)(b), the Family Court Associate or Judge may,—
 
-- (a) if the Judge considers that the applicant has a genuine and proper interest,—
+- (a) if the Family Court Associate or Judge considers that the applicant has a genuine and proper interest,—
   - (i) make an order permitting the applicant access to the document or court file; or
   - (ii) direct that the application be treated as an interlocutory application on notice; or
-- (b) if the Judge considers that the applicant does not have a genuine and proper interest, decline the application.
+- (b) if the Family Court Associate or Judge considers that the applicant does not have a genuine and proper interest, decline the application.
 
 (5) When making an order or direction under subclause (3)(a), a Registrar may decide to make that order or direction subject to such terms and conditions as the Registrar thinks fit.
 
-(6) When making an order or direction under subclause (4)(a), a Judge may decide to make that order or direction subject to such terms and conditions as the Judge thinks fit.
+(6) When making an order or direction under subclause (4)(a), a Family Court Associate or Judge may decide to make that order or direction subject to such terms and conditions as the Family Court Associate or Judge thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -10792,9 +11246,14 @@ During the second access period—
 - Rule 429(2): amended, on 1 August 2014, by [rule 18(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(3): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 429(3)(b): amended, on 2 May 2024, by [rule 132](../2024/35-family-court-amendment-rules-2024.md#LMS946863) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 429(4): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(4): amended, on 2 May 2024, by [rule 132](../2024/35-family-court-amendment-rules-2024.md#LMS946863) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 429(4)(a): amended, on 2 May 2024, by [rule 132](../2024/35-family-court-amendment-rules-2024.md#LMS946863) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 429(4)(b): amended, on 2 May 2024, by [rule 132](../2024/35-family-court-amendment-rules-2024.md#LMS946863) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Rule 429(5): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(6): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(6): amended, on 2 May 2024, by [rule 132](../2024/35-family-court-amendment-rules-2024.md#LMS946863) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -10802,16 +11261,19 @@ During the second access period—
 
 #### 429A Review of Registrars’ decisions under rule 429
 
-(1) A Registrar must refer to a Judge a decision that the Registrar has made under [rule 429(3) or (5)](#DLM150147) if a person—
+(1) A Registrar must refer to a Family Court Associate or Judge a decision that the Registrar has made under [rule 429(3) or (5)](#DLM150147) if a person—
 
 - (a) disputes that decision; and
-- (b) asks the Registrar to refer the decision to a Judge.
+- (b) asks the Registrar to refer the decision to a Family Court Associate or Judge.
 
-(2) The Judge may confirm, vary, or rescind the Registrar’s decision.
+(2) The Family Court Associate or Judge may confirm, vary, or rescind the Registrar’s decision.
 
 <details><summary>Amendment history</summary>
 
 - Rule 429A: inserted, on 1 August 2014, by [rule 19](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160134) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429A(1): amended, on 2 May 2024, by [rule 133](../2024/35-family-court-amendment-rules-2024.md#LMS946864) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 429A(1)(b): amended, on 2 May 2024, by [rule 133](../2024/35-family-court-amendment-rules-2024.md#LMS946864) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Rule 429A(2): amended, on 2 May 2024, by [rule 133](../2024/35-family-court-amendment-rules-2024.md#LMS946864) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -11017,11 +11479,17 @@ During the second access period—
 (3) A Registrar must arrange to have documents from the earlier application transferred to the court where the later application is filed if the Registrar—
 
 - (a) receives a request under subclause (2); or
-- (b) is directed to do so by a Judge.
+- (b) is directed to do so by a Family Court Associate or Judge.
 
 (4) A Registrar may, on his or her own initiative, arrange to have documents from the earlier application transferred to the court where the later application is filed.
 
 SR 1996/148 [r 25(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 433(3)(b): amended, on 2 May 2024, by [rule 134](../2024/35-family-court-amendment-rules-2024.md#LMS946865) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM150156"></a>
 
@@ -13659,12 +14127,12 @@ If you wish to defend the application, you must, within 21 days after the date o
 - (a) file a notice of defence and an accompanying affidavit in this office of the court; and
 - (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* by other parties).
 
-You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the court may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (a) allow you to take part in the hearing of the application only on such terms as the court thinks fit; or
 - (b) decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
+You should also note that the court may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
 
 If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
 
@@ -13699,6 +14167,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form CS 25: amended, on 2 May 2024, by [rule 135(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946866) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 3 form CS 25: amended, on 3 August 2009, by [rule 12(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -13736,12 +14205,12 @@ If you wish to defend the application or be heard on it, you must, either direct
 - (a) file a notice of defence and an accompanying affidavit in this office of the court; and
 - (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the court may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (a) allow you to take part in the hearing of the application only on such terms as the court thinks fit; or
 - (b) decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
+You should also note that the court may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
 
 If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
 
@@ -13766,6 +14235,7 @@ If you intend to employ a lawyer in New Zealand, you should ask about your eligi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form CS 26: amended, on 2 May 2024, by [rule 135(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946866) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 3 form CS 26: amended, on 3 August 2009, by [rule 12(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -15142,10 +15612,10 @@ The applicant's address for service is: \[*address*\].
   - (a) file a notice of defence and, if needed, an affidavit (which depends on the type of application made) in this office of the court; and
   - (b) serve a copy of the notice of defence and the affidavit (if required) on the other party to the proceedings. That copy may be sent to the address for service given by the applicant.
 - (2) The notice of defence must be on an approved form. Approved forms are available on the Ministry of Justice website (*see* below).
-- (3) If you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing, you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
-  - (a) allow you to be heard, but only in a way that the Judge thinks fit; or
+- (3) If you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing, you may not be able to defend the application. On the day of the hearing of the application, should you appear, the court may—
+  - (a) allow you to be heard, but only in a way that the court thinks fit; or
   - (b) decline to allow you to be heard.
-- (4) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within the time allowed.
+- (4) The court may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within the time allowed.
 
 ###### Address for service
 
@@ -15179,6 +15649,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form FV 2: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Schedule 5 form FV 2: amended, on 2 May 2024, by [rule 136(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946867) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -15230,7 +15701,7 @@ Date:
 
 Signature:
 
-Judge (*or* Registrar)
+Judge (*or* Family Court Associate *or* Registrar)
 
 ###### Notes
 
@@ -15255,6 +15726,7 @@ Ministry of Justice call centre: 0800 268 787
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form FV 3: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Schedule 5 form FV 3: amended, on 2 May 2024, by [rule 136(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946867) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -17756,12 +18228,12 @@ If you wish to defend the application, you must, within 21 days after the date o
 - (a) file a notice of defence in this office of the court; and
 - (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the court may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (a) allow you to take part in the hearing of the application only on such terms as the court thinks fit; or
 - (b) decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
+You should also note that the court may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
 
 If you do not file and serve a notice of defence, the case may proceed without further notice to you.
 
@@ -17818,6 +18290,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 16 heading: amended, on 31 March 2014, by [rule 44(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 16: amended, on 2 May 2024, by [rule 137(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Schedule 6 form FP 16: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -17854,12 +18327,12 @@ If you wish to defend the application, you must, within \[*number*\] days after 
 - (a) file a notice of defence in this office of the court; and
 - (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
 
-You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the court may—
 
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (a) allow you to take part in the hearing of the application only on such terms as the court thinks fit; or
 - (b) decline to allow you to take part.
 
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
+You should also note that the court may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
 
 If you do not file and serve a notice of defence, the case may proceed without further notice to you.
 
@@ -17926,10 +18399,10 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 17 heading: amended, on 31 March 2014, by [rule 44(4)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 17: amended, on 2 May 2024, by [rule 137(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 17: amended, on 31 March 2014, by [rule 44(5)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Schedule 6 form FP 17: amended, on 11 October 2013, by [rule 20](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499161) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 6 form FP 17: amended, on 3 August 2009, by [rule 15(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
-- Schedule 6 form FP 17: amended, on 1 July 2005, by [rule 37(9)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 17: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 6 form FP 17: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -18458,7 +18931,13 @@ I acknowledge myself bound to forfeit to the Crown the sum of $\[*specify*\] and
 
 Taken before me at \[*place*\] on \[*date*\]:
 
-\_\_\_\_ <br>Judge<br>(*or* Registrar)
+\_\_\_\_ <br>Judge<br>(*or* Family Court Associate *or* Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 30: amended, on 2 May 2024, by [rule 137(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
+
+</details>
 
 <a id="DLM2512630"></a>
 
@@ -18476,10 +18955,11 @@ The respondent, who was remanded into your custody after the respondent's arrest
 
 The respondent has now entered into a bail bond with (*or* without) surety (*or* sureties) in the required amount(s), and you are now directed, if the respondent is detained on the warrant and no other, to release the respondent immediately.
 
-\_\_\_\_ <br>Judge<br>(*or* Registrar)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Family Court Associate *or* Registrar)<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 31: amended, on 2 May 2024, by [rule 137(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 31: amended, on 1 July 2005, by [rule 37(11)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -18524,7 +19004,7 @@ When you have executed this warrant in accordance with the direction, you must a
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br>Judge<br>(*or* Registrar (not being<br>a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Family Court Associate *or* Registrar (not being<br>a constable))<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -18543,6 +19023,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 
 - Schedule 6 form FP 33: replaced, on 1 July 2005, by [rule 35(d)](../2005/101-family-courts-amendment-rules-2005.md#DLM326653) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 33 heading: amended, on 31 March 2014, by [rule 44(6)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884348) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 6 form FP 33: amended, on 2 May 2024, by [rule 137(5)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 33: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
@@ -19153,7 +19634,7 @@ When you have executed this warrant in accordance with the direction, you must a
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br>Judge<br>(*or* Registrar of the District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Family Court Associate *or* Registrar of the District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -19171,6 +19652,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 49A: inserted, on 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 49A: amended, on 2 May 2024, by [rule 137(6)](../2024/35-family-court-amendment-rules-2024.md#LMS946868) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 6 form FP 49A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -20073,9 +20555,9 @@ You must, within **20 working days** of the date on which you receive the attach
 
 ###### Affidavit disclosing assets and liabilities
 
-\*An affidavit of assets and liabilities filed by the applicant is also attached. You must, within **20 working days** (*or* \[*specify number of days specified by Judge*\]) of receiving the applicant's affidavit of assets and liabilities, file an affidavit of your assets and liabilities (in [form P(R) 1](#DLM2512659)).
+\*An affidavit of assets and liabilities filed by the applicant is also attached. You must, within **20 working days** (*or* \[*specify number of days specified by Judge, Family Court Associate, or Registrar*\]) of receiving the applicant's affidavit of assets and liabilities, file an affidavit of your assets and liabilities (in [form P(R) 1](#DLM2512659)).
 
-\*In the **20 working days** (*or* \[*specify number of days specified by Judge*\]) following \[*specify date on which application was filed*\] the applicant must file an affidavit of assets and liabilities. You must, within **20 working days** (*or* \[*specify number of days specified by Judge*\]) of receiving the applicant's affidavit of assets and liabilities, file an affidavit of your assets and liabilities (in [form P(R) 1](#DLM2512659)).
+\*In the **20 working days** (*or* \[*specify number of days specified by Judge, Family Court Associate, or Registrar*\]) following \[*specify date on which application was filed*\] the applicant must file an affidavit of assets and liabilities. You must, within **20 working days** (*or* \[*specify number of days specified by Judge, Family Court Associate, or Registrar*\]) of receiving the applicant's affidavit of assets and liabilities, file an affidavit of your assets and liabilities (in [form P(R) 1](#DLM2512659)).
 
 |  |
 | --- |
@@ -20109,6 +20591,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 2: amended, on 2 May 2024, by [rule 138(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 8 form P(R) 2: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 8 form P(R) 2: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 8 form P(R) 2: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -20173,7 +20656,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ### P(R) 4 Warrant to arrest respondent for examination
 
-[r 400(5)](#DLM150103)
+[r 401(1)](#DLM150104)
 
 [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
@@ -20197,10 +20680,12 @@ If you believe the respondent cannot be brought before the Family Court within 7
 
 This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
 
-\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge (*or* Family Court Associate)<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 4 heading: amended, on 2 May 2024, by [rule 138(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Schedule 8 form P(R) 4: amended, on 2 May 2024, by [rule 138(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 8 form P(R) 4: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -20239,7 +20724,7 @@ You are summoned to appear as a witness at the examination at \[*time*\] on \[*d
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br>Judge (*or* Registrar)<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge (*or* Family Court Associate *or* Registrar)<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -20257,6 +20742,7 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 5: amended, on 2 May 2024, by [rule 138(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 8 form P(R) 5: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 8 form P(R) 5: amended, on 3 August 2009, by [rule 16](../2009/185-family-courts-amendment-rules-2009.md#DLM2167033) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
@@ -20289,10 +20775,11 @@ If you believe that the witness cannot be brought before the Family Court within
 
 This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
 
-\_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge (*or* Family Court Associate)<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 6: amended, on 2 May 2024, by [rule 138(5)](../2024/35-family-court-amendment-rules-2024.md#LMS946869) of the Family Court Amendment Rules 2024 (SL 2024/35).
 - Schedule 8 form P(R) 6: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -22251,11 +22738,11 @@ An application (*see* the attached copy) has been filed in this court by \[*full
   - (b) serve a copy of the notice of response on the other party (or parties) to the proceedings. That copy may be sent to the address for service given by the applicant (or other parties).
 - (2) The notice of response must be on an approved form. Approved forms are available on the Ministry of Justice website (*see* below).
 - (3) If you do not file and serve a notice of response within that time,—
-  - (a) the case may proceed without further notice to you and a Judge may make orders deciding the application; or
-  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the Judge may—
-    - (i) allow you to participate only on such terms as the Judge thinks fit; or
+  - (a) the case may proceed without further notice to you and the court may make orders deciding the application; or
+  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the court may—
+    - (i) allow you to participate only on such terms as the court thinks fit; or
     - (ii) decline to allow you to take part.
-- (4) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
+- (4) The court may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
 - (5) A lawyer may prepare a notice of response for you and file the notice in court. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer, the Ministry of Justice call centre (*see* below), or an office of the Family Court.
 
 ###### Address for service
@@ -22290,7 +22777,9 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 1: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Schedule 10 form COC 1 paragraph 5: amended, on 1 July 2020, by [rule 12(1)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
+- Schedule 10 form COC 1: amended, on 2 May 2024, by [rule 139(1)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Schedule 10 form COC 1: amended, on 2 May 2024, by [rule 139(2)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Schedule 10 form COC 1: amended, on 1 July 2020, by [rule 12(1)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -22318,11 +22807,11 @@ The court may make an order if \[*set out bases for jurisdiction in respect of e
   - (b) serve a copy of the notice of response on the other party (or parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (or other parties).
 - (3) The notice of response must be on an approved form. Approved forms are available from the Ministry of Justice's website (*see* below).
 - (4) If you do not file and serve a notice of response within the required time,—
-  - (a) the case may proceed without further notice to you and a judge may make orders deciding the application; or
-  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the Judge may—
-    - (i) allow you to participate only on such terms as the Judge thinks fit; or
+  - (a) the case may proceed without further notice to you and the court may make orders deciding the application; or
+  - (b) you may not be able to oppose the application. On the day of a conference or hearing of the application, should you appear, the court may—
+    - (i) allow you to participate only on such terms as the court thinks fit; or
     - (ii) decline to allow you to take part and make orders deciding the application without hearing from you.
-- (5) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
+- (5) The court may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of response within the time allowed.
 - (6) A lawyer may prepare a notice of response for you and file the notice in court. If you want a lawyer to help you but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer or an office of the Family Court.
 
 ###### Address for service
@@ -22351,7 +22840,9 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 2: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Schedule 10 form COC 2 paragraph 6: amended, on 1 July 2020, by [rule 12(2)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
+- Schedule 10 form COC 2: amended, on 2 May 2024, by [rule 139(3)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Schedule 10 form COC 2: amended, on 2 May 2024, by [rule 139(4)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
+- Schedule 10 form COC 2: amended, on 1 July 2020, by [rule 12(2)](../2020/135-family-court-amendment-rules-2020.md#LMS358600) of the Family Court Amendment Rules 2020 (LI 2020/135).
 
 </details>
 
@@ -22457,7 +22948,7 @@ Date:
 
 Signature:
 
-Judge/Registrar (not being a constable)\*
+Judge/Family Court Associate/Registrar (not being a constable)\*
 
 |  |
 | --- |
@@ -22486,6 +22977,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 <details><summary>Amendment history</summary>
 
 - Schedule 10 form COC 4: inserted, on 31 March 2014, by [rule 46](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884349) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Schedule 10 form COC 4: amended, on 2 May 2024, by [rule 139(5)](../2024/35-family-court-amendment-rules-2024.md#LMS946870) of the Family Court Amendment Rules 2024 (SL 2024/35).
 
 </details>
 
@@ -22883,6 +23375,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Family Court Amendment Rules 2024](../2024/35-family-court-amendment-rules-2024.md#LMS946697) (SL 2024/35)
+
 Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27): Part 1 [subpart 3](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825302)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
@@ -22895,9 +23389,9 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 
 Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57): [section 147](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401)
 
-[Family Court Amendment Rules (No 2) 2020](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362114) (LI 2020/150)
-
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
+
+[Family Court Amendment Rules (No 2) 2020](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362114) (LI 2020/150)
 
 [Family Court Amendment Rules 2020](../2020/135-family-court-amendment-rules-2020.md#LMS358585) (LI 2020/135)
 
@@ -22953,9 +23447,9 @@ Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../../../act/
 
 Family Courts Fees Regulations 2009 (SR 2009/88): [regulation 11(1)](../2009/88-family-courts-fees-regulations-2009.md#DLM1847821)
 
-[Family Courts Amendment Rules (No 2) 2008](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608117) (SR 2008/316)
-
 Policing Act 2008 (2008 No 72): [section 116(a)(i), (ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+[Family Courts Amendment Rules (No 2) 2008](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608117) (SR 2008/316)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
