@@ -10,9 +10,9 @@ gazetted: "2011-05-12"
 
 # Unit Titles Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2023-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2024-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2023
+**Version as at:** 9 May 2024
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+These regulations are administered by the Ministry of Housing and Urban Development.
 
 Pursuant to [section 217](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160856) of the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -64,9 +64,35 @@ These regulations come into force on 20 June 2011.
 - (b) in relation to a corporation other than a company or a corporation sole, includes a person occupying a position (however described) in the body corporate that is comparable with that of a director of a company; or
 - (c) in relation to a corporation sole, means the holder of the office constituted as the corporation sole.
 
+**electronic voting information**, in relation to a general meeting of a body corporate, means—
+
+- (a) information about how to cast a vote electronically before the meeting; and
+- (b) the date and time by which an electronic vote cast before the meeting must be received; and
+- (c) information about how to cast a vote electronically during the meeting; and
+- (d) a statement summarising the effect of [regulation 15A(4)](#LMS958188) (which relates to the status of a vote cast electronically on a motion that is later materially amended at the meeting); and
+- (e) a statement summarising the effect of [regulation 15A(5)](#LMS958188) (which relates to the status of a vote cast electronically before the meeting if the meeting is adjourned).
+
 (2) For the purposes of these regulations, a subsidiary body corporate is to be treated as the unit owner of the principal unit that was subdivided to create the subsidiary unit title development.
 
 (3) Terms defined in the Act have the same meaning in these regulations as they have in the Act, unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **electronic voting information**: inserted, on 9 May 2024, by [regulation 4](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955171) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958167"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS958225) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 9 May 2024, by [regulation 5](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955173) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
 
 ### Register of unit owners
 
@@ -167,7 +193,9 @@ These regulations come into force on 20 June 2011.
 - (a) set out the agenda for the meeting; and
 - (b) contain the text of motions to be decided by resolution (if any); and
 - (c) contain the names of the candidates for election; and
+- (ca) set out how unit owners can attend the meeting by remote access facility; and
 - (d) set out the voting procedures for unit owners who wish to vote by proxy or by post; and
+- (da) set out the electronic voting information; and
 - (e) set out the procedure to be followed if a quorum is not present; and
 - (f) contain any other information that the body corporate or chairperson (as the case may be) considers relevant.
 
@@ -181,6 +209,8 @@ These regulations come into force on 20 June 2011.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(4)(ca): inserted, on 9 May 2024, by [regulation 6(1)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955174) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+- Regulation 6(4)(da): inserted, on 9 May 2024, by [regulation 6(2)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955174) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 - Regulation 6(5)(ca): inserted, on 9 May 2023, by [section 50](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS563021) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
@@ -230,8 +260,10 @@ These regulations come into force on 20 June 2011.
 - (b) set out the agenda for the meeting; and
 - (c) contain the text of motions to be decided by resolution (if any); and
 - (d) list the names of candidates for election (if any); and
+- (da) set out how unit owners can attend the meeting by remote access facility; and
 - (e) state that a unit owner may not vote unless all body corporate levies and other amounts that are from time to time payable to the body corporate in respect of the unit have been paid; and
 - (f) set out the voting procedures for unit owners who wish to vote by proxy or by post; and
+- (fa) set out the electronic voting information; and
 - (g) set out the procedure to be followed if a quorum is not present; and
 - (h) contain any other information that the chairperson or body corporate committee (as the case may be) considers relevant.
 
@@ -247,6 +279,8 @@ These regulations come into force on 20 June 2011.
 
 - Regulation 8 heading: amended, on 30 May 2017, by [regulation 5(1)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243509) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 - Regulation 8(1): amended, on 30 May 2017, by [regulation 5(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243509) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+- Regulation 8(2)(da): inserted, on 9 May 2024, by [regulation 7(1)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955175) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+- Regulation 8(2)(fa): inserted, on 9 May 2024, by [regulation 7(2)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955175) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 
 </details>
 
@@ -271,8 +305,10 @@ These regulations come into force on 20 June 2011.
 - (b) set out the agenda for the meeting; and
 - (c) contain the text of motions proposed in the notice referred to in [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act to be decided by resolution; and
 - (d) contain the text of any other motion required by these regulations or by the Act to be decided by resolution; and
+- (da) set out how unit owners can attend the meeting by remote access facility; and
 - (e) state that a unit owner may not vote unless all body corporate levies and other amounts that are from time to time payable to the body corporate in respect of the unit have been paid; and
 - (f) set out the voting procedures for unit owners who wish to vote by proxy or by post; and
+- (fa) set out the electronic voting information; and
 - (g) set out the procedure to be followed if a quorum is not present; and
 - (h) contain any other information that the chairperson considers relevant.
 
@@ -285,6 +321,8 @@ These regulations come into force on 20 June 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 30 May 2017, by [regulation 6](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243510) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+- Regulation 8A(5)(da): inserted, on 9 May 2024, by [regulation 8(1)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955176) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+- Regulation 8A(5)(fa): inserted, on 9 May 2024, by [regulation 8(2)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955176) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 
 </details>
 
@@ -389,6 +427,20 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 
 ### Voting
 
+<a id="LMS958181"></a>
+
+#### 12A Provision of facilities for remote attendance
+
+(1) At a general meeting of a body corporate, the body corporate must take reasonable steps to provide 1 or more facilities to enable unit owners to attend the meeting by audio link, audiovisual link, or other remote access facility.
+
+(2) The facilities provided must adequately enable persons to participate in and vote at the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 9 May 2024, by [regulation 9](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955178) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
 <a id="DLM3695734"></a>
 
 #### 13 Quorum
@@ -418,6 +470,14 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 
 (5) If a proxy is appointed during a general meeting, the proxy appointment form may be delivered after the start of the general meeting, provided that it is delivered before the first vote for which the proxy is appointed.
 
+(6) The chairperson is not required to ensure that the proxy follows the direction of the eligible voter that is set out in the proxy appointment form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(6): inserted, on 9 May 2024, by [regulation 10](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955179) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
 <a id="DLM3695736"></a>
 
 #### 15 Voting: postal
@@ -425,6 +485,30 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 (1) If the text of a motion to be decided by resolution at a general meeting is materially amended at the general meeting, a postal vote cast on the motion must not be counted in relation to that motion, but may still be counted for the purposes of [regulation 13(1)](#DLM3695734).
 
 (2) If a general meeting is adjourned, a postal vote remains valid for the purposes of the reconvened meeting, unless the voter who cast the postal vote attends the reconvened meeting in person or by proxy.
+
+<a id="LMS958188"></a>
+
+#### 15A Voting: electronic
+
+(1) A body corporate must, in relation to a general meeting of the body corporate,—
+
+- (a) take reasonable steps to enable eligible voters to vote by electronic means; and
+- (b) make electronic voting available to eligible voters from, at the latest, the last day on which the notice of meeting could have been issued (*see* [regulation 6(3)](#DLM3695725), [8(1)](#DLM3695727), or [8A(3)](#DLM7278267)); and
+- (c) take reasonable steps to verify the identity of persons purporting to cast a vote electronically.
+
+(2) In subclause (1)(a), **vote by electronic means** includes any way in which a vote is cast using electronic means (for example, emailing the postal voting form set out in [form 12](#DLM3695784) of Schedule 2).
+
+(3) Electronic votes must be cast in the manner specified in the electronic voting information set out in the notice of meeting issued under [regulation 6](#DLM3695725), [8](#DLM3695727), or [8A](#DLM7278267).
+
+(4) If the text of a motion to be decided by resolution at a general meeting is materially amended at the meeting, an electronic vote cast on the motion before the amendment is made must not be counted in relation to that motion, but may still be counted for the purpose of [regulation 13(1)](#DLM3695734).
+
+(5) If a general meeting is adjourned, an electronic vote relating to the meeting remains valid for the purpose of the reconvened meeting, unless the voter who cast the vote attends the reconvened meeting in person or by proxy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 9 May 2024, by [regulation 11](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955182) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
 
 <a id="DLM3695737"></a>
 
@@ -442,6 +526,28 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 (2) A notice of a resolution to be passed without a general meeting must be accompanied by the resolution.
 
 (3) As soon as is reasonably practicable after votes have been counted, the body corporate must notify unit owners of the result of the vote.
+
+<a id="LMS958192"></a>
+
+#### 16A Retention of proxy and voting records
+
+(1) A body corporate must retain the specified records for a period of 28 days after—
+
+- (a) a general meeting is held; or
+- (b) the result of a vote on a resolution without a general meeting is notified to the unit owners.
+
+(2) The **specified records** are—
+
+- (a) proxy appointment forms:
+- (b) postal votes:
+- (c) electronic votes:
+- (d) any other voting records.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 9 May 2024, by [regulation 12](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955185) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
 
 ### Method of contracting
 
@@ -765,6 +871,26 @@ The code of conduct set out in [Schedule 1B](#LMS841986) is the code prescribed 
 
 </details>
 
+<a id="LMS958196"></a>
+
+#### 28C Terms that must be included in agreement engaging body corporate manager
+
+The agreement setting out the terms of engagement for a body corporate manager must include the following terms:
+
+- (a) the manager’s reporting requirements to the body corporate on the performance of the manager’s functions and duties; and
+- (b) the requirement to comply with the code of conduct set out in [Schedule 1B](#LMS841986); and
+- (c) the requirement for reviews of the manager’s performance at specified intervals and the key performance targets and other measures by which the manager’s performance is to be judged; and
+- (d) the grounds for termination and the process for doing so, if met; and
+- (e) the role, if any, of the manager at general meetings of the body corporate; and
+- (f) the records, funds, or other things of or relating to the body corporate that must be returned by the manager to the body corporate if the agreement is terminated or the term of the agreement ends; and
+- (g) the latest date, whether specified or able to be calculated, by which the things must be returned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28C: inserted, on 9 May 2024, by [section 57](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368074) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
 ### Financial management
 
 <a id="DLM3695757"></a>
@@ -787,17 +913,45 @@ The code of conduct set out in [Schedule 1B](#LMS841986) is the code prescribed 
 - (a) cover—
   - (i) the common property, building elements, and infrastructure of the unit title development; and
   - (ii) any additional items that the body corporate has decided by ordinary resolution to include in the plan; and
+- (aa) summarise the current state of the common property; and
 - (b) identify those items that the body corporate may decide by ordinary resolution not to maintain for any period during the lifetime of the plan; and
 - (c) state the period covered by the plan; and
 - (d) state the estimated age and life expectancy of each item covered by the plan; and
 - (e) state the estimated cost of maintenance and replacement of each item covered by the plan; and
 - (f) state whether there is a long-term maintenance fund; and
+- (fa) state the sources of funding for the plan; and
 - (g) if there is a long-term maintenance fund, state the amount determined by the body corporate to be applied to maintain the fund each year; and
 - (h) state who has prepared the plan.
+
+(1A) A body corporate must apply the amount each year to maintain the fund that it has determined under subclause (1)(g), less any amount that has been applied to maintain any item in that year.
 
 (2) A body corporate must carry out a review of its plan at least once every 3 years.
 
 (3) Subject to subclause (2), a body corporate may carry out a review of its plan as frequently as it considers necessary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1)(aa): inserted, on 9 May 2024, by [section 58(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368075) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 30(1)(fa): inserted, on 9 May 2024, by [section 58(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368075) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 30(1A): inserted, on 9 May 2024, by [section 58(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368075) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
+
+<a id="LMS958207"></a>
+
+#### 30A Long-term maintenance plans for large unit title developments
+
+(1) This regulation applies to a long-term maintenance plan for a large unit title development.
+
+(2) [Regulation 30(1)(d), (e), and (g)](#DLM3695758) does not apply to a large unit title development’s long-term maintenance plan in respect of the period that is more than 10 years from the date of the plan or the last review of the plan (**years 11 to 30**).
+
+(3) A large unit title development’s long-term maintenance plan must provide a high-level indication of the expected cost of maintenance and replacement of the items covered by the plan in respect of years 11 to 30.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30A: inserted, on 9 May 2024, by [section 59](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS560997) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+
+</details>
 
 <a id="DLM3695759"></a>
 
@@ -863,7 +1017,7 @@ A body corporate must resolve by ordinary resolution any matter relating to—
   - (iv) body corporate operational rules:
   - (v) the information required to be contained in a pre-settlement disclosure statement:
   - (vi) records of title:
-  - (vii) the land information memorandum issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987:
+  - (vii) land information memoranda issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987:
   - (viii) easements and covenants.
 
 (2) The following information is prescribed for [section 146(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160759) of the Act if the pre-contract disclosure statement is provided in relation to the sale and purchase of an “off-the-plan” unit:
@@ -874,7 +1028,16 @@ A body corporate must resolve by ordinary resolution any matter relating to—
 - (d) the draft (if any) of the body corporate operational rules that will first apply:
 - (e) what, if any, service contracts have been or are proposed to be entered into that will continue in force after the unit purchase is settled, including—
   - (i) any contracts for utilities (for example, telecommunications, water, or electricity); and
-  - (ii) any contract appointing a body corporate manager.
+  - (ii) any contract appointing a body corporate manager:
+- (f) an explanation of the following:
+  - (i) unit title property ownership:
+  - (ii) unit plans:
+  - (iii) ownership and utility interests:
+  - (iv) body corporate operational rules:
+  - (v) the information required to be contained in a pre-settlement disclosure statement:
+  - (vi) records of title:
+  - (vii) land information memoranda issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987:
+  - (viii) easements and covenants.
 
 (3) For the purposes of subclause (1)(a), a unit title development has a **weathertightness issue** if—
 
@@ -886,47 +1049,51 @@ A body corporate must resolve by ordinary resolution any matter relating to—
 <details><summary>Amendment history</summary>
 
 - Regulation 33: replaced, on 9 May 2023, by [section 60](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368077) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 33(1)(o)(vii): amended, on 9 May 2024, by [regulation 13(1)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955186) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+- Regulation 33(2)(f): inserted, on 9 May 2024, by [regulation 13(2)](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955186) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 
 </details>
 
-<a id="DLM3695765"></a>
+<a id="LMS958249"></a>
 
 #### 34 Pre-settlement disclosure statement
 
 (1) The following information is prescribed for the purposes of [section 147(3)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160761) of the Act (which requires a pre-settlement disclosure statement to contain the prescribed information), subject to subclause (2):
 
-- (a) the unit number; and
-- (b) the body corporate number; and
-- (c) the amount of the contribution levied by the body corporate under [section 121](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160704) of the Act in respect of the unit being sold; and
-- (d) the period covered by such contribution; and
-- (e) the manner of payment of the levy; and
-- (f) the date on or before which payment of the levy is due; and
-- (g) whether a levy, or part of a levy, due to the body corporate is unpaid and, if so, the amount of the unpaid levy; and
-- (h) whether legal proceedings have been instituted in relation to any unpaid levy; and
-- (i) whether any metered charges due to the body corporate are unpaid and, if so, the amount of unpaid metered charges; and
-- (j) whether any costs relating to repairs to building elements or infrastructure contained in the unit are unpaid and, if so, the amount of unpaid costs; and
-- (k) the rate at which interest is accruing on any money owing to the body corporate by the seller; and
-- (l) whether there are any proceedings pending against the body corporate in any court or tribunal; and
-- (la) whether there are any proceedings—
-  - (i) initiated by the body corporate and pending in any court or tribunal; or
-  - (ii) intended to be initiated by the body corporate in any court or tribunal; and
-- (lb) whether there is any written claim by the body corporate against a third party that is yet to be resolved; and
-- (m) whether there have been any changes to the body corporate operational rules since the pre-contract disclosure statement.
+- (a) in relation to the unit being sold,—
+  - (i) the unit number; and
+  - (ii) the body corporate number; and
+  - (iii) the amount of the contribution levied by the body corporate under [section 121](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160704) of the Act in respect of the unit being sold; and
+  - (iv) the period covered by the contribution; and
+  - (v) the manner of payment of the levy; and
+  - (vi) the date on or before which payment of the levy is due; and
+  - (vii) whether a levy, or part of a levy, due to the body corporate is unpaid and, if so, the amount of the unpaid levy; and
+  - (viii) whether legal proceedings have been initiated in relation to any unpaid levy; and
+  - (ix) whether any metered charges due to the body corporate are unpaid and, if so, the amount of unpaid metered charges; and
+  - (x) whether any costs relating to repairs to building elements or infrastructure contained in the unit are unpaid and, if so, the amount of unpaid costs; and
+  - (xi) the rate at which interest is accruing on any money owing to the body corporate by the seller; and
+- (b) in relation to the unit title development,—
+  - (i) whether there are any proceedings pending against the body corporate in any court or tribunal; and
+  - (ii) whether there are any proceedings—
+    - (A) initiated by the body corporate and pending in any court or tribunal; or
+    - (B) intended to be initiated by the body corporate in any court or tribunal; and
+  - (iii) whether there is any written claim by the body corporate against a third party that is yet to be resolved; and
+  - (iv) whether there have been any changes to the body corporate operational rules since the pre-contract disclosure statement.
 
-(2) If the pre-settlement disclosure statement is provided for an “off-the-plan” unit, the seller is required to—
+(2) If the pre-settlement disclosure statement is provided for an “off-the-plan” unit, the seller is required to provide the following information to the extent that it is capable of being provided at the date the statement is provided:
 
-- (a) provide the information specified in subclause (1) to the extent that it is capable of being provided at the date the statement is provided; and
-- (b) provide the following additional information:
-  - (i) the name and contact details of the body corporate manager, if there is one; and
-  - (ii) the insurance information specified in regulation 33(1)(n).
+- (a) the information specified in subclause (1); and
+- (b) the name and contact details of the body corporate manager, if there is one; and
+- (c) the insurance information specified in [regulation 33(1)(n)](#DLM3695764); and
+- (d) the details of any contract, or any obligation arising from the decision of a court or tribunal, that will bind the body corporate or the unit owner after the settlement date; and
+- (e) a copy of the long-term maintenance plan; and
+- (f) a copy of the written agreement setting out the body corporate manager’s terms of employment or engagement; and
+- (g) a copy of the body corporate operational rules that apply to the body corporate, including any amendments, revocations, or additions to the rules that have been made by the body corporate but that do not yet have effect; and
+- (h) a copy of the minutes of the most recent general meeting of the body corporate.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 34(1): amended, on 9 May 2023, by [section 61(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
-- Regulation 34(1)(la): inserted, on 9 May 2023, by [section 61(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
-- Regulation 34(1)(lb): inserted, on 9 May 2023, by [section 61(2)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
-- Regulation 34(1)(m): inserted, on 9 May 2023, by [section 61(3)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
-- Regulation 34(2): inserted, on 9 May 2023, by [section 61(4)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS540289) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
+- Regulation 34: replaced, on 9 May 2024, by [regulation 14](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955188) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 
 </details>
 
@@ -961,6 +1128,54 @@ The following information is prescribed for the purposes of [section 156(2)](../
 - (k) details of any compliance schedule issued under [section 102](../../../act/public/2004/72-building-act-2004.md#DLM306863) of the Building Act 2004 in relation to the unit title development; and
 - (l) details of existing and proposed maintenance and service contracts for the unit title development, including contractors' contact details.
 
+### Retention of documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 May 2024, by [regulation 15](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955191) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958257"></a>
+
+#### 36A Documents that must be retained by body corporate and body corporate manager
+
+The following are prescribed documents for the purposes of section 202A(1) of the Act (which means a body corporate and a body corporate manager must retain the documents, or copies of them, for at least 3 years):
+
+- (1) the bank statements for any bank accounts established and maintained by the body corporate; and
+- (2) the financial statements and any audit reports relating to the financial statements; and
+- (3) any valuation report from a registered valuer relating to an assessment of ownership interests for the unit title development; and
+- (4) a completed copy of any of forms 3 to 7 of Schedule 2 that relates to the unit title development; and
+- (5) any document that contains information about the imposition of levies by and payment of levies to the body corporate; and
+- (6) the long-term maintenance plan; and
+- (7) any remediation report, or any report about earthquake-prone issues or other significant defects in the land that relates to the unit title development or the land on which it is situated; and
+- (8) any notice given under [section 80(1)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160656) of the Act from the body corporate to a unit owner regarding entering a unit; and
+- (9) the register of unit owners maintained under [section 85](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160662) of the Act and any previous versions of the register; and
+- (10) the notices, agendas, and minutes of the body corporate meetings and any body corporate committee meetings; and
+- (11) a document that contains the contact details of the body corporate chairperson; and
+- (12) a document that contains the contact details of the body corporate committee chairperson (if any); and
+- (13) a document that contains the contact details of the body corporate manager (if any); and
+- (14) a document that contains the contact details of the previous body corporate manager (if any); and
+- (15) any notice of designated resolution served under [section 213](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160850) of the Act; and
+- (16) any notice of delegation from the body corporate to the body corporate committee; and
+- (17) any report from the body corporate committee to the body corporate on the exercise of the duties and powers delegated to it by the body corporate; and
+- (18) any document that contains the details of any insurance policy held by the body corporate; and
+- (19) any document filed in any proceedings in any court or tribunal that the body corporate is involved in; and
+- (20) the written agreement setting out the body corporate manager’s terms of employment or engagement; and
+- (21) the body corporate operational rules and any previous versions of the rules; and
+- (22) any document that sets out any current warranties from third parties for common property, assets owned by the body corporate, or building elements and infrastructure of the unit title development; and
+- (23) any notice of resolution to be decided without a general meeting; and
+- (24) any notice requiring a unit owner to sign any document to carry out a resolution; and
+- (25) the interests register for the body corporate committee; and
+- (26) the interests register for the body corporate manager; and
+- (27) any service contract that has been entered into by the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36A: inserted, on 9 May 2024, by [regulation 15](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955191) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
 ### Forms
 
 <a id="DLM3695769"></a>
@@ -968,6 +1183,87 @@ The following information is prescribed for the purposes of [section 156(2)](../
 #### 37 Forms
 
 The forms set out in [Schedule 2](#DLM3695772) are prescribed as the forms to be used for the general matters to which the forms relate.
+
+<a id="LMS958225"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS958167)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958224"></a>
+
+## Part 1 Provisions relating to Unit Titles Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958220"></a>
+
+#### 1 Application of this Part
+
+This Part applies when a notice of a general meeting of a body corporate has been issued under [regulation 6](#DLM3695725), [8](#DLM3695727), or [8A](#DLM7278267) before 9 May 2024, and the date of the meeting is on or after 9 May 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958221"></a>
+
+#### 2 Information to be given to unit owners
+
+(1) The body corporate, chairperson, or body corporate committee (as the case may be) must, if it is reasonably practicable to do so before the meeting, issue to every unit owner in the unit title development by each owner’s preferred method of contact—
+
+- (a) information about how to attend the meeting by remote access facility; and
+- (b) the electronic voting information.
+
+(2) A failure to issue the information referred to in subclause (1) does not affect the validity of the meeting or any business transacted at the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958222"></a>
+
+#### 3 Electronic voting before general meeting
+
+(1) The body corporate, chairperson, or body corporate committee (as the case may be) must, if it is reasonably practicable, make electronic voting available to eligible voters from the time the electronic voting information is issued to the unit owners under [clause 2(1)(b)](#LMS958221).
+
+(2) If it is not reasonably practicable to comply with subclause (1), electronic voting must be made available to eligible voters at the earliest reasonably practicable time after the electronic voting information is issued.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
+
+<a id="LMS958223"></a>
+
+#### 4 Manner of electronic voting
+
+(1) Where it has been reasonably practicable to issue the electronic voting information to the unit owners before the meeting under [clause 2(1)(b)](#LMS958221), any electronic votes must be cast in the manner specified in the electronic voting information.
+
+(2) Where it has not been reasonably practicable to issue the electronic voting information to the unit owners before the meeting under [clause 2(1)(b)](#LMS958221), any electronic votes must be cast by emailing the postal voting form set out in [form 12](#DLM3695784) of Schedule 2 to the email address ordinarily used by the body corporate to communicate to unit owners.
+
+(3) An electronic vote cast under subclause (2) must be received before the relevant vote is held.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 9 May 2024, by [regulation 16](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955192) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
+
+</details>
 
 <a id="DLM3695770"></a>
 
@@ -1781,9 +2077,16 @@ Signature of eligible voter:
 - (4) If the unit owner is a body corporate or an unincorporated body, the representative (recorded in the register of unit owners) of the unit owner must sign the form.
 - (5) If the unit is owned by more than 1 person, every owner must sign the form.
 - (6) If the unit is owned by more than 1 person, one of the unit owners may be appointed as proxy.
+- (7) The chairperson of the meeting is not required to ensure that your proxy follows any direction on resolution set out in the form.
+- (8) When entering a direction on resolution, you can use statements such as (for example):
+  - I am for (which means you support)
+  - I am against (which means you do not support)
+  - I abstain (which means you decline to vote either for or against the motion)
+- (9) It is recommended that you provide the instructions in this form to your proxy before delivering it to the body corporate in the manner required.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 11: amended, on 9 May 2024, by [regulation 17](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955193) of the Unit Titles Amendment Regulations 2024 (SL 2024/52).
 - Schedule 2 form 11: amended, on 9 May 2023, by [section 65(1)](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS592479) of the Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19).
 
 </details>
@@ -2389,7 +2692,7 @@ Body Corporate Number: \[*number*\]
 - (1) The body corporate passed the resolution set out below at a general meeting on \[*date*\]. The minutes of the meeting are attached.
 - (2) The resolution is a designated resolution within the meaning of [section 212](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160848)(\[*paragraph number*\]) of the Unit Titles Act 2010.
 - (3) If you object to the resolution, you may give written notice to the body corporate at \[*address*\] of your objection within 28 days of receiving this notice. Notice of objection forms are available from the Ministry of Business, Innovation, and Employment.
-- (4) A notice of objection must not relate to an easement or a covenant of a kind that will, under [section 180(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319285) or (c) or [181(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319286) of the Unit Titles Act 2010, continue after cancellation of the unit plan.
+- (4) A notice of objection must not relate to an easement or a covenant of a kind that will, under [section 180(2)(b) or (c)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319285) or [181(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319286) of the Unit Titles Act 2010, continue after cancellation of the unit plan.
 
 ###### Resolution
 
@@ -2729,6 +3032,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Unit Titles Amendment Regulations 2024](../2024/52-unit-titles-amendment-regulations-2024.md#LMS955163) (SL 2024/52)
 
 Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022 (2022 No 19): Part 2 [subpart 2](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md#LMS368079)
 
