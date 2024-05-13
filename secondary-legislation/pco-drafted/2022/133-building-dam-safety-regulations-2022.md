@@ -10,9 +10,9 @@ gazetted: "2022-05-12"
 
 # Building (Dam Safety) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2023-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/133/en/2024-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2023
+**Version as at:** 13 May 2024
 
 Cindy Kiro, Governor-General
 
@@ -133,12 +133,15 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Meaning of classifiable dam
 
-(1) For the purposes of the Act, **classifiable dam** means a dam that—
-
-- (a) has a height of 4 or more metres and stores 20,000 or more cubic metres volume of water or other fluid; or
-- (b) has a height of 1 or more metres and stores 40,000 or more cubic metres volume of water or other fluid.
+(1) For the purposes of the Act, **classifiable dam** means a dam that has a height of 4 or more metres and stores 20,000 or more cubic metres volume of water or other fluid.
 
 (2) [Regulations 6](#LMS489214) and [7](#LMS489215) apply for the purposes of assessing whether a dam is a classifiable dam.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): replaced, on 13 May 2024, by [regulation 4](../2024/58-building-dam-safety-amendment-regulations-2024.md#LMS955369) of the Building (Dam Safety) Amendment Regulations 2024 (SL 2024/58).
+
+</details>
 
 <a id="LMS489214"></a>
 
@@ -863,5 +866,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Dam Safety) Amendment Regulations 2024](../2024/58-building-dam-safety-amendment-regulations-2024.md#LMS955362) (SL 2024/58)
 
 [Building (Dam Safety) Amendment Regulations 2023](../2023/198-building-dam-safety-amendment-regulations-2023.md#LMS878734) (SL 2023/198)
