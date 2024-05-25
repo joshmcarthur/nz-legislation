@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2023-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2024-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2023
+**Version as at:** 25 May 2024
 
 **Assent:** 28 April 1989
 
@@ -2825,6 +2825,7 @@ When a species is included in this schedule, the whole, live or dead, animal or 
 
 | **Order** | **Family** | **Genus, species, or subspecies** | **Common name** | **Exceptions/limitations** |
 | --- | --- | --- | --- | --- |
+| Aspidochirotida | Stichopodidae—Sea cucumbers | *Thelenota* spp |  |  |
 | Holothuriida | Holothuriidae—Teatfish, sea cucumbers | *Holothuria fuscogilva* | White Teatfish |  |
 |  | *Holothuria nobilis* | Black Teatfish |  |  |
 |  |  | *Holothuria whitmaei* | Black Teatfish |  |
@@ -2940,6 +2941,7 @@ When a species is included in this schedule, the whole, live or dead, animal or 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 25 May 2024, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 - Schedule 2 Part 1: amended, on 25 November 2023, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 - Schedule 2 Part 1: amended, on 25 November 2023, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) of the Trade in Endangered Species Order 2023 (SL 2023/139).
 
