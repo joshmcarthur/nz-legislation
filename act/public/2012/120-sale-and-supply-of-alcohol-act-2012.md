@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2024-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 May 2024
 
 **Assent:** 18 December 2012
 
@@ -3906,13 +3906,16 @@ For the purposes of this Act, the chief executive of the territorial authority i
 - (b) each objector; and
 - (c) the constable, the inspector, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
 
-(5) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or the chairperson considers it appropriate and the necessary facilities are available.
+(5) The hearing of a matter or any part of it by the licensing authority or licensing committee concerned may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or licensing committee considers it appropriate and the necessary facilities are available.
+
+(6) The licensing authority or licensing committee concerned must consider any reasonable request made by a person to participate in the hearing of a matter or any part of it by telephone, audiovisual link, or other remote access facility.
 
 1989 No 63 [s 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 202(5): inserted, on 14 November 2018, by [section 270](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374594) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 202(5): replaced, on 30 May 2024, by [section 15](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791389) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 202(6): inserted, on 30 May 2024, by [section 15](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791389) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
 </details>
 
@@ -3940,6 +3943,34 @@ For the purposes of this Act, the chief executive of the territorial authority i
 
 1989 No 63 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
+<a id="LMS965489"></a>
+
+#### 203A Licensing committees must establish appropriate procedures
+
+(1) A licensing committee must establish appropriate procedures to consider applications.
+
+(2) When doing so, a licensing committee must ensure that those procedures—
+
+- (a) avoid unnecessary formality, including, for example (without limitation), by making appropriate provision about—
+  - (i) the location and timing of the hearing:
+  - (ii) the layout of the venue of the hearing:
+  - (iii) the timetable for the hearing:
+  - (iv) the language and terminology to be used at the hearing; and
+- (b) do not permit parties or their representatives to question other parties or witnesses of other parties; and
+- (c) do not permit cross-examination; and
+- (d) allow for tikanga Māori to be incorporated into proceedings; and
+- (e) allow for persons to be heard, and to make submissions, in te reo Māori.
+
+(3) To avoid doubt, nothing in subsection (1) applies to the licensing authority.
+
+1991 No 69 [s 39](../1991/69-resource-management-act-1991.md#DLM233065)
+
+<details><summary>Amendment history</summary>
+
+- Section 203A: inserted, on 30 May 2024, by [section 16](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791391) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
+
 <a id="DLM3951566"></a>
 
 #### 204 Right of certain persons to appear in proceedings
@@ -3959,7 +3990,15 @@ For the purposes of this Act, the chief executive of the territorial authority i
 - (b) a person authorised in that behalf by any territorial authority:
 - (c) any other person who satisfies the licensing committee or the licensing authority that he or she has an interest in the proceedings, apart from any interest in common with the public.
 
-(3) Any of the following persons may appear and be heard, whether personally or by counsel, and call, examine, or cross-examine witnesses, in any proceedings stated in subsection (1):
+(3) In the case of proceedings specified in subsection (1) that are before a licensing committee, any of the following persons may appear and be heard (whether personally or by counsel) and call and examine their own witnesses:
+
+- (a) the applicant:
+- (b) an objector:
+- (c) an inspector:
+- (d) a constable:
+- (e) a Medical Officer of Health.
+
+(4) In the case of proceedings specified in subsection (1) that are before the licensing authority, any of the following persons may appear and be heard (whether personally or by counsel), and call, examine, and cross-examine any witnesses:
 
 - (a) the applicant:
 - (b) an objector:
@@ -3970,6 +4009,8 @@ For the purposes of this Act, the chief executive of the territorial authority i
 <details><summary>Amendment history</summary>
 
 - Section 204(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 204(3): replaced, on 30 May 2024, by [section 17](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791392) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+- Section 204(4): inserted, on 30 May 2024, by [section 17](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS791392) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
 
 </details>
 
@@ -4019,9 +4060,15 @@ For the purposes of this Act, the chief executive of the territorial authority i
 
 (1) The licensing authority or licensing committee concerned may receive as evidence any statement, document, information, or matter that in its opinion may assist it to deal effectually with any matter before it, whether or not the statement, document, or matter would be admissible in a court of law.
 
-(2) Subject to the foregoing provisions of this section, the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) applies to the authority or the committee and to the members of the authority or committee, and to all proceedings before the authority or committee, in the same manner as if the authority or committee were a court within the meaning of that Act.
+(2) Subject to subsection (1) and to [section 203A(2)(b) and (c)](#LMS965489), the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) applies to the authority or the committee and to the members of the authority or committee, and to all proceedings before the authority or committee, in the same manner as if the authority or committee were a court within the meaning of that Act.
 
 1989 No 63 [s 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(2): amended, on 30 May 2024, by [section 18](../2023/60-sale-and-supply-of-alcohol-community-participation-amendment-act-2023.md#LMS836994) of the Sale and Supply of Alcohol (Community Participation) Amendment Act 2023 (2023 No 60).
+
+</details>
 
 <a id="DLM3339697"></a>
 
