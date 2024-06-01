@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2023
+**Version as at:** 1 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -211,27 +211,54 @@ Every formal warning issued under [section 80](../../../act/public/2009/35-anti-
 
 <a id="LMS521740"></a>
 
-#### 11 Information requirement for standard customer due diligence: existence of nominee directors or shareholders
+#### 11 Additional information requirement for standard customer due diligence: legal persons
 
-(1) The following are prescribed under [section 15(f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140853) of the Act as identity information a reporting entity must obtain in relation to the persons referred to in [section 11(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) of the Act:
+(1) This regulation applies in respect of a customer who is a legal person.
 
-- (a) whether the person is a company, and, if so, the existence and name of any of the following:
-  - (i) nominee director:
-  - (ii) nominee shareholder:
-- (b) whether the person is a limited partnership or overseas limited partnership, and, if so, the existence and name of any nominee general partner.
+(2) A reporting entity must, as part of standard customer due diligence, obtain information relating to—
 
-(2) Verification of the identity information provided under subclause (1) may be undertaken on the following bases prescribed under [sections 13(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140850) and [16(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) of the Act:
+- (a) the customer’s legal form and proof of existence; and
+- (b) the customer’s ownership and control structure; and
+- (c) any powers that bind and regulate the customer; and
+- (d) if the customer is a company, the existence and name of any of the following:
+  - (i) any nominee director:
+  - (ii) any nominee shareholder; and
+- (e) if the customer is a limited partnership, about the existence and name of any nominee general partner.
 
-- (a) in relation to the information provided under subclause (1)(a), the reporting entity—
-  - (i) must, according to the level of risk involved, take reasonable steps to verify the existence and name of any nominee director or nominee shareholder so that the reporting entity is satisfied that it knows that information; but
-  - (ii) is not required to verify this information on the basis of documents, data, or information issued by a reliable and independent source:
-- (b) in relation to the information provided under subclause (1)(b), the reporting entity—
-  - (i) must, according to the level of risk involved, take reasonable steps to verify the existence and name of any nominee general partner so that the reporting entity is satisfied that it knows that information; but
-  - (ii) is not required to verify this information on the basis of documents, data, or information issued by a reliable and independent source.
+(3) The reporting entity must take reasonable steps to verify the information specified in subclause (2) according to the level of risk involved and,—
+
+- (a) in the case of the information specified in subclause (2)(a) to (c), on the basis of documents, data, or information issued by a reliable and independent source:
+- (b) in the case of the information specified in subclause (2)(d) and (e), on the basis of documents, data, or information issued by a reliable source.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+- Regulation 11: replaced, on 1 June 2024, by [regulation 7](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861846) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965846"></a>
+
+#### 11A Additional information requirement for standard customer due diligence: legal arrangements
+
+(1) This regulation applies in respect of a customer that is a legal arrangement.
+
+(2) A reporting entity must, as part of standard customer due diligence, obtain information relating to—
+
+- (a) the customer’s legal form and proof of existence; and
+- (b) the customer's ownership and control structure; and
+- (c) any powers that bind and regulate the customer; and
+- (d) if the customer is a trust,—
+  - (i) the settlor (or settlors) of the trust; and
+  - (ii) any protector (or protectors) of the trust.
+
+(3) The reporting entity must take reasonable steps to verify the information specified in subclause (2) according to the level of risk involved and,—
+
+- (a) in the case of the information specified in subclause (2)(a) to (c), on the basis of documents, data, or information issued by a reliable source:
+- (b) in the case of the information specified in subclause (2)(d), on the basis of documents, data, or information issued by a reliable and independent source.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 June 2024, by [regulation 7](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861846) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
@@ -242,11 +269,45 @@ Every formal warning issued under [section 80](../../../act/public/2009/35-anti-
 A reporting entity must conduct enhanced customer due diligence in accordance with [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act if the reporting entity establishes a business relationship with a customer that is—
 
 - (a) a company with 1 or more nominee directors; or
-- (b) a nominee general partner of a limited partnership or overseas limited partnership.
+- (b) a limited partnership with a nominee general partner.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: inserted, on 9 July 2021, by [regulation 5](../2021/147-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS499136) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2021 (LI 2021/147).
+- Regulation 12(b): replaced, on 1 June 2024, by [regulation 8](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861847) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965849"></a>
+
+#### 12AA Enhanced customer due diligence required if reporting entity has grounds to report suspicious activity
+
+For the purposes of [section 22(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, a reporting entity must conduct enhanced customer due diligence on a person in the circumstances described in [section 18(1) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act if there are grounds to report a suspicious activity (within the meaning of [section 39A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616) of the Act) in relation to any of those circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12AA: inserted, on 1 June 2024, by [regulation 9](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861850) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965852"></a>
+
+#### 12AB Additional enhanced customer due diligence requirements in certain cases relating to business relationships
+
+(1) This regulation applies when a reporting entity is conducting enhanced customer due diligence under [section 22(1)(a), (c), or (d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act within a business relationship.
+
+(2) A reporting entity must carry out additional enhanced customer due diligence measures before establishing, and during, the business relationship if complying with [sections 23(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act is not sufficient to manage and mitigate the risks of money laundering and the financing of terrorism.
+
+(3) The additional enhanced customer due diligence measures include—
+
+- (a) obtaining further information from the customer in relation to a transaction; or
+- (b) examining the purpose of a transaction; or
+- (c) enhanced monitoring of a business relationship; or
+- (d) obtaining senior management approval for transactions or to continue the business relationship.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12AB: inserted, on 1 June 2024, by [regulation 9](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861850) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
@@ -307,6 +368,73 @@ For the purposes of [section 59(2)](../../../act/public/2009/35-anti-money-laund
 
 </details>
 
+<a id="LMS965864"></a>
+
+#### 13A Prohibition on correspondent banking relationship with bank registered in Democratic People’s Republic of Korea
+
+A reporting entity must not establish or continue a correspondent banking relationship (as defined in [section 29(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140869) of the Act) with a bank registered in the Democratic People’s Republic of Korea.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13A: inserted, on 1 June 2024, by [regulation 10](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861856) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965888"></a>
+
+#### 13B Prescribed condition: reliance on person described in section 33(2)(a)(ii) of Act
+
+For the purposes of [section 33(2)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140880) of the Act, a reporting entity must take reasonable steps to satisfy itself that the person described in section 33(2)(a) being relied on—
+
+- (a) has record-keeping measures to at least the standard required by the Act; and
+- (b) is able to provide verification information to the reporting entity as soon as practicable on request, but within 5 working days after receiving the request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13B: inserted, on 1 June 2024, by [regulation 10](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861856) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965889"></a>
+
+#### 13C Prescribed condition: reliance on reporting entities or persons in another country
+
+For the purposes of [section 33(2)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140880) of the Act, if a reporting entity intends to rely on a person who is resident in a country described in section 33(2)(a)(ii), the reporting entity must, before relying on the person, consider the level of risk associated with relying on a person residing in that country.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13C: inserted, on 1 June 2024, by [regulation 10](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861856) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965890"></a>
+
+#### 13D Requirement relating to reliance on overseas member of designated business group
+
+(1) This regulation applies if a reporting entity that is a member of a designated business group is relying on another member of the group who is resident overseas (an **overseas member**) to conduct customer due diligence procedures in accordance with [section 32(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) of the Act.
+
+(2) In order for the reporting entity to rely on the overseas member, the overseas member must conduct the relevant customer due diligence procedures to at least the standard required by the Act and regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13D: inserted, on 1 June 2024, by [regulation 10](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861856) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965891"></a>
+
+#### 13E Requirement to review risk assessment in relation to new or developing technologies or products
+
+(1) A reporting entity must review the risk assessment undertaken under [section 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) of the Act to take account of any new or developing technologies or new or developing products (including any new delivery mechanisms) used by the reporting entity.
+
+(2) The risk assessment must be updated before the technology, product, or delivery mechanism is used by the reporting entity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13E: inserted, on 1 June 2024, by [regulation 10](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861856) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
 <a id="LMS876843"></a>
 
 #### 14 Verification information
@@ -328,6 +456,235 @@ For the purposes of [sections 22(1)(a)(ii) and (b)(ii)](../../../act/public/2009
 <details><summary>Amendment history</summary>
 
 - Regulation 15: inserted, on 31 July 2023, by [regulation 6](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861842) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965870"></a>
+
+#### 15A Information requirement: international wire transfers less than $1,000
+
+(1) This regulation applies to a reporting entity that is an ordering institution that makes an international wire transfer of less than $1,000.
+
+(2) The ordering institution must ensure that the following information accompanies each wire transfer:
+
+- (a) the originator’s full name:
+- (b) the originator’s account number or other identifying information that allows the transaction to be traced back to the originator:
+- (c) the name of the beneficiary:
+- (d) the beneficiary’s account number or the beneficiary’s unique transaction reference number.
+
+(3) However, the ordering institution need not verify the information specified in subclause (2) unless it considers that there are grounds to report a suspicious activity (within the meaning of [section 39A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616) of the Act) in relation to the transfer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965892"></a>
+
+#### 15B Information requirement: transfer of funds related to international wire transfer made by intermediary institution
+
+(1) This regulation applies to a reporting entity that is an intermediary institution in respect of a transfer of funds that relates to an international wire transfer processed by the institution.
+
+(2) If, for any technological reason, the intermediary institution cannot comply with the requirements of [section 27(6)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act, the intermediary institution must keep a record of the information that was received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965893"></a>
+
+#### 15C Information requirement: wire transfer made by ordering institution
+
+(1) This regulation applies to a reporting entity that is an ordering institution in respect of an international wire transfer.
+
+(2) An ordering institution must keep a record of—
+
+- (a) the name of the beneficiary; and
+- (b) the beneficiary’s account number or the beneficiary’s unique transaction reference number.
+
+(3) The ordering institution must retain the record,—
+
+- (a) if the wire transfer is conducted by a customer with whom the reporting entity has a business relationship, for a period of at least 5 years after the end of that business relationship; or
+- (b) if the wire transfer is an occasional transaction, for a period of at least 5 years after the completion of the wire transfer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15C: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965894"></a>
+
+#### 15D Requirement to provide suspicious activity report to financial intelligence unit in country affected by suspicious activity
+
+(1) This regulation applies to a reporting entity that is the operator of a money or value transfer service that is the ordering institution or beneficiary institution of a wire transfer outside New Zealand.
+
+(2) If the reporting entity is required to report to the Commissioner under [section 40](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140892) of the Act, the reporting entity must also provide a copy of the suspicious activity report to the relevant financial intelligence unit in any country (or countries) affected by the suspicious activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15D: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965895"></a>
+
+#### 15E Further requirement for AML/CFT programme: reporting entity that is intermediary institution of international wire transfer
+
+(1) This regulation applies to a reporting entity that is an intermediary institution in respect of international wire transfers.
+
+(2) For the purposes of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, the reporting entity’s AML/CFT programme must set out adequate and effective procedures, policies, and controls for—
+
+- (a) determining what reasonable steps the reporting entity will take to identify any international wire transfers that lack originator or beneficiary information required by the Act or regulations; and
+- (b) determining what risk-based policies or procedures the reporting entity will apply if an international wire transfer does not contain any of that information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15E: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965896"></a>
+
+#### 15F Further requirement for AML/CFT programme: reporting entity that is beneficiary institution of international wire transfer
+
+(1) This regulation applies to a reporting entity that is a beneficiary institution in respect of international wire transfers.
+
+(2) For the purposes of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, the reporting entity’s AML/CFT programme must set out adequate and effective procedures, policies, and controls for—
+
+- (a) determining what reasonable steps the reporting entity will take to identify any international wire transfers that lack originator or beneficiary information required by the Act or regulations; and
+- (b) determining what risk-based policies or procedures the reporting entity will apply if an international wire transfer does not contain any of that information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15F: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965897"></a>
+
+#### 15G Further requirement for AML/CFT programme: agents of reporting entity
+
+For the purposes of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, the AML/CFT programme of a reporting entity must set out adequate and effective procedures, policies, and controls for—
+
+- (a) any functions carried out by an agent of the reporting entity as part of the programme:
+- (b) vetting agents who carry out functions of the reporting entity:
+- (c) training agents of the reporting entity on AML/CFT matters:
+- (d) maintaining a list of agents of the reporting entity acting in the AML/CFT programme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15G: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965898"></a>
+
+#### 15H Further requirement for AML/CFT programme: source of wealth or source of funds
+
+For the purposes of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, the AML/CFT programme of a reporting entity must, in respect of enhanced customer due diligence conducted under [section 22(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, differentiate, as is necessary to manage and mitigate the risks of money laundering and the financing of terrorism, between when information must be obtained under [section 23(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act and verified under [section 24(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act regarding—
+
+- (a) the source of the funds or the source of the wealth of a customer; and
+- (b) both the source of the funds and the source of the wealth of the customer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15H: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965899"></a>
+
+#### 15I Reporting entity that carries out activities of another kind of reporting entity
+
+(1) This regulation applies to a reporting entity specified in [section 6(4)(a) to (e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353123) of the Act that, in the ordinary course of business, carries out an activity (or activities) of another type of reporting entity specified in that subsection.
+
+(2) In addition to any other requirements under the Act and regulations, the reporting entity must comply with the provisions of the Act to the extent that it carries out activities of the other type of reporting entity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15I: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965900"></a>
+
+#### 15J Further requirements relating to ongoing customer due diligence and account monitoring
+
+(1) When conducting ongoing customer due diligence and undertaking account monitoring for the purposes of [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, a reporting entity must, according to the level of risk involved,—
+
+- (a) update any customer information following its review under [section 31(4)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act and take reasonable steps to verify this information; and
+- (b) regularly review any information about the activities described in paragraph (a) of the definition of designated non-financial business or profession in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act.
+
+(2) In determining the extent to which information must be updated or verified under subclause (1)(a), the reporting entity must consider when customer due diligence was last conducted in relation to the customer and the adequacy of the information held.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15J: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965901"></a>
+
+#### 15K Requirement to conduct customer due diligence in certain cases
+
+For the purposes of [section 14(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act, a reporting entity must conduct standard customer due diligence if a person seeks to conduct a transaction through the reporting entity outside of a business relationship—
+
+- (a) that is not an occasional transaction; and
+- (b) where there are grounds to report a suspicious activity (within the meaning of [section 39A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407616) of the Act) in relation to the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15K: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965903"></a>
+
+#### 15L Virtual asset transfer to be treated as international wire transfer
+
+(1) For the purposes of complying with the Act, a reporting entity must, unless satisfied that all the parties to the wire transfer are in New Zealand, treat the following virtual asset transfers as if they were an international wire transfer:
+
+- (a) a virtual asset to virtual asset transfer:
+- (b) a virtual asset to fiat currency transfer (or vice versa).
+
+(2) In subclause (1), **virtual asset** has the same meaning as in [regulation 4](222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845871) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15L: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965904"></a>
+
+#### 15M Operator of money or value transfer service must comply with requirements relating to wire transfers
+
+To avoid doubt,—
+
+- (a) an operator of a money or value transfer service must comply with all requirements of the Act and any regulations made under the Act relating to a wire transfer:
+- (b) if an operator of a money or value transfer service utilises an agent (or a sub-agent) in relation to a wire transfer, the originator or beneficiary of the wire transfer is the customer for the purposes of the Act (and not the agent or sub-agent).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15M: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
+
+</details>
+
+<a id="LMS965905"></a>
+
+#### 15N Record-keeping requirements for other records
+
+(1) For the purposes of [section 51(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) of the Act, a prescribed transaction report submitted under [subpart 2A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325022) of Part 2 of the Act is a record.
+
+(2) A reporting entity must keep the records described in [section 51(1)(a) and (c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) of the Act for a period at least 5 years after the end of the reporting entity’s business relationship with the relevant customer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15N: inserted, on 1 June 2024, by [regulation 11](../2023/161-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS861872) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2023 (SL 2023/161).
 
 </details>
 
