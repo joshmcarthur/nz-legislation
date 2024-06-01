@@ -10,9 +10,9 @@ gazetted: "2016-11-10"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/258/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/258/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2023
+**Version as at:** 1 June 2024
 
 Patsy Reddy, Governor-General
 
@@ -112,6 +112,20 @@ The information to be included in a section 48A(1) report is the information set
 <details><summary>Amendment history</summary>
 
 - Regulation 8: inserted, on 31 July 2023, by [regulation 4](../2023/160-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS859513) of the Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Amendment Regulations 2023 (SL 2023/160).
+
+</details>
+
+<a id="LMS966091"></a>
+
+#### 9 Prescribed transaction report to be submitted for cash transactions deposited to beneficiary’s bank account to settle international wire transfer
+
+(1) This regulation applies to an operator of a money or value transfer service who makes funds available to a beneficiary of an international wire transfer by depositing physical cash into a bank account at a registered bank.
+
+(2) The operator of a money or value transfer service must submit a prescribed transaction report under [section 48A(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act containing the relevant information set out in [section 48B(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325024) of the Act and [Part 2](#DLM6960591) of Schedule 2 that it holds in relation to the deposit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: inserted, on 1 June 2024, by [regulation 5](../2023/160-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md#LMS859515) of the Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Amendment Regulations 2023 (SL 2023/160).
 
 </details>
 
