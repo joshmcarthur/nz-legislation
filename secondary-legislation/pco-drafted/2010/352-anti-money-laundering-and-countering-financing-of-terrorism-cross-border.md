@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2023
+**Version as at:** 1 June 2024
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -121,15 +121,22 @@ A cash report must contain the information set out in the [Schedule](#LMS520287)
 
 **Unaccompanied cash**
 
-(2) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in the case of unaccompanied cash that the person sends from outside New Zealand, before the cash is received in New Zealand.
+(2) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer,—
 
-(3) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in the case of unaccompanied cash that the person sends out of New Zealand, before the cash leaves New Zealand.
+- (a) in the case of unaccompanied cash that the person sends from outside New Zealand, at least 72 hours before the cash is received in New Zealand:
+- (b) in the case of unaccompanied cash that the person sends out of New Zealand, at least 72 hours before the cash leaves New Zealand:
+- (c) in the case of unaccompanied cash that is sent to the person from outside New Zealand, at least 72 hours before the person receives the cash in New Zealand.
 
-(4) For the purposes of [section 70(d)(ii)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, a person must provide a cash report to a Customs officer, in respect of unaccompanied cash that is sent to the person from outside New Zealand, before the person receives the cash in New Zealand.
+(3) *\[Revoked\]*
+
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: inserted, on 8 August 2022, by [regulation 5](../2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS723904) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2022 (SL 2022/226).
+- Regulation 7(2): replaced, on 1 June 2024, by [regulation 5](../2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS859256) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2023 (SL 2023/157).
+- Regulation 7(3): revoked, on 1 June 2024, by [regulation 5](../2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS859256) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2023 (SL 2023/157).
+- Regulation 7(4): revoked, on 1 June 2024, by [regulation 5](../2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#LMS859256) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2023 (SL 2023/157).
 
 </details>
 
