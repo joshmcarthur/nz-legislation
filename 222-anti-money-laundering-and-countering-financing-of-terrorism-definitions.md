@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2023
+**Version as at:** 1 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -314,8 +314,12 @@ For the purposes of paragraph (b)(iv) of the definition of customer in [section 
 
 (2) An election comes into force on the latest of the following:
 
-- (a) the expiry of the initial 30-day period if the AML/CFT supervisor has not requested further information during that period:
-- (b) if the AML/CFT supervisor has requested further information during the initial 30-day period, the expiry of any second or subsequent 30-day period during which the AML/CFT supervisor has not indicated that the entity is ineligible or that its eligibility cannot be determined:
+- (a) the expiry of the initial 30-day period if the AML/CFT supervisor—
+  - (i) has not requested further information during that period; and
+  - (ii) has not declined formation of the designated business group during that period:
+- (b) if the AML/CFT supervisor has requested further information during the initial 30-day period, the expiry of any second or subsequent 30-day period during which the AML/CFT supervisor—
+  - (i) has not indicated that the entity is ineligible or that its eligibility cannot be determined; and
+  - (ii) has not declined formation of the designated business group:
 - (c) the date stated in the form.
 
 (3) In this regulation,—
@@ -327,6 +331,8 @@ For the purposes of paragraph (b)(iv) of the definition of customer in [section 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1): amended, on 18 January 2018, by [regulation 7](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502005) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 6(2)(a): replaced, on 1 June 2024, by [regulation 16](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859408) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+- Regulation 6(2)(b): replaced, on 1 June 2024, by [regulation 16](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859408) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
 
 </details>
 
@@ -640,6 +646,24 @@ For the purposes of paragraph (d) of the definition of legal arrangement in [sec
 
 </details>
 
+<a id="LMS966347"></a>
+
+#### 15AA Inclusion: virtual asset transaction: $1,000 or more
+
+(1) This regulation applies to a transaction that—
+
+- (a) is a virtual asset transaction or a virtual asset-to-virtual asset transaction; and
+- (b) is for an amount of $1,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
+- (c) occurs outside of a business relationship.
+
+(2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15AA: inserted, on 1 June 2024, by [regulation 17](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859410) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+
+</details>
+
 ### Definitions of ordering institution, beneficiary institution, and intermediary institution
 
 <details><summary>Amendment history</summary>
@@ -835,11 +859,14 @@ Entain New Zealand Limited is declared to be a reporting entity for the purposes
 
 #### 21 Exclusion: pawnbrokers
 
-It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person's business as a pawnbroker within the meaning of [section 4](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119) of the Secondhand Dealers and Pawnbrokers Act 2004.
+(1) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person's business as a pawnbroker within the meaning of [section 4](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119) of the Secondhand Dealers and Pawnbrokers Act 2004.
+
+(2) However, a pawnbroker that is a high-value dealer (as defined in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act) is declared to be a reporting entity for the purposes of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 21(2): inserted, on 1 June 2024, by [regulation 18](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859411) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
 
 </details>
 
@@ -961,6 +988,26 @@ The Reserve Bank of New Zealand is declared not to be a reporting entity for the
 
 </details>
 
+### Definition of transaction
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2024, by [regulation 19](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859414) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+
+</details>
+
+<a id="LMS966356"></a>
+
+#### 24AA Inclusion: virtual assets
+
+For the purposes of paragraph (b)(ii) of the definition of transaction in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the deposit, withdrawal, exchange, or transfer of a virtual asset is declared to be a transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AA: inserted, on 1 June 2024, by [regulation 19](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859414) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+
+</details>
+
 ### Definition of trust and company service provider
 
 <details><summary>Amendment history</summary>
@@ -985,6 +1032,29 @@ The Reserve Bank of New Zealand is declared not to be a reporting entity for the
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: replaced, on 31 July 2023, by [regulation 15](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859406) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+
+</details>
+
+### Definition of wire transfer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2024, by [regulation 20](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859417) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
+
+</details>
+
+<a id="LMS966360"></a>
+
+#### 24AB Inclusion: virtual assets
+
+For the purposes of paragraph (b) of the definition of wire transfer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the following transfers are declared to be wire transfers for the purposes of the Act:
+
+- (a) a virtual asset to virtual asset transfer:
+- (b) a virtual asset to fiat currency transfer (or vice-versa).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24AB: inserted, on 1 June 2024, by [regulation 20](../2023/158-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS859417) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2023 (SL 2023/158).
 
 </details>
 
