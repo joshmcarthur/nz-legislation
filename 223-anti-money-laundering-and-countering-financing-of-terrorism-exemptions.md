@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2023-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2024-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2023
+**Version as at:** 1 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -124,12 +124,15 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 #### 6A Certain entities exempt from reporting under section 48A of Act
 
-A reporting entity that is an intermediary institution is exempt from making a prescribed transaction report under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act in respect of any wire transfer.
+(1) A reporting entity that is an intermediary institution is exempt from making a prescribed transaction report under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act in respect of any wire transfer.
+
+(2) However, the exemption in subclause (1) does not apply in relation to an operator of a money or value transfer service unless the operator is a registered bank.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 November 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/259-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2016 (LI 2016/259).
-- Regulation 6A: amended, on 18 January 2018, by [regulation 5](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498623) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+- Regulation 6A(1): amended, on 18 January 2018, by [regulation 5](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498623) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+- Regulation 6A(2): inserted, on 1 June 2024, by [regulation 15](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859634) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
 
@@ -202,19 +205,13 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 #### 8 Transactions that are not occasional transactions exempt from section 49(2)(d) of Act
 
-(1) This regulation applies to a transaction that occurs outside of a business relationship but is not an occasional transaction.
-
-(2) A transaction to which this regulation applies is exempt from [section 49(2)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904) of the Act.
-
-(3) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8 heading: amended, on 9 July 2021, by [regulation 6(1)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499394) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
-- Regulation 8(1): replaced, on 9 July 2021, by [regulation 6(2)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499394) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
-- Regulation 8(3): revoked, on 9 July 2021, by [regulation 6(3)](../2021/146-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS499394) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2021 (LI 2021/146).
+- Regulation 8: revoked, on 1 June 2024, by [regulation 16](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859635) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3844302"></a>
 
@@ -241,45 +238,13 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 #### 10 Relevant services provided in respect of certain remittance card facilities
 
-(1) This regulation applies to a relevant service provided in respect of a remittance card facility in respect of which all of the following apply:
-
-- (a) the identity of the principal facility holder of the remittance card facility is verified in accordance with the Act:
-- (b) the remittance card facility is one on which transactions may not be made by means of a cheque:
-- (c) the remittance card facility cannot operate with a debit balance:
-- (d) a financial institution may only have 2 cards on issue at any one time in respect of a remittance card facility, one of which is held by the principal facility holder and the other is held by 1 other person (the **second cardholder**):
-- (e) in any consecutive 12-month period, the aggregated value of the transactions involving payments from the remittance card facility does not exceed $9,999.99:
-- (f) the maximum balance of the remittance card facility does not exceed $9,999.99:
-- (g) the remittance card facility’s terms and conditions must include the conditions set out in paragraphs (e) and (f):
-- (h) the principal facility holder acknowledges in writing that—
-  - (i) the principal purpose of the remittance card facility is the withdrawal of cash from an automatic teller machine outside New Zealand or the transfer of value or withdrawal of cash at a point of sale outside New Zealand; and
-  - (ii) at the time the remittance card facility is established, the second cardholder is not resident in New Zealand:
-- (i) the principal facility holder does not hold more than 1 remittance card facility with any 1 financial institution in any period of 12 consecutive months:
-- (j) the financial institution, in accordance with the Act, keeps all records that are reasonably necessary to—
-  - (i) identify the name and address of the second cardholder; and
-  - (ii) establish that the second cardholder is not resident in New Zealand:
-- (k) payments into the remittance card facility can only be made in New Zealand:
-- (l) the financial institution offering the remittance card facility conducts, in respect of the remittance card facility, ongoing customer due diligence and monitoring of transactions in accordance with [subpart 1](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140840) of Part 2 of the Act.
-
-(2) A relevant service to which this regulation applies is exempt from the provisions of the Act except—
-
-- (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2 ; and
-- (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
-- (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
-
-(3) For the purposes of this regulation,—
-
-**principal facility holder**, in relation to a facility, means the facility holder or facility holders whom that financial institution reasonably regards, for the time being, as principally responsible for the administration of that facility
-
-**remittance card facility** means a facility that—
-
-- (a) has as its principal purpose the withdrawal of cash from an automatic teller machine outside New Zealand or the transfer of value or withdrawal of cash at a point of sale outside New Zealand; and
-- (b) is accessed by means of a portable device in the form of a card that can operate on an international automatic teller machine and electronic funds transfer at point of sale network.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 10(2)(b): amended, on 1 July 2018, by [regulation 7](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498406) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+- Regulation 10: revoked, on 1 June 2024, by [regulation 17](../2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS859636) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2023 (SL 2023/159).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3844314"></a>
 
