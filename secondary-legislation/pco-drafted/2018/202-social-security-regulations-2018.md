@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2024-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 3 June 2024
 
 Patsy Reddy, Governor-General
 
@@ -34,7 +34,13 @@ These regulations are made under [sections 418 to 451](../../../act/public/2018/
 - (b) for exemptions from obligations regulations made under [section 431(1)(e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784002) of the Act (*see* [subparts 8](#LMS96502) and [9](#LMS96506) of Part 3 of these regulations), on the Minister’s recommendation made under section 431(4) and (5) of the Act; and
 - (c) for pre-benefit activities regulations made under [section 432(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784003) of the Act (*see* [subpart 1](#LMS96525) of Part 4 of these regulations), on the Minister’s recommendation made under section 432(2) of the Act; and
 - (d) for benefit stand-down exemption regulations made under [section 440(1) and (2)(a)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784012) of the Act (*see* [subpart 2](#LMS96723) of Part 6 of these regulations), on the Minister’s recommendation made under section 440(4) and (5) of the Act; and
-- (e) for suspension of debt recovery regulations made under [section 448(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784021) of the Act (*see* [subpart 12](#LMS96852) of Part 6 of these regulations), on the Minister’s recommendation made under section 448(3) of the Act.
+- (e) for suspension of debt recovery regulations made under [section 448(1)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784021) of the Act (*see* [subpart 11](#LMS96850) of Part 6 of these regulations), on the Minister’s recommendation made under section 448(3) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement paragraph (e): editorial change made by the PCO, on 5 August 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 **Regulations**
 
@@ -532,6 +538,8 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 **cohort entry policy**, in relation to a school, means a cohort entry policy adopted by the school under [section 63](../../../act/public/2020/38-education-and-training-act-2020.md#LMS204303) of the Education and Training Act 2020
 
+**educator** has the meaning given in [section 19(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171326) of the Education and Training Act 2020
+
 **eligible child**—
 
 - (a) in [regulations 30 to 37](#LMS96309) means a child for whom a childcare subsidy may be paid by virtue of [regulation 30](#LMS96309); and
@@ -545,6 +553,8 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (b) in relation to a child or the child’s temporary OB or UCB caregiver, means the sum of—
   - (i) the total income of the child’s temporary OB or UCB caregiver; and
   - (ii) the total income of the spouse or partner (if any) of the child’s temporary OB or UCB caregiver (whether or not that spouse or partner is also the child’s other caregiver)
+
+**licensed home-based education and care service** has the meaning given in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **OSCAR programme**—
 
@@ -590,7 +600,9 @@ SR 2004/268 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 20(1) **approved early childhood education programme** paragraph (a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 20(1) **approved early childhood education programme** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 20(1) **cohort entry policy**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 20(1) **educator**: inserted, on 3 June 2024, by [regulation 4](../2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md#LMS952210) of the Social Security (Childcare Subsidy) Amendment Regulations 2024 (SL 2024/50).
 - Regulation 20(1) **household income**: replaced, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 20(1) **licensed home-based education and care service**: inserted, on 3 June 2024, by [regulation 4](../2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md#LMS952210) of the Social Security (Childcare Subsidy) Amendment Regulations 2024 (SL 2024/50).
 - Regulation 20(1) **other caregiver** paragraph (a): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Regulation 20(1) **tertiary educational institution**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 20(1) **total income** paragraph (a): replaced, on 1 July 2023, by [section 51(1)](../../../act/public/2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825432) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
@@ -622,12 +634,23 @@ SR 2004/268 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 23 Childcare assistance not payable in respect of certain hours
 
-Childcare assistance is not payable in respect of any hour of a child’s participation in an approved early childhood education programme or OSCAR programme if, for that hour, payment other than childcare assistance is made towards the costs of the child’s participation in the programme through a funding programme—
+(1) Childcare assistance is not payable in respect of any hour of a child’s participation in an approved early childhood education programme or OSCAR programme if, for that hour, payment other than childcare assistance is made towards the costs of the child’s participation in the programme through a funding programme—
 
 - (a) that is provided by the Government in order to purchase hours of childcare; and
 - (b) under which the amount provided per hour for childcare exceeds the hourly rate of childcare assistance as calculated under [regulation 24](#LMS96302).
 
+(2) However, MSD must pay a childcare subsidy in respect of any hour of an eligible child's participation in an approved early childhood education programme where the costs of participating in the programme, for that hour, are funded by government funding other than childcare assistance if—
+
+- (a) the programme is provided by a licensed home-based education and care service; and
+- (b) the educator requires a top-up payment to ensure the educator’s hourly rate of providing education and care in relation to the programme is covered.
+
 SR 2004/268 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2): inserted, on 3 June 2024, by [regulation 5](../2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md#LMS952211) of the Social Security (Childcare Subsidy) Amendment Regulations 2024 (SL 2024/50).
+
+</details>
 
 <a id="LMS96302"></a>
 
@@ -8878,6 +8901,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Social Security (Childcare Subsidy) Amendment Regulations 2024](../2024/50-social-security-childcare-subsidy-amendment-regulations-2024.md#LMS952200) (SL 2024/50)
 
 [Social Security (Temporary Additional Support—Severe Weather Events TAA Programme) Amendment Regulations 2024](../2024/26-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md#LMS945635) (SL 2024/26)
 
