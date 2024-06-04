@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 4 June 2024
 
 **Assent:** 1 November 2007
 
@@ -82444,6 +82444,82 @@ amount, civil union partner, de facto partner, main benefit, net income, New Zea
 
 </details>
 
+<a id="LMS967327"></a>
+
+#### LC 14 Amount of tax credit for independent earners for 1 April 2024 to 30 July 2024
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of a tax credit under [section LC 13](#DLM1949201) for the period starting on 1 April 2024 and finishing on 30 July 2024.
+
+**Amount of credit formula: section LC 13(2)**
+
+(2) The tax credit for a person under [section LC 13](#DLM1949201) is calculated using the formula—
+
+(person’s credit − full year abatement) × credit period days ÷ 365.
+
+**Definition of items in formula**
+
+(3) The items in the formula are defined in subsections (4) to (6).
+
+**Person’s credit**
+
+(4) **Person’s credit** is, if the person’s net income for the tax year is equal to or more than $24,000, $520. Otherwise it is zero.
+
+**Full year abatement**
+
+(5) **Full year abatement** is, if the person’s net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
+
+**Credit period days**
+
+(6) **Credit period days** is the number of whole days in the credit period.
+
+amount, net income, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LC 14: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 4](../2024/19-taxation-budget-measures-act-2024.md#LMS964713) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
+<a id="LMS967330"></a>
+
+#### LC 15 Amount of tax credit for independent earners for 31 July 2024 to 31 March 2025
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of a tax credit under [section LC 13](#DLM1949201) for the period starting on 31 July 2024 and finishing on 31 March 2025.
+
+**Amount of credit formula: section LC 13(2)**
+
+(2) The tax credit for a person under [section LC 13](#DLM1949201) is calculated using the formula—
+
+(person’s credit − full year abatement) × credit period days ÷ 365.
+
+**Definition of items in formula**
+
+(3) The items in the formula are defined in subsections (4) to (6).
+
+**Person’s credit**
+
+(4) **Person’s credit** is, if the person’s net income for the tax year is equal to or more than $24,000, $520. Otherwise it is zero.
+
+**Full year abatement**
+
+(5) **Full year abatement** is, if the person’s net income is greater than $66,000 for the tax year, 13 cents for each complete dollar of the excess.
+
+**Credit period days**
+
+(6) **Credit period days** is the number of whole days in the credit period.
+
+amount, net income, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LC 15: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 4](../2024/19-taxation-budget-measures-act-2024.md#LMS964713) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
 <a id="DLM1518015"></a>
 
 ### Subpart LD Tax credits for gifts and donations
@@ -88924,6 +89000,110 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 <details><summary>Amendment history</summary>
 
 - Section MF 4I: inserted (with effect on 1 April 2021), on 24 May 2021, by [section 6](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496041) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
+
+</details>
+
+<a id="LMS967336"></a>
+
+#### MF 4J Calculation of instalments: 1 April 2024 to 30 July 2024
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit) for the period starting on 1 April 2024 and finishing on 30 July 2024.
+
+**In-work tax credit formula: section MD 10**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the in-work tax credit, the formula—
+
+(amount A + amount B × (children − 3)) × weekly periods ÷ 52.
+
+**Definition of items in formula**
+
+(3) In the formula in subsection (2),—
+
+- (a) **amount A** is $3,770:
+- (b) **amount B** is $780:
+- (c) **children** is the greater of—
+  - (i) 3; and
+  - (ii) the number of children for whom the person is allowed the in-work tax credit:
+- (d) **weekly periods**,—
+  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) (Fifth requirement: earner) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies:
+  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies.
+
+**Minimum family tax credit formula: section ME 1**
+
+(4) The instalments for the relevant tax credit are calculated using, for the calculation of the minimum family tax credit, the formula—
+
+(prescribed amount − net family scheme income) × weekly periods ÷ 52.
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4),—
+
+- (a) **prescribed amount** is $35,204:
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of—
+  - (i) the person; or
+  - (ii) their spouse, civil union partner, or de facto partner; or
+  - (iii) the person and their spouse, civil union partner, or de facto partner:
+- (c) **weekly periods** is the number of periods of 1 week in the entitlement period for which the person is a full-time earner.
+
+amount, child, civil union partner, de facto partner, earner, entitlement period, full-time earner, in-work tax credit, minimum family tax credit, net family scheme income, relationship period, spouse, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4J: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 5](../2024/19-taxation-budget-measures-act-2024.md#LMS964722) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
+<a id="LMS967342"></a>
+
+#### MF 4K Calculation of instalments: 31 July 2024 to 31 March 2025
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit) for the period starting on 31 July 2024 and finishing on 31 March 2025.
+
+**In-work tax credit formula: section MD 10**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the in-work tax credit, the formula—
+
+(amount A + amount B × (children − 3)) × weekly periods ÷ 52.
+
+**Definition of items in formula**
+
+(3) In the formula in subsection (2),—
+
+- (a) **amount A** is $5,070:
+- (b) **amount B** is $780:
+- (c) **children** is the greater of—
+  - (i) 3; and
+  - (ii) the number of children for whom the person is allowed the in-work tax credit:
+- (d) **weekly periods**,—
+  - (i) for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) (Fifth requirement: earner) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies:
+  - (ii) for an entitlement period to which subparagraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which [section MD 9(2)](#DLM1518532) refers or is an earner described in section MD 9(1)(b), and includes whole periods of 1 week to which the alternative requirement in section MD 9(6) applies.
+
+**Minimum family tax credit formula: section ME 1**
+
+(4) The instalments for the relevant tax credit are calculated using, for the calculation of the minimum family tax credit, the formula—
+
+(prescribed amount − net family scheme income) × weekly periods ÷ 52.
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4),—
+
+- (a) **prescribed amount** is $35,316:
+- (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886) (Meaning of net family scheme income), for a relationship period containing the entitlement period, of—
+  - (i) the person; or
+  - (ii) their spouse, civil union partner, or de facto partner; or
+  - (iii) the person and their spouse, civil union partner, or de facto partner:
+- (c) **weekly periods** is the number of periods of 1 week in the entitlement period for which the person is a full-time earner.
+
+amount, child, civil union partner, de facto partner, earner, entitlement period, full-time earner, in-work tax credit, minimum family tax credit, net family scheme income, relationship period, spouse, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4K: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 5](../2024/19-taxation-budget-measures-act-2024.md#LMS964722) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -105432,13 +105612,26 @@ amount, employee, employer, fringe benefit, subsidised transport, tax year
 
 (2) The employer’s FBT liability in relation to the employee is the amount calculated using the formula—
 
-tax on all-inclusive pay − tax on cash pay.
+tax on all-inclusive pay − FBT on net cash pay.
 
-**Definition of items in formula**
+**Definition of items in formula in subsection (2)**
 
-(3) In the formula,—
+(3) In the formula in subsection (2),—
 
-- (a) **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, [part C](#DLM1523211), table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in [section RD 51(2)](#DLM1520091):
+- (a) **tax on all-inclusive pay** is the amount determined at the rate set out in [schedule 1](#DLM1523192), part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in [section RD 51(2)](#DLM1520091):
+- (b) **FBT on net cash pay** is the amount determined at the rate set out in [schedule 1](#DLM1523192), part C, table 1 on the amount of the employee’s net cash pay calculated using the formula in subsection (3B).
+
+**Net cash pay**
+
+(3B) For the purposes of subsection (3)(b), the employee’s **net cash pay** is the amount calculated using the formula—
+
+cash pay − tax on cash pay.
+
+**Definition of items in formula in subsection (3B)**
+
+(3C) In the formula in subsection (3B),—
+
+- (a) **cash pay** is the amount calculated under [section RD 51(3)(a) or (4)(a)](#DLM1520091):
 - (b) **tax on cash pay** is the amount calculated under [section RD 51(3)(b) or (4)(b)](#DLM1520091).
 
 **Exception for shareholder-employees and persons with attributed income**
@@ -105470,7 +105663,14 @@ amount, employee, employer, FBT, fringe benefit, pay, tax year
 
 <details><summary>Amendment history</summary>
 
-- Section RD 50(3)(a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 50(2) heading: replaced (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(2): replaced (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3) heading: replaced (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3): replaced (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3B) heading: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3B): inserted (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3C) heading: inserted (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Section RD 50(3C): inserted (with effect on 1 April 2024), on 4 June 2024, by [section 6(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) (and see [section 6(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964725) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section RD 50(4): amended, on 1 April 2021, by [section 7(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430752) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section RD 50(5) heading: replaced (with effect on 1 April 2021), on 30 March 2022, by [section 155(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS581337) (and see [section 155(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS581337) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RD 50(5): replaced (with effect on 1 April 2021), on 30 March 2022, by [section 155(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS581337) (and see [section 155(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS581337) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -122178,11 +122378,14 @@ tax under table 1 ÷ taxable income:
 
 | **Row** | **Range of dollar in taxable income** | **Tax rate** |
 | --- | --- | --- |
-| 1 | $0 – $14,000 | 0.105 |
-| 2 | $14,001 – $48,000 | 0.175 |
-| 3 | $48,001 – $70,000 | 0.300 |
-| 4 | $70,001 – $180,000 | 0.330 |
-| 5 | $180,001 upwards | 0.390 |
+| 1 | $0 – $14,000 | 0.1050 |
+| 2 | $14,001 – $15,600 | 0.1282 |
+| 3 | $15,601 – $48,000 | 0.1750 |
+| 4 | $48,001 – $53,500 | 0.2164 |
+| 5 | $53,501 – $70,000 | 0.3000 |
+| 6 | $70,001 – $78,100 | 0.3099 |
+| 7 | $78,101 – $180,000 | 0.3300 |
+| 8 | $180,001 upwards | 0.3900 |
 
 |  |
 | --- |
@@ -122192,7 +122395,7 @@ tax under table 1 ÷ taxable income:
 
 - Schedule 1 part A clause 1: amended, on 1 April 2024, by [section 121(1)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844375) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Schedule 1 part A clause 1: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 27 February 2014, by [section 128(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198423) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Schedule 1 part A table 1: replaced, on 1 April 2021, by [section 16](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430762) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 1 part A table 1: replaced (with effect on 1 April 2024), on 4 June 2024, by [section 7(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) (and see [section 7(4)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -122393,7 +122596,7 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 - **Table 1**
 
-  | **Row** | **Range of dollar in all-inclusive pay** | **Tax rate** |
+  | **Row** | **Range of dollar in pay** | **Tax rate** |
   | --- | --- | --- |
   | 1 | $0 – $12,530 | 0.1173 |
   | 2 | $12,531 – $40,580 | 0.2121 |
@@ -122403,11 +122606,13 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
   |  |
   | --- |
-  | **How to use this table:**<br>Find the range in the second column for each dollar in the person's all-inclusive pay under [section RD 51](#DLM1520091), and apply the relevant rate for the dollar in the third column. |
+  | **How to use this table:**<br>Find the range in the second column for each dollar in the person's pay, and apply the relevant rate for the dollar in the third column. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 part C table 1: replaced, on 1 April 2021, by [section 17](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430764) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by [section 7(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) (and see [section 7(5)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 1 part C table 1: amended (with effect on 1 April 2024), on 4 June 2024, by [section 7(3)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) (and see [section 7(5)](../2024/19-taxation-budget-measures-act-2024.md#LMS964727) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -142297,6 +142502,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
