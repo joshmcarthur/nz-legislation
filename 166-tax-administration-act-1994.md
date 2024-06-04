@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 4 June 2024
 
 **Assent:** 20 December 1994
 
@@ -7895,6 +7895,23 @@ The time for a person to file a supplementary return under [section 33E](#LMS200
 
 </details>
 
+<a id="LMS967081"></a>
+
+#### 33G Research and development tax credits: extension of time if approval corrected
+
+(1) An extension of time is available for a person to file a supplementary return under [section 33E](#LMS200698) if the person—
+
+- (a) applies to the Commissioner under [section 68CB(3C)](#LMS200910) or [68CC(4C)](#LMS200911); and
+- (b) the Commissioner approves the person’s application.
+
+(2) The time for a person to file a supplementary return under subsection (1) is extended to the day that is 30 days after the Commissioner amends the approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 33G: inserted (with effect on 1 April 2021), on 4 June 2024, by [section 41](../2024/19-taxation-budget-measures-act-2024.md#LMS964816) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
 <a id="DLM351124"></a>
 
 #### 34 Presumption as to authority of person making return
@@ -10230,6 +10247,11 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 (3B) If a person’s research and development activities materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (7) or (7B), as applicable.
 
+(3C) Upon application, the Commissioner may amend an approval if—
+
+- (a) the amendment is only to correct the name of the person named in the approval; and
+- (b) both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
+
 (4) The Commissioner may only approve a person’s activities to the extent to which, in the opinion of the Commissioner, the relevant activity is a core research and development activity or a supporting research and development activity.
 
 (5) If the Commissioner approves a person’s activities for an income year, the Commissioner must notify the person what activities of the person the Commissioner approves of as core research and development activities or supporting research and development activities, for which income years, and any conditions upon which the approval is made.
@@ -10253,6 +10275,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(2): amended (with effect on 1 April 2020), on 30 March 2022, by [section 195(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(3B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 183(3)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) (and see [section 183(4)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749922) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 68CB(3C): inserted (with effect on 1 April 2021), on 4 June 2024, by [section 42(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964817) (and see [section 42(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964817) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 68CB(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(7C): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 195(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544221) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CB(8): inserted, on 1 April 2020, by [section 206(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) (and see [section 206(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS254814) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -10287,6 +10310,11 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 (4B) If a person’s criteria and methodologies materially change during the period of an approval, and they want the change to be covered by the approval, they must apply to the Commissioner for a variation of the approval by the deadline in subsection (8).
 
+(4C) Upon application, the Commissioner may amend an approval if—
+
+- (a) the amendment is only to correct the name of the person named in the approval; and
+- (b) both the person named in the original approval and the person applying for the amendment are members of the same wholly-owned group.
+
 (5) The Commissioner may approve—
 
 - (a) appropriate criteria and methodologies for determining whether an activity is a core research and development activity, a supporting research and development activity, or not a research and development activity at all:
@@ -10310,6 +10338,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 - Section 68CC(3): amended (with effect on 1 April 2020), on 30 March 2022, by [section 196(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS627597) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 68CC(3): amended, on 1 April 2021, by [section 164(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 68CC(4B): inserted (with effect on 1 April 2020), on 31 March 2023, by [section 184(1)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) (and see [section 184(2)](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749923) for application) of the Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5).
+- Section 68CC(4C): inserted (with effect on 1 April 2021), on 4 June 2024, by [section 43(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964818) (and see [section 43(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964818) for application) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -30447,6 +30476,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 3](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844404)
 
