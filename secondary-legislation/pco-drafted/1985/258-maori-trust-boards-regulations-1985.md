@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2022-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2022
+**Version as at:** 5 June 2024
 
 David Beattie, Governor-General
 
@@ -443,10 +443,10 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 | Tuwharetoa Maori Trust Board | 10 |
 | Waikato Raupatu Trustee Company Limited | 15 |
 | Wairoa-Waikaremoana Maori Trust Board | 10 |
-| Whakatohea Maori Trust Board | 12 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 - Schedule 1: amended, on 23 September 2015, by [regulation 207(3)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 1: amended, on 28 July 2014, by [section 108(2)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 1: amended, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
@@ -538,15 +538,10 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 1 | Mohaka Maori Committee |
 |  | 1 | Te Reinga Maori Committee<br>Erepiti Maori Committee |
 |  | 3 | Those persons who are beneficiaries by virtue of [section 10](../../../act/public/1971/152-lake-waikaremoana-act-1971.md#DLM405569) of the Lake Waikaremoana Act 1971 |
-| Whakatohea Maori Trust Board | 2 | Ngaitama sub-tribe |
-|  | 2 | Ngati Patu sub-tribe |
-|  | 2 | Ngati Rua sub-tribe |
-|  | 2 | Ngati Ngahere sub-tribe |
-|  | 2 | Ngatiira sub-tribe |
-|  | 2 | Te Upokorehe sub-tribe |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 5 June 2024, by [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 - Schedule 2: amended, on 28 September 2022, by [section 235(2)](../../../act/public/2022/50-maniapoto-claims-settlement-act-2022.md#LMS437188) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 - Schedule 2: amended, on 21 March 2017, by [section 126(2)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Schedule 2: amended, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
@@ -871,6 +866,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Whakatōhea Claims Settlement Act 2024 (2024 No 15): [section 208(2)](../../../act/public/2024/15-whakatohea-claims-settlement-act-2024.md#LMS496321)
 
 Māori Purposes Act 2022 (2022 No 73): [section 31](../../../act/public/2022/73-maori-purposes-act-2022.md#LMS585979)
 
