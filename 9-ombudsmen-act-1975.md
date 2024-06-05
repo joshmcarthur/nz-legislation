@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 5 June 2024
 
 **Assent:** 26 June 1975
 
@@ -1422,7 +1422,7 @@ Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
 
-Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation
+Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation
 
 Health and Disability Commissioner
 
@@ -1736,7 +1736,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Government Superannuation Board: repealed, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Schedule 1 Part 2 Government Superannuation Fund Authority and any subsidiary of that authority: inserted, on 2 October 2001, by [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
-- Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: inserted, on 12 October 2001, by [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Schedule 1 Part 2 Guardians of New Zealand Superannuation and any Crown entity subsidiary of the Guardians of New Zealand Superannuation: inserted, on 5 June 2024, by [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+- Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: repealed, on 5 June 2024, by [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Schedule 1 Part 2 Health and Disability Commissioner: inserted, on 21 October 1994, by [section 76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 - Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -2269,6 +2270,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
 [Ombudsmen (Ministry for Regulation) Order 2024](../../../secondary-legislation/pco-drafted/2024/6-ombudsmen-ministry-for-regulation-order-2024.md#LMS936813) (SL 2024/6)
@@ -2560,8 +2563,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
 Education Standards Act 2001 (2001 No 88): [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md), [94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
-
-New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864)
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897)
 
