@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 5 June 2024
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -1520,7 +1520,7 @@ The Minister may pay any money into the Fund that is additional to that required
 
 (3) [Sections 100](../2004/115-crown-entities-act-2004.md#DLM330345) and [160 to 164](../2004/115-crown-entities-act-2004.md#DLM330565) of the Crown Entities Act 2004 do not apply to the Guardians in relation to the Fund.
 
-(4) There are no restrictions on the Guardians’ power to invest the Fund, other than as provided by [sections 58](#DLM114833), [59](#DLM114834), and [64](#DLM114843).
+(4) There are no restrictions on the Guardians’ power to invest the Fund, other than as provided by [sections 58](#DLM114833) and [64](#DLM114843).
 
 (5) This section is subject to [section 50](#DLM114817) (borrowing).
 
@@ -1531,6 +1531,7 @@ The Minister may pay any money into the Fund that is additional to that required
 - Section 49(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 49(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 49(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 49(4): amended, on 5 June 2024, by [section 4](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755355) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section 49(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -1542,7 +1543,7 @@ The Minister may pay any money into the Fund that is additional to that required
 (1) A failure by the Guardians to comply with any provision of this Act, the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767), or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not affect the validity or enforceability of any deed, agreement, right, or obligation that is entered into, obtained, or incurred by—
 
 - (a) the Guardians; or
-- (b) a Fund investment vehicle referred to in [section 59A](#DLM6636409); or
+- (b) an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund; or
 - (ba) a VCF investment vehicle referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019; or
 - (c) a Crown entity subsidiary of the Guardians.
 
@@ -1556,6 +1557,7 @@ The Minister may pay any money into the Fund that is additional to that required
 
 - Section 49A: inserted, on 23 October 2015, by [section 5](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM6210201) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
 - Section 49A(1): amended, on 14 December 2019, by [section 9(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section 49A(1)(b): replaced, on 5 June 2024, by [section 5](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS760762) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section 49A(1)(ba): inserted, on 14 December 2019, by [section 9(2)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section 49A(3): amended, on 14 December 2019, by [section 9(1)](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294695) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
@@ -1688,32 +1690,31 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 
 <a id="DLM114834"></a>
 
-#### 59 No controlling interests
+#### 59 Status of certain entities
 
-(1) The Guardians must use their best endeavours to ensure that the Fund does not control any other entity or hold a percentage of the voting rights in any other entity that would require it to seek control of that entity.
+(1) A Fund investment, and any related arrangements, do not directly or indirectly result in any entity being any 1 or more of the following:
 
-(2) If a contravention of subsection (1) arises (through inadvertence or otherwise), the Guardians must take all reasonable steps to remedy the default as soon as practicable.
+- (a) a Crown entity subsidiary of the Guardians (for the purposes of the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004):
+- (b) a part of the Guardians’ Crown entity group for the purpose of that Act:
+- (c) a public entity as defined in the [Public Audit Act 2001](10-public-audit-act-2001.md#DLM88540) or subject to that Act or [section 67](#DLM114850) of this Act.
 
-(3) For the purposes of this Act, an entity is controlled by the Fund if—
+(2) To avoid doubt, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) do not apply to any entity by virtue of a Fund investment or any related arrangements (but the Official Information Act 1982 applies to the Guardians in respect of information held by the Guardians about the entity).
 
-- (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
-- (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
+(3) The Guardians’ interests in an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund are Fund investments and part of the Fund.
 
-(4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004).
+(4) This section does not limit [sections 66 to 68](#DLM114849).
 
-(5) This section—
+**Example**
 
-- (a) does not apply to a Fund investment vehicle referred to in [section 59A](#DLM6636409); but
-- (b) does apply to an entity in which a Fund investment vehicle has an interest, as if the investments of the Fund that are held, facilitated, or managed by the Fund investment vehicle were held directly by the Guardians as manager and administrator of the Fund.
+**Example**
+
+An entity (**E**) is exempted by subsection (1)(c) from being a public entity as defined in the [Public Audit Act 2001](10-public-audit-act-2001.md#DLM88540) and therefore is not audited by the Auditor-General. Under [section 67(1)](#DLM114850) of this Act, the Auditor-General is the auditor of the Fund. As part of the audit of the Fund, the Auditor-General will assess the value of the Fund investments, including the value of its interest in E.
+
+(5) This section does not apply to an entity that the board establishes as a Crown entity subsidiary of the Guardians.
 
 <details><summary>Amendment history</summary>
 
-- Section 59(3)(b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 59(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Section 59(4): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 59(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 59(5): inserted, on 23 October 2015, by [section 6](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708815) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 59: replaced, on 5 June 2024, by [section 6](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS817565) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 </details>
 
@@ -1721,44 +1722,25 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 
 #### 59A Fund investment vehicles
 
-(1) All or any of the investments of the Fund may be held in an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund (a **Fund investment vehicle**).
-
-(2) A Fund investment vehicle is not a Crown entity subsidiary for the purposes of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(3) Interests in Fund investment vehicles are Fund investments and part of the Fund.
-
-(4) To avoid doubt, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) do not apply to Fund investment vehicles, but the Official Information Act 1982 applies to the Guardians in respect of information held by the Guardians about Fund investment vehicles.
-
-(5) Subsection (1) applies despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), this Act, or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 59A: inserted, on 23 October 2015, by [section 7](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708816) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 59A: repealed, on 5 June 2024, by [section 6](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS817565) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS271919"></a>
 
 #### 59B Fund investment vehicles not required to prepare statements or annual reports
 
-(1) A Fund investment vehicle is not required to do either of the following:
-
-- (a) prepare financial statements or group financial statements that are separate from those prepared for the Fund under [section 66](#DLM114849):
-- (b) have financial statements or group financial statements audited.
-
-(2) If a Fund investment vehicle is a company, the board of the company is not required to prepare an annual report.
-
-(3) Subsections (1) and (2) apply despite anything to the contrary in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), or the [Public Audit Act 2001](10-public-audit-act-2001.md#DLM88540).
-
-(4) This section does not limit [sections 59A(3)](#DLM6636409) and [66 to 68](#DLM114849).
-
-(5) In this section, **annual report** and **board** have the meanings given in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Section 59B: inserted, on 24 October 2019, by [section 98](../2019/56-statutes-amendment-act-2019.md#LMS59028) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 59B: repealed, on 5 June 2024, by [section 6](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS817565) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM114836"></a>
 
@@ -1780,7 +1762,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 - (d) ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand’s reputation as a responsible member of the world community; and
 - (e) the balance between risk and return in the overall Fund portfolio; and
 - (f) the fund management structure; and
-- (fa) the governance framework for the implementation and operation of Fund investment vehicles referred to in [section 59A](#DLM6636409); and
+- (fa) the governance framework for the implementation and operation of all entities that are controlled by the Guardians or that are formed by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund; and
 - (g) the use of options, futures, and other derivative financial instruments; and
 - (h) the management of credit, liquidity, operational, currency, market, and other financial risks; and
 - (i) the retention, exercise, or delegation of voting rights acquired through investments; and
@@ -1789,7 +1771,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 <details><summary>Amendment history</summary>
 
-- Section 61(fa): inserted, on 23 October 2015, by [section 8](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708818) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 61(fa): replaced, on 5 June 2024, by [section 7](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755419) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 </details>
 
@@ -2599,6 +2581,32 @@ In this Part,—
 
 </details>
 
+<a id="LMS966582"></a>
+
+## Part 4 Provision relating to New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 5 June 2024, by [section 8(a)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS817566) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+
+</details>
+
+<a id="LMS966581"></a>
+
+#### 11 Review of amendments relating to controlling interests
+
+(1) The terms of reference for either the first or second performance review conducted under [section 71](#DLM114858) after the commencement of the amendment Act must include a requirement that the reviewer form an opinion about the operation and effectiveness of the amendments made by the amendment Act.
+
+(2) The written report prepared under [section 71(6)](#DLM114858) must include the reviewer’s recommendations for amendments to this Act (if any).
+
+(3) In this clause, **amendment Act** means the [New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS624582).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 5 June 2024, by [section 8(a)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS817566) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+
+</details>
+
 <a id="DLM115004"></a>
 
 ## Schedule 1 New Zealand superannuation entitlements
@@ -3289,7 +3297,7 @@ The board must delegate a deliberation or decision to a committee if the effect 
 
 - (a) a person appointed to undertake the investment of any part of the Fund under [section 62](#DLM114838):
 - (b) a custodian:
-- (c) a Fund investment vehicle that is formed or controlled under [section 59A](#DLM6636409).
+- (c) an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund.
 
 (2) The board may, in relation to the VCF, delegate any of the functions or powers of the board or the entity to all or any of the following, despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004:
 
@@ -3300,6 +3308,7 @@ The board must delegate a deliberation or decision to a committee if the effect 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 39: replaced, on 14 December 2019, by [section 15](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294702) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Schedule 3 clause 39(1)(c): amended, on 5 June 2024, by [section 9](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS786131) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 
 </details>
 
@@ -3779,6 +3788,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS624582) (2024 No 16)
+
 Social Security (Rates of Benefits and Allowances) Order 2024 (SL 2024/11): [clauses 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/11-social-security-rates-of-benefits-and-allowances-order-2024.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/11-social-security-rates-of-benefits-and-allowances-order-2024.md)
 
 Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65): [section 11](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787977)
@@ -3794,8 +3805,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 1](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242823)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2019](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294679) (2019 No 77)
-
-Statutes Amendment Act 2019 (2019 No 56): [Part 27](../2019/56-statutes-amendment-act-2019.md#LMS59029)
 
 Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 1](../2019/10-accident-compensation-amendment-act-2019.md#LMS31112)
 
