@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2022-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2022
+**Version as at:** 5 June 2024
 
 **Assent:** 10 October 1975
 
@@ -98,7 +98,7 @@ This Act shall bind the Crown.
 
 (3) Every member of the Tribunal appointed under subsection (2)(b) shall hold office for such term as the Governor-General shall specify in his or her appointment, being a term not exceeding 3 years, but may from time to time be reappointed.
 
-(4) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Tribunal.
+(4) No person shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Tribunal.
 
 (5) The Ministry of Justice shall furnish such secretarial, recording, and other services as may be necessary to enable the Tribunal to exercise its functions and powers.
 
@@ -113,6 +113,7 @@ This Act shall bind the Crown.
 - Section 4(2B): inserted, on 11 December 1998, by [section 2(2)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(2C): inserted, on 11 December 1998, by [section 2(2)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(3): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Section 4(4): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 4(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4(4): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 4(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -1608,8 +1609,11 @@ Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, [section 90(2
 
 Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732469)
 
+Whakatōhea Claims Settlement Act 2024, [section 15(4) to (6)](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379366)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 5 June 2024, by [section 16(2)](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379368) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 - Schedule 3: amended, on 17 December 2022, by [section 16(2)](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15102) of the Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78).
 - Schedule 3: amended, on 28 September 2022, by [section 16(2)](../2022/50-maniapoto-claims-settlement-act-2022.md#LMS295774) of the Maniapoto Claims Settlement Act 2022 (2022 No 50).
 - Schedule 3: amended, on 31 March 2022, by [section 16(2)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493635) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
@@ -1686,6 +1690,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Whakatōhea Claims Settlement Act 2024 (2024 No 15): [section 16](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379368)
 
 Ngāti Kahungunu ki Wairarapa Tāmaki nui-a-Rua Claims Settlement Act 2022 (2022 No 78): [section 16](../2022/78-ngati-kahungunu-ki-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2022.md#LMS15102)
 
