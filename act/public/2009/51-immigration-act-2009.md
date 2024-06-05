@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 January 2024
+**Version as at:** 5 June 2024
 
 **Assent:** 16 November 2009
 
@@ -35,7 +35,7 @@ This Act is the Immigration Act 2009.
 
 (1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, except as provided in subsections (2) to (5).
 
-(2) [Sections 30](#DLM1440628), [31](#DLM1440629), [60](#DLM1440671), [100](#DLM1440732), [104](#DLM1440739), [111](#DLM1440750), [120](#DLM1440768), [149(1)(e)](#DLM1440833), [278](#DLM1441019), [283 to 291](#DLM1441026), [312](#DLM1441103), and [400(l)](#DLM1441233) come into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the date appointed under subsection (1)); and 1 or more orders may be made appointing different dates for different provisions.
+(2) [Sections 30](#DLM1440628), [31](#DLM1440629), [60](#DLM1440671), [100](#DLM1440732), [104](#DLM1440739), [111](#DLM1440750), [120](#DLM1440768), [149(1)(e)](#DLM1440833), [278](#DLM1441019), [283 to 291](#DLM1441026), [312](#DLM1441103), and [400(1)(l)](#DLM1441233) come into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the date appointed under subsection (1)); and 1 or more orders may be made appointing different dates for different provisions.
 
 (3) [Section 477](#DLM2393705) comes into force on a date to be appointed by the Governor-General by Order in Council (being a date not earlier than the second day after the date on which this Act receives the Royal assent).
 
@@ -63,6 +63,7 @@ This Act is the Immigration Act 2009.
 - Section 2(2): sections 278, 283–287, and 312 brought into force, on 3 September 2012, by the [Immigration Act 2009 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md#DLM4613920) (SR 2012/197).
 - Section 2(3): section 477 brought into force, on 2 August 2010, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2010/185-immigration-act-2009-commencement-order-2010.md#DLM3052005) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(1): amended, on 9 April 2010, by [section 4(1)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
+- Section 2(2): editorial change made by the PCO, on 30 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(5): added, on 9 April 2010, by [section 4(2)](../2010/10-immigration-act-2009-amendment-act-2010.md#DLM2847308) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 - Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -332,7 +333,10 @@ In this Act, unless the context otherwise requires,—
   - (i) means a local authority for the time being authorised under [section 3](../1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966 to operate or manage the airport; and
   - (ii) includes any person or association of persons or airport company authorised under [section 3(3)](../1966/51-airport-authorities-act-1966.md#DLM379882) of the Airport Authorities Act 1966 to exercise the powers or functions of a local authority under that section
 
-**passenger**, in relation to a craft, means a person, other than a member of the crew, who is carried in or on the craft with the consent of the carrier, or the person in charge, of the craft
+**passenger**, in relation to a craft,—
+
+- (a) means a person, other than a member of the crew, who is carried in or on the craft with the consent of the carrier, or the person in charge, of the craft; but
+- (b) for the purpose of any provision in this Act or secondary legislation made under this Act that deems certain passengers to hold a visa and to have been granted entry permission, does not include a person who is a member of a mass arrival group
 
 **passport** means a document that is issued by or on behalf of the government of any country and that is recognised by the Government of New Zealand as a passport, being a document that—
 
@@ -507,6 +511,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(b)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **passenger**: replaced, on 5 June 2024, by [section 4](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797394) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 **scheduled international service**: inserted, on 28 September 2017, by [section 267(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **transit passenger**: inserted, on 6 November 2015, by [section 4(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -632,7 +637,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) a visa that was granted for a period exceeding the period specified in immigration instructions for a visa of that type (unless the Minister or an immigration officer deliberately and properly granted the visa as an exception to the immigration instructions); or
   - (iii) a visa of a class or type other than that intended to be granted.
 
-1987 No 74[ss 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [ss 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
@@ -816,7 +821,7 @@ This Act binds the Crown.
 
 - (a) who, at any time (whether before or after the commencement of this section), has been convicted of an offence for which the person has been sentenced to imprisonment for a term of 5 years or more, or for an indeterminate period capable of running for 5 years or more; or
 - (b) who, at any time in the preceding 10 years (whether before or after the commencement of this section), has been convicted of an offence for which the person has been sentenced to imprisonment for a term of 12 months or more, or for an indeterminate period capable of running for 12 months or more; or
-- (c) who is subject to a period of prohibition on entry to New Zealand under section 179 or 180; or
+- (c) who is subject to a period of prohibition on entry to New Zealand under [section 179](#DLM1440874) or [180](#DLM1440876); or
 - (d) who at any time (whether before or after the commencement of this section) has been removed or deported from New Zealand under any enactment; or
 - (e) who is excluded from New Zealand under any enactment; or
 - (f) who has, at any time, been removed, excluded, or deported from another country.
@@ -1397,7 +1402,7 @@ Biometric information required from persons in accordance with this Act may be u
 
 #### 39 Reasons, etc, to be given where prejudicial decision made using classified information
 
-(1) Where a decision of a kind referred to in [section 38(1)](#DLM1440637) has been made relying on classified information, and the decision is prejudicial to the person concerned, then, subject to section 40, the person who is the subject of the decision must be informed of—
+(1) Where a decision of a kind referred to in [section 38(1)](#DLM1440637) has been made relying on classified information, and the decision is prejudicial to the person concerned, then, subject to [section 40](#DLM1440640), the person who is the subject of the decision must be informed of—
 
 - (a) the fact that classified information was relied on in making the decision; and
 - (b) the reasons for the decision (except to the extent that providing reasons would involve a disclosure of classified information that would be likely to prejudice the interests referred to in [section 7(3)](#DLM1440582)); and
@@ -1531,7 +1536,7 @@ At any one time, a person may hold only 1 current visa.
 (2) A bond required under subsection (1) may be—
 
 - (a) forfeited under [section 397(1)](#DLM1441228); or
-- (b) refunded in whole or in part under section 397.
+- (b) refunded in whole or in part under [section 397](#DLM1441228).
 
 (3) The fact that a bond is forfeited under [section 397(1)](#DLM1441228) (whether in whole or in part) does not affect other action taken, or that may be taken, in respect of a failure to comply with any conditions imposed on the visa concerned under [sections 49 to 55](#DLM1440651).
 
@@ -2175,7 +2180,7 @@ The following classes of visa may be granted under this Act:
 - (b) a person who is—
   - (i) onshore; and
   - (ii) the holder of a temporary visa or a resident visa; and
-  - (iii) not subject to section 150:
+  - (iii) not subject to [section 150](#DLM1440834):
 - (c) a person to whom a visa waiver applies, and who falls within a class prescribed by regulations as a person who may apply for a residence class visa—
   - (i) in a place designated by the chief executive under [section 383](#DLM2391801); or
   - (ii) in an immigration control area; or
@@ -2189,7 +2194,7 @@ The following classes of visa may be granted under this Act:
 
 (5) However, the Minister, in his or her absolute discretion, may grant a residence class visa to a person to whom subsection (4) applies.
 
-1987 No 74 [s 17](#DLM1440600)
+1987 No 74 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1440687"></a>
 
@@ -2349,8 +2354,9 @@ Section 78A is repealed at the close of 15 May 2023.
 - (a) a person, including a person to whom a visa waiver applies, who is outside New Zealand and who wishes to come to New Zealand for any purpose for which a temporary visa may be granted:
 - (b) a person arriving in New Zealand and to whom a visa waiver applies:
 - (c) a person who is onshore, is the holder of a temporary visa, and is either—
-  - (i) a person to whom section 150(1) and (2) do not apply; or
-  - (ii) a claimant to whom [section 150(3)](#DLM1440834) applies.
+  - (i) a person to whom [section 150(1) and (2)](#DLM1440834) do not apply; or
+  - (ii) a claimant to whom [section 150(3)](#DLM1440834) applies:
+- (d) a person who is a member of a mass arrival group and has the responsibility of applying for a visa under [section 103(1)(daa)](#DLM1440738).
 
 (2) No person who is of a class or category that, by virtue of immigration instructions, may only apply for a temporary visa by invitation may apply for such a visa without an invitation.
 
@@ -2366,6 +2372,12 @@ Section 78A is repealed at the close of 15 May 2023.
 (5) However, the Minister, in his or her absolute discretion, may grant a temporary visa to a person prohibited from applying for a temporary visa under subsection (4).
 
 1987 No 74 [s 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1)(d): inserted, on 5 June 2024, by [section 5](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797395) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+
+</details>
 
 ### Temporary entry class visas: provisions applying to interim visas
 
@@ -2460,7 +2472,7 @@ The following persons may apply for a limited visa:
 (2) The holder of a limited visa may not, whether before or after the expiry of the visa,—
 
 - (a) apply for a visa of a different class or type while in New Zealand; or
-- (b) while in New Zealand, request a special direction, or a visa under section 61; or
+- (b) while in New Zealand, request a special direction, or a visa under [section 61](#DLM1440673); or
 - (c) bring any appeal under this Act (other than an appeal under [section 194](#DLM1440904) or [195](#DLM1440906)), whether to a court, the Tribunal, or otherwise.
 
 (3) Every limited visa is to be granted subject to conditions relating to its purpose.
@@ -2961,12 +2973,15 @@ At any time before the transit period of a transit passenger expires, an immigra
   - (ii) the person is a New Zealand citizen and holds and produces a foreign passport containing an endorsement of a type described in [section 384](#DLM1441203); or
   - (iii) the person is a New Zealand citizen and holds and produces a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act); or
   - (iv) the person is a transit passenger who holds a transit visa or is a person to whom a transit visa waiver applies:
+- (daa) if the person is a member of a mass arrival group and is not the holder of a visa (whether or not the person also has the responsibility in paragraph (c)), to apply in any prescribed manner for a visa and entry permission on the person’s first presentation to an immigration officer:
 - (da) to produce, on demand by an immigration officer, the person's passport or certificate of identity and any travel tickets held by the person:
 - (e) in the case of a New Zealand citizen who is entering New Zealand as a New Zealand citizen, to comply with any requirements prescribed for the purpose of confirming the person’s status as a New Zealand citizen:
 - (f) to comply with any direction of an immigration officer to remain in the immigration control area or other prescribed place, or a specified part of the area or place:
 - (g) to comply with any other directions of an immigration officer while in an immigration control area.
 
 (2) However, the obligation in subsection (1)(e) does not apply if the person, before arriving in New Zealand, has already complied with those requirements in accordance with [section 99](#DLM2386209).
+
+(2A) If a member of a mass arrival group does not comply with subsection (1)(daa), the person must be treated as if they have applied for a visa and entry permission on the person’s first presentation to an immigration officer.
 
 (3) Where a person arriving in New Zealand is, by reason of age or disability, incapable of complying with any of the requirements of subsection (1), it is the responsibility of the parent or guardian or other person for the time being having the care of that person to comply with those requirements on that person’s behalf.
 
@@ -2982,7 +2997,9 @@ At any time before the transit period of a transit passenger expires, an immigra
 <details><summary>Amendment history</summary>
 
 - Section 103(1)(d)(iv): replaced, on 6 November 2015, by [section 29(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655074) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 103(1)(daa): inserted, on 5 June 2024, by [section 6(1)](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797396) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 103(1)(da): inserted, on 7 May 2015, by [section 29(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655074) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 103(2A): inserted, on 5 June 2024, by [section 6(2)](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797396) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
 
@@ -2996,7 +3013,7 @@ At any time before the transit period of a transit passenger expires, an immigra
 - (b) is entering New Zealand as a New Zealand citizen; and
 - (c) presents one of the following types of passport:
   - (i) a New Zealand passport; or
-  - (ii) a foreign passport containing an endorsement of a type described in section 384; or
+  - (ii) a foreign passport containing an endorsement of a type described in [section 384](#DLM1441203); or
   - (iii) a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act).
 
 (2) The person must allow himself or herself to be photographed to confirm his or her New Zealand citizenship.
@@ -3310,8 +3327,8 @@ Section 113A is repealed at the close of 15 May 2023.
 A constable may arrest a person, and present him or her to an immigration officer for the purposes of making decisions in relation to the person under this Act, if the constable has good cause to suspect that—
 
 - (a) the person arrived in New Zealand from another country elsewhere than at an immigration control area or other prescribed place, and did not comply with the requirements of [section 103](#DLM1440738) or any regulations referred to in that section; or
-- (b) the person recently arrived in New Zealand from another country elsewhere than at an immigration control area or other prescribed place and will not comply with the requirements of section 103 or any regulations referred to in that section; or
-- (c) the person arrived in New Zealand from another country at an immigration control area or other prescribed place and did not comply with the requirements of section 103 or any regulations referred to in that section.
+- (b) the person recently arrived in New Zealand from another country elsewhere than at an immigration control area or other prescribed place and will not comply with the requirements of [section 103](#DLM1440738) or any regulations referred to in that section; or
+- (c) the person arrived in New Zealand from another country at an immigration control area or other prescribed place and did not comply with the requirements of [section 103](#DLM1440738) or any regulations referred to in that section.
 
 1987 No 74 [s 126(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -3473,7 +3490,7 @@ A constable may arrest a person, and present him or her to an immigration office
 
 #### 122 Special provisions relating to persons returning to New Zealand in emergency or other circumstances beyond their control
 
-Subject to sections 15 and 16, where the holder of a temporary entry class visa departs from New Zealand for another country on any craft and—
+Subject to [sections 15](#DLM1440598) and [16](#DLM1440599), where the holder of a temporary entry class visa departs from New Zealand for another country on any craft and—
 
 - (a) before arriving in any other country is forced to return, or returns, to New Zealand by reason of any emergency affecting the craft, or because of any other emergency or circumstances beyond the person’s control; and
 - (b) the person’s visa has expired, or is due to expire, at any time between the person’s departure from New Zealand and the date 14 days after the person’s return to New Zealand,—
@@ -3811,7 +3828,7 @@ The Minister must make any decision about a protected person’s immigration sta
 
 #### 141 Procedure on subsequent claims
 
-(1) The procedures specified in sections 135 to 139 apply to any subsequent claim accepted for consideration, except that any appeal to the Tribunal must be made under [section 195](#DLM1440906).
+(1) The procedures specified in [sections 135 to 139](#DLM1440813) apply to any subsequent claim accepted for consideration, except that any appeal to the Tribunal must be made under [section 195](#DLM1440906).
 
 (2) In a subsequent claim, a claimant may not challenge any finding of credibility or fact made by a refugee and protection officer (or by a refugee status officer under the former Act) or the Tribunal (or by the Refugee Status Appeals Authority under the former Act) in relation to a previous claim by the claimant, and the refugee and protection officer determining the subsequent claim may rely on those findings.
 
@@ -3955,7 +3972,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 (2) A person to whom this section applies may not, either before or after the expiry of the temporary entry class visa,—
 
 - (a) apply for a further visa of any class or type while in New Zealand; or
-- (b) while in New Zealand, request a special direction or make a request for the grant of a visa under section 61; or
+- (b) while in New Zealand, request a special direction or make a request for the grant of a visa under [section 61](#DLM1440673); or
 - (c) bring any appeal under [section 187](#DLM1440895) to the Tribunal.
 
 (3) Despite subsection (2)(a), a claimant may apply for a further temporary visa for such period as may be required for the claimant to be lawfully in New Zealand while his or her claim is determined.
@@ -4024,7 +4041,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (2) When requesting the assistance, the refugee and protection officer or the Tribunal must—
 
-- (a) inform the other officer or employee of the requirements of confidentiality in section 151; and
+- (a) inform the other officer or employee of the requirements of confidentiality in [section 151](#DLM1440836); and
 - (b) require that officer or employee not to disclose information of the kind described in [section 151(1)](#DLM1440836) to any other agency, body, or person, except as provided for in that section.
 
 (3) To avoid doubt, a refugee and protection officer or the Tribunal does not breach [section 151](#DLM1440836) when requesting the assistance of a person under subsection (1).
@@ -5454,7 +5471,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 #### 210 Tribunal may order grant of visa on allowing appeal against liability for deportation
 
-(1) Without limiting section 209, if the Tribunal decides that an appeal against liability for deportation should be allowed in the case of a person who is unlawfully in New Zealand or is the holder of a temporary entry class visa, the Tribunal may order an immigration officer to grant the successful appellant—
+(1) Without limiting [section 209](#DLM1440925), if the Tribunal decides that an appeal against liability for deportation should be allowed in the case of a person who is unlawfully in New Zealand or is the holder of a temporary entry class visa, the Tribunal may order an immigration officer to grant the successful appellant—
 
 - (a) a resident visa subject to such conditions (if any) as the Tribunal determines; or
 - (b) a temporary visa for a period not exceeding 12 months subject to such conditions (if any) as the Tribunal determines.
@@ -5495,7 +5512,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (6) Nothing in this section limits [section 209](#DLM1440925).
 
-1987 No 74 s 107
+1987 No 74 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1440928"></a>
 
@@ -6124,7 +6141,7 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 (5) Subject to subsection (2), every appeal under this section must be dealt with in accordance with the rules of the court, with any modifications necessary to reflect the provisions of this Act, including any ancillary general practices and procedures developed under [section 260](#DLM1440995).
 
-1987 No 74[s 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6268,7 +6285,7 @@ All courts must hear and determine any appeal or review proceedings relating to 
 
 #### 251 Relationship with Senior Courts Act 2016
 
-The Senior Courts Act 2016 is subject to [sections 247](#DLM1440979), [248](#DLM1440981), [249](#DLM1440982), [250](#DLM1440983), and [262](#DLM1440997).
+The [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) is subject to [sections 247](#DLM1440979), [248](#DLM1440981), [249](#DLM1440982), [250](#DLM1440983), and [262](#DLM1440997).
 
 <details><summary>Amendment history</summary>
 
@@ -6574,7 +6591,7 @@ No Judge or member of the Tribunal is disqualified from hearing any proceedings 
 (2) In subsection (4), **person A** means—
 
 - (a) a person who has appointed a special advocate under [section 265(6)](#DLM1441002); or
-- (b) a person to whom a special advocate has been made available under section [265(7)](#DLM1441002).
+- (b) a person to whom a special advocate has been made available under [section 265(7)](#DLM1441002).
 
 (3) A special advocate may communicate with person A or person A's representative on an unlimited basis until the special advocate has been provided with access to the classified information concerned, but once he or she has been provided with access to the classified information, he or she may not communicate with any person about any matter connected with the proceedings involving the classified information except in accordance with this section.
 
@@ -6678,7 +6695,7 @@ No Judge or member of the Tribunal is disqualified from hearing any proceedings 
 - (a) counsel assisting the court appointed for any proceedings under [section 269](#DLM1441008); and
 - (b) a special adviser appointed for any proceedings under [section 270](#DLM2391000).
 
-(2) The Registrar of the Tribunal or the court must send a copy of the order to the chief executive of the department of State referred to in [clause 5 of Schedule 2](#DLM1441518), who must then make the payment out of money appropriated by Parliament for that purpose.
+(2) The Registrar of the Tribunal or the court must send a copy of the order to the chief executive of the department of State referred to in [clause 5](#DLM1441518) of Schedule 2, who must then make the payment out of money appropriated by Parliament for that purpose.
 
 <a id="DLM1441009"></a>
 
@@ -6853,7 +6870,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 (5) In this section, **premises** includes a dwellinghouse.
 
-1987 No 74[s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6976,7 +6993,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 (5) An immigration officer may exercise the powers in subsection (4) at any reasonable time during which the education provider is open for business, whether by day or by night, without a warrant or any other authority other than this section.
 
-1987 No 74[s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 ### Power to require production of documents, etc
 
@@ -7039,7 +7056,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 - (a) inform the person that he or she suspects that the person is liable for deportation or turnaround; and
 - (b) warn the person that if the person fails without reasonable excuse to comply with his or her request, the person is liable to arrest and detention under this Act.
 
-1987 No 74[s 138A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 138A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
@@ -7053,7 +7070,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 Where a person is liable for deportation or turnaround, an immigration officer may require the person to—
 
-- (a) do any of the things in section 280(1); and
+- (a) do any of the things in [section 280(1)](#DLM1441022); and
 - (b) produce and surrender any travel tickets, or cash or security in lieu of travel tickets, held by the person.
 
 <details><summary>Amendment history</summary>
@@ -7317,10 +7334,10 @@ For the purposes of [sections 288 to 290A](#DLM1441033), **special biometric inf
 - (a) in the case of an application relating to a refusal of a requirement under [section 288(1)](#DLM1441033),—
   - (i) the respondent is liable for deportation or turnaround; and
   - (ii) the respondent has refused to allow the biometric information, special biometric information, or both to be collected from him or her following a requirement under [section 288(1)](#DLM1441033); and
-  - (iii) if special biometric information was required, there are reasonable grounds to believe that any of the things referred to in section 287 are necessary in order to meet the entry or transit requirements of any country to which or through which the respondent is to travel; and
+  - (iii) if special biometric information was required, there are reasonable grounds to believe that any of the things referred to in [section 287](#DLM1441032) are necessary in order to meet the entry or transit requirements of any country to which or through which the respondent is to travel; and
   - (iv) in all the circumstances, it is reasonable to make the order:
 - (b) in the case of an application relating to a refusal of a requirement under [section 288(2)](#DLM1441033),—
-  - (i) there is good cause to suspect that any matter in [section 288(2)](#DLM1441033)applies to the respondent; and
+  - (i) there is good cause to suspect that any matter in [section 288(2)](#DLM1441033) applies to the respondent; and
   - (ii) there are reasonable grounds to believe that biometric information collected from the respondent would tend to confirm or disprove that any matter in [section 288(2)](#DLM1441033) applies to the respondent; and
   - (iii) the respondent has refused to allow biometric information to be collected from him or her following a requirement under [section 288(2)](#DLM1441033); and
   - (iv) in all the circumstances, it is reasonable to make the order.
@@ -7568,7 +7585,7 @@ An immigration officer who is provided with a document (or a copy of a document)
 - (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
 - (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
-(4) In this section and section 296, unless the context otherwise requires,—
+(4) In this section and [section 296](#DLM1441064), unless the context otherwise requires,—
 
 **amount of reparation** has the same meaning as in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957
 
@@ -7632,7 +7649,7 @@ An immigration officer who is provided with a document (or a copy of a document)
 
 (3) Nothing in subsection (2) applies to or affects any question of the liability of the Crown to the alleged defaulter.
 
-1987 No 74[s 141AF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 141AF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1441066"></a>
 
@@ -8447,7 +8464,7 @@ This Part must be treated as a code for the purposes of the detention and monito
 
 - (a) persons who are liable for turnaround:
 - (b) persons who are liable for deportation (including persons recognised as refugees or protected persons but whose deportation is not prohibited under [section 164(3) or (4)](#DLM1440853)):
-- (c) persons who are suspected by an immigration officer or a constable to be liable for deportation or turnaround and who fail to supply satisfactory evidence of their identity when requested under section 280:
+- (c) persons who are suspected by an immigration officer or a constable to be liable for deportation or turnaround and who fail to supply satisfactory evidence of their identity when requested under [section 280](#DLM1441022):
 - (d) persons who are, on reasonable grounds, suspected by an immigration officer or a constable of constituting a threat or risk to security.
 
 (2) The following persons are not liable to arrest and detention under this Part:
@@ -8469,7 +8486,7 @@ The powers of arrest and detention under this Part may be exercised for the foll
 - (d) in the case of a person—
   - (i) who is suspected of constituting a threat or risk to security, to detain the person pending the making of a deportation order; or
   - (ii) who is subject to a deportation order under [section 163](#DLM1440851), to deport the person by placing him or her on the first available craft leaving New Zealand:
-- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under section 320, to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [318](#DLM1441110), or [320](#DLM1441112).
+- (e) in the case of a person who has breached residence and reporting requirements agreed under [section 315](#DLM1441106) or conditions imposed under [section 320](#DLM1441112), to detain the person pending a determination by a District Court Judge under [section 317](#DLM1441109), [318](#DLM1441110), or [320](#DLM1441112).
 
 <a id="DLM1441102"></a>
 
@@ -8478,13 +8495,14 @@ The powers of arrest and detention under this Part may be exercised for the foll
 Where a person is liable to arrest and detention under this Part,—
 
 - (a) the person may be subject to the 4-hour limited detention by an immigration officer provided for in [section 312](#DLM1441103):
-- (b) the person may be arrested and detained without warrant for a period not exceeding 96 hours by a constable in accordance with [section 313](#DLM1441104):
+- (b) the person may be arrested and detained without warrant by a constable in accordance with [section 313](#DLM1441104) for no longer than 96 hours (or, for a member of a mass arrival group, no longer than allowed by section 313(2)(b)(ii)):
 - (c) an immigration officer may agree to residence and reporting requirements with the person in accordance with [section 315](#DLM1441106):
 - (d) the person may be detained in custody under a warrant of commitment:
 - (e) the person may be released on conditions under [section 320](#DLM1441112).
 
 <details><summary>Amendment history</summary>
 
+- Section 311(b): amended, on 5 June 2024, by [section 7](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797398) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 - Section 311(d): amended, on 19 June 2013, by [section 17](../2013/39-immigration-amendment-act-2013.md#DLM4439248) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -8505,13 +8523,25 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 <a id="DLM1441104"></a>
 
-#### 313 Initial period of detention for up to 96 hours without warrant
+#### 313 Initial period of detention without warrant
 
 (1) Where a person is liable to arrest and detention under this Part, a constable may, and if requested by an immigration officer must, for a purpose set out in [section 310](#DLM1441101) arrest the person without warrant and place him or her in custody.
 
-(2) A person arrested and detained under this section may be detained only as long as is necessary to achieve the purpose of the arrest and detention without further authority than this section, but must not be detained for a period longer than 96 hours.
+(2) A person arrested and detained under this section may be detained—
+
+- (a) only as long as necessary to achieve the purpose of the arrest and detention without further authority than this section; and
+- (b) no longer than—
+  - (i) 96 hours; or
+  - (ii) for a member of a mass arrival group in relation to whom an application for a mass arrival warrant has been made within 96 hours of the member’s arrest and detention, the time it takes for that application to be determined. (*See also* [section 317AB](#LMS966795), which limits the time for an application to be determined.)
 
 (3) The period of 96 hours in subsection (2) is to be determined inclusive of any time during which the person was detained by an immigration officer under [section 312](#DLM1441103).
+
+<details><summary>Amendment history</summary>
+
+- Section 313 heading: amended, on 5 June 2024, by [section 8(1)](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797399) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Section 313(2): replaced, on 5 June 2024, by [section 8(2)](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797399) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+
+</details>
 
 <a id="DLM1441105"></a>
 
@@ -8648,7 +8678,12 @@ A person liable to arrest and detention under this Part may be detained by an im
   - (iv) a description of the circumstances in which the craft, or the group of craft, arrived; and
 - (c) include a statement of—
   - (i) why the warrant is necessary in terms of subsection (1)(a); and
-  - (ii) how subsection (1)(c) relates to each person to whom the warrant is to apply.
+  - (ii) how subsection (1)(c) relates to each person to whom the warrant is to apply; and
+  - (iii) how the proposed terms of the warrant ensure that the detention is for the least amount of time necessary to achieve the outcomes of the detention; and
+  - (iv) how the proposed terms of the warrant ensure that the detention is the least restrictive necessary to achieve the outcomes of the detention; and
+  - (v) how the proposed location of the detention meets—
+    - (i) the Government’s obligations under the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
+    - (ii) New Zealand’s obligations under the 1951 Convention Relating to the Status of Refugees and any other relevant international obligations.
 
 (3) An application under this section may, but is not required to, include any other supporting evidence or information relating to the members of the mass arrival group.
 
@@ -8665,6 +8700,31 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 317A: inserted, on 19 June 2013, by [section 12](../2013/39-immigration-amendment-act-2013.md#DLM4439235) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 317A(2)(c)(iii): inserted, on 5 June 2024, by [section 9](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963116) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Section 317A(2)(c)(iv): inserted, on 5 June 2024, by [section 9](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963116) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+- Section 317A(2)(c)(v): inserted, on 5 June 2024, by [section 9](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963116) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+
+</details>
+
+<a id="LMS966795"></a>
+
+#### 317AB Limited period for decision on mass arrival warrant
+
+(1) An application for a mass arrival warrant must be heard by a District Court Judge—
+
+- (a) as soon as is reasonably practicable; and
+- (b) within 7 days after the application was made.
+
+(2) However,—
+
+- (a) the Judge may, within 7 days after the application was made, adjourn the proceeding if satisfied that it is not reasonably practicable to determine the application within 7 days; and
+- (b) if the Judge adjourns the proceeding, the Judge must determine the application within 28 days after the application was made.
+
+(3) If 1 or more members of a mass arrival group are detained under [section 313(2)(b)(ii)](#DLM1441104) pending determination of the application for a mass arrival warrant, an immigration officer must report to the Judge at least once a week (unless varied by the Judge) as to whether the warrant continues to be necessary for a purpose set out in [section 317A(1)(a)](#DLM5296635).
+
+<details><summary>Amendment history</summary>
+
+- Section 317AB: inserted, on 5 June 2024, by [section 12](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797401) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
 
@@ -8691,6 +8751,8 @@ A person liable to arrest and detention under this Part may be detained by an im
   - (i) the reasons for the necessity of the warrant in terms of [section 317A(1)(a)](#DLM5296635) will no longer apply; or
   - (ii) the circumstances described in paragraphs (a) to (d) of [section 316(1)](#DLM1441108) will no longer apply in respect of each member of the mass arrival group.
 
+(3A) Despite subsection (3), when issuing the warrant the Judge may vary, on his or her motion or upon application by a party, the place or places of detention named in the application for the warrant.
+
 (4) The Judge must—
 
 - (a) treat the application as if it were applications made under [section 316](#DLM1441108) in respect of each member of the mass arrival group; and
@@ -8699,6 +8761,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 317B: inserted, on 19 June 2013, by [section 12](../2013/39-immigration-amendment-act-2013.md#DLM4439235) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 317B(3A): inserted, on 5 June 2024, by [section 10](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963120) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
 
@@ -8729,6 +8792,8 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 (5) The Judge must vary the existing warrant to include the persons specified in the application, but must not extend the period of the warrant.
 
+(5A) When issuing the variation to the existing warrant, the Judge may also vary, on his or her motion or upon application by a party, the place or places of detention named in the warrant.
+
 (6) The Judge must—
 
 - (a) treat the application as if it were applications made under [section 316](#DLM1441108) in respect of each person the immigration officer has sought to be included in the mass arrival warrant; and
@@ -8739,6 +8804,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 317C: inserted, on 19 June 2013, by [section 12](../2013/39-immigration-amendment-act-2013.md#DLM4439235) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 317C(5A): inserted, on 5 June 2024, by [section 11](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963121) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
 
@@ -9017,6 +9083,8 @@ Where a District Court Judge determines to order the release of a person to whom
   - (i) the reasons for the necessity of the warrant in terms of [section 317A(1)(a)](#DLM5296635) will no longer apply; or
   - (ii) the circumstances described in paragraphs (a) to (d) of [section 316(1)](#DLM1441108) will no longer apply in respect of each person subject to the varied warrant.
 
+(4A) On an application under subsection (2)(a), a District Court Judge may also vary, on his or her motion or upon application by a party, the place or places of detention named in the warrant.
+
 (5) On an application under subsection (2)(b), a District Court Judge may vary the warrant of commitment, but only to authorise the detention of the persons in a place or places other than the place or places currently specified in the warrant for those persons.
 
 (6) At any stage during the currency of a warrant of commitment, an immigration officer may, in respect of a particular individual detained under the warrant, apply to a District Court Judge for—
@@ -9041,6 +9109,7 @@ Where a District Court Judge determines to order the release of a person to whom
 <details><summary>Amendment history</summary>
 
 - Section 324A: inserted, on 19 June 2013, by [section 14](../2013/39-immigration-amendment-act-2013.md#DLM4439243) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 324A(4A): inserted, on 5 June 2024, by [section 13](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963117) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
 
 </details>
 
@@ -9159,7 +9228,15 @@ Where a District Court Judge determines to order the release of a person to whom
 
 #### 330 Approval of premises for purpose of immigration detention
 
-The chief executive may approve any premises for the purpose of detention under this Act.
+(1) The chief executive may approve any premises for the purpose of detention under this Act.
+
+(2) Despite subsection (1), the chief executive may not approve a police station or prison as a place that may be used to detain 1 or more members of a mass arrival group under [section 313(2)(b)(ii)](#DLM1441104) pending determination of an application for a mass arrival warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 330(2): inserted, on 5 June 2024, by [section 14](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS963122) of the Immigration (Mass Arrivals) Amendment Act 2024 (2024 No 17).
+
+</details>
 
 <a id="DLM1441128"></a>
 
@@ -9571,7 +9648,7 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (6) For the purposes of this section, an employer is treated as knowing that an employee is not entitled under this Act to do any particular work if, at any time in the preceding 12 months (whether before or after the commencement of this section), the employer has been informed of that fact in writing by an immigration officer.
 
-(7) No employer is liable for an offence against this section in respect of any period during which the employer continues to allow any person to work in the employer's service in compliance with the minimum requirements of any employment agreement (within the meaning of the Employment Relations Act 2000) relating to the giving of notice on termination of employment.
+(7) No employer is liable for an offence against this section in respect of any period during which the employer continues to allow any person to work in the employer's service in compliance with the minimum requirements of any employment agreement (within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)) relating to the giving of notice on termination of employment.
 
 1987 No 74 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -9713,14 +9790,14 @@ Every person commits an offence against this Act who, not being an immigration o
 
 (2) Every person commits an offence who—
 
-- (a) intentionally obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things under [clause 10(1)(a) of Schedule 2](#DLM1441524); or
+- (a) intentionally obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things under [clause 10(1)(a)](#DLM1441524) of Schedule 2; or
 - (b) without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under [clause 10(1)(b) or (c)](#DLM1441524) of Schedule 2; or
 - (c) without sufficient cause, contravenes or fails to comply with any order made by the Tribunal under [clause 10(3)](#DLM1441524) of Schedule 2 or any term or condition of the order; or
 - (d) breaches an order made under [clause 18(4)](#DLM1441532) of Schedule 2.
 
-(3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which the person was required to attend, there was made to the person a payment or tender of the amount determined under [clause 16 of Schedule 2](#DLM1441530).
+(3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which the person was required to attend, there was made to the person a payment or tender of the amount determined under [clause 16](#DLM1441530) of Schedule 2.
 
-1908 No 25[s 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167)
+1908 No 25 [s 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167)
 
 <details><summary>Amendment history</summary>
 
@@ -10141,7 +10218,7 @@ The maximum fine that can be imposed by the court in relation to an employment i
 - (19) a certain document or application was received by an immigration officer or a refugee and protection officer on a certain date; or
 - (20) the person is or is not an excluded person; or
 - (21) the person travelled to New Zealand on a certain commercial craft at a certain time; or
-- (22) the person did or did not travel to New Zealand before a decision was made by the chief executive under section 97(1); or
+- (22) the person did or did not travel to New Zealand before a decision was made by the chief executive under [section 97(1)](#DLM1440731); or
 - (22A) the person did or did not travel from New Zealand before a decision was made by the chief executive under [section 97A(1)](#DLM7454227); or
 - (23) the person travelled to New Zealand contrary to a decision made by the chief executive under [section 97(1)(b) or (c)](#DLM1440731); or
 - (23A) the person travelled from New Zealand contrary to a decision made by the chief executive under [section 97A(1)(b) or (c)](#DLM7454227); or
@@ -11069,7 +11146,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 (9) No bond may be imposed on any claimant for any matter relating to recognition as a refugee or a protected person, and any bond imposed upon a person before that person became a claimant must be refunded if the person is subsequently recognised as a refugee or a protected person.
 
-1987 No 74[s 148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1441230"></a>
 
@@ -11170,7 +11247,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (a) a relevant person is not liable to pay, in respect of an application for a visa made before the commencement date, the immigration levy imposed by regulations that apply after the commencement date; but
 - (b) if the relevant person is granted a visa on the basis of that application, he or she is liable to pay the migrant levy that would have been payable if [section 102](../2015/48-immigration-amendment-act-2015.md#DLM5655190) of the Immigration Amendment Act 2015 had not come into force.
 
-1987 No 74[s 149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 [s 149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <details><summary>Amendment history</summary>
 
@@ -11365,18 +11442,18 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
   - (i) a description of the location of the information prescribed for the purposes of [section 102(2)](#DLM1440735); and
   - (ii) if applicable, the electronic address for the information referred to in subparagraph (i):
 - (c) exempt carriers, and persons in charge, of craft from any of the obligations under [section 101](#DLM1440734) in relation to craft en route to or arriving in New Zealand, and specify any requirements that apply in relation to an exemption:
-- (d) prescribe the documentation that persons en route to New Zealand must have for the purposes of section 101(1)(a):
-- (e) prescribe the documents that may be required to be produced to an immigration officer under section 101(1)(b)(i):
+- (d) prescribe the documentation that persons en route to New Zealand must have for the purposes of [section 101(1)(a)](#DLM1440734):
+- (e) prescribe the documents that may be required to be produced to an immigration officer under [section 101(1)(b)(i)](#DLM1440734):
 - (f) prescribe the information that must be provided for the purposes of [section 102(2)](#DLM1440735):
 - (g) prescribe the manner and place in which, and the time within which, a person must present himself or herself on arrival in New Zealand:
 - (h) exempt persons arriving in New Zealand from any of the obligations under [section 103](#DLM1440738), and specify any requirements that apply in relation to an exemption:
 - (i) prescribe the manner of application for entry permission, including the provision of any information, documents, or other details (if any) required:
 - (j) prescribe the situations under which entry permission is deemed under this Act to be granted to a person:
-- (k) prescribe requirements as to the establishment of a person’s identity as a New Zealand citizen for the purposes of [section 99](#DLM2386209) or 103:
+- (k) prescribe requirements as to the establishment of a person’s identity as a New Zealand citizen for the purposes of [section 99](#DLM2386209) or [103](#DLM1440738):
 - (l) exempt New Zealand citizens from the requirement to allow a photograph to be taken in any class of case:
 - (m) prescribe documents that may be demanded by an immigration officer for the purposes of [section 106](#DLM1440741):
 - (n) exempt carriers, and persons in charge, of craft from any of the obligations under [section 118](#DLM1440766) in relation to craft leaving New Zealand, and specify any requirements that apply in relation to an exemption:
-- (o) prescribe classes of persons in respect of whom details must be reported for the purposes of section 118(1)(c):
+- (o) prescribe classes of persons in respect of whom details must be reported for the purposes of [section 118(1)(c)](#DLM1440766):
 - (p) exempt persons leaving New Zealand from any of the obligations under [section 119](#DLM1440767), and specify any requirements that apply in relation to an exemption:
 - (q) prescribe the place at which a person leaving New Zealand must present himself or herself:
 - (r) prescribe the information and documentation required from persons leaving New Zealand.
@@ -11693,13 +11770,13 @@ Despite [section 404](#DLM1441345) of this Act, an immigration officer may treat
 (1) A person in New Zealand who immediately before the commencement of [section 404](#DLM1441345) of this Act was exempt from the requirement to hold a permit under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act is deemed, on and from that commencement, to—
 
 - (a) hold a temporary visa under this Act—
-  - (i) that is current for the period for which the exemption would have applied under section 11 of the former Act (calculated including any time that has elapsed before the commencement of section 404 of this Act); and
+  - (i) that is current for the period for which the exemption would have applied under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act (calculated including any time that has elapsed before the commencement of [section 404](#DLM1441345) of this Act); and
   - (ii) subject to conditions that allow the purpose for which the exemption applied to be pursued; and
 - (b) have been granted entry permission on the basis of the temporary visa.
 
 (2) A person in New Zealand who immediately before the commencement of [section 404](#DLM1441345) of this Act was exempt from the requirement to hold a permit by special direction under [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act is deemed, on and from that commencement, to—
 
-- (a) hold a temporary visa under this Act for the period (calculated including any time that has elapsed before the commencement of section 404 of this Act) and subject to the conditions (if any) specified in the special direction; and
+- (a) hold a temporary visa under this Act for the period (calculated including any time that has elapsed before the commencement of [section 404](#DLM1441345) of this Act) and subject to the conditions (if any) specified in the special direction; and
 - (b) have been granted entry permission on the basis of the temporary visa.
 
 (3) A person in New Zealand who immediately before the commencement of [section 404](#DLM1441345) of this Act was exempt from the requirement to hold a permit under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 1 of the Immigration Regulations 1999 is deemed on and from that commencement to hold a resident visa under this Act allowing stay in New Zealand only.
@@ -11747,7 +11824,7 @@ Despite [section 404](#DLM1441345) of this Act, an immigration officer may treat
 
 - (a) before the commencement of [section 404](#DLM1441345) of this Act, the person was on board a craft when it arrived in New Zealand; and
 - (b) on arrival, the person was exempt under [section 11(1)(c), (d), or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act from the requirement to hold a permit to be in New Zealand; and
-- (c) on or after the commencement of section 404 of this Act, the person is not aboard the craft when the craft is leaving New Zealand.
+- (c) on or after the commencement of [section 404](#DLM1441345) of this Act, the person is not aboard the craft when the craft is leaving New Zealand.
 
 (2) The obligations of the carrier, and the person in charge, of the craft to report to an immigration officer under [section 118(1)(c)](#DLM1440766) of this Act apply in respect of a person described in subsection (1) as if the person were a member of the crew or a person of a class prescribed for the purposes of that section, as the case may be.
 
@@ -11833,13 +11910,13 @@ For the purposes of determining a claim (including a subsequent claim), or deter
 
 - (a) before the commencement of [section 404](#DLM1441345) of this Act,—
   - (i) a refugee status officer had determined under [section 129L(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act that the person should cease to be recognised as a refugee and the person did not appeal against that determination within the time set out in [section 129O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act (calculated including any time that has elapsed before the commencement of section 404 of this Act); or
-  - (ii) a refugee status officer had determined under section 129L(1)(c) of the former Act that the person should be excluded from the protection of the Refugee Convention and the person did not appeal against that determination within the time set out in section 129O(3) of the former Act (calculated including any time that has elapsed before the commencement of section 404 of this Act); or
-  - (iii) the Refugee Status Appeals Authority has ceased to recognise the person as a refugee or excluded the person from the protection of the Refugee Convention under section 129L(1)(f)(ii) or (iii) of the former Act; or
-- (b) after the commencement of section 404 of this Act, the person ceases to be recognised as a refugee, or his or her refugee status is cancelled, by the Tribunal in accordance with [section 448(5)](#DLM1441403) of this Act.
+  - (ii) a refugee status officer had determined under [section 129L(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act that the person should be excluded from the protection of the Refugee Convention and the person did not appeal against that determination within the time set out in [section 129O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act (calculated including any time that has elapsed before the commencement of [section 404](#DLM1441345) of this Act); or
+  - (iii) the Refugee Status Appeals Authority has ceased to recognise the person as a refugee or excluded the person from the protection of the Refugee Convention under [section 129L(1)(f)(ii) or (iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act; or
+- (b) after the commencement of [section 404](#DLM1441345) of this Act, the person ceases to be recognised as a refugee, or his or her refugee status is cancelled, by the Tribunal in accordance with [section 448(5)](#DLM1441403) of this Act.
 
 (2) On and from the commencement of [section 404](#DLM1441345) of this Act or the date on which subsection (1)(b) applies, as the case may be, the person must be treated as being liable for deportation under [section 162](#DLM1440850) of this Act, and this Act applies accordingly with any necessary modifications.
 
-(3) Despite subsection (2), the Tribunal must not determine whether the person is currently a refugee or a protected person in terms of [sections 129](#DLM1440799) to [131](#DLM1440804) of this Act, if the person appeals against his or her liability for deportation.
+(3) Despite subsection (2), the Tribunal must not determine whether the person is currently a refugee or a protected person in terms of [sections 129 to 131](#DLM1440799) of this Act, if the person appeals against his or her liability for deportation.
 
 <a id="DLM1441378"></a>
 
@@ -11868,7 +11945,7 @@ A person who, immediately before the commencement of [section 404](#DLM1441345) 
 
 - (a) was exempt from the requirement to hold a permit under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 1 of the Immigration Regulations 1999; and
 - (b) was outside New Zealand immediately before the commencement of [section 404](#DLM1441345) of this Act; and
-- (c) on or after the commencement of section 404 of this Act is granted a residence class visa following a continuous period of absence from New Zealand of less than 5 years.
+- (c) on or after the commencement of [section 404](#DLM1441345) of this Act is granted a residence class visa following a continuous period of absence from New Zealand of less than 5 years.
 
 (2) For the purposes of [section 161](#DLM1440849) of this Act, the person first holds a residence class visa on the date he or she first entered New Zealand and was exempt from the requirement to hold a permit under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 1 of the Immigration Regulations 1999.
 
@@ -11909,7 +11986,7 @@ A person who, immediately before the commencement of [section 404](#DLM1441345) 
 
 - (a) a person has been granted a permit under the former Act; and
 - (b) an immigration officer determines, whether before or after the commencement of [section 404](#DLM1441345) of this Act, that the permit was granted as a result of an administrative error (within the meaning of [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act); and
-- (c) the permit was not revoked in the arrival hall, or office of the Department, in which the error was made and discovered, before the commencement of section 404 of this Act.
+- (c) the permit was not revoked in the arrival hall, or office of the Department, in which the error was made and discovered, before the commencement of [section 404](#DLM1441345) of this Act.
 
 (2) The Minister or an immigration officer may, in his or her absolute discretion, and, instead of determining that the person is liable for deportation under [section 155](#DLM1440842) of this Act,—
 
@@ -12012,7 +12089,7 @@ Nothing in this Act authorises the deportation of a person if the deportation of
   - (i) immediately before the commencement of [section 404](#DLM1441345) of this Act is detained without warrant; and
   - (ii) is a person described in subsection (1):
 - (b) a warrant under [Part 9](#DLM1441096) of this Act (being a further warrant under that Part) must be obtained at the appropriate time in order to continue to detain a person who—
-  - (i) immediately before the commencement of section 404 of this Act is detained under warrant; and
+  - (i) immediately before the commencement of [section 404](#DLM1441345) of this Act is detained under warrant; and
   - (ii) is a person described in subsection (1):
 - (c) a person described in subsection (1) but not yet detained may be detained under [section 312](#DLM1441103) of this Act or arrested and detained under [section 313](#DLM1441104) of this Act and, if applicable, an application for a warrant of commitment may be made under [section 316](#DLM1441108) of this Act in relation to the person.
 
@@ -12328,7 +12405,7 @@ For the purposes of this Act, any person who has been nominated as a responsible
 - (a) may continue to make removal orders under that section if the making of an order is necessary for the purposes of completing any matter to which this Part applies; and
 - (b) may continue to cancel removal orders under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act if the cancelling of an order is necessary for the purposes of completing any matter to which this Part applies.
 
-(1A) Information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (which relates to access to personal information) does not apply to any reasons for any decision made by an immigration officer under section 58 of the former Act.
+(1A) Information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (which relates to access to personal information) does not apply to any reasons for any decision made by an immigration officer under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act.
 
 (2) To avoid doubt, this section applies to an immigration officer only if his or her designation is current immediately before the commencement of [section 404](#DLM1441345) of this Act.
 
@@ -12345,7 +12422,7 @@ For the purposes of this Act, any person who has been nominated as a responsible
 For the purposes of completing any matter to which this Part applies, an immigration officer—
 
 - (a) is not required to repeat any act or thing already done by an immigration officer in relation to the matter before the commencement of [section 404](#DLM1441345) of this Act; and
-- (b) may rely on any act or thing done by an immigration officer in relation to the matter before the commencement of section 404 of this Act, including any finding of fact, or decision or determination made, by an immigration officer.
+- (b) may rely on any act or thing done by an immigration officer in relation to the matter before the commencement of [section 404](#DLM1441345) of this Act, including any finding of fact, or decision or determination made, by an immigration officer.
 
 <a id="DLM1441423"></a>
 
@@ -12446,7 +12523,7 @@ Immigration instructions certified under [section 22](#DLM1440613) of this Act m
 (3) Despite [section 2(1)](#DLM1440307) of this Act, on and from the commencement of this section, the Minister may exercise or perform the following powers or functions under the following sections of this Act:
 
 - (a) to certify immigration instructions under [section 22(1)](#DLM1440613) and to classify them under [section 23(1)](#DLM1440614):
-- (b) to certify transitional immigration instructions under section 22(1) and to classify them under section 23(1):
+- (b) to certify transitional immigration instructions under [section 22(1)](#DLM1440613) and to classify them under [section 23(1)](#DLM1440614):
 - (c) to delegate his or her powers to immigration officers under [section 380(1)](#DLM1441198).
 
 (4) Despite [section 2(1)](#DLM1440307) of this Act, on and from the commencement of this section, the chief executive may exercise or perform the following powers or functions under the following sections of this Act:
@@ -14687,7 +14764,7 @@ Clause 3(a) of Schedule 1: revoke and substitute:
 | Work visa | Temporary visa—<br>- (a) allowing travel to New Zealand—<br>- (i) within the period or until the date specified in the work visa issued under the former Act; or<br>- (ii) for the number of journeys specified in the work visa issued under the former Act and within the period or until the date specified in that visa; and<br>- (b) if the holder is granted entry permission, allowing the holder to work in New Zealand (including the territorial sea or the exclusive economic zone of New Zealand) subject to conditions equivalent to any conditions specified in the work visa issued under the former Act |
 | Limited purpose visa | Limited visa—<br>- (a) allowing travel to New Zealand—<br>- (i) within the period or until the date specified in the limited purpose visa issued under the former Act; or<br>- (ii) for the number of journeys specified in the limited purpose visa issued under the former Act and within the period or until the date specified in that visa; and<br>- (b) if the holder is granted entry permission, allowing stay in New Zealand—<br>- (i) only for the period or until the date specified in the limited purpose visa issued under the former Act; and<br>- (ii) only for the purpose for which the limited purpose visa issued under the former Act was issued; and<br>- (iii) subject to conditions equivalent to any conditions specified in the limited purpose visa issued under the former Act |
 | Transit visa | Transit visa allowing travel to New Zealand—<br>- (a) within the period or until the date specified in the transit visa issued under the former Act; or<br>- (b) for the number of journeys specified in the transit visa issued under the former Act and within the period or until the date specified in that visa |
-| Temporary visa granted for the purpose of the Mutual Assistance in Criminal Matters Act 1992 | Limited visa—<br>- (a) deemed to be granted under [section 72](#DLM1440687) of this Act; and<br>- (b) allowing travel to New Zealand within the period or until the date specified in the temporary visa issued under the former Act; and<br>- (c) subject to conditions equivalent to any conditions specified in the temporary visa issued under the former Act |
+| Temporary visa granted for the purpose of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) | Limited visa—<br>- (a) deemed to be granted under [section 72](#DLM1440687) of this Act; and<br>- (b) allowing travel to New Zealand within the period or until the date specified in the temporary visa issued under the former Act; and<br>- (c) subject to conditions equivalent to any conditions specified in the temporary visa issued under the former Act |
 
 <a id="DLM2393732"></a>
 
@@ -14847,6 +14924,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Mass Arrivals) Amendment Act 2024](../2024/17-immigration-mass-arrivals-amendment-act-2024.md#LMS797381) (2024 No 17)
 
 Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36): [Part 1](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761180)
 
