@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2024
+**Version as at:** 5 June 2024
 
 **Assent:** 1 November 2007
 
@@ -11831,7 +11831,7 @@ exempt income
 - (a) Public Trust:
 - (b) State enterprises:
 - (c) Crown Research Institutes:
-- (d) a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001:
+- (d) a Fund investment entity:
 - (db) a VCF investment vehicle as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019:
 - (e) a company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund and VCF).
 
@@ -11843,7 +11843,7 @@ exempt income
 
 (6) In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-amount, Crown Research Institute, exempt income, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee, VCF
+amount, Crown Research Institute, exempt income, Fund investment entity, income, mixed-ownership enterprise, public authority, State enterprise, superannuation scheme, trustee, VCF
 
 2004 No 35 [s CW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -11852,12 +11852,13 @@ amount, Crown Research Institute, exempt income, income, mixed-ownership enterpr
 - Section CW 38(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 97(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217809) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 97(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217809) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 38(3): amended, on 30 June 2014, by [section 28](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735893) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 38(5)(d): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)(d): replaced, on 5 June 2024, by [section 13(1)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CW 38(5)(db): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5)(e): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5)(e): amended, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section CW 38 list of defined terms **Fund investment entity**: inserted, on 5 June 2024, by [section 13(2)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CW 38 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
@@ -14656,7 +14657,7 @@ amount, arrangement, emissions unit, excepted financial arrangement, excluded in
 
 - (a) a portfolio investment entity other than a life fund PIE:
 - (b) the Crown as owner of the New Zealand Superannuation Fund:
-- (bb) a Fund investment vehicle, as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
+- (bb) a Fund investment entity that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
 - (bc) a company that is treated as being wholly owned by the Crown under[section HR 4B](#DLM4035400):
 - (bd) the Crown as owner of the VCF:
 - (be) a VCF investment vehicle, as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400):
@@ -14686,13 +14687,13 @@ amount, arrangement, emissions unit, excepted financial arrangement, excluded in
 - (a) a fixed-rate share, within the meaning of paragraphs (a) to (d) of the definition of that term; or
 - (b) a share for which the amount payable on cancellation is no more than the available subscribed capital per share calculated under the slice rule.
 
-actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF
+actuarially determined, amount, arrangement, available subscribed capital, company, double tax agreement, excluded income, fixed-rate share, Fund investment entity, income, income year, life fund PIE, life insurer, pay, policyholder base income, portfolio investment entity, resident in Australia, resident in New Zealand, share, slice rule, VCF
 
 <details><summary>Amendment history</summary>
 
 - Section CX 55: substituted, on 1 April 2010, by [section 63(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400221) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 55(1)(b): replaced, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
-- Section CX 55(1)(bb): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)(bb): amended, on 5 June 2024, by [section 14(1)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777042) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CX 55(1)(bc): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)(bd): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section CX 55(1)(be): inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
@@ -14701,6 +14702,7 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 - Section CX 55(4): replaced, on 2 November 2012, by [section 17(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **available subscribed capital**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **fixed-rate share**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms **Fund investment entity**: inserted, on 5 June 2024, by [section 14(2)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777042) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section CX 55 list of defined terms **non-participating redeemable share**: repealed, on 2 November 2012, by [section 17(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **pay**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **slice rule**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -77478,14 +77480,14 @@ income tax, Government Superannuation Fund, superannuation scheme, trust, truste
 - (a) in the case of the Fund, the Minister of the Crown who was for the time being responsible for the administration of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), [Parts 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM114280) and [3](../2001/84-new-zealand-superannuation-act-2001.md#DLM114859):
 - (b) in the case of the VCF, the Minister of the Crown who was for the time being responsible for the administration of the [Venture Capital Fund Act 2019](../2019/76-venture-capital-fund-act-2019.md#LMS210767).
 
-**Fund investment vehicles and VCF investment vehicles**
+**Fund investment entities and VCF investment vehicles**
 
-(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund and of the VCF, to a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, to a VCF investment vehicle as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
+(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund and of the VCF, to a Fund investment entity, to a VCF investment vehicle as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
 
 - (a) the Crown were the Fund/VCF company; and
-- (b) interests in the Fund investment vehicle, VCF investment vehicle, or company held by the Guardians were owned by the Crown as the Fund/VCF company.
+- (b) interests in the Fund investment entity, VCF investment vehicle, or company held by the Guardians were owned by the Crown as the Fund/VCF company.
 
-amount, company, consolidation rules, continuity provisions, group of companies, income, public authority, special corporate entity, VCF
+amount, company, consolidation rules, continuity provisions, Fund investment entity, group of companies, income, public authority, special corporate entity, VCF
 
 <details><summary>Amendment history</summary>
 
@@ -77495,7 +77497,11 @@ amount, company, consolidation rules, continuity provisions, group of companies,
 - Section HR 4B(2) heading: replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section HR 4B(2): replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Section HR 4B(3) heading: replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(3) heading: amended, on 5 June 2024, by [section 15(1)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS768953) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section HR 4B(3): replaced, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
+- Section HR 4B(3): amended, on 5 June 2024, by [section 15(2)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS768953) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+- Section HR 4B(3)(b): amended, on 5 June 2024, by [section 15(3)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS768953) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
+- Section HR 4B list of defined terms **Fund investment entity**: inserted, on 5 June 2024, by [section 15(4)](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS768953) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section HR 4B list of defined terms **VCF**: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 
 </details>
@@ -114188,6 +114194,8 @@ In this Act, unless the context requires otherwise,—
 - (a) for the purposes of sections [CB 26](#DLM1512473), [CB 32C](#DLM3683701), [CD 39](#DLM1512666), [CW 10](#DLM1513148), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), [RF 10](#DLM1520345), and [RF 11BB](#LMS837235), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed):
 - (b) for the purposes of [sections CW 15](#DLM1513178), [HA 14](#DLM1517158), [HA 16](#DLM1517172), and [HA 19](#DLM1517178) (which relate to dividends paid by qualifying companies), and [RE 2](#DLM1520194) (Resident passive income) means the amount calculated under [section HA 15(2)](#DLM1517160) (Fully imputed distributions)
 
+**Fund investment entity** means an entity that is formed or controlled by the Guardians of New Zealand Superannuation for the purpose of holding, facilitating, or managing the investments of the New Zealand Superannuation Fund
+
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
 
 **further FDP**
@@ -118571,6 +118579,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **fully imputed** paragraph (a): amended, on 30 March 2017, by [section 288(46)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **fully imputed** paragraph (b): amended, on 30 March 2017, by [section 288(46)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **Fund investment entity**: inserted, on 5 June 2024, by [section 16](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777049) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Section YA 1 **further FDP**: repealed, on 1 April 2017, by [section 288(48)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **FX hedge**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(18)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -125106,7 +125115,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 - (3) A life insurer.
 - (4) The Crown as owner of the New Zealand Superannuation Fund.
 - (4BA) The Crown as owner of the VCF.
-- (4B) A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
+- (4B) A Fund investment entity that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (4BB) A VCF investment vehicle, as referred to in [section 25](../2019/76-venture-capital-fund-act-2019.md#LMS227094) of the Venture Capital Fund Act 2019, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (4C) A company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (5) The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
@@ -125125,7 +125134,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 - Schedule 29 part A item 4: replaced, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Schedule 29 part A item 4BA: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
-- Schedule 29 part A item 4B: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Schedule 29 part A item 4B: replaced, on 5 June 2024, by [section 17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777067) of the New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16).
 - Schedule 29 part A item 4BB: inserted, on 14 December 2019, by [section 17](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294704) of the New Zealand Superannuation and Retirement Income Amendment Act 2019 (2019 No 77).
 - Schedule 29 part A item 4C: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Schedule 29 part A item 7: replaced, on 18 March 2019, by [section 290(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55634) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -142504,6 +142513,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728)
+
+New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [sections 13–17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
