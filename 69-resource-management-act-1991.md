@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2024
+**Version as at:** 5 June 2024
 
 **Assent:** 22 July 1991
 
@@ -19399,7 +19399,7 @@ the approval given to the first-mentioned survey plan on or before the date of d
 (1) Where a survey plan of a subdivision by or on behalf of a Minister of the Crown of land not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) has been approved by a territorial authority under [section 223](#DLM237213),—
 
 - (a) subject to subsection (2), the approval by the Chief Surveyor of the land district in which the land is situated of the survey plan of the subdivision has legal effect as if it were the deposit of a survey plan in accordance with [section 224](#DLM237221); and
-- (b) the land is then deemed to be subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, subject to subsection (2), a record of title for the land may be issued by the Registrar-General of Land in the name of Her Majesty the Queen at the request of—
+- (b) the land is then deemed to be subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, subject to subsection (2), a record of title for the land may be issued by the Registrar-General of Land in the name of the Sovereign at the request of—
   - (i) the Director-General of Conservation if the land is a conservation area within the meaning of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), or a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or a national park under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), or a wildlife sanctuary or wildlife refuge under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813); or
   - (ii) the Surveyor-General or other officer authorised in writing by the Surveyor-General in every other case.
 
@@ -19410,6 +19410,7 @@ the approval given to the first-mentioned survey plan on or before the date of d
 - Section 228(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 228(1): amended, on 7 July 1993, by [section 123(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303548) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 228(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 228(1)(b): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 228(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 228(1)(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 228(1)(b)(i): amended, on 7 July 1993, by [section 123(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303548) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -32764,6 +32765,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 [Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300)
 
+[Whakatōhea Claims Settlement Act 2024](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379245)
+
 <details><summary>Amendment history</summary>
 
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
@@ -32827,6 +32830,7 @@ Where an esplanade strip is created for public recreational use, the instrument 
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155854) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
 - Schedule 11 Waitaha Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
+- Schedule 11 Whakatōhea Claims Settlement Act 2024: inserted, on 5 June 2024, by [section 42(2)](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379443) of the Whakatōhea Claims Settlement Act 2024 (2024 No 15).
 
 </details>
 
@@ -34158,6 +34162,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Whakatōhea Claims Settlement Act 2024 (2024 No 15): [section 42](../2024/15-whakatohea-claims-settlement-act-2024.md#LMS379443)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
