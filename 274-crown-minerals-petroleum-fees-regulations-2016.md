@@ -10,7 +10,9 @@ gazetted: "2016-11-24"
 
 # Crown Minerals (Petroleum Fees) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/274/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/274/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 June 2024
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of November 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 105(1)(i), (j), and (k)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991 on the advice and with the consent of the Executive Council.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [section 105(1)(i), (j), and (k)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -216,6 +224,30 @@ The [Crown Minerals (Petroleum Fees) Regulations 2006](https://github.com/joshmc
 
 (3) The permit holder must make the payment on or before 31 January 2017.
 
+<a id="LMS966791"></a>
+
+## Part 2 Provision relating to Crown Minerals (Petroleum Fees) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 6 June 2024, by [regulation 4(a)](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954701) of the Crown Minerals (Petroleum Fees) Amendment Regulations 2024 (SL 2024/54).
+
+</details>
+
+<a id="LMS966790"></a>
+
+#### 3 Fee for application under section 41AC of Act
+
+(1) The fee specified in [Schedule 2](#DLM7031211) for an application under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act applies only to applications made on or after 6 June 2024.
+
+(2) [Regulation 12](#DLM7031225) is subject to this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 6 June 2024, by [regulation 4(a)](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954701) of the Crown Minerals (Petroleum Fees) Amendment Regulations 2024 (SL 2024/54).
+
+</details>
+
 <a id="DLM7031211"></a>
 
 ## Schedule 2 Application fees and monetary deposit or bond payable
@@ -229,43 +261,38 @@ The [Crown Minerals (Petroleum Fees) Regulations 2006](https://github.com/joshmc
 | Application for mining permit | 30,250 |
 | Application for extension of duration of exploration permit under [section 35A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act | 16,900 |
 | Application under [section 36](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act (including an application to extend the duration of an exploration permit) | 3,500 |
-| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act | 3,000 |
+| Application under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act | 3,000 |
 | **Deposit or bond payable with application for permit** |  |
 | Deposit or bond | 250,000 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 6 June 2024, by [regulation 5](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954702) of the Crown Minerals (Petroleum Fees) Amendment Regulations 2024 (SL 2024/54).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7031267"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 January 2017, revoke and replace the [Crown Minerals (Petroleum Fees) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) (the **2006 regulations**).
-
-The regulations consolidate the 2006 regulations (for example, by removing revoked and spent provisions) and make the following substantive changes:
-
-- provide that the fees prescribed by the regulations are exclusive of goods and services tax (**GST**):
-- adjust the annual fee payable under a prospecting permit to reflect the exclusion of GST from the prescribed fees:
-- increase the annual fee payable under an exploration permit or extension of the duration of an exploration permit from $10.73 per square kilometre or part square kilometre (including GST) to $10.55 per square kilometre or part square kilometre (excluding GST):
-- introduce a minimum annual fee payable under an exploration permit or extension of the duration of an exploration permit of $9,000 (excluding GST):
-- increase the annual fee payable under a mining permit from $102.22 per square kilometre or part square kilometre (including GST) to $121 per square kilometre or part square kilometre (excluding GST):
-- introduce a minimum annual fee payable under a mining permit of $15,000 (excluding GST):
-- prescribe the annual fee payable under a mining permit that covers an area of less than 0.1 square kilometres as $1,400:
-- increase the application fees payable under the regulations:
-- provide that annual fees for permits that cover a period that starts before these regulations come into force and ends after these regulations come into force are pro rated between the old rate (that applied prior to 1 January 2017) and the new rate (that applies on and from 1 January 2017).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 1 September 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/sectors-industries/energy/current-reviews-consultations/cm-fees-review-2016
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 November 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Crown Minerals (Petroleum Fees) Regulations 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Petroleum Fees) Amendment Regulations 2024](../2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md#LMS954695) (SL 2024/54)
