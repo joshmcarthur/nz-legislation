@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Crown Minerals (Minerals Other than Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 6 June 2024
 
 **Former title:** Crown Minerals (Minerals and Coal) Regulations 2007
 
@@ -24,9 +24,9 @@ At Wellington this 17th day of December 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -36,7 +36,7 @@ These regulations are administered by the Ministry of Business, Innovation, and 
 
 </details>
 
-Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -89,7 +89,7 @@ These regulations come into force on 1 February 2008.
 
 **JORC Code** means the 2012 edition of the code issued by the Joint Ore Reserves Committee that comprises representatives of the Australasian Institute of Mining and Metallurgy, the Australian Institute of Geoscientists, and the Minerals Council of Australia
 
-**Minister** means the Minister of Energy and Resources
+**Minister** means the Minister for Resources
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
@@ -127,7 +127,7 @@ These regulations come into force on 1 February 2008.
 - Regulation 3(1) **current year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **form prescribed by the chief executive**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **JORC Code**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Regulation 3(1) **Minister**: inserted, on 24 May 2013, by [regulation 5(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 3(1) **Minister**: replaced, on 6 June 2024, by [regulation 4](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947762) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
 - Regulation 3(1) **net sales revenue**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **other minerals programme**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 3(1) **past year**: revoked, on 24 May 2013, by [regulation 5(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212468) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
@@ -195,6 +195,18 @@ In these regulations, unless the context otherwise requires, **map**,—
 
 - Regulation 5(1)(f): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Regulation 5(2)(f): amended, on 24 May 2013, by [regulation 42(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212662) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="LMS966712"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS966722) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 6 June 2024, by [regulation 5](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947765) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
 
 </details>
 
@@ -711,6 +723,33 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 <details><summary>Amendment history</summary>
 
 - Regulation 28: replaced, on 24 May 2013, by [regulation 25](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212619) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
+<a id="LMS966716"></a>
+
+#### 28A Application for consent to change of control of permit operator of Tier 1 permit
+
+(1) This regulation applies to an application for consent to a change of control of a permit operator under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
+
+(2) An application must be signed by—
+
+- (a) each relevant person that makes the application; or
+- (b) a person authorised to sign on behalf of each of those persons.
+
+(3) The application must be accompanied by—
+
+- (a) the prescribed fee, or evidence that the fee has been paid; and
+- (b) the information described in [Part 9](#LMS966780) of Schedule 3; and
+- (c) the information or documents required under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
+
+(4) The application and accompanying material must be lodged with the chief executive.
+
+(5) In this regulation and [Part 9](#LMS966780) of Schedule 3, **relevant person** means a person referred to in [section 41AA(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160734) of the Act who is proposed to obtain the power referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28A: inserted, on 6 June 2024, by [regulation 6](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947768) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
 
 </details>
 
@@ -1451,6 +1490,40 @@ In [regulations 46 to 49](#DLM1120112),—
 
 *\[Revoked\]*
 
+<a id="LMS966722"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 5A](#LMS966712)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 6 June 2024, by [regulation 7](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947769) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+
+</details>
+
+<a id="LMS966721"></a>
+
+## Part 1 Provision relating to Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 6 June 2024, by [regulation 7](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947769) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+
+</details>
+
+<a id="LMS966720"></a>
+
+#### 1 Requirements for applications under section 41AC of Act
+
+The requirements in [regulation 28A](#LMS966716) for an application under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act apply only to applications made on or after 6 June 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 6 June 2024, by [regulation 7](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947769) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+
+</details>
+
 <a id="DLM1120128"></a>
 
 ## Schedule 1 Forms
@@ -1479,6 +1552,12 @@ In [regulations 46 to 49](#DLM1120112),—
 
 The particulars of the person who is responsible for the application.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 1AA: inserted, on 24 May 2013, by [regulation 44(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317121"></a>
 
 #### 1
@@ -1497,11 +1576,23 @@ If the application is on behalf of 2 or more persons, an explanation of each per
 
 If the application is on behalf of 2 or more persons, the proposed permit operator.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 2A: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239435"></a>
 
 #### 2B
 
 The area of land to which the application relates (in hectares or square kilometres).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 2B: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317123"></a>
 
@@ -1528,11 +1619,25 @@ A statement of the proposed minimum work programme that—
 - (d) for each stage of the programme, states the minimum expenditure for the stage; and
 - (e) states the minimum expenditure for the proposed duration of the permit.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 5(ab): inserted, on 24 May 2013, by [regulation 44(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 5(d): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 1 item 5(e): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317126"></a>
 
 #### 6
 
 If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 6: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317127"></a>
 
@@ -1540,11 +1645,23 @@ If the application is over a broken area of land, a statement of the reasons why
 
 A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in chapter 8 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 7: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239800"></a>
 
 #### 8
 
 A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 item 8: inserted, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363101"></a>
 
@@ -1555,6 +1672,12 @@ A statement on any other matter the applicant considers relevant to support the 
 #### 1AA
 
 The particulars of the person who is responsible for the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 1AA: inserted, on 24 May 2013, by [regulation 44(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317128"></a>
 
@@ -1574,17 +1697,35 @@ If the application is on behalf of 2 or more persons, an explanation of each per
 
 If the application is on behalf of 2 or more persons, the proposed permit operator.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 2A: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239803"></a>
 
 #### 2B
 
 The area of land to which the application relates (in hectares or square kilometres).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 2B: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239804"></a>
 
 #### 2C
 
 For an application for a Tier 1 exploration permit, a statement that allows the Minister to form a view as to whether the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 2C: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317130"></a>
 
@@ -1598,11 +1739,23 @@ A map of the permit area.
 
 A summary of the geology to which the permit application relates, including whether the land contains any defined exploration targets or is contiguous with any defined exploration targets.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 4: replaced, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239805"></a>
 
 #### 4A
 
 A summary of past prospecting, exploration, or mining activities that may be relevant to the land covered by the permit application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 4A: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5239806"></a>
 
@@ -1610,11 +1763,23 @@ A summary of past prospecting, exploration, or mining activities that may be rel
 
 A statement of any permit held by the applicant in an overseas jurisdiction that has been revoked in the past 10 years and the reasons for the revocation.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 4B: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239807"></a>
 
 #### 4C
 
 For an application for a Tier 1 exploration permit for minerals other than gold or silver, or for a permit in relation to an area offshore, a report stating the ownership of the minerals (commonly known as a Land Mineral Status Report).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 4C: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317132"></a>
 
@@ -1634,11 +1799,26 @@ A statement of the proposed minimum work programme that—
 - (g) if the programme depends on results from review or decision points, an outline of the likely course of exploration; and
 - (h) states whether the proposed exploration is in accordance with good industry practice.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 5(d): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(e): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(g): amended, on 24 May 2013, by [regulation 44(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 2 Part 2 item 5(h): inserted, on 24 May 2013, by [regulation 44(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317133"></a>
 
 #### 6
 
 If the application is over a broken area of land, a statement of the reasons why the application is necessary for a broken area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 6: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317134"></a>
 
@@ -1646,11 +1826,23 @@ If the application is over a broken area of land, a statement of the reasons why
 
 A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in chapter 9 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 7: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5257303"></a>
 
 #### 8
 
 A statement on any other matter the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 8: inserted, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363102"></a>
 
@@ -1661,6 +1853,12 @@ A statement on any other matter the applicant considers relevant to support the 
 #### 1AA
 
 The particulars of the person who is responsible for the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 1AA: inserted, on 24 May 2013, by [regulation 44(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317135"></a>
 
@@ -1680,17 +1878,35 @@ If the application is on behalf of 2 or more persons, an explanation of each per
 
 If the application is on behalf of 2 or more persons, the proposed permit operator.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 2A: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239810"></a>
 
 #### 2B
 
 The area of land to which the application relates (in hectares or square kilometres).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 2B: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239811"></a>
 
 #### 2C
 
 For an application for a Tier 1 mining permit, a statement that allows the Minister to form a view as to whether the proposed permit operator has, or is likely to have, by the time the relevant work in any granted permit is undertaken, the capability and systems that are likely to be required to meet the health and safety and environmental requirements of all specified Acts for the types of activities proposed under the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 2C: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317137"></a>
 
@@ -1703,6 +1919,12 @@ A map of the permit area.
 #### 4
 
 The applicant's estimates of total in-ground resources.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 4: replaced, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5239812"></a>
 
@@ -1717,6 +1939,12 @@ A report that sets out the evidence for a mineable mineral resource or exploitab
 - (c) a description of the geology of the resource or deposit; and
 - (d) if applicable, a description of the type of coal and its properties.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239813"></a>
 
 #### 4B
@@ -1727,6 +1955,12 @@ The following information to accompany the estimates prepared under item 4A(a)(i
 - (b) a spatial definition of the areas to which the figures in the estimates apply; and
 - (c) a statement of the criteria used to determine the estimates; and
 - (d) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 4B: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317139"></a>
 
@@ -1749,11 +1983,23 @@ A statement of the proposed work programme that provides an overview of how the 
 
 The applicant’s mining feasibility studies, which include mine design, scheduling and production, resource recovery, and economic viability.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 6: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239815"></a>
 
 #### 7
 
 A report on the project economics of the operation. In particular, the report must include the financial viability, technical constraints, and proposed level of expenditure in relation to the scale and extent of the proposed operations and any supporting financial model if so requested by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 7: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5239816"></a>
 
@@ -1761,17 +2007,35 @@ A report on the project economics of the operation. In particular, the report mu
 
 For an application for a Tier 1 mining permit, a report on any alternative mine development plans that have been identified, which must include details of the projected ultimate recovery of the resource under each plan and a statement as to why these options have not been pursued.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 8: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239817"></a>
 
 #### 9
 
 For an application for a Tier 1 mining permit for minerals other than gold or silver, or for a permit in relation to an area offshore, a report stating the ownership of the minerals (commonly known as a Land Mineral Status Report).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 9: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5239818"></a>
 
 #### 10
 
 A statement as to whether the proposed mining operations are in accordance with good industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3 item 10: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5239819"></a>
 
@@ -1781,42 +2045,6 @@ A statement on any other matter the applicant considers relevant to support the 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1 item 1AA: inserted, on 24 May 2013, by [regulation 44(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 2A: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 2B: inserted, on 24 May 2013, by [regulation 44(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 5(ab): inserted, on 24 May 2013, by [regulation 44(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 5(d): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 5(e): amended, on 24 May 2013, by [regulation 44(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 6: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 7: replaced, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 1 item 8: inserted, on 24 May 2013, by [regulation 44(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 1AA: inserted, on 24 May 2013, by [regulation 44(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 2A: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 2B: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 2C: inserted, on 24 May 2013, by [regulation 44(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 4: replaced, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 4A: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 4B: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 4C: inserted, on 24 May 2013, by [regulation 44(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 5(d): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 5(e): amended, on 24 May 2013, by [regulation 44(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 5(g): amended, on 24 May 2013, by [regulation 44(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 5(h): inserted, on 24 May 2013, by [regulation 44(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 6: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 7: replaced, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 2 item 8: inserted, on 24 May 2013, by [regulation 44(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 1AA: inserted, on 24 May 2013, by [regulation 44(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 2A: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 2B: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 2C: inserted, on 24 May 2013, by [regulation 44(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 4: replaced, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 4B: inserted, on 24 May 2013, by [regulation 44(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 6: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 7: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 8: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 9: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 2 Part 3 item 10: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Schedule 2 Part 3 item 11: inserted, on 24 May 2013, by [regulation 44(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212665) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
@@ -1825,11 +2053,23 @@ A statement on any other matter the applicant considers relevant to support the 
 
 ## Schedule 3 Information to be included in certain applications
 
-[rr 20(2)(b)](#DLM1120077), [21(2)(b)](#DLM1120078), [22(2)(b)](#DLM1120079), [23(2)(b)](#DLM1120080), [24(2)(b)](#DLM1120081), [25(2)(b)](#DLM1120082), [26(2)(b)](#DLM1120083), [27(2)(b)](#DLM1120084)
+[rr 20(2)(b)](#DLM1120077), [21(2)(b)](#DLM1120078), [22(2)(b)](#DLM1120079), [23(2)(b)](#DLM1120080), [24(2)(b)](#DLM1120081), [25(2)(b)](#DLM1120082), [26(2)(b)](#DLM1120083), [27(2)(b)](#DLM1120084), [28A(3)(b)](#LMS966716)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 6 June 2024, by [regulation 8(1)](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947770) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+
+</details>
 
 <a id="DLM1363103"></a>
 
 ## Part 1 Information to accompany application under regulation 20 to change minerals to which prospecting or exploration permit relates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 heading: amended, on 24 May 2013, by [regulation 45(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317140"></a>
 
@@ -1849,6 +2089,12 @@ The particulars of the person who is responsible for the application.
 
 The minerals to which the proposed change relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 item 3: amended, on 24 May 2013, by [regulation 45(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317143"></a>
 
 #### 4
@@ -1859,6 +2105,13 @@ If the application is to extend the minerals to which the permit relates, a stat
 - (b) details of how the permit holder proposes to prospect or explore for the additional minerals; and
 - (c) a discussion of any proposed amendments to the current minimum work programme for the permit or the expenditure for it; and
 - (d) a discussion on any complementary applications made at the same time that seek a change to the conditions of the permit or the land to which the permit relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 item 4(c): amended, on 24 May 2013, by [regulation 45(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 1 item 4(d): inserted, on 24 May 2013, by [regulation 45(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317144"></a>
 
@@ -1907,9 +2160,24 @@ A statement of the reasons why, in the permit holder's opinion, the Minister sho
 - (e) a discussion of how extending the land to which the permit relates will enable the permit holder to more effectively prospect or explore; and
 - (f) a discussion of how the prospecting or exploration to be undertaken over the additional land relates to that undertaken or planned under the existing permit.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2 item 5(c): amended, on 24 May 2013, by [regulation 45(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(d): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(e): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 2 item 5(f): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1363105"></a>
 
 ## Part 3 Information to accompany application under regulation 22 to change minerals to which mining permit relates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 heading: amended, on 24 May 2013, by [regulation 45(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317150"></a>
 
@@ -1929,11 +2197,23 @@ The particulars of the person who is responsible for the application.
 
 The minerals to which the proposed change relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 item 3: amended, on 24 May 2013, by [regulation 45(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242200"></a>
 
 #### 3A
 
 The permit holder's estimates of total in-ground resources.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 item 3A: inserted, on 24 May 2013, by [regulation 45(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317153"></a>
 
@@ -1950,6 +2230,12 @@ If the application is to extend the minerals to which the permit relates,—
 - (c) a discussion of any proposed amendments to the current work programme for the permit; and
 - (d) a discussion of any proposed change to the point of valuation for royalties payable under the permit.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 item 4(a)(ii): replaced, on 24 May 2013, by [regulation 45(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242201"></a>
 
 #### 4A
@@ -1959,6 +2245,12 @@ The following information to accompany the estimates prepared under item 4(a)(ii
 - (a) a spatial definition of the areas to which the figures in the estimates apply; and
 - (b) a statement of the criteria used to determine the estimates; and
 - (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 45(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317154"></a>
 
@@ -2005,6 +2297,12 @@ A map showing the land for which the proposed extension is sought in relation to
 
 The permit holder's estimates of total in-ground resources for the land to which the extension is sought.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4 item 4A: inserted, on 24 May 2013, by [regulation 45(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317159"></a>
 
 #### 5
@@ -2022,6 +2320,17 @@ A statement of the reasons why, in the permit holder's opinion, the Minister sho
 - (g) a statement of how the mining to be undertaken over the additional land relates to that undertaken or planned under the existing permit; and
 - (h) geological evidence that the mineral resource of the deposit in the land for which the extension is sought is generally contiguous with the mineral resource to which the mining permit applies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4 item 5(b): replaced, on 24 May 2013, by [regulation 45(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(d): amended, on 24 May 2013, by [regulation 45(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(e): amended, on 24 May 2013, by [regulation 45(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(f): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(g): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 4 item 5(h): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242203"></a>
 
 #### 6
@@ -2031,6 +2340,12 @@ The following information to accompany the estimates prepared under item 5(b)(ii
 - (a) a spatial definition of the areas to which the figures in the estimates apply; and
 - (b) a statement of the criteria used to determine the estimates; and
 - (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 4 item 6: inserted, on 24 May 2013, by [regulation 45(17)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363107"></a>
 
@@ -2066,17 +2381,35 @@ A statement of the proposed minimum work programme to be carried out during the 
 
 The minimum expenditure for each stage of prospecting during the proposed extension of duration.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5 item 5: amended, on 24 May 2013, by [regulation 45(18)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242204"></a>
 
 #### 5A
 
 A statement of the area of land to which the proposed extension of duration would apply (in hectares or square kilometres).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5 item 5A: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242205"></a>
 
 #### 5B
 
 A map of the existing permit area showing the boundary of the area of land within it to which the proposed extension of duration relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5 item 5B: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317165"></a>
 
@@ -2090,11 +2423,25 @@ A statement of the reasons why, in the permit holder's opinion, the Minister sho
 - (c) the geology and potential mineralisation of the permit area; and
 - (d) a statement as to whether the extension is being sought to enable the applicant to complete or extend a work programme already under way, and the geological reasons that justify an extension.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5 item 6(ab): inserted, on 24 May 2013, by [regulation 45(20)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 6(c): amended, on 24 May 2013, by [regulation 45(21)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Schedule 3 Part 5 item 6(d): inserted, on 24 May 2013, by [regulation 45(22)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242206"></a>
 
 #### 7
 
 A statement as to whether the proposed prospecting activities will investigate the full extent of the land to be covered by the permit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 5 item 7: inserted, on 24 May 2013, by [regulation 45(23)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363108"></a>
 
@@ -2124,11 +2471,23 @@ A statement of the duration of the extension sought.
 
 The permit holder's estimates of total in-ground resources.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 3A: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242208"></a>
 
 #### 3B
 
 A statement of the geology of and occurrences of minerals within the land to which the application for extension of duration relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 3B: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5242209"></a>
 
@@ -2136,17 +2495,35 @@ A statement of the geology of and occurrences of minerals within the land to whi
 
 The applicant's mining feasibility studies, which include mine design, scheduling and production, resource recovery, and economic viability.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 3C: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242210"></a>
 
 #### 3D
 
 A report on the project economics of the operation. In particular, the financial viability, technical constraints, and proposed level of expenditure in relation to the scale and extent, of the proposed operations and any supporting financial model if so requested by the chief executive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 3D: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242211"></a>
 
 #### 3E
 
 A statement as to whether the proposed mining operations are in accordance with good industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 3E: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317169"></a>
 
@@ -2161,6 +2538,12 @@ A statement of the reasons why, in the permit holder's opinion, the Minister sho
 - (c) the work programme to be carried out during the proposed extension period, including details of any modifications to the existing work programme; and
 - (d) details of any proposed modifications to the mining schedule, production schedule, or proposed expenditure required to deplete the resource.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 4(b): replaced, on 24 May 2013, by [regulation 45(25)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242212"></a>
 
 #### 5
@@ -2171,9 +2554,21 @@ The following information to accompany the estimates prepared under item 4(b)(ii
 - (b) a statement of the criteria used to determine the estimates; and
 - (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 6 item 5: inserted, on 24 May 2013, by [regulation 45(26)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1363109"></a>
 
 ## Part 7 Information to accompany application under regulation 26 to extend duration of exploration permit (unless for purpose of discovery appraisal)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 heading: amended, on 24 May 2013, by [regulation 45(27)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317170"></a>
 
@@ -2211,11 +2606,23 @@ A map of the existing permit area showing the boundary of the area of land withi
 
 A statement of the geology of the land to which the permit application relates, including whether the land contains defined exploration targets or is contiguous with defined exploration targets.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 item 5A: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242214"></a>
 
 #### 5B
 
 A summary of past prospecting, exploration, or mining activities that may be relevant to the land covered by the permit application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 item 5B: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5242215"></a>
 
@@ -2223,11 +2630,23 @@ A summary of past prospecting, exploration, or mining activities that may be rel
 
 A statement of the technical approach to be taken when exploring the land to which the permit application relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 item 5C: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242216"></a>
 
 #### 5D
 
 A statement as to whether the proposed exploration is in accordance with good industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 item 5D: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317175"></a>
 
@@ -2246,6 +2665,12 @@ A statement of the proposed minimum work programme to be carried out during the 
 #### 7
 
 A statement on any matter not already required under items 1 to 6 that, having had regard to the information set out in sections 9.3 and 12.6 of the Minerals Programme for Minerals (Excluding Petroleum) 2013, the applicant considers relevant to support the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7 item 7: inserted, on 24 May 2013, by [regulation 45(29)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363110"></a>
 
@@ -2287,6 +2712,12 @@ A map of the existing permit area showing the boundary of the area of land withi
 
 The permit holder's estimates of total in-ground resources.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 8 item 5A: inserted, on 24 May 2013, by [regulation 45(30)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1317181"></a>
 
 #### 6
@@ -2297,6 +2728,12 @@ A discussion and preliminary evaluation of the discovery or discoveries that the
 - (b) the resource and reserve estimates which, for an application for a Tier 1 mining permit, must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (c) the appraisal work that, in the permit holder's opinion, is necessary to advance the discovery to an exploitable mineral deposit or economically mineable resource.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 8 item 6(b): replaced, on 24 May 2013, by [regulation 45(31)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242219"></a>
 
 #### 6A
@@ -2306,6 +2743,12 @@ The following information to accompany the estimates prepared under item 6(b) in
 - (a) a spatial definition of the areas to which the figures in the estimates apply; and
 - (b) a statement of the criteria used to determine the estimates; and
 - (c) a statement of whether the estimates are made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 8 item 6A: inserted, on 24 May 2013, by [regulation 45(32)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1317182"></a>
 
@@ -2334,59 +2777,84 @@ A statement on any matter not already required under items 1 to 6 that, having h
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 heading: amended, on 24 May 2013, by [regulation 45(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 1 item 3: amended, on 24 May 2013, by [regulation 45(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 1 item 4(c): amended, on 24 May 2013, by [regulation 45(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 1 item 4(d): inserted, on 24 May 2013, by [regulation 45(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 2 item 5(c): amended, on 24 May 2013, by [regulation 45(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 2 item 5(d): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 2 item 5(e): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 2 item 5(f): inserted, on 24 May 2013, by [regulation 45(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 3 heading: amended, on 24 May 2013, by [regulation 45(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 3 item 3: amended, on 24 May 2013, by [regulation 45(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 3 item 3A: inserted, on 24 May 2013, by [regulation 45(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 3 item 4(a)(ii): replaced, on 24 May 2013, by [regulation 45(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 3 item 4A: inserted, on 24 May 2013, by [regulation 45(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 4A: inserted, on 24 May 2013, by [regulation 45(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(b): replaced, on 24 May 2013, by [regulation 45(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(d): amended, on 24 May 2013, by [regulation 45(14)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(e): amended, on 24 May 2013, by [regulation 45(15)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(f): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(g): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 5(h): inserted, on 24 May 2013, by [regulation 45(16)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 4 item 6: inserted, on 24 May 2013, by [regulation 45(17)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 5: amended, on 24 May 2013, by [regulation 45(18)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 5A: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 5B: inserted, on 24 May 2013, by [regulation 45(19)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 6(ab): inserted, on 24 May 2013, by [regulation 45(20)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 6(c): amended, on 24 May 2013, by [regulation 45(21)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 6(d): inserted, on 24 May 2013, by [regulation 45(22)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 5 item 7: inserted, on 24 May 2013, by [regulation 45(23)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 3A: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 3B: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 3C: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 3D: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 3E: inserted, on 24 May 2013, by [regulation 45(24)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 4(b): replaced, on 24 May 2013, by [regulation 45(25)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 6 item 5: inserted, on 24 May 2013, by [regulation 45(26)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 heading: amended, on 24 May 2013, by [regulation 45(27)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 item 5A: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 item 5B: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 item 5C: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 item 5D: inserted, on 24 May 2013, by [regulation 45(28)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 7 item 7: inserted, on 24 May 2013, by [regulation 45(29)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 8 item 5A: inserted, on 24 May 2013, by [regulation 45(30)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 8 item 6(b): replaced, on 24 May 2013, by [regulation 45(31)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 3 Part 8 item 6A: inserted, on 24 May 2013, by [regulation 45(32)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Schedule 3 Part 8 item 9: inserted, on 24 May 2013, by [regulation 45(33)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212696) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
+
+<a id="LMS966780"></a>
+
+## Part 9 Information to accompany application under regulation 28A for consent to change of control of permit operator of Tier 1 permit
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 9: inserted, on 6 June 2024, by [regulation 8(2)](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947770) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024 (SL 2024/57).
+
+</details>
+
+<a id="LMS966775"></a>
+
+#### 1
+
+The reference number of the permit concerned.
+
+<a id="LMS966776"></a>
+
+#### 2
+
+The particulars of the person who is responsible for the application.
+
+<a id="LMS966778"></a>
+
+#### 3
+
+A statement of the reasons why, in the relevant person’s opinion, the Minister should consent to the change of control, including—
+
+- (a) a statement of the technical qualifications and financial resources of the permit holder (given the proposed change of control), including—
+  - (i) a summary of the activities of a substantially similar kind to those in the work programme for the permit that each relevant person has undertaken or is undertaking in New Zealand or overseas; and
+  - (ii) the following information about each individual who will have, or is likely to have, authority and responsibility for planning, directing, and managing the activities of the permit holder:
+    - (A) full name:
+    - (B) a summary of relevant qualifications and experience; and
+  - (iii) an estimate of the minimum expenditure required to complete any uncompleted work programme obligations under the permit that have a specified due date; and
+- (b) a statement of the permit holder’s capability, given the proposed change of control, to comply with the relevant obligations under the Act, and the regulations made under the Act, in respect of reporting and the payment of fees and royalties; and
+- (c) a summary of the following in respect of each relevant person:
+  - (i) their past and current contraventions of a work programme for a permit (if any):
+  - (ii) their past and current contraventions of obligations under the Act or the regulations made under the Act in respect of reporting and the payment of fees and royalties (if any):
+  - (iii) their past and current contraventions of the law of an overseas jurisdiction that are substantially similar to the contraventions referred to in subparagraph (i) or (ii) (if any); and
+- (d) a statement about the capability and systems that the permit operator, after undergoing the change of control, will have, or is highly likely to have by the time the relevant work in the permit is undertaken, to meet the health and safety requirements of the Health and Safety at Work Act 2015 (the **requirements**) for the types of activities to be carried out under the permit; and
+
+  **Example**
+
+  **Examples**
+
+  The statement may include information on the following:
+
+  - the principal hazard management plan:
+  - health and safety policy statements:
+  - particular health and safety procedures:
+  - health and safety risk assessment procedures:
+  - plans for developing, or maintaining and reviewing, those plans, statements, or procedures.
+- (e) a statement on any other matter that the relevant person considers relevant to support the application.
+
+<a id="LMS966779"></a>
+
+#### 4
+
+The statement under clause 3(d) must include sufficient information to demonstrate—
+
+- (a) how the requirements apply for the types of activities to be carried out under the permit; and
+- (b) how the requirements will be met.
 
 <a id="DLM1120220"></a>
 
 ## Schedule 4 Information to be included in reports on survey undertaken in respect of prospecting, exploration, or mining permit
 
 [rr 15A](#DLM5228023), [33(3) and (4)](#DLM1120093), [35(2)(b)](#DLM1120096), [36(3)(b)](#DLM1120097), [37(2)(b)](#DLM1120098), [38(2)(b)](#DLM1120099), [39(2)(b)](#DLM1120100), [44(1)](#DLM1120109), [46(2)(b)](#DLM1120112), [47(4)(b)](#DLM1120113), [48(2)(b) and (4)(b)](#DLM1120115), [49(4)(b)](#DLM1120116)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 24 May 2013, by [regulation 46(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363111"></a>
 
@@ -2781,6 +3249,12 @@ The reference number of the permit.
 
 The permit holder's estimates of total in-ground resources.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 3: replaced, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242233"></a>
 
 #### 4
@@ -2791,6 +3265,12 @@ A summary of all prospecting and exploration activities, including—
 - (b) whether any mine feasibility studies were carried out:
 - (c) the number of any geochemical samples and any bulk samples.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 4: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242234"></a>
 
 #### 5
@@ -2799,6 +3279,12 @@ For the holder of a Tier 1 permit, an up-to-date estimate of the resource,—
 
 - (a) which must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code; and
 - (b) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 5: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5242235"></a>
 
@@ -2810,17 +3296,35 @@ The following information to accompany the estimate prepared under item 5:
 - (b) a statement of the criteria used to determine the estimate; and
 - (c) a statement of whether the estimate is made on the basis of a scoping, pre-feasibility, or feasibility study, or on some other specified basis.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 6: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242236"></a>
 
 #### 7
 
 For the holder of a Tier 1 permit, a list of all reports created in relation to the permit for the year to which the overall report relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 7: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242237"></a>
 
 #### 8
 
 For the holder of a Tier 1 permit, the iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 item 8: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1363117"></a>
 
@@ -2847,9 +3351,21 @@ Expenditure, expressed in New Zealand dollars, for each of the following categor
 - (a) prospecting and exploration (including mapping, geochemical, geophysical, drilling, appraisal, and data compilation):
 - (b) other expenditure (including consents and administration).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 7 item 3: replaced, on 24 May 2013, by [regulation 46(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1363118"></a>
 
 ## Part 8 Information required under regulation 38 to be included in annual summary report on mining activities under Tier 1 mining permits
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 heading: amended, on 24 May 2013, by [regulation 46(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120284"></a>
 
@@ -2869,11 +3385,23 @@ The reference number of the permit.
 
 A summary of mine production for the calendar year to which the report relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 3: amended, on 24 May 2013, by [regulation 46(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120287"></a>
 
 #### 4
 
 An estimate of planned mine production for the following calendar year or, if no production is planned, a statement, with reasons, to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 4: amended, on 24 May 2013, by [regulation 46(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120288"></a>
 
@@ -2881,17 +3409,35 @@ An estimate of planned mine production for the following calendar year or, if no
 
 A summary of the mining and processing methods proposed to be employed at the operation in the following calendar year.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 5: amended, on 24 May 2013, by [regulation 46(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120289"></a>
 
 #### 6
 
 *\[Revoked\]*
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 6: revoked, on 24 May 2013, by [regulation 46(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120290"></a>
 
 #### 7
 
 A plan in digital format of all mine workings and planned development, and the timing of the development.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 7: replaced, on 24 May 2013, by [regulation 46(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120291"></a>
 
@@ -2905,6 +3451,12 @@ A summary of the status of consents or applications for consents, including acce
 
 The permit holder's estimates of total in-ground resources.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 9: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120293"></a>
 
 #### 10
@@ -2913,6 +3465,12 @@ An up-to-date estimate of the resource,—
 
 - (a) which may include inferred, indicated, and measured resources or deposits and probable and proved resources or deposits; and
 - (b) which, in relation to a Tier 1 mining permit (other than those relating to underground coal or gold that do not meet the royalty or production thresholds specified in the third or fourth column of [Schedule 5](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239546) of the Act), must be made in accordance with the Canadian National Instrument, the JORC Code, or the South African Code.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 10: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5242238"></a>
 
@@ -2924,11 +3482,23 @@ The following information to accompany the estimates prepared under item 9:
 - (b) a spatial definition of the areas to which the figures in the estimates apply; and
 - (c) a statement of the criteria used for defining the estimates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 11: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242239"></a>
 
 #### 12
 
 A list of all reports created by the permit holder or for the permit in the calendar year to which the overall report relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 12: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM5242240"></a>
 
@@ -2936,15 +3506,33 @@ A list of all reports created by the permit holder or for the permit in the cale
 
 The report required under [regulation 35(1)](#DLM1120096), but only if the permit holder has carried out any prospecting or exploration activities referred to in that regulation.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 13: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM5242241"></a>
 
 #### 14
 
 The iwi engagement report required under [section 33C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228915) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 8 item 14: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1363119"></a>
 
 ## Part 9 Information required under regulation 39 to be included in report on mining activities under Tier 2 permits
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 9 heading: amended, on 24 May 2013, by [regulation 46(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120295"></a>
 
@@ -2964,11 +3552,23 @@ The reference number of the permit.
 
 A summary of mine production for the calendar year to which the report relates.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 9 item 3: amended, on 24 May 2013, by [regulation 46(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120298"></a>
 
 #### 4
 
 An estimate of planned mine production for the following calendar year or, if no production is planned, the reasons why no production is planned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 9 item 4: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
 
 <a id="DLM1120299"></a>
 
@@ -2980,6 +3580,12 @@ For holders of Tier 2 permits for coal, an up-to-date estimate of the resource, 
 - (b) inferred, indicated, and measured resources; and
 - (c) proved and probable reserves.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 9 item 5: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+
+</details>
+
 <a id="DLM1120300"></a>
 
 #### 6
@@ -2988,30 +3594,6 @@ For holders of Tier 2 permits for coal, an up-to-date estimate of the resource, 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 heading: amended, on 24 May 2013, by [regulation 46(1)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 3: replaced, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 4: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 5: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 6: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 7: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 6 item 8: inserted, on 24 May 2013, by [regulation 46(2)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 7 item 3: replaced, on 24 May 2013, by [regulation 46(3)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 heading: amended, on 24 May 2013, by [regulation 46(4)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 3: amended, on 24 May 2013, by [regulation 46(5)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 4: amended, on 24 May 2013, by [regulation 46(6)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 5: amended, on 24 May 2013, by [regulation 46(7)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 6: revoked, on 24 May 2013, by [regulation 46(8)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 7: replaced, on 24 May 2013, by [regulation 46(9)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 9: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 10: replaced, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 11: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 12: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 13: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 8 item 14: inserted, on 24 May 2013, by [regulation 46(10)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 9 heading: amended, on 24 May 2013, by [regulation 46(11)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 9 item 3: amended, on 24 May 2013, by [regulation 46(12)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 9 item 4: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
-- Schedule 4 Part 9 item 5: replaced, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 - Schedule 4 Part 9 item 6: revoked, on 24 May 2013, by [regulation 46(13)](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212718) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
 
 </details>
@@ -3114,25 +3696,29 @@ If more than 1 box is required, the boxes must be numbered consecutively.
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 December 2007.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024](../2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md#LMS947754) (SL 2024/57)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
