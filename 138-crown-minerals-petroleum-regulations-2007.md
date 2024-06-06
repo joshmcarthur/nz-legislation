@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Crown Minerals (Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 6 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 28th day of May 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -166,6 +166,18 @@ In these regulations, unless the context otherwise requires, **map**,—
 <details><summary>Amendment history</summary>
 
 - Regulation 5(3): inserted, on 24 May 2013, by [regulation 5](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156521) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="LMS966717"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM438099) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 6 June 2024, by [regulation 4](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954795) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
 
 </details>
 
@@ -414,7 +426,7 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information described in [Part 1](#DLM1191603) of Schedule 2.
+- (b) the information described in [Part 1](#DLM5228566) of Schedule 2.
 
 <details><summary>Amendment history</summary>
 
@@ -444,7 +456,7 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 (2) The application must be accompanied by—
 
 - (a) the prescribed fee or evidence that it has been paid; and
-- (b) the information described in [Part 2](#DLM1191604) of Schedule 2.
+- (b) the information described in [Part 2](#DLM5228574) of Schedule 2.
 
 (3) This regulation does not apply to any process by which a permit is offered for allocation by public tender under [section 24](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246327) of the Act.
 
@@ -601,6 +613,32 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 <details><summary>Amendment history</summary>
 
 - Regulation 24: replaced, on 24 May 2013, by [regulation 24](../2013/127-crown-minerals-petroleum-amendment-regulations-2013.md#DLM5156542) of the Crown Minerals (Petroleum) Amendment Regulations 2013 (SR 2013/127).
+
+</details>
+
+<a id="LMS966726"></a>
+
+#### 24A Application for consent to change of control of permit operator of Tier 1 permit
+
+(1) This regulation applies to an application for consent to a change of control of a permit operator under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
+
+(2) An application must be signed by—
+
+- (a) each relevant person that makes the application; or
+- (b) a person authorised to sign on behalf of each of those persons.
+
+(3) The application must be accompanied by—
+
+- (a) the prescribed fee, or evidence that the fee has been paid; and
+- (b) the information or documents required under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act.
+
+(4) The application and accompanying material must be lodged with the chief executive.
+
+(5) In this regulation, **relevant person** means a person referred to in [section 41AA(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160734) of the Act who is proposed to obtain the power referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 6 June 2024, by [regulation 5](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954798) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
 
 </details>
 
@@ -1048,7 +1086,7 @@ A permit holder may flare or vent petroleum only if—
 
 - (a) be in the form prescribed by the chief executive; and
 - (b) include a summary of as much of the information described in [Part 1](#DLM1193120) of Schedule 6 as is applicable to the permit in that year; and
-- (c) provide the information required in relation to [item 6](#DLM1334763) of Part 1 of Schedule 6 in accordance with the Petroleum Resources Management System.
+- (c) provide the information required in relation to item 6 of [Part 1](#DLM1193120) of Schedule 6 in accordance with the Petroleum Resources Management System.
 
 (3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
 
@@ -1069,7 +1107,7 @@ A permit holder may flare or vent petroleum only if—
 - (a) be in the form prescribed by the chief executive; and
 - (b) subject to subclause (3), include the information described in [Part 2](#DLM1193121) of Schedule 6.
 
-(3) The status report required in relation to [item 18](#DLM1334780) of Part 2 of Schedule 6 must—
+(3) The status report required in relation to item 18 of [Part 2](#DLM1193121) of Schedule 6 must—
 
 - (a) be provided in accordance with the Petroleum Resources Management System; and
 - (b) be certified by the permit operator or, if the permit operator is a company, a director of the company.
@@ -1093,7 +1131,7 @@ A permit holder may flare or vent petroleum only if—
 (2) The report must—
 
 - (a) be in the form prescribed by the chief executive; and
-- (b) include the information described in [items 1 to 6](#DLM1328802), [8 to 10](#DLM1334771), [12 to 16](#DLM1334775), [19 to 21](#DLM1334781), and [23](#DLM5230530) of Part 2 of Schedule 6.
+- (b) include the information described in items 1 to 6, 8 to 10, 12 to 16, 19 to 21, and 23 of [Part 2](#DLM1193121) of Schedule 6.
 
 (3) The first report supplied under subclause (1) must relate to the calendar year ending 31 December 2013.
 
@@ -1559,7 +1597,7 @@ A permit holder must comply with the reporting requirements of the [Crown Minera
 
 #### 54 Publication of information supplied to chief executive
 
-(1) The chief executive may, but is not obliged to, publish all or any of the information described in [item 6](#DLM1334763) of Part 1 of Schedule 6 and [items 1](#DLM1328802), [17](#DLM1329602), and [18](#DLM1334780) (other than 18(e)), [21](#DLM5230528), and [23](#DLM5230530) of Part 2 of Schedule 6.
+(1) The chief executive may, but is not obliged to, publish all or any of the information described in item 6 of [Part 1](#DLM1193120) of Schedule 6 and items 1, 17, and 18 (other than 18(e)), 21, and 23 of [Part 2](#DLM1193121) of Schedule 6.
 
 (2) Information published under this regulation may be—
 
@@ -1595,6 +1633,40 @@ No permit holder is required to comply with the obligation to provide a half-yea
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS966734"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 5A](#LMS966717)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 6 June 2024, by [regulation 6](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954799) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
+
+</details>
+
+<a id="LMS966733"></a>
+
+## Part 1 Provision relating to Crown Minerals (Petroleum) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 6 June 2024, by [regulation 6](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954799) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
+
+</details>
+
+<a id="LMS966732"></a>
+
+#### 1 Requirements for applications under section 41AC of Act
+
+The requirements in [regulation 24A](#LMS966726) for an application under [section 41AC](../../../act/public/1991/70-crown-minerals-act-1991.md#LMS160768) of the Act apply only to applications made on or after 6 June 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 6 June 2024, by [regulation 6](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954799) of the Crown Minerals (Petroleum) Amendment Regulations 2024 (SL 2024/56).
+
+</details>
 
 <a id="DLM438099"></a>
 
@@ -1803,7 +1875,7 @@ An explanation as to why the discovery to which the permit relates cannot be eco
 
 ## Schedule 3 Information to be included in report to accompany application for mining permit (unless permit allocated by public tender)
 
-[item 4](#DLM5228578) of Part 2 of Schedule 2
+item 4 of Part 2 of Schedule 2
 
 <a id="DLM1334724"></a>
 
@@ -1944,7 +2016,7 @@ The proposed point or points of valuation for royalties payable.
 
 ## Schedule 4 Information to be included in report to accompany application to change exploration permit
 
-[item 2](#DLM5228582) of Part 3 of Schedule 2
+item 2 of Part 3 of Schedule 2
 
 <a id="DLM5230505"></a>
 
@@ -3255,7 +3327,7 @@ Photographs of core with each photograph labelled to show its location and depth
 
 ## Schedule 9 Royalty returns
 
-[rr 54(2)(b)](#DLM438085), [55(1)(b)(i)](#DLM438087), [56(2)(b)(i)](#DLM438088), [58(1)](#DLM438090)
+[rr 54(2)(b)](#DLM438085), [55(1)(b)(i)](#DLM438087), 56(2)(b)(i), 58(1)
 
 <details><summary>Amendment history</summary>
 
@@ -3265,25 +3337,29 @@ Photographs of core with each photograph labelled to show its location and depth
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 May 2007.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Petroleum) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Crown Minerals (Petroleum) Regulations 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Petroleum) Amendment Regulations 2024](../2024/56-crown-minerals-petroleum-amendment-regulations-2024.md#LMS954788) (SL 2024/56)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
