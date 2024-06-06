@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2024
+**Version as at:** 6 June 2024
 
 **Assent:** 1 November 2007
 
@@ -2718,14 +2718,14 @@ amount, income, partner, partnership
 
 **Cancellation of historic approved overseas unit and replacement with New Zealand emissions unit**
 
-(8B) If a person transfers an approved overseas unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002 for cancellation under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 14(2) of that Act and is transferred a New Zealand emissions unit under schedule 1AA, clause 14(3) of that Act, the person is treated as having sold the approved overseas unit for an amount equal to—
+(8B) If a person transfers an approved overseas unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002 for cancellation under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), [clause 14(2)](../2002/40-climate-change-response-act-2002.md#LMS431175) of that Act and is transferred a New Zealand emissions unit under schedule 1AA, clause 14(3) of that Act, the person is treated as having sold the approved overseas unit for an amount equal to—
 
 - (a) the unit’s value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
 - (b) the unit’s cost, otherwise.
 
 **Surrender of forest sink emissions unit for entitlement to New Zealand emissions unit**
 
-(8C) If a person surrenders a forest sink emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 30(2) of the Climate Change Response Act 2002 and receives an entitlement to a New Zealand emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 30(4) of that Act, the person is treated as having sold the forest sink emissions unit for an amount equal to—
+(8C) If a person surrenders a forest sink emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), [clause 30(2)](../2002/40-climate-change-response-act-2002.md#LMS812294) of the Climate Change Response Act 2002 and receives an entitlement to a New Zealand emissions unit under [schedule 1AA](../2002/40-climate-change-response-act-2002.md#LMS282075), clause 30(4) of that Act, the person is treated as having sold the forest sink emissions unit for an amount equal to—
 
 - (a) the unit’s value under [section ED 1(7B)](#DLM1514483), if that subsection applies; or
 - (b) the unit’s cost, otherwise.
@@ -47987,9 +47987,9 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
-- Section EX 55(4)(b): 8.15% is the deemed rate applying for the 2022–23 income year, on 16 June 2023, by [clause 3](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845913) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023 (SL 2023/134).
+- Section EX 55(4)(b): 8.63% is the deemed rate applying for the 2023–24 income year, on 6 June 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963896) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024 (SL 2024/119).
 - Section EX 55(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)(c): 8.15% is the deemed rate applying for the 2022–23 income year, on 16 June 2023, by [clause 3](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845913) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023 (SL 2023/134).
+- Section EX 55(6)(c): 8.63% is the deemed rate applying for the 2023–24 income year, on 6 June 2024, by [clause 3](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963896) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024 (SL 2024/119).
 - Section EX 55(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 55(15) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -142516,6 +142516,8 @@ Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-b
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [sections 13–17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032)
 
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024](../../../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS963891) (SL 2024/119)
+
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
 Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3): [Part 2](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937109)
@@ -142527,8 +142529,6 @@ Resource Management (Natural and Built Environment and Spatial Planning Repeal a
 [Income Tax (Tax Credit) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) (SL 2023/288)
 
 Education and Training Amendment Act 2023 (2023 No 45): [section 43](../2023/45-education-and-training-amendment-act-2023.md#LMS823977)
-
-[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023](../../../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS845908) (SL 2023/134)
 
 Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023 (2023 No 5): [Part 2](../2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md#LMS749821)
 
