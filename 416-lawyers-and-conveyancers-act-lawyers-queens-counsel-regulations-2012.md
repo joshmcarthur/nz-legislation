@@ -10,7 +10,9 @@ gazetted: "2012-12-20"
 
 # Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/416/en/2012-12-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/416/en/2024-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 June 2024
 
 **Former title:** Lawyers and Conveyancers Act (Lawyers: Queen's Counsel) Regulations 2012
 
@@ -21,6 +23,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 13th day of December 2012
 
 Present:<br>Hon Gerry Brownlee presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 119](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366153) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -90,7 +98,13 @@ Every appointment of a King’s Counsel by the Governor-General under the Royal 
 
 #### 7 Application fee
 
-Every applicant for appointment as King’s Counsel must pay an application fee of $500.
+Every applicant for appointment as King’s Counsel must pay an application fee of $108.70 (exclusive of goods and services tax).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 14 June 2024, by [regulation 4](../2024/65-lawyers-and-conveyancers-act-lawyers-kings-counsel-amendment-regulations-2024.md#LMS957383) of the Lawyers and Conveyancers Act (Lawyers: King’s Counsel) Amendment Regulations 2024 (SL 2024/65).
+
+</details>
 
 <a id="DLM4914325"></a>
 
@@ -234,27 +248,26 @@ Signature of applicant:
 
 Michael Webster, <br>for Clerk of the Executive Council.
 
-<a id="DLM4914331"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 February 2013, are made under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (the **Act**). They revise and replace the [Lawyers and Conveyancers Act (Lawyers: Senior Counsel and Queen's Counsel) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/194-lawyers-and-conveyancers-act-lawyers-senior-counsel-and-queens-counsel.md) in the light of the commencement, on 3 December 2012, of Part 1 (amendments relating to Queen's Counsel) of the [Lawyers and Conveyancers Amendment Act 2012](../../../act/public/2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200). They provide for the appointment of Queen's Counsel, and for related matters including—
-
-- the issuing of, and access to, guidelines for candidates; and
-- calls for, and the form of, applications for appointment; and
-- the fee payable by an applicant for appointment; and
-- consultation with legal professional organisations; and
-- the declaration to be made as soon as is reasonably practicable after appointment.
-
-*[Regulation 10](#DLM4914312)* ensures that Queen's Counsel may act as counsel for any person against the Crown except in proceedings in respect of which a general or special retainer is delivered to the Queen's Counsel for or on behalf of the Crown. *Regulation 10* applies to Queen's Counsel appointed on or after 3 December 2012. Under [sections 118C(4)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925003) and [118D(5)(b)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM4925004) of the Act, *regulation 10* also applies to—
-
-- Queen's Counsel appointed before 1 August 2008; and
-- Senior Counsel appointed after 31 July 2008 and before 3 December 2012.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 December 2012.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Lawyers and Conveyancers Act (Lawyers: King’s Counsel) Amendment Regulations 2024](../2024/65-lawyers-and-conveyancers-act-lawyers-kings-counsel-amendment-regulations-2024.md#LMS957377) (SL 2024/65)
