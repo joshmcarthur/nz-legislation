@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2024-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 17 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -192,7 +192,10 @@ A building consent authority must record—
 (1) A building consent authority must have a system for notifying the building consent accreditation body and the Ministry of any of the following matters within 20 working days of the matter taking place:
 
 - (a) a significant change in the legal, commercial, or organisational status of the building consent authority or the wider organisation in which it operates:
-- (b) the departure of the building consent authority’s authorised representative or responsible manager:
+- (b) the departure of any of the following from the building consent authority:
+  - (i) the authorised representative:
+  - (ii) the responsible manager:
+  - (iii) the quality assurance manager:
 - (c) in any one quarter of a calendar year, a reduction of 25% or more of employees doing technical jobs who are not replaced with employees who have equivalent qualifications and competence:
 - (d) a transfer under [section 233](../../../act/public/2004/72-building-act-2004.md#DLM307885) or [244](../../../act/public/2004/72-building-act-2004.md#DLM308204) of the Act of—
   - (i) 1 or more functions of the building consent authority to another building consent authority:
@@ -212,6 +215,8 @@ A building consent authority must record—
 
 (3) In this regulation,—
 
+**authorised representative**, in relation to a building consent authority, means the person authorised by the building consent authority as its representative for engaging with the building consent accreditation body and the Ministry
+
 **building control offence** means an offence against any of the following Acts or against any regulations or orders made under those Acts:
 
 - (a) [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
@@ -221,12 +226,20 @@ A building consent authority must record—
 
 **crime involving dishonesty** has the same meaning as in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
-**management**, in relation to a building consent authority, means the chief executive officer and every manager or director who is responsible for directing or controlling the building control functions of the authority.
+**management**, in relation to a building consent authority, means the chief executive officer and every manager or director who is responsible for directing or controlling the building control functions of the authority
+
+**quality assurance manager**, in relation to a building consent authority, means the person recorded under [regulation 17(3)](#DLM424692) as responsible for managing the building consent authority’s quality assurance system
+
+**responsible manager**, in relation to a building consent authority, means the person responsible for managing day-to-day operations at the building consent authority.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 July 2017, by [regulation 9](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049184) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 6A(1)(b): replaced, on 17 June 2024, by [regulation 4(1)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955594) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Regulation 6A(3) **authorised representative**: inserted, on 17 June 2024, by [regulation 4(2)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955594) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
 - Regulation 6A(3) **building control offence** paragraph (c): replaced, on 23 December 2023, by [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Regulation 6A(3) **quality assurance manager**: inserted, on 17 June 2024, by [regulation 4(2)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955594) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Regulation 6A(3) **responsible manager**: inserted, on 17 June 2024, by [regulation 4(2)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955594) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
 
 </details>
 
@@ -252,9 +265,18 @@ A building consent authority must record—
   - (iv) processing the applications to establish whether they comply with the requirements that the Act, the building code, and any other applicable regulations under the Act specify for buildings; and
   - (v) granting, refusing to grant, and issuing building consents; and
 - (e) planning, performing, and managing inspections; and
-- (f) issuing and refusing to issue code compliance certificates, compliance schedules, and notices to fix; and
+- (f) issuing and refusing to issue—
+  - (i) code compliance certificates; and
+  - (ii) compliance schedules; and
+  - (iii) notices to fix; and
 - (g) receiving and managing inquiries about building control functions, in addition to the inquiries that are received and managed under paragraph (a); and
 - (h) receiving and managing complaints about building control functions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2)(f): replaced, on 17 June 2024, by [regulation 5](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955595) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
 
 <a id="DLM424683"></a>
 
@@ -276,7 +298,7 @@ A building consent authority must have a system for allocating its building cont
 
 (1) A building consent authority must have a system for establishing the competence of a person who applies to it for employment as an employee performing building control functions.
 
-(2) A building consent authority must have a system for assessing annually (or more frequently) the competence of its employees performing building control functions.
+(2) A building consent authority must have a system for assessing every 2 years (or more frequently) the competence of its employees performing building control functions.
 
 (3) The competence assessment system must cover the following:
 
@@ -292,6 +314,7 @@ A building consent authority must have a system for allocating its building cont
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(2): amended, on 17 June 2024, by [regulation 6](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955596) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
 - Regulation 10(2): amended, on 1 July 2017, by [regulation 10](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7099704) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 10(2): amended, on 30 November 2013, by [regulation 6](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712743) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 
@@ -520,6 +543,33 @@ A building consent authority must have a system for providing, and for ensuring 
 
 (3) In this clause, **commencement** means 1 July 2017.
 
+<a id="LMS969042"></a>
+
+## Part 2 Provisions relating to Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 17 June 2024, by [regulation 7(a)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955597) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
+
+<a id="LMS969041"></a>
+
+#### 2 Changes do not apply to applications made or audits started before 17 June 2024
+
+(1) This clause applies to—
+
+- (a) an application for accreditation under [section 250](../../../act/public/2004/72-building-act-2004.md#DLM308215) of the Act that is made before 17 June 2024:
+- (b) an audit under [section 249(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM308212) of the Act that is started before 17 June 2024.
+
+(2) The building consent accreditation body must determine the application, or conduct the audit, as if the [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955582) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 17 June 2024, by [regulation 7(a)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955597) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
+
 <a id="DLM7325242"></a>
 
 ## Schedule 2 Fees
@@ -558,7 +608,7 @@ where—
 
 #### 2 Audit fee
 
-The audit fee payable by a building consent authority in connection with an audit conducted under [section 249](../../../act/public/2004/72-building-act-2004.md#DLM308212) of the Act is the amount calculated in accordance with the following formula:
+The audit fee payable by a building consent authority in connection with an audit conducted under [section 249(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM308212) of the Act is the amount calculated in accordance with the following formula:
 
 a + b + c + d = e
 
@@ -574,6 +624,12 @@ where—
 
 *e* is the amount payable.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: amended, on 17 June 2024, by [regulation 8(1)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
+
 <a id="DLM7325248"></a>
 
 ## Part 2 Calculation of costs
@@ -584,7 +640,7 @@ where—
 
 (1) The personnel cost is calculated in accordance with the following formula:
 
-(a × $215) + (b × $105)
+(a × $283) + (b × $141)
 
 where—
 
@@ -592,7 +648,7 @@ where—
 
 *b* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body staff member travelling for the purpose of performing the accreditation assessment or the audit (as applicable).
 
-(2) However, the maximum amount of the personnel cost in respect of any one building consent accreditation body staff member for any one day is capped at $1,720.
+(2) However, the maximum amount of the personnel cost in respect of any one building consent accreditation body staff member for any one day is capped at $2,264.
 
 (3) For the purposes of this clause and [clause 5](#DLM7325254), **performing the accreditation assessment or the audit** may include the following (as applicable):
 
@@ -605,13 +661,21 @@ where—
 - (g) confirmation of accreditation (or revocation) proceedings:
 - (h) any follow-up on-site assessment required.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1) formula: amended, on 17 June 2024, by [regulation 8(2)(a)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Schedule 2 clause 3(1) formula: amended, on 17 June 2024, by [regulation 8(2)(b)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Schedule 2 clause 3(2): amended, on 17 June 2024, by [regulation 8(3)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
+
 <a id="DLM7325252"></a>
 
 #### 4 Technical expert cost
 
 (1) The technical expert cost is calculated in accordance with the following formula:
 
-(a × $156) + (b × $105)
+(a × $240) + (b × $141)
 
 where—
 
@@ -619,7 +683,15 @@ where—
 
 *b* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body technical expert travelling for the purpose of supporting the accreditation assessment or the audit (as applicable).
 
-(2) However, the maximum amount of the technical expert cost in respect of any one building consent accreditation body technical expert for any one day is capped at $1,248.
+(2) However, the maximum amount of the technical expert cost in respect of any one building consent accreditation body technical expert for any one day is capped at $1,920.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(1) formula: amended, on 17 June 2024, by [regulation 8(4)(a)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Schedule 2 clause 4(1) formula: amended, on 17 June 2024, by [regulation 8(4)(b)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Schedule 2 clause 4(2): amended, on 17 June 2024, by [regulation 8(5)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
 
 <a id="DLM7325254"></a>
 
@@ -636,7 +708,7 @@ The disbursement cost is the actual and reasonable costs incurred by—
 
 (1) If the building consent authority has not had a previous audit, the administrative overhead cost is calculated in accordance with the following formula:
 
-a × $106.25
+a × $140
 
 where—
 
@@ -644,11 +716,18 @@ where—
 
 (2) If the building consent authority has had a previous audit, the administrative overhead cost is calculated in accordance with the following formula:
 
-b × $106.25
+b × $140
 
 where—
 
 *b* is the number of whole months since the date that the previous audit took place.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(1) formula: amended, on 17 June 2024, by [regulation 8(6)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+- Schedule 2 clause 6(2) formula: amended, on 17 June 2024, by [regulation 8(6)](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955598) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024 (SL 2024/70).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -673,6 +752,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Building (Accreditation of Building Consent Authorities) Amendment Regulations 2024](../2024/70-building-accreditation-of-building-consent-authorities-amendment-regulations.md#LMS955582) (SL 2024/70)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
