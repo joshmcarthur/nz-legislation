@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2024-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2024-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 February 2024
+**Version as at:** 27 June 2024
 
 Anand Satyanand, Governor-General
 
@@ -1710,17 +1710,21 @@ A person responsible for a licensed hospital-based education and care service mu
 | **Item** | **Service or centre** | **Requirements** |  |
 | --- | --- | --- | --- |
 | 1 | Licensed early childhood education and care centres affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa—Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust Board | A | Person responsible must hold recognised qualification |
-| 2 | Licensed early childhood education and care centres not affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa—Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust Board | A | Until 26 August 2024, person responsible must hold recognised qualification and practising certificate |
-| B | On and after 26 August 2024, person responsible must hold recognised qualification and full practising certificate |  |  |
+| 2 | Licensed early childhood education and care centres not affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa—Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust Board | A | Person responsible must hold recognised qualification and practising certificate |
+| B | *Revoked* |  |  |
 | C | At least 50% of required staff must hold a recognised qualification |  |  |
 | D | Person responsible must hold a first aid qualification from a first aid training provider accredited by the New Zealand Qualifications Authority |  |  |
-| 3 | Licensed hospital-based education and care services | A | Until 26 August 2024, person responsible must hold recognised qualification and practising certificate |
-| B | On and after 26 August 2024, person responsible must hold recognised qualification and full practising certificate |  |  |
+| 3 | Licensed hospital-based education and care services | A | Person responsible must hold recognised qualification and practising certificate |
+| B | *Revoked* |  |  |
 | C | At least 50% of required staff must hold a recognised qualification |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 table: replaced, on 26 February 2024, by [regulation 10](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880064) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Schedule 1 table item 2: amended, on 27 June 2024, by [regulation 4(1)](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961202) of the Education (Early Childhood Services) Amendment Regulations 2024 (SL 2024/76).
+- Schedule 1 table item 2: amended, on 27 June 2024, by [regulation 4(2)](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961202) of the Education (Early Childhood Services) Amendment Regulations 2024 (SL 2024/76).
+- Schedule 1 table item 3: amended, on 27 June 2024, by [regulation 4(3)](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961202) of the Education (Early Childhood Services) Amendment Regulations 2024 (SL 2024/76).
+- Schedule 1 table item 3: amended, on 27 June 2024, by [regulation 4(4)](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961202) of the Education (Early Childhood Services) Amendment Regulations 2024 (SL 2024/76).
 
 </details>
 
@@ -1739,7 +1743,6 @@ A person responsible for a licensed hospital-based education and care service mu
 | **Applicable dates** | **Requirement** |
 | --- | --- |
 | From 1 June 2022 | Person responsible must hold home-based service qualification and practising certificate |
-| From 26 August 2024 | Person responsible must hold home-based services qualification and full practising certificate |
 | From 1 June 2022 | Ten percent of educators must hold home-based service qualification |
 | From 1 January 2023 | Thirty percent of educators must hold home-based service qualification |
 | From 1 January 2024 | Sixty percent of educators must hold home-based service qualification |
@@ -1748,7 +1751,7 @@ A person responsible for a licensed hospital-based education and care service mu
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: amended, on 26 February 2024, by [regulation 11](../2023/200-education-early-childhood-services-amendment-regulations-no-2-2023.md#LMS880066) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2023 (SL 2023/200).
+- Schedule 1A: amended, on 27 June 2024, by [regulation 5](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961203) of the Education (Early Childhood Services) Amendment Regulations 2024 (SL 2024/76).
 
 </details>
 
@@ -1967,6 +1970,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (Early Childhood Services) Amendment Regulations 2024](../2024/76-education-early-childhood-services-amendment-regulations-2024.md#LMS961196) (SL 2024/76)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
