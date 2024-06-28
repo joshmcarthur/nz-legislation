@@ -10,9 +10,9 @@ gazetted: "2022-09-29"
 
 # Climate Change (Forestry) Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/266/en/2024-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 28 June 2024
 
 Cindy Kiro, Governor-General
 
@@ -3477,45 +3477,23 @@ If an extension was granted under [regulation 22LA](https://github.com/joshmcart
 
 <a id="LMS919509"></a>
 
-## Part 2 Provisions relating to Climate Change (Forestry) Amendment Regulations 2023
+## Part 2 Application of regulations 15A to 15C
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: inserted, on 19 October 2023, by [regulation 12(a)](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905786) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Schedule 1 Part 2: replaced, on 28 June 2024, by [regulation 4](../2024/126-climate-change-forestry-amendment-regulations-2024.md#LMS968720) of the Climate Change (Forestry) Amendment Regulations 2024 (SL 2024/126).
 
 </details>
 
 <a id="LMS919508"></a>
 
-#### 11 Annual charge payable
+#### 11 Application of regulations 15A to 15C
 
-(1) [Regulation 15A](#LMS919473), which requires the payment of an annual charge by certain participants, applies to a person who on 19 October 2023 is registered under [section 57](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662487) of the Act as a participant in standard forestry removal activities or permanent forestry removal activities in respect of post-1989 forest land.
-
-(2) [Regulation 15A](#LMS919473) applies to the person subject to the following modifications:
-
-- (a) the annual charge is payable for the period commencing on 19 October 2023 and ending on 30 June 2024 (inclusive):
-- (b) subclause (4) applies to the calculation of the amount of the annual charge instead of [regulation 15A(3)](#LMS919473):
-- (c) the EPA must calculate the amount of the annual charge as soon as practicable after 19 October 2023:
-- (d) in [regulation 15A(4)(b)](#LMS919473), the reference to 1 July of the new financial year must be read as a reference to 19 October 2023:
-- (e) in [regulation 15A(6)](#LMS919473), the reference to 1 July of the financial year must be read as a reference to 19 October 2023.
-
-(3) [Regulation 15C](#LMS919477), in so far as it provides for an exemption from the requirement to pay the annual charge, applies to the person except that the reference to 1 July of the financial year and the reference to 1 July of that year must be read as a reference to 19 October 2023.
-
-(4) The EPA must calculate the amount of the annual charge in accordance with the following formula and rounded to the nearest cent:
-
-a × b × c
-
-where—
-
-*a* is the total number of hectares of the area in respect of which the charge is payable
-
-*b* is $30.25
-
-*c* is the amount arrived at by dividing 256 (which is the number of days remaining in the financial year from and including 19 October 2023) by 366.
+[Regulations 15A to 15C](#LMS919473) apply to the financial year commencing on 1 July 2024 and to subsequent financial years.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 11: inserted, on 19 October 2023, by [regulation 12(a)](../2023/264-climate-change-forestry-amendment-regulations-2023.md#LMS905786) of the Climate Change (Forestry) Amendment Regulations 2023 (SL 2023/264).
+- Schedule 1 clause 11: replaced, on 28 June 2024, by [regulation 4](../2024/126-climate-change-forestry-amendment-regulations-2024.md#LMS968720) of the Climate Change (Forestry) Amendment Regulations 2024 (SL 2024/126).
 
 </details>
 
@@ -4271,6 +4249,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry) Amendment Regulations 2024](../2024/126-climate-change-forestry-amendment-regulations-2024.md#LMS968712) (SL 2024/126)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
