@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2023-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2023
+**Version as at:** 30 June 2024
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -248,11 +248,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **full-time study** means a course of study recognised as full-time by the place of education that administers it
 
-**government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department, a Crown entity, and the Māori Health Authority
+**government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department and a Crown entity
 
 **health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
-**Health New Zealand, the Māori Health Authority, or other provider** means Health New Zealand, the Māori Health Authority, or provider as each of those terms are defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+**Health New Zealand or other provider** means Health New Zealand established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022 or another person who is a provider as defined by [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of that Act
 
 **health practitioner**—
 
@@ -274,8 +274,6 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) means a plan under [section 75](#DLM101419) that provides for a claimant to receive rehabilitation that will assist in accordance with [section 70](#DLM101406) in restoring the claimant's health, independence, and participation to the maximum practicable extent; and
 - (b) includes an individual rehabilitation programme or individual rehabilitation plan entered into under a former Act
-
-**Māori Health Authority** means the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
 **medical practitioner** means a medical practitioner of a type defined in regulations made under this Act
 
@@ -487,13 +485,14 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Employers' Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **fully funded**: repealed, on 24 September 2015, by [section 4](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474013) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
-- Section 6(1) **government agency**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 6(1) **government agency**: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 6(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 5](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564810) of the Accident Compensation Amendment Act 2015 (2015 No 71).
-- Section 6(1) **Health New Zealand, the Māori Health Authority, or other provider**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 6(1) **Health New Zealand or other provider**: inserted, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(1) **Health New Zealand, the Māori Health Authority, or other provider**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **identified population group**: inserted, on 7 June 2023, by [section 5](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS823857) of the Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023 (2023 No 26).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 6(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 6(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical laboratory technologist**: repealed, on 1 October 2019, by [section 3(2)(h)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -2286,12 +2285,13 @@ A claimant who has suffered personal injury for which he or she has cover—
 
 **acute admission** means an admission within 7 days of the making of the decision to admit unless otherwise specified in regulations
 
-**publicly funded provider** means a provider that, for the time being, is funded by Health New Zealand, the Māori Health Authority, or the Minister of Health to provide public health acute services.
+**publicly funded provider** means a provider that, for the time being, is funded by Health New Zealand or the Minister of Health to provide public health acute services.
 
 1998 No 114 s 81
 
 <details><summary>Amendment history</summary>
 
+- Section 74(4) **publicly funded provider**: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 74(4) **publicly funded provider**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -3153,10 +3153,10 @@ I = $2.14
 
 <details><summary>Amendment history</summary>
 
-- Section 114(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 114(3): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 114(4): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 114(5): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(3): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(4): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(5): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -6196,9 +6196,20 @@ SR 1999/196 r 19
 
 (1) The Corporation may collect any levy by instalments if the person liable to pay the levy agrees.
 
+(1A) The Corporation may charge interest as prescribed by regulations on any levy collected by instalments.
+
+(1B) The Corporation must consult levy payers on the proposed rate of interest payable on a levy collected by instalments or the proposed method by which the rate is to be calculated before recommending to the Minister that regulations be made prescribing the rate of interest or method by which the rate is to be calculated.
+
 (2) The Corporation may charge a reasonable fee to recover its costs of collecting any levy by instalments.
 
 (3) A fee charged under subsection (2) forms part of the associated levy for collection purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 234(1A): inserted, on 30 June 2024, by [section 4](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945731) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+- Section 234(1B): inserted, on 30 June 2024, by [section 4](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945731) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+
+</details>
 
 <a id="DLM102891"></a>
 
@@ -6376,7 +6387,7 @@ SR 1999/196 r 27
 (4) If the Commissioner is acting as agent for the Corporation under this section, the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), so far as they are applicable, apply as if—
 
 - (a) this Act were one of the Inland Revenue Acts and the levy were a tax or duty under one of the Inland Revenue Acts; and
-- (b) every offence under the Tax Administration Act 1994 were an offence against this Act.
+- (b) every offence under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) were an offence against this Act.
 
 (5) This section does not prevent the Corporation from using any other agent for the purposes of levy collection.
 
@@ -7367,7 +7378,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 #### 282 Disclosure of information by Corporation for health purposes
 
-(1) The purpose of this section is to facilitate the disclosure of information between the Corporation and the Ministry of Health and Health New Zealand and the Māori Health Authority for the purposes specified in subsection (2).
+(1) The purpose of this section is to facilitate the disclosure of information between the Corporation and the Ministry of Health and Health New Zealand for the purposes specified in subsection (2).
 
 (2) The purposes are—
 
@@ -7376,7 +7387,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (3) Disclosure of information under this section must not affect any entitlements provided to any claimant.
 
-(4) The Director-General of Health and the chief executive of Health New Zealand or the Māori Health Authority may request information from the Corporation under this section.
+(4) The Director-General of Health and the chief executive of Health New Zealand may request information from the Corporation under this section.
 
 (5) The persons about whom they may request information under this section are persons who have received, are receiving, or have applied to receive any treatment to which those persons are entitled.
 
@@ -7390,17 +7401,20 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 (8) The Corporation may supply the information requested to, as appropriate,—
 
 - (a) an officer or employee or agent of the Ministry authorised by the Director-General to receive it:
-- (b) an officer, employee or agent of Health New Zealand or the Māori Health Authority and who is authorised by that entity's chief executive to receive it.
+- (b) an officer or employee or agent of Health New Zealand who is authorised by their chief executive to receive it.
 
-(9) The information may be supplied in such form as is determined by agreement between the Corporation and the Director-General, or the Corporation and each chief executive.
+(9) The information may be supplied in such form as is determined by agreement between the Corporation and the Director-General, or the Corporation and the chief executive.
 
 1998 No 114 s 369
 
 <details><summary>Amendment history</summary>
 
+- Section 282(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 282(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 282(4): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 282(4): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 282(8)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 282(8)(b): replaced, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 282(9): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -7767,7 +7781,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 (2) The service agreement must—
 
 - (a) provide for the payment of money to the Crown in return for the Minister of Health—
-  - (i) funding the provision of public health acute services, and any other services (including pharmaceuticals and laboratory services) agreed by Health New Zealand, the Māori Health Authority, or other providers, under Health New Zealand or the Māori Health Authority on behalf of the Corporation; and
+  - (i) funding the provision of public health acute services, and any other services (including pharmaceuticals and laboratory services) agreed by Health New Zealand or other providers, under Health New Zealand on behalf of the Corporation; and
   - (ii) arranging the funding of that provision; and
 - (b) provide how the Minister of Health's implementation of the agreement is to be monitored; and
 - (c) contain the terms and conditions that the Minister of Health and the Minister agree on; and
@@ -7783,6 +7797,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 301(2)(a)(i): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 301(2)(a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 301(4): added, on 11 May 2005, by [section 50](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347241) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 301(5): added, on 11 May 2005, by [section 50](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347241) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -7817,7 +7832,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 #### 303 Restriction on purchase by Corporation of public health acute services
 
-(1) The Corporation must not make any kind of agreement with Health New Zealand, the Māori Health Authority or other provider about—
+(1) The Corporation must not make any kind of agreement with Health New Zealand or other provider about—
 
 - (a) any public health acute services that the Corporation is liable to provide under this Act, whether for the payment for or provision of those services; or
 - (b) any other matter concerning those services.
@@ -7826,6 +7841,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 303(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 303(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -8696,6 +8712,9 @@ A person who commits an offence against this Act or any regulations made under i
 - (g) prescribing classifications of industries and risks for the purposes of [section 170](#DLM101890):
 - (h) specifying the threshold that must be met for the purpose of multiple classification in [section 170](#DLM101890), being a threshold based on the liable earnings of groups of employees or the overall levy payable by the employer:
 - (ha) prescribing the rate of interest payable on any amount exceeding $1,000 under [section 173(2)(a)](#DLM102413) or the method by which the rate is to be calculated:
+- (hb) prescribing—
+  - (i) the rate of interest payable on any levy collected by instalments under [section 234](#DLM102890) or the method by which the rate is to be calculated:
+  - (ii) the circumstances in which the payment of the whole or any part of the interest may be remitted or waived:
 - (i) prescribing the rate of interest payable on any amount under [section 250(3)](#DLM103117) and the method by which the prescribed rate is to be applied (for example, 7.5% compounding monthly on the outstanding amount unpaid):
 - (j) providing for levy adjustments and any matters relating to audits of safety management practices referred to in [section 175(7)](#DLM102418):
 - (k) prescribing, in relation to the levy payable under [section 213(2)(c)](#DLM102817),—
@@ -8723,6 +8742,10 @@ A person who commits an offence against this Act or any regulations made under i
 - (a) specify the types of claims to which the system or systems of experience rating or of risk sharing referred to in [section 169(2)](#DLM101885) apply; and
 - (b) make different provision for different classes of levy payers or in respect of different industries or levies.
 
+(2A) The Minister may not recommend the making of regulations under subsection (1)(hb)(i) unless the Minister has first received and considered a recommendation from the Corporation made in accordance with [section 234(1B)](#DLM102890).
+
+(2B) Regulations made under subsection (1)(hb)(i) may prescribe different rates of interest, or different methods by which rates are to be calculated, for different periods over which the Corporation collects instalments of a levy.
+
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1998 No 114 s 407
@@ -8746,6 +8769,7 @@ A person who commits an offence against this Act or any regulations made under i
 - Section 329(1)(g): amended, on 3 March 2010, by [section 45(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(h): amended, on 3 March 2010, by [section 45(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(ha): inserted, on 30 October 2022, by [section 15](../2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md#LMS564305) of the Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022 (2022 No 51).
+- Section 329(1)(hb): inserted, on 30 June 2024, by [section 5(1)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945799) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
 - Section 329(1)(j): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 329(1)(l): substituted, on 3 March 2010, by [section 45(5)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -8757,6 +8781,8 @@ A person who commits an offence against this Act or any regulations made under i
 - Section 329(1)(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 329(2): added, on 3 March 2010, by [section 45(7)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(2A): inserted, on 30 June 2024, by [section 5(2)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945799) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+- Section 329(2B): inserted, on 30 June 2024, by [section 5(2)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945799) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
 - Section 329(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -10541,6 +10567,64 @@ The amendments set out in [section 9](../2023/26-accident-compensation-access-re
 
 </details>
 
+<a id="LMS971431"></a>
+
+## Part 5 Accident Compensation (Interest on Instalment Plans) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 30 June 2024, by [section 6(a)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945732) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+
+</details>
+
+<a id="LMS971427"></a>
+
+#### 16 Interpretation
+
+In this Part,—
+
+**2024 Act** means the [Accident Compensation (Interest on Instalment Plans) Amendment Act 2024](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945723)
+
+**instalment interest** has the meaning set out in [clause 18(1)](#LMS971430).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 30 June 2024, by [section 6(a)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945732) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+
+</details>
+
+<a id="LMS971428"></a>
+
+#### 17 Rates of interest payable on levies collected by instalments
+
+Until regulations made under [section 329(1)(hb)](#DLM103497) come into force, the following interest rates apply for the purposes of [section 234(1A)](#DLM102890) (as inserted by the 2024 Act):
+
+- (a) 0% on the total amount of levy collected over a 3-month instalment period:
+- (b) 0% on the total amount of levy collected over a 6-month instalment period:
+- (c) 2.73% on the total amount of levy collected over a 10-month instalment period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 30 June 2024, by [section 6(a)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945732) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+
+</details>
+
+<a id="LMS971430"></a>
+
+#### 18 Validation of interest charged on levies collected by instalments
+
+(1) This clause applies to interest that was charged or purportedly charged by the Corporation on any levy collected by instalments (whether as a fee or as part of a fee under [section 234](#DLM102890) or otherwise) before the commencement of the 2024 Act (**instalment interest**).
+
+(2) The instalment interest, and all actions of the Corporation in fixing the rate of instalment interest and charging the instalment interest, are valid and declared to be and to have always been lawful.
+
+(3) Money received by the Corporation in payment of instalment interest, whether received before or after the commencement of the 2024 Act, is to be treated as having been lawfully paid to, received by, and applied by the Corporation as if it were part of the levy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 30 June 2024, by [section 6(a)](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945732) of the Accident Compensation (Interest on Instalment Plans) Amendment Act 2024 (2024 No 24).
+
+</details>
+
 <a id="DLM104541"></a>
 
 ## Schedule 1 Entitlements
@@ -11746,7 +11830,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (4) If a claimant's weekly earnings are calculated in accordance with subclause (3)(a), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
-(5) If a claimant is not prohibited from doing so by subclause (2) or subclause (4), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of [clause 34](#DLM104833) or [clause 36](#DLM100952) or [clause 38](#DLM104848) or [clause 39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
+(5) If a claimant is not prohibited from doing so by subclause (2) or subclause (4), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of [clause 34](#DLM104833) or [clause 36](#DLM104840) or [clause 38](#DLM104848) or [clause 39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
 
 (6) However, a claimant's weekly earnings calculated under [clause 34](#DLM104833) or [clause 36](#DLM104840) must not be aggregated with the claimant's weekly earnings under [clause 39](#DLM104860) if the claimant's weekly earnings under clause 39 are his or her earnings under [clause 34](#DLM104833) or [clause 36](#DLM104840).
 
@@ -12079,7 +12163,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (3) In [clause 51(2)](#DLM105402), **earnings** includes any payment made on the termination of employment in respect of leave entitlements. The Corporation must treat such a payment as having been derived after the termination of employment for a period that is equal to the total period that the claimant could have taken as leave if the claimant had not received the payment.
 
-(4) In [clause 51(2)](#DLM100977)—
+(4) In [clause 51(2)](#DLM105402)—
 
 - (a) **earnings** includes payments—
   - (i) whether made in New Zealand or overseas:
@@ -13079,7 +13163,7 @@ Neither an employer of any person referred to in [section LC 3](../2007/97-incom
 
 #### 9
 
-Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.md#DLM1517897), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 11](../2007/97-income-tax-act-2007.md#DLM1519963), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and subpart 3D and schedule 5 of the Tax Administration Act 1994, and [section 33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 do not apply to any such amount required to be deducted.
+Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.md#DLM1517897), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 11](../2007/97-income-tax-act-2007.md#DLM1519963), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [subpart 3D](../1994/166-tax-administration-act-1994.md#LMS191855) and [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994, and [section 33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 do not apply to any such amount required to be deducted.
 
 <details><summary>Amendment history</summary>
 
@@ -13095,7 +13179,7 @@ Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.m
 Except to the extent specified in [clause 11](#DLM106111), the following Parts of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (**those provisions**) apply to earner levies payable under [section 219](#DLM102835), namely,—
 
 - (a) [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985)—interest (but subject to [section 157A](../1994/166-tax-administration-act-1994.md#DLM357421) of the Tax Administration Act 1994); and
-- (b) [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110)—insofar as the Part applies to establishing late payment and shortfall penalties (but subject to section 157A of the Tax Administration Act 1994); and
+- (b) [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110)—insofar as the Part applies to establishing late payment and shortfall penalties (but subject to [section 157A](../1994/166-tax-administration-act-1994.md#DLM357421) of the Tax Administration Act 1994); and
 - (c) [Part 10](../1994/166-tax-administration-act-1994.md#DLM356976)—recoveries; and
 - (d) [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317)—insofar as the Part provides rights of remission, relief, and refunds in respect of interest, and late payment penalties and shortfall penalties,—
 
@@ -13108,7 +13192,7 @@ and as if they were set out in full in this Act, but with—
 - (i) references in those provisions to tax, tax payable, unpaid tax, and overpaid tax being replaced by references to levies, levies payable, unpaid levies, and overpaid levies; and
 - (j) references in those provisions to tax liabilities or obligations to deduct and account for, or pay, amounts of tax being replaced by references to liabilities or obligations to deduct or account for, or pay, amounts of levies or penalties in respect of levies under this Act; and
 - (k) references in those provisions to penalties in respect of tax obligations being replaced by references to penalties in respect of obligations under this Act; and
-- (l) references in those provisions to assessments made under the Tax Administration Act 1994 being replaced by references to determinations made under this Act; and
+- (l) references in those provisions to assessments made under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) being replaced by references to determinations made under this Act; and
 - (m) the dates by which levies and penalties are to be paid to the Corporation or its agent under this Act being the due dates for the purposes of those provisions; and
 - (n) such other changes as are necessary to give effect to this schedule being deemed to have been effected.
 
@@ -13152,10 +13236,10 @@ Nothing in [clause 14](#DLM106115) limits the application of the remission, reli
 
 #### 16
 
-Except as provided in [clause 19](#DLM106125), every person who has earnings as an employee in a tax year and is subject to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as it relates to information provided or required to be provided on the person’s assessable income under Part 3, subpart 3B of that Act or the requirements to furnish a return of income must—
+Except as provided in [clause 19](#DLM106125), every person who has earnings as an employee in a tax year and is subject to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as it relates to information provided or required to be provided on the person’s assessable income under Part 3, [subpart 3B](../1994/166-tax-administration-act-1994.md#LMS191574) of that Act or the requirements to furnish a return of income must—
 
 - (a) confirm that their pre-populated account for the tax year is correct and complete; and
-- (ab) to the extent to which the amount not included in their pre-populated account for the tax year, provide information to the Commissioner on the amount of their earnings as an employee within the time required under section 22H of that Act; and
+- (ab) to the extent to which the amount not included in their pre-populated account for the tax year, provide information to the Commissioner on the amount of their earnings as an employee within the time required under [section 22H](../1994/166-tax-administration-act-1994.md#LMS191594) of that Act; and
 - (ac) for a person to whom paragraph (a) or (ab) does not apply, provide a return of income within the applicable time under that Act; and
 - (b) pay to the Commissioner, on or before the due date, an earner levy, at the rate prescribed, on any earnings that do not exceed the specified maximum.
 
@@ -13200,10 +13284,10 @@ If the sum of the levy deductions from a person's earnings as an employee on acc
 
 #### 19
 
-If a person with earnings as an employee is a qualifying individual to whom Part 3, subpart 3B of the Tax Administration Act 1994 applies for the corresponding income year,—
+If a person with earnings as an employee is a qualifying individual to whom Part 3, [subpart 3B](../1994/166-tax-administration-act-1994.md#LMS191574) of the Tax Administration Act 1994 applies for the corresponding income year,—
 
 - (a) the amount of the earner levy payable under [clause 16](#DLM106117) is to be treated as equal to the total of the deductions required to be made (if any) from those earnings by the person's employer or by a PAYE intermediary under [section 221](#DLM102837); and
-- (b) the person need not deliver a statement of earnings as an employee under clause 16.
+- (b) the person need not deliver a statement of earnings as an employee under [clause 16](#DLM106177).
 
 <details><summary>Amendment history</summary>
 
@@ -14405,6 +14489,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Interest on Instalment Plans) Amendment Act 2024](../2024/24-accident-compensation-interest-on-instalment-plans-amendment-act-2024.md#LMS945723) (2024 No 24)
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 [Accident Compensation (Access Reporting and Other Matters) Amendment Act 2023](../2023/26-accident-compensation-access-reporting-and-other-matters-amendment-act-2023.md#LMS784597) (2023 No 26)
 
