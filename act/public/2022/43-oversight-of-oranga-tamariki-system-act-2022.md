@@ -9,9 +9,9 @@ assent: "2022-08-29"
 
 # Oversight of Oranga Tamariki System Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/43/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 30 June 2024
 
 **Assent:** 29 August 2022
 
@@ -1004,7 +1004,7 @@ The Monitor must notify the person (or persons) prescribed by regulations made u
 - (e) the Chief Commissioner under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211):
 - (f) the Director-General of Health:
 - (g) the chief executive of Health New Zealand:
-- (h) the chief executive of the Māori Health Authority:
+- (h) *\[Repealed\]*
 - (i) the Health and Disability Commissioner:
 - (j) the Secretary for Education:
 - (k) a board constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020:
@@ -1014,6 +1014,12 @@ The Monitor must notify the person (or persons) prescribed by regulations made u
 - (o) any other person or body that the Monitor or the Ombudsman considers appropriate.
 
 2003 No 121 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(5)(h): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### Miscellaneous
 
@@ -1409,5 +1415,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 [Oversight of Oranga Tamariki System Act Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/35-oversight-of-oranga-tamariki-system-act-commencement-order-2023.md#LMS821123) (SL 2023/35)
