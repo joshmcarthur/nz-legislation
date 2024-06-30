@@ -9,11 +9,19 @@ assent: "2023-05-19"
 
 # Forests (Legal Harvest Assurance) Amendment Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2023-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/20-forests-legal-harvest-assurance-amendment-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/20/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2024
 
 **Assent:** 19 May 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -29,13 +37,13 @@ This Act is the Forests (Legal Harvest Assurance) Amendment Act 2023.
 
 (1) This Act, other than the provisions described in subsection (2), comes into force on the earlier of the following dates:
 
-- (a) 3 years after this Act receives the Royal assent:
+- (a) 1 August 2027:
 - (b) a date specified by Order in Council.
 
 (2) [Section 49](#LMS421424), so far as it relates to the following provisions, comes into force 12 months after this Act comes into force or on an earlier date specified by Order in Council:
 
 - (a) subpart 10 of Part 5 except for sections 139, 140, and 141; and
-- (b) subpart 2 of Part 7.
+- (b) subpart 2 of Part 6.
 
 (3) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -49,13 +57,20 @@ This Act is the Forests (Legal Harvest Assurance) Amendment Act 2023.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(a): replaced, on 30 June 2024, by [section 10(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963715) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 2(2)(b): amended, on 30 June 2024, by [section 10(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963715) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
 <a id="LMS421378"></a>
 
 #### 3 Principal Act
 
 This Act amends the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625).
 
-2026-05-19
+2027-08-01
 
 [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
 
@@ -67,51 +82,54 @@ This Act amends the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
 
 #### 4 Section 2 amended (Interpretation)
 
-(1) In [section 2(1)](../1949/19-forests-act-1949.md#DLM255632), repeal the definitions of **forestry register** and **forestry practice standards**.
+(1) *\[Repealed\]*
 
-(2) In [section 2(1)](../1949/19-forests-act-1949.md#DLM255632), definition of **log trader**, replace “section 63I” with “section 166”.
+(2) *\[Repealed\]*
 
-(3) In [section 2(1)](../1949/19-forests-act-1949.md#DLM255632), definition of **registered**, replace paragraph (c) with:
+(3) In section 2(1), definition of **registered**, after paragraph (b), insert:
 
-> - (c) in relation to Part 2A, registered under that Part as a forestry adviser:
-> - (d) in relation to Part 5, registered under that Part for legal harvest:
-> - (e) in relation to Part 6, registered under that Part as a log trader
+> - (ba) in relation to Part 5, registered under that Part for legal harvest:
 
 (4) In [section 2(1)](../1949/19-forests-act-1949.md#DLM255632), insert in their appropriate alphabetical order:
 
 > **marae** includes the area of land on which all buildings such as wharenui (meeting house), wharekai (dining room), ablution blocks, and any other associated buildings are situated
 >
-> **misconduct**,—
->
-> - (a) in relation to a person registered as a forestry adviser, has the meaning given in section 63ZI(4); and
-> - (b) in relation to a person registered as a log trader, has the meaning given in section 179(2)
->
-> **New Zealand log**, in Parts 5 and 6, means a log grown in New Zealand on forest land
+> **New Zealand log**, in Part 5, means a log grown in New Zealand on forest land
 >
 > **officer** means a forestry officer appointed under section 11 or a person appointed under section 10
 >
-> **practice standards** means,—
->
-> - (a) for forestry advisers, the practice standards set under section 63ZZL; and
-> - (b) for legal harvest, the practice standards set under section 158; and
-> - (c) for log traders, the practice standards set under section 200
->
-> **threshold volume**, in relation to the registration requirement for log traders, has the meaning given in section 169(4)
->
-> **unsatisfactory conduct**,—
->
-> - (a) in relation to a person registered as a forestry adviser, has the meaning given in section 63ZI(3); and
-> - (b) in relation to a person registered as a log trader, has the meaning given in section 179(1)
+> **practice standards**, in relation to legal harvest, means the practice standards set under section 158
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): repealed, on 30 June 2024, by [section 11(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 4(2): repealed, on 30 June 2024, by [section 11(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 4(3): replaced, on 30 June 2024, by [section 11(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 4(4): amended, on 30 June 2024, by [section 11(3)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 4(4): amended, on 30 June 2024, by [section 11(4)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 4(4): amended, on 30 June 2024, by [section 11(5)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963724) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
 
 <a id="LMS617197"></a>
 
-#### 5 Section 2B amended (Parts of this Act that bind the Crown)
+#### 5 Section 2B replaced (Part of this Act that binds the Crown)
 
-After [section 2B(b)](../1949/19-forests-act-1949.md#LMS727732), insert:
+Replace [section 2B](../1949/19-forests-act-1949.md#LMS727732) with:
 
-> - (c) Part 5:
-> - (d) Part 6:
-> - (e) Part 7.
+> #### 2B Parts of this Act that bind the Crown
+>
+> The following Parts of this Act bind the Crown:
+>
+> - (a) Part 3A:
+> - (b) Part 5:
+> - (c) Part 6.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 30 June 2024, by [section 12](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963727) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
 
 <a id="LMS645256"></a>
 
@@ -121,15 +139,20 @@ After [section 2B(b)](../1949/19-forests-act-1949.md#LMS727732), insert:
 
 (2) In [section 13(1)](../1949/19-forests-act-1949.md#DLM256236), replace “by any forestry officer, by an employee of the Ministry, or by any person appointed to a committee under [section 15(2)(b)](../1949/19-forests-act-1949.md#DLM256241)” with “by a person to whom this section applies”.
 
-(3) Replace [section 13(2)](../1949/19-forests-act-1949.md#DLM256236) with:
+(3) After [section 13(1)](../1949/19-forests-act-1949.md#DLM256236), insert:
 
-> (2) This section applies to—
+> (1A) This section applies to—
 >
 > - (a) an officer:
 > - (b) an employee of the Ministry:
 > - (c) a person appointed to a committee under section 15(2)(b):
-> - (d) a person called on to assist an officer:
-> - (e) a person outside the public service to the extent that the person is acting under a delegation referred to in section 63D.
+> - (d) a person called on to assist an officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3): replaced, on 30 June 2024, by [section 13](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963728) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
 
 <a id="LMS645257"></a>
 
@@ -157,465 +180,457 @@ In [section 15B(5)](../1949/19-forests-act-1949.md#DLM256245), after “forestry
 
 #### 10 Part 2A heading amended
 
-In the [Part 2A](../1949/19-forests-act-1949.md#LMS727591) heading, delete “**log traders and**”.
+<details><summary>Amendment history</summary>
+
+- Section 10: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511416"></a>
 
 #### 11 Section 63A amended (Purpose of this Part)
 
-In [section 63A(2)(a)](../1949/19-forests-act-1949.md#LMS727476) and (b), delete “log traders and”.
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS620556"></a>
 
 #### 12 Section 63B replaced (Forestry Authority)
 
-Replace [section 63B](../1949/19-forests-act-1949.md#LMS727478) with:
+<details><summary>Amendment history</summary>
 
-> #### 63B Forestry Authority
->
-> The Secretary is the Forestry Authority.
+- Section 12: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511562"></a>
 
 #### 13 Section 63C amended (Functions)
 
-(1) In [section 63C(a)](../1949/19-forests-act-1949.md#LMS727479) and [(b)(i)](../1949/19-forests-act-1949.md#LMS727479), delete “log traders and”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63C(f)](../1949/19-forests-act-1949.md#LMS727479), replace “section 63ZZE(g)” with “section 63ZZE(1)(g)”.
+- Section 13: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) In [section 63C(b)(ii)](../1949/19-forests-act-1949.md#LMS727479), delete “registered log traders and”.
+</details>
 
-(4) In [section 63C](../1949/19-forests-act-1949.md#LMS727479), insert as subsection (2):
-
-> (2) The Forestry Authority may, for the purpose of subsection (1)(a), establish different categories of registration for registered forestry advisers.
+*\[Repealed\]*
 
 <a id="LMS511685"></a>
 
 #### 14 Section 63G amended (Power to obtain information from registered persons)
 
-(1) In [section 63G(1)](../1949/19-forests-act-1949.md#LMS727484), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63G(2)(a)](../1949/19-forests-act-1949.md#LMS727484), delete “registered log trader or”.
+- Section 14: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560761"></a>
 
 #### 15 Sections 63H to 63K and cross-heading above section 63H repealed
 
-Repeal [sections 63H to 63K](../1949/19-forests-act-1949.md#LMS727486) and the cross-heading above [section 63H](../1949/19-forests-act-1949.md#LMS727486).
+<details><summary>Amendment history</summary>
+
+- Section 15: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814752"></a>
 
 #### 16 Section 63L replaced (Forestry advisers must be registered)
 
-Replace [section 63L](../1949/19-forests-act-1949.md#LMS727500) with:
+<details><summary>Amendment history</summary>
 
-> #### 63L Requirement for forestry advisers to be registered
->
-> (1) A person who wishes to provide a forestry adviser service for reward must—
->
-> - (a) be registered as a forestry adviser under section 63Q; and
-> - (b) have authorisation (as specified in their registration) to provide that kind of forestry adviser service.
->
-> (2) However,—
->
-> - (a) subsection (1) does not apply if the person is within a class of persons who are exempt from the requirement to be registered (*see* section 63ZZN(1)(a)); and
-> - (b) subsection (1)(b) does not apply if the person is within a class of persons who are exempt from the requirement to have authorisation to provide that forestry adviser service or class of service (*see* section 63ZZN(1)(b)).
->
-> (3) A person must not falsely hold out that they, or any other person,—
->
-> - (a) are a registered forestry adviser; or
-> - (b) have authorisation to provide a forestry adviser service; or
-> - (c) are not required to be registered as a forestry adviser or to have authorisation to provide a forestry adviser service.
+- Section 16: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS781252"></a>
 
 #### 17 Section 63M amended (Meaning of forestry adviser service)
 
-(1) In [section 63M(1)(b)](../1949/19-forests-act-1949.md#LMS727503), after “produce”, insert “, but only from the time of harvest up to and including the first processing (within the meaning of section 76) of that timber or forest produce”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63M(1)(d)](../1949/19-forests-act-1949.md#LMS727503), replace “section 63ZZE(b)” with “section 63ZZE(1)(b)”.
+- Section 17: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) In section 63M(2)(a), replace “incidental to, and not the principal part of,” with “the provision of advice that is ancillary or incidental to”.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814754"></a>
 
 #### 18 Section 63N replaced (Entitlement to be registered forestry adviser)
 
-Replace [section 63N](../1949/19-forests-act-1949.md#LMS727504) with:
+<details><summary>Amendment history</summary>
 
-> #### 63N Registration criteria for forestry advisers
->
-> (1) The criteria that must be met (to the satisfaction of the Forestry Authority) in order for a person to be a registered forestry adviser are as follows:
->
-> - (a) the person is an individual; and
-> - (b) the person is a fit and proper person to provide a forestry adviser service; and
-> - (c) the person meets the entitlement criteria set by regulations made under section 63ZZE(1)(c).
->
-> (2) In determining whether a person is a fit and proper person, the Forestry Authority must take into account—
->
-> - (a) the matters set out in regulations made under section 63ZZE(1)(e); and
-> - (b) any other matters that the Authority considers relevant.
+- Section 18: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814755"></a>
 
 #### 19 Section 63O amended (Obligations of registered forestry adviser)
 
-(1) In [section 63O(c)(ii)](../1949/19-forests-act-1949.md#LMS727505), replace “section 63ZZE(g)” with “section 63ZZE(1)(g)”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63O(e)](../1949/19-forests-act-1949.md#LMS727505), replace “section 63ZZE(k)” with “section 63ZZE(1)(k)”.
+- Section 19: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) In [section 63O(f)](../1949/19-forests-act-1949.md#LMS727505), replace “section 63ZZE(h)” with “section 63ZZE(1)(h)”.
+</details>
 
-(4) In [section 63O(g)](../1949/19-forests-act-1949.md#LMS727505), replace “section 63ZZE(i) and (j)” with “section 63ZZE(1)(i) and (j)”.
-
-(5) Replace [section 63O(h)](../1949/19-forests-act-1949.md#LMS727505) with:
-
-> - (h) comply with any other obligations that apply to registered forestry advisers, whether imposed by this Part or by regulations.
+*\[Repealed\]*
 
 <a id="LMS511768"></a>
 
 #### 20 Section 63P amended (Application for registration)
 
-(1) In [section 63P(1)](../1949/19-forests-act-1949.md#LMS727507), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63P(1)(b)](../1949/19-forests-act-1949.md#LMS727507), replace “section 63ZZE(m)” with “section 63ZZE(1)(m)”.
+- Section 20: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511780"></a>
 
 #### 21 Section 63Q amended (Decision on application for registration)
 
-(1) In [section 63Q(1)](../1949/19-forests-act-1949.md#LMS727508), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) Replace [section 63Q(2)](../1949/19-forests-act-1949.md#LMS727508) with:
+- Section 21: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-> (2) If the Authority is satisfied that the applicant meets the registration criteria (*see* section 63N), the Authority must—
->
-> - (a) register the applicant; and
-> - (b) notify the applicant of—
->   - (i) the date on which the registration has effect; and
->   - (ii) the date on which the registration will expire if it is not renewed (*see* section 63R); and
->   - (iii) any conditions of the registration (*see* section 63U); and
->   - (iv) which forestry adviser services the person is authorised to provide.
->
-> (2A) The Authority—
->
-> - (a) may ask the applicant to provide any other information that the Authority needs to decide whether the applicant meets the registration criteria; and
-> - (b) if the applicant does not provide the requested information within 6 months after being asked for it, may decline the application for that reason.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS513901"></a>
 
 #### 22 Section 63R amended (Registrations expire unless renewed)
 
-(1) In the heading to [section 63R](../1949/19-forests-act-1949.md#LMS727510), replace “**Registrations expire**” with “**Registration expires**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63R](../1949/19-forests-act-1949.md#LMS727510), delete “log trader or”.
+- Section 22: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) In [section 63R](../1949/19-forests-act-1949.md#LMS727510), replace “section 63ZZE(n)” with “section 63ZZE(1)(n)”.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511862"></a>
 
 #### 23 Section 63S amended (Application for renewal of registration)
 
-(1) In [section 63S(1)](../1949/19-forests-act-1949.md#LMS727511), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63S(1)(c)](../1949/19-forests-act-1949.md#LMS727511), replace “section 63ZZE(m)” with “section 63ZZE(1)(m)”.
+- Section 23: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511867"></a>
 
 #### 24 Section 63T amended (Decision on application for renewal of registration)
 
-(1) In [section 63T(1)](../1949/19-forests-act-1949.md#LMS727512), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63T(2)(b)(iv)](../1949/19-forests-act-1949.md#LMS727512), delete “for a forestry adviser,”.
+- Section 24: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511868"></a>
 
 #### 25 Section 63U amended (Conditions of registration)
 
-(1) In [section 63U(1)](../1949/19-forests-act-1949.md#LMS727514), replace “section 63ZZE(k)” with “section 63ZZE(1)(k)”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63U(1)(a)](../1949/19-forests-act-1949.md#LMS727514), delete “log trader or”.
+- Section 25: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) Repeal [section 63U(3)](../1949/19-forests-act-1949.md#LMS727514).
+</details>
 
-(4) In [section 63U(4)](../1949/19-forests-act-1949.md#LMS727514), delete “on the registration of a forestry adviser”.
-
-(5) In [section 63U(7)](../1949/19-forests-act-1949.md#LMS727514), delete “on a registered forestry adviser”.
-
-(6) In [section 63U(7)](../1949/19-forests-act-1949.md#LMS727514), replace “section 63ZZE(k)” with “section 63ZZE(1)(k)”.
+*\[Repealed\]*
 
 <a id="LMS511904"></a>
 
 #### 26 Section 63V amended (Measures to address unsatisfactory conduct or misconduct)
 
-Repeal [section 63V(1)(c)](../1949/19-forests-act-1949.md#LMS727516).
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511905"></a>
 
 #### 27 Section 63W repealed (Notice requiring log trader to address unsatisfactory conduct)
 
-Repeal [section 63W](../1949/19-forests-act-1949.md#LMS727517).
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814757"></a>
 
 #### 28 Section 63X replaced (Suspension of registration for misconduct)
 
-Replace [section 63X](../1949/19-forests-act-1949.md#LMS727520) with:
+<details><summary>Amendment history</summary>
 
-> #### 63X Suspension of registration as forestry adviser
->
-> (1) The Forestry Authority may suspend a person’s registration as a forestry adviser if the Authority is satisfied that the person—
->
-> - (a) has engaged in misconduct (as defined by section 63ZI) in their capacity as a registered forestry adviser; or
-> - (b) has failed to meet their obligations to pay fees, levies, or charges imposed by regulations made under this Part and the failure is more than minor or inconsequential; or
-> - (c) is no longer providing a forestry adviser service.
->
-> (2) Before suspending a person’s registration as a forestry adviser, the Authority must—
->
-> - (a) give the person notice of the Authority’s intention to suspend registration and the reasons for the decision; and
-> - (b) invite the person to provide information to satisfy the Authority that the decision is inappropriate; and
-> - (c) give the person a reasonable opportunity to respond.
->
-> (3) After completing the steps in subsection (2), the Authority must notify the person of the Authority’s decision. The notice must—
->
-> - (a) include the reasons for the decision; and
-> - (b) in the case of a suspension,—
->   - (i) specify the dates of the period of suspension; and
->   - (ii) specify any conditions imposed under this section; and
-> - (c) inform the person of the right of review under section 63Z.
->
-> (4) A suspension takes effect on the date on which the person is given notice under subsection (3), or a later date if specified in the notice.
->
-> (5) The suspension ceases on the expiry of the period specified in the notice unless—
->
-> - (a) the person has exhausted their right of review in respect of the decision to suspend registration (after which registration is revoked under section 63Y); or
-> - (b) the Authority notifies the person that the suspension is lifted on an earlier date.
->
-> (6) The Authority may lift the suspension on an earlier date than that specified in the notice if the Authority is satisfied that the reasons for the suspension no longer apply.
->
-> (7) The Authority may impose conditions that apply for the duration of the suspension, but the Authority must be satisfied that the conditions are—
->
-> - (a) necessary or desirable for the purposes of this Part; and
-> - (b) reasonable.
->
-> (8) A person whose registration is suspended must, for the duration of the suspension, comply with any conditions imposed under this section.
->
-> (9) While a person’s registration is suspended, the person must be treated as not being registered under this Part.
+- Section 28: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814759"></a>
 
 #### 29 Section 63Y replaced (Revocation of registration)
 
-Replace [section 63Y](../1949/19-forests-act-1949.md#LMS727521) with:
+<details><summary>Amendment history</summary>
 
-> #### 63Y Revocation of registration as forestry adviser
->
-> (1) The Forestry Authority must revoke a person’s registration as a forestry adviser—
->
-> - (a) if the registration is suspended under section 63X and the person has exhausted their right of review under section 63Z in respect of the decision to suspend; or
-> - (b) at the request of the registered person.
->
-> (2) If a forestry adviser’s registration is suspended, the Authority may revoke their registration if the Authority is satisfied that—
->
-> - (a) the person has failed within a reasonable time to take appropriate corrective action to remedy the deficiency or failure that resulted in the suspension; and
-> - (b) the person has not sought a review of the decision to suspend registration.
->
-> (3) The revocation has effect on the date on which it is notified to the registered person or a later date specified by the Authority and notified to the registered person.
+- Section 29: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511919"></a>
 
 #### 30 Section 63Z amended (Right of review of certain decisions of Forestry Authority)
 
-(1) In [section 63Z(1)(a)](../1949/19-forests-act-1949.md#LMS727523), [(b)](../1949/19-forests-act-1949.md#LMS727523), and [(e)](../1949/19-forests-act-1949.md#LMS727523), delete “log trader or”.
+<details><summary>Amendment history</summary>
 
-(2) Repeal [section 63Z(1)(d)](../1949/19-forests-act-1949.md#LMS727523).
+- Section 30: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS645281"></a>
 
 #### 31 Section 63ZA amended (Who reviews decision)
 
-In [section 63ZA(1)(b)](../1949/19-forests-act-1949.md#LMS727524), after “Secretary”, insert “or is performing or exercising a function or power delegated under section 63D”.
+<details><summary>Amendment history</summary>
+
+- Section 31: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814763"></a>
 
 #### 32 Section 63ZI amended (Complaints about unsatisfactory conduct or misconduct)
 
-In [section 63ZI(4)(c)](../1949/19-forests-act-1949.md#LMS727536), replace “section 63ZZE(f)” with “section 63ZZE(1)(f)”.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511922"></a>
 
 #### 33 Section 63ZJ amended (Disputes about commercial matters)
 
-Repeal [section 63ZJ(1)(b)](../1949/19-forests-act-1949.md#LMS727537).
+<details><summary>Amendment history</summary>
+
+- Section 33: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS820439"></a>
 
 #### 34 Section 63ZK replaced (Offences)
 
-Replace [section 63ZK](../1949/19-forests-act-1949.md#LMS727539) with:
+<details><summary>Amendment history</summary>
 
-> #### 63ZK Offences
->
-> (1) A person commits an offence if the person fails to comply with—
->
-> - (a) section 63L(1) (requirement for forestry advisers to be registered); or
-> - (b) section 63L(3) (requirement not to falsely hold out that a person is registered or has authorisation, or is not required to be registered or have authorisation); or
-> - (c) section 63O (obligations of registered forestry adviser); or
-> - (d) section 63P(2) (requirement not to provide false or misleading information in application for registration); or
-> - (e) section 63S(2) (requirement not to provide false or misleading information in application for renewal of registration).
->
-> (2) It is a defence to a charge under any of paragraphs (a) to (e) of subsection (1) if—
->
-> - (a) the defendant proves that the commission of the offence was due to—
->   - (i) the act or omission of another person; or
->   - (ii) an accident; or
->   - (iii) some other cause or circumstances outside the defendant’s control; and
-> - (b) the defendant proves that they took reasonable precautions and exercised due diligence to avoid the commission of the offence or offences of the same kind.
->
-> (3) It is a defence to a charge under subsection (1)(d) or (e) that the defendant—
->
-> - (a) did not know that the information they provided was false or misleading; and
-> - (b) exercised all reasonable care and due diligence to ensure that the information provided was not false or misleading.
->
-> (4) However, a defence in subsection (2) or (3) is available only if—
->
-> - (a) the defendant notifies the prosecutor in writing, at least 15 working days before the hearing date, that they intend to rely on the defence; or
-> - (b) the court gives leave for the defendant to rely on the defence.
+- Section 34: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560845"></a>
 
 #### 35 Cross-heading above section 63ZM replaced
 
-Replace the cross-heading above [section 63ZM](../1949/19-forests-act-1949.md#LMS727543) with:
+<details><summary>Amendment history</summary>
 
-> ### Register of forestry advisers
+- Section 35: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560846"></a>
 
 #### 36 Sections 63ZM and 63ZN repealed
 
-Repeal [sections 63ZM and 63ZN](../1949/19-forests-act-1949.md#LMS727543).
+<details><summary>Amendment history</summary>
+
+- Section 36: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS814762"></a>
 
 #### 37 Section 63ZO amended (Register of forestry advisers)
 
-In [section 63ZO(3)(e)](../1949/19-forests-act-1949.md#LMS727545), replace “section 63ZZE(o)” with “section 63ZZE(1)(o)”.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511978"></a>
 
 #### 38 Section 63ZP amended (Form of forestry registers)
 
-(1) In the heading to [section 63ZP](../1949/19-forests-act-1949.md#LMS727546), replace “**forestry registers**” with “**forestry advisers register**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZP(a)](../1949/19-forests-act-1949.md#LMS727546), replace “forestry registers” with “forestry advisers register”.
+- Section 38: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) In [section 63ZP(b)](../1949/19-forests-act-1949.md#LMS727546), replace “registers is as set out in sections 63ZN and 63ZO” with “register is as set out in section 63ZO”.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS511979"></a>
 
 #### 39 Section 63ZQ amended (Access to forestry registers)
 
-(1) In the heading to [section 63ZQ](../1949/19-forests-act-1949.md#LMS727547), replace “**forestry registers**” with “**forestry advisers register**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZQ(1)(a)](../1949/19-forests-act-1949.md#LMS727547),—
+- Section 39: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- (a) replace “forestry registers” with “forestry advisers register”; and
-- (b) replace “them” with “it”.
+</details>
 
-(3) In [section 63ZQ(1)(b)](../1949/19-forests-act-1949.md#LMS727547) and [(2)(a)](../1949/19-forests-act-1949.md#LMS727547), replace “a forestry register” with “the register”.
+*\[Repealed\]*
 
 <a id="LMS511980"></a>
 
 #### 40 Section 63ZR amended (Obligation to notify Forestry Authority of changes)
 
-(1) In [section 63ZR(1)](../1949/19-forests-act-1949.md#LMS727548), replace “a forestry register” with “the forestry advisers register”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZR(2)](../1949/19-forests-act-1949.md#LMS727548), replace “10” with “20”.
+- Section 40: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560860"></a>
 
 #### 41 Subpart 2 of Part 2A repealed
 
-Repeal [subpart 2](../1949/19-forests-act-1949.md#LMS727561) of Part 2A.
+<details><summary>Amendment history</summary>
+
+- Section 41: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560942"></a>
 
 #### 42 Section 63ZZC amended (Requirements before making regulations)
 
-Replace [section 63ZZC(1)(b)(i) to (iii)](../1949/19-forests-act-1949.md#LMS727562) with:
+<details><summary>Amendment history</summary>
 
-> - (i) section 207 (principles of cost recovery):
-> - (ii) section 208 (requirement for consultation):
-> - (iii) section 210 (cost recovery to relate generally to financial year); and
+- Section 42: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS560944"></a>
 
 #### 43 Section 63ZZD amended (Regulations may subdelegate power to make rules)
 
-(1) In [section 63ZZD(1)](../1949/19-forests-act-1949.md#LMS727566), replace “Regulations” with “If a person is delegated a function or power under this Part, regulations”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZZD(2)(c)](../1949/19-forests-act-1949.md#LMS727566), replace “sections 63ZT to 63ZW” with “sections 207 to 210”.
+- Section 43: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS512110"></a>
 
 #### 44 Section 63ZZE amended (Regulations: registration)
 
-(1) Repeal [section 63ZZE(1)(a)](../1949/19-forests-act-1949.md#LMS727568).
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZZE(1)(c)](../1949/19-forests-act-1949.md#LMS727568),—
+- Section 44: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-- (a) delete “a log trader or”; and
-- (b) replace “sections 63J(1)(b) and 63N(1)(c)” with “section 63N(1)(c)”.
+</details>
 
-(3) In [section 63ZZE(1)(e)](../1949/19-forests-act-1949.md#LMS727568),—
-
-- (a) delete “log trader or”; and
-- (b) replace “sections 63J(2)(a) and 63N(2)(a)” with “section 63N(2)(a)”.
-
-(4) In [section 63ZZE(1)(g)](../1949/19-forests-act-1949.md#LMS727568), replace “sections 63K(b)(ii) and” with “section”.
-
-(5) In [section 63ZZE(1)(h)](../1949/19-forests-act-1949.md#LMS727568), replace “sections 63K(d) and” with “section”.
-
-(6) In [section 63ZZE(1)(i)](../1949/19-forests-act-1949.md#LMS727568), replace “sections 63K(e) and” with “section”.
-
-(7) In [section 63ZZE(1)(l)](../1949/19-forests-act-1949.md#LMS727568), replace “sections 63K(f) and” with “section”.
-
-(8) In [section 63ZZE(1)(m)](../1949/19-forests-act-1949.md#LMS727568), delete “log trader or”.
-
-(9) In [section 63ZZE(1)(n)](../1949/19-forests-act-1949.md#LMS727568), replace “log traders, forestry advisers, or both” with “forestry advisers”.
-
-(10) In [section 63ZZE(1)(o)](../1949/19-forests-act-1949.md#LMS727568),—
-
-- (a) replace “forestry register” with “forestry advisers register”; and
-- (b) replace “sections 63ZN(3)(d) and 63ZO(3)(e)” with “section 63ZO(3)(e)”.
+*\[Repealed\]*
 
 <a id="LMS814760"></a>
 
 #### 45 Section 63ZZI amended (Regulations: levies)
 
-Replace [section 63ZZI(4)](../1949/19-forests-act-1949.md#LMS727579) with:
+<details><summary>Amendment history</summary>
 
-> (4) Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+- Section 45: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS512101"></a>
 
 #### 46 Section 63ZZL amended (Rules: forestry practice standards)
 
-(1) In the heading to [section 63ZZL](../1949/19-forests-act-1949.md#LMS727585), replace “**forestry practice standards**” with “**practice standards for forestry advisers**”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 63ZZL(1)](../1949/19-forests-act-1949.md#LMS727585), delete “registered log traders and”.
+- Section 46: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-(3) Repeal [section 63ZZL(2)(b)](../1949/19-forests-act-1949.md#LMS727585).
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS655062"></a>
 
 #### 47 Section 63ZZN amended (Exemptions from registration requirements)
 
-Replace [section 63ZZN(1)(a)](../1949/19-forests-act-1949.md#LMS727589) and [(b)](../1949/19-forests-act-1949.md#LMS727589) with:
+<details><summary>Amendment history</summary>
 
-> - (a) exempt any class of persons from the requirement to be a registered forestry adviser (*see* section 63L(1)(a)):
-> - (b) exempt any class of persons from the requirement to have authorisation, whether in relation to a particular service or class of service (*see* section 63L(1)(b)):
+- Section 47: repealed, on 30 June 2024, by [section 14](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963729) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS781438"></a>
 
@@ -656,7 +671,8 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >   - (ii) keep the legal harvest information up to date; and
 >   - (iii) keep records of any legal harvest information they have provided; and
 > - (b) requires a person to be registered for legal harvest before—
->   - (i) acting as a log trader for certain activities; or
+>   - (i) buying or exporting New Zealand logs (in trade); or
+>   - (ia) processing New Zealand logs (in trade) that the person has grown themselves; or
 >   - (ii) carrying out the first processing of regulated timber (in trade); or
 >   - (iii) importing or exporting any specified timber product (in trade); and
 > - (c) requires those registered for legal harvest to have a due diligence system to eliminate or mitigate the risk of them dealing in—
@@ -778,7 +794,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > |  |  |  |
 > | --- | --- | --- |
 > | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 > | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
@@ -854,7 +870,10 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (1) A person must be registered for legal harvest before they carry out any of the following activities:
 >
-> - (a) the activity of a log trader described in section 166(1)(a):
+> - (a) in trade,—
+>   - (i) buying New Zealand logs, whether after harvest or in the form of trees to be harvested at an agreed time, and whether or not the person intends to on-sell the logs; or
+>   - (ii) exporting New Zealand logs; or
+>   - (iii) processing New Zealand logs that the person has grown themselves:
 > - (b) in trade, the first processing of regulated timber:
 > - (c) in trade, importing or exporting a specified timber product for which they are the importer or exporter:
 > - (d) any of the above activities as an agent of another person.
@@ -866,7 +885,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (3) This section is subject to section 86.
 >
-> (4) *See* section 167, which also requires a log trader to register under Part 6.
+> (4) *\[Repealed\]*
 >
 > #### 85 Registration criteria for legal harvest
 >
@@ -1100,10 +1119,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > #### 97 Effect of suspension
 >
-> As long as a person’s registration for legal harvest is suspended,—
->
-> - (a) the person must be treated as not being registered for legal harvest, subject to any conditions imposed under section 94(1); and
-> - (b) if the person is registered as a log trader in relation to a regulated activity for which they are also registered for legal harvest, they must be treated as not being registered as a log trader in relation to that activity.
+> As long as a person’s registration for legal harvest is suspended, the person must be treated as not being registered for legal harvest, subject to any conditions imposed under section 94(1).
 >
 > #### 98 Revocation of registration for legal harvest
 >
@@ -1384,7 +1400,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > |  |  |  |
 > | --- | --- | --- |
 > | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 > | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
@@ -1427,7 +1443,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > |  |  |  |
 > | --- | --- | --- |
 > | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 > | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
@@ -2080,9 +2096,9 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > - (a) that the regulations are necessary or desirable for 1 or more of the purposes of this Part; and
 > - (b) for regulations relating to cost recovery, that the requirements of the following sections have been met (to the extent appropriate in the circumstances):
->   - (i) section 207 (principles of cost recovery):
->   - (ii) section 208 (requirement for consultation):
->   - (iii) section 210 (cost recovery to relate generally to financial year); and
+>   - (i) section 167 (principles of cost recovery):
+>   - (ii) section 168 (requirement for consultation):
+>   - (iii) section 170 (cost recovery to relate generally to financial year); and
 > - (c) for other regulations, that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 >
 > (2) Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
@@ -2224,7 +2240,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > |  |  |  |
 > | --- | --- | --- |
 > | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 > | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
@@ -2333,774 +2349,201 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > #### 165 Purpose of this Part
 >
-> (1) The purpose of this Part is to—
->
-> - (a) support the continuous, predictable, and long-term supply of timber, and equity of access to timber, for domestic processing and export; and
-> - (b) support a more transparent and open market for log sales; and
-> - (c) improve the confidence and informed participation of businesses and investors in the forestry and wood-processing sector; and
-> - (d) contribute to the development, and improve the long-term sustainability, of the forestry and wood-processing sector; and
-> - (e) contribute to improved climate change outcomes from the forestry and wood-processing sector.
->
-> (2) To that end, this Part—
->
-> - (a) establishes a regulatory system for log traders; and
-> - (b) imposes obligations on persons registered as log traders to ensure that logs grown in New Zealand are bought and sold in a way that is transparent and professional.
+> *\[Repealed\]*
 >
 > #### 166 Meaning of log trader
 >
-> (1) A **log trader** is any of the following:
->
-> - (a) a person who, in trade,—
->   - (i) buys New Zealand logs, whether after harvest or in the form of trees to be harvested at an agreed time, and whether or not the person intends to on-sell the logs; or
->   - (ii) exports New Zealand logs; or
->   - (iii) processes New Zealand logs that the person has grown themselves:
-> - (b) a person who does any of the things specified in paragraph (a) as the agent for another person:
-> - (c) a company that, in trade, receives ownership of New Zealand logs from a related company, whether the transfer relates to logs after harvest or in the form of trees to be harvested at an agreed time.
->
-> (2) In this section, **related company** has the meaning given in section 2(1) of the Companies Act 1993.
+> *\[Repealed\]*
 >
 > ### Subpart 1 Log traders must be registered
 >
 > #### 167 Requirement for log traders to be registered
 >
-> (1) A log trader must be a registered log trader under this Part before carrying out any activity described in any of section 166(1)(a) to (c).
->
-> (2) However, a log trader is not required to be registered if they are a person to whom section 169(1)(a) or (b) applies.
->
-> (3) A person must not falsely hold out that they are, or any other person is,—
->
-> - (a) a registered log trader; or
-> - (b) not required to be a registered log trader.
->
-> (4) To avoid doubt, a new trader under section 169(2)(b) must register as soon as that section ceases to apply (when, at any time in the current financial year, their activity in that financial year is either reasonably expected to, or does in fact, involve at least the threshold volume of logs).
->
-> (5) *See* section 84, which provides for when a log trader must also be registered for legal harvest.
+> *\[Repealed\]*
 >
 > #### 168 Registration criteria for log traders
 >
-> (1) The criteria that an applicant must meet (to the satisfaction of the Secretary) in order to be registered as a log trader are as follows:
->
-> - (a) the person must be required by this Part to be a registered log trader; and
-> - (b) the person must be a fit and proper person to be a registered log trader; and
-> - (c) any other criteria set by regulations.
->
-> (2) In determining whether a person is a fit and proper person, the Secretary must take into account—
->
-> - (a) the matters set out in regulations; and
-> - (b) any other matters that the Secretary considers relevant.
+> *\[Repealed\]*
 >
 > #### 169 When person not required to be registered log trader
 >
-> (1) A person does not have to be a registered log trader if—
->
-> - (a) they are within a class of persons who are exempted by notice under section 193(1)(a) from the requirement to be a registered log trader; or
-> - (b) all their regulated activities fall within 1 or more of the activity exceptions.
->
-> (2) The **activity exceptions** are the following:
->
-> **Low-volume activity**
->
-> - (a) if they carried out an activity in the previous full financial year,—
->   - (i) their activity in that year involved less than the threshold volume of logs; and
->   - (ii) their activity in the current financial year does not in fact involve more than that threshold volume:
-> - (b) if they did not carry out the activity in the previous full financial year, their activity in the current financial year is reasonably expected by them not to, and does not in fact, involve more than the threshold volume of logs:
->
-> **Exempt activities**
->
-> - (c) the activity is the shipping or transporting of logs, or associated logistical activities:
-> - (d) the activity is within a class of transactions or transfers exempted under section 193(1)(b).
->
-> (3) To avoid doubt, a new trader who relies on the exception in subsection (2)(b) must register as soon as that subsection ceases to apply.
->
-> (4) In this section, **threshold volume** means—
->
-> - (a) 2,000 cubic metres per year, unless paragraph (b) applies; or
-> - (b) any volume specified by regulations.
+> *\[Repealed\]*
 >
 > ### Subpart 2 Obligations of registered log traders
 >
 > #### 170 Obligations of registered log trader
 >
-> (1) A registered log trader must—
->
-> - (a) adhere to the practice standards for log traders; and
-> - (b) adhere to any agreement—
->   - (i) that is entered into by the registered log trader or an organisation to which they belong; and
->   - (ii) that is identified by regulations as an applicable forestry industry agreement; and
-> - (c) keep records as required by regulations; and
-> - (d) notify the Secretary within 20 working days after the date of any significant change in circumstances; and
-> - (e) report to the Secretary as required by regulations; and
-> - (f) comply with any other obligations imposed by this Part or regulations.
->
-> (2) A registered log trader must continue to be a fit and proper person to be a registered log trader.
->
-> (3) In this section, **significant change of circumstances** includes—
->
-> - (a) any matter that may result in a registered log trader no longer complying with subsection (2); and
-> - (b) the death of the person in control of the registered log trader, bankruptcy, receivership, voluntary administration, or liquidation.
->
-> (4) If subsection (3)(b) applies, the person who assumes control of the registered log trader’s business must give the notice that is required by subsection (1)(d).
+> *\[Repealed\]*
 >
 > #### 171 Registered log trader must declare continuing compliance with obligations
 >
-> (1) A registered log trader must provide a declaration to the Secretary that they are continuing to comply with their obligations under section 170.
->
-> (2) The declaration must—
->
-> - (a) be made—
->   - (i) annually by the date specified in regulations; and
->   - (ii) at any other times as required by or under this Part; and
-> - (b) include any other information required by regulations; and
-> - (c) be made in the form approved by the Secretary; and
-> - (d) be accompanied by payment of any fee specified in regulations.
->
-> (3) The Secretary may grant a person an extension of up to 20 working days to make their declaration if the Secretary is satisfied that the person is, for reasons outside their control, unable to provide the declaration by the due date.
->
-> (4) The Secretary may require the person to provide any evidence that the Secretary requires to verify information given in a declaration.
+> *\[Repealed\]*
 >
 > ### Subpart 3 Application process to be registered log trader
 >
 > #### 172 Application to be registered log trader
 >
-> (1) An application to be a registered log trader must—
->
-> - (a) be made to the Secretary in the form approved by the Secretary; and
-> - (b) include the information specified by regulations; and
-> - (c) be accompanied by payment of any fee specified in regulations.
->
-> (2) A person must not provide false or misleading information in or with the application.
+> *\[Repealed\]*
 >
 > #### 173 Decision on application for registration
 >
-> (1) This section applies if the Secretary receives an application for registration made in accordance with section 172.
->
-> (2) If the Secretary is satisfied that the applicant meets the registration criteria in section 168, the Secretary must—
->
-> - (a) register the applicant; and
-> - (b) notify the applicant of the date from which the registration has effect.
->
-> (3) The Secretary—
->
-> - (a) may ask the applicant to provide any other information that the Secretary needs to decide whether the applicant meets the registration criteria; and
-> - (b) if the applicant does not provide the requested information within 6 months after being asked for it, may decline the application for that reason.
->
-> (4) If the Secretary declines the application, the Secretary must notify the applicant of—
->
-> - (a) the decision; and
-> - (b) the reasons for the decision; and
-> - (c) the right of review under section 201.
+> *\[Repealed\]*
 >
 > #### 174 Conditions of registration
 >
-> (1) The Secretary may, subject to subsection (2) and regulations,—
->
-> - (a) impose conditions on a person’s registration as a log trader; and
-> - (b) at any time, modify the conditions of registration.
->
-> (2) The Secretary may—
->
-> - (a) impose conditions if satisfied that the person has engaged in unsatisfactory conduct (*see* section 179(1)); and
-> - (b) impose conditions needed to enable the Secretary to monitor the person’s compliance with their obligations under this Part; and
-> - (c) impose only the conditions that the Secretary considers necessary or desirable for the purposes of this Part, and that are reasonable.
->
-> (3) If the Secretary decides to impose or modify a condition, the Secretary must give the person notice of—
->
-> - (a) the decision; and
-> - (b) the reasons for the decision; and
-> - (c) the right of review under section 201.
->
-> (4) A new or modified condition has effect on and from the date specified by the Secretary in the notice or, if no effective date is specified, the date of the notice.
->
-> (5) Regulations may impose restrictions on the conditions that may be imposed under this section or on how they may be imposed or modified.
+> *\[Repealed\]*
 >
 > ### Subpart 4 Suspension and revocation of log trader registration
 >
 > #### 175 Suspension of log trader’s registration
 >
-> The Secretary may suspend a log trader’s registration if the Secretary is satisfied that—
->
-> - (a) the person has engaged in misconduct in their capacity as a registered log trader; or
-> - (b) the person is no longer carrying out the activities of a registered log trader; or
-> - (c) the person has failed to meet their obligations to pay fees, charges, or levies imposed by regulations made under this Part, and the failure is more than minor or inconsequential.
+> *\[Repealed\]*
 >
 > #### 176 Process for suspension
 >
-> (1) Before suspending a log trader’s registration, the Secretary must—
->
-> - (a) give the person notice of the Secretary's intention to suspend registration, including reasons for the decision; and
-> - (b) invite the person to provide information to satisfy the Secretary that the decision is inappropriate; and
-> - (c) give the person reasonable opportunity to respond.
->
-> (2) After completing the steps in subsection (1), the Secretary must notify the person of the Secretary’s decision. The notice must—
->
-> - (a) include the reasons for the decision; and
-> - (b) in the case of a suspension, specify the dates of the period of suspension; and
-> - (c) inform the person of the right of review under section 201.
->
-> (3) A suspension takes effect on the date on which the person is given notice under subsection (2), or a later date if specified in that notice.
->
-> (4) The suspension ceases on the expiry of the period specified in the notice unless—
->
-> - (a) the person has exhausted their right of review in respect of the decision to suspend (after which the registration is revoked under section 178); or
-> - (b) the Secretary notifies the person that the suspension is lifted on an earlier date.
->
-> (5) The Secretary may lift the suspension on an earlier date than that specified in the notice if the Secretary is satisfied that the reasons for the suspension no longer apply.
+> *\[Repealed\]*
 >
 > #### 177 Effect of suspension
 >
-> As long as a log trader’s registration is suspended,—
->
-> - (a) they must be treated as not being a registered log trader under this Part; and
-> - (b) if they are registered for legal harvest in relation to a regulated activity for which they are also registered as a log trader, they must be treated as not being registered for legal harvest in relation to that activity.
+> *\[Repealed\]*
 >
 > #### 178 Revocation of log trader registration
 >
-> (1) The Secretary must revoke a log trader’s registration—
->
-> - (a) if registration is suspended under section 175 and the person has exhausted their right of review under section 201 in respect of the decision to suspend; or
-> - (b) at the request of the registered log trader.
->
-> (2) If a log trader’s registration is suspended, the Secretary may revoke their registration if the Secretary is satisfied that—
->
-> - (a) the person has failed within a reasonable time to take appropriate corrective action to remedy the deficiency or failure that resulted in the suspension; and
-> - (b) the person has not sought a review of the decision to suspend registration.
->
-> (3) The revocation has effect on the date on which it is notified to the registered log trader or on a later date specified by the Secretary and notified to the registered log trader.
+> *\[Repealed\]*
 >
 > ### Subpart 5 Complaints and dispute resolution
 >
 > #### 179 Meaning of unsatisfactory conduct and misconduct
 >
-> (1) A registered log trader engages in **unsatisfactory conduct** if their conduct—
->
-> - (a) falls short of the standard that a reasonable member of the public is entitled to expect from a reasonably competent registered log trader; or
-> - (b) contravenes the person’s obligations under this Part in a way that is more than minor or inconsequential; or
-> - (c) is incompetent or negligent; or
-> - (d) would reasonably be regarded by registered log traders of good standing as being unacceptable.
->
-> (2) A registered log trader engages in **misconduct** if—
->
-> - (a) they engage in conduct that would reasonably be regarded by registered log traders of good standing, or reasonable members of the public, as disgraceful; or
-> - (b) they wilfully or recklessly fail (whether by act or omission) to meet an obligation under this Part that is more than minor or inconsequential; or
-> - (c) they commit a serious offence, or are involved in a serious matter, that is specified by regulations.
+> *\[Repealed\]*
 >
 > #### 180 Complaints about unsatisfactory conduct or misconduct by registered log trader
 >
-> (1) Any person may complain to the Secretary, or the Secretary may initiate a complaint, that person has engaged in unsatisfactory conduct or misconduct in their capacity as a registered log trader.
->
-> (2) The complaint must be made and dealt with in accordance with regulations.
+> *\[Repealed\]*
 >
 > #### 181 Disputes about commercial matters
 >
-> (1) If there is a dispute between any of the following persons about a commercial matter, 1 or more of the parties to the dispute may refer it to dispute resolution:
->
-> - (a) any owner of forests or proposed forests:
-> - (b) any registered, or previously registered, log trader.
->
-> (2) The dispute must be referred and dealt with in accordance with regulations.
->
-> (3) If the parties to the dispute have not resolved the dispute by agreement after following that process, the parties may agree to refer the dispute to mediation or arbitration.
->
-> (4) If a dispute is referred to arbitration, the provisions of the Arbitration Act 1996 apply to the dispute.
->
-> (5) This section does not apply to a dispute that is subject to a dispute resolution process set out in a contract between the parties.
+> *\[Repealed\]*
 >
 > #### 182 Measures to address unsatisfactory conduct or misconduct by registered log trader
 >
-> (1) If the Secretary is satisfied that a person has, in their capacity as a registered log trader, engaged in unsatisfactory conduct, the Secretary may—
->
-> - (a) impose or modify a condition of the person’s registration under section 174(1) to enable the Secretary to monitor the person’s compliance with their obligations under this Part:
-> - (b) issue a notice to warn the person that the Secretary may consider a failure to address the unsatisfactory conduct as satisfying the test in section 179 for misconduct.
->
-> (2) If the Secretary is satisfied that a person has, in their capacity as a registered log trader, engaged in misconduct, the Secretary may—
->
-> - (a) suspend the person’s registration under section 175:
-> - (b) consider whether there are grounds to prosecute the person for an offence under section 184(1).
+> *\[Repealed\]*
 >
 > #### 183 Notice requiring registered log trader to address unsatisfactory conduct
 >
-> (1) This section applies if the Secretary is satisfied that—
->
-> - (a) a person has, in their capacity as a registered log trader, engaged in unsatisfactory conduct; and
-> - (b) the unsatisfactory conduct involves an error or omission on the part of the person.
->
-> (2) The Secretary may issue the person with a notice that requires the person—
->
-> - (a) to rectify, at their own expense, the error or omission; or
-> - (b) where it is not practicable to rectify the error or omission, to take steps to provide, at the person’s own expense, relief, in whole or in part, from the consequences of the error or omission.
->
-> (3) A notice under this section must include notice of the person’s right of review, under section 201, of the decision to issue the notice.
->
-> (4) A notice under this section may be enforced in all respects as if it were an order of the District Court on the filing of a sealed copy in that court.
+> *\[Repealed\]*
 >
 > ### Subpart 6 Offences
 >
 > #### 184 Offences relating to log traders
 >
-> (1) A person commits an offence if—
->
-> - (a) they fail to comply with section 167(1) (requirement for log traders to be registered); or
-> - (b) they fail to comply with section 167(3) (requirement not to falsely hold out that a person is registered or is not required to be registered); or
-> - (c) they fail to comply with section 170 (obligations of registered log trader); or
-> - (d) they fail to comply with section 172(2) (requirement not to provide false or misleading information in the application).
->
-> (2) It is a defence to a charge under subsection (1)(a), (b), or (c) if the defendant proves that—
->
-> - (a) the commission of the offence was due to—
->   - (i) the act or omission of another person; or
->   - (ii) an accident; or
->   - (iii) some other cause or circumstances outside the defendant’s control; and
-> - (b) the defendant took reasonable precautions and exercised due diligence to avoid the commission of the offence or offences of the same kind.
->
-> (3) However, the defence in subsection (2) is available only if—
->
-> - (a) the defendant notifies the prosecutor in writing, at least 15 working days before the hearing date, that they intend to rely on the defence; or
-> - (b) the court gives leave for the defendant to rely on the defence.
->
-> (4) It is a defence to a charge under subsection (1)(d) that the defendant—
->
-> - (a) did not know that the information they provided was false or misleading; and
-> - (b) exercised all reasonable care and due diligence to ensure that the information provided was not false or misleading.
->
-> (5) A person who commits an offence against subsection (1) is liable on conviction,—
->
-> - (a) if the person is an individual, to a fine not exceeding $40,000; and
-> - (b) in any other case, to a fine not exceeding $100,000.
+> *\[Repealed\]*
 >
 > ### Subpart 7 Register of log traders
 >
 > #### 185 Log trader register
 >
-> (1) The Secretary must ensure that a public register of log traders is kept and maintained.
->
-> (2) The purpose of the public register is—
->
-> - (a) to enable members of the public to know whether a person is a registered log trader; and
-> - (b) to enable members of the public to know how to contact a registered log trader; and
-> - (c) to assist with the enforcement of the provisions of this Part.
->
-> (3) The register must include, in relation to each registered log trader,—
->
-> - (a) the person’s trading name and contact details; and
-> - (b) the date on which the person became registered; and
-> - (c) details (including dates) of any suspension or revocation of registration; and
-> - (d) the name or designation of the person who is responsible for the day-to-day management of the business; and
-> - (e) any other information required by regulations.
->
-> (4) The Secretary must determine the form in which the log trader register is to be kept.
+> *\[Repealed\]*
 >
 > #### 186 Register must be available to public
 >
-> The Secretary must—
->
-> - (a) make the register of log traders available for public inspection at all reasonable times, free of charge, by publishing it on an Internet site maintained by, or on behalf of, the Secretary; and
-> - (b) supply a copy of information contained in the register to anyone who requests it, at no more than a reasonable cost.
+> *\[Repealed\]*
 >
 > #### 187 Person may apply to have certain information withheld from register
 >
-> (1) A person whose physical address is entered on the register may apply to the Secretary to withhold that information or any information (**withheld information**) specified in regulations on the grounds that—
->
-> - (a) its disclosure would be prejudicial to their personal safety or their family's; or
-> - (b) they want to preserve their privacy.
->
-> (2) The Secretary must ensure that the withheld information is not available for inspection or disclosure, if satisfied that—
->
-> - (a) the grounds relating to personal safety apply; or
-> - (b) the grounds relating to privacy apply.
->
-> (3) Despite subsection (2), the Secretary may provide the withheld information to another person if—
->
-> - (a) the Secretary is satisfied that the other person needs the withheld information to exercise a legal right, or satisfy a legal obligation, in relation to the first person (for example, to serve notice on them); and
-> - (b) before providing the withheld information, the Secretary gives notice to the first person specifying—
->   - (i) the name of the person to whom it will be provided; and
->   - (ii) the date on which it will be provided.
+> *\[Repealed\]*
 >
 > #### 188 Person must notify Secretary of changes to their information on register
 >
-> (1) A person whose details are entered on the log trader register must notify the Secretary of any change in those details.
->
-> (2) The person must notify the Secretary in writing within 20 working days after the date on which the change occurs.
+> *\[Repealed\]*
 >
 > ### Subpart 8 Powers and functions of Secretary
 >
 > #### 189 Secretary’s functions
 >
-> The functions of the Secretary under this Part are the following:
->
-> - (a) to establish and maintain a registration system for log traders:
-> - (b) to promote to persons in the forestry supply chain—
->   - (i) awareness of the registration for log traders; and
->   - (ii) the benefits of using registered log traders:
-> - (c) to monitor, and take action to ensure, the compliance of registered log traders and other persons with their obligations under this Part:
-> - (d) to establish and maintain a public register of persons registered as log traders:
-> - (e) to develop, maintain, and promote to registered log traders the practice standards for log traders:
-> - (f) to establish a process for resolving complaints and disputes relating to registered log traders.
+> *\[Repealed\]*
 >
 > #### 190 Secretary's power to obtain information
 >
-> (1) The Secretary may, by notice to any person or class of person who has obligations under this Part, require that person—
->
-> - (a) to provide the Secretary with the information or class of information specified in the notice; and
-> - (b) to provide the information within a specified time frame or at regular intervals specified in the notice.
->
-> (2) Before issuing a notice, the Secretary must be satisfied that the information is required to—
->
-> - (a) verify whether the person is complying with their obligations under this Part; or
-> - (b) gather statistical information for understanding the forestry supply chain.
->
-> (3) The person must provide the information—
->
-> - (a) in a form specified by the Secretary; and
-> - (b) within a reasonable time.
->
-> (4) The Secretary may use the information only for purposes related to those specified in subsection (2).
->
-> (5) *See* section 9 of the Official Information Act 1982 for reasons for the Secretary to withhold any official information that they hold (including where making the information available would disclose a trade secret or be likely to unreasonably prejudice a person’s commercial position).
+> *\[Repealed\]*
 >
 > ### Subpart 9 Secondary legislation
 >
 > #### 191 Requirements before making regulations
 >
-> (1) The Minister must not recommend that regulations be made under this Part unless the Minister is satisfied—
->
-> - (a) that the regulations are necessary or desirable for 1 or more of the purposes of this Part; and
-> - (b) for regulations relating to cost recovery, that the requirements of the following sections have been met (to the extent appropriate in the circumstances):
->   - (i) section 207 (principles of cost recovery):
->   - (ii) section 208 (requirement for consultation):
->   - (iii) section 210 (cost recovery to relate generally to financial year); and
-> - (c) for other regulations, that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in section 5 of the Employment Relations Act 2000).
->
-> (2) Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
->
-> (3) A failure to consult does not affect the validity of any regulations made for the purposes of this Part.
+> *\[Repealed\]*
 >
 > #### 192 Regulations: registration
 >
-> (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
->
-> - (a) specify a volume of logs for the purpose of the definition of threshold volume in section 169(4):
-> - (b) specify further criteria for registration as a log trader:
-> - (c) specify matters the Secretary must take into account in determining whether a person is a fit and proper person to be a registered log trader:
-> - (d) specify offences or matters that are serious for the purposes of section 179(2)(c) (relating to misconduct):
-> - (e) require log traders to keep records on specified matters and to keep those records in a specified manner for a specified period:
-> - (f) require log traders to report to the Secretary on a regular basis, to enable the Secretary to monitor log traders’ compliance with their obligations under this Part:
-> - (g) specify when reports referred to in paragraph (f) must be made and what information they must contain:
-> - (h) impose further obligations on log traders (which may relate to ongoing training to be undertaken):
-> - (i) specify the information that must be included in an application for registration as a log trader:
-> - (j) specify information that must be kept on the register of log traders.
->
-> (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 193 Minister may exempt from registration requirements
 >
-> (1) The Minister may, by notice made on the recommendation of the Secretary,—
->
-> - (a) exempt any class of persons from the requirement to be registered as a log trader; and
-> - (b) exempt any class of transactions or transfers for the purpose of section 169(2)(d)(ii) (exempt activities); and
-> - (c) set terms and conditions for any exemption granted under this section.
->
-> (2) Before granting an exemption, the Minister must obtain and consider advice from the Secretary as to whether the exemption should—
->
-> - (a) be granted for a specified period of no more than 5 years; or
-> - (b) be granted for an indefinite period but kept under review.
->
-> (3) The breach of a term or condition of an exemption granted under this section is a breach of the provision to which the exemption relates (unless the terms of the exemption otherwise provide).
->
-> (4) A notice under this section must include a statement of the Minister’s reasons for granting the exemption.
->
-> (5) A notice under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 194 Power to make regulations generally
 >
-> (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
->
-> - (a) specify any matter that this Part indicates is to be specified by regulations:
-> - (b) provide for anything this Part requires or permits to be provided for by regulations:
-> - (c) provide for anything incidental that is necessary for carrying out, or giving full effect to, this Part.
->
-> (2) Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 195 Regulations may establish resolution process for complaints
 >
-> (1) Regulations may establish a resolution process for complaints that a log trader (including one whose registration is suspended or revoked) has engaged in unsatisfactory conduct or misconduct.
->
-> (2) Without limiting subsection (1), regulations may do any of the following:
->
-> - (a) establish a complaints panel and its procedures:
-> - (b) require the Secretary to forward any complaint to the panel:
-> - (c) authorise the panel to require log traders to provide information relating to a complaint:
-> - (d) require the panel to publish its findings:
-> - (e) if the panel finds that a log trader has, or may have, engaged in unsatisfactory conduct or misconduct, require the panel to—
->   - (i) notify the Secretary of that finding; and
->   - (ii) recommend that the Secretary consider whether to take 1 or more of the actions specified in section 182.
->
-> (3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 196 Disputes resolution process for commercial matters
 >
-> (1) For the purpose of section 181, regulations may—
->
-> - (a) establish a process to deal with disputes referred to it by parties under that section; and
-> - (b) provide for the manner in which disputes are referred.
->
-> (2) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 197 Regulations may set fees and charges
 >
-> (1) Regulations may do any of the following:
->
-> - (a) set the amounts of fees and charges for the purposes of this Part:
-> - (b) set the method by which the amount of any fee or charge is to be calculated:
-> - (c) provide for exemptions from, or waivers or refunds of, a fee or charge, in whole or in part, in any class of case:
-> - (d) authorise the Secretary to grant an exemption, waiver, or refund in any particular case or class of case.
->
-> (2) Regulations may set fees and charges that—
->
-> - (a) differ, depending on whether a special or an urgent service is provided:
-> - (b) include more than 1 level of fee or charge for the same service provided in different ways or provided in, or in respect of, different places:
-> - (c) differ for otherwise similar services provided in different ways:
-> - (d) differ, depending on the amount of service required or the components of the service required for the particular person.
->
-> (3) If regulations prescribe a formula for determining a fee or charge, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Secretary.
->
-> (4) The amount or amounts referred to in subsection (3) must be notified by the Secretary on an Internet site maintained by or on behalf of the Ministry.
->
-> (5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 198 Regulations may impose levies
 >
-> (1) Regulations may do any of the following:
->
-> - (a) impose a levy payable to the Secretary for the purpose of wholly or partially funding the services provided and functions performed by the Secretary:
-> - (b) provide for exemptions from, or waivers or refunds of, a levy, in whole or in part, in any class of case:
-> - (c) authorise the Secretary to grant an exemption, waiver, or refund in any particular case or class of case.
->
-> (2) Regulations made for a purpose described in subsection (1) must specify—
->
-> - (a) the persons primarily responsible for paying the levy; and
-> - (b) the basis on which the amount of levy is to be calculated or ascertained; and
-> - (c) the persons (if any) to be exempt from paying the levy; and
-> - (d) the persons responsible for collecting the levy from those primarily responsible for paying it; and
-> - (e) the maximum rate of levy; and
-> - (f) how the actual rate of the levy is to be set; and
-> - (g) how the rates of the levy and variation of rates are to be notified; and
-> - (h) whether the persons collecting the levy are entitled to recover the costs of levy collection and the estimated amount of those costs.
->
-> (3) Regulations made for a purpose described in subsection (1) may provide for any of the following:
->
-> - (a) the making of returns to the Secretary for the purpose of enabling or assisting the determination of amounts of levy payable:
-> - (b) the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
-> - (c) the payment of an additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all:
-> - (d) the holding of funds, from which payments of levy are to be made, on trust in separate accounts.
->
-> (4) Regulations made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
->
-> (5) If regulations made under subsection (1)(c) authorise the Secretary to grant an exemption, waiver, or refund,—
->
-> - (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
-> - (b) the regulations must contain a statement to that effect.
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > #### 199 Requirements before making rules
 >
-> (1) The Secretary must not recommend that rules be made under this subpart unless satisfied—
->
-> - (a) that the rules are necessary or desirable for the purposes of this Part; and
-> - (b) that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in section 5 of the Employment Relations Act 2000).
->
-> (2) Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
->
-> (3) A failure to consult does not affect the validity of any rules made for the purposes of this Part.
+> *\[Repealed\]*
 >
 > #### 200 Rules: practice standards for log traders
 >
-> (1) The Secretary may make rules that set practice standards for log traders.
->
-> (2) The rules may set standards for any matter relating to forestry operations and forestry services including the following:
->
-> - (a) valuation; and
-> - (b) emissions trading; and
-> - (c) sale and purchase agreements for domestic transactions or exports; and
-> - (d) other sale and purchase requirements.
->
-> (3) However, the rules must not impose any condition or requirement that is properly a matter for commercial agreement between parties.
->
-> (4) Rules made under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
->
-> **Example**
->
-> |  |  |  |
-> | --- | --- | --- |
-> | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-> | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-> | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-> | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-> | *This note is not part of the Act.* |  |  |
+> *\[Repealed\]*
 >
 > ### Subpart 10 Review and appeal
 >
 > #### 201 Right of review of certain decisions
 >
-> (1) A person to whom any of the following decisions apply may seek a review of the decision:
->
-> - (a) a decision to decline an application to be a registered log trader (*see* section 173):
-> - (b) a decision to impose or modify a condition of registration (*see* section 174):
-> - (c) a decision to suspend a person’s registration as a log trader (*see* section 175):
-> - (d) a decision to issue a notice requiring a registered log trader to—
->   - (i) rectify an error or omission (*see* section 183(2)(a)); or
->   - (ii) take steps to provide relief from the consequences of the error or omission (*see* section 183(2)(b)).
->
-> (2) An application for review of the decision must—
->
-> - (a) be made to the Secretary, in writing, within 30 days after the date on which the decision was notified to the applicant; and
-> - (b) state the grounds on which it is believed that the decision was inappropriate.
->
-> (3) The decision sought to be reviewed remains valid unless and until altered by the Secretary.
+> *\[Repealed\]*
 >
 > #### 202 Who reviews decision
 >
-> (1) The reviewer of a decision referred to in section 201(1) must be,—
->
-> - (a) for a decision made by the Secretary, a person appointed by the Minister under subsection (2); and
-> - (b) for a decision made by a person who is acting under the delegated authority of the Secretary,—
->   - (i) a person who was not involved in making the decision and who is designated by the Secretary; or
->   - (ii) the Secretary.
->
-> (2) The Minister may appoint a person for the purpose of subsection (1)(a) on any terms and conditions that the Minister considers appropriate (including conditions as to the payment of fees).
+> *\[Repealed\]*
 >
 > #### 203 How review is conducted
 >
-> (1) If the Secretary receives an application for review under section 201, the Secretary must ensure that the application is forwarded to the appropriate reviewer (*see* section 202).
->
-> (2) The reviewer must review the matter—
->
-> - (a) within 60 days after receiving the application; or
-> - (b) within an extended period not exceeding a further 30 days that the reviewer notifies to the applicant in writing before the end of the 60 days.
->
-> (3) For the purposes of a review,—
->
-> - (a) the reviewer may require the applicant to supply, within the time specified by the reviewer, information additional to that contained in the application for review; and
-> - (b) the time taken to supply the additional information (or allowed for its supply, if the information is not in fact supplied) is not to be counted for the purposes of the time limits specified in subsection (2).
->
-> (4) The reviewer must, as soon as practicable after completing the review, notify the applicant in writing of—
->
-> - (a) the decision on the review; and
-> - (b) the reasons for the decision; and
-> - (c) the right of appeal under section 204.
->
-> (5) A decision by the reviewer under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
+> *\[Repealed\]*
 >
 > #### 204 Appeals
 >
-> (1) A person to whom a decision of the reviewer under section 203 applies may appeal to the High Court against the decision.
+> *\[Repealed\]*
 >
-> (2) At any time before the final determination of an appeal, the High Court may make an interim order that an appellant is to be treated as if they were a registered log trader until the end of the day on which the High Court finally determines the appeal.
+> ## Part 6 Provisions that apply to Part 5
 >
-> (3) An interim order may be subject to any conditions that the High Court thinks fit.
+> #### 165 This Part applies to Part 5
 >
-> (4) A party may appeal to the Court of Appeal against a decision of the High Court under this section on a question of law only.
->
-> (5) An appeal under this section must be brought—
->
-> - (a) in accordance with the rules of court; and
-> - (b) within 20 working days after the day on which notice of the relevant decision is given to the appellant.
->
-> (6) However, the relevant court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
->
-> (7) Nothing in this section affects the right of any person to apply for judicial review.
->
-> ## Part 7 Provisions that apply to Parts 2A, 5, and 6
->
-> #### 205 Part applies to specified Parts
->
-> (1) This Part applies to the following Parts:
->
-> - (a) Part 2A (regulation of forestry advisers):
-> - (b) Part 5 (legal harvest assurance):
-> - (c) Part 6 (log traders).
->
-> (2) In this Part, **specified Part** means a Part specified in subsection (1).
+> This Part applies to Part 5.
 >
 > ### Subpart 1 Cost recovery
 >
-> #### 206 Obligation to recover costs
+> #### 166 Obligation to recover costs
 >
-> (1) This section applies to the direct and indirect costs of administering a specified Part.
+> (1) This section applies to the direct and indirect costs of administering Part 5.
 >
 > (2) The Minister must take all reasonable steps to ensure that the costs are recovered, whether by way of fees, levies, or otherwise.
 >
 > (3) The obligation to recover costs does not apply to costs that are provided for by money appropriated by Parliament for the purpose.
 >
-> #### 207 Principles of cost recovery
+> #### 167 Principles of cost recovery
 >
 > (1) In determining the most appropriate method of cost recovery to use, the Minister must have regard, as far as is reasonably practicable, to the following criteria:
 >
@@ -3116,13 +2559,13 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >   - (i) is determined by calculations that involve an averaging of costs or potential costs:
 >   - (ii) takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but that are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
 >
-> #### 208 Requirement for consultation
+> #### 168 Requirement for consultation
 >
 > (1) Costs must not be recovered unless there has been consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua and forestry industry bodies.
 >
 > (2) Consultation is not required in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the scope of any general consultation.
 >
-> #### 209 Methods of cost recovery
+> #### 169 Methods of cost recovery
 >
 > The methods by which costs may be recovered are as follows:
 >
@@ -3134,11 +2577,11 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > - (f) levies:
 > - (g) any combination of the above.
 >
-> #### 210 Cost recovery to relate generally to financial year
+> #### 170 Cost recovery to relate generally to financial year
 >
 > (1) This section applies to regulations—
 >
-> - (a) that are made under a specified Part; and
+> - (a) that are made under Part 5; and
 > - (b) that set a fee, charge, or levy that applies in any financial year.
 >
 > (2) Regulations—
@@ -3157,9 +2600,9 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (5) Recovery may be made in any financial year of any shortfall in cost recovery for any of the preceding 4 financial years, and allowance may be made for any over-recovery of costs in those financial years (including any estimated shortfall or over-recovery for the immediately preceding financial year).
 >
-> #### 211 Minister may review levels and methods of cost recovery
+> #### 171 Minister may review levels and methods of cost recovery
 >
-> (1) The Minister may, from time to time, review the levels and methods of cost recovery in relation to a specified Part.
+> (1) The Minister may, from time to time, review the levels and methods of cost recovery in relation to Part 5.
 >
 > (2) A review may—
 >
@@ -3168,11 +2611,11 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (3) To avoid doubt, all areas of cost recovery need not be reviewed at the same time, nor is there any time limit on the making of regulations to implement the results of a review.
 >
-> #### 212 Trust accounts required to be kept by persons collecting levies
+> #### 172 Trust accounts required to be kept by persons collecting levies
 >
 > (1) This section applies if—
 >
-> - (a) regulations are made under a specified Part; and
+> - (a) regulations are made under Part 5; and
 > - (b) regulations require the operation of a trust account for any levy money by the person responsible for collecting the levy.
 >
 > (2) Any amount held on trust that is due to be paid to the Secretary by the levy collector—
@@ -3184,16 +2627,16 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (4) Subsection (3) does not affect any obligation or liability under this Part of any other person who has become responsible for collecting the levy.
 >
-> #### 213 Fees, levies, and charges payable are debt due to the Crown
+> #### 173 Fees, levies, and charges payable are debt due to the Crown
 >
-> A fee, levy, or charge that has become payable under a specified Part is a debt due to the Crown that is recoverable by the Secretary in any court of competent jurisdiction.
+> A fee, levy, or charge that has become payable under Part 5 is a debt due to the Crown that is recoverable by the Secretary in any court of competent jurisdiction.
 >
-> #### 214 Services may be withdrawn until debt paid
+> #### 174 Services may be withdrawn until debt paid
 >
-> (1) If a person fails to pay by the due date any fee, levy, or charge payable under a specified Part, the person to whom the fee, levy, or charge is payable (the **collector**) may—
+> (1) If a person fails to pay by the due date any fee, levy, or charge payable under Part 5, the person to whom the fee, levy, or charge is payable (the **collector**) may—
 >
 > - (a) withdraw, or refuse to provide the person with, a service of the kind to which the debt relates; or
-> - (b) refuse to perform a function under the specified Part in respect of the person in default.
+> - (b) refuse to perform a function under Part 5 in respect of the person in default.
 >
 > (2) The collector—
 >
@@ -3206,9 +2649,9 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > - (b) the debt or part concerned is not payable; or
 > - (c) some lesser amount is payable, and the amount is paid.
 >
-> #### 215 Obligation to pay fee, charge, levy, or penalty not suspended by dispute
+> #### 175 Obligation to pay fee, charge, levy, or penalty not suspended by dispute
 >
-> (1) This section applies if there is a dispute between a person and the Secretary regarding the person’s liability to pay any amount of a fee, charge, levy, or penalty under a specified Part.
+> (1) This section applies if there is a dispute between a person and the Secretary regarding the person’s liability to pay any amount of a fee, charge, levy, or penalty under Part 5.
 >
 > (2) The following are not suspended by the dispute:
 >
@@ -3217,7 +2660,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > ### Subpart 2 Infringement offences
 >
-> #### 216 Interpretation
+> #### 176 Interpretation
 >
 > In this subpart,—
 >
@@ -3225,32 +2668,31 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > **infringement offence** means an offence—
 >
-> - (a) against a provision of the regulations or any of—
->   - (i) section 63ZK(1)(a) to (h); or
->   - (ii) section 147(1)(a) to (l); or
->   - (iii) section 184(1)(a) to (d); and
+> - (a) against—
+>   - (i) a provision of the regulations; or
+>   - (ii) any of section 147(1)(a) to (l); and
 > - (b) that regulations specify as being an infringement offence.
 >
-> #### 217 Infringement offences
+> #### 177 Infringement offences
 >
 > (1) A person who is alleged to have committed an infringement offence may—
 >
 > - (a) be proceeded against by the filing of a charging document under section 14 of the Criminal Procedure Act 2011; or
-> - (b) be issued with an infringement notice under section 219.
+> - (b) be issued with an infringement notice under section 179.
 >
 > (2) Proceedings commenced in the way described in subsection (1)(a) do not require the leave of a District Court Judge or Registrar under section 21(1)(a) of the Summary Proceedings Act 1957.
 >
 > (3) *See* section 21 of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
 >
-> #### 218 Who may issue infringement notices
+> #### 178 Who may issue infringement notices
 >
 > Any officer may issue infringement notices under this subpart.
 >
-> #### 219 When infringement notice may be issued
+> #### 179 When infringement notice may be issued
 >
 > An officer may issue an infringement notice to a person if they believe on reasonable grounds that the person is committing, or has committed, an infringement offence.
 >
-> #### 220 Revocation of infringement notice before payment made
+> #### 180 Revocation of infringement notice before payment made
 >
 > (1) An officer may revoke an infringement notice before—
 >
@@ -3259,9 +2701,9 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 >
 > (2) The officer must take reasonable steps to ensure that the person to whom the notice was issued is made aware that the notice is revoked.
 >
-> (3) The revocation of an infringement notice before the infringement fee is paid is not a bar to any further action as described in section 217(1)(a) or (b) against the person to whom the notice was issued in respect of the same matter.
+> (3) The revocation of an infringement notice before the infringement fee is paid is not a bar to any further action as described in section 177(1)(a) or (b) against the person to whom the notice was issued in respect of the same matter.
 >
-> #### 221 What infringement notice must contain
+> #### 181 What infringement notice must contain
 >
 > An infringement notice must be in the form prescribed in regulations and must contain the following particulars:
 >
@@ -3275,7 +2717,7 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > - (h) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing:
 > - (i) any other matters specified in regulations.
 >
-> #### 222 How infringement notice may be served
+> #### 182 How infringement notice may be served
 >
 > (1) An infringement notice may be served on the person who the officer believes is committing or has committed the infringement offence by—
 >
@@ -3290,25 +2732,46 @@ After [Part 4](../1949/19-forests-act-1949.md#DLM257163), insert:
 > - (a) an infringement notice (or a copy of it) sent by prepaid post to a person under subsection (1) is to be treated as having been served on that person on the fifth working day after the date on which it was posted; and
 > - (b) an infringement notice sent to a valid electronic address is to be treated as having been served at the time the electronic communication first entered an information system that is outside the control of the Secretary.
 >
-> #### 223 Payment of infringement fees
+> #### 183 Payment of infringement fees
 >
 > All infringement fees paid for infringement offences must be paid into a Crown Bank Account.
 >
-> #### 224 Reminder notices
+> #### 184 Reminder notices
 >
 > A reminder notice must be in the form specified in regulations and must include the same particulars, or substantially the same particulars, as the infringement notice.
 
-2024-05-19
+2027-08-01
 
 [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
 
-refer to section 2(2)(a) and (b): provisions as stated comes into force 12 months after this Act comes into force. Subpart 10 of Part 5 excepts for sections 139, 140 and 141 and subpart 2 of Part 7
+Everything in this section comes into force except provisions listed in section 2(2)
 
-2026-05-19
+2028-08-01
 
 [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
 
-refer to section 2(2). Those provisions which are not stated in 2(2)(a) and (b) in regards to section 49 come into force on 19 May 2026.
+refer to section 2(2). Those provisions which are not stated in 2(2)(a) and (b) in regards to section 49 come into force on 1 August 2028.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 30 June 2024, by [section 15(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(3)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(4)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(5)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(6)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(7)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(8)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(9)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(10)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(11)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(12)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(13)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(14)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(15)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 49: amended, on 30 June 2024, by [section 15(16)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963736) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
 
 <a id="LMS421443"></a>
 
@@ -3329,27 +2792,33 @@ In [Schedule 1AA](../1949/19-forests-act-1949.md#LMS727921),—
 
 Amend the enactments specified in [Schedule 2](#LMS563194) as set out in that schedule.
 
-2026-05-19
+2027-08-01
 
 [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)
 
-2026-05-19
+2027-08-01
 
 [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500)
 
-2026-05-19
+2027-08-01
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
 <a id="LMS421461"></a>
 
-## Schedule 1 New Part 2 inserted into Schedule 1AA
+## Schedule 1 New Part 4 inserted into Schedule 1AA
 
 [s 50](#LMS421443)
 
-> ## Part 2 Provisions relating to Forests (Legal Harvest Assurance) Amendment Act 2023
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 30 June 2024, by [section 16(1)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963738) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+> ## Part 4 Provisions relating to Forests (Legal Harvest Assurance) Amendment Act 2023
 >
-> #### 4 Interpretation
+> #### 11 Interpretation
 >
 > In this Part,—
 >
@@ -3357,7 +2826,7 @@ Amend the enactments specified in [Schedule 2](#LMS563194) as set out in that sc
 >
 > **commencement date** means the date on which this Part commenced.
 >
-> #### 5 How Part 5 applies to regulated timber under pre-existing arrangements
+> #### 12 How Part 5 applies to regulated timber under pre-existing arrangements
 >
 > (1) Part 5—
 >
@@ -3368,7 +2837,15 @@ Amend the enactments specified in [Schedule 2](#LMS563194) as set out in that sc
 >
 > #### 6 Continuation of exemption notices made under section 63ZZN
 >
-> An exemption notice made by the Secretary under section 63ZZN before the commencement date must be treated as if it were a notice made under section 193.
+> *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 30 June 2024, by [section 16(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963738) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Schedule 1: amended, on 30 June 2024, by [section 16(3)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963738) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Schedule 1: amended, on 30 June 2024, by [section 16(4)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963738) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
 
 <a id="LMS563194"></a>
 
@@ -3404,22 +2881,30 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), af
 
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after paragraph (ga), insert:
 
-> - (gb) section 219 of the Forests Act 1949; or
+> - (gb) section 179 of the Forests Act 1949; or
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2022-05-18 Introduction (Bill 118–1)
+- Schedule 2: amended, on 30 June 2024, by [section 17](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963740) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
-2022-06-21 First reading and referral to Primary Production Committee
+</details>
 
-2022-12-14 Reported from Primary Production Committee (Bill 118–2)
+**Notes**
 
-2023-03-09 Second reading
+### 1 General
 
-2023-05-02 Committee of the whole House (Bill 118–3)
+This is a consolidation of the Forests (Legal Harvest Assurance) Amendment Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-05-17 Third reading
+### 2 Legal status
 
-2023-05-19 Royal assent
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-This Act is administered by the Ministry for Primary Industries.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): Part 2 [subpart 1](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963741)
