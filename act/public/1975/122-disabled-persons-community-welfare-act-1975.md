@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Disabled Persons Community Welfare Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/122/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/122/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 June 2024
 
 **Assent:** 10 October 1975
 
@@ -86,8 +86,6 @@ In this Act, unless the context otherwise requires,—
 
 **lease** includes a licence; and **lessee** has a corresponding meaning
 
-**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
-
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
@@ -133,7 +131,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **home** paragraph (b): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 **hospital board specialist**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 **local authority**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2 **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **Minister**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **New Zealand Health Plan**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
@@ -197,13 +195,14 @@ Without limiting in any way the functions and powers conferred on the Minister o
 - (b) to promote schemes providing for the assessment, work experience, training, sheltered employment, and other suitable activities of disabled persons:
 - (c) to promote the general well-being, recreational opportunities, and welfare in the community of disabled persons by assisting individuals, families, and sections of the community to overcome social problems associated with physical or mental handicap:
 - (d) to assist voluntary or charitable organisations engaged in the provision of services and facilities for the welfare in the community of disabled persons:
-- (e) to foster close working relationships, and (as appropriate) consult, with government departments, Health New Zealand, the Māori Health Authority, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
+- (e) to foster close working relationships, and (as appropriate) consult, with government departments, Health New Zealand, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
 - (f) to co-operate with the Accident Compensation Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) in so far as its responsibilities relate to the promotion of the rehabilitation of persons who suffer personal injury for which they have cover under that Act:
 - (g) to promote the co-ordination of services and facilities within the community designed to advance the welfare of disabled persons:
 - (h) to encourage and stimulate public interest in the provision of services and facilities for the welfare in the community of disabled persons.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(e): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4(e): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4(e): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 4(f): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
@@ -651,7 +650,7 @@ An application for a review may be made by—
 - (c) the date on which the Minister of Health—
   - (i) enters into an agreement with a service provider to provide residential care services to the person; or
   - (ii) enters into an agreement in renewal of or substitution for a previous agreement, being a renewed or substituted agreement that contains a change in the residential care services to be provided to the person; or
-- (d) the date on which Health New Zealand or the Māori Health Authority—
+- (d) the date on which Health New Zealand—
   - (i) enters into a service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022 with a service provider to provide residential care services to the person; or
   - (ii) enters into a service agreement or into an arrangement of that kind in renewal of or substitution for a previous service agreement or arrangement, being a renewed or substituted agreement or arrangement that contains a change in the residential care services to be provided to the person.
 
@@ -662,6 +661,7 @@ An application for a review may be made by—
 - Section 25C: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 25C(3)(c)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 25C(3)(c)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25C(3)(d): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 25C(3)(d): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 25C(3)(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -969,6 +969,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
