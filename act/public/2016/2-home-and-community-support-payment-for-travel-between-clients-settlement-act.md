@@ -9,9 +9,9 @@ assent: "2016-02-24"
 
 # Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 June 2024
 
 **Assent:** 24 February 2016
 
@@ -138,13 +138,11 @@ In this Act, unless the context otherwise requires,—
 **home and community-based support services**—
 
 - (a) means—
-  - (i) services funded by the Ministry of Health, Health New Zealand, or the Māori Health Authority that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
+  - (i) services funded by the Ministry of Health or Health New Zealand that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
   - (ii) services funded by ACC that are performed in a client’s home for the purposes of supporting the client's rehabilitation from an injury covered by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) and to achieve and sustain the client’s maximum level of participation in everyday life; but
 - (b) does not include—
   - (i) services that are performed for the purpose of preparing an intellectually disabled client to live independently in the community; or
   - (ii) services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health or another agency to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
-
-**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **maximum travel distance** has the meaning given in [section 5(1)](#DLM6600956)
 
@@ -166,9 +164,10 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **home and community-based support services** paragraph (a)(i): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 **home and community-based support services** paragraph (a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4 **home and community-based support services** paragraph (b)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 4 **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -977,6 +976,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
