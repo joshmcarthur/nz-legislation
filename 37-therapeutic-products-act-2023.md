@@ -9,11 +9,19 @@ assent: "2023-07-26"
 
 # Therapeutic Products Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/37/en/2023-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/37-therapeutic-products-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/37-therapeutic-products-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/37/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2024
 
 **Assent:** 26 July 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -5166,13 +5174,19 @@ A person who has been served with a prohibited product order by the Regulator mu
 - (c) a person who is allowed under this Act to supply by non-wholesale supply, prescribe, or administer, in the course of a business or undertaking, a medicine to which the statement relates:
 - (d) the chief executive of the Ministry:
 - (e) the chief executive of Health New Zealand:
-- (f) the chief executive of the Māori Health Authority:
+- (f) *\[Repealed\]*
 - (g) a certified provider of health care services of any kind (*see* [section 26](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120559) of the Health and Disability Services (Safety) Act 2001):
 - (h) the manager of a treatment centre (as defined in [section 4](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609066) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017):
 - (i) a prison manager (as defined in [section 3](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):
 - (j) the Commissioner of Police:
 - (k) a practitioner regulatory body:
 - (l) the Health and Disability Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 232(9)(f): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### All regulatory orders
 
@@ -10211,18 +10225,22 @@ After [section 89A(a)(viii)](../2005/126-veterinarians-act-2005.md#DLM4999716), 
 
 > - (ix) the Therapeutic Products Act 2023; or
 
-**Legislative history**
+**Notes**
 
-2022-11-30 Introduction (Bill 204–1)
+### 1 General
 
-2022-12-14 First reading and referral to Health Committee
+This is a consolidation of the Therapeutic Products Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2023-06-13 Reported from Health Committee (Bill 204–2)
+### 2 Legal status
 
-2023-06-28 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-07-18 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-07-26 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Health.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
