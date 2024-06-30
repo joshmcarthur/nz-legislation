@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 6 August 2020
 
@@ -2840,22 +2840,10 @@ The Treasury
 |  |  | New Zealand Police |  |
 |  |  | Oranga Tamariki—Ministry for Children |  |
 |  |  | Public Service Commission |  |
-| Spatial Planning Board |  | Department of Conservation | Ministry for the Environment |
-|  | Department of Internal Affairs |  |  |
-|  |  | Ministry for Culture and Heritage |  |
-|  |  | Ministry for Primary Industries |  |
-|  |  | Ministry for the Environment |  |
-|  |  | Ministry of Business, Innovation, and Employment |  |
-|  |  | Ministry of Education |  |
-|  |  | Ministry of Health |  |
-|  |  | Ministry of Housing and Urban Development |  |
-|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |
-|  |  | Ministry of Transport |  |
-|  |  | Office for Māori Crown Relations—Te Arawhiti |  |
-|  |  | The Treasury |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951533) of the Public Service (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/62).
 - Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 - Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
 - Schedule 2 Part 3: amended, on 28 September 2023, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md#LMS880684) of the Public Service (Digital Executive Board) Order 2023 (SL 2023/211).
@@ -4139,6 +4127,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Spatial Planning Board Disestablishment) Order 2024](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951527) (SL 2024/62)
 
 [Public Service (Ministry for Regulation) Order 2024](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936793) (SL 2024/5)
 
