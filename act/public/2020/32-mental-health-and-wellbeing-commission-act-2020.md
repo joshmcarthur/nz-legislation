@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Mental Health and Wellbeing Commission Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2022-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2022
+**Version as at:** 30 June 2024
 
 **Assent:** 30 June 2020
 
@@ -256,8 +256,8 @@ The Commission has the power to—
 - (b) a departmental agency named in [Part 2](40-public-service-act-2020.md#LMS220528) of Schedule 2 of the Public Service Act 2020:
 - (c) a statutory entity named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (d) the New Zealand Defence Force:
-- (e) the New Zealand Police:
-- (f) the Māori Health Authority.
+- (e) the New Zealand Police.
+- (f) *\[Repealed\]*
 
 2019 No 51 [s 23](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS169795)
 
@@ -265,7 +265,7 @@ The Commission has the power to—
 
 - Section 14(6)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 14(6)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 14(6)(f): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 14(6)(f): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -452,9 +452,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+Data and Statistics Act 2022 (2022 No 39): [section 107(1)](../2022/39-data-and-statistics-act-2022.md#LMS418634)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
