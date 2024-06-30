@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2024-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 30 June 2020
 
@@ -3088,8 +3088,8 @@ In this subpart, unless the context otherwise requires,—
 - (g) Housing New Zealand Corporation:
 - (h) the New Zealand Qualifications Authority:
 - (i) the Tertiary Education Commission:
-- (j) WorkSafe New Zealand:
-- (k) Māori Health Authority.
+- (j) WorkSafe New Zealand.
+- (k) *\[Repealed\]*
 
 1993 No 28 [s 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
@@ -3097,7 +3097,7 @@ In this subpart, unless the context otherwise requires,—
 
 - Section 138 **department**: replaced, on 7 August 2020, by [section 127](40-public-service-act-2020.md#LMS375535) of the Public Service Act 2020 (2020 No 40).
 - Section 138 **specified organisation** paragraph (c): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 138 **specified organisation** paragraph (k): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 138 **specified organisation** paragraph (k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -4861,19 +4861,19 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 | **Accessing agency** | **Purpose of access** | **Holder agency** |
 | --- | --- | --- |
-| Department of Corrections | To verify the identity of—<br>- (a) a person under control or supervision (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):<br>- (b) a person who, under [section 30B](../2000/38-bail-act-2000.md#DLM5598937) of the Bail Act 2000, has been granted bail with an electronic monitoring condition | Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Police<br>New Zealand Transport Agency<br>Registrar-General |
+| Department of Corrections | To verify the identity of—<br>- (a) a person under control or supervision (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):<br>- (b) a person who, under [section 30B](../2000/38-bail-act-2000.md#DLM5598937) of the Bail Act 2000, has been granted bail with an electronic monitoring condition | Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Police<br>New Zealand Transport Agency<br>Registrar-General |
 |  |  |  |
-| Department of Internal Affairs | To verify the identity of a person who has applied for the issue of—<br>- (a) a New Zealand travel document:<br>- (b) a certificate of New Zealand citizenship:<br>- (c) an electronic identity credential | Department of Corrections<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Police<br>New Zealand Transport Agency |
+| Department of Internal Affairs | To verify the identity of a person who has applied for the issue of—<br>- (a) a New Zealand travel document:<br>- (b) a certificate of New Zealand citizenship:<br>- (c) an electronic identity credential | Department of Corrections<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Police<br>New Zealand Transport Agency |
 |  |  |  |
-| MBIE (Immigration) | To verify the identity of a person—<br>- (a) who is seeking to travel to New Zealand:<br>- (b) who is arriving in or departing from New Zealand:<br>- (c) who is applying for a visa:<br>- (d) who an immigration officer has good cause to suspect—<br>- (i) has committed an offence against the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):<br>- (ii) has obtained a visa under a fraudulent identity:<br>- (iii) is liable for deportation or turnaround:<br>- (iv) is unlawfully in New Zealand | Department of Corrections<br>Department of Internal Affairs<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Customs Service<br>New Zealand Police<br>New Zealand Transport Agency<br>Registrar-General |
+| MBIE (Immigration) | To verify the identity of a person—<br>- (a) who is seeking to travel to New Zealand:<br>- (b) who is arriving in or departing from New Zealand:<br>- (c) who is applying for a visa:<br>- (d) who an immigration officer has good cause to suspect—<br>- (i) has committed an offence against the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):<br>- (ii) has obtained a visa under a fraudulent identity:<br>- (iii) is liable for deportation or turnaround:<br>- (iv) is unlawfully in New Zealand | Department of Corrections<br>Department of Internal Affairs<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Customs Service<br>New Zealand Police<br>New Zealand Transport Agency<br>Registrar-General |
 |  |  |  |
-| Ministry of Health and Health New Zealand and Māori Health Authority | To verify the identity of a person who—<br>- (a) is being admitted, or returned, to a hospital as a special patient or restricted patient; or<br>- (b) is being admitted, or returned, to a secure facility as a special care recipient | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>New Zealand Police<br>Registrar-General |
+| Ministry of Health and Health New Zealand | To verify the identity of a person who—<br>- (a) is being admitted, or returned, to a hospital as a special patient or restricted patient; or<br>- (b) is being admitted, or returned, to a secure facility as a special care recipient | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>New Zealand Police<br>Registrar-General |
 |  |  |  |
-| New Zealand Customs Service | To verify the identity of a person who—<br>- (a) is in a Customs-controlled area; and<br>- (b) is departing, or attempting to depart, from New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Transport Agency<br>Registrar-General |
+| New Zealand Customs Service | To verify the identity of a person who—<br>- (a) is in a Customs-controlled area; and<br>- (b) is departing, or attempting to depart, from New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Transport Agency<br>Registrar-General |
 |  |  |  |
-| New Zealand Police | To verify the identity of a person—<br>- (a) whose identifying particulars have been taken under [section 32](../2008/72-policing-act-2008.md#DLM1351201) or [33](../2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008:<br>- (b) whose identifying particulars have been taken under [section 11](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660066) of the Returning Offenders (Management and Information) Act 2015:<br>- (c) who has breached, has attempted to breach, or is preparing to breach a condition of any sentence, or order imposed under any enactment, that the person not leave New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Customs Service<br>New Zealand Transport Agency<br>Registrar-General |
+| New Zealand Police | To verify the identity of a person—<br>- (a) whose identifying particulars have been taken under [section 32](../2008/72-policing-act-2008.md#DLM1351201) or [33](../2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008:<br>- (b) whose identifying particulars have been taken under [section 11](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660066) of the Returning Offenders (Management and Information) Act 2015:<br>- (c) who has breached, has attempted to breach, or is preparing to breach a condition of any sentence, or order imposed under any enactment, that the person not leave New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Customs Service<br>New Zealand Transport Agency<br>Registrar-General |
 |  |  |  |
-| Registrar-General | To verify the identity of a person who has applied for the registration of a name change | MBIE (Immigration)<br>Ministry of Health and Health New Zealand and Māori Health Authority (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Police<br>New Zealand Transport Agency |
+| Registrar-General | To verify the identity of a person who has applied for the registration of a name change | MBIE (Immigration)<br>Ministry of Health and Health New Zealand (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Police<br>New Zealand Transport Agency |
 |  |  |  |
 
 |  |
@@ -4882,6 +4882,7 @@ A transfer prohibition notice that was given by the Commissioner under [section 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 3: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 3 note 3: amended, on 15 June 2023, by [section 147](../2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md#DLM7326401) of the Births, Deaths, Marriages, and Relationships Registration Act 2021 (2021 No 57).
 
@@ -5213,6 +5214,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Privacy (Information Sharing Agreement Facilitating Services for Veterans and Other Claimants) Order 2024 (SL 2024/59): [clause 16](../../../secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md#LMS954493)
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Land Transport (Road Safety) Amendment Act 2023 (2023 No 62): [section 55](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS865562)
 
