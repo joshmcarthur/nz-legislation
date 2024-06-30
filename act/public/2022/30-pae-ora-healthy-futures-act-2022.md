@@ -9,9 +9,9 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 30 June 2024
 
 **Assent:** 14 June 2022
 
@@ -57,7 +57,7 @@ The purpose of this Act is to provide for the public funding and provision of se
 
 In this Act, unless the context otherwise requires,—
 
-**code of expectations for consumer and whānau engagement in the health sector** means the code approved under section 59
+**code of expectations for consumer and whānau engagement in the health sector** means the code approved under [section 59](#LMS575548)
 
 **Director-General** means the chief executive or acting chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health
 
@@ -70,7 +70,7 @@ In this Act, unless the context otherwise requires,—
 
 **Hauora Māori Advisory Committee** means the committee established under [section 89](#LMS575602)
 
-**health entity** means Health New Zealand, HQSC, the Māori Health Authority, Pharmac, or NZBOS
+**health entity** means Health New Zealand, HQSC, Pharmac, or NZBOS
 
 **Health New Zealand** means the health entity established under [section 11](#LMS575490)
 
@@ -90,8 +90,6 @@ In this Act, unless the context otherwise requires,—
 **iwi-Māori partnership board** means an organisation listed in [Schedule 4](#LMS575973)
 
 **locality** means a geographically defined area determined under [section 54](#LMS575541)
-
-**Māori Health Authority** means the health entity established under [section 17](#LMS575497)
 
 **Minister of Health** or **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -149,19 +147,32 @@ In this Act, unless the context otherwise requires,—
 
 **statement of intent** means a statement of intent prepared in accordance with the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) and any regulations made under this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 4 **health entity**: amended, on 30 June 2024, by [section 4(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939834) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 4 **Māori Health Authority**: repealed, on 30 June 2024, by [section 4(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939834) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575482"></a>
 
 #### 5 Guide to this Act
 
 (1) [Part 1](#LMS575487) provides for the purpose of this Act, the health sector principles, definitions, and sets out how this Act provides for the Crown’s intention to give effect to the principles of te Tiriti o Waitangi (the Treaty of Waitangi).
 
-(2) [Part 2](#LMS575557) provides for the roles of the Minister of Health, Health New Zealand, the Māori Health Authority, and iwi-Māori partnership boards. Part 2 also provides for the key health documents that will inform the provision of services under this Act.
+(2) [Part 2](#LMS575557) provides for the roles of the Minister of Health, Health New Zealand, and iwi-Māori partnership boards. Part 2 also provides for the key health documents that will inform the provision of services under this Act.
 
 (3) [Part 3](#LMS575612) sets out the roles of Pharmac, HQSC, NZBOS, and specified committees including the Hauora Māori Advisory Committee, and provides for the establishment of ministerial committees.
 
 (4) [Part 4](#LMS575634) contains powers relating to service commissioning, provisions that apply to health entities, and empowers the making of secondary legislation.
 
 (5) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 30 June 2024, by [section 5](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939835) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575483"></a>
 
@@ -170,23 +181,37 @@ In this Act, unless the context otherwise requires,—
 In order to provide for the Crown’s intention to give effect to the principles of te Tiriti o Waitangi (the Treaty of Waitangi), this Act—
 
 - (a) requires the Minister, the Ministry, and all health entities to be guided by the health sector principles, which, among other things, are aimed at improving the health sector for Māori and improving hauora Māori outcomes; and
-- (b) establishes the Māori Health Authority and sets out its objectives and functions; and
-- (c) requires the Minister—
-  - (i) to establish a permanent committee, the Hauora Māori Advisory Committee, to advise the Minister; and
-  - (ii) to seek that committee’s advice before exercising certain powers; and
-- (d) requires the Minister to have regard to any advice of the Māori Health Authority when determining a health strategy; and
-- (e) requires the Hauora Māori Strategy to be jointly prepared by the Māori Health Authority and the Ministry; and
+- (b) *\[Repealed\]*
+- (c) requires the Minister to establish a permanent committee, the Hauora Māori Advisory Committee, to advise the Minister; and
+- (d) requires the Minister to have regard to any advice of the Hauora Māori Advisory Committee when determining a health strategy; and
+- (e) *\[Repealed\]*
 - (f) provides for iwi-Māori partnership boards to enable Māori to have a meaningful role in the planning and design of local services; and
 - (g) requires the Government Policy Statement to contain priorities for hauora Māori; and
-- (h) requires Health New Zealand and the Māori Health Authority to engage with iwi-Māori partnership boards; and
-- (i) requires Health New Zealand and the Māori Health Authority to jointly develop and implement a New Zealand Health Plan and to work together in the performance of specified functions of Health New Zealand; and
-- (j) includes, as criteria for appointment to the board of the Māori Health Authority, that the board collectively has knowledge of, and experience and expertise in relation to, te Tiriti o Waitangi (the Treaty of Waitangi), tikanga Māori, mātauranga Māori, kaupapa Māori services, and cultural safety and responsiveness of services; and
+- (h) *\[Repealed\]*
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 - (k) includes, as criteria for appointment to the board of Health New Zealand, that the board collectively has knowledge of, and experience and expertise in relation to, te Tiriti o Waitangi (the Treaty of Waitangi) and tikanga Māori; and
-- (l) requires the board of Health New Zealand to maintain systems and processes to ensure that Health New Zealand has the capacity and capability to understand te Tiriti o Waitangi (the Treaty of Waitangi), mātauranga Māori, and Māori perspectives of services; and
-- (m) requires the Māori Health Authority—
+- (l) requires the board of Health New Zealand to maintain systems and processes to ensure that Health New Zealand has the capacity and capability to understand te Tiriti o Waitangi (the Treaty of Waitangi), kaupapa Māori services, cultural safety and responsiveness of services, mātauranga Māori, and Māori perspectives of services; and
+- (m) requires Health New Zealand—
   - (i) to have systems in place for the purpose of engaging with Māori and enabling responses from that engagement to inform the performance of its functions; and
   - (ii) to support and engage with iwi-Māori partnership boards; and
-- (n) requires the Māori Health Authority to report back to Māori on how the engagement under [section 20](#LMS575504) has informed the performance of its functions.
+- (n) requires Health New Zealand to report back to Māori on how the engagement under [section 16A](#LMS972189) has informed the performance of its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(b): repealed, on 30 June 2024, by [section 6(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(c): replaced, on 30 June 2024, by [section 6(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(d): amended, on 30 June 2024, by [section 6(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(e): repealed, on 30 June 2024, by [section 6(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(h): repealed, on 30 June 2024, by [section 6(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(i): repealed, on 30 June 2024, by [section 6(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(j): repealed, on 30 June 2024, by [section 6(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(l): amended, on 30 June 2024, by [section 6(4)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(m): amended, on 30 June 2024, by [section 6(5)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(n): amended, on 30 June 2024, by [section 6(5)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 6(n): amended, on 30 June 2024, by [section 6(6)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939836) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575484"></a>
 
@@ -257,13 +282,19 @@ This Act binds the Crown.
   - (iv) Health of Disabled People Strategy:
   - (v) Women’s Health Strategy:
   - (vi) Rural Health Strategy; and
-- (c) approving the New Zealand Health Plan developed by Health New Zealand and the Māori Health Authority; and
+- (c) approving the New Zealand Health Plan developed by Health New Zealand; and
 - (d) endorsing the New Zealand Health Charter; and
 - (e) approving a code of expectations for consumer and whānau engagement in the health sector; and
 - (f) establishing committees under this Act; and
 - (g) exercising intervention powers under [sections 61 to 64](#LMS575551).
 
 (2) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(c): amended, on 30 June 2024, by [section 7](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939837) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575496"></a>
 
@@ -285,7 +316,7 @@ This Act binds the Crown.
 
 (1) The board of Health New Zealand consists of not fewer than 5, and not more than 8, members.
 
-(2) The Minister must appoint the members of the board (other than the member referred to in subsection (4)) and the chairperson.
+(2) The Minister must appoint the members of the board and the chairperson.
 
 (3) When appointing members, the Minister must be satisfied that the board collectively has knowledge of, and experience and expertise in relation to,—
 
@@ -294,10 +325,14 @@ This Act binds the Crown.
 - (c) public sector governance and government processes; and
 - (d) financial management.
 
-(4) The chairperson of the Māori Health Authority (or the nominated co-chairperson referred to in [section 22(3)](#LMS575506))—
+(4) *\[Repealed\]*
 
-- (a) is, by virtue of holding that office, a member of the board of Health New Zealand with voting rights; and
-- (b) may delegate that membership to a deputy chairperson of the Māori Health Authority.
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 30 June 2024, by [section 8(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939838) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 12(4): repealed, on 30 June 2024, by [section 8(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939838) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575492"></a>
 
@@ -307,7 +342,16 @@ The objectives of Health New Zealand are—
 
 - (a) to design, arrange, and deliver services to achieve the purpose of this Act in accordance with the health sector principles; and
 - (b) to encourage, support, and maintain community participation in health improvement and service planning; and
-- (c) to promote health and prevent, reduce, and delay ill-health, including by collaborating with other agencies, organisations, and individuals to address the determinants of health.
+- (c) to promote health and prevent, reduce, and delay ill-health, including by collaborating with other agencies, organisations, and individuals to address the determinants of health; and
+- (d) to achieve the best possible health outcomes for all New Zealanders; and
+- (e) to ensure that planning and service delivery respond to the aspirations and needs of the population.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(d): inserted, on 30 June 2024, by [section 9](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939839) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 13(e): inserted, on 30 June 2024, by [section 9](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939839) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575493"></a>
 
@@ -315,7 +359,7 @@ The objectives of Health New Zealand are—
 
 (1) The functions of Health New Zealand are to—
 
-- (a) jointly develop and implement a New Zealand Health Plan with the Māori Health Authority; and
+- (a) develop and implement a New Zealand Health Plan; and
 - (b) own and operate services; and
 - (c) provide or arrange for the provision of services at a national, regional, and local level; and
 - (d) develop and implement commissioning frameworks and models for the purpose of paragraph (c); and
@@ -326,11 +370,11 @@ The objectives of Health New Zealand are—
 - (i) undertake and promote public health measures, including commissioning services to deliver public health programmes specified by the Public Health Agency; and
 - (j) improve service delivery and outcomes for all people at all levels within the publicly funded health sector; and
 - (k) collaborate with other agencies, organisations, and individuals to improve health and wellbeing outcomes and to address the wider determinants of health outcomes; and
-- (l) work with the Māori Health Authority when performing any function in paragraphs (c) to (k); and
+- (l) *\[Repealed\]*
 - (m) contribute to key health documents in [subpart 6](#LMS575550); and
 - (n) engage with iwi-Māori partnership boards; and
 - (o) evaluate the delivery and performance of services provided or funded by Health New Zealand; and
-- (p) provide accessible and understandable information to the public about services funded by Health New Zealand; and
+- (p) provide accessible and understandable information to the public about services funded by Health New Zealand and the performance of the publicly funded health sector; and
 - (q) undertake and support research relating to health; and
 - (r) provide, or arrange for the provision of, services on behalf of the Crown or any Crown entity within the meaning of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
 - (s) perform or exercise the functions, duties, and powers conferred or imposed on it by this Act or any other enactment; and
@@ -340,11 +384,30 @@ The objectives of Health New Zealand are—
 
 (3) In performing any of its functions in relation to the supply of pharmaceuticals, Health New Zealand must not act inconsistently with the pharmaceutical schedule.
 
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(a): replaced, on 30 June 2024, by [section 10(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939840) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)(l): repealed, on 30 June 2024, by [section 10(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939840) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 14(1)(p): amended, on 30 June 2024, by [section 10(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939840) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575494"></a>
 
-#### 15 Health New Zealand must provide information to iwi-Māori partnership boards
+#### 15 Health New Zealand must support and engage with iwi-Māori partnership boards
 
-Health New Zealand must provide sufficient and timely information to iwi-Māori partnership boards to support them in achieving their purpose in [section 29](#LMS659227).
+Health New Zealand must—
+
+- (a) take reasonable steps to support iwi-Māori partnership boards to achieve their purpose in [section 29](#LMS659227), including by providing—
+  - (i) administrative, analytical, or financial support where needed; and
+  - (ii) sufficient and timely information; and
+- (b) engage with iwi-Māori partnership boards when determining priorities for kaupapa Māori investment.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 30 June 2024, by [section 11](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939842) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575495"></a>
 
@@ -353,181 +416,194 @@ Health New Zealand must provide sufficient and timely information to iwi-Māori 
 (1) The board must ensure that Health New Zealand—
 
 - (a) acts in a manner consistent with the GPS and the New Zealand Health Plan; and
-- (b) works collaboratively with the Māori Health Authority; and
+- (b) *\[Repealed\]*
 - (c) operates in a financially responsible manner and, for that purpose, endeavours to cover all its annual costs (including the cost of capital) from its net annual income; and
 - (d) maintains systems and processes to ensure that Health New Zealand—
   - (i) has the capacity and capability to perform its functions; and
-  - (ii) has the capacity and capability to understand te Tiriti o Waitangi (the Treaty of Waitangi), mātauranga Māori, and Māori perspectives of services.
+  - (ii) has the capacity and capability to understand te Tiriti o Waitangi (the Treaty of Waitangi), kaupapa Māori services, cultural safety and responsiveness of services, mātauranga Māori, and Māori perspectives of services.
 
 (2) The duties of the board in subsection (1) are—
 
 - (a) in addition to its duties in [sections 49 to 52](../2004/115-crown-entities-act-2004.md#DLM329978) of the Crown Entities Act 2004; and
 - (b) collective duties owed to the Minister for the purposes of [section 58](../2004/115-crown-entities-act-2004.md#DLM329989) of the Crown Entities Act 2004.
 
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(b): repealed, on 30 June 2024, by [section 12(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939843) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 16(1)(d)(ii): amended, on 30 June 2024, by [section 12(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939843) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS972189"></a>
+
+#### 16A Engaging with and reporting to Māori
+
+Health New Zealand must—
+
+- (a) have systems in place for the purpose of—
+  - (i) engaging with Māori in relation to their aspirations and needs for hauora Māori; and
+  - (ii) enabling the responses from that engagement to inform the performance of its functions; and
+- (b) report back to Māori from time to time on how engagement under this section has informed the performance of its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 30 June 2024, by [section 13](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939845) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575512"></a>
 
 ### Subpart 3 Māori Health Authority
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575497"></a>
 
 #### 17 Māori Health Authority established
 
-(1) The Māori Health Authority is established.
+<details><summary>Amendment history</summary>
 
-(2) The Māori Health Authority is an independent statutory entity.
+- Section 17: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575498"></a>
 
 #### 18 Objectives of Māori Health Authority
 
-The objectives of the Māori Health Authority are to—
+<details><summary>Amendment history</summary>
 
-- (a) ensure that planning and service delivery respond to the aspirations and needs of whānau, hapū, iwi, and Māori in general; and
-- (b) design, deliver, and arrange services—
-  - (i) to achieve the purpose of this Act in accordance with the health sector principles; and
-  - (ii) to achieve the best possible health outcomes for whānau, hapū, iwi, and Māori in general; and
-- (c) promote Māori health and prevent, reduce, and delay the onset of ill-health for Māori, including by collaborating with other agencies, organisations, and individuals to address the determinants of Māori health.
+- Section 18: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575499"></a>
 
 #### 19 Functions of Māori Health Authority
 
-(1) The functions of the Māori Health Authority are to—
+<details><summary>Amendment history</summary>
 
-- (a) jointly develop and implement a New Zealand Health Plan with Health New Zealand; and
-- (b) own and operate services; and
-- (c) improve service delivery and outcomes for Māori at all levels of the health sector; and
-- (d) collaborate with other agencies, organisations, and individuals to improve health and wellbeing outcomes for Māori and to address the wider determinants of health for Māori; and
-- (e) provide accessible and understandable information to Māori on the performance of the publicly funded health sector; and
-- (f) commission kaupapa Māori services and other services developed for Māori in accordance with the New Zealand Health Plan; and
-- (g) review locality plans developed by Health New Zealand and participate in the processes set out in [sections 54](#LMS575541) and [55](#LMS575542); and
-- (h) undertake and promote public health measures, including commissioning services to deliver public health programmes; and
-- (i) provide policy and strategy advice to the Minister on matters relevant to hauora Māori; and
-- (j) work with Health New Zealand when Health New Zealand performs any function in [section 14(1)(c) to (k)](#LMS575493); and
-- (k) contribute to key health documents in [subpart 6](#LMS575550); and
-- (l) monitor the delivery of hauora Māori services by Health New Zealand and provide public reports on the results of that monitoring; and
-- (m) monitor, in co-operation with the Ministry and Te Puni Kōkiri, the performance of the publicly funded health sector in relation to hauora Māori; and
-- (n) support and engage with iwi-Māori partnership boards in accordance with [section 21](#LMS575505); and
-- (o) design and deliver programmes for the purpose of improving the capability and capacity of Māori health providers and the Māori health workforce; and
-- (p) collaborate with relevant entities for the purpose of improving the capability and capacity of the health workforce in relation to hauora Māori; and
-- (q) undertake and support research relating to health; and
-- (r) evaluate the delivery and performance of services provided or funded by the Māori Health Authority; and
-- (s) provide, or arrange for the provision of, services on behalf of the Crown or any Crown entity within the meaning of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
-- (t) perform or exercise the functions, duties, and powers conferred or imposed on it by this Act or any other enactment; and
-- (u) perform any other functions relevant to its objectives that the responsible Minister directs in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+- Section 19: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(2) The Māori Health Authority must give effect to the GPS and the New Zealand Health Plan when performing its functions.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575504"></a>
 
 #### 20 Engaging with and reporting to Māori
 
-(1) The Māori Health Authority must—
+<details><summary>Amendment history</summary>
 
-- (a) have systems in place for the purpose of—
-  - (i) engaging with Māori in relation to their aspirations and needs for hauora Māori; and
-  - (ii) enabling the responses from that engagement to inform the performance of its functions; and
-- (b) engage with relevant Māori organisations when—
-  - (i) jointly developing the New Zealand Health Plan with Health New Zealand; and
-  - (ii) advising on the GPS and any health strategy; and
-  - (iii) preparing its statement of intent and statement of performance expectations; and
-- (c) report back to Māori from time to time on how engagement under this section has informed the performance of its functions.
+- Section 20: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(2) In this section,—
+</details>
 
-**Māori organisation** includes (without limitation) iwi-Māori partnership boards, iwi and hapū authorities, rūnanga, trust boards, Māori health professionals’ organisations, and representatives of whānau and hapū
-
-**relevant Māori organisation** means a Māori organisation that the Māori Health Authority considers relevant for the purpose of the engagement.
+*\[Repealed\]*
 
 <a id="LMS575505"></a>
 
 #### 21 Māori Health Authority to support and engage with iwi-Māori partnership boards
 
-The Māori Health Authority must—
+<details><summary>Amendment history</summary>
 
-- (a) take reasonable steps to support iwi-Māori partnership boards to achieve their purpose in [section 29](#LMS659227), including by—
-  - (i) providing administrative, analytical, or financial support where needed; and
-  - (ii) providing sufficient and timely information; and
-- (b) engage with iwi-Māori partnership boards when determining priorities for kaupapa Māori investment.
+- Section 21: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575506"></a>
 
 #### 22 Board of Māori Health Authority
 
-(1) The board of the Māori Health Authority consists of not fewer than 5, and not more than 8, members.
+<details><summary>Amendment history</summary>
 
-(2) When appointing members, the Minister must be satisfied that the board, collectively, has knowledge of, and experience and expertise in relation to,—
+- Section 22: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-- (a) te Tiriti o Waitangi (the Treaty of Waitangi), tikanga Māori, and mātauranga Māori; and
-- (b) kaupapa Māori services; and
-- (c) cultural safety and responsiveness of services; and
-- (d) the public funding and provision of services; and
-- (e) public sector governance and government processes; and
-- (f) financial management.
+</details>
 
-(3) The Minister must appoint a chairperson or 2 co-chairpersons of the board. If co-chairpersons are appointed, the Minister must nominate a co-chairperson to be a member of the board of Health New Zealand.
-
-(4) [Sections 28](../2004/115-crown-entities-act-2004.md#DLM329954) (other than section 28(1)(b)) and [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004 apply to the appointment of members of the board of the Māori Health Authority, except that the Minister must consult the Hauora Māori Advisory Committee before appointing any member.
-
-(5) [Section 32(1)(a) and (2) to (4)](../2004/115-crown-entities-act-2004.md#DLM329959) of the Crown Entities Act 2004 applies to the term of office of members of the board.
+*\[Repealed\]*
 
 <a id="LMS575507"></a>
 
 #### 23 Removal of members
 
-(1) The Minister may at any time remove a member of the board of the Māori Health Authority from office if the Minister—
+<details><summary>Amendment history</summary>
 
-- (a) considers that the removal is justified for any reason; and
-- (b) has consulted the Hauora Māori Advisory Committee and had regard to its views.
+- Section 23: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(2) The removal must be made by written notice to the member (with a copy to the Māori Health Authority).
+</details>
 
-(3) The notice must—
-
-- (a) state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received; and
-- (b) state the reasons for the removal.
-
-(4) The Minister must notify the removal in the *Gazette* as soon as practicable after the notice is given.
+*\[Repealed\]*
 
 <a id="LMS575508"></a>
 
 #### 24 Financial operations of Māori Health Authority
 
-The board of the Māori Health Authority must ensure that the Māori Health Authority operates in a financially responsible manner and, for that purpose, endeavours to cover all its annual costs (including the cost of capital) from its net annual income.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575509"></a>
 
 #### 25 Application of Crown Entities Act 2004 to Māori Health Authority
 
-The following provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply, subject to this Act and with all necessary modifications, to the Māori Health Authority:
+<details><summary>Amendment history</summary>
 
-- (a) [sections 15](../2004/115-crown-entities-act-2004.md#DLM329929), [16](../2004/115-crown-entities-act-2004.md#DLM329930), [17 to 35](../2004/115-crown-entities-act-2004.md#DLM329931), and [41 to 78](../2004/115-crown-entities-act-2004.md#DLM329968); and
-- (b) [subpart 3](../2004/115-crown-entities-act-2004.md#DLM330339) of Part 2 except [section 98(1)(c)](../2004/115-crown-entities-act-2004.md#DLM330343); and
-- (c) [Part 3](../2004/115-crown-entities-act-2004.md#DLM330348) except [sections 104 to 106](../2004/115-crown-entities-act-2004.md#DLM330352) and [116](../2004/115-crown-entities-act-2004.md#DLM330366); and
-- (d) [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504); and
-- (e) [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925) except [clause 4](../2004/115-crown-entities-act-2004.md#DLM331136).
+- Section 25: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS701293"></a>
 
 #### 26 Application of Anti-Money Laundering and Countering Financing of Terrorism Act 2009 to Māori Health Authority
 
-The [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) applies to the Māori Health Authority as if it were a Crown entity.
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575510"></a>
 
 #### 27 Application of Public Service Act 2020 to Māori Health Authority
 
-The following provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) apply to the Māori Health Authority:
+<details><summary>Amendment history</summary>
 
-- (a) [sections 12](../2020/40-public-service-act-2020.md#LMS356871) and [13](../2020/40-public-service-act-2020.md#LMS356872); and
-- (b) [subpart 4](../2020/40-public-service-act-2020.md#LMS223381) of Part 1; and
-- (c) [Part 4](../2020/40-public-service-act-2020.md#LMS219476).
+- Section 27: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS575511"></a>
 
 #### 28 Application of Public Records Act 2005
 
-The Māori Health Authority is a public office for the purposes of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 30 June 2024, by [section 14](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939846) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS659232"></a>
 
@@ -549,15 +625,25 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
 
 (1) An iwi-Māori partnership board has the following functions:
 
-- (a) to engage with whānau and hapū about local health needs, and communicate the results and insights from that engagement to Health New Zealand and the Māori Health Authority:
+- (a) to engage with whānau and hapū about local health needs, and communicate the results and insights from that engagement to Health New Zealand:
 - (b) to evaluate the current state of hauora Māori in the relevant locality for the purpose of determining priorities for improving hauora Māori:
-- (c) to work with Health New Zealand and the Māori Health Authority in agreeing to locality plans for a relevant locality:
+- (c) to work with Health New Zealand in developing priorities for improving hauora Māori:
 - (d) to monitor the performance of the health sector in a relevant locality:
-- (e) to engage with the Māori Health Authority and support its stewardship of hauora Māori and its priorities for kaupapa Māori investment and innovation:
-- (f) to report on the activities of the Māori Health Authority to Māori within the area covered by the iwi-Māori partnership board:
-- (g) to nominate members for appointment to the Hauora Māori Advisory Committee.
+- (e) to engage with Health New Zealand and support its stewardship of hauora Māori and its priorities for kaupapa Māori investment and innovation:
+- (f) to report on the hauora Māori activities of Health New Zealand to Māori within the area covered by the iwi-Māori partnership board.
+- (g) *\[Repealed\]*
 
 (2) In this section, **relevant locality** means the locality or localities within the area covered by an iwi-Māori partnership board.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(a): amended, on 30 June 2024, by [section 15(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939847) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 30(1)(c): replaced, on 30 June 2024, by [section 15(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939847) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 30(1)(e): amended, on 30 June 2024, by [section 15(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939847) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 30(1)(f): amended, on 30 June 2024, by [section 15(4)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939847) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 30(1)(g): repealed, on 30 June 2024, by [section 15(5)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939847) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS659231"></a>
 
@@ -584,22 +670,22 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
 
 (4) If an organisation wishes to be recognised as an iwi-Māori partnership board,—
 
-- (a) it must notify the Māori Health Authority; and
-- (b) the Māori Health Authority must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
+- (a) it must notify the Director-General; and
+- (b) the Director-General must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
 - (c) the Minister must recommend the making of an Order in Council under subsection (7)(a).
 
 (5) If 2 or more iwi-Māori partnership boards agree to vary or merge their boundaries,—
 
-- (a) they must notify the Māori Health Authority; and
-- (b) the Māori Health Authority must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
+- (a) they must notify the Director-General; and
+- (b) the Director-General must, if satisfied that the criteria in subsection (1) have been met, advise the Minister accordingly; and
 - (c) the Minister must recommend the making of an Order in Council under subsection (7)(b).
 
-(6) If the Māori Health Authority is satisfied that an iwi-Māori partnership board no longer meets the criteria in subsection (1) and that it is unlikely that the iwi-Māori partnership board will be able to meet the criteria within a reasonable period of time,—
+(6) If the Director-General is satisfied that an iwi-Māori partnership board no longer meets the criteria in subsection (1) and that it is unlikely that the iwi-Māori partnership board will be able to meet the criteria within a reasonable period of time,—
 
-- (a) the Māori Health Authority must advise the Minister accordingly; and
+- (a) the Director-General must advise the Minister accordingly; and
 - (b) the Minister must recommend the making of an Order in Council under subsection (7)(c).
 
-(7) The Governor-General may, by Order in Council, on the recommendation of the Minister made only on the advice of the Māori Health Authority, amend [Schedule 4](#LMS575973) for the purpose of—
+(7) The Governor-General may, by Order in Council, on the recommendation of the Minister made only on the advice of the Director-General, amend [Schedule 4](#LMS575973) for the purpose of—
 
 - (a) recognising an organisation as an iwi-Māori partnership board; or
 - (b) giving effect to an agreement to a variation or merger referred to in subsection (5); or
@@ -620,34 +706,39 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 31(4)(a): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(4)(b): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(5)(a): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(5)(b): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(6): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(6)(a): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 31(7): amended, on 30 June 2024, by [section 16](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939848) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575514"></a>
 
 ### Subpart 5 Disputes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: repealed, on 30 June 2024, by [section 17](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939849) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575513"></a>
 
 #### 32 Disputes between Health New Zealand, Māori Health Authority, and others
 
-(1) If Health New Zealand and the Māori Health Authority disagree on a matter that they are expected under this Act to work together on, jointly develop, or agree,—
+<details><summary>Amendment history</summary>
 
-- (a) either party may give written notice to the other party that it wishes to resolve the dispute in accordance with this section; and
-- (b) as soon as practicable after a party has received written notice, the representatives of each party must meet and use their best endeavours to resolve the dispute.
+- Section 32: repealed, on 30 June 2024, by [section 17](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939849) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(2) If Health New Zealand, the Māori Health Authority, and an iwi-Māori partnership board (the **parties**) do not agree on a locality plan or an annual report on a locality plan,—
+</details>
 
-- (a) a party may give written notice to each other party that it wishes to resolve the dispute in accordance with this section; and
-- (b) as soon as practicable after those parties have received written notice, the representatives of each party must meet and use their best endeavours to resolve the dispute.
-
-(3) The parties—
-
-- (a) must refer the dispute to the Minister if they have not resolved it within 20 working days after the date on which a party (or the parties) received written notice under subsection (1)(a) or (2)(a); or
-- (b) may refer the dispute to the Minister earlier if they agree.
-
-(4) The Minister may determine the dispute or a process to resolve the dispute and, for that purpose, may require any party to provide information to the Minister.
-
-(5) However, the Minister must, before acting under subsection (4), consult the Minister for Māori Development or the Minister for Māori Crown Relations—Te Arawhiti, as the Minister considers appropriate, depending on the nature of the dispute.
-
-(6) The parties must comply with the Minister’s determination or the process determined by the Minister and its outcome.
+*\[Repealed\]*
 
 <a id="LMS575550"></a>
 
@@ -667,12 +758,20 @@ The purpose of iwi-Māori partnership boards is to represent local Māori perspe
   - (iv) Health of Disabled People Strategy:
   - (v) Women’s Health Strategy:
   - (vi) Rural Health Strategy:
-- (c) Health New Zealand and the Māori Health Authority to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
-- (d) Health New Zealand, the Māori Health Authority, and relevant iwi-Māori partnership boards to agree to locality plans for localities:
-- (e) Health New Zealand and the Māori Health Authority to facilitate the making of a New Zealand Health Charter:
+- (c) Health New Zealand to develop, for the Minister's approval, a New Zealand Health Plan based on population health needs:
+- (d) Health New Zealand to develop locality plans for localities:
+- (e) Health New Zealand to facilitate the making of a New Zealand Health Charter:
 - (f) the Health Quality and Safety Commission to develop a code of expectations of consumer and whānau engagement in the health sector.
 
 (2) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1)(c): amended, on 30 June 2024, by [section 18(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 33(1)(d): replaced, on 30 June 2024, by [section 18(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 33(1)(e): amended, on 30 June 2024, by [section 18(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939850) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### Government Policy Statement on Health
 
@@ -706,8 +805,15 @@ When preparing a GPS, the Minister must—
 
 - (a) be satisfied that the GPS contributes to the purpose of this Act; and
 - (b) have regard to, but is not bound by, any health strategy; and
-- (c) consult Health New Zealand and the Māori Health Authority and have regard to their views; and
+- (c) consult Health New Zealand and have regard to its views; and
 - (d) engage with organisations and individuals that the Minister considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(c): amended, on 30 June 2024, by [section 19(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939851) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 35(c): amended, on 30 June 2024, by [section 19(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939851) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS701386"></a>
 
@@ -718,12 +824,18 @@ When preparing a GPS, the Minister must—
 - (a) the Government’s priorities and objectives for the publicly funded health sector:
 - (b) how the Government expects health entities to meet the Government’s priorities and objectives for the publicly funded health sector:
 - (c) the Government’s priorities for engaging with, and improving health outcomes for, Māori:
-- (d) the Government’s priorities for improving health outcomes for rural people, disabled people, women, rural communities, and other populations:
+- (d) the Government’s priorities for improving health outcomes for Pacific peoples, disabled people, women, rural communities, and other populations:
 - (e) a framework for regular monitoring of progress and reporting requirements.
 
 (2) The GPS may include any other matters the Minister considers relevant.
 
 (3) To avoid doubt, the GPS may not impose an obligation on any health entity to approve or decline funding for a particular product, service, or provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(d): amended, on 30 June 2024, by [section 20](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939852) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS701387"></a>
 
@@ -777,9 +889,9 @@ A health entity must give effect to the GPS to the extent it is relevant to its 
 
 #### 42 Hauora Māori Strategy
 
-(1) The Minister must determine a Hauora Māori Strategy.
+(1) The Minister must prepare and determine a Hauora Māori Strategy.
 
-(2) The Ministry and the Māori Health Authority must jointly prepare the Hauora Māori Strategy for the Minister’s determination.
+(2) *\[Repealed\]*
 
 (3) The purpose of the Hauora Māori Strategy is to provide a framework to guide health entities in improving Māori health outcomes.
 
@@ -790,6 +902,13 @@ A health entity must give effect to the GPS to the extent it is relevant to its 
 - (c) set out priorities for services and health sector improvements relating to hauora Māori, including workforce development.
 
 (5) Subsection (4) does not limit what may be included in the Hauora Māori Strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 30 June 2024, by [section 21(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939853) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 42(2): repealed, on 30 June 2024, by [section 21(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939853) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575528"></a>
 
@@ -863,13 +982,19 @@ A health entity must give effect to the GPS to the extent it is relevant to its 
 
 (1) When preparing a health strategy, the Minister must—
 
-- (a) have regard to any advice from the Māori Health Authority; and
+- (a) have regard to any advice from the Hauora Māori Advisory Committee; and
 - (b) when making a new health strategy, have regard to current strategies; and
 - (c) consult health entities, individuals, and organisations that the Minister considers are reasonably likely to be affected by the health strategy.
 
 (2) The Minister must present the health strategy to the House of Representatives as soon as practicable after it has been made.
 
 (3) The health strategy must be made publicly available as soon as practicable after it is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(a): amended, on 30 June 2024, by [section 22](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939854) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575531"></a>
 
@@ -895,18 +1020,26 @@ A health entity must have regard to all health strategies—
 
 #### 50 New Zealand Health Plan
 
-(1) Health New Zealand and the Māori Health Authority must jointly develop a New Zealand Health Plan.
+(1) Health New Zealand must develop a New Zealand Health Plan.
 
-(2) The purpose of the plan is to provide a 3-year costed plan for the delivery of publicly funded services by Health New Zealand and the Māori Health Authority.
+(2) The purpose of the plan is to provide a 3-year costed plan for the delivery of publicly funded services by Health New Zealand.
 
 (3) The plan must give effect to the GPS.
 
-(4) In developing the plan, Health New Zealand and the Māori Health Authority must also take into account—
+(4) In developing the plan, Health New Zealand must also take into account—
 
 - (a) the functions and services of other health entities and government agencies that contribute to improving health outcomes; and
 - (b) the roles of the Cancer Control Agency, the Health and Disability Commissioner, the Health Research Council, the Mental Health and Wellbeing Commission, and the Ministry (including the Public Health Agency); and
 - (c) the functions and services of non-government agencies; and
 - (d) the preferences and priorities specified in locality plans.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 30 June 2024, by [section 23(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939855) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 50(2): amended, on 30 June 2024, by [section 23(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939855) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 50(4): amended, on 30 June 2024, by [section 23(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939855) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575536"></a>
 
@@ -920,30 +1053,38 @@ The New Zealand Health Plan must—
   - (ii) priorities for the desired improvements; and
 - (c) specify, where appropriate, measurable outcomes for those priorities, including outcomes that are culturally specific; and
 - (d) describe how health entities will deliver service and investment changes to achieve the desired improvements, including—
-  - (i) how Health New Zealand and the Māori Health Authority will provide and commission services to achieve the desired improvements; and
+  - (i) how Health New Zealand will provide and commission services to achieve the desired improvements; and
   - (ii) how other health entities will contribute to achieving the desired improvements; and
 - (e) describe how the matters referred to in [section 50(4)](#LMS575534) have been taken into account; and
 - (f) describe how government agencies, non-government agencies, organisations, and individuals will contribute to achieving the desired improvements; and
 - (g) set out—
   - (i) key services and activities to be delivered; and
   - (ii) key performance measures; and
-- (h) set out how Health New Zealand and the Māori Health Authority—
+- (h) set out how Health New Zealand—
   - (i) will achieve the purpose of this Act; and
   - (ii) will engage with Māori, protect Māori interests and aspirations, and empower Māori to improve their health; and
-  - (iii) have been guided by the health sector principles in the development and content of the New Zealand Health Plan; and
+  - (iii) has been guided by the health sector principles in the development and content of the New Zealand Health Plan; and
 - (i) set out any other matters the Minister directs.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(d)(i): amended, on 30 June 2024, by [section 24(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939856) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 51(h): amended, on 30 June 2024, by [section 24(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939856) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 51(h)(iii): amended, on 30 June 2024, by [section 24(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939856) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575537"></a>
 
 #### 52 Report of performance against New Zealand Health Plan
 
-(1) Health New Zealand and the Māori Health Authority must jointly prepare an annual performance report against the New Zealand Health Plan.
+(1) Health New Zealand must prepare an annual performance report against the New Zealand Health Plan.
 
 (2) The report must—
 
-- (a) provide an assessment of the performance of Health New Zealand and the Māori Health Authority against outcomes specified in the New Zealand Health Plan; and
+- (a) provide an assessment of the performance of Health New Zealand against outcomes specified in the New Zealand Health Plan; and
 - (b) include in the assessment an evaluation—
-  - (i) of any new interventions or services for Māori health that either health entity has provided or funded; and
+  - (i) of any new interventions or services for Māori health that Health New Zealand has provided or funded; and
   - (ii) that is conducted in accordance with culturally relevant evaluation methods; and
 - (c) be submitted to the Minister after it has been audited by the Auditor-General.
 
@@ -952,26 +1093,43 @@ The New Zealand Health Plan must—
 - (a) be presented to the House of Representatives; and
 - (b) be made publicly available.
 
+<details><summary>Amendment history</summary>
+
+- Section 52(1): amended, on 30 June 2024, by [section 25(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939857) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 52(2)(a): amended, on 30 June 2024, by [section 25(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939857) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 52(2)(b)(i): amended, on 30 June 2024, by [section 25(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939857) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575538"></a>
 
 #### 53 Process for preparing New Zealand Health Plan
 
-(1) In preparing the New Zealand Health Plan, Health New Zealand and the Māori Health Authority must engage with—
+(1) In preparing the New Zealand Health Plan, Health New Zealand must engage with—
 
 - (a) the Ministry; and
 - (b) other health entities; and
-- (c) individuals and organisations that Health New Zealand and the Māori Health Authority consider appropriate.
+- (c) individuals and organisations that Health New Zealand considers appropriate.
 
 (2) The plan must be submitted to the Minister after it has been audited by the Auditor-General.
 
 (3) The plan is made when the Minister approves it.
 
-(4) Subsection (1)(a) to (c) does not apply to any amendments to the plan that do not have a significant impact on consumers or providers of services (other than Health New Zealand and the Māori Health Authority).
+(4) Subsection (1)(a) to (c) does not apply to any amendments to the plan that do not have a significant impact on consumers or providers of services (other than Health New Zealand).
 
 (5) The plan must, as soon as practicable after it is made,—
 
 - (a) be presented to the House of Representatives; and
 - (b) be made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 30 June 2024, by [section 26(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939858) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 53(1)(c): amended, on 30 June 2024, by [section 26(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939858) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 53(1)(c): amended, on 30 June 2024, by [section 26(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939858) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 53(4): amended, on 30 June 2024, by [section 26(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939858) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### Localities and locality plans
 
@@ -979,9 +1137,9 @@ The New Zealand Health Plan must—
 
 #### 54 Determination of localities
 
-(1) Health New Zealand must determine, with the agreement of the Māori Health Authority, geographically defined areas (**localities**) for the purpose of arranging services.
+(1) Health New Zealand must determine geographically defined areas (**localities**) for the purpose of arranging services.
 
-(2) Before determining a locality, Health New Zealand and the Māori Health Authority must consult relevant local authorities and iwi-Māori partnership boards.
+(2) Before determining a locality, Health New Zealand must consult relevant local authorities and iwi-Māori partnership boards.
 
 (3) Health New Zealand must ensure that—
 
@@ -989,9 +1147,19 @@ The New Zealand Health Plan must—
 - (b) the boundary of a locality is, subject to subsection (4), consistent with any regional arrangement specified in regulations made under [section 102](#LMS575629); and
 - (c) a list of all localities (including their geographical areas) is made publicly available.
 
-(4) Subsection (3)(b) does not apply if Health New Zealand and the Māori Health Authority are satisfied that there are exceptional circumstances and have consulted relevant local authorities and iwi-Māori partnership boards.
+(4) Subsection (3)(b) does not apply if Health New Zealand is satisfied that there are exceptional circumstances and has consulted relevant local authorities and iwi-Māori partnership boards.
 
-(5) Health New Zealand may, with the agreement of the Māori Health Authority, amend the number or boundaries of any localities at any time, as long as the requirements in subsections (2) and (3) are met.
+(5) Health New Zealand may amend the number or boundaries of any localities at any time, as long as the requirements in subsections (2) and (3) are met.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 30 June 2024, by [section 27(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939859) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 54(2): amended, on 30 June 2024, by [section 27(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939859) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 54(4): amended, on 30 June 2024, by [section 27(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939859) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 54(4): amended, on 30 June 2024, by [section 27(4)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939859) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 54(5): amended, on 30 June 2024, by [section 27(5)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939859) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575542"></a>
 
@@ -1011,21 +1179,25 @@ The New Zealand Health Plan must—
 - (a) consult consumers and communities within the locality; and
 - (b) consult local authorities affected by the locality plan; and
 - (c) consult social sector agencies and other entities that contribute to relevant population outcomes within the locality; and
-- (d) engage with—
-  - (i) the Māori Health Authority; and
-  - (ii) iwi-Māori partnership boards for the area covered by the plan; and
+- (d) *\[Repealed\]*
 - (e) consult any other individual or group that Health New Zealand considers appropriate.
 
-(4) A locality plan is made—
+(4) A locality plan is made when Health New Zealand makes it publicly available.
 
-- (a) when it is agreed to by Health New Zealand, the Māori Health Authority, and the relevant iwi-Māori partnership board or boards; or
-- (b) if [section 32](#LMS575513) applies, when it is made in accordance with section 32(6).
+(5) Health New Zealand must prepare an annual report assessing progress against the priority outcomes set out in the locality plan.
 
-(5) Health New Zealand and the Māori Health Authority must prepare an annual report assessing progress against the priority outcomes set out in the locality plan.
-
-(6) The report is made when it is agreed to by Health New Zealand, the Māori Health Authority, and the relevant iwi-Māori partnership board or boards.
+(6) *\[Repealed\]*
 
 (7) The report must, as soon as practicable after it is made, be made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3)(d): repealed, on 30 June 2024, by [section 28(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939860) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(4): replaced, on 30 June 2024, by [section 28(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939860) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(5): amended, on 30 June 2024, by [section 28(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939860) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 55(6): repealed, on 30 June 2024, by [section 28(4)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939860) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### New Zealand Health Charter
 
@@ -1051,11 +1223,11 @@ The New Zealand Health Plan must—
 
 #### 57 Making of charter
 
-(1) Health New Zealand and the Māori Health Authority must facilitate the making of the charter and, for that purpose, engage with—
+(1) Health New Zealand must facilitate the making of the charter and, for that purpose, engage with—
 
 - (a) health entities; and
 - (b) organisations and workers involved in delivering publicly funded services; and
-- (c) organisations that, in their opinion, are representative of the interests of workers who work for health entities or organisations or workers described in paragraph (b); and
+- (c) organisations that, in Health New Zealand’s opinion, are representative of the interests of workers who work for health entities or organisations or workers described in paragraph (b); and
 - (d) Māori health professional organisations.
 
 (2) The charter is made when the Minister endorses it.
@@ -1065,11 +1237,18 @@ The New Zealand Health Plan must—
 - (a) be presented to the House of Representatives; and
 - (b) be made publicly available.
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 30 June 2024, by [section 29(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939861) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 57(1)(c): amended, on 30 June 2024, by [section 29(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939861) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS651233"></a>
 
 #### 58 Report on charter
 
-(1) Health New Zealand and the Māori Health Authority must, at least once every 5 years,—
+(1) Health New Zealand must, at least once every 5 years,—
 
 - (a) prepare a report on how the New Zealand Health Charter has been given effect throughout the health sector; and
 - (b) include in the report any recommendations for changes to the charter.
@@ -1078,6 +1257,12 @@ The New Zealand Health Plan must—
 
 - (a) be presented to the House of Representatives; and
 - (b) be made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 30 June 2024, by [section 30](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939862) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 ### Consumer and whānau engagement
 
@@ -1114,14 +1299,11 @@ The New Zealand Health Plan must—
 
 #### 61 Minister may appoint Crown observers
 
-(1) The Minister may make an appointment under this section if—
-
-- (a) the Minister considers it desirable for the purpose of assisting in improving the performance of Health New Zealand or the Māori Health Authority; and
-- (b) in the case of an appointment to the Māori Health Authority, the Hauora Māori Advisory Committee is consulted.
+(1) The Minister may make an appointment under this section if the Minister considers it desirable for the purpose of assisting in improving the performance of Health New Zealand.
 
 (2) The Minister may—
 
-- (a) appoint 1 or more persons to be a Crown observer of Health New Zealand or the Māori Health Authority (as the case may be); and
+- (a) appoint 1 or more persons to be a Crown observer of Health New Zealand; and
 - (b) require the Crown observer to attend—
   - (i) any board meeting or board committee meeting of the health entity; or
   - (ii) any executive level meeting of the health entity at a national or regional level.
@@ -1145,16 +1327,20 @@ The New Zealand Health Plan must—
 
 2000 No 91 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1): replaced, on 30 June 2024, by [section 31(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939863) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 61(2)(a): amended, on 30 June 2024, by [section 31(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939863) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575552"></a>
 
 #### 62 Minister may dismiss board or appoint commissioner
 
-(1) If the Minister is seriously dissatisfied with the performance of the board of Health New Zealand or the Māori Health Authority, the Minister may, by written notice, dismiss all members of the board.
+(1) If the Minister is seriously dissatisfied with the performance of the board of Health New Zealand, the Minister may, by written notice, dismiss all members of the board.
 
-(2) The Minister may, by written notice, appoint a commissioner to replace the board of Health New Zealand or the Māori Health Authority if—
-
-- (a) all the members of the board are removed from office under subsection (1) or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
-- (b) in the case of an appointment replacing the board of the Māori Health Authority, the Hauora Māori Advisory Committee is consulted.
+(2) The Minister may, by written notice, appoint a commissioner to replace the board of Health New Zealand if all the members of the board are removed from office under subsection (1) or the Crown Entities Act 2004.
 
 (3) A commissioner has all the functions, duties, powers, and protections of the board and of a member of the board.
 
@@ -1166,9 +1352,17 @@ The New Zealand Health Plan must—
 
 (7) All the provisions of this Act and the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that apply to appointed members of a board apply, with any necessary modifications, to a commissioner and a deputy commissioner.
 
-(8) To avoid doubt, a member of the board of Health New Zealand referred to in [section 12(4)(a)](#LMS575491) is a member of that board for the purpose of subsection (1).
+(8) *\[Repealed\]*
 
 2000 No 91 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 30 June 2024, by [section 32(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939864) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 62(2): replaced, on 30 June 2024, by [section 32(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939864) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 62(8): repealed, on 30 June 2024, by [section 32(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939864) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS651234"></a>
 
@@ -1250,7 +1444,7 @@ The New Zealand Health Plan must—
 
 #### 66 Restrictions on directions under section 103 of Crown Entities Act 2004
 
-(1) No direction may be given to the Māori Health Authority under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 unless it relates to improving equity of access and outcomes for Māori.
+(1) *\[Repealed\]*
 
 (2) No direction may be given to Pharmac under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that would—
 
@@ -1262,6 +1456,12 @@ The New Zealand Health Plan must—
 - (a) NZBOS’s role in providing oversight and clinical governance of the organ donation system and in providing support to the transplantation system; or
 - (b) protecting the gift status, donation, collection, processing, and supply of blood or controlled human substances (as defined in [section 55](../2008/28-human-tissue-act-2008.md#DLM1154231) of the Human Tissue Act 2008); or
 - (c) withdrawal of contaminated blood or contaminated controlled human substances from supply.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): repealed, on 30 June 2024, by [section 33](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939865) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575612"></a>
 
@@ -1451,13 +1651,19 @@ The objectives of HQSC are to lead and co-ordinate work across the health sector
 - (a) the Ministry of Health; and
 - (b) Health New Zealand; and
 - (c) the Health and Disability Commissioner; and
-- (d) the Māori Health Authority; and
+- (d) *\[Repealed\]*
 - (e) providers; and
 - (f) healthcare professional bodies (for example, colleges); and
 - (g) any groups representing the interests of consumers of services; and
 - (h) any other organisations, groups, or individuals that HQSC considers have an interest in, or will be affected by, its work.
 
 (3) The Minister must, as soon as practicable after giving a notice to HQSC under subsection (1)(j)(ii), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(2)(d): repealed, on 30 June 2024, by [section 34](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939866) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575585"></a>
 
@@ -1594,101 +1800,41 @@ In making appointments to a committee of a board of an organisation, the board m
 
 #### 89 Hauora Māori Advisory Committee
 
-(1) The Minister must establish a Hauora Māori Advisory Committee in accordance with [section 90](#LMS651502).
+(1) The Minister must establish a Hauora Māori Advisory Committee to advise the Minister on any matter relating to hauora Māori that the Minister requests.
 
-(2) The functions of the committee are—
+(2) The committee comprises 8 members appointed by the Minister after consulting the Minister for Māori Development.
 
-- (a) to provide advice to the Minister on the matters specified in subsection (3); and
-- (b) to advise the Minister for the purposes of [sections 61](#LMS575551) and [62](#LMS575552); and
-- (c) to provide any other advice that the Minister requests.
+(3) [Section 87](#LMS575599) otherwise applies to the committee and the appointment of its members.
 
-(3) The Minister must seek and consider the committee’s advice before exercising any power to—
+<details><summary>Amendment history</summary>
 
-- (a) appoint or remove members of the board of the Māori Health Authority Board; and
-- (b) require the Māori Health Authority to develop an improvement plan; and
-- (c) issue letters of expectation to the Māori Health Authority; and
-- (d) issue directions to the Māori Health Authority; and
-- (e) require amendments to the Māori Health Authority’s statement of intent or statement of performance expectations.
+- Section 89: replaced, on 30 June 2024, by [section 35](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939868) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(4) The committee may regulate its own procedure in any manner the committee thinks fit.
-
-(5) If—
-
-- (a) the Minister is required to consider the committee’s advice on a matter under this Act; and
-- (b) the Minister does not agree with that advice; and
-- (c) the matter to which advice relates requires public notification under this Act,—
-
-the public notification must indicate that the Minister did not agree with the committee’s advice.
+</details>
 
 <a id="LMS651502"></a>
 
 #### 90 Membership of Hauora Māori Advisory Committee
 
-(1) The Hauora Māori Advisory Committee comprises 8 members, of whom—
+<details><summary>Amendment history</summary>
 
-- (a) 6 are appointed for a term not exceeding 3 years—
-  - (i) by the Minister on the nomination of all the iwi-Māori partnership boards; or
-  - (ii) by the Minister if, and to the extent that, a nomination is not made; and
-- (b) 2 are appointed for a term not exceeding 3 years—
-  - (i) by the Minister on the nomination of all the organisations listed in [Schedule 2](#LMS659388); or
-  - (ii) by the Minister if, and to the extent that, a nomination is not made.
+- Section 90: repealed, on 30 June 2024, by [section 36](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939869) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-(2) A nomination must—
+</details>
 
-- (a) be made in writing to the Minister not later than 2 months after the relevant member’s term of office expires or a vacancy arises; and
-- (b) be signed,—
-  - (i) if subsection (1)(a)(i) applies, by all the chairpersons of the iwi-Māori partnership boards to indicate their accord; and
-  - (ii) if subsection (1)(b)(i) applies, by all the chairpersons of the organisations to indicate their accord.
-
-(3) The Minister must appoint a member of the committee—
-
-- (a) as soon as practicable after receiving their nomination; or
-- (b) as soon as practicable, if subsection (1)(a)(ii) or (b)(ii) applies.
-
-(4) [Section 87(4)](#LMS575599) applies to the committee and the appointment of its members.
-
-(5) The Minister must, on the recommendation of the committee, appoint a chairperson, and, if no recommendation is made, the Minister must appoint the chairperson.
-
-(6) The Minister may, by written notice,—
-
-- (a) terminate the appointment of a member appointed under subsection (1)(a)(ii) or (b)(ii); and
-- (b) terminate the appointment of a member appointed under subsection (1)(a)(i) or (b)(i) only at the request of all the chairpersons of the iwi-Māori partnership boards or the organisations (as the case may be).
-
-(7) Until the date that this section takes effect, [clause 6](#LMS658777) of Schedule 1 provides for the appointment of members. This subsection is repealed on that date.
-
-2024-07-01
-
-[Pae Ora (Healthy Futures) Act 2022](#LMS575399)
-
-Section 90(7) is repealed on the date that section 90 takes effect (which is 2 years after commencement date — see Schedule 1 clause 6(1)).
+*\[Repealed\]*
 
 <a id="LMS663210"></a>
 
 #### 91 Listing of organisations in Schedule 2
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, amend [Schedule 2](#LMS659388) by adding or removing the name of an organisation.
+<details><summary>Amendment history</summary>
 
-(2) Before making a recommendation, the Minister must consult the Minister for Māori Development and have regard to the need for the Hauora Māori Advisory Committee to represent the perspectives of organisations that—
+- Section 91: repealed, on 30 June 2024, by [section 36](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939869) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
-- (a) are governed, managed, or mainly staffed by Māori; and
-- (b) individually or collectively hold system level insights in relation to—
-  - (i) the needs or aspirations of particular groups of Māori health consumers (for example, tangata whaikaha or takatāpui); and
-  - (ii) the challenges and opportunities for the Māori health workforce; and
-  - (iii) the challenges and opportunities for Māori providers of services.
+</details>
 
-(3) Subsection (2) does not apply if the Minister is recommending the removal of an organisation from [Schedule 2](#LMS659388) at the organisation’s request.
-
-(4) An Order in Council under this section is secondary legislation (see [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+*\[Repealed\]*
 
 ### National advisory committee on health services ethics
 
@@ -1723,7 +1869,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 (1) The Minister must establish an expert advisory committee on public health.
 
-(2) The purpose of the committee is to provide independent advice to the Minister, the Public Health Agency, Health New Zealand, and the Māori Health Authority on the following matters:
+(2) The purpose of the committee is to provide independent advice to the Minister, the Public Health Agency, and Health New Zealand on the following matters:
 
 - (a) public health issues, including factors underlying the health of people, whānau, and communities:
 - (b) the promotion of public health:
@@ -1738,6 +1884,12 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 (5) Each member of the committee is appointed on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
+<details><summary>Amendment history</summary>
+
+- Section 93(2): amended, on 30 June 2024, by [section 37](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939870) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS575634"></a>
 
 ## Part 4 General
@@ -1750,11 +1902,11 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 #### 94 Arrangements relating to payments
 
-(1) The Crown, Health New Zealand, or the Māori Health Authority may, subject to [section 95](#LMS575619), give notice (**notice**) of the terms and conditions (**terms and conditions**) on which it will make payment to any person or persons.
+(1) The Crown or Health New Zealand may, subject to [section 95](#LMS575619), give notice (**notice**) of the terms and conditions (**terms and conditions**) on which it will make payment to any person or persons.
 
 (2) A person who accepts the payment referred to in the notice is deemed to accept the terms and conditions.
 
-(3) Compliance by the person with the terms and conditions may be enforced by the Crown or health entity (as the case may be) as if the person had signed a deed under which the person agreed to the terms and conditions.
+(3) Compliance by the person with the terms and conditions may be enforced by the Crown or Health New Zealand (as the case may be) as if the person had signed a deed under which the person agreed to the terms and conditions.
 
 (4) The terms and conditions, unless the notice expressly provides otherwise, are deemed to include a provision to the effect that 12 weeks’ notice must be given of any amendment or revocation of the terms and conditions.
 
@@ -1763,6 +1915,13 @@ to consider matters specified by the Minister and to report to the Minister or a
 (6) The notice (including any amendment or revocation) must be made publicly available as soon as practicable after it is made.
 
 (7) No notice may be issued under this section that would bind Pharmac or NZBOS.
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): amended, on 30 June 2024, by [section 38(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939872) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 94(3): amended, on 30 June 2024, by [section 38(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939872) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575619"></a>
 
@@ -1843,13 +2002,15 @@ A health entity must comply with any requirement specified in regulations made u
 
 (2) The first review must be completed no later than 5 years after the commencement of this Act.
 
-(3) The Director-General must—
-
-- (a) review the Act in consultation with the Māori Health Authority; and
-- (b) have particular regard to the views of the Māori Health Authority; and
-- (c) prepare a report of the review.
+(3) The Director-General must prepare a report of the review.
 
 (4) The Minister must present the report to the House of Representatives as soon as practicable after it has been completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(3): replaced, on 30 June 2024, by [section 39](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939873) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575630"></a>
 
@@ -1875,8 +2036,8 @@ A health entity must comply with any requirement specified in regulations made u
 **Regional arrangements**
 
 - (a) specifying regional arrangements—
-  - (i) through which Health New Zealand and the Māori Health Authority must provide and arrange services; and
-  - (ii) which must be maintained by Health New Zealand and the Māori Health Authority:
+  - (i) through which Health New Zealand must provide and arrange services; and
+  - (ii) which must be maintained by Health New Zealand:
 
 **Information to be supplied by health entities**
 
@@ -1896,7 +2057,7 @@ A health entity must comply with any requirement specified in regulations made u
 
 **Provision of services**
 
-- (e) requiring Health New Zealand or the Māori Health Authority to provide or arrange for the provision of any specified services:
+- (e) requiring Health New Zealand to provide or arrange for the provision of any specified services:
 
 **Entitlement cards**
 
@@ -1918,7 +2079,7 @@ A health entity must comply with any requirement specified in regulations made u
 
 **Dispute resolution**
 
-- (n) for the purpose of [section 32](#LMS575513), prescribing procedural matters and requirements:
+- (n) *\[Repealed\]*
 
 **Eligible people**
 
@@ -1931,7 +2092,7 @@ A health entity must comply with any requirement specified in regulations made u
 
 **Procedural and other requirements**
 
-(2) The Minister must consult Health New Zealand and the Māori Health Authority before recommending the making of regulations under subsection (1)(a).
+(2) The Minister must consult Health New Zealand before recommending the making of regulations under subsection (1)(a).
 
 (3) Regulations under subsection (1)(m) may be made only—
 
@@ -1947,7 +2108,7 @@ A health entity must comply with any requirement specified in regulations made u
 
 (5) Regulations under subsection (1)(e) may not—
 
-- (a) require the supply of services to or by any named individuals or organisations (other than Health New Zealand or the Māori Health Authority); or
+- (a) require the supply of services to or by any named individuals or organisations (other than Health New Zealand); or
 - (b) specify the price for any services.
 
 (6) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -1961,6 +2122,18 @@ A health entity must comply with any requirement specified in regulations made u
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1)(a)(i): amended, on 30 June 2024, by [section 40(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)(a)(ii): amended, on 30 June 2024, by [section 40(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)(e): amended, on 30 June 2024, by [section 40(2)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)(n) heading: repealed, on 30 June 2024, by [section 40(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(1)(n): repealed, on 30 June 2024, by [section 40(3)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(2): amended, on 30 June 2024, by [section 40(4)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 102(5)(a): amended, on 30 June 2024, by [section 40(5)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939874) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575633"></a>
 
@@ -2074,15 +2247,19 @@ In this Part, unless the context otherwise requires,—
 
 #### 5 Determination of localities and locality plans
 
-(1) [Section 54](#LMS575541), which requires localities to be determined, takes effect 2 years after the commencement date.
+<details><summary>Amendment history</summary>
 
-(2) [Section 55](#LMS575542), which requires a locality plan to be developed for each locality, takes effect 3 years after the commencement date.
+- Schedule 1 clause 5: repealed, on 30 June 2024, by [section 41(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS658777"></a>
 
 #### 6 Initial appointment of members of Hauora Māori Advisory Committee
 
-(1) [Section 90](#LMS651502) takes effect on the date that is 2 years after the commencement date.
+(1) *\[Repealed\]*
 
 (2) On the commencement date, the Hauora Māori Advisory Committee comprises 8 members appointed—
 
@@ -2094,6 +2271,12 @@ In this Part, unless the context otherwise requires,—
 (4) [Section 87(4)](#LMS575599) applies to the committee and the appointment of its members.
 
 (5) The Minister may, by written notice, terminate the appointment of a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(1): repealed, on 30 June 2024, by [section 41(1)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575656"></a>
 
@@ -2485,11 +2668,260 @@ Despite the repeal of the former Act, a notice given under [section 88](https://
 - (a) continues in force on and after the commencement date; and
 - (b) is deemed to have been made under [section 94](#LMS575617) of this Act.
 
+<a id="LMS974452"></a>
+
+## Part 2 Provisions relating to Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974507"></a>
+
+#### 32 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939820)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974508"></a>
+
+#### 33 Disestablishment of Māori Health Authority
+
+On the commencement date, the Māori Health Authority is disestablished.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974509"></a>
+
+#### 34 Determination of localities and locality plans
+
+(1) [Section 54](#LMS575541), which requires localities to be determined, takes effect on 1 July 2029.
+
+(2) [Section 55](#LMS575542), which requires a locality plan to be developed for each locality, takes effect on 1 July 2030.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974510"></a>
+
+#### 35 Membership of Hauora Māori Advisory Committee continued
+
+(1) The Hauora Māori Advisory Committee established under this Act before the commencement date continues as if it were established under [section 89](#LMS575602) as amended by the amendment Act.
+
+(2) A person who, immediately before the commencement date, was a member of the Hauora Māori Advisory Committee continues, subject to any terms and conditions of their appointment,—
+
+- (a) to be a member of the committee after the commencement date; and
+- (b) to hold any office on the committee that they held immediately before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 35: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974511"></a>
+
+#### 36 Transfers from Māori Health Authority to Health New Zealand
+
+(1) On the commencement date,—
+
+- (a) all assets belonging to the Māori Health Authority vest in Health New Zealand; and
+- (b) all information and documents held by the Māori Health Authority are held by Health New Zealand; and
+- (c) all money payable to or by the Māori Health Authority becomes payable to or by Health New Zealand; and
+- (d) all rights, liabilities, contracts, entitlements, undertakings, and engagements of the Māori Health Authority become the rights, liabilities, contracts, entitlements, undertakings, and engagements of Health New Zealand; and
+- (e) subject to subclause (4), every employee of the Māori Health Authority becomes an employee of Health New Zealand on the same terms and conditions as applied immediately before they became an employee of Health New Zealand; and
+- (f) anything done, or omitted to be done, or that is to be done, by or in relation to the Māori Health Authority is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to Health New Zealand; and
+- (g) proceedings, inquiries, and investigations under any enactment that may be commenced, continued, or enforced by or against the Māori Health Authority (including as an interested party or intervenor) or in relation to the Māori Health Authority may instead be commenced, continued, or enforced by or against or in relation to Health New Zealand without amendment to the proceedings; and
+- (h) a matter or thing that could, but for this clause, have been done or completed by the Māori Health Authority may be done or completed by Health New Zealand.
+
+(2) The transfer of information from the Māori Health Authority to Health New Zealand under subclause (1) does not constitute an action that is a breach of information privacy principle 8 or 11 within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+(3) The disestablishment of the Māori Health Authority does not, by itself, affect any of the following matters:
+
+- (a) any decision made, or anything done or omitted to be done, by the Māori Health Authority in relation to the performance or exercise of its functions, powers, or duties under any enactment:
+- (b) any proceedings commenced by or against the Māori Health Authority:
+- (c) any other matter or thing arising out of the Māori Health Authority’s performance or exercise, or purported performance or exercise, of its functions, powers, or duties under any enactment.
+
+(4) Despite subclause (1)(e), the chief executive of the Māori Health Authority does not become an employee of Health New Zealand under this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 36: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974512"></a>
+
+#### 37 Consequences of transfer for purposes of Inland Revenue Acts
+
+For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), the Māori Health Authority and Health New Zealand are treated as the same person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 37: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974513"></a>
+
+#### 38 References to Māori Health Authority
+
+On and from the commencement date, unless the context otherwise requires, a reference in any enactment, notice, instrument, contract, or other document to the Māori Health Authority must be read as a reference to Health New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974514"></a>
+
+#### 39 Effect of transfer of contracts and engagements of Māori Health Authority
+
+To avoid doubt, the transfer of a contract or an engagement of the Māori Health Authority under [clause 36](#LMS974511) does not affect the scope of the contract or engagement or the application of the terms and conditions of the contract or engagement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974517"></a>
+
+#### 40 Transfer of employees of Māori Health Authority to Health New Zealand
+
+(1) This clause applies to an employee of the Māori Health Authority if, before the commencement date, the employee is notified in writing by the chief executive of the Māori Health Authority that—
+
+- (a) this clause applies to the employee; and
+- (b) on the commencement date, the employee will become an employee of Health New Zealand.
+
+(2) On the commencement date, the employee becomes an employee of Health New Zealand on the same terms and conditions as applied to the employee immediately before the commencement date.
+
+(3) The following applies if, immediately before the commencement date, the employee was covered by a collective agreement (the **earlier agreement**) between the chief executive of the Māori Health Authority and a union of which the employee was a member (the **union**):
+
+- (a) on the commencement date, Health New Zealand and the union are parties to a new collective agreement:
+- (b) the terms and conditions of the new collective agreement are the same as the earlier agreement, subject to any necessary modifications:
+- (c) the employee is covered by the new collective agreement as long as they remain a member of the union.
+
+(4) To avoid doubt, subclause (3)—
+
+- (a) does not entitle an employee who was not covered by the earlier agreement to be covered by the new collective agreement; and
+- (b) does not prevent the parties to the new collective agreement from varying or terminating the agreement in accordance with the terms of the agreement and other applicable law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974518"></a>
+
+#### 41 Employment continuous for purpose of certain entitlements
+
+(1) If an employee of the Māori Health Authority is moving by operation of [clause 36](#LMS974511) to be an employee of Health New Zealand, their employment is to be treated as continuous for the purposes of—
+
+- (a) entitlements under the following provisions in [Part 2](../2003/129-holidays-act-2003.md#DLM236869) of the Holidays Act 2003:
+  - (i) [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) (annual holidays); and
+  - (ii) [subpart 3](../2003/129-holidays-act-2003.md#DLM237118) (public holidays); and
+  - (iii) [subpart 4](../2003/129-holidays-act-2003.md#DLM237155) (sick leave and bereavement leave); and
+  - (iv) [subpart 5](../2003/129-holidays-act-2003.md#LMS185313) (family violence leave); and
+- (b) entitlements to leave under the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103); and
+- (c) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
+- (d) entitlements under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000); and
+- (e) entitlements or obligations that—
+  - (i) are under any other enactment or under a contract; and
+  - (ii) relate to employment.
+
+(2) For the purpose of subclause (1)(a),—
+
+- (a) the period of employment of the employee with the Māori Health Authority that ends with the date on which the employee moved to Health New Zealand must be treated as a period of employment with Health New Zealand for the purpose of determining the employee’s entitlement to annual holidays, sick leave, bereavement leave, and family violence leave; and
+- (b) the chief executive of the Māori Health Authority must not pay the employee for annual holidays or alternative holidays not taken before the date on which the employee moved to the position in Health New Zealand; and
+- (c) the chief executive of Health New Zealand must recognise the employee’s entitlement to—
+  - (i) any sick leave, including any sick leave carried over under [section 66](../2003/129-holidays-act-2003.md#DLM237163) of the Holidays Act 2003, not taken before the date on which the employee moved to the position in Health New Zealand; and
+  - (ii) any annual holidays not taken before the date on which the employee moved to the position in Health New Zealand; and
+  - (iii) any alternative holidays not taken or exchanged for payment under [section 61](../2003/129-holidays-act-2003.md#DLM237149) of that Act before the date on which the employee moved to the position in Health New Zealand; and
+  - (iv) any holidays not taken before the date on which the employee moved to the position in Health New Zealand in relation to which there was an agreement between the employee and the Māori Health Authority under [section 44A](../2003/129-holidays-act-2003.md#DLM1655207) or [44B](../2003/129-holidays-act-2003.md#DLM3635933) of that Act.
+
+(3) For the purpose of subclause (1)(b),—
+
+- (a) the period of employment of the employee with the Māori Health Authority that ends with the date on which the employee moved to Health New Zealand must be treated as a period of employment with Health New Zealand; and
+- (b) the chief executive of Health New Zealand must treat any notice given to or by the chief executive of the Māori Health Authority under the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) as if it had been given to or by the chief executive of Health New Zealand.
+
+(4) For the purpose of subclause (1)(c), the employment of the employee in the position with Health New Zealand is not new employment within the meaning of that term in the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+
+(5) For the purpose of subclause (1)(d), in the definition of Government service in [section 2(1)](../1956/47-superannuation-act-1956.md#DLM446007) of the Government Superannuation Fund Act 1956, a health service includes, for the avoidance of doubt, Health New Zealand and the Māori Health Authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974519"></a>
+
+#### 42 Application of sections 14 and 15 of Health Sector (Transfers) Act 1993
+
+(1) [Section 14](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295137) of the Health Sector (Transfers) Act 1993—
+
+- (a) applies with all necessary modifications to a person who becomes an employee of Health New Zealand by operation of [clause 36](#LMS974511); and
+- (b) must be read as if the contract of service were transferred under that clause.
+
+(2) [Section 15](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295138) of the Health Sector (Transfers) Act 1993 applies to an employee who becomes an employee of Health New Zealand by operation of [clause 36](#LMS974511).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939875) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
+<a id="LMS974520"></a>
+
+#### 43 Employment policies
+
+(1) The employment policies of the Māori Health Authority—
+
+- (a) continue to apply after the commencement date—
+  - (i) in relation to an employee who becomes an employee of Health New Zealand by operation of [clause 36](#LMS974511); and
+  - (ii) with all necessary modifications; and
+- (b) may be replaced by Health New Zealand by written notice to that employee.
+
+(2) Health New Zealand must undertake a reasonable consultation process before introducing any employment policy that is reasonably likely to have a material effect on that employee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43: inserted, on 30 June 2024, by [section 41(2)(a)](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939895) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
+
 <a id="LMS659388"></a>
 
 ## Schedule 2 Organisations for purpose of section 90(1)(b)(i)
 
 [ss 90](#LMS651502), [91](#LMS663210)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 30 June 2024, by [section 42](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939876) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+
+</details>
 
 <a id="LMS575971"></a>
 
@@ -4957,6 +5389,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939820) (2024 No 5)
 
 [Pae Ora (Iwi-Māori Partnership Boards) Order 2023](../../../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md#LMS845853) (SL 2023/156)
 
