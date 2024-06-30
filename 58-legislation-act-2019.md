@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 June 2024
 
 **Assent:** 28 October 2019
 
@@ -3710,7 +3710,6 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
 | Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |  |
-| Forests Act 1949 | [63ZZI](../1949/19-forests-act-1949.md#LMS727579) |  |
 | Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |  |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
@@ -3745,7 +3744,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 - Schedule 4 Part 1 Companies Act 1993: inserted, on 29 November 2022, by [section 405(7)](../1993/105-companies-act-1993.md#LMS791483) of the Companies Act 1993 (1993 No 105).
 - Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Schedule 4 Part 1 Forests Act 1949: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Part 1 Forests Act 1949: amended, on 30 June 2024, by [section 20](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963745) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 4 Part 1 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 4 Part 1 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -3783,6 +3782,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [section 20](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963745)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
