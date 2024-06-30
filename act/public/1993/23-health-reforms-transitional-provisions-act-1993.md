@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 30 June 2024
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -115,13 +115,11 @@ Title
 - (c) contingent liabilities; and
 - (d) interests of any kind in any of the foregoing
 
-**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
-
 **predecessor in title**, in relation to Health New Zealand, means any of its predecessors in title that was a DHB, an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
 **publicly-owned health and disability organisation**—
 
-- (a) means Health New Zealand, the Māori Health Authority, NZBOS, HQSC, and Pharmac; and
+- (a) means Health New Zealand, NZBOS, HQSC, and Pharmac; and
 - (b) includes any companies wholly or partially owned by those organisations
 
 **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -194,10 +192,11 @@ and the word **transferred** has a corresponding meaning
 - Section 2(1) **HPA**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **HQSC**: inserted, on 9 November 2010, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 2(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 2(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **predecessor in title**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **publicly-owned health and disability organisation**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **publicly-owned health and disability organisation** paragraph (a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **RHMU**: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) **transfer** paragraph (f): amended, on 1 January 2001, by [section 5(3)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **transferee**: substituted, on 1 January 2001, by [section 5(1)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
@@ -218,13 +217,15 @@ The purposes of this Act are as follows:
 - (a) to provide for assets, liabilities, or functions within the public health and disability sector to be transferred to the Crown or to certain specified bodies within that sector:
 - (b) to provide for the effect and the consequences of—
   - (i) transfers, in accordance with this Act, of assets, liabilities, or functions within the public health and disability sector:
-  - (ii) sales or other dispositions of land by Health New Zealand or the Māori Health Authority:
-- (c) to permit Health New Zealand or the Māori Health Authority, subject to specified conditions, to sell or dispose of land that is subject to trusts or certain other restrictions.
+  - (ii) sales or other dispositions of land by Health New Zealand:
+- (c) to permit Health New Zealand, subject to specified conditions, to sell or dispose of land that is subject to trusts or certain other restrictions.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 January 2001, by [section 6](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83593) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2A(b)(ii): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2A(b)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2A(c): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2A(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -475,9 +476,9 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 <a id="DLM295116"></a>
 
-#### 11A Power of Health New Zealand and Māori Health Authority to deal with trust land
+#### 11A Power of Health New Zealand to deal with trust land
 
-(1) Subject to this section and [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, the powers of Health New Zealand or the Māori Health Authority to sell, exchange, mortgage, or charge land may be exercised by Health New Zealand or the Māori Health Authority in respect of land held in trust for any purpose, despite the terms of that trust.
+(1) Subject to this section and [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, the powers of Health New Zealand to sell, exchange, mortgage, or charge land may be exercised by Health New Zealand in respect of land held in trust for any purpose, despite the terms of that trust.
 
 (2) The proceeds of any sale effected pursuant to subsection (1), and the land or money obtained by any exchange effected pursuant to subsection (1), are to be subject, so far as may be practicable, to the same trusts as the land so disposed of, or to any similar trusts that the Attorney-General may approve.
 
@@ -490,15 +491,18 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 (5) Any question as to whether subsection (4) prevents the sale of any land may be determined by the Attorney-General.
 
-(6) No mortgage or charge given by Health New Zealand or the Māori Health Authority in respect of any land that is held in trust for any purpose may contain or imply any power of sale of the land, whether or not the mortgage or charge purports to do so.
+(6) No mortgage or charge given by Health New Zealand in respect of any land that is held in trust for any purpose may contain or imply any power of sale of the land, whether or not the mortgage or charge purports to do so.
 
 1983 No 134 ss 75, 77(3)
 
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11A heading: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11A heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 11A(1): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11A(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 11A(6): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11A(6): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -507,14 +511,14 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 #### 11B Power of Minister of Health to cancel Crown endowment
 
-(1) The Minister of Health may, by written notice given to Health New Zealand or the Māori Health Authority, declare that any land vested in Health New Zealand or the Māori Health Authority (being land that the Attorney-General has, by written notice to the Minister of Health, declared to be Crown endowment land) is no longer subject to the Crown endowment.
+(1) The Minister of Health may, by written notice given to Health New Zealand, declare that any land vested in Health New Zealand (being land that the Attorney-General has, by written notice to the Minister of Health, declared to be Crown endowment land) is no longer subject to the Crown endowment.
 
 (2) Where a notice is given by the Minister of Health under subsection (1), from the date of the notice the land—
 
 - (a) ceases to be subject to the Crown endowment; and
-- (b) subject to [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand or the Māori Health Authority free from the terms of the Crown endowment.
+- (b) subject to [section 99](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575626) of the Pae Ora (Healthy Futures) Act 2022, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by Health New Zealand free from the terms of the Crown endowment.
 
-(3) The Attorney-General may declare any land vested in Health New Zealand or the Māori Health Authority to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
+(3) The Attorney-General may declare any land vested in Health New Zealand to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
 
 - (a) the purpose of the Crown endowment can no longer be attained or ascertained:
 - (b) it is uncertain whether the land is Crown endowment land.
@@ -522,8 +526,11 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11B(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 11B(2)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11B(2)(b): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 11B(3): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11B(3): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -532,14 +539,14 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 #### 11C Power of DHB to apply proceeds of sale of Crown endowment land
 
-(1) Subject to subsection (2), where Health New Zealand or the Māori Health Authority holds in trust the proceeds of the sale of any land (being land that was, at the time of the sale, subject to a Crown endowment), Health New Zealand or the Māori Health Authority may, despite the terms of that endowment, and whether the land was sold before or after the commencement of this section, apply the proceeds of the sale—
+(1) Subject to subsection (2), where Health New Zealand holds in trust the proceeds of the sale of any land (being land that was, at the time of the sale, subject to a Crown endowment), Health New Zealand may, despite the terms of that endowment, and whether the land was sold before or after the commencement of this section, apply the proceeds of the sale—
 
-- (a) for the purposes of any health services or disability support services, or both, provided by Health New Zealand or the Māori Health Authority; or
-- (b) for any purpose for which Health New Zealand or the Māori Health Authority may lawfully apply its own property.
+- (a) for the purposes of any health services or disability support services, or both, provided by Health New Zealand; or
+- (b) for any purpose for which Health New Zealand may lawfully apply its own property.
 
-(2) The power conferred by subsection (1) may be exercised in respect of the proceeds of the sale of any land only if the Attorney-General, by written notice given to Health New Zealand or the Māori Health Authority, declares that the land sold (whether before or after the commencement of this section) was Crown endowment land.
+(2) The power conferred by subsection (1) may be exercised in respect of the proceeds of the sale of any land only if the Attorney-General, by written notice given to Health New Zealand, declares that the land sold (whether before or after the commencement of this section) was Crown endowment land.
 
-(3) A notice may be given under subsection (2) in respect of land sold by Health New Zealand or the Māori Health Authority even if either or both of the following applies:
+(3) A notice may be given under subsection (2) in respect of land sold by Health New Zealand even if either or both of the following applies:
 
 - (a) the purpose of the Crown endowment can no longer be attained or ascertained:
 - (b) it is uncertain whether the land sold was Crown endowment land.
@@ -548,7 +555,12 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 - Section 11C: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 11C(1): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11C(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 11C(1)(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 11C(1)(b): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 11C(2): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11C(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11C(3): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11C(3): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -557,11 +569,12 @@ For the avoidance of doubt, it is hereby declared that, subject to [sections 11 
 
 #### 11D Saving in respect of Charitable Trusts Act 1957
 
-Nothing in this Act prevents Health New Zealand or the Māori Health Authority from exercising the rights conferred on trustees by [Part 3](../1957/18-charitable-trusts-act-1957.md#DLM309953) of the Charitable Trusts Act 1957.
+Nothing in this Act prevents Health New Zealand from exercising the rights conferred on trustees by [Part 3](../1957/18-charitable-trusts-act-1957.md#DLM309953) of the Charitable Trusts Act 1957.
 
 <details><summary>Amendment history</summary>
 
 - Section 11D: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11D: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11D: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -645,7 +658,7 @@ Nothing in [sections 11A to 11E](#DLM295116) limits the application of—
 (2) The provisions of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 do not apply in relation to any sale or other disposition of land by a transferee if the land sold or otherwise disposed of—
 
 - (a) is land that,—
-  - (i) before being transferred to, or vested in, the transferee under this Act or the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) had been given to the Crown, Health New Zealand, the Māori Health Authority, or any predecessors in title of Health New Zealand; and
+  - (i) before being transferred to, or vested in, the transferee under this Act or the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) had been given to the Crown, Health New Zealand, or any predecessors in title of Health New Zealand; and
   - (ii) is being sold or disposed of to the donor of the land or to the successor of the donor of the land (being the person who would have been entitled to the land under the will or intestacy of the donor had the donor owned the land at the date of the donor's death); or
 - (b) is land acquired by the transferee other than land acquired by virtue of—
   - (i) the operation of [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; or
@@ -667,6 +680,7 @@ Nothing in [sections 11A to 11E](#DLM295116) limits the application of—
 
 - Section 11H: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 11H(2)(a)(i): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 11H(2)(a)(i): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 11H(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 11H(4)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -2241,6 +2255,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
