@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 30 June 2024
 
 **Assent:** 12 November 2018
 
@@ -150,7 +150,7 @@ In this Act, unless the context otherwise requires,—
 
 **associated respondent** means a person against whom a protection order applies because of a direction made under [section 89](#LMS113146)
 
-**chief executive** means the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989
+**chief executive** means the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **child** means a person who is under the age of 18 years
 
@@ -416,7 +416,7 @@ For the purposes of this Act, a person (**A**) is in a **family relationship** w
 - (c) ordinarily shares a household with B (*see also* [section 13](#LMS112975)); or
 - (d) has a close personal relationship with B (*see also* [section 14](#LMS112984)).
 
-[1995 No 86 s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+1995 No 86 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <a id="LMS112975"></a>
 
@@ -480,7 +480,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS45
 
 This Act binds the Crown.
 
-1995 No 86 s 6
+1995 No 86 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <a id="LMS112846"></a>
 
@@ -556,8 +556,8 @@ In this Part, unless the context otherwise requires,—
 - (j) New Zealand Police:
 - (k) Oranga Tamariki—Ministry for Children:
 - (l) Ministry of Social Development:
-- (m) any government agency established in substitution for, or set up to take over any relevant function of, the departments and agencies listed in paragraphs (a) to (l):
-- (n) Māori Health Authority (that is, the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022)
+- (m) any government agency established in substitution for, or set up to take over any relevant function of, the departments and agencies listed in paragraphs (a) to (l)
+- (n) *\[Repealed\]*
 
 **victim**, of family violence, means a person who—
 
@@ -573,7 +573,7 @@ In this Part, unless the context otherwise requires,—
 - Section 19 **specified government agency** paragraph (e): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 19 **specified government agency** paragraph (f): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 19 **specified government agency** paragraph (g): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 19 **specified government agency** paragraph (n): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 19 **specified government agency** paragraph (n): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -1706,7 +1706,7 @@ A protection order has, as standard conditions, that the respondent must not—
 No consent under [section 91](#LMS113150) can authorise contact inconsistent with—
 
 - (a) an order for supervised contact in relation to a child:
-- (b) no-contact conditions imposed by a direction under section 168A of the Criminal Procedure Act 2011.
+- (b) no-contact conditions imposed by a direction under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) of the Criminal Procedure Act 2011.
 
 <a id="LMS113153"></a>
 
@@ -3208,7 +3208,7 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 
 (4) Subsection (3) applies whether that knowledge of the respondent or any associated respondent, or both, holding a firearms licence arises from inquiries under subsection (2), the terms of the protection order, or in any other way.
 
-(5) If this section applies, the officer in charge of the Police station must, in every case, arrange for an appropriate person to consider immediately whether or not the powers conferred by section 18 (warrantless searches associated with arms, including in cases of family violence) of the Search and Surveillance Act 2012 should be exercised in that case.
+(5) If this section applies, the officer in charge of the Police station must, in every case, arrange for an appropriate person to consider immediately whether or not the powers conferred by [section 18](../2012/24-search-and-surveillance-act-2012.md#DLM2136653) (warrantless searches associated with arms, including in cases of family violence) of the Search and Surveillance Act 2012 should be exercised in that case.
 
 1995 No 86 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -3224,7 +3224,7 @@ If an application is made under [section 159](#LMS113233) or [160](#LMS113234) i
 - (b) dismiss the proceedings; or
 - (c) otherwise finally determine the proceedings.
 
-(2) Subsection (1) does not apply to a decision to make or refuse to make a protection order under [section 123B](../2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002 (*see* section 123H of that Act, which ensures that an appeal against a decision of that kind is an appeal against the sentence imposed for an offence).
+(2) Subsection (1) does not apply to a decision to make or refuse to make a protection order under [section 123B](../2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002 (*see* [section 123H](../2002/9-sentencing-act-2002.md#LMS220566) of that Act, which ensures that an appeal against a decision of that kind is an appeal against the sentence imposed for an offence).
 
 (3) A party to proceedings in which there is made a decision to which subsection (1) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
@@ -3835,7 +3835,7 @@ In complying with [section 201(1) or (2)](#LMS113307), the service provider must
 
 - (a) [section 236](../2016/49-district-court-act-2016.md#DLM6942637) or [237](../2016/49-district-court-act-2016.md#DLM6942641) of the District Court Act 2016; or
 - (b) [section 173](../2016/48-senior-courts-act-2016.md#DLM5759546) or [174](../2016/48-senior-courts-act-2016.md#DLM6143310) of the Senior Courts Act 2016; or
-- (c) regulations made under [section 249(d)](#LMS113382) of this Act; or
+- (c) regulations made under [section 249(1)(d)](#LMS113382) of this Act; or
 - (d) any other enactment.
 
 (5) This section does not affect or limit any collection, use, or disclosure of the information authorised or required by or under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment.
@@ -3844,6 +3844,7 @@ In complying with [section 201(1) or (2)](#LMS113307), the service provider must
 
 <details><summary>Amendment history</summary>
 
+- Section 205(4)(c): editorial change made by the PCO, on 1 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 205(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -5768,6 +5769,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 5](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716107)
 
