@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2023-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 October 2023
+**Version as at:** 30 June 2024
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -108,8 +108,8 @@ Title
 - (k) every school board (as defined in [section 15(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Children’s Act 2014):
 - (l) every early childhood service (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
 - (m) any person, body, or organisation that provides regulated services (as specified in [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325) of the Children’s Act 2014):
-- (n) any organisation or class of organisation designated as a child welfare and protection agency by regulations made under [section 447(1)(ga)(i)](#DLM155080):
-- (o) the Māori Health Authority
+- (n) any organisation or class of organisation designated as a child welfare and protection agency by regulations made under [section 447(1)(ga)(i)](#DLM155080)
+- (o) *\[Repealed\]*
 
 **Children and Young People’s Commission** means the Children and Young People’s Commission established by [section 11](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733194) of the Children and Young People’s Commission Act 2022
 
@@ -202,8 +202,6 @@ Title
 **lay advocate** does not include any person who is a barrister or solicitor
 
 **mana tamaiti (tamariki)** means the intrinsic value and inherent dignity derived from a child’s or young person’s whakapapa (genealogy) and their belonging to a whānau, hapū, iwi, or family group, in accordance with tikanga Māori or its equivalent in the culture of the child or young person
-
-**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -314,7 +312,7 @@ but nothing in this subsection shall—
 - Section 2(1) **child welfare and protection agency**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **child welfare and protection agency** paragraph (j): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **child welfare and protection agency** paragraph (l): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 2(1) **child welfare and protection agency** paragraph (o): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **child welfare and protection agency** paragraph (o): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **Children and Young People’s Commission**: inserted, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 2(1) **Commissioner**: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -350,7 +348,7 @@ but nothing in this subsection shall—
 - Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **mana tamaiti (tamariki)**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 2(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Minister**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -2387,7 +2385,7 @@ A person to whom a document is produced for inspection under [section 61](#DLM15
 
 #### 65 Use of documents in subsequent proceedings
 
-(1) No document produced, pursuant to an order under [section 61](#DLM150044),is admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
+(1) No document produced, pursuant to an order under [section 61](#DLM150044), is admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
 
 (2) No document or information shall be privileged from being given in evidence in any proceedings under this Act or any other Act, and no objection to the admissibility of any document or information in any such proceedings shall be upheld, merely because the document or information was obtained as a result of the production of any document pursuant to an order under [section 61](#DLM150044).
 
@@ -15935,6 +15933,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Family Court (Family Court Associates) Legislation Act 2023 (2023 No 25): Part 2 [subpart 9](../2023/25-family-court-family-court-associates-legislation-act-2023.md#LMS716120)
 
