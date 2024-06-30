@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees and Charges) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 30 June 2024
 
 Jerry Mateparae, Governor-General
 
@@ -65,39 +65,19 @@ These regulations come into force on 1 March 2016.
 
 #### 4 Chief executive may exempt, waive, or refund fees and charges
 
-(1) The chief executive may grant an exemption from, or a waiver or refund of, any fee or charge for services (provided by the Ministry) specified in the Schedule, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
-
-- (a) the amount of the fee or charge is less than the reasonable cost of recovering the fee or charge:
-- (b) the Ministry has made an administrative error:
-- (c) the chief executive is satisfied that it would be unreasonable or unfair to require payment of the fee or charge:
-- (d) the chief executive considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
-
-(1A) An exemption, a waiver, or a refund granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to a particular case.
-
-(2) This regulation is revoked on 30 June 2024.
-
 2024-06-30
 
 [Food (Fees and Charges) Regulations 2015](#DLM6464400)
 
 this regulation 4 self revocation
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the secondary legislation.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4: inserted, on 1 July 2019, by [regulation 4](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203299) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
-- Regulation 4(1A): inserted, on 28 October 2021, by [regulation 57](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473708) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 4: revoked, on 30 June 2024, by [regulation 4(2)](#LMS229229).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6464407"></a>
 
@@ -115,15 +95,6 @@ this regulation 4 self revocation
 
 #### 5 Territorial authorities may exempt, waive, or refund fees
 
-(1) A territorial authority may grant an exemption from, or a waiver or refund of, any fee fixed by the territorial authority under [section 205](../../../act/public/2014/32-food-act-2014.md#DLM6087077) of the Food Act 2014, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
-
-- (a) the amount of the fee is less than the reasonable cost of recovering the fee:
-- (b) the territorial authority has made an administrative error:
-- (c) the territorial authority is satisfied that it would be unreasonable or unfair to require payment of the fee:
-- (d) the territorial authority considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
-
-(2) This regulation is revoked on 30 June 2024.
-
 2024-06-30
 
 [Food (Fees and Charges) Regulations 2015](#DLM6464400)
@@ -132,9 +103,11 @@ this regulation 5 self revocation
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5: inserted, on 1 July 2019, by [regulation 4](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203299) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
+- Regulation 5: revoked, on 30 June 2024, by [regulation 5(2)](#LMS229231).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6763205"></a>
 
@@ -285,12 +258,10 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Food (Fees and Charges) Amendment Regulations 2022](../2022/161-food-fees-and-charges-amendment-regulations-2022.md#LMS692455) (SL 2022/161)
 
-Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 57](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473708)
-
 [Food (Fees and Charges) Amendment Regulations 2019](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203290) (LI 2019/126)
 
 [Food (Fees and Charges) Amendment Regulations 2018](../2018/94-food-fees-and-charges-amendment-regulations-2018.md#LMS45271) (LI 2018/94)
 
 [Food (Fees and Charges) Amendment Regulations 2015](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646847) (LI 2015/311)
 
-Food (Fees and Charges) Regulations 2015 (LI 2015/96): [regulation 6](#DLM6763214)
+Food (Fees and Charges) Regulations 2015 (LI 2015/96): [regulations 4(2)](#LMS229229), [5(2)](#LMS229231), [6](#DLM6763214)
