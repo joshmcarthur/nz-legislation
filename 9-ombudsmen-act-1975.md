@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 26 June 1975
 
@@ -76,8 +76,8 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 
 - (a) a Crown Research Institute if the Crown Research Institute, whether alone or together with any other Crown Research Institute, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
 - (b) Health New Zealand if Health New Zealand, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
-- (c) a State enterprise if the State enterprise, whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
-- (d) the Māori Health Authority if the Māori Health Authority directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital).
+- (c) a State enterprise if the State enterprise, whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital).
+- (d) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
@@ -91,7 +91,7 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 - section 2(1) **public service agencies**: inserted, on 7 August 2020, by [section 113](../2020/40-public-service-act-2020.md#LMS359111) of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 2(2)(d): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(2)(d): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(5): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
@@ -1297,7 +1297,6 @@ Treasury
 | Climate Change Chief Executives Board | Ministry for the Environment |
 | Digital Executive Board | Department of Internal Affairs |
 | Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
-| Spatial Planning Board | Ministry for the Environment |
 
 <details><summary>Amendment history</summary>
 
@@ -1305,7 +1304,7 @@ Treasury
 - Schedule 1 Part 1B Climate Change Chief Executives Board: inserted, on 29 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md#LMS706295) of the Ombudsmen (Climate Change Chief Executives Board) Order 2022 (SL 2022/205).
 - Schedule 1 Part 1B Digital Executive Board: inserted, on 8 September 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/229-ombudsmen-digital-executive-board-order-2022.md#LMS726939) of the Ombudsmen (Digital Executive Board) Order 2022 (SL 2022/229).
 - Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
-- Schedule 1 Part 1B Spatial Planning Board: inserted, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825955) of the Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
+- Schedule 1 Part 1B Spatial Planning Board: repealed, on 30 June 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951551) of the Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63).
 - Schedule 1 Part 1B Strategic Planning Reform Board: repealed, on 1 July 2023, by [clause 4](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825955) Ombudsmen (Spatial Planning Board) Order 2023 (SL 2023/73).
 
 </details>
@@ -1454,8 +1453,6 @@ Local Government Commission
 
 Management agencies under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), if they are corporate bodies, in their role under pest management plans or pathway management plans
 
-Māori Health Authority
-
 Māori Heritage Council
 
 Māori Purposes Fund Board
@@ -1565,8 +1562,6 @@ Radio New Zealand Limited
 Related companies of Crown Research Institutes (within the meaning of [section 2(2)(a)](#DLM430989))
 
 Related companies of Health New Zealand
-
-Related companies of the Māori Health Authority
 
 Related companies of State enterprises (within the meaning of [section 2(2)(c)](#DLM430989))
 
@@ -1776,7 +1771,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
-- Schedule 1 Part 2 Māori Health Authority: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 Māori Health Authority: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1 Part 2 Māori Heritage Council: inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Schedule 1 Part 2 Māori Heritage Council: amended, on 24 October 2019, by [section 102(2)(c)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 2 Māori Purposes Fund Board: amended, on 24 October 2019, by [section 102(2)(d)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -1892,7 +1887,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Related companies of district health boards (within the meaning of section 2(2)(b)): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Related companies of Health New Zealand: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Related companies of hospital and health services: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part 2 Related companies of the Māori Health Authority: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 Related companies of the Māori Health Authority: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1 Part 2 Related companies of State enterprises: inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 - Schedule 1 Part 2 Related companies of State enterprises: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -2272,7 +2267,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
 
+Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63): [clause 4](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951551)
+
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 [Ombudsmen (Ministry for Regulation) Order 2024](../../../secondary-legislation/pco-drafted/2024/6-ombudsmen-ministry-for-regulation-order-2024.md#LMS936813) (SL 2024/6)
 
