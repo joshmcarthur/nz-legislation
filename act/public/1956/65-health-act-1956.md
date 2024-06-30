@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 25 October 1956
 
@@ -88,8 +88,6 @@ An Act to consolidate and amend the law relating to public health
 **infectious disease** means any disease for the time being specified in [Part 1](#DLM308730) or [Part 2](#DLM308741) of Schedule 1
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **medical examination**, in [Part 3A](#DLM307296), means the physical examination or testing of a person for the purpose of determining whether the person has or is likely to have an infectious disease, and includes—
 
@@ -198,7 +196,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **inspector**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **inspector of health**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 2(1) **medical examination**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **medical examination order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **medical officer of health**: amended, on 1 July 1993, by [section 2(6)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
@@ -882,7 +880,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (h) any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 - (j) an employee of Health New Zealand, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
-- (k) an employee of the Māori Health Authority, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
+- (k) *\[Repealed\]*
 - (l) an employee of the New Zealand Blood and Organ Service, for the purposes of exercising or performing any of that entity’s powers, duties, or functions under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) For the purposes of information privacy principle 11(1)(c) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
@@ -909,7 +907,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)(j): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 22C(2)(k): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22C(2)(k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22C(2)(l): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22C(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by [section 6](../2016/35-health-protection-amendment-act-2016.md#DLM6459803) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -920,9 +918,9 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 #### 22D Duty to provide health information
 
-(1) The Minister may at any time, by notice in writing, require Health New Zealand or the Māori Health Authority to provide, in such manner as may from time to time be required, such returns or other information as is specified in the notice concerning the condition or treatment of, or the services provided to, any individuals in order to obtain statistics for health purposes or for the purposes of advancing health knowledge, health education, or health research.
+(1) The Minister may at any time, by notice in writing, require Health New Zealand to provide, in such manner as may from time to time be required, such returns or other information as is specified in the notice concerning the condition or treatment of, or the services provided to, any individuals in order to obtain statistics for health purposes or for the purposes of advancing health knowledge, health education, or health research.
 
-(2) Subject to subsection (3), it is the duty of Health New Zealand or the Māori Health Authority to provide the returns or other information specified in a notice given to it under subsection (1) within such time, and in such form, as is specified in the notice.
+(2) Subject to subsection (3), it is the duty of Health New Zealand to provide the returns or other information specified in a notice given to it under subsection (1) within such time, and in such form, as is specified in the notice.
 
 (3) No information that would enable the identification of an individual may be provided under this section unless—
 
@@ -938,9 +936,11 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 - Section 22D: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22D(1): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22D(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22D(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22D(2): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(2): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22D(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -949,11 +949,12 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 #### 22E Duty to provide information for purposes of blood collection
 
-The Minister may, at any time, by notice in writing, require Health New Zealand or the Māori Health Authority to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in [section 22B](#DLM306584).
+The Minister may, at any time, by notice in writing, require Health New Zealand to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in [section 22B](#DLM306584).
 
 <details><summary>Amendment history</summary>
 
 - Section 22E: replaced, on 4 July 1998, by [section 2](../1998/86-health-amendment-act-1998.md#DLM428183) of the Health Amendment Act 1998 (1998 No 86).
+- Section 22E: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22E: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22E: amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 
@@ -1008,12 +1009,12 @@ shall constitute a lawful excuse for not disclosing information under this secti
 - (g) an area health board:
 - (h) a hospital board:
 - (i) the Department of Health:
-- (j) Health New Zealand:
-- (k) Māori Health Authority.
+- (j) Health New Zealand.
+- (k) *\[Repealed\]*
 
-(2) Every provider must, forthwith after a request by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
+(2) Every provider must, forthwith after a request by the Director-General or the chief executive of Health New Zealand or of Health Benefits Limited, make available any records of the provider that relate to the services concerned for inspection—
 
-- (a) by a person authorised in writing by the Director-General or the chief executive of Health New Zealand or the Māori Health Authority or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
+- (a) by a person authorised in writing by the Director-General or the chief executive of Health New Zealand or Health Benefits Limited (as the case may be) for this purpose, being a person who holds a professional qualification relevant to the services provided by the provider or any other person the Director-General or the chief executive considers appropriate; and
 - (b) for the purpose of verifying the claim for payment.
 
 (3) Any person authorised in accordance with subsection (2) to inspect the records of a provider may copy or take notes of those records for the purposes of the inspection.
@@ -1024,9 +1025,11 @@ shall constitute a lawful excuse for not disclosing information under this secti
 - Section 22G(1): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22G(1)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(1)(j): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 22G(1)(k): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(1)(k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(2): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 22G(2)(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 22G(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 22G(3): inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -9132,6 +9135,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
