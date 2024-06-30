@@ -10,9 +10,9 @@ gazetted: "2019-05-16"
 
 # Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/102/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/102/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 30 June 2024
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -82,7 +82,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) in [Part 1](#LMS67823) (recognition regime), an interest in a foreign passport fund:
 - (b) in [Part 2](#LMS67827) (application regime), an interest in a New Zealand passport fund
 
-**memorandum** means the Memorandum of Cooperation on the Establishment and Implementation of the Asia Region Funds Passport signed on behalf of New Zealand on 28 April 2016 and as in force on the commencement of these regulations, the text of which is set out in [Schedule 2](#LMS68060)
+**memorandum** means the Memorandum of Cooperation on the Establishment and Implementation of the Asia Region Funds Passport signed on behalf of New Zealand on 28 April 2016 and as in force on 30 June 2024, the text of which is set out in [Schedule 2](#LMS68060)
 
 **New Zealand investor** means an investor that—
 
@@ -119,6 +119,12 @@ In these regulations, unless the context otherwise requires,—
 **regulated CIS** has the same meaning as in [section 56](#LMS68026) of the passport rules
 
 **sub-fund** has the same meaning as in [section 55](#LMS68023) of the passport rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **memorandum**: amended, on 30 June 2024, by [regulation 4](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954129) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS67792"></a>
 
@@ -710,15 +716,50 @@ Regulated CISs that are or have been offered as, or that might, if not for the H
 
 #### Paragraph 9: Amendments to the MOC
 
-(9.1) In recommending amendments under subparagraph 6.2(f), the Joint Committee will consider any known views of other economies in the region that have expressed a wish to become, at a later date, Subsequent Participants.
+(9.1) One or more Participants that wish to make an amendment to this MOC may make a proposal by writing to the Joint Committee in English setting out an amendment for the Joint Committee to assess whether it might be reasonable and implementable for each Participant.
 
-(9.2) For the avoidance of doubt, any recommendations for amendment made by the Joint Committee under this MOC are non-binding. Participants may decline to accept a recommendation, in which case they will give notice in writing to all other Participants within any time frame set out in the Joint Committee’s recommendation.
+(9.2) As soon as practicable after receiving a proposed amendment, the Chair of the Joint Committee will circulate the proposed amendment to all Participants and request each Participant to notify the Chair of the Joint Committee, in writing, of:
 
-(9.3) Where the Joint Committee makes a recommendation for amendment under this paragraph, each Participant will endeavour to implement the agreed recommendation by the time specified in the recommendation by the Joint Committee and will notify the Joint Committee when its implementation of the recommendation is completed.
+- (a.) whether it agrees or agrees in principle with the proposed amendment;
+- (b.) if the Participant agrees or agrees in principle with the proposed amendment, the extent of its authority to fully implement the amendment in the economy of the Participant if recommended by the Joint Committee;
+- (c.) if the Participant agrees or agrees in principle with the proposed amendment, the possible date of the implementation of the amendment if recommended by the Joint Committee; and
+- (d.) if the Participant does not agree with the proposed amendment, the reason for the disagreement.
 
-(9.4) If notice is given under subparagraph 9.2 that the Participant declines to accept a recommendation or implementation of a recommendation referred to in subparagraph 9.3 is not completed within a timeframe determined by the Joint Committee or the date agreed in writing by all Participants under subparagraph 9.5, the amendment which is the subject of the recommendation of the Joint Committee will not apply. The recommendation will be further considered by the Joint Committee at its next meeting.
+(9.3) Within six months of circulating the proposed amendment to all other Participants, the Chair of the Joint Committee will endeavour to notify the other Participants, in writing, of:
 
-(9.5) Any amendments to this MOC will commence on the date specified in the agreed recommendation. The date may be varied by agreement in writing by all Participants. Before commencement, an updated MOC will be issued and published on the Passport website with the date of commencement of the updated MOC.
+- (a.) whether the Chair of the Joint Committee agrees or agrees in principle with the proposed amendment;
+- (b.) if the Chair of the Joint Committee agrees or agrees in principle with the proposed amendment, the extent of its authority to implement the proposed amendment in the economy if recommended by the Joint Committee;
+- (c.) if the Chair of the Joint Committee agrees or agrees in principle with the proposed amendment, the possible date of the implementation of the amendment if recommended by the Joint Committee; and
+- (d.) If the Chair of the Joint Committee does not agree with the proposed amendment, the reason for the disagreement.
+
+(9.4) All Participants will comply with the requests of the Chair of the Joint Committee pursuant to paragraph 9.2, and will endeavour to do so within six months of the date on which the proposed amendment was circulated.
+
+(9.5) As soon as practicable after receiving notices from all Participants pursuant to paragraph 9.4, and providing the notification pursuant paragraph 9.3, the Chair of the Joint Committee will schedule the proposed amendment for consideration at the next Joint Committee meeting or at an interim meeting as deemed appropriate by the Joint Committee.
+
+(9.6) If the Joint Committee assesses that the amendment is sufficiently reasonable and implementable for economies of all Participants giving due and full consideration to matters for all Participants’ circumstances pursuant to paragraphs 9.2 and 9.3, the Joint Committee will make a recommendation for the proposed amendment with the timeframe of the implementation and the commencement date of the amendment.
+
+(9.7) If the Joint Committee assesses that an amendment is not sufficiently reasonable and implementable for economies of all Participants giving due and full consideration to matters for all Participants’ circumstances pursuant to paragraphs 9.2 and 9.3, the Joint Committee may suggest further considerations needed for the proposed amendment.
+
+(9.8) In recommending amendments under subparagraph 6.2(f), the Joint Committee will consider any known views of other economies in the region that have expressed a wish to become, at a later date, Subsequent Participants.
+
+(9.9) For the avoidance of doubt, any recommendations for amendment made by the Joint Committee under this MOC are non-binding. Participants may decline to accept a recommendation, in which case they will give notice in writing to all other Participants within any time frame set out in the Joint Committee’s recommendation.
+
+(9.10) Where the Joint Committee makes a recommendation for amendment under this paragraph, each Participant will endeavour to implement the agreed recommendation by the time specified in the recommendation by the Joint Committee and will notify the Joint Committee when its implementation of the recommendation is completed.
+
+(9.11) If written notice is given under subparagraph 9.9 that the Participant declines to accept a recommendation referred in subparagraph 9.6, the recommendation will:
+
+- (a.) be considered by the Joint Committee at the next Joint Committee meeting or at an interim meeting; or
+- (b.) where appropriate, the Joint Committee will determine a new amendment, timeframe for implementation and new commencement date for the amendment.
+
+(9.12) If a Participant cannot implement a recommendation referred to in subparagraph 9.10 within the timeframe determined by the Joint Committee while the other Participants have implemented the recommendation, the timeframe can be extended to the Participant by the Joint Committee and the amendment will commence for the other Participants at the specified time referred to in subparagraph 9.10.
+
+(9.13) Any amendments to this MOC will commence on the date specified in the agreed recommendation even where an economy has completed its domestic implementation before the specified date. The date may be varied by agreement in writing by all Participants. Before commencement, an updated MOC will be issued and published on the Passport website with the date of commencement of the updated MOC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 paragraph 9: replaced, on 30 June 2024, by [regulation 5(1)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS67840"></a>
 
@@ -1319,7 +1360,7 @@ These rules apply in an economy from the time when they become enforceable in th
 | **Home Economy of the Passport Fund** | **Constituent document** |
 | --- | --- |
 | Australia | The constitution of the registered scheme required by the *Corporations Act 2001* (Cth). |
-| Japan | The basic terms conditions of the investment trust (if it is an investment trust) or the certificate of incorporation (if it is an investment company) under the Investment Trusts and Investment Corporations Act. |
+| Japan | The basic terms conditions of the investment trust (if it is an investment trust) or the certificate of incorporation (if it is an investment company) under the Act on Investment Trusts and Investment Corporations. |
 | Korea | Constitutional documents of Collective Investment Vehicles as required by the Financial Investment Services and Capital Markets Act of Korea |
 | New Zealand | The governing document for the managed investment scheme required by the Financial Markets Conduct Act 2013 of New Zealand. |
 | Singapore | The trust deed or any other document of incorporation required in respect of the collective investment scheme to be authorised under the Securities and Futures Act of Singapore. |
@@ -1343,6 +1384,12 @@ These rules apply in an economy from the time when they become enforceable in th
 
 - (a) the economy in which the member was located when they applied to be accepted as a member of a Passport Fund if that economy is a Participant’s economy; or
 - (b) in all other cases, the Home Economy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Annex 3 Part 2 section 4(2) table: amended, on 30 June 2024, by [regulation 5(2)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS67899"></a>
 
@@ -1400,7 +1447,7 @@ Unless these rules provide otherwise, the Operator is responsible for compliance
 | **Home Economy of the Passport Fund** | **Relevant accounting standards** |
 | --- | --- |
 | Australia | The accounting standards made by the Australian Accounting Standards Board under section 334 of the *Corporations Act 2001* (Cth). |
-| Japan | The accounting standards under the Financial Instruments and Exchange Act and related Cabinet Office Ordinance. |
+| Japan | The accounting standards under the Financial Instruments and Exchange Act and other relevant regulations. |
 | Korea | General accounting principles of financial investment under Article 32 of The Financial Investment Services and Capital Market Act of Korea, and standards for accounting under Article 13 of the Act on External Audit of Stock Companies. |
 | New Zealand | The accounting standards issued by the External Reporting Board under Part 2 of the Financial Reporting Act 2013. |
 | Singapore | The accounting standards made by the Accounting Standards Council under the Accounting Standards Act (Cap. 2B) and the Recommended Accounting Practices (or its equivalent) issued by the Council of the Institute of Singapore Chartered Accountants (or its successors). |
@@ -1414,6 +1461,12 @@ Unless these rules provide otherwise, the Operator is responsible for compliance
 - (b) any other assets for which it performs discretionary investment management on behalf of another person, whether or not on a collective basis;
 
 as those assets would appear on a balance sheet prepared in accordance with the relevant accounting standards for the entity if they were assets of the Operator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Annex 3 Part 3 section 7(4) table: amended, on 30 June 2024, by [regulation 5(3)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS67895"></a>
 
@@ -1749,7 +1802,7 @@ as those assets would appear on a balance sheet prepared in accordance with the 
 | **Home Economy of the Passport Fund** | **Financial reporting requirements** |
 | --- | --- |
 | Australia | Requirements imposed under Chapter 2M of the *Corporations Act 2001* and the accounting standards made by the Australian Accounting Standards Board under that Act. |
-| Japan | The relevant accounting standards under the Financial Instruments and Exchange Act and related Cabinet Office Ordinance. |
+| Japan | Requirement imposed under the Financial Instruments and Exchange Act and other relevant regulations. |
 | Korea | The accounting standards under Article 240 of the Financial Investment Services and Capital Markets Act of Korea. |
 | New Zealand | Requirements imposed under Part 7 of the Financial Markets Conduct Act 2013. |
 | Singapore | The relevant accounting standards made by the Accounting Standards Council under the Accounting Standards Act (Cap. 2B) and the Recommended Accounting Practices (or its equivalent) issued by the Council of the Institute of Singapore Chartered Accountants (or its successors). |
@@ -1767,7 +1820,7 @@ as those assets would appear on a balance sheet prepared in accordance with the 
 | **Home Economy of the Passport Fund** | **Home audit requirements** |
 | --- | --- |
 | Australia | Requirements imposed under Chapter 2M of the *Corporations Act 2001* (Cth) and the auditing standards made by the Auditing and Assurance Standards Board under that Act. |
-| Japan | The relevant home audit requirements under the Financial Instruments and Exchange Act and related Cabinet Office Ordinance. |
+| Japan | The relevant home audit requirements under the Financial Instruments and Exchange Act, the Certified Public Accountants Act and other relevant regulations. |
 | Korea | The accounting standards under Article 240 of the Financial Investment Services and Capital Markets Act of Korea.<br>The guidelines for accounting audit of collective investment property under Article 265(2) of Enforcement Decree of the Financial Investment Services and Capital Markets Act of Korea. |
 | New Zealand | Requirements imposed under Part 7 of the Financial Markets Conduct Act 2013. |
 | Singapore | Singapore Standards on Auditing. |
@@ -1785,6 +1838,13 @@ with:
 - (a) the Home Regulator;
 - (b) each Host Regulator for an economy where the Passport Fund had, during the review period, members who became members of the Passport Fund following an application made in the Host Regulator’s economy; and
 - (c) each Host Regulator of each economy in which interests in the Passport Fund were offered during the period from the beginning of the review period to the time the reports are provided to the Home Regulator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Annex 3 Part 4 section 16(4) table: amended, on 30 June 2024, by [regulation 5(4)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+- Schedule 2 Annex 3 Part 4 section 16(6) table: amended, on 30 June 2024, by [regulation 5(5)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS67915"></a>
 
@@ -2724,7 +2784,7 @@ For these rules:
 | **Home Economy of the Passport Fund** | **Legal character of CIS** | **Operator** |
 | --- | --- | --- |
 | Australia | A CIS registered under the *Corporations Act 2001* | The person licensed to operate the CIS under the *Corporations Act 2001* |
-| Japan | A scheme under the Investment Trusts and Investment Corporations Act | The operator under Investment Trusts and Investment Corporations Act |
+| Japan | A scheme under the Act on Investment Trusts and Investment Corporations. | The operator under Investment Trusts and Investment Corporations Act |
 | Korea | A CIS under the Financial Investment Business and Capital Markets Act of Korea | The collective investment business entity of the CIS |
 | New Zealand | A managed investment scheme registered under the Financial Markets Conduct Act 2013 of New Zealand | The manager of the managed investment scheme licensed under the Financial Markets Conduct Act 2013 |
 | Singapore | A CIS authorised under the Securities and Futures Act of Singapore | The manager of the authorised scheme |
@@ -2733,6 +2793,12 @@ For these rules:
 |  |  |
 | --- | --- |
 | *Note:* | The Operator will be a body corporate. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Annex 3 Part 9 section 56(b) table: amended, on 30 June 2024, by [regulation 5(6)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS68027"></a>
 
@@ -2858,7 +2924,8 @@ For these rules:
   - (i) where the Requesting Regulator is ASIC, a House or Committee of the Parliament of Australia, the Australian Department of the Treasury, a Minister with responsibility for ASIC, the Reserve Bank of Australia and/or the Australian Prudential Regulation Authority or any person that is a successor to any of these bodies;
   - (ii) where the Requesting Regulator is the FSC/FSS, Ministry of Strategy and Finance (MOSF);
   - (iii) where the Requesting Regulator is MAS, the Singapore Prime Minister’s Office and the Singapore Ministry of Finance; or
-  - (iiii) where the Requesting Regulator is the SEC Thailand, Ministry of Finance, Bank of Thailand.
+  - (iiii) where the Requesting Regulator is the SEC Thailand, Ministry of Finance, Bank of Thailand or the Office of Insurance Commission; or
+  - (v) where the Requesting Regulator is the Financial Markets Authority, any department of State that, with the authority of the Prime Minister of New Zealand, is responsible for the administration of any part of the financial markets legislation listed in [Schedule 1](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3232235) to the Financial Markets Authority Act 2011 (New Zealand), the Commerce Commission, the Director of the Serious Fraud Office, the New Zealand Police, the Registrar of Companies, the Registrar of Financial Service Providers, the Reserve Bank of New Zealand, the Takeovers Panel, the Inland Revenue Department and an accredited body (within the meaning of [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011).
 - (d) Person means a natural person, unincorporated association, partnership, trust, corporation or (where applicable) a Regulated Entity;
 - (e) Regulated Entity means an Operator, a Passport Fund, a Regulated CIS or sub fund in relation to which an application for registration as a Passport Fund has been made, a Person applying for a Regulated CIS or sub fund to be a Passport Fund or other Persons that may be or is proposed to be involved in the operation of the Passport Fund or the proposed Passport Fund including any responsible holding party, compliance reviewer, financial statement auditor, and independent oversight entity or Person proposed to perform any of those roles;
 - (f) Relevant Contact Person in relation to a Passport Regulator means the person from time to time notified in writing to other Participants as the contact person for that Passport Regulator by a Participant of that economy for the purposes of this Annex;
@@ -2866,6 +2933,13 @@ For these rules:
 - (h) Requesting Regulator means the Passport Regulator making a request under this Annex or the Passport Regulator to whom information is provided under this Annex.
 
 (2) All other terms that are defined in Annex 3 have the same meaning when used in this Annex.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Annex 4 Part 1 section 2(1)(c)(iiii): amended, on 30 June 2024, by [regulation 5(7)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+- Schedule 2 Annex 4 Part 1 section 2(1)(c)(v): inserted, on 30 June 2024, by [regulation 5(8)](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954131) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024 (SL 2024/92).
+
+</details>
 
 <a id="LMS68038"></a>
 
@@ -3069,24 +3143,28 @@ The \[insert relevant Signatory or Signatories – Government/Agency/Regulator\]
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 May 2019.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2024](../2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md#LMS954122) (SL 2024/92)
 
 Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315): [Part 2](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314291)
