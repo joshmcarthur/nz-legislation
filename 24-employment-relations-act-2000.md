@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2024-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 January 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 19 August 2000
 
@@ -12422,26 +12422,33 @@ Employees who provide the following services in the specified sectors, facilitie
 
 (1) This code applies to the following parties to an employment relationship in the public health sector:
 
-- (a) Health New Zealand and the Māori Health Authority:
-- (b) employees of Health New Zealand or the Māori Health Authority:
-- (c) unions whose members are employees of Health New Zealand or the Māori Health Authority:
-- (d) other employers to the extent that they provide services to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service:
-- (e) employees of the employers referred to in paragraph (d) to the extent that they are engaged in providing services to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service:
+- (a) Health New Zealand:
+- (b) employees of Health New Zealand:
+- (c) unions whose members are employees of Health New Zealand:
+- (d) other employers to the extent that they provide services to Health New Zealand or the New Zealand Blood and Organ Service:
+- (e) employees of the employers referred to in paragraph (d) to the extent that they are engaged in providing services to Health New Zealand or the New Zealand Blood and Organ Service:
 - (f) the New Zealand Blood and Organ Service:
 - (g) employees of the New Zealand Blood and Organ Service:
 - (h) unions whose members are employees of the New Zealand Blood and Organ Service.
 
-(2) However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service in its role as a provider of services.
+(2) However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to Health New Zealand or the New Zealand Blood and Organ Service in its role as a provider of services.
 
-(3) Before Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service enters into an agreement or arrangement with another employer for the provision of services to it, it must notify the employer that this code will apply to the employer in relation to the provision of those services.
+(3) Before Health New Zealand or the New Zealand Blood and Organ Service enters into an agreement or arrangement with another employer for the provision of services to it, it must notify the employer that this code will apply to the employer in relation to the provision of those services.
 
 (4) However, failure to comply with subclause (3) does not affect the validity of an agreement or arrangement referred to in that subclause.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1B clause 1(1): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 1(1)(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Schedule 1B clause 1(1)(b): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Schedule 1B clause 1(1)(c): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Schedule 1B clause 1(1)(d): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Schedule 1B clause 1(1)(e): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1B clause 1(2): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 1(2): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1B clause 1(3): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 1(3): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -12691,7 +12698,7 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 (1) This clause applies if—
 
-- (a) an employer is Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service; and
+- (a) an employer is Health New Zealand or the New Zealand Blood and Organ Service; and
 - (b) the employer obtains services from its employees; and
 - (c) the employer engages or arranges for another employer to provide some or all of those services—
   - (i) to the employer (**outsourcing**); or
@@ -12702,6 +12709,7 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 <details><summary>Amendment history</summary>
 
 - Schedule 1B clause 19(1)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 19(1)(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -12711,15 +12719,17 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 (1) This clause applies if—
 
-- (a) Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service has outsourced (within the meaning of [clause 19(1)(c)(i)](#DLM61762)) the provision of services to it by another employer; and
+- (a) Health New Zealand or the New Zealand Blood and Organ Service has outsourced (within the meaning of [clause 19(1)(c)(i)](#DLM61762)) the provision of services to it by another employer; and
 - (b) the agreement or arrangement under which the other employer provides those services comes to an end; and
-- (c) Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service makes an agreement or arrangement with a new employer to provide some or all of those services to it.
+- (c) Health New Zealand or the New Zealand Blood and Organ Service makes an agreement or arrangement with a new employer to provide some or all of those services to it.
 
 (2) The employees of the employer referred to in subclause (1)(b) who are affected by the outsourcing are entitled to be employed by the other employer on the same terms and conditions as applied to the employees immediately before the agreement or arrangement referred to in subclause (1)(b) came to an end.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1B clause 20(1)(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1B clause 20(1)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1B clause 20(1)(c): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -12727,7 +12737,7 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 #### 21 Obligation to notify provisions of clauses 19 and 20
 
-(1) Before Health New Zealand, the Māori Health Authority, or the New Zealand Blood and Organ Service enters into an agreement or arrangement with a new employer to which [clause 19](#DLM61762) or [clause 20](#DLM61765) applies, it must notify the employer of the provisions of clause 19 or clause 20, whichever applies in the circumstances.
+(1) Before Health New Zealand or the New Zealand Blood and Organ Service enters into an agreement or arrangement with a new employer to which [clause 19](#DLM61762) or [clause 20](#DLM61765) applies, it must notify the employer of the provisions of clause 19 or clause 20, whichever applies in the circumstances.
 
 (2) However, failure to comply with subclause (1) does not affect the validity of an agreement or arrangement referred to in that subclause.
 
@@ -12735,6 +12745,7 @@ To avoid doubt, [clauses 14 to 16](#DLM61756) do not prevent a union from making
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1B clause 21(1): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Schedule 1B clause 21(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
@@ -14517,6 +14528,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 [Employment Relations (Trial Periods) Amendment Act 2023](../2023/69-employment-relations-trial-periods-amendment-act-2023.md#LMS896158) (2023 No 69)
 
