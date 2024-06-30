@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 17 October 2002
 
@@ -86,8 +86,8 @@ In this Act, unless the context otherwise requires,—
 - (f) the Office of the Ombudsmen:
 - (g) the Office of the Parliamentary Commissioner for the Environment:
 - (h) the Parliamentary Counsel Office:
-- (i) the Parliamentary Service:
-- (j) the Māori Health Authority
+- (i) the Parliamentary Service
+- (j) *\[Repealed\]*
 
 **interdepartmental venture** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Crown organisation**: amended, on 7 August 2020, by [section 110(2)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **departmental agency**: inserted, on 7 August 2020, by [section 110(3)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **government department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 4 **government-related organisation** paragraph (j): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **government-related organisation** paragraph (j): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 4 **interdepartmental venture**: inserted, on 7 August 2020, by [section 110(3)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -403,11 +403,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
+
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
-
-Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Public Service Act 2020 (2020 No 40): [sections 110](../2020/40-public-service-act-2020.md#LMS356952), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
