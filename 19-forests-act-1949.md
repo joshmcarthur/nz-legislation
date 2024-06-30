@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 30 June 2024
 
 **Assent:** 11 October 1949
 
@@ -51,8 +51,6 @@ This Act may be cited as the Forests Act 1949 and shall come into force on 1 Jan
 
 **approved**, in relation to a sustainable management plan, means approved by the Secretary under [section 67F](#DLM256630)
 
-**code of ethics** means the code of ethics set under [section 63ZZM](#LMS727587)
-
 **coupe** means an area of forest that has been or is to be harvested
 
 **exotic**, in relation to a species of flora, means a species that is not an indigenous species
@@ -69,18 +67,10 @@ This Act may be cited as the Forests Act 1949 and shall come into force on 1 Jan
 
 **forest produce** or **forest product** includes trees and other plants and the produce of trees and other plants, and also includes earth, rock, sand, shingle, and minerals when found in or removed from any forest land or any other land for the time being administered by the Minister
 
-**forestry adviser service** has the meaning given in [section 63M](#LMS727503)
-
-**Forestry Authority** or **Authority** has the meaning given in [section 63B](#LMS727478)
-
 **forestry officer** means—
 
 - (a) the chief executive of the Ministry:
 - (b) any person appointed as a forestry officer under [section 11](#DLM256231)
-
-**forestry practice standards** means the practice standards set under [section 63ZZL](#LMS727585)
-
-**forestry register** has the meaning given in [section 63ZM](#LMS727543)
 
 **forestry sector** means all matters and activities concerned with or affecting the production and use of goods from or on all forest land that is devoted primarily to commercial production; and shall include protection from disease and fire of all forests, the protective effects of forests, the harvesting and processing of trees and other forest plants, and other matters associated with commercial forestry production
 
@@ -94,8 +84,6 @@ This Act may be cited as the Forests Act 1949 and shall come into force on 1 Jan
 
 - (a) means an estate, right, title, or interest of any kind in or over an area of land by or under which indigenous timber may be harvested; but
 - (b) does not include an interest by way of charge or security
-
-**log trader** has the meaning given in [section 63I](#LMS727496)
 
 **mineral** has the same meaning as in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -119,8 +107,8 @@ This Act may be cited as the Forests Act 1949 and shall come into force on 1 Jan
 **registered** means,—
 
 - (a) in relation to a sustainable forest management plan or sustainable forest management permit, recorded in accordance with [section 67K](#DLM256647):
-- (b) in relation to a sawmill, registered in accordance with [section 67D](#DLM256611):
-- (c) in [Part 2A](#LMS727591), registered as a log trader or forestry adviser under Part 2A
+- (b) in relation to a sawmill, registered in accordance with [section 67D](#DLM256611)
+- (c) *\[Repealed\]*
 
 **salvaged timber** means—
 
@@ -188,7 +176,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 - Section 2(1) **animal**: inserted, on 19 November 1976, by section 2(1) of the Forests Amendment Act 1976 (1976 No 45).
 - Section 2(1) **approved**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) **cattle**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 2(1) **code of ethics**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) **code of ethics**: repealed, on 30 June 2024, by [section 4(1)(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **conservancy**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) **Conservator**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) **coupe**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
@@ -202,11 +190,11 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 - Section 2(1) **forest officer**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) **forest produce** or **forest product**: amended (with effect on 1 April 1987), on 1 July 1987, by section 3(3) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) **forest produce** or **forest product**: amended, on 26 October 1967, by section 2 of the Forests Amendment Act 1967 (1967 No 37).
-- Section 2(1) **forestry adviser service**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
-- Section 2(1) **Forestry Authority**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) **forestry adviser service**: repealed, on 30 June 2024, by [section 4(1)(b)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 2(1) **Forestry Authority**: repealed, on 30 June 2024, by [section 4(1)(c)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **forestry officer**: replaced, on 11 November 1998, by [section 9(1)](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433428) of the Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106).
-- Section 2(1) **forestry practice standards**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
-- Section 2(1) **forestry register**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) **forestry practice standards**: repealed, on 30 June 2024, by [section 4(1)(d)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+- Section 2(1) **forestry register**: repealed, on 30 June 2024, by [section 4(1)(e)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **forestry sector**: inserted (with effect on 1 April 1987), on 1 July 1987, by section 3(2) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 2(1) **groundline**: inserted, on 30 March 1995, by section 2(1) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) **hunt or kill**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
@@ -214,7 +202,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 - Section 2(1) **indigenous forest land**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) **indigenous State forest land**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) **landholding**: replaced, on 1 January 2024, by [section 283](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254583) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
-- Section 2(1) **log trader**: inserted, on 6 August 2022, by [section 4(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) **log trader**: repealed, on 30 June 2024, by [section 4(1)(f)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **management plan**: repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 2(1) **mineral**: inserted, on 30 March 1995, by section 2(2) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) **mining operation**: inserted, on 30 March 1995, by section 2(2) of the Forests Amendment Act 1995 (1995 No 10).
@@ -226,7 +214,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 - Section 2(1) **planted indigenous forest**: amended, on 20 May 2004, by [section 3(2)](../2004/49-forests-amendment-act-2004.md#DLM294398) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 2(1) **registered**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) **registered** paragraph (a): amended, on 30 March 1995, by section 2(5) of the Forests Amendment Act 1995 (1995 No 10).
-- Section 2(1) **registered** paragraph (c): inserted, on 6 August 2022, by [section 4(2)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324340) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2(1) **registered** paragraph (c): repealed, on 30 June 2024, by [section 4(2)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963707) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 - Section 2(1) **salvaged timber**: replaced, on 30 March 1995, by section 2(3) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 2(1) **sawmill**: inserted, on 1 July 1993, by [section 2(1)](../1993/7-forests-amendment-act-1993.md#DLM293066) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 2(1) **sawmill**: amended, on 1 July 1994, by section 2 of the Forests Amendment Act 1994 (1994 No 33).
@@ -266,16 +254,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <a id="LMS727732"></a>
 
-#### 2B Parts of this Act that bind the Crown
+#### 2B Part of this Act that binds the Crown
 
-The following parts of this Act bind the Crown:
-
-- (a) [Part 2A](#LMS727591):
-- (b) [Part 3A](#DLM256491).
+[Part 3A](#DLM256491) of this Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 2B: inserted, on 6 August 2022, by [section 5](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324372) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 2B: replaced, on 30 June 2024, by [section 5](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963709) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -445,13 +430,13 @@ The following parts of this Act bind the Crown:
 
 (1) Nothing done by any forestry officer, by an employee of the Ministry, or by any person appointed to a committee under [section 15(2)(b)](#DLM256241) shall, if done in good faith in the exercise of powers or in the performance of duties under this Act, subject that person to any personal liability in respect thereof.
 
-(2) Subsection (1) also applies to a person outside the Public Service to the extent that the person is acting under a delegation referred to in [section 63D](#LMS727481) (that is, acting as the Forestry Authority under [Part 2A](#LMS727591)).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced (with effect on 1 April 1987), on 1 July 1987, by section 5 of the Forests Amendment Act 1987 (1987 No 118).
 - Section 13(1): amended, on 6 August 2022, by [section 6(1)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS325355) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
-- Section 13(2): inserted, on 6 August 2022, by [section 6(2)](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS325355) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 13(2): repealed, on 30 June 2024, by [section 6](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963710) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1197,7 +1182,7 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 <details><summary>Amendment history</summary>
 
-- Part 2A: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Part 2A: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1205,26 +1190,13 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 #### 63A Purpose of this Part
 
-(1) The purpose of this Part is to—
-
-- (a) support the continuous, predictable, and long-term supply of timber, and equity of access to timber, for domestic processing and export; and
-- (b) support a more transparent and open market for log sales through the provision of professional advice; and
-- (c) improve the confidence and informed participation of businesses and investors in the forestry and wood-processing sector; and
-- (d) contribute to improved economic, employment, and environmental outcomes from the forestry and wood-processing sector, nationally and for local communities; and
-- (e) contribute to improved climate change outcomes from the forestry and wood-processing sector; and
-- (f) contribute to the development, and improve the long-term sustainability, of the forestry and wood-processing sector.
-
-(2) To that end, this Part—
-
-- (a) establishes a regulatory system for log traders and forestry advisers; and
-- (b) imposes obligations on registered log traders and forestry advisers to ensure that logs grown in New Zealand are bought and sold in a way that is transparent and professional; and
-- (c) requires those who provide advice about forestry matters, including the application of the emissions trading scheme to forestry activities (within the meaning of the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)), to register as forestry advisers and meet regulatory standards.
-
 <details><summary>Amendment history</summary>
 
-- Section 63A: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63A: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727549"></a>
 
@@ -1232,7 +1204,7 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Subpart 1: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1240,7 +1212,7 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1248,131 +1220,79 @@ Any proceedings in respect of any offence committed against this Act, or for the
 
 #### 63B Forestry Authority
 
-For the purposes of this Part, the Forestry Authority is the Secretary or any person to whom a function of the Forestry Authority is delegated (*see* [section 63D](#LMS727481)).
-
 <details><summary>Amendment history</summary>
 
-- Section 63B: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63B: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727479"></a>
 
 #### 63C Functions
 
-The functions of the Forestry Authority are as follows:
-
-- (a) to establish and maintain a registration system for log traders and forestry advisers:
-- (b) to promote to persons in the forestry supply chain—
-  - (i) awareness of the registration system for log traders and forestry advisers; and
-  - (ii) the benefits of using registered log traders and registered forestry advisers:
-- (c) to develop, maintain, and promote to registered persons the forestry practice standards:
-- (d) to develop, maintain, and promote to registered forestry advisers a code of ethics for registered forestry advisers:
-- (e) to facilitate the education and professional development of registered persons:
-- (f) to monitor the compliance of registered persons with their obligations under this Part, including compliance with applicable forestry industry agreements (*see* [section 63ZZE(g)](#LMS727568)):
-- (g) to establish a process for resolving complaints and disputes relating to registered persons:
-- (h) to establish and maintain public registers of registered persons.
-
 <details><summary>Amendment history</summary>
 
-- Section 63C: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63C: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727481"></a>
 
 #### 63D Functions or powers may be delegated outside Public Service
 
-(1) The Secretary may, under [clause 2(5)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, delegate any or all of the Forestry Authority’s functions or powers under this Part, in whole or in part, to a forestry industry body or other person outside the Public Service.
-
-(2) However, the Minister must not approve the delegation (as required by [clause 2(5)(a)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020) unless the Minister is satisfied that the person qualifies to be delegated the function or power.
-
-(3) A body or person **qualifies to be delegated** a function or power if—
-
-- (a) they have the capability to perform the function or exercise the power (including having robust systems, accountability measures, and administrative expertise); and
-- (b) they have experience and expertise in the forestry and wood-processing sector; and
-- (c) there is broad industry support for them to perform the function or exercise the power; and
-- (d) they will allow for a range of different parties who work in the forestry and wood-processing sector to have input into their governance; and
-- (e) the performance of the function, or exercise of the power, by them is likely to be more timely, cost-effective, and efficient than it would have been otherwise.
-
-(4) This section does not limit the delegation of functions or powers to other persons under [clause 2](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020.
-
 <details><summary>Amendment history</summary>
 
-- Section 63D: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63D: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727482"></a>
 
 #### 63E Oversight of functions and powers delegated outside Public Service
 
-(1) This section applies if a function or power is delegated to a person outside the Public Service in accordance with [section 63D](#LMS727481).
-
-(2) The Secretary may audit the person’s performance of the function or exercise of the power at intervals determined by the Secretary and notified to the person at least 3 months in advance of the first audit to occur after the intervals are determined or changed.
-
-(3) An audit may include physical inspection of the person’s place of business.
-
-(4) The Secretary may also require the person, by notice, to provide the Secretary with the information or class of information specified in the notice.
-
-(5) The person must provide the requested information—
-
-- (a) in writing; and
-- (b) within 10 working days after the date of the notice.
-
-(6) The person must comply with audit requirements and information requests to the extent that they relate to the person’s performance of delegated functions or exercise of delegated powers, and must continue to do so after the delegation is revoked (*see* [clause 4](../2020/40-public-service-act-2020.md#LMS175231) of Schedule 6 of the Public Service Act 2020).
-
-(7) *See* [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, which provide additional oversight mechanisms for a delegation outside the Public Service.
-
 <details><summary>Amendment history</summary>
 
-- Section 63E: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63E: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727483"></a>
 
 #### 63F Decision making must comply with natural justice
 
-The Forestry Authority, including any person outside the Public Service who carries out a delegated function or power, must comply with the principles of natural justice when considering and making a decision under, or in relation to, any of [sections 63H to 63ZB](#LMS727486), [63ZI](#LMS727536), [63ZJ](#LMS727537), and [63ZM to 63ZR](#LMS727543).
-
 <details><summary>Amendment history</summary>
 
-- Section 63F: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63F: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727484"></a>
 
 #### 63G Power to obtain information from registered persons
 
-(1) The Forestry Authority may, by notice to a registered log trader or forestry adviser, require the registered person to provide the Authority with the information or class of information specified in the notice.
-
-(2) Before it issues a notice, the Authority must be satisfied that the information is required to—
-
-- (a) verify that a registered log trader or registered forestry adviser is complying with their obligations under this Part; or
-- (b) gather statistical information for understanding the forestry supply chain.
-
-(3) The registered person must comply with the notice—
-
-- (a) in writing; and
-- (b) within a reasonable time.
-
-(4) The Authority may use the information only for purposes related to those specified in subsection (2).
-
-(5) *See* [section 9](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982 for reasons for the Forestry Authority to withhold any official information it holds (including where making the information available would disclose a trade secret or be likely unreasonably to prejudice a person’s commercial position).
-
 <details><summary>Amendment history</summary>
 
-- Section 63G: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63G: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Log trader registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1380,109 +1300,55 @@ The Forestry Authority, including any person outside the Public Service who carr
 
 #### 63H Log traders must be registered
 
-(1) A person must not act as a log trader unless the person—
-
-- (a) is a registered log trader; or
-- (b) is within a class of persons who are exempt from the requirement to be registered (*see* [section 63ZZN(1)(a)(i)](#LMS727589)).
-
-(2) A person must not falsely hold out that that person, or any other person,—
-
-- (a) is a registered log trader; or
-- (b) is exempt from the requirement to be registered.
-
-(3) To avoid doubt, a new trader under [section 63I(2)(b)](#LMS727496) must register as soon as that paragraph applies (when, at any time in the current financial year, their activity in that financial year is either reasonably expected to, or does in fact, involve at least the threshold volume of logs).
-
 <details><summary>Amendment history</summary>
 
-- Section 63H: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63H: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727496"></a>
 
 #### 63I Meaning of log trader
 
-(1) A **log trader** is any of the following:
-
-- (a) a person who, in trade,—
-  - (i) buys New Zealand logs, whether after harvest or in the form of trees to be harvested at an agreed time, and whether or not the person intends to on-sell the logs; or
-  - (ii) exports New Zealand logs; or
-  - (iii) processes New Zealand logs that the person has grown themselves:
-- (b) a person who does any of the things specified in paragraph (a) as the agent for another person:
-- (c) a company that, in trade, transfers the ownership of New Zealand logs to or from a related company, whether the transfer relates to logs after harvest or in the form of trees to be harvested at an agreed time.
-
-(2) However, a **log trader** does not include a person (including a company) whose only activity covered by subsection (1) meets any of the following criteria:
-
-- (a) if the person carried out the activity in the previous full financial year,—
-  - (i) the person’s activity in that year involved less than the threshold volume of logs; and
-  - (ii) the person’s activity in the current financial year does not in fact involve more than the threshold volume of logs:
-- (b) if the person did not carry out the activity in the previous full financial year, the person’s activity in the current financial year (as a **new trader**) is reasonably expected by that person not to, and does not in fact, involve more than the threshold volume of logs:
-- (c) the activity is activity described in subsection (1)(c) that is within a class of transactions or transfers for which there is an exemption (*see* [section 63ZZN(1)(b)](#LMS727589)):
-- (d) the activity is the shipping or transporting of logs, or associated logistical activities.
-
-(3) In this section,—
-
-**New Zealand log** means a log grown in New Zealand on forest land
-
-**related company** has the meaning given in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
-
-**threshold volume** means—
-
-- (a) 2,000 cubic metres per year, unless paragraph (b) applies; or
-- (b) any volume specified by regulations made under [section 63ZZE(a)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63I: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63I: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727497"></a>
 
 #### 63J Entitlement to be registered log trader
 
-(1) A person is entitled to be registered as a log trader if the Forestry Authority is satisfied that the person—
-
-- (a) is a fit and proper person to be a registered log trader; and
-- (b) meets the entitlement criteria set by regulations made under [section 63ZZE(c)](#LMS727568).
-
-(2) In determining whether a person is a fit and proper person, the Authority must take into account—
-
-- (a) the matters set out in regulations made under [section 63ZZE(e)](#LMS727568); and
-- (b) any other matters that the Authority considers relevant.
-
 <details><summary>Amendment history</summary>
 
-- Section 63J: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63J: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727498"></a>
 
 #### 63K Obligations of registered log trader
 
-A registered log trader must—
-
-- (a) adhere to the forestry practice standards (*see* [section 63ZZL](#LMS727585)); and
-- (b) adhere to any agreement—
-  - (i) that is entered into by the registered log trader or an organisation to which they belong; and
-  - (ii) that is identified as an applicable forestry industry agreement by regulations made under [section 63ZZE(g)](#LMS727568); and
-- (c) continue to meet the criteria for entitlement to be a registered log trader; and
-- (d) keep records as required by regulations made under [section 63ZZE(h)](#LMS727568); and
-- (e) report to the Forestry Authority as required by regulations made under [section 63ZZE(i) and (j)](#LMS727568); and
-- (f) comply with any other obligations that apply to registered log traders under this Part, including obligations set by regulations made under [section 63ZZE(l)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63K: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63K: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Forestry adviser registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1490,104 +1356,55 @@ A registered log trader must—
 
 #### 63L Forestry advisers must be registered
 
-(1) A person must not, for reward, provide a forestry adviser service unless the person—
-
-- (a) is a registered forestry adviser who is authorised to provide that service; or
-- (b) is within a class of persons who are exempt from the requirement to be registered (*see* [section 63ZZN(1)(a)(ii)](#LMS727589)); or
-- (c) is within a class of persons who are exempt from the requirement to be authorised to provide that service (*see* [section 63ZZN(1)(a)(iii)](#LMS727589)).
-
-(2) A person must not falsely hold out that that person, or any other person,—
-
-- (a) is a registered forestry adviser; or
-- (b) is authorised to provide a forestry adviser service; or
-- (c) is exempt from the requirement to be registered or authorised.
-
 <details><summary>Amendment history</summary>
 
-- Section 63L: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63L: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727503"></a>
 
 #### 63M Meaning of forestry adviser service
 
-(1) A person provides a **forestry adviser service** if, in the ordinary course of business, they provide any of the following services to a client:
-
-- (a) giving advice that relates to—
-  - (i) the establishment, management, or protection of a forest:
-  - (ii) the management or protection of land used, or intended to be used, for any purpose in connection with a forest or proposed forest:
-  - (iii) the appraisal, harvest, sale, or utilisation of timber or other forest produce:
-  - (iv) the appraisal of a forest, forest land, or other forestry sector assets:
-  - (v) the application of the emissions trading scheme to forestry activities (within the meaning of the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583)):
-  - (vi) the beneficial effects of forests (including, for example, how they contribute to environmental and economic outcomes):
-- (b) acting on behalf of another person in relation to their sale or purchase of timber or other forest produce:
-- (c) making inspections or preparing reports in connection with another forestry adviser service:
-- (d) any other service identified as a forestry adviser service by regulations made under [section 63ZZE(b)](#LMS727568).
-
-(2) However, a person does not provide a **forestry adviser service** if their only activity covered by subsection (1) is—
-
-- (a) incidental to, and not the principal part of, their business; or
-- (b) the provision of advice on space plantings, riparian strips, or farm shelter belts; or
-- (c) the provision of advice only in their professional capacity as a member of an occupation that is subject to a licensing or registration regime under another Act (for example, the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), or the [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)); or
-- (d) any activity in their capacity as a Minister of the Crown or a member of Parliament; or
-- (e) the provision of a service that is within a class of services for which there is an exemption (*see* [section 63ZZN(1)(c)](#LMS727589)).
-
 <details><summary>Amendment history</summary>
 
-- Section 63M: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63M: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727504"></a>
 
 #### 63N Entitlement to be registered forestry adviser
 
-(1) A person is entitled to be registered as a forestry adviser if the Forestry Authority is satisfied that the person—
-
-- (a) is an individual; and
-- (b) is a fit and proper person to provide a forestry adviser service; and
-- (c) meets the entitlement criteria set by regulations made under [section 63ZZE(c)](#LMS727568).
-
-(2) In determining whether a person is a fit and proper person, the Authority must take into account—
-
-- (a) the matters set out in regulations made under [section 63ZZE(e)](#LMS727568); and
-- (b) any other matters that the Authority considers relevant.
-
 <details><summary>Amendment history</summary>
 
-- Section 63N: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63N: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727505"></a>
 
 #### 63O Obligations of registered forestry adviser
 
-A registered forestry adviser must—
-
-- (a) adhere to the forestry practice standards (*see* [section 63ZZL](#LMS727585)); and
-- (b) adhere to the code of ethics for registered forestry advisers (*see* [section 63ZZM](#LMS727587)); and
-- (c) adhere to any agreement—
-  - (i) that is entered into by the registered forestry adviser or an organisation to which they belong; and
-  - (ii) that is identified as an applicable forestry industry agreement by regulations made under [section 63ZZE(g)](#LMS727568); and
-- (d) continue to meet the criteria for entitlement to be a registered forestry adviser; and
-- (e) comply with any conditions of the registration, whether imposed by the Forestry Authority under [section 63U](#LMS727514) or by regulations made under [section 63ZZE(k)](#LMS727568); and
-- (f) keep records as required by regulations made under [section 63ZZE(h)](#LMS727568); and
-- (g) report to the Forestry Authority as required by regulations made under [section 63ZZE(i) and (j)](#LMS727568); and
-- (h) comply with any other obligations that apply to registered forestry advisers under this Part, including obligations set by regulations made under [section 63ZZE(l)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63O: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63O: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Applications for registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1595,52 +1412,31 @@ A registered forestry adviser must—
 
 #### 63P Application for registration
 
-(1) An application for registration as a log trader or forestry adviser must—
-
-- (a) be made to the Forestry Authority in the form approved by the Authority for that purpose; and
-- (b) include the information specified by regulations made under [section 63ZZE(m)](#LMS727568); and
-- (c) be accompanied by payment of the application fee that is set by regulations made under [section 63ZZH](#LMS727576).
-
-(2) A person must not provide false or misleading information in an application for registration.
-
 <details><summary>Amendment history</summary>
 
-- Section 63P: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63P: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727508"></a>
 
 #### 63Q Decision on application for registration
 
-(1) This section applies when the Forestry Authority receives an application made in accordance with [section 63P](#LMS727507) for registration as a log trader or forestry adviser.
-
-(2) If the Authority is satisfied that the applicant is entitled to be registered, the Authority must—
-
-- (a) register the applicant; and
-- (b) notify the applicant of the following:
-  - (i) the date on which the registration has effect:
-  - (ii) the date on which the registration will expire if it is not renewed (*see* [section 63R](#LMS727510)):
-  - (iii) for a forestry adviser, any conditions of the registration (*see* [section 63U](#LMS727514)):
-  - (iv) for a forestry adviser, which forestry adviser services the person is authorised to provide.
-
-(3) If the Authority declines the application, it must notify the applicant of—
-
-- (a) the decision; and
-- (b) the reasons for the decision; and
-- (c) the right of review under [section 63Z](#LMS727523).
-
 <details><summary>Amendment history</summary>
 
-- Section 63Q: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63Q: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Renewal of registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1648,67 +1444,43 @@ A registered forestry adviser must—
 
 #### 63R Registrations expire unless renewed
 
-The registration of a log trader or forestry adviser expires at the end of the last day of the registration period set by regulations made under [section 63ZZE(n)](#LMS727568), unless the registration is renewed in accordance with [sections 63S](#LMS727511) and [63T](#LMS727512).
-
 <details><summary>Amendment history</summary>
 
-- Section 63R: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63R: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727511"></a>
 
 #### 63S Application for renewal of registration
 
-(1) An application for renewal of the registration of a log trader or forestry adviser must—
-
-- (a) be made to the Forestry Authority in the form approved by the Authority for the purpose; and
-- (b) be made at least 3 months before the date on which the registration is due to expire; and
-- (c) include the information specified by regulations made under [section 63ZZE(m)](#LMS727568); and
-- (d) be accompanied by payment of the application fee that is set by regulations under [section 63ZZH](#LMS727576).
-
-(2) A person must not provide false or misleading information in an application for renewal.
-
 <details><summary>Amendment history</summary>
 
-- Section 63S: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63S: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727512"></a>
 
 #### 63T Decision on application for renewal of registration
 
-(1) This section applies when the Forestry Authority receives an application made in accordance with [section 63S](#LMS727511) from a registered log trader or forestry adviser for renewal of their registration.
-
-(2) If the Authority is satisfied that the applicant is still entitled to be registered and has not engaged in misconduct (as defined by [section 63ZI](#LMS727536)), the Authority must—
-
-- (a) renew the registration, with effect on the day after the date on which the previous registration expires; and
-- (b) notify the applicant of the following:
-  - (i) the date on which the renewal has effect:
-  - (ii) the date on which the registration will expire (at the end of that day) if it is not renewed:
-  - (iii) any change in the conditions of the registration (*see* [section 63U](#LMS727514)):
-  - (iv) for a forestry adviser, any change to the forestry adviser services that the person is authorised to provide.
-
-(3) If the Authority declines the application,—
-
-- (a) it must notify the applicant of—
-  - (i) the decision; and
-  - (ii) the reasons for the decision; and
-  - (iii) the right of review under [section 63Z](#LMS727523); and
-- (b) the person must be treated as if they were still registered until they have exhausted that right of review.
-
 <details><summary>Amendment history</summary>
 
-- Section 63T: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63T: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Registration conditions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1716,46 +1488,19 @@ The registration of a log trader or forestry adviser expires at the end of the l
 
 #### 63U Conditions of registration
 
-(1) The Forestry Authority may, subject to subsection (2) and any restrictions set out in regulations made under [section 63ZZE(k)](#LMS727568),—
-
-- (a) impose conditions on the registration of a log trader or forestry adviser; and
-- (b) at any time, modify the conditions of registration.
-
-(2) The Authority may only impose conditions that the Authority considers necessary or desirable for the purpose of this Part, and that are reasonable.
-
-(3) Conditions on the registration of a log trader—
-
-- (a) may only be imposed if the Forestry Authority is satisfied that the log trader has engaged in unsatisfactory conduct (as defined in [section 63ZI](#LMS727536)); and
-- (b) may only set requirements needed to enable the Forestry Authority to monitor the person’s compliance with their obligations under this Part.
-
-(4) Conditions on the registration of a forestry adviser may only relate to 1 or more of the following:
-
-- (a) requirements relating to different categories of registration established by the Authority:
-- (b) requirements for education, relevant workplace experience, or professional development that must be met to achieve or maintain registration:
-- (c) the advice that a forestry adviser may provide under different categories of forestry adviser service established by the Forestry Authority:
-- (d) any other requirements needed to ensure that the forestry adviser will comply with their obligations under this Part and provide services, in their capacity as a registered person, in accordance with the practice standards, code of ethics, and generally accepted professional standards.
-
-(5) Whenever the Authority decides to impose or modify a condition of registration, the Authority must give the registered person notice of—
-
-- (a) the decision; and
-- (b) the reasons for the decision; and
-- (c) the right of review under [section 63Z](#LMS727523).
-
-(6) A new or modified condition has effect on and from the effective date specified by the Forestry Authority in the notice or, if no effective date is specified, the date of the notice.
-
-(7) Conditions imposed on a registered forestry adviser under this section apply in addition to any general conditions of registration for forestry advisers that are imposed by regulations made under [section 63ZZE(k)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63U: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63U: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Measures to address unsatisfactory conduct or misconduct
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1763,53 +1508,31 @@ The registration of a log trader or forestry adviser expires at the end of the l
 
 #### 63V Measures to address unsatisfactory conduct or misconduct
 
-(1) If the Forestry Authority is satisfied that a person has, in their capacity as a registered person, engaged in unsatisfactory conduct (as defined in [section 63ZI](#LMS727536)), the Forestry Authority may—
-
-- (a) impose or modify a condition of the person’s registration under [section 63U](#LMS727514) to enable the Forestry Authority to monitor the person’s compliance with their obligations under this Part:
-- (b) issue a notice to warn the person that the Forestry Authority may consider a failure to address the unsatisfactory conduct as satisfying the test in [section 63ZI](#LMS727536) for misconduct:
-- (c) if the person is a log trader, issue a notice under [section 63W](#LMS727517) to require the person to rectify any error or omission.
-
-(2) If the Forestry Authority is satisfied that a person has, in their capacity as a registered person, engaged in misconduct (as defined in [section 63ZI](#LMS727536)), the Forestry Authority may—
-
-- (a) decline an application for renewal of the person’s registration under [section 63T](#LMS727512):
-- (b) suspend the person’s registration under [section 63X](#LMS727520):
-- (c) consider whether there are grounds to prosecute the person for an offence under [section 63ZK](#LMS727539).
-
 <details><summary>Amendment history</summary>
 
-- Section 63V: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63V: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727517"></a>
 
 #### 63W Notice requiring log trader to address unsatisfactory conduct
 
-(1) This section applies if the Forestry Authority is satisfied that—
-
-- (a) a person has, in their capacity as a registered log trader, engaged in unsatisfactory conduct (as defined in [section 63ZI](#LMS727536)); and
-- (b) the unsatisfactory conduct involves an error or omission on the part of the person.
-
-(2) The Authority may issue the person with a notice that requires the person—
-
-- (a) to rectify, at their own expense, the error or omission; or
-- (b) where it is not practicable to rectify the error or omission, to take steps to provide, at the person’s own expense, relief, in whole or in part, from the consequences of the error or omission.
-
-(3) A notice under this section must include notice of the person’s right of review, under [section 63Z](#LMS727523), of the decision to issue the notice.
-
-(4) A notice under this section may be enforced in all respects as if it were an order of the District Court on the filing of a sealed copy in that court.
-
 <details><summary>Amendment history</summary>
 
-- Section 63W: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63W: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Suspension and revocation of registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1817,57 +1540,31 @@ The registration of a log trader or forestry adviser expires at the end of the l
 
 #### 63X Suspension of registration for misconduct
 
-(1) If the Forestry Authority is satisfied that a registered log trader or forestry adviser has engaged in misconduct (as defined by [section 63ZI](#LMS727536)) in their capacity as a registered person, the Forestry Authority may suspend the person’s registration.
-
-(2) However, the Authority must first—
-
-- (a) give the registered person 15 working days’ notice of its intention to suspend their registration, including reasons for the decision to suspend; and
-- (b) in its notice of intention, invite the person to provide information to satisfy the Forestry Authority that the decision to suspend is inappropriate.
-
-(3) If the Authority decides to suspend the person’s registration, it must notify the person of—
-
-- (a) the decision; and
-- (b) the right of review under [section 63Z](#LMS727523).
-
-(4) A suspension has effect from when it is notified to the registered person (the **suspension date**).
-
-(5) The suspension continues until the start of—
-
-- (a) the date on which the person has exhausted their right of review under [section 63Z](#LMS727523) in respect of the decision to suspend (after which the registration is revoked under [section 63Y](#LMS727521)); or
-- (b) any earlier date on which the Authority notifies the person that the suspension is lifted.
-
-(6) The Authority may lift the suspension if it is satisfied that the reasons for the suspension no longer apply.
-
-(7) While a person’s registration is suspended, the person must be treated as not being registered under this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 63X: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63X: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727521"></a>
 
 #### 63Y Revocation of registration
 
-(1) The Forestry Authority must revoke the registration of a log trader or forestry adviser—
-
-- (a) if the registration is suspended under [section 63X](#LMS727520) and the person has exhausted their right of review under [section 63Z](#LMS727523) in respect of the decision to suspend; or
-- (b) at the request of the registered person.
-
-(2) The revocation has effect on the date on which it is notified to the registered person.
-
 <details><summary>Amendment history</summary>
 
-- Section 63Y: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63Y: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Review of decisions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1875,81 +1572,43 @@ The registration of a log trader or forestry adviser expires at the end of the l
 
 #### 63Z Right of review of certain decisions of Forestry Authority
 
-(1) A person who is dissatisfied with any of the following decisions made by the Forestry Authority may apply for a review of the decision:
-
-- (a) a decision to decline an application for registration as a log trader or forestry adviser (*see* [section 63Q](#LMS727508)):
-- (b) a decision to decline an application for renewal of the registration of a log trader or forestry adviser (*see* [section 63T](#LMS727512)):
-- (c) a decision to impose or modify a condition of registration (*see* [section 63U](#LMS727514)):
-- (d) a decision to issue a notice requiring a registered log trader to rectify an error or omission (*see* [section 63W](#LMS727517)):
-- (e) a decision to suspend the registration of a log trader or forestry adviser (*see* [section 63X](#LMS727520)).
-
-(2) An application for review of the decision must—
-
-- (a) be made to the Secretary, in writing, within 30 days after the decision was notified to the applicant; and
-- (b) state the grounds on which it is believed that the decision was inappropriate.
-
-(3) The decision sought to be reviewed remains valid unless and until altered by the Forestry Authority, subject to [section 63T(3)(b)](#LMS727512).
-
 <details><summary>Amendment history</summary>
 
-- Section 63Z: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63Z: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727524"></a>
 
 #### 63ZA Who reviews decision
 
-(1) The reviewer of the decision referred to in [section 63Z(1)](#LMS727523) must be,—
-
-- (a) for a decision made by the Secretary, a person appointed by the Minister under subsection (2); and
-- (b) for a decision made by a person who is acting under the delegated authority of the Secretary,—
-  - (i) a person who was not involved in making the decision and who is designated by the Secretary; or
-  - (ii) the Secretary.
-
-(2) The Minister may appoint a person for the purpose of subsection (1)(a) on any terms and conditions that the Minister considers appropriate (including conditions as to the payment of fees).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZA: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZA: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727525"></a>
 
 #### 63ZB How review is conducted
 
-(1) If the Secretary receives an application for review under [section 63Z](#LMS727523), the Secretary must ensure that the application is forwarded to the appropriate reviewer (*see* [section 63ZA](#LMS727524)).
-
-(2) The reviewer must review the matter—
-
-- (a) within 60 days after receiving the application; or
-- (b) within an extended period not exceeding a further 30 days that the reviewer notifies to the applicant in writing before the 60 days end.
-
-(3) For the purposes of a review,—
-
-- (a) the reviewer may require the applicant to supply, within the time specified by the reviewer, information additional to that contained in the application for review; and
-- (b) the time taken to supply the additional information (or allowed for its supply, if the information is not in fact supplied) is not to be counted for the purposes of the time limits specified in subsection (2).
-
-(4) The reviewer must, as soon as practicable after completing the review, notify the applicant in writing of—
-
-- (a) the decision on the review; and
-- (b) the reasons for the decision; and
-- (c) the right of appeal under [section 63ZC](#LMS727527).
-
-(5) A decision by the reviewer under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZB: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZB: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Appeal to court
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -1957,91 +1616,79 @@ The registration of a log trader or forestry adviser expires at the end of the l
 
 #### 63ZC Appeal to High Court
 
-A person who is dissatisfied with a decision made by a reviewer under [section 63ZB](#LMS727525), in respect of a decision made by the Forestry Authority that is referred to in [section 63Z(1)](#LMS727523), may appeal to the High Court against the reviewer’s decision.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZC: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZC: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727528"></a>
 
 #### 63ZD Time for appeal to High Court
 
-(1) An appeal to the High Court must be made in the prescribed manner within 20 working days after the day on which notice of the relevant decision is given to the appellant.
-
-(2) However, the court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZD: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZD: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727529"></a>
 
 #### 63ZE High Court may make interim order
 
-(1) At any time before the final determination of an appeal, the High Court may make an interim order that an appellant is to be treated as if they were a registered person until the end of the day on which the High Court finally determines the appeal.
-
-(2) An interim order may be subject to any conditions that the High Court thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZE: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZE: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727530"></a>
 
 #### 63ZF Determination of appeal
 
-The High Court’s decision in the determination of an appeal is final, subject to [section 63ZG](#LMS727531).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZF: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZF: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727531"></a>
 
 #### 63ZG Appeal to Court of Appeal on question of law
 
-(1) A party to an appeal to the High Court, if dissatisfied with a decision of the court on the ground that it is erroneous in law, may appeal to the Court of Appeal on a question of law only.
-
-(2) The appeal must be heard and determined in accordance with the rules of court.
-
-(3) The decision of the Court of Appeal on any appeal under this section is final.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZG: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZG: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727532"></a>
 
 #### 63ZH Time for appeal to Court of Appeal
 
-(1) An appeal to the Court of Appeal must be made in the prescribed manner within 20 working days after the day on which notice of the relevant decision is given to the appellant.
-
-(2) However, the court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
-
-(3) In deciding whether to accept a late appeal, the court must have regard to whether the appellant made a late appeal against the original decision, and the appellant’s reasons for that late appeal.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZH: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZH: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Complaints and dispute resolution
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2049,56 +1696,31 @@ The High Court’s decision in the determination of an appeal is final, subject 
 
 #### 63ZI Complaints about unsatisfactory conduct or misconduct
 
-(1) Any person may complain to the Forestry Authority, or the Forestry Authority may itself initiate a complaint, that a person has engaged in unsatisfactory conduct or misconduct in their capacity as a registered person.
-
-(2) The complaint must be made and dealt with in accordance with regulations made under [section 63ZZF](#LMS727570).
-
-(3) A person engages in **unsatisfactory conduct** if their conduct—
-
-- (a) falls short of the standard that a reasonable member of the public is entitled to expect from a reasonably competent registered person; or
-- (b) contravenes the person’s obligations under this Part in a way that is more than minor or inconsequential; or
-- (c) is incompetent or negligent; or
-- (d) would reasonably be regarded by registered persons of good standing as being unacceptable.
-
-(4) A person engages in **misconduct** if—
-
-- (a) they engage in conduct that would reasonably be regarded by registered persons of good standing, or reasonable members of the public, as disgraceful; or
-- (b) they wilfully or recklessly fail (whether by act or omission) to meet an obligation under this Part that is more than minor or inconsequential; or
-- (c) they commit a serious offence, or are involved in a serious matter, that is specified by regulations made under [section 63ZZE(f)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZI: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZI: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727537"></a>
 
 #### 63ZJ Disputes about commercial matters
 
-(1) If there is a dispute between any of the following persons about a commercial matter, 1 or more of the parties to the dispute may refer it to dispute resolution:
-
-- (a) owners of forests or proposed forests:
-- (b) registered, or previously registered, log traders:
-- (c) registered, or previously registered, forestry advisers.
-
-(2) The dispute must be referred and dealt with in accordance with regulations made under [section 63ZZG](#LMS727572).
-
-(3) If the parties to the dispute have not resolved the dispute by agreement after following that process, the parties may agree to refer the dispute to mediation or arbitration.
-
-(4) If a dispute is referred to arbitration, the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) apply to the dispute.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZJ: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZJ: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences and penalties
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2106,48 +1728,31 @@ The High Court’s decision in the determination of an appeal is final, subject 
 
 #### 63ZK Offences
 
-(1) A person commits an offence if the person fails to comply with—
-
-- (a) [section 63H(1)](#LMS727486) (requirement for log traders to be registered); or
-- (b) [section 63H(2)](#LMS727486) (requirement not to falsely hold out that a person is a registered log trader); or
-- (c) [section 63K](#LMS727498) (obligations of registered log trader); or
-- (d) [section 63L(1)](#LMS727500) (requirement for forestry advisers to be registered); or
-- (e) [section 63L(2)](#LMS727500) (requirement not to falsely hold out that a person is a registered forestry adviser or authorised to provide a forestry adviser service); or
-- (f) [section 63O](#LMS727505) (obligations of registered forestry adviser); or
-- (g) [section 63P(2)](#LMS727507) (requirement not to provide false or misleading information in application for registration); or
-- (h) [section 63S(2)](#LMS727511) (requirement not to provide false or misleading information in application for renewal of registration).
-
-(2) It is a defence to a charge under subsection (1)(g) or (h) that the person to whom the charge relates—
-
-- (a) did not know that the information they provided was false or misleading; and
-- (b) exercised all reasonable care and due diligence to ensure that the information provided was not false or misleading.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZK: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZK: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727540"></a>
 
 #### 63ZL Penalties
 
-A person who commits an offence under [section 63ZK](#LMS727539) is liable on conviction,—
-
-- (a) if the person is an individual, to a fine not exceeding $40,000; and
-- (b) in any other case, to a fine not exceeding $100,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZL: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZL: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 ### Forestry registers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Heading: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2155,127 +1760,73 @@ A person who commits an offence under [section 63ZK](#LMS727539) is liable on co
 
 #### 63ZM Meaning of forestry register
 
-In this Act, **forestry register** means—
-
-- (a) the register of log traders maintained under [section 63ZN](#LMS727544); or
-- (b) the register of forestry advisers maintained under [section 63ZO](#LMS727545).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZM: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZM: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727544"></a>
 
 #### 63ZN Register of log traders
 
-(1) The Forestry Authority must keep and maintain, or arrange to be kept and maintained, a public register of registered log traders.
-
-(2) The purpose of the register is—
-
-- (a) to enable members of the public to know whether a person is a registered log trader and, if so, how to contact the person; and
-- (b) to assist with the enforcement of the provisions of this Part.
-
-(3) The register must include, in relation to each registered person,—
-
-- (a) the person’s trading name and contact details; and
-- (b) the date on which the person became registered; and
-- (c) the date on which the registration expires; and
-- (d) any other information required by regulations made under [section 63ZZE(o)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZN: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZN: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727545"></a>
 
 #### 63ZO Register of forestry advisers
 
-(1) The Forestry Authority must keep and maintain, or arrange to be kept and maintained, a public register of registered forestry advisers.
-
-(2) The purpose of the register is—
-
-- (a) to enable members of the public to know—
-  - (i) whether a person is a registered forestry adviser and, if so, how to contact the person; and
-  - (ii) whether a person is authorised to provide a forestry adviser service; and
-- (b) to assist with the enforcement of the provisions of this Part.
-
-(3) The register must include, in relation to each registered person,—
-
-- (a) details of which forestry adviser services the person is authorised to provide; and
-- (b) the person’s name and contact details; and
-- (c) the date on which the person became registered; and
-- (d) the date on which the registration expires; and
-- (e) any other information required by regulations made under [section 63ZZE(o)](#LMS727568).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZO: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZO: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727546"></a>
 
 #### 63ZP Form of forestry registers
 
-The Forestry Authority—
-
-- (a) must determine the form in which the forestry registers will be kept; and
-- (b) may amend the form from time to time as it considers necessary, as long as the content of the registers is as set out in [sections 63ZN](#LMS727544) and [63ZO](#LMS727545).
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZP: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZP: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727547"></a>
 
 #### 63ZQ Access to forestry registers
 
-(1) The Forestry Authority must—
-
-- (a) make the forestry registers available for public inspection at all reasonable times, free of charge, by publishing them on an Internet site maintained by, or on behalf of, the Forestry Authority; and
-- (b) supply a copy of information contained in a forestry register to anyone who requests it, at no more than a reasonable cost.
-
-(2) However,—
-
-- (a) a person whose physical address is entered on a forestry register may apply to the Secretary to have the address withheld from inspection or other disclosure—
-  - (i) on the grounds that its disclosure would be prejudicial to the personal safety of the person or the person’s family; or
-  - (ii) on the grounds of preserving the person’s privacy; and
-- (b) the Secretary must ensure that the address is not available for inspection or disclosure, if satisfied that—
-  - (i) the grounds relating to personal safety apply; or
-  - (ii) the grounds relating to privacy apply and the chief executive can provide the person’s electronic contact details to any person who requests them.
-
-(3) Despite subsection (2)(b), the Secretary may provide the person’s physical address to another person if—
-
-- (a) the Secretary is satisfied that the other person needs the address to exercise a legal right, or satisfy a legal obligation, in relation to the first person (for example, to serve notice on them); and
-- (b) before providing the address, the Secretary gives notice to the first person specifying—
-  - (i) the name of the person to whom it will be provided; and
-  - (ii) the date on which it will be provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZQ: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZQ: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727548"></a>
 
 #### 63ZR Obligation to notify Forestry Authority of changes
 
-(1) A person whose details are included in a forestry register must notify the Forestry Authority of any change in the information.
-
-(2) The notification must be made, in writing, within 10 working days after the change.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZR: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZR: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727561"></a>
 
@@ -2283,7 +1834,7 @@ The Forestry Authority—
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Subpart 2: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2291,209 +1842,121 @@ The Forestry Authority—
 
 #### 63ZS Obligation to recover costs
 
-(1) The Minister must take all reasonable steps to ensure that the direct and indirect costs of administering this Part are recovered under this Part, whether by way of fees, levies, or otherwise.
-
-(2) The obligation to recover costs does not apply to costs that are provided for by money appropriated by Parliament for the purpose.
-
-1949 No 19 [s 67ZH(1)](#DLM257135)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZS: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZS: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727551"></a>
 
 #### 63ZT Principles of cost recovery
 
-(1) In determining the most appropriate method of cost recovery to use, the Minister must have regard, as far as is reasonably practicable, to the following criteria:
-
-- (a) equity, in that funding for a particular function, power, or service, or a particular class of functions, powers, or services, should generally, and to the extent practicable, be sourced from the users or beneficiaries of the relevant function, power, or service at a level commensurate with their use or benefit from the function, power, or service:
-- (b) efficiency, in that costs should generally be allocated and recovered in order to ensure that maximum benefits are delivered at minimum cost:
-- (c) justifiability, in that costs should be collected only to meet the actual and reasonable costs (including indirect costs) of the provision or exercise of the relevant function, power, or service:
-- (d) transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
-
-(2) However,—
-
-- (a) there need not be a strict apportionment of the costs to be recovered for a particular function or service based on usage; and
-- (b) without limiting the way in which fees or charges may be set, a fee or charge may be set at a level or in a way that—
-  - (i) is determined by calculations that involve an averaging of costs or potential costs:
-  - (ii) takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge, but that are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
-
-1949 No 19 [s 67ZH(2), (5)](#DLM257135)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZT: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZT: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727552"></a>
 
 #### 63ZU Requirement for consultation
 
-(1) Costs must not be recovered under this Part unless there has been consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000).
-
-(2) Consultation is not required in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the scope of any general consultation.
-
-1949 No 19 [s 67ZH(3), (4)](#DLM257135)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZU: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZU: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727553"></a>
 
 #### 63ZV Methods of cost recovery
 
-The methods by which costs may be recovered under this Part are as follows:
-
-- (a) fixed fees or charges:
-- (b) fees or charges based on a scale or formula or at a rate determined on an hourly or other unit basis:
-- (c) use of a formula or other method of calculation for fixing fees and charges:
-- (d) the recovery by way of fee or charge of actual and reasonable costs expended in, or associated with, the performance of a service or function:
-- (e) estimated fees or charges, or fees or charges based on estimated costs, paid before the provision of the service or function, followed by reconciliation and an appropriate further payment or refund after provision of the service or function:
-- (f) levies:
-- (g) any combination of the above.
-
-1949 No 19 [s 67ZI](#DLM257137)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZV: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZV: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727554"></a>
 
 #### 63ZW Cost recovery to relate generally to financial year
 
-(1) Regulations under [subpart 3](#LMS727582) that set a fee, charge, or levy that applies in any financial year—
-
-- (a) must have been made before the start of that financial year, unless subsection (2) applies; and
-- (b) apply in that financial year and all subsequent financial years until revoked or replaced, unless the regulations provide otherwise.
-
-(2) Regulations may be made during a financial year that alter or set a fee, charge, or levy payable in that financial year only if—
-
-- (a) the fee, charge, or levy is reduced, removed, or restated without substantive alteration; or
-- (b) in the case of an increased or a new fee, charge, or levy,—
-  - (i) appropriate consultation has been carried out with persons or representatives of persons substantially affected by the alteration or setting, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000); and
-  - (ii) the Minister is satisfied that those persons or representatives agree or do not substantially disagree with the alteration or setting.
-
-(3) Subsection (1) does not prevent the amendment of any regulation setting a fee, charge, or levy if any substantive alteration effected by the amendment is for the purpose of correcting an error.
-
-(4) Recovery may be made in any financial year of any shortfall in cost recovery for any of the preceding 4 financial years, and allowance may be made for any over-recovery of costs in those financial years (including any estimated shortfall or over-recovery for the immediately preceding financial year).
-
-1949 No 19 [s 67ZJ](#DLM257139)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZW: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZW: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727555"></a>
 
 #### 63ZX Minister may review levels and methods of cost recovery
 
-(1) The Minister may, from time to time, review the levels and methods of cost recovery in relation to the regulation of log traders and forestry advisers.
-
-(2) A review may—
-
-- (a) make provision for recovery in any relevant financial year of any shortfall in cost recovery for any of the preceding 4 financial years; or
-- (b) make allowance for any over-recovery of costs in those years (including any estimated shortfall or over-recovery for the immediately preceding financial year).
-
-(3) To avoid doubt, all areas of cost recovery need not be reviewed at the same time, nor is there any time limit on the making of regulations to implement the results of a review.
-
-1949 No 19 [s 67ZK](#DLM257141)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZX: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZX: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727556"></a>
 
 #### 63ZY Trust accounts required to be kept by persons collecting levies
 
-(1) This section applies if regulations made under [section 63ZZI](#LMS727579) require the operation of a trust account for any levy money by the person responsible for collecting the levy.
-
-(2) Any amount held on trust that is due to be paid to the Secretary by the levy collector—
-
-- (a) is to be treated as levy money held on trust for the Secretary; and
-- (b) is not available for the payment of any creditor (other than the Secretary) of the levy collector, and is not liable to be attached or taken in execution at the instance of the creditor.
-
-(3) A person who ceases to be responsible for collecting a levy must continue to maintain the trust account until all the levy money payable to the Secretary for the period during which the person was responsible for collecting the levy has been paid.
-
-(4) Subsection (3) does not affect any obligation or liability under this Part of any other person who has become responsible for collecting the levy.
-
-1949 No 19 [s 67ZO](#DLM257149)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZY: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZY: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727557"></a>
 
 #### 63ZZ Fees, levies, and charges payable are debt due to the Crown
 
-A fee, levy, or charge that has become payable under this Part is a debt due to the Crown that is recoverable by the Secretary in any court of competent jurisdiction.
-
-1949 No 19 [s 67ZQ](#DLM257153)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZ: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZ: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727558"></a>
 
 #### 63ZZA Services may be withdrawn until debt paid
 
-(1) If a person fails to pay by the due date any fee, levy, or charge payable under this Part, the Forestry Authority may—
-
-- (a) withdraw, or refuse to provide the person with, a service of the kind to which the debt relates; or
-- (b) refuse to perform a function under this Part leading to the registration of the person in default.
-
-(2) The Authority—
-
-- (a) must give the person written notice of its intention to act under subsection (1) at least 10 working days before it acts; and
-- (b) must not act if the person satisfies the Authority during that period that the debt is not payable.
-
-(3) The Authority is not required to reinstate or supply the service, or perform the function, until a court holds that—
-
-- (a) the debt or part concerned is paid; or
-- (b) the debt or part concerned is not payable; or
-- (c) some lesser amount is payable, and the amount is paid.
-
-1949 No 19 [s 67ZR](#DLM257155); 1997 No 100 [s 16](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418633)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZA: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZA: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727560"></a>
 
 #### 63ZZB Obligation to pay fee, levy, charge, or penalty not suspended by dispute
 
-The obligation of a person to pay any fee, levy, charge, or penalty under this Part (any **amount owing**), as well as the right of the Secretary to receive and recover the amount owing, is not suspended by any dispute between the person and the Secretary regarding the person’s liability to pay the amount owing or the amount that is owed.
-
-1949 No 19 [s 67ZS](#DLM257157)
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZB: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZB: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727582"></a>
 
@@ -2501,7 +1964,7 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Subpart 3: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2509,284 +1972,85 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 
 #### 63ZZC Requirements before making regulations
 
-(1) The Minister must not recommend that regulations be made under this subpart unless the Minister is satisfied—
-
-- (a) that the regulations are necessary or desirable for the purpose of this Part (*see* [section 63A](#LMS727476)); and
-- (b) for regulations relating to cost recovery, that the requirements of the following sections have been met (to the extent appropriate in the circumstances):
-  - (i) [section 63ZT](#LMS727551) (principles of cost recovery):
-  - (ii) [section 63ZU](#LMS727552) (requirement for consultation):
-  - (iii) [section 63ZW](#LMS727554) (cost recovery to relate generally to financial year); and
-- (c) for other regulations, that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000).
-
-(2) Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
-
-(3) A failure to consult does not affect the validity of any regulations made for the purposes of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZC: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZC: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727566"></a>
 
 #### 63ZZD Regulations may subdelegate power to make rules
 
-(1) Regulations made under this subpart, other than under [section 63ZZI](#LMS727579) (levies), may—
-
-- (a) authorise the person to make rules, on the recommendation of the Minister, for any of the purposes for which the regulations may be made, to the extent that the rules relate to the delegated function or power; and
-- (b) set limits for the authorisation (for example, the maximum amount for a fee or charge).
-
-(2) If regulations authorise a person to make rules,—
-
-- (a) the regulations must require that the Minister be satisfied of the matters set out in [section 63ZZC](#LMS727562) before recommending that rules be made; and
-- (b) for the purpose of paragraph (a), [section 63ZZC](#LMS727562) must be read as if the references in that section to regulations were references to the rules; and
-- (c) if the rules relate to cost recovery, [sections 63ZT to 63ZW](#LMS727551) apply with all necessary modifications.
-
-(3) If the regulations authorise a person to make rules,—
-
-- (a) the rules are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) the regulations must contain a statement to that effect.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
-| **Publication** | See the relevant publication, presentation, and disallowance table in the regulations under which it is made | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZD: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZD: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727568"></a>
 
 #### 63ZZE Regulations: registration
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
-
-**Who must be registered**
-
-- (a) specify a volume of logs for the purpose of the definition of threshold volume in [section 63I(3)](#LMS727496) (to determine who has to register as a log trader under [section 63H](#LMS727486)):
-- (b) identify a service as a forestry adviser service (*see* [section 63M(1)(d)](#LMS727503)):
-
-**Entitlement to be registered**
-
-- (c) set criteria for entitlement to be registered as a log trader or a forestry adviser (*see* [sections 63J(1)(b)](#LMS727497) and [63N(1)(c)](#LMS727504)):
-- (d) in relation to the entitlement criteria for a registered forestry adviser, provide for qualifications gained, or professional memberships held, in a country outside New Zealand to be treated as meeting criteria set under paragraph (c):
-- (e) set matters the Forestry Authority must take into account in determining whether a person is a fit and proper person to be registered as a log trader or forestry adviser (*see* [sections 63J(2)(a)](#LMS727497) and [63N(2)(a)](#LMS727504)):
-- (f) specify offences or matters that are serious for the purposes of [section 63ZI(4)(c)](#LMS727536) (relating to misconduct):
-
-**Obligations of registered persons**
-
-- (g) identify an agreement entered into by participants in the forestry and wood-processing sector as an applicable forestry industry agreement for the purpose of [sections 63K(b)(ii)](#LMS727498) and [63O(c)(ii)](#LMS727505):
-- (h) set requirements in relation to the records that registered persons must keep, how they are to be kept, and for how long (*see* [sections 63K(d)](#LMS727498) and [63O(f)](#LMS727505)):
-- (i) require registered persons to report to the Forestry Authority on a regular basis (*see* [sections 63K(e)](#LMS727498) and [63O(g)](#LMS727505)), to enable the Forestry Authority to monitor the compliance of registered persons with their obligations under this Part:
-- (j) specify when reports referred to in paragraph (i) must be made and what information they must contain:
-- (k) set conditions of registration for forestry advisers that will apply generally (*see* [section 63O(e)](#LMS727505)) or restrict the conditions of registration that may be imposed by the Forestry Authority under [section 63U](#LMS727514):
-- (l) set additional obligations that will apply to registered persons (*see* [sections 63K(f)](#LMS727498) and [63O(h)](#LMS727505)), which may include, for registered forestry advisers, a requirement to undertake ongoing professional and technical training:
-
-**Miscellaneous**
-
-- (m) specify the information that must be included in an application for registration as a log trader or forestry adviser, or an application for renewal of the registration (*see* [sections 63P(1)(b)](#LMS727507) and [63S(1)(c)](#LMS727511)):
-- (n) set the registration period that will apply to log traders, forestry advisers, or both (*see* [section 63R](#LMS727510)):
-- (o) specify information that must be kept on a forestry register (*see* [sections 63ZN(3)(d)](#LMS727544) and [63ZO(3)(e)](#LMS727545)).
-
-(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZE: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZE: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727570"></a>
 
 #### 63ZZF Regulations: complaints
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a resolution process for complaints that a registered person (including one whose registration is suspended or revoked) has engaged in unsatisfactory conduct or misconduct (as defined by [section 63ZI](#LMS727536)).
-
-(2) Without limiting subsection (1), regulations under this section may do any of the following:
-
-- (a) establish a complaints panel and its procedures:
-- (b) require the Forestry Authority to forward any complaint to the panel:
-- (c) authorise the panel to require registered persons to provide information relating to a complaint:
-- (d) require the panel to publish its findings:
-- (e) if the panel finds that a registered person has, or may have, engaged in unsatisfactory conduct or misconduct, require the panel to—
-  - (i) notify the Forestry Authority of that finding; and
-  - (ii) recommend that the Forestry Authority consider whether to take 1 or more of the actions specified in [section 63V](#LMS727516).
-
-(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZF: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZF: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727572"></a>
 
 #### 63ZZG Regulations: disputes
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that establish a process for disputes about a commercial matter between any persons described by [section 63ZJ(1)](#LMS727537) to be resolved by agreement.
-
-(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZG: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZG: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727576"></a>
 
 #### 63ZZH Regulations: fees and charges
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
-
-- (a) set the amounts of fees and charges for the purposes of this Part:
-- (b) set the method by which the amount of any fee or charge is to be calculated:
-- (c) provide for exemptions from, or waivers or refunds of, a fee or charge, in whole or in part, in any class of case:
-- (d) authorise the Secretary or another person to grant an exemption, waiver, or refund in any particular case or class of case.
-
-(2) The regulations may set fees and charges that—
-
-- (a) differ depending on whether a special or urgent service is provided:
-- (b) include more than 1 level of fee or charge for the same service provided in different ways, or provided in, or in respect of, different places:
-- (c) differ for otherwise similar services provided in different ways:
-- (d) differ depending on the amount of service required or the components of the service required for the particular person.
-
-(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(4) If regulations under subsection (1)(d) authorise the Secretary or another person to grant an exemption, waiver, or refund,—
-
-- (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
-- (b) the regulations must contain a statement to that effect.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
-| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZH: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZH: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727579"></a>
 
 #### 63ZZI Regulations: levies
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that do any of the following:
-
-- (a) impose a levy payable to the Secretary for the purpose of wholly or partially funding the services provided and functions performed by the Forestry Authority:
-- (b) provide for exemptions from, or waivers or refunds of, a levy, in whole or in part, in any class of case:
-- (c) authorise the Secretary to grant an exemption, waiver, or refund in any particular case or class of case.
-
-(2) The regulations must specify—
-
-- (a) the persons primarily responsible for paying the levy; and
-- (b) the basis on which the amount of levy is to be calculated or ascertained; and
-- (c) the persons (if any) to be exempt from paying the levy; and
-- (d) the persons responsible for collecting the levy from those primarily responsible for paying it; and
-- (e) the maximum rate of levy; and
-- (f) how the actual rate of the levy is to be set; and
-- (g) how the rates of the levy and variation of rates are to be notified; and
-- (h) whether the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
-
-(3) The regulations may provide for any of the following:
-
-- (a) the making of returns to the Forestry Authority for the purpose of enabling or assisting the determination of amounts of levy payable:
-- (b) the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
-- (c) the payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part, or not paid at all:
-- (d) the holding of funds from which payments of levy are to be made, on trust in separate accounts.
-
-(4) Regulations under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
-
-(5) If regulations under subsection (1)(c) authorise the Secretary to grant an exemption, waiver, or refund,—
-
-- (a) an instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only in a particular case; and
-- (b) the regulations must contain a statement to that effect.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
-| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZI: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZI: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727590"></a>
 
@@ -2794,7 +2058,7 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Subpart 4: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
 
@@ -2802,127 +2066,49 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this P
 
 #### 63ZZK Requirements before making rules and exemptions
 
-(1) The Minister must not recommend that rules or exemption notices be made under this subpart unless the Minister is satisfied—
-
-- (a) that the rules or notices are necessary or desirable for the purposes of this Part (*see* [section 63A](#LMS727476)); and
-- (b) that there has been appropriate consultation with affected persons or representatives of persons substantially affected, including representatives of tangata whenua, forestry industry bodies, and unions (as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000).
-
-(2) Consultation need not be undertaken on matters involving minor corrections or updating, or otherwise of a minor or technical nature.
-
-(3) A failure to consult does not affect the validity of any rules or notices made for the purposes of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZK: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZK: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727585"></a>
 
 #### 63ZZL Rules: forestry practice standards
 
-(1) The Forestry Authority may, on the recommendation of the Minister, make rules that set, for registered log traders and registered forestry advisers, practice standards for forestry operations and the delivery of forestry services.
-
-(2) The rules—
-
-- (a) may set standards for any matter relating to forestry operations and the delivery of forestry adviser services, including but not limited to—
-  - (i) land preparation, planting, forest management, harvest planning and site preparation, and valuation; and
-  - (ii) biosecurity, sustainable land use, biodiversity, and emissions trading; and
-  - (iii) sale and purchase agreements for domestic transactions or exports; and
-  - (iv) other sale and purchase requirements; and
-- (b) must identify which standards apply to registered log traders, registered forestry advisers, or both.
-
-(3) However, the rules must not impose any condition or requirement that is properly a matter for commercial agreement between parties.
-
-(4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZL: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZL: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727587"></a>
 
 #### 63ZZM Rules: code of ethics
 
-(1) The Forestry Authority may, on the recommendation of the Minister, make rules that set a code of ethics for registered forestry advisers.
-
-(2) The rules may include, without limitation, matters relating to—
-
-- (a) professional responsibility (maintaining the highest standards of integrity and technical accuracy); and
-- (b) responsibility to clients (including issues of confidence and conflicts of interest); and
-- (c) professional work standards by registered forestry advisers in employment; and
-- (d) maintaining professional competency.
-
-(3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZM: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZM: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS727589"></a>
 
 #### 63ZZN Exemptions from registration requirements
 
-(1) The Forestry Authority may, by notice made on the recommendation of the Minister,—
-
-- (a) exempt any class of persons from the requirement—
-  - (i) to be a registered log trader (*see* [section 63H(1)(b)](#LMS727486)); or
-  - (ii) to be a registered forestry adviser (*see* [section 63L(1)(b)](#LMS727500)); or
-  - (iii) to be authorised to provide a forestry adviser service, whether a particular service or a class of service specified by the exemption (*see* [section 63L(1)(c)](#LMS727500)):
-- (b) exempt any class of transactions or transfers for the purpose of [section 63I(2)(c)](#LMS727496) (meaning of log trader):
-- (c) exempt any class of services for the purpose of [section 63M(2)](#LMS727503) (meaning of forestry adviser service):
-- (d) set terms and conditions for any exemption granted under this section.
-
-(2) Before recommending that an exemption be granted, the Minister must obtain and consider advice from the Forestry Authority as to whether the exemption should—
-
-- (a) be granted for a specified period of no more than 5 years; or
-- (b) be granted for an indefinite period but kept under review.
-
-(3) The breach of a term or condition of an exemption granted under this section is a breach of the provision to which the exemption relates (unless the terms of the exemption otherwise provide).
-
-(4) A notice under this section must include a statement of the Authority’s reasons for granting the exemption.
-
-(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 63ZZN: inserted, on 6 August 2022, by [section 7](../2020/43-forests-regulation-of-log-traders-and-forestry-advisers-amendment-act-2020.md#LMS324366) of the Forests (Regulation of Log Traders and Forestry Advisers) Amendment Act 2020 (2020 No 43).
+- Section 63ZZN: repealed, on 30 June 2024, by [section 7](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963711) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM256449"></a>
 
@@ -4470,6 +3656,91 @@ For the purposes of any charge registered against land in accordance with [secti
 
 </details>
 
+<a id="LMS971730"></a>
+
+## Part 3 Provisions relating to Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+<a id="LMS971725"></a>
+
+#### 6 Secretary must refund application fees and levies
+
+The Secretary must take all reasonably practicable steps to refund the following as soon as is reasonably practicable after the commencement of the [Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963687):
+
+- (a) any application fees (inclusive of goods and services tax) paid by any person under [section 63P](#LMS727507) or [63S](#LMS727511):
+- (b) any levy (inclusive of goods and services tax) collected by the Secretary under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Regulations 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+<a id="LMS971726"></a>
+
+#### 7 Waiver of unpaid fees and levies
+
+(1) This clause applies to—
+
+- (a) any unpaid application fee required under [section 63P](#LMS727507) or [63S](#LMS727511); and
+- (b) any uncollected levy under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Regulations 2022.
+
+(2) The fee or levy is waived.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+<a id="LMS971727"></a>
+
+#### 8 Unresolved complaints and reviews extinguished
+
+The following are extinguished:
+
+- (a) any unresolved reviews under [section 63Z](#LMS727523):
+- (b) any unresolved complaints made under [section 63ZI](#LMS727536).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+<a id="LMS971728"></a>
+
+#### 9 Notices issued by Forestry Authority
+
+(1) This clause applies to registered log traders or registered forestry advisers who have received notices issued by the Forestry Authority under [section 63G(1)](#LMS727484) or [63W](#LMS727517).
+
+(2) The registered person does not need to comply with the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
+<a id="LMS971729"></a>
+
+#### 10 Commercial disputes
+
+(1) This clause applies to commercial disputes referred to dispute resolution under [section 63ZJ](#LMS727537).
+
+(2) Parties to an existing dispute do not need to continue to comply with the procedure in [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/202-forests-regulation-of-log-traders-and-forestry-advisers-regulations-2022.md) of the Forests (Regulation of Log Traders and Forestry Advisers) Regulations 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 30 June 2024, by [section 8(a)](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963712) of the Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25).
+
+</details>
+
 <a id="DLM257425"></a>
 
 ## Schedule 1 Enactments repealed
@@ -4794,6 +4065,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Forests (Log Traders and Forestry Advisers Repeal) Amendment Act 2024 (2024 No 25): [Part 1](../2024/25-forests-log-traders-and-forestry-advisers-repeal-amendment-act-2024.md#LMS963713)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
