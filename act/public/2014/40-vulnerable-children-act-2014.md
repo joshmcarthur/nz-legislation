@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 30 June 2024
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -650,13 +650,13 @@ Once the oranga tamariki action plan has come into effect, the chief executive o
 
 The purpose of this Part is to require child protection policies (that must contain provisions on the identification and reporting of child abuse and neglect) to be—
 
-- (a) adopted and reported on by prescribed State services and the boards of Health New Zealand and the Māori Health Authority; and
+- (a) adopted and reported on by prescribed State services and the board of Health New Zealand; and
 - (b) adopted by school boards; and
 - (c) adopted by certain people with whom those services or boards enter into contracts or funding arrangements.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 14(a): amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
 
@@ -666,7 +666,7 @@ The purpose of this Part is to require child protection policies (that must cont
 
 (1) In this Part, unless the context otherwise requires,—
 
-**board**, in relation to Health New Zealand or the Māori Health Authority, means the members of the board of that organisation (who number no less than the required quorum) acting together as a board
+**board**, in relation to Health New Zealand, means the members of the board of that organisation (who number no less than the required quorum) acting together as a board
 
 **child** means a person who is under the age of 18 years
 
@@ -681,12 +681,10 @@ The purpose of this Part is to require child protection policies (that must cont
 
 **Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
-**independent person**, in relation to a prescribed State service and its chief executive, a board of Health New Zealand or the Māori Health Authority, or a school board, means a person who is neither of the following:
+**independent person**, in relation to a prescribed State service and its chief executive, the board of Health New Zealand, or a school board, means a person who is neither of the following:
 
 - (a) a member of the board:
 - (b) an employee or officer of the service or its chief executive, or the board
-
-**Māori Health Authority** means the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
 **prescribed State service** means each of the following:
 
@@ -731,11 +729,12 @@ The purpose of this Part is to require child protection policies (that must cont
 <details><summary>Amendment history</summary>
 
 - Section 15(1) **board**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) **board**: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) **child**: replaced, on 14 July 2017, by [section 7](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329317) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 - Section 15(1) **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 15(1) **independent person**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
-- Section 15(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) **independent person**: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
+- Section 15(1) **Māori Health Authority**: repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 15(1) **school board**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 15(4)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -761,9 +760,9 @@ The chief executive of a prescribed State service must ensure that the service,�
 
 <a id="DLM5501667"></a>
 
-#### 17 Health New Zealand and Māori Health Authority to adopt, report on, and require child protection policies
+#### 17 Health New Zealand to adopt, report on, and require child protection policies
 
-The board of Health New Zealand and the board of the Māori Health Authority must each—
+The board of Health New Zealand must—
 
 - (a) adopt, as soon as is practicable, a child protection policy; and
 - (b) ensure that a copy of the policy is available on an Internet site maintained by or on behalf of the board; and
@@ -777,7 +776,9 @@ The board of Health New Zealand and the board of the Māori Health Authority mus
 
 <details><summary>Amendment history</summary>
 
+- Section 17 heading: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 17 heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17: amended, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 - Section 17: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 17(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
@@ -1516,6 +1517,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
 
 Children and Young People's Commission Act 2022 (2022 No 44): [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241)
 
