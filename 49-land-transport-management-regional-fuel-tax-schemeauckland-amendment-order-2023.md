@@ -10,7 +10,9 @@ gazetted: "2023-04-13"
 
 # Land Transport Management (Regional Fuel Tax Scheme—Auckland) Amendment Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/49/en/2023-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/49/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 Rt Hon Dame Helen Winkelmann, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Helen Winkelmann, Administrator of the Government
 At Wellington this 11th day of April 2023
 
 Present:<br>The Right Hon Chris Hipkins presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport Management (Regional Fuel Tax Scheme—Auckland) Amendment Order 2023: revoked, on 1 July 2024, pursuant to [section 8(b)](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS932377) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
 
 This order is made under [section 65K(2)](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56356) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)—
 
@@ -130,4 +144,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 13 April 2023.
 
-This order is administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport Management (Regional Fuel Tax Scheme—Auckland) Amendment Order 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 8(b)](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS932377)
