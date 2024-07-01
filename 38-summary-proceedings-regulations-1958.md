@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2024
 
 Cobham, Governor-General
 
@@ -22,9 +22,9 @@ At the Government Buildings at Wellington this 17th day of March 1958
 
 Present:<br>The Hon C F Skinner, MC, presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -102,6 +102,18 @@ The forms in [Schedule 1](#DLM11647), or forms to the like effect, may be used, 
 - Regulation 4(1A): inserted, on 1 January 1998, by [regulation 2](../1997/322-summary-proceedings-amendment-regulations-1997.md#DLM242656) of the Summary Proceedings Amendment Regulations 1997 (SR 1997/322).
 - Regulation 4(1B): inserted, on 1 March 2007, by [regulation 4](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423955) of the Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
 - Regulation 4(2): revoked, on 1 July 2013, by [regulation 5](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185646) of the Summary Proceedings Amendment Regulations 2013 (SR 2013/183).
+
+</details>
+
+<a id="LMS975617"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS975627) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2024, by [regulation 4](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960705) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 
 </details>
 
@@ -355,12 +367,13 @@ The forms in [Schedule 1](#DLM11647), or forms to the like effect, may be used, 
 
 (1) Where an order is deemed to have been made under [section 21(5) or (5A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act against the defendant in respect of an infringement offence, the amount payable by the defendant as costs under the order is $30.
 
-(2) Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the amount that the defendant must be ordered by the court to pay as costs under [section 21(9)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act is $30.
+(2) Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the amount that the defendant must be ordered by the court to pay as costs under [section 21(9)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act is $33.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15C: replaced, on 1 November 1998, by [regulation 3](../1998/329-summary-proceedings-amendment-regulations-no-5-1998.md#DLM263747) of the Summary Proceedings Amendment Regulations (No 5) 1998 (SR 1998/329).
 - Regulation 15C(1): amended, on 1 March 2007, by [regulation 6](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423958) of the Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+- Regulation 15C(2): amended, on 1 July 2024, by [regulation 5(2)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960706) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (2024/118).
 
 </details>
 
@@ -655,6 +668,76 @@ If a defendant is sentenced to community work, community detention, or home dete
 #### 16 Revocations
 
 The regulations and orders specified in [Schedule 4](#DLM12139) are hereby revoked.
+
+<a id="LMS975627"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 4A](#LMS975617)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2024, by [regulation 6](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960707) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
+
+</details>
+
+<a id="LMS975626"></a>
+
+## Part 1 Provisions relating to Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 July 2024, by [regulation 6](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960707) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
+
+</details>
+
+<a id="LMS975624"></a>
+
+#### 1 Costs payable by defendant in respect of infringement offence
+
+**Costs under order under section 21(5) or (5A) of Act**
+
+(1) The amount in [regulation 15C(1)](#DLM11468) as amended on 1 October 2024 applies only for an order deemed to have been made—
+
+- (a) under [section 21(5) or (5A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act; and
+- (b) on or after 1 October 2024.
+
+**Costs under section 21(9) of Act**
+
+(2) The amount in [regulation 15C(2)](#DLM11468) as amended on 1 July 2024 applies only for an order made—
+
+- (a) by the court under [section 21(9)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act; and
+- (b) on or after 1 July 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 July 2024, by [regulation 6](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960707) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
+
+</details>
+
+<a id="LMS975625"></a>
+
+#### 2 Court fees
+
+**Filing fee for providing particulars of reminder notice**
+
+(1) The fee in item (1) of [Schedule 2](#DLM12129) as amended on 1 October 2024 applies only for providing particulars of a reminder notice that is deemed to have been filed in a court—
+
+- (a) under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act; and
+- (b) on or after 1 October 2024.
+
+**Fee for enforcement of fine**
+
+(2) The fee in item (2) of [Schedule 2](#DLM12129) as amended on 1 July 2024 applies only for enforcement—
+
+- (a) of a fine, in accordance with [regulation 15K](#DLM11602); and
+- (b) commenced on or after 1 July 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 July 2024, by [regulation 6](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960707) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
+
+</details>
 
 <a id="DLM11647"></a>
 
@@ -2062,16 +2145,25 @@ District Court Judge
 
 ## Schedule 2 Court fees
 
+[rr 4](#DLM11439), [15D](#DLM11476), [15K](#DLM11602)
+
 <details><summary>Amendment history</summary>
 
 - Schedule 2: replaced, on 1 July 2013, by [regulation 14](../2013/183-summary-proceedings-amendment-regulations-2013.md#DLM5185635) of the Summary Proceedings Amendment Regulations 2013 (SR 2013/183).
+- Schedule 2 heading: replaced, on 1 July 2024, by [regulation 7(1)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960709) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
 
 </details>
 
 |  |  | **($)** |
 | --- | --- | --- |
-| (1) | Providing particulars of a reminder notice in respect of an infringement offence where the reminder notice is deemed to have been filed in a court under section 21(4C) of the Act | 30 |
-| (2) | For enforcement of a fine, in accordance with regulation 15K | 102 |
+| (1) | Providing particulars of a reminder notice in respect of an infringement offence where the reminder notice is deemed to have been filed in a court under [section 21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act | 30 |
+| (2) | For enforcement of a fine, in accordance with [regulation 15K](#DLM11602) | 133 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 2: amended, on 1 July 2024, by [regulation 7(3)](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960709) of the Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024 (SL 2024/118).
+
+</details>
 
 <a id="DLM4249516"></a>
 
@@ -2109,25 +2201,29 @@ District Court Judge
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in the *Gazette*: 20 March 1958.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Regulations 1958 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Summary Proceedings Regulations 1958 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Summary Proceedings (Costs and Fees—Budget Measures) Amendment Regulations 2024](../2024/118-summary-proceedings-costs-and-feesbudget-measures-amendment-regulations-2024.md#LMS960697) (SL 2024/118)
 
 Courts Matters Act 2018 (2018 No 50): [section 90](../../../act/public/2018/50-courts-matters-act-2018.md#DLM7371788)
 
