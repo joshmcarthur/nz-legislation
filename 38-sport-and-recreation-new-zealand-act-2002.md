@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Sport and Recreation New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2024-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2022
+**Version as at:** 1 July 2024
 
 **Assent:** 17 October 2002
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by Sport New Zealand.
+This Act is administered by Ministry for Culture and Heritage.
 
 <a id="DLM157120"></a>
 
@@ -71,12 +71,19 @@ The purpose of this Act is to promote, encourage, and support physical recreatio
 In this Act,—
 
 - (a) this Part deals with preliminary matters, including interpretation and the application of the Act to the Crown:
-- (b) [Part 2](#DLM157165) and [Schedules 1 to 3](#DLM157687) contain provisions regarding a new Crown entity called Sport and Recreation New Zealand and include—
+- (b) [Part 2](#DLM157165) contains provisions regarding a new Crown entity called Sport and Recreation New Zealand and includes—
   - (i) key provisions about the Agency ([sections 7 to 12](#DLM157167)):
-  - (ii) provisions relating to the board, the nominations advisory group, and committees of the board ([sections 13 to 30](#DLM157178)) and supplementary provisions regarding the board’s and members’ duties, membership of the board, and procedure of the board ([Schedules 1 to 3](#DLM157687) respectively):
+  - (ii) provisions relating to the board, the nominations advisory group, and committees of the board ([sections 13 to 30](#DLM157178)):
   - (iii) provisions regarding the chief executive of the Agency, employees, and the appointment of experts ([sections 31 to 41](#DLM157617)):
   - (iv) provisions regarding the execution of documents ([sections 42](#DLM157642) and [43](#DLM157644)) and financial provisions ([sections 44 to 52](#DLM157647)):
 - (c) [Part 3](#DLM157672) deals with the dissolution of the Hillary Commission for Sport, Fitness, and Leisure ([sections 53 to 61](#DLM157674)), consequential amendments to other Acts ([section 62](#DLM157684) and [Schedule 4](#DLM157693)), and the repeal of the [Sport, Fitness, and Leisure Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) ([section 63](#DLM157686)).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(b): editorial changes made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 4(b)(ii): editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM157125"></a>
 
@@ -92,13 +99,9 @@ In this Act, unless the context otherwise requires,—
 
 **Hillary Commission** means the Hillary Commission for Sport, Fitness, and Leisure established under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987
 
-**Inland Revenue Acts** has the meaning set out in [section 52(3)](#DLM157665)
-
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand health strategy** means the New Zealand Health Strategy referred to in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
-
-**previous employer** has the meaning set out in [section 57(3)](#DLM157678)
 
 **transferred employee** means a person who,—
 
@@ -116,8 +119,10 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **deputy chairperson**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 **equal employment opportunities programme**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 **good employer**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5 **Inland Revenue Acts**: editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5 **member**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5 **New Zealand health strategy**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **previous employer**: editorial change made by the PCO, on 18 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -164,12 +169,18 @@ The functions of the Agency are to—
 - (f) promote and support the development and implementation of physical recreation and sport in a way that is culturally appropriate to Māori:
 - (g) encourage participation in physical recreation and sport by Pacific peoples, women, older New Zealanders, and people with disabilities:
 - (h) recognise the role of physical recreation and sport in the rehabilitation of people with disabilities:
-- (i) facilitate the resolution of disputes between persons or organisations involved in physical recreation and sport:
+- (i) facilitate the resolution of disputes (other than disputes to which the [Integrity Sport and Recreation Act 2023](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787101) applies) between persons or organisations involved in physical recreation and sport:
 - (j) work with schools, regional, central, and local government, and physical recreation and sports organisations to ensure the maintenance and development of the physical and organisational infrastructure for physical recreation and sport:
 - (k) work with health, education, and other agencies to promote greater participation in physical recreation and sport through policy development, advocacy, and support, in line with the objectives of the New Zealand health strategy:
 - (l) provide advice and support for organisations working in physical recreation and sport at national, regional, and local levels:
 - (m) facilitate co-ordination between national, regional, and local physical recreation and sport organisations:
 - (n) represent the Government’s policy interests in physical recreation and sport internationally.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(i): amended, on 1 July 2024, by [section 61](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787151) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM157170"></a>
 
@@ -1058,6 +1069,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Integrity Sport and Recreation Act 2023 (2023 No 48): [section 61](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787151)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
