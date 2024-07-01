@@ -10,7 +10,9 @@ gazetted: "2023-09-21"
 
 # Waste Minimisation (Information Requirements) Amendment Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/262/en/2023-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/262/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 18th day of September 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [section 86](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154679) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800)—
 
@@ -91,7 +99,13 @@ After [regulation 5](../2021/69-waste-minimisation-information-requirements-regu
 >
 > - (a) classify all waste or diverted material that enters the facility into a Schedule 3 category; and
 > - (b) are on the basis of the tonnage of each activity category; and
-> - (c) are provided as frequently and on the same dates as returns provided for the relevant site under regulation 6 of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009.
+> - (c) are provided as frequently and on the same dates as returns provided for the relevant site under regulation 6.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 July 2024, by [regulation 4](../2024/84-waste-minimisation-information-requirements-amendment-regulations-2023.md#LMS961648) of the Waste Minimisation (Information Requirements) Amendment Regulations 2023 Amendment Regulations 2024 (SL 2024/84).
+
+</details>
 
 <a id="LMS904906"></a>
 
@@ -206,32 +220,26 @@ After [Schedule 2](../2021/69-waste-minimisation-information-requirements-regula
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS904919"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2024, amend the [Waste Minimisation (Information Requirements) Regulations 2021](../2021/69-waste-minimisation-information-requirements-regulations-2021.md#LMS474644) (the **principal regulations**).
-
-The amendments to the principal regulations—
-
-- replace [Schedule 2](../2021/69-waste-minimisation-information-requirements-regulations-2021.md#LMS474696), which provides conversion factors for volume-to-weight calculations:
-- require operators to keep records in relation to each of the activity categories set out in *new Schedule 3*:
-- require operators to provide reports for each of those activity categories, as frequently and on the same dates as returns provided for the relevant site under [regulation 6](../2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055650) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009:
-- require territorial authorities to keep records and provide reports, in accordance with *new regulation 8A*, on the matters set out in *new Schedule 4*.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 29 March 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://environment.govt.nz/assets/publications/proposals-for-additional-waste-data-impact-summary.pdf
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 September 2023.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Waste Minimisation (Information Requirements) Amendment Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Waste Minimisation (Information Requirements) Amendment Regulations 2023 Amendment Regulations 2024](../2024/84-waste-minimisation-information-requirements-amendment-regulations-2023.md#LMS961642) (SL 2024/84)
