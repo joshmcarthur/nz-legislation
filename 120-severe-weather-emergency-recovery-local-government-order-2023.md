@@ -10,9 +10,9 @@ gazetted: "2023-06-08"
 
 # Severe Weather Emergency Recovery (Local Government) Order 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2023-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/120-severe-weather-emergency-recovery-local-government-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/120/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2023
+**Version as at:** 1 July 2024
 
 Cindy Kiro, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Severe Weather Emergency Recovery (Local Government) Order 2023: revoked, on the close of 30 June 2024, by [clause 3(2)](#LMS852080).
+
+</details>
 
 This order is made under [section 7](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825642) of the [Severe Weather Emergency Recovery Legislation Act 2023](../../../act/public/2023/17-severe-weather-emergency-recovery-legislation-act-2023.md#LMS825598)—
 
@@ -292,4 +298,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Severe Weather Emergency Recovery (Local Government) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/260-severe-weather-emergency-recovery-local-government-amendment-order-2023.md) (SL 2023/260)
 
-Severe Weather Emergency Recovery (Local Government) Order 2023 (SL 2023/120): [clause 3(1)](#LMS852080)
+Severe Weather Emergency Recovery (Local Government) Order 2023 (SL 2023/120): [clause 3](#LMS852080)
