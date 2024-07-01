@@ -9,9 +9,9 @@ assent: "2020-08-11"
 
 # Fuel Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 11 August 2020
 
@@ -72,7 +72,31 @@ This Act is the Fuel Industry Act 2020.
 
 #### 3 Purpose
 
-The purpose of this Act is to promote competition in engine fuel markets for the long-term benefit of end users of engine fuel products.
+(1) The purpose of [Parts 1 to 3](#LMS358062) is to promote competition in engine fuel markets for the long-term benefit of end users of engine fuel products.
+
+(2) The purpose of [Part 4](#LMS972323) is to promote resilience of engine fuel supplies in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 1 July 2024, by [section 4(1)](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846618) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+- Section 3(2): inserted, on 1 July 2024, by [section 4(2)](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846618) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS971251"></a>
+
+#### 3A Act does not apply to certain reserve fuel
+
+This Act does not apply to—
+
+- (a) fuel that is imported, for the purpose of holding reserve fuel stock, by the Crown or under an agreement with the Crown; or
+- (b) any activities or any person in respect of that fuel.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 1 July 2024, by [section 5](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846620) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
 
 <a id="LMS358114"></a>
 
@@ -290,7 +314,7 @@ The wholesale supplier—
 - (b) in the case of regulations specifying engine fuels that are included in, or excluded from, the definition of specified engine fuel,—
   - (i) the Minister has had regard to the impact of the regulations on incentives to innovate and to invest in markets for specified engine fuels; and
   - (ii) the Minister is satisfied that a significant proportion of the relevant engine fuel is used by motor vehicles (as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998); and
-  - (iii) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Act.
+  - (iii) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of [Parts 1 to 3](#LMS358062).
 
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -306,6 +330,7 @@ The wholesale supplier—
 
 <details><summary>Amendment history</summary>
 
+- Section 13(2)(b)(iii): amended, on 1 July 2024, by [section 6](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846621) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 - Section 13(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -403,7 +428,7 @@ A wholesale supplier must ensure that the terms of its fixed wholesale contracts
 (2) The Minister may make a recommendation under subsection (1) only if—
 
 - (a) the Minister has consulted any fuel industry participants that the Minister considers are likely to be significantly affected by the regulations; and
-- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Act.
+- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of [Parts 1 to 3](#LMS358062).
 
 (3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -419,6 +444,7 @@ A wholesale supplier must ensure that the terms of its fixed wholesale contracts
 
 <details><summary>Amendment history</summary>
 
+- Section 20(2)(b): amended, on 1 July 2024, by [section 7](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846622) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 - Section 20(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -469,7 +495,7 @@ A retailer, or the person responsible for displaying information at a retail fue
 (3) The Minister may make a recommendation under subsection (1) only if—
 
 - (a) the Minister has consulted any fuel industry participants that the Minister considers are likely to be significantly affected by the regulations; and
-- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purposes of this Act and this subpart.
+- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purposes of [Parts 1 to 3](#LMS358062) and this subpart.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -485,6 +511,7 @@ A retailer, or the person responsible for displaying information at a retail fue
 
 <details><summary>Amendment history</summary>
 
+- Section 24(3)(b): amended, on 1 July 2024, by [section 8](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846623) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 - Section 24(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -500,7 +527,13 @@ A retailer, or the person responsible for displaying information at a retail fue
 The purposes of this subpart are—
 
 - (a) to enable the chief executive and the Commission to monitor the performance of engine fuel markets; and
-- (b) to ensure that sufficient information is readily available to the chief executive and the Commission to assess whether the purpose of this Act is being met.
+- (b) to ensure that sufficient information is readily available to the chief executive and the Commission to assess whether the purpose of [Parts 1 to 3](#LMS358062) is being met.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(b): amended, on 1 July 2024, by [section 9](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846624) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
 
 <a id="LMS324296"></a>
 
@@ -531,7 +564,7 @@ The purposes of this subpart are—
 (3) The Minister may make a recommendation under subsection (1) only if—
 
 - (a) the Minister has consulted any fuel industry participants that the Minister considers are likely to be significantly affected by the regulations; and
-- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Act and this subpart.
+- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of [Parts 1 to 3](#LMS358062) and this subpart.
 
 (4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -547,6 +580,7 @@ The purposes of this subpart are—
 
 <details><summary>Amendment history</summary>
 
+- Section 27(3)(b): amended, on 1 July 2024, by [section 10](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846625) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 - Section 27(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -564,24 +598,13 @@ The chief executive or the Commission may,—
 
 #### 29 Information sharing between Commission and chief executive
 
-(1) The Commission may provide to the chief executive, and the chief executive may provide to the Commission, any information, or a copy of any document, that the Commission or the chief executive (as the case may be)—
-
-- (a) holds in relation to the exercise of powers, or the performance of functions and duties, in respect of this subpart; and
-- (b) considers may assist the other for the purposes of this subpart.
-
-(2) The Commission and the chief executive may use any information, or a copy of any document, provided under this section for the purposes of this subpart.
-
-(3) The Commission or the chief executive must not provide any information or document under this section unless satisfied that appropriate protections are or will be in place to maintain the confidentiality of the information or document (including information that is personal information within the meaning of the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193)).
-
-(4) This section applies despite anything to the contrary in any contract, deed, or document.
-
-(5) Nothing in this section limits the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or [section 99AA](../1986/5-commerce-act-1986.md#LMS691687) of the Commerce Act 1986.
-
 <details><summary>Amendment history</summary>
 
-- Section 29(5): amended, on 5 May 2022, by [section 47(2)](../2022/11-commerce-amendment-act-2022.md#LMS449780) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 29: repealed, on 1 July 2024, by [section 11](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS862221) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS876887"></a>
 
@@ -1018,7 +1041,13 @@ This Part does not limit [subpart 2](../1986/5-commerce-act-1986.md#DLM1685439) 
 
 <a id="LMS340572"></a>
 
-## Part 3 Proceedings and miscellaneous provisions
+## Part 3 Proceedings and miscellaneous provisions for purpose of Parts 1 to 3
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 1 July 2024, by [section 12](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846626) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
 
 <a id="LMS340555"></a>
 
@@ -1418,6 +1447,417 @@ For the purposes of this Act, the chief executive may approve forms of applicati
 
 1986 No 5 [s 109](../1986/5-commerce-act-1986.md#DLM89981)
 
+<a id="LMS972268"></a>
+
+#### 50 This Part does not apply to Part 4 matters
+
+This Part does not apply to any matters under [Part 4](#LMS972323), except as otherwise provided in [sections 69(3)](#LMS972320) and [70](#LMS972321).
+
+<details><summary>Amendment history</summary>
+
+- Section 50: inserted, on 1 July 2024, by [section 13](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846628) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972323"></a>
+
+## Part 4 Promotion of resilience of engine fuel supplies in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972289"></a>
+
+### Subpart 1 Preliminary provision
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972288"></a>
+
+#### 51 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**compliance period**,—
+
+- (a) during the initial period, means a calendar month:
+- (b) after the initial period, means the compliance period specified in the regulations
+
+**fuel importer** means a fuel industry participant that imports fuel into New Zealand
+
+**information disclosure requirement** means the obligation imposed by [subpart 3](#LMS972312) and any regulations referred to in [section 63](#LMS972310)
+
+**initial period**, in respect of an obligation fuel, means the period that starts with the commencement of subpart 2 and that ends on the earlier of the following:
+
+- (a) the date on which regulations provide that the initial period ends in respect of that type of fuel:
+- (b) the end of the 5-year period referred to in section 61 (review)
+
+**minimum level of cover** means the level of engine fuel stock that represents the minimum number of days for which the fuel stock must last in order to meet the daily fuel demand or consumption, where—
+
+- (a) the minimum number of days for the initial period is set in section 57(3); and
+- (b) the minimum number of days after the initial period is set in the regulations
+
+**obligation fuel** has the meaning given in section 54
+
+**obliged person** has the meaning given in section 53
+
+**regulations** means regulations made under [subpart 6](#LMS972322)
+
+**stockholding obligation** or **obligation** means the obligation imposed by subpart 2 and any regulations made for the purpose of that obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972312"></a>
+
+### Subpart 3 Information disclosure requirements for purpose of this Part
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972309"></a>
+
+#### 62 Obligation to comply with information disclosure requirements
+
+(1) Every fuel industry participant to which requirements prescribed by the regulations apply must comply with those requirements.
+
+(2) Without limiting subsection (1), a fuel industry participant must disclose information to the chief executive in any circumstances prescribed by the regulations.
+
+(3) The fuel industry participant must disclose the information in any form and manner specified by the chief executive.
+
+2020 No 60 [s 26](#LMS324296)
+
+<details><summary>Amendment history</summary>
+
+- Section 62: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972310"></a>
+
+#### 63 Information disclosure requirements may be prescribed
+
+(1) The regulations may prescribe requirements relating to record keeping, and the retention and disclosure of information, about the resilience of engine fuel supplies in New Zealand, including—
+
+- (a) fuel stocks of industry participants identified in regulations and obliged persons at national, regional, and bulk storage facility levels:
+- (b) international supply chains:
+- (c) contingency arrangements (such as compliance plans):
+- (d) any other information considered necessary for planning and implementing the stockholding obligation.
+
+(2) In particular, the regulations may prescribe—
+
+- (a) the kinds of fuel industry participants, the engine fuels, and other matters that the regulations apply to:
+- (b) the information that must be recorded and retained:
+- (c) the methodologies that must be applied in recording the information:
+- (d) the circumstances in which information must be disclosed to the chief executive (for example, when requested by the chief executive, at a specified time, or on the occurrence of a specified event):
+- (e) requirements for the contents of information disclosed to the chief executive to be independently assessed for accuracy and certified by an auditor who is approved by the chief executive (in the prescribed manner, if any, for that purpose):
+- (f) requirements relating to the publication of information that is required to be disclosed to the chief executive.
+
+(3) The Minister may recommend regulations only if the Minister has had regard to the need for—
+
+- (a) transparency and timeliness of information about fuel industry participants’ fuel stockholding levels at national, regional, and bulk storage facility levels and at specific locations (such as Auckland International Airport):
+- (b) information required for assessing the adequacy of fuel stockholding levels in New Zealand for meeting New Zealand demand in a plausible fuel supply disruption scenario.
+
+2020 No 60 [s 27](#LMS324297)
+
+<details><summary>Amendment history</summary>
+
+- Section 63: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972311"></a>
+
+#### 64 Publication of analysis or summary
+
+The chief executive may,—
+
+- (a) for the purpose of this Part, analyse and summarise any information disclosed to them under this subpart; and
+- (b) publish any resulting analysis or summary.
+
+2020 No 60 [s 28](#LMS358267)
+
+<details><summary>Amendment history</summary>
+
+- Section 64: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972314"></a>
+
+### Subpart 4 Pecuniary penalties under this Part
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972313"></a>
+
+#### 65 Pecuniary penalties under this Part
+
+(1) The High Court may, on the application of the chief executive, order a person to pay to the Crown a civil pecuniary penalty if satisfied that the person—
+
+- (a) has contravened any of the provisions of the following:
+  - (i) the stockholding obligation:
+  - (ii) an information disclosure requirement; or
+- (b) has attempted to contravene any of those provisions; or
+- (c) has aided, abetted, counselled, or procured any other person to contravene any of those provisions; or
+- (d) has induced, or attempted to induce, any other person, whether by threats or promises or otherwise, to contravene any of those provisions; or
+- (e) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of any of those provisions; or
+- (f) has conspired with any other person to contravene any of those provisions.
+
+(2) The amount of any pecuniary penalty must not exceed,—
+
+- (a) in the case of an individual, $100,000 for each act or omission; or
+- (b) in any other case, the greater of the following for each act or omission:
+  - (i) $5 million:
+  - (ii) either,—
+    - (A) if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
+    - (B) if the commercial gain cannot readily be ascertained, 10% of the turnover of the person and all its interconnected bodies corporate (if any) in each accounting period in which the contravention occurred.
+
+(3) In determining an appropriate penalty under this subpart, the court must have regard to all matters referred to in [section 30(6)](#LMS340548).
+
+(4) [Sections 30(7) and (8)](#LMS340548), [31](#LMS340549), [34](#LMS345483), and [40(c)](#LMS340564) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 65: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972319"></a>
+
+### Subpart 5 Enforceable undertakings
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972315"></a>
+
+#### 66 Chief executive may accept undertakings
+
+(1) The chief executive may accept a written undertaking given by, or on behalf of, a person in connection with any matter relating to the enforcement of this Part.
+
+(2) The person may withdraw or vary the undertaking with the consent of the chief executive.
+
+1986 No 5 [s 74A](../1986/5-commerce-act-1986.md#DLM89406)
+
+<details><summary>Amendment history</summary>
+
+- Section 66: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972317"></a>
+
+#### 67 Matters included in undertakings
+
+(1) An undertaking under [section 66](#LMS972315) may, without limitation, include either or both of the following:
+
+- (a) an undertaking (which may include a compliance plan) to take action to avoid, remedy, or mitigate any actual or likely contravention, or possible contravention, of this Part:
+- (b) an undertaking to pay to the chief executive all or part of the chief executive’s costs incurred in investigating, or bringing proceedings in relation to, a contravention, or possible contravention, of this Part.
+
+(2) If the chief executive accepts an undertaking that involves payment of the chief executive’s costs, the chief executive must make the following information publicly available:
+
+- (a) the amount of the chief executive’s costs that has been undertaken to be paid; and
+- (b) a brief description of the circumstances and nature of the contravention or possible contravention of this Part to which the undertaking relates.
+
+(3) In this section, a **contravention** means any of the following:
+
+- (a) an actual contravention:
+- (b) aiding, abetting, counselling, or procuring a contravention:
+- (c) inducing a contravention, whether by threats, promises, or otherwise:
+- (d) being in any way, directly or indirectly, knowingly concerned in, or party to, a contravention:
+- (e) conspiring with any other person in a contravention.
+
+1986 No 5 [s 74B](../1986/5-commerce-act-1986.md#DLM89408)
+
+<details><summary>Amendment history</summary>
+
+- Section 67: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972318"></a>
+
+#### 68 Enforcement of undertakings
+
+(1) If the chief executive considers that a person has breached an undertaking given under [section 66](#LMS972315), the chief executive may apply to the High Court for an order under subsection (2).
+
+(2) The court may make any 1 or more of the following orders if it is satisfied that the person has breached a term of the undertaking:
+
+- (a) an order directing the person to comply with the term:
+- (b) an order directing the person to pay to the Crown an amount not exceeding the amount of any financial benefit that the person has obtained directly or indirectly and that is reasonably attributable to the breach.
+
+1986 No 5 [s 74C](../1986/5-commerce-act-1986.md#DLM89411)
+
+<details><summary>Amendment history</summary>
+
+- Section 68: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972322"></a>
+
+### Subpart 6 Regulations and other miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972320"></a>
+
+#### 69 Regulations under this Part
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) providing for anything that this Part says may or must be provided for by regulations:
+- (b) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Part.
+
+(2) The Minister may recommend regulations under this Part only if—
+
+- (a) the Minister has consulted any fuel industry participants that the Minister considers are likely to be significantly affected by the regulations; and
+- (b) the Minister is satisfied that the regulations are necessary or desirable after having regard to the purpose of this Part and to the relevant costs and benefits.
+
+(3) [Section 48](#LMS376546) applies to any regulations made under this Part.
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+2002 No 40 s [168(1)(k), (l), (2)](../2002/40-climate-change-response-act-2002.md#DLM1662745)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 69: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972321"></a>
+
+#### 70 Chief executive may approve forms
+
+[Section 49](#LMS334475) applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972335"></a>
+
+## Part 5 General provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+### Information sharing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972328"></a>
+
+#### 71 Information sharing between Commission and chief executive
+
+(1) The Commission and the chief executive, and any other person with functions, powers, or duties under this Act, may use any information provided under this Act, or a copy of any document provided under this Act, for any purpose of this Act.
+
+(2) The Commission may provide to the chief executive, and the chief executive may provide to the Commission, any information, or a copy of any document, that the Commission or the chief executive (as the case may be)—
+
+- (a) holds in relation to the exercise of powers, or the performance of functions and duties, in respect of this Act; and
+- (b) considers may assist the other for any purpose of this Act.
+
+(3) The Commission or the chief executive must not provide any information or document under this section unless satisfied that appropriate protections are or will be in place to maintain the confidentiality of the information or document (including information that is personal information within the meaning of the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193)).
+
+<details><summary>Amendment history</summary>
+
+- Section 71: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972333"></a>
+
+#### 72 Sharing of information and documents with other entities
+
+(1) The chief executive may provide to a public service agency or a statutory entity (other than the Commission) any information, or a copy of any document, that the chief executive—
+
+- (a) holds in relation to the performance or exercise of the chief executive’s functions, powers, or duties under this Act or any other legislation; and
+- (b) considers may assist the public service agency or statutory entity in the performance or exercise of its functions, powers, or duties under any legislation.
+
+(2) The chief executive may provide information, or a copy of a document, under this section only if satisfied that—
+
+- (a) doing so will not substantially affect the performance of their functions; and
+- (b) appropriate protections are or will be in place to maintain the confidentiality of the information or document provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193)).
+
+(3) The chief executive may use any information, or a copy of any document, in the chief executive’s performance or exercise of their functions, powers, or duties under any legislation if the information or copy is provided to the chief executive by a public service agency or a statutory entity (other than the Commission).
+
+(4) In this section,—
+
+**public service agency** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**statutory entity** means an entity or office named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004.
+
+1986 No 5 [s 99AA](../1986/5-commerce-act-1986.md#LMS691687)
+
+<details><summary>Amendment history</summary>
+
+- Section 72: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972334"></a>
+
+#### 73 Effect of information sharing provisions
+
+(1) [Sections 71](#LMS972328) and [72](#LMS972333) apply despite anything to the contrary in any contract, deed, or document.
+
+(2) Nothing in [section 71](#LMS972328) or [72](#LMS972333) limits—
+
+- (a) the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193); or
+- (b) [section 99AA](../1986/5-commerce-act-1986.md#LMS691687) of the Commerce Act 1986; or
+- (c) any provision of this Act or any other legislation that allows the use or disclosure of information (for example, [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004).
+
+<details><summary>Amendment history</summary>
+
+- Section 73: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
 <a id="LMS321539"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -1515,6 +1955,39 @@ A supplier posts an equal number of terminal gate prices before and after commen
 
 </details>
 
+<a id="LMS972417"></a>
+
+## Part 3 Provision relating to Fuel Industry (Improving Fuel Resilience) Amendment Act 2023
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 July 2024, by [section 15(a)](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS867205) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
+<a id="LMS972416"></a>
+
+#### 6 Transitional provision about compliance with stockholding obligation
+
+(1) This clause applies to an obliged person that is unable to comply with all or any of the provisions of subpart 2 of Part 4 (stockholding obligation) within the period of 2 years after the commencement of that subpart because of circumstances that are beyond the reasonable control of the obliged person despite their best endeavours.
+
+(2) The obliged person may submit to the chief executive terms and conditions based on the obliged person’s circumstances (for example, a compliance plan).
+
+(3) The chief executive may accept those terms and conditions if—
+
+- (a) the chief executive considers that they are likely to lead to compliance within a time that is reasonable in the circumstances; and
+- (b) the chief executive has taken into account the matters referred to in section 59(2)(b); and
+- (c) the chief executive is satisfied of the matters referred to in section 59(2)(c); and
+- (d) the chief executive makes a summary of those terms and conditions, and their reasons for accepting them, publicly available.
+
+(4) If accepted, the terms and conditions are treated as if they were an enforceable undertaking accepted under [section 66](#LMS972315).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 1 July 2024, by [section 14](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846695) of the Fuel Industry (Improving Fuel Resilience) Amendment Act 2023 (2023 No 58).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -1533,8 +2006,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Fuel Industry Amendment Act 2023](../2023/38-fuel-industry-amendment-act-2023.md#LMS784445) (2023 No 38)
+[Fuel Industry (Improving Fuel Resilience) Amendment Act 2023](../2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md#LMS846604) (2023 No 58)
 
-Commerce Amendment Act 2022 (2022 No 11): [section 47](../2022/11-commerce-amendment-act-2022.md#LMS449780)
+[Fuel Industry Amendment Act 2023](../2023/38-fuel-industry-amendment-act-2023.md#LMS784445) (2023 No 38)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
