@@ -9,11 +9,25 @@ assent: "2024-03-28"
 
 # Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/12/en/2024-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/12/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 **Assent:** 28 March 2024
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Transport..
+
+<details><summary>Amendment history</summary>
+
+- Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024: repealed, on 1 July 2024, by [section 3](#LMS939745).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -370,22 +384,22 @@ In [regulation 3](../../../secondary-legislation/pco-drafted/2011/79-land-transp
 >
 > (2) The application must, in addition to containing the information required by regulation 7, specify the distance travelled by the vehicle as recorded by the vehicle’s distance recorder on the date of the application.
 
-**Legislative history**
+**Notes**
 
-2024-02-29 Introduction (Bill 25–1)
+### 1 General
 
-2024-03-05 First reading and referral to Transport and Infrastructure Committee
+This is a consolidation of the Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2024-03-14 Reported from Transport and Infrastructure Committee
+### 2 Legal status
 
-(Bill 25–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2024-03-19 Second reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2024-03-27 Committee of the whole House
+### 3 Editorial and format changes
 
-2024-03-28 Third reading
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-2024-03-28 Royal assent
+### 4 Amendments incorporated in this consolidation
 
-This Act is administered by the Ministry of Transport.
+Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024 (2024 No 12): [section 3](#LMS939745)
