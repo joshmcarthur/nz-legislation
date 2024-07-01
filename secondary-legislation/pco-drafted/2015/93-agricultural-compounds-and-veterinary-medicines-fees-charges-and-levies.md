@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/93-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/93/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -91,53 +91,57 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <a id="LMS229528"></a>
 
-#### 4A Levies
+#### 4A Levy
 
 (1) A levy is payable in respect of the matters set out in the first column of the table in [Schedule 2](#DLM6464210). The levy is payable by the persons specified in the second column of that table.
 
+(1A) The rate of the levy is—
+
+- (a) $985 for the financial year beginning on 1 July 2024:
+- (b) $1,199 for subsequent financial years.
+
 (2) The levy is exclusive of goods and services tax.
 
-(3) The Director-General may, by notice in the *Gazette*, set the rate of the levy on the basis of the following formula (subject to subclause (5)):
+(3) *\[Revoked\]*
 
-a ÷ b
+(4) *\[Revoked\]*
 
-where—
+(5) *\[Revoked\]*
 
-*a* is an estimate of the costs for the forthcoming financial year, as adjusted, under subclause (4)
+(6) *\[Revoked\]*
 
-*b* is an estimate of the total number of trade name products that will be registered in the forthcoming financial year.
+(7) *\[Revoked\]*
 
-(4) The estimated costs referred to in subclause (3) may be adjusted to take into account—
-
-- (a) any estimated shortfall in recovery, or any estimated over-recovery, of the costs for any of the 4 preceding financial years; and
-- (b) any actual shortfall in recovery, or any actual over-recovery, of the costs for any of the 4 preceding financial years so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
-
-(5) The Director-General must not set the rate of the levy in excess of $590.
-
-(6) The rate of the levy notified under subclause (3) applies to the forthcoming financial year and all subsequent years until the notice is revoked or replaced.
-
-(7) In this regulation, **costs** means the costs of the matters set out in the first column of the table in [Schedule 2](#DLM6464210).
-
-(8) *See* [Schedule 1AA](#LMS229534).
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 July 2019, by [regulation 6](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202636) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Regulation 4A heading: replaced, on 1 July 2024, by [regulation 4(1)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(1A): inserted, on 1 July 2024, by [regulation 4(2)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(3): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(4): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(5): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(6): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(7): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 4A(8): revoked, on 1 July 2024, by [regulation 4(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956166) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 
 </details>
 
 <a id="DLM6464289"></a>
 
-#### 5 When fees, charges, and levies payable
+#### 5 When fees, charges, and levy payable
 
-The fees and charges set out in [Schedule 1](#DLM6464208) and the levies notified under [regulation 4A(3)](#LMS229528) are payable—
+The fees and charges set out in [Schedule 1](#DLM6464208) and the levy under [regulation 4A](#LMS229528) are payable—
 
 - (a) on the making of the relevant application or on the performance of the relevant service, as the case may require; or
-- (b) in the case of fees payable annually and levies, by 1 October every year.
+- (b) in the case of fees payable annually and the levy, by 1 October every year.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5: amended, on 1 July 2019, by [regulation 7](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202637) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Regulation 5 heading: amended, on 1 July 2024, by [regulation 5(1)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956167) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 5: amended, on 1 July 2024, by [regulation 5(2)(a)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956167) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Regulation 5(b): amended, on 1 July 2024, by [regulation 5(2)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956167) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 
 </details>
 
@@ -145,7 +149,7 @@ The fees and charges set out in [Schedule 1](#DLM6464208) and the levies notifie
 
 #### 6 Director-General may grant exemption, waiver, or refund
 
-(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 1](#DLM6464208) or levy notified under [regulation 4A(3)](#LMS229528), in whole or in part, in any particular case or class of case.
+(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 1](#DLM6464208) or the levy under [regulation 4A](#LMS229528), in whole or in part, in any particular case or class of case.
 
 (2) The power conferred by subclause (1) includes power to grant an exemption, waiver, or refund in any of the circumstances described in [section 44ZO(1)(a) to (c)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724703) of the Act.
 
@@ -163,7 +167,7 @@ The fees and charges set out in [Schedule 1](#DLM6464208) and the levies notifie
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1): amended, on 1 July 2019, by [regulation 8](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202638) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Regulation 6(1): amended, on 1 July 2024, by [regulation 6](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956168) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 - Regulation 6(3): inserted, on 28 October 2021, by [regulation 11](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473403) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
@@ -204,16 +208,18 @@ The [Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulati
 
 #### 1 Rate of levy
 
-(1) Until the rate of the levy referred to in [regulation 4A](#LMS229528) is notified under regulation 4A(3), the rate of the levy—
+(1) Until the close of 30 June 2024, the rate of the levy—
 
 - (a) is $540; and
 - (b) must be treated as being notified under [regulation 4A(3)](#LMS229528).
 
-(2) The rate of the levy prescribed under subclause (1) applies to the 2019 financial year and all subsequent years until a new rate is notified under [regulation 4A(3)](#LMS229528).
+(2) The rate of the levy prescribed under subclause (1) applies to the 2019 financial year and all subsequent years until the close of 30 June 2024.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 1 July 2019, by [regulation 9](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202639) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Schedule 1AA clause 1(1): amended, on 1 July 2024, by [regulation 7(a)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956169) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1AA clause 1(2): amended, on 1 July 2024, by [regulation 7(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956169) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 
 </details>
 
@@ -241,28 +247,54 @@ The [Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulati
 
 | **Matter for which fee or charge payable** |  | **Fee or charge\*** | **Fee or charge payable by** |
 | --- | --- | --- | --- |
-| 1 | Consideration by an ACVM officer whether to give authority or clearance under [section 5](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415063) or [6](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) of the Act, including determining which of the categories in section 6(1) of the Act goods fall under | $102.27 per authority or clearance<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The importer |
-| 2 | Application under [section 8C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100249) of the Act for approval of the importation, manufacture, sale, or use of an agricultural compound without registration | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 3 | Assessing whether an application to register a trade name product complies with [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $67.50 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6464225) | The applicant |
-| 4 | Responding to inquiries about form and content of applications under [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $135 per inquiry<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The inquirer |
-| 5 | Application under [section 9](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415071) of the Act to register a trade name product or to vary 1 or more conditions on a registered trade name product | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 6 | Considering waiver of notice under [section 15](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415079) of the Act | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 7 | Registering in the register of trade name products, in accordance with [section 21(1)(d)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act, a trade name product or a variation of 1 or more conditions on a registered trade name product | $405 per registration or variation | The applicant |
-| 8 | Inspecting the register of registered trade names in accordance with [section 24(5)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415090) of the Act | $135 per inspection<br>Plus inspection charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person inspecting the register |
-| 9 | Application to provisionally register a trade name product of an agricultural compound under [section 26](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415093) of the Act | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 10 | Application for approval of an operating plan under [section 28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act, or Director-General giving notice of an amendment to, or revocation of, an approval of an operating plan | $135 per application or notice<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant or person to whom notice is given |
-| 11 | Monitoring compliance with conditions imposed (whether on the registrant, importer, manufacturer, seller, purchaser, or user) under the Act or regulations made under the Act | $135<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person to whom the conditions apply |
-| 12 | Suspension under [section 30A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101343) of the Act of the registration of a trade name product registered under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act | $135 per suspension<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The registrant |
-| 13 | Application under [section 35C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101358) of the Act for the Director-General to issue a certificate of compliance under [section 35A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101356) of the Act | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 14 | Recall of an agricultural compound under [section 35G](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101363) of the Act | $135 per recall<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person to whom the recall notice is directed |
-| 15 | Application for recognition under [section 44C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724154), [44E](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724156), or [44G](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724158) of the Act | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 16 | Recognition of a person under [section 44F](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724157) of the Act without an application | $135 per recognition<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person who is recognised |
-| 17 | Application for renewal of recognition under [section 44Q](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724170) of the Act | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 18 | Application under [section 44S](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724173) of the Act for a new notice of recognition in substitution for an existing notice of recognition | $135 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
-| 19 | For each year for which an agency or a person is recognised in accordance with [section 44T](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724174) of the Act | $135, payable annually<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The recognised agency or recognised person |
-| 20 | Inspection in accordance with [section 64](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415144) of the Act for the purpose of enforcing provisions of the Act | $135 per inspection<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person being inspected |
-| 21 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $67.50 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6464225) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| 1 | Consideration by an ACVM officer whether to give authority or clearance under [section 5](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415063) or [6](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) of the Act, including determining which of the categories in section 6(1) of the Act goods fall under | $38.875 per authority or clearance<br>Plus assessment charge on hourly basis after the first 15 minutes, as specified in [Part 2](#DLM6464225) | The importer |
+| 2 | Application under [section 8C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100249) of the Act for approval of the importation, manufacture, sale, or use of an agricultural compound without registration | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 3 | Assessing whether an application to register a trade name product complies with [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $114 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6464225) | The applicant |
+| 4 | Responding to inquiries about form and content of applications under [section 10](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415072) of the Act | $228 per inquiry<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The inquirer |
+| 5 | Application under [section 9](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415071) of the Act to register a trade name product or to vary 1 or more conditions on a registered trade name product | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 6 | Considering waiver of notice under [section 15](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415079) of the Act | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 7 | Registering in the register of trade name products, in accordance with [section 21(1)(d)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Act, a trade name product or a variation of 1 or more conditions on a registered trade name product | $684 per registration or variation | The applicant |
+| 8 | Inspecting the register of registered trade names in accordance with [section 24(5)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415090) of the Act | $228 per inspection<br>Plus inspection charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person inspecting the register |
+| 9 | Application to provisionally register a trade name product of an agricultural compound under [section 26](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415093) of the Act | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 10 | Application for approval of an operating plan under [section 28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act, or Director-General giving notice of an amendment to, or revocation of, an approval of an operating plan | $228 per application or notice<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant or person to whom notice is given |
+| 11 | Monitoring compliance with conditions imposed (whether on the registrant, importer, manufacturer, seller, purchaser, or user) under the Act or regulations made under the Act | $228<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person to whom the conditions apply |
+| 12 | Suspension under [section 30A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101343) of the Act of the registration of a trade name product registered under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act | $228 per suspension<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The registrant |
+| 13 | Application under [section 35C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101358) of the Act for the Director-General to issue a certificate of compliance under [section 35A](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101356) of the Act | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 14 | Recall of an agricultural compound under [section 35G](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1101363) of the Act | $228 per recall<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person to whom the recall notice is directed |
+| 15 | Application for recognition under [section 44C](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724154), [44E](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724156), or [44G](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724158) of the Act | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 16 | Recognition of a person under [section 44F](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724157) of the Act without an application | $228 per recognition<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person who is recognised |
+| 17 | Application for renewal of recognition under [section 44Q](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724170) of the Act | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 18 | Application under [section 44S](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724173) of the Act for a new notice of recognition in substitution for an existing notice of recognition | $228 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The applicant |
+| 19 | For each year for which an agency or a person is recognised in accordance with [section 44T](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724174) of the Act | $228, payable annually<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The recognised agency or recognised person |
+| 20 | Inspection in accordance with [section 64](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415144) of the Act for the purpose of enforcing provisions of the Act | $228 per inspection<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6464225) | The person being inspected |
+| 21 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $114 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6464225) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6464249) or [4](#DLM6464251) |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 1: amended, on 1 July 2024, by [regulation 8(1)(a)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 2: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 3: amended, on 1 July 2024, by [regulation 8(1)(c)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 4: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 5: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 6: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 7: amended, on 1 July 2024, by [regulation 8(1)(d)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 8: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 9: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 10: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 11: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 12: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 13: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 14: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 15: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 16: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 17: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 18: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 19: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 20: amended, on 1 July 2024, by [regulation 8(1)(b)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+- Schedule 1 Part 1 item 21: amended, on 1 July 2024, by [regulation 8(1)(c)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
+
+</details>
 
 <a id="DLM6464225"></a>
 
@@ -270,18 +302,16 @@ The [Agricultural Compounds and Veterinary Medicines (Fees and Charges) Regulati
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: replaced, on 1 July 2019, by [regulation 10](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202640) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Schedule 1 Part 2: replaced, on 1 July 2024, by [regulation 8(2)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 
 </details>
 
-Where [Part 1](#DLM6464270) specifies an assessment or inspection charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 30 minutes or the first hour, as the case may be, spent on assessing or inspecting the matter concerned:
+Where Part 1 provides for an assessment or inspection charge on an hourly basis after the first 15 minutes, 30 minutes, or hour spent on a matter (the **initial period**), the hourly rate for time spent by a person (whether or not employed by the Ministry) on the matter beyond the initial period is as follows, and is payable in 15-minute increments:
 
-| **Category** |  | **Fee ($)** |
-| --- | --- | --- |
-| (a) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) | 135.00 |
-| (b) | for each 15-minute block in final part-hour spent under paragraph (a) | 33.75 |
-| (c) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) under item 1 in [Part 1](#DLM6464270) | 102.27 |
-| (d) | for each 15-minute block in final part-hour spent under paragraph (c) | 25.57 |
+| **Matter** | **Hourly rate ($)** |
+| --- | --- |
+| Item 1 in table in Part 1 | 155.50 |
+| Items 2 to 6 and 8 to 21 in table in Part 1 | 228 |
 
 <a id="DLM6464249"></a>
 
@@ -324,11 +354,12 @@ The costs in [clause 1](#DLM6464614) include, but are not limited to,—
 
 #### 3
 
-For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations or notices made under the Act, a fee of $135 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations or notices made under the Act, a fee of $228 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
 
 <details><summary>Amendment history</summary>
 
 - Schedule Part 3 clause 3: replaced, on 1 July 2019, by [regulation 10](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202640) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
+- Schedule 1 Part 3 clause 3: amended, on 1 July 2024, by [regulation 8(3)](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956170) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 
 </details>
 
@@ -346,12 +377,13 @@ Where travel of a Ministry employee, or a person engaged by the Ministry who is 
 
 <a id="DLM6464210"></a>
 
-## Schedule 2 Levies
+## Schedule 2 Levy
 
 [rr 4–6](#DLM6464218)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 heading: replaced, on 1 July 2024, by [regulation 9](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS957888) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/85).
 - Schedule 2: replaced, on 1 July 2019, by [regulation 10](../2019/122-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS202640) of the Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/122).
 
 </details>
@@ -383,6 +415,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Agricultural Compounds and Veterinary Medicines (Fees, Charges, and Levies) Amendment Regulations 2024](../2024/85-agricultural-compounds-and-veterinary-medicines-fees-charges-and-levies.md#LMS956160) (SL 2024/85)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 11](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473403)
 
