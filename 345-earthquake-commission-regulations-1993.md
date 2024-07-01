@@ -10,9 +10,9 @@ gazetted: "1993-10-22"
 
 # Earthquake Commission Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2022-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2022
+**Version as at:** 1 July 2024
 
 Catherine A Tizard, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Earthquake Commission Regulations 1993: revoked, on 1 July 2024, by [section 162(2)](../../../act/public/2023/1-natural-hazards-insurance-act-2023.md#LMS509606) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+
+</details>
 
 Pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -274,6 +280,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 162(2)](../../../act/public/2023/1-natural-hazards-insurance-act-2023.md#LMS509606)
 
 [Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) (LI 2021/295)
 
