@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2023-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2023
+**Version as at:** 1 July 2024
 
 Michael Hardie Boys, Governor-General
 
@@ -3307,27 +3307,21 @@ The dismissal of a charge for want of prosecution does not operate as a bar to a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: replaced, on 8 June 2023, by [regulation 17](../2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md#LMS824983) of the Employment Court (Fair Pay Agreements) Amendment Regulations 2023 (SL 2023/67).
+- Schedule 3: replaced, on 1 July 2024, [by regulation 4](../2024/116-employment-court-amendment-regulations-2024.md#LMS961477) of the Employment Court Amendment Regulations 2024 (SL 2024/116).
 
 </details>
 
-|  | **$ (exclusive of GST)** |
-| --- | --- |
-| - 1AA Filing statement of claim in [form 1AA](#DLM3662907) | 177.78 |
-| - 1 Filing statement of claim in [form 1](#DLM2034854) | 177.78 |
-| - 2 Filing statement of claim in [form 2](#DLM2034856) | 266.67 |
-| - 2A Filing application for leave to serve statement of claim on overseas party | 177.78 |
-| - 3 Filing application for special leave to remove proceedings to Employment Court | 177.78 |
-| - 4 Filing application for rehearing | 266.67 |
-| - 5 Filing challenge to objection to disclosure | 88.89 |
-| - 6 Filing application for verification order | 88.89 |
-| - 7 Hearing fee, for each half-day or part thereof after the first day | 217.78 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3: amended, on 20 December 2023, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) of the Fair Pay Agreements Act Repeal Act 2023 (2023 No 65).
-
-</details>
+| **Item** | **Matter for which fee is payable** | **$ (exclusive of GST)** |
+| --- | --- | --- |
+| 1AA | Filing statement of claim in [form 1AA](#DLM3662907) | 195.65 |
+| 1 | Filing statement of claim in [form 1](#DLM2034854) | 195.65 |
+| 2 | Filing statement of claim in [form 2](#DLM2034856) | 293.04 |
+| 2A | Filing application for leave to serve statement of claim on overseas party | 195.65 |
+| 3 | Filing application for special leave to remove proceedings to Employment Court | 195.65 |
+| 4 | Filing application for rehearing | 293.04 |
+| 5 | Filing challenge to objection to disclosure | 97.39 |
+| 6 | Filing application for verification order | 97.39 |
+| 7 | Hearing fee, for each half-day or part thereof after the first day | 239.13 |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -3352,6 +3346,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Employment Court Amendment Regulations 2024](../2024/116-employment-court-amendment-regulations-2024.md#LMS961471) (SL 2024/116)
 
 Fair Pay Agreements Act Repeal Act 2023 (2023 No 65): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md)
 
