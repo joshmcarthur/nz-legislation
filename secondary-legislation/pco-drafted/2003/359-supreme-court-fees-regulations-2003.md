@@ -10,9 +10,9 @@ gazetted: "2003-12-11"
 
 # Supreme Court Fees Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 July 2024
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 8th day of December 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -198,53 +198,57 @@ In respect of proceedings commenced before 1 July 2013,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 July 2013, by [regulation 6](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199507) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
+- Schedule: replaced, on 1 July 2024, by [regulation 4](../2024/99-supreme-court-fees-amendment-regulations-2024.md#LMS961458) of the Supreme Court Fees Amendment Regulations 2024 (SL 2024/99).
 
 </details>
 
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
-| *Filing fees* |  | 1 | Filing an application for leave to appeal |  | 1,100 |
+| *Filing fees* |  | 1 | Filing an application for leave to appeal |  | 1,430 |
 |  | 2 |  | Filing an interlocutory application,— |  |  |
 |  |  |  | - (a) in the case of an application for a review of a Registrar's decision |  | no fee |
-|  |  |  | - (b) in any other case |  | 400 |
+|  |  |  | - (b) in any other case |  | 520 |
 |  |  |  |  |  |  |
-| *Scheduling* |  | 3 | Scheduling the hearing date for an appeal and hearing an appeal for the first day |  | 1,000 |
+| *Scheduling* |  | 3 | Scheduling the hearing date for an appeal and hearing an appeal for the first day |  | 1,300 |
 |  |  |  |  |  |  |
-| *Hearings* |  | 4 | Hearing an appeal, for each half-day or part of a half-day after the first day |  | 500 |
+| *Hearings* |  | 4 | Hearing an appeal, for each half-day or part of a half-day after the first day |  | 650 |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 5 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 50 |
+| *Administrative fees* |  | 5 | Sealing an order or a judgment and providing, at the same time, any duplicate or certified copy of that order or judgment |  | 65 |
 |  | 6 |  | Copying a judgment,— |  |  |
 |  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 30 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 39 |
 |  | 7 |  | Copying any document (other than a judgment),— |  |  |
 |  |  |  | - (a) for the first copy of any part or parts of the court file, or any document relating to the appeal, that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
-|  |  |  |  | - (i) for each black and white page | 0.20 |
-|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (i) for each black and white page | 0.30 |
+|  |  |  |  | - (ii) for each colour page | 0.50 |
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 December 2003.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Supreme Court Fees Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Supreme Court Fees Regulations 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Supreme Court Fees Amendment Regulations 2024](../2024/99-supreme-court-fees-amendment-regulations-2024.md#LMS961452) (SL 2024/99)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
