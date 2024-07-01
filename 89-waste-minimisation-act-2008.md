@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 25 September 2008
 
@@ -47,10 +47,26 @@ This Act is the Waste Minimisation Act 2008.
 
 #### 3 Purpose of this Act
 
-The purpose of this Act is to encourage waste minimisation and a decrease in waste disposal in order to—
+(1) The purpose of this Act is to encourage waste minimisation and a decrease in waste disposal in order to—
 
 - (a) protect the environment from harm; and
 - (b) provide environmental, social, economic, and cultural benefits.
+
+(2) The purpose of [Part 3](#DLM1154590) is, in addition to the purpose specified in subsection (1), to enable a levy to be imposed on waste disposed of to—
+
+- (a) raise revenue to fund—
+  - (i) the promotion and achievement of waste minimisation; and
+  - (ii) activities that reduce environmental harm or increase environmental benefits; and
+  - (iii) local authorities to manage emergency waste and to repair or replace waste management and minimisation infrastructure damaged by an emergency; and
+  - (iv) the Ministry to undertake its functions and duties, and exercise its powers, in relation to waste management and minimisation and hazardous substances; and
+  - (v) projects that provide for the remediation of contaminated sites; and
+- (b) increase the cost of waste disposal to recognise that disposal imposes costs on the environment, society, and the economy.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): inserted, on 1 July 2024, by [section 4](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964847) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
 
 <a id="DLM999809"></a>
 
@@ -70,17 +86,36 @@ This Act binds the Crown.
 
 **auditor** means a person appointed under [section 87(1)](#DLM1154681)
 
+**contaminant** includes any substance (including gases, odorous compounds, liquids, solids, and micro-organisms) or energy (excluding noise) or heat that either by itself or in combination with the same, similar, or other substances, energy, or heat,—
+
+- (a) when discharged into water, changes or is likely to change the physical, chemical, or biological condition of the water; or
+- (b) when discharged onto or into land or into air, changes or is likely to change the physical, chemical, or biological condition of the land or air onto or into which it is discharged
+
+**contaminated site** means land where a contaminant is present, or is likely to be present,—
+
+- (a) in any physical state in, on, or under the land; and
+- (b) in concentrations that pose an unacceptable risk to human health or the environment
+
 **disposal** has the meaning set out in [section 6](#DLM1166800)
 
 **disposal facility** has the meaning set out in [section 7](#DLM1166803)
 
 **diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
 
+**emergency** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
+
+**emergency waste** means—
+
+- (a) waste that has been caused by an emergency; or
+- (b) any thing identified as emergency waste by notice made under [section 38A](#LMS972797)
+
 **enforcement officer** means a person appointed as an enforcement officer under [section 76(1)](#DLM1154662) or (2)
 
 **environment** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **financial year** means a period of 12 months ending with 30 June
+
+**hazardous substance** includes, but is not limited to, any substance defined in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996 as a hazardous substance
 
 **infringement fee** means the amount prescribed as the infringement fee for the infringement offence concerned
 
@@ -96,6 +131,8 @@ This Act binds the Crown.
 - (b) the appointed levy collector for the facility
 
 **levy money** means the money paid as levy
+
+**local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **Medical Officer of Health** has the same meaning as in [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
@@ -135,6 +172,8 @@ This Act binds the Crown.
 - (a) lessening waste generation, including by using products more efficiently or by redesigning products; and
 - (b) in relation to a product, lessening waste generation in relation to the product
 
+**remediate**, in relation to a contaminated site, means to remove a contaminant from the site or to lessen the harmful effects of a contaminant
+
 **reuse** means the further use of waste or diverted material in its existing form for the original purpose of the materials or products that constitute the waste or diverted material, or for a similar purpose
 
 **sale** includes—
@@ -163,6 +202,8 @@ This Act binds the Crown.
 
 **waste management and minimisation** means waste minimisation and treatment and disposal of waste
 
+**waste management and minimisation infrastructure** means infrastructure and associated equipment that is used to support waste management and minimisation
+
 **waste management and minimisation plan** or **plan** means a waste management and minimisation plan adopted by a territorial authority under [section 43](#DLM1235822)
 
 **waste minimisation** means—
@@ -177,8 +218,16 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **contaminant**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **contaminated site**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **emergency**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **emergency waste**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **environment**: amended, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
+- Section 5(1) **hazardous substance**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 - Section 5(1) **judicial officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) **local authority**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **remediate**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 5(1) **waste management and minimisation infrastructure**: inserted, on 1 July 2024, by [section 5](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964864) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 
 </details>
 
@@ -208,6 +257,18 @@ This Act binds the Crown.
 - (b) any other facility or class of facility at which waste is disposed of that is prescribed as a disposal facility.
 
 (2) In subsection (1)(a)(ii), **household waste** means waste from a household that is not entirely from construction, renovation, or demolition of the house.
+
+<a id="LMS972783"></a>
+
+#### 7A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS972840) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 1 July 2024, by [section 6](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964866) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
 
 <a id="DLM1154569"></a>
 
@@ -557,10 +618,13 @@ Any charge payable to the Secretary under [section 20](#DLM1235819) is recoverab
 
 #### 25 Purpose of Part
 
-The purpose of this Part is to enable a levy to be imposed on waste disposed of to—
+<details><summary>Amendment history</summary>
 
-- (a) raise revenue for promoting and achieving waste minimisation; and
-- (b) increase the cost of waste disposal to recognise that disposal imposes costs on the environment, society, and the economy.
+- Section 25: repealed, on 1 July 2024, by [section 7](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964867) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
+*\[Repealed\]*
 
 ### Levy must be paid
 
@@ -608,7 +672,18 @@ The levy is payable on the amount of waste disposed of at a disposal facility—
 
 #### 29 Waiver of levy payment
 
-The Secretary may waive, in writing, the requirement for an operator to pay any amount of levy, if satisfied that exceptional circumstances justify the waiver.
+(1) The Secretary may waive, in writing, the requirement for an operator to pay any amount of levy if satisfied—
+
+- (a) that exceptional circumstances justify the waiver; or
+- (b) that it is reasonable to do so in relation to waste from the remediation of a contaminated site.
+
+(2) When a waiver is granted under subsection (1)(b), the Secretary may impose, in writing, conditions on the waiver that are consistent with the purposes of this Act set out in [section 3](#DLM1154501).
+
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 1 July 2024, by [section 8](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964869) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
 
 ### Distribution and spending of levy money
 
@@ -616,14 +691,28 @@ The Secretary may waive, in writing, the requirement for an operator to pay any 
 
 #### 30 Secretary must distribute and spend levy money
 
-The Secretary must distribute and spend all levy money received by—
+(1) The Secretary must distribute and spend all levy money received by—
 
 - (a) paying any refunds to operators in accordance with regulations made under [section 41(1)(k)](#DLM1154618); and
 - (b) paying shares to territorial authorities in accordance with [sections 31](#DLM1154599) and [33](#DLM1154604); and
 - (c) spending the remainder on 1 or more of the following:
   - (i) collecting and administering the levy:
   - (ii) funding projects that the Minister has approved for funding under [section 38](#DLM1154614):
-  - (iii) administration costs relating to projects that the Minister has considered or approved for funding (for example, the costs of approving or declining funding or of auditing the projects).
+  - (iii) administration costs relating to projects that the Minister has considered or approved for funding (for example, the costs of approving or declining funding or of auditing the projects):
+  - (iv) funding activities that reduce environmental harm or increase environmental benefits:
+  - (v) funding local authorities to manage emergency waste and to repair or replace waste management and minimisation infrastructure damaged by an emergency:
+  - (vi) funding the Ministry to undertake its functions and duties, and exercise its powers, in relation to waste management and minimisation and hazardous substances.
+
+(2) The Secretary may only spend levy money under subsection (1)(c)(v) in accordance with any criteria notified by the Minister under [section 38A](#LMS972797).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(c)(iv): inserted, on 1 July 2024, by [section 9(1)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964870) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 30(1)(c)(v): inserted, on 1 July 2024, by [section 9(1)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964870) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 30(1)(c)(vi): inserted, on 1 July 2024, by [section 9(1)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964870) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 30(2): inserted, on 1 July 2024, by [section 9(2)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964870) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
 
 <a id="DLM1154599"></a>
 
@@ -733,9 +822,12 @@ The Minister may direct the Secretary to retain 1 or more payments of levy money
 
 <a id="DLM1154614"></a>
 
-#### 38 Minister may approve funding of projects to promote or achieve waste minimisation
+#### 38 Minister may approve funding of projects
 
-(1) The Minister may approve funding of any project to promote or achieve waste minimisation.
+(1) The Minister may approve funding of any project—
+
+- (a) to promote or achieve waste minimisation; or
+- (b) to provide for the remediation of a contaminated site.
 
 (2) The Minister may approve funding of a project on any terms or conditions that he or she thinks fit.
 
@@ -747,6 +839,51 @@ The Minister may direct the Secretary to retain 1 or more payments of levy money
 (4) The Minister may, by notice in the *Gazette*, set or vary criteria for approving funding of a project under this section.
 
 (5) Before setting or varying criteria, the Minister must obtain and consider the advice of the Waste Advisory Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 38 heading: amended, on 1 July 2024, by [section 10(1)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964871) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+- Section 38(1): replaced, on 1 July 2024, by [section 10(2)](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964871) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
+<a id="LMS972797"></a>
+
+#### 38A Criteria for funding management of emergency waste and repair or replacement of waste management and minimisation infrastructure
+
+(1) The Minister may, by notice in the *Gazette*, set or vary criteria for spending levy money under [section 30(1)(c)(v)](#DLM1154598).
+
+(2) The criteria may include—
+
+- (a) types of costs and types of waste management and minimisation infrastructure that will be funded:
+- (b) limits on the funding of costs:
+- (c) identification, in relation to an emergency, of things that are emergency waste, and whose management will be funded.
+
+(3) Before setting or varying criteria, the Minister—
+
+- (a) must consider—
+  - (i) whether managing emergency waste is reasonably necessary to address a risk to public health or the environment; and
+  - (ii) whether managing emergency waste, or repair or replacement of waste management and minimisation infrastructure, or both activities, is likely to be beyond the resources of a local authority; and
+  - (iii) the national civil defence emergency management plan made under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+- (b) may consider any other matters that they think relevant.
+
+(4) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 1 July 2024, by [section 11](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964873) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
 
 <a id="DLM1154615"></a>
 
@@ -1991,6 +2128,61 @@ The Board may regulate its own proceedings, subject to the provisions of this Pa
 
 (2) For the purposes of this Act, the process must be treated as complying with [section 93](#DLM1154688).
 
+<a id="LMS972840"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 7A](#LMS972783)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2024, by [section 12](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964874) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
+<a id="LMS972839"></a>
+
+## Part 1 Provisions relating to Waste Minimisation (Waste Disposal Levy) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 July 2024, by [section 12](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964874) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
+<a id="LMS972833"></a>
+
+#### 1 Consideration of criteria for approval of project to remediate contaminated site
+
+The requirement in [section 38(3)(a)](#DLM1154614) does not apply in respect of a decision to approve funding for a project providing for the remediation of a contaminated site (a **remediation project**) until the earlier of the following:
+
+- (a) the date on which the Minister notifies criteria under [section 38(4)](#DLM1154614) for the approval of funding of remediation projects:
+- (b) 1 January 2025.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 July 2024, by [section 12](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964874) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
+<a id="LMS972838"></a>
+
+#### 2 Use of levy collected before commencement of amendment Act
+
+(1) To avoid doubt, all levy money received before the commencement date that is distributed and spent after the commencement date must be distributed and spent in accordance with this Act as if it had not been amended by the amendment Act.
+
+(2) In this clause,—
+
+**amendment Act** means the [Waste Minimisation (Waste Disposal Levy) Amendment Act 2024](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964829)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2024, by [section 12](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964874) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -2008,6 +2200,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Waste Minimisation (Waste Disposal Levy) Amendment Act 2024](../2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964829) (2024 No 21)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
