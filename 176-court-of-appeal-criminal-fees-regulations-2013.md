@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Court of Appeal (Criminal Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/176/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/176/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 387](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Criminal Procedure Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 387](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -92,25 +100,42 @@ The Registrar must ensure that a person who makes a payment of any amount in or 
 |  |  |  |
 | --- | --- | --- |
 | **Item** | **Matters specified** | **Fee ($)** |
-| 1 | Requesting access to the formal court record, the court file, or 1 or more documents, relating to a criminal appeal | 30.00 |
-| 2 | Copying a judgment relating to a criminal appeal | 30.00 |
+| 1 | Requesting access to the formal court record, the court file, or 1 or more documents, relating to a criminal appeal | 33.00 |
+| 2 | Copying a judgment relating to a criminal appeal | 33.00 |
 | 3 | Copying a document (other than a judgment) relating to a criminal appeal— |  |
 |  | - (a) for each black and white page | 0.20 |
 |  | - (b) for each colour page | 0.40 |
 |  | - (c) for documents in electronic form | actual and reasonable costs |
 
+<details><summary>Amendment history</summary>
+
+- Schedule item 1: amended, on 1 July 2024, by [regulation 4](../2024/98-court-of-appeal-criminal-fees-amendment-regulations-2024.md#LMS961857) of the Court of Appeal (Criminal Fees) Amendment Regulations 2024 (SL 2024/98).
+- Schedule item 2: amended, on 1 July 2024, by [regulation 4](../2024/98-court-of-appeal-criminal-fees-amendment-regulations-2024.md#LMS961857) of the Court of Appeal (Criminal Fees) Amendment Regulations 2024 (SL 2024/98).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5196023"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2013, are made under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) (the **Act**). They prescribe fees payable for accessing court documents relating to criminal appeals in the Court of Appeal. A Judge or Registrar may, under section 385A of the Act, waive the payment of a fee prescribed for accessing documents (in whole or in part) if satisfied that the person is unable, or should not be required, to pay the fee.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Court of Appeal (Criminal Fees) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Court of Appeal (Criminal Fees) Amendment Regulations 2024](../2024/98-court-of-appeal-criminal-fees-amendment-regulations-2024.md#LMS961851) (SL 2024/98)
