@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2022-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2022
+**Version as at:** 1 July 2024
 
 **Assent:** 7 September 2010
 
@@ -163,7 +163,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 - (a) is a subsidiary of an entity that is not an insurer (the **parent**); and
 - (b) only insures risks of the parent or of other subsidiaries of the parent (or both)
 
-**carries on insurance business in New Zealand** has the meaning set out in section 8
+**carries on insurance business in New Zealand** has the meaning set out in [section 8](#DLM2478262)
 
 **chief executive officer** means a person occupying the position of chief executive officer by whatever name called
 
@@ -348,7 +348,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 - (d) is oppressive, improperly discriminatory, or grossly negligent, or that constitutes gross mismanagement; or
 - (e) otherwise reflects adversely on a person’s competence, diligence, judgement, honesty, or integrity
 
-**solvency standard** means a standard issued under section 55
+**solvency standard** means a standard issued under [section 55](#DLM2478341)
 
 **statutory fund** means a statutory fund maintained under [subpart 3](#DLM2478377) of Part 2
 
@@ -443,7 +443,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 (2) A person does not carry on insurance business in New Zealand for the purposes of this Act if the person is—
 
-- (a) a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or the Earthquake Commission); or
+- (a) a Crown entity within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, the Accident Compensation Corporation or Toka Tū Ake – Natural Hazards Commission); or
 - (b) an entity named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; or
 - (c) the National Provident Fund Board (as continued in existence under [section 12](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225877) of the National Provident Fund Restructuring Act 1990) or a subsidiary of the Board; or
 - (d) a public entity (within the meaning of [section 5(1)](../2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001) that is declared by regulations to be an entity to which this paragraph applies; or
@@ -480,6 +480,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 <details><summary>Amendment history</summary>
 
+- Section 8(2)(a): amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Section 8(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -666,7 +667,7 @@ This Act binds the Crown.
   - (ii) the nature and extent of prudential supervision that applies to the applicant and to insurers generally in the applicant's home jurisdiction are appropriate, having regard to whether the prudential supervision is, in terms of achieving the purposes of this Act, at least as satisfactory as the nature and extent of prudential supervision that applies to insurers incorporated in New Zealand; and
 - (k) the applicant—
   - (i) is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400); or
-  - (ii) complies with [section 13(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act; and
+  - (ii) complies with [section 13(1)(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act; and
 - (l) the applicant has the ability to comply with the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (if the applicant is, or will be, a reporting entity under that Act); and
 - (m) the applicant complies with any other prescribed requirements.
 
@@ -684,7 +685,14 @@ This Act binds the Crown.
 
 (4) The law and regulatory requirements referred to in subsection (1)(j)(i), and the nature and extent of the prudential supervision referred to in subsection (1)(j)(ii), must be treated as being appropriate for the purposes of those provisions if the applicant's home jurisdiction is a prescribed jurisdiction for the purposes of this subsection.
 
-(5) If an applicant is not required under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to be registered under that Act, the applicant is still required to comply with [section 13(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act for the purposes of subsection (1)(k).
+(5) If an applicant is not required under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) to be registered under that Act, the applicant is still required to comply with [section 13(1)(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of that Act for the purposes of subsection (1)(k).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1)(k)(ii): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 19(5): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM2478284"></a>
 
@@ -882,11 +890,11 @@ A licensed insurer or other person that fails to comply with [section 26](#DLM30
   - (i) the licensed insurer has asked the Bank, by written notice, to cancel its licence:
   - (ii) the licensed insurer has ceased to carry on insurance business in New Zealand:
   - (iii) the licensed insurer has breached a condition of the licence that requires it to commence carrying on insurance business in New Zealand:
-  - (iv) there has been a failure to comply with [section 26](#DLM3005116), [27](#DLM3005121), or [28(2)](#DLM3005122) in respect of the licensed insurer (whether the failure is by a person referred to in [section 26(2)](#DLM3005116) or the insurer):
+  - (iv) there has been a failure to comply with [section 26](#DLM3005116), [27](#DLM3005121), or [28(2)](#DLM3005122) in respect of the licensed insurer (whether the failure is by a person referred to in section 26(2) or the insurer):
   - (v) the Bank has given a notice under [section 28(3)](#DLM3005122) that, if a proposed transaction takes effect or the corporate form is changed, it would no longer be satisfied of 1 or more of the matters in [section 19(1)(a) to (m)](#DLM2478283), and (whether before or after that notice is given) the proposed transaction takes effect or the corporate form is changed:
   - (vi) the licensed insurer has been deregistered under [section 18](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109518) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 and has not been reregistered under that Act (whether under [section 22](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585420) of that Act or otherwise) within the 3-month period from the date of deregistration:
   - (vii) the licensed insurer is a company that has been removed from the New Zealand register (within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)):
-  - (viii) the licensed insurer is an overseas company that has been removed from the overseas register (within the meaning of the Companies Act 1993):
+  - (viii) the licensed insurer is an overseas company that has been removed from the overseas register (within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)):
   - (ix) the licensed insurer has been liquidated, wound up, or dissolved or has otherwise ceased to exist; and
 - (b) the licensed insurer has no liabilities under any contracts of insurance in respect of insurance business carried on by it in New Zealand.
 
@@ -923,7 +931,7 @@ A licensed insurer or other person that fails to comply with [section 26](#DLM30
 
 - (a) effect the assignment of the liabilities within the period specified in the direction; and
 - (b) comply with any conditions relating to the assignment that are specified by the Bank in the direction; and
-- (c) comply with section 32(4).
+- (c) comply with [section 32(4)](#DLM2478302).
 
 (3) Subsections (1) and (2) have effect despite [section 44(1)](#DLM2478320) (which relates to transfers and amalgamations with the Bank's approval).
 
@@ -1070,7 +1078,7 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 #### 38 Bank may exempt overseas insurers from compliance with section 37(1)
 
-(1) The Bank may, by notice to an overseas insurer, exempt the insurer from compliance with section 37(1) to the extent that it relates to the directors of the insurer.
+(1) The Bank may, by notice to an overseas insurer, exempt the insurer from compliance with [section 37(1)](#DLM2478313) to the extent that it relates to the directors of the insurer.
 
 (2) The Bank must, before granting an exemption, be satisfied that the law or regulatory requirements of the home jurisdiction of the insurer—
 
@@ -1233,7 +1241,7 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 In considering a request made under [section 45](#DLM2478325), the Bank must have regard to the following matters:
 
-- (a) the ability of the transferee, or the amalgamated entity, to comply with subpart 2 and, if applicable, subpart 3:
+- (a) the ability of the transferee, or the amalgamated entity, to comply with [subpart 2](#DLM2478339) and, if applicable, [subpart 3](#DLM2478377):
 - (b) the interests of the policyholders of the insurers that are parties to the proposed transfer or amalgamation:
 - (c) any other matter the Bank considers relevant.
 
@@ -3053,7 +3061,7 @@ A licensed insurer commits an offence if it fails to comply with any of [section
 - (e) the insurer is an overseas insurer and an overseas supervisor has taken, or is taking, regulatory action against the insurer (whether or not that action has been completed):
 - (f) the insurer is an overseas insurer and the law, requirements, or supervision referred to in [section 19(1)(j)](#DLM2478283) has changed, since its licence was issued, in a manner that significantly reduces the extent to which that law, those requirements, or that supervision is appropriate (having regard to the matters specified in that paragraph).
 
-(2) The Bank must, before giving a direction under subsection (1) to a licensed insurer, consider whether, in the circumstances, it would be more appropriate to give a direction to the insurer to prepare a recovery plan under subpart 1.
+(2) The Bank must, before giving a direction under subsection (1) to a licensed insurer, consider whether, in the circumstances, it would be more appropriate to give a direction to the insurer to prepare a recovery plan under [subpart 1](#DLM2478480).
 
 (3) In this section, **regulatory action** means—
 
@@ -3167,7 +3175,7 @@ A direction given under [section 145](#DLM2478490) may require an associated per
 
 #### 150 Offence to disclose giving of direction or notice
 
-(1) Every person commits an offence who discloses that a direction has been given under subpart 1 or this subpart or that a notice has been given under [section 149](#DLM2478494).
+(1) Every person commits an offence who discloses that a direction has been given under [subpart 1](#DLM2478480) or this subpart or that a notice has been given under [section 149](#DLM2478494).
 
 (2) Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction or notice has been given if the disclosure or publication is made—
 
@@ -3353,7 +3361,7 @@ The Bank may apply under [section 239L](../1993/105-companies-act-1993.md#DLM321
 
 **specified meeting**—
 
-- (a) means a meeting convened, called, or summoned under any of the provisions of [section 239T](../1993/105-companies-act-1993.md#DLM321514), subparts 6 to 8 of [Part 15A](../1993/105-companies-act-1993.md#DLM321191), and [sections 239ADF](../1993/105-companies-act-1993.md#DLM321616), [243](../1993/105-companies-act-1993.md#DLM321684), [244](../1993/105-companies-act-1993.md#DLM321691), [258(2)(b) and (d)](../1993/105-companies-act-1993.md#DLM321915), [314](../1993/105-companies-act-1993.md#DLM322811), and [315](../1993/105-companies-act-1993.md#DLM322813) of the Companies Act 1993; and
+- (a) means a meeting convened, called, or summoned under any of the provisions of [section 239T](../1993/105-companies-act-1993.md#DLM321514), [subparts 6 to 8](../1993/105-companies-act-1993.md#DLM321532) of Part 15A, and [sections 239ADF](../1993/105-companies-act-1993.md#DLM321616), [243](../1993/105-companies-act-1993.md#DLM321684), [244](../1993/105-companies-act-1993.md#DLM321691), [258(2)(b) and (d)](../1993/105-companies-act-1993.md#DLM321915), [314](../1993/105-companies-act-1993.md#DLM322811), and [315](../1993/105-companies-act-1993.md#DLM322813) of the Companies Act 1993; and
 - (b) includes—
   - (i) a meeting of a creditors' committee (within the meaning of [section 239AR](../1993/105-companies-act-1993.md#DLM321542) of the Companies Act 1993):
   - (ii) a meeting called as a result of a requirement under [section 160](#DLM2478517).
@@ -3721,7 +3729,7 @@ The statutory manager may not sell or otherwise dispose of the following unless 
 
 - (a) the whole or any substantial part of the business undertaking of a licensed insurer under [section 50(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of the Corporations (Investigation and Management) Act 1989 (as applied by [section 180](#DLM2478538)):
 - (b) any of the shares of a body corporate formed and registered under [section 50(2)(a)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of that Act (as applied by [section 180](#DLM2478538)):
-- (c) the whole or any substantial part of the business undertaking of a body corporate formed and registered under section 50(2)(a) of that Act (as applied by section 180).
+- (c) the whole or any substantial part of the business undertaking of a body corporate formed and registered under [section 50(2)(a)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of that Act (as applied by [section 180](#DLM2478538)).
 
 <a id="DLM1859516"></a>
 
@@ -3730,8 +3738,8 @@ The statutory manager may not sell or otherwise dispose of the following unless 
 The provisions of any enactment or agreement requiring any consent, licence, permission, clearance, or other authority do not apply in respect of the following (being a sale or disposition to which the Bank has, with the consent of the Minister, given its approval under [section 183](#DLM2478543)):
 
 - (a) the sale or other disposition of the whole or any part of the business undertaking of a licensed insurer under [section 50(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of the Corporations (Investigation and Management) Act 1989 (as applied by [section 180](#DLM2478538)):
-- (b) the sale or other disposition under section 50(2)(e) of that Act (as applied by section 180) of—
-  - (i) any of the shares of a body corporate formed and registered under section 50(2)(a) of that Act; or
+- (b) the sale or other disposition under [section 50(2)(e)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of that Act (as applied by [section 180](#DLM2478538)) of—
+  - (i) any of the shares of a body corporate formed and registered under [section 50(2)(a)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144965) of that Act; or
   - (ii) the whole or any part of the business undertaking of that body corporate.
 
 ### Body corporate may be formed to acquire branch of overseas person
@@ -4117,7 +4125,7 @@ A licensed insurer, an associated person of a licensed insurer, or a subsidiary 
 - (a) the Lloyd's fit and proper policy:
 - (b) the Lloyd's risk management programme:
 - (c) the conditions of the licence:
-- (d) the directions given under section 209.
+- (d) the directions given under [section 209](#DLM2478570).
 
 (3) Lloyd's commits an offence and is liable, on conviction, to a fine not exceeding $500,000 if Lloyd's fails to comply with subsection (1) or (2).
 
@@ -4519,7 +4527,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (3) A search of the register may be carried out only by the following persons for the following purposes:
 
 - (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual:
-- (b) a person for the purpose of determining whether or not a person is banned under section 222 (and, if so, the nature and extent of the ban).
+- (b) a person for the purpose of determining whether or not a person is banned under [section 222](#DLM1886301) (and, if so, the nature and extent of the ban).
 
 (4) A search of the register for personal information that has not been carried out in accordance with this section constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
@@ -4557,7 +4565,7 @@ A person commits an offence if the person fails to comply with an order under [s
   - (ii) by sending it by post addressed to the person at the person's usual or last known place of residence or business; or
   - (iii) by sending it by fax or email to the person's fax number or email address provided by the person for the purpose; or
   - (iv) in any other manner a District Court Judge directs:
-- (b) a company within the meaning of the Companies Act 1993, be served in a manner provided for in [section 387(1)](../1993/105-companies-act-1993.md#DLM323270) or [388](../1993/105-companies-act-1993.md#DLM323273) of that Act:
+- (b) a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), be served in a manner provided for in [section 387(1)](../1993/105-companies-act-1993.md#DLM323270) or [388](../1993/105-companies-act-1993.md#DLM323273) of that Act:
 - (c) an overseas company, be served in a manner provided for in [section 389(1)](../1993/105-companies-act-1993.md#DLM323274) or [390](../1993/105-companies-act-1993.md#DLM323275) of the Companies Act 1993:
 - (d) any other body corporate, be served in a manner in which it could be given or served if the body corporate were a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
@@ -4856,9 +4864,9 @@ The following are secondary legislation (*see* [Part 3](../2019/58-legislation-a
   - (iv) [subpart 3](#DLM2478377) of Part 2:
 - (b) exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount—
   - (i) from being—
-    - (A) an FMC reporting entity (and, consequentially, a climate reporting entity) for the purposes of the Financial Markets Conduct Act 2013 by virtue of [section 451(1)(h)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of that Act; or
-    - (B) a climate reporting entity for the purposes of the Financial Markets Conduct Act 2013 by virtue of [section 461O(1)(c)](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of that Act:
-  - (ii) from being an issuer for the purposes of the Financial Reporting Act 1993 by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act:
+    - (A) an FMC reporting entity (and, consequentially, a climate reporting entity) for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by virtue of [section 451(1)(h)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of that Act; or
+    - (B) a climate reporting entity for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) by virtue of [section 461O(1)(c)](../2013/69-financial-markets-conduct-act-2013.md#LMS775093) of that Act:
+  - (ii) from being an issuer for the purposes of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) by virtue of [section 4(1)(da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act:
 - (c) prescribing terms and conditions that an exemption under paragraph (a) or (b) is subject to.
 
 (2) If the terms and conditions of an exemption under subsection (1)(a) or (b) that are prescribed under subsection (1)(c) are not complied with by a person, the exemption does not apply to the person.
@@ -5719,6 +5727,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(2)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
