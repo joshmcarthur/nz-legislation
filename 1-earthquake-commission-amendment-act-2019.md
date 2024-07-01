@@ -9,11 +9,25 @@ assent: "2019-02-18"
 
 # Earthquake Commission Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/1/en/2019-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/1-earthquake-commission-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/1/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 **Assent:** 18 February 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Earthquake Commission Amendment Act 2019: repealed, on 1 July 2024, pursuant to [section 162(1)](../2023/1-natural-hazards-insurance-act-2023.md#LMS509606) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -284,20 +298,22 @@ In [section 36(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 In Schedule 3, [clause 5(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), replace “, residential land, or personal property” with “or residential land”.
 
-**Legislative history**
+**Notes**
 
-2018-03-22 Introduction (Bill 37–1)
+### 1 General
 
-2018-03-29 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Earthquake Commission Amendment Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2018-09-28 Reported from the Finance and Expenditure Committee (Bill 37–2)
+### 2 Legal status
 
-2018-11-08 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2018-12-11 Committee of the whole House (Bill 37–3)
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2019-02-12 Third reading
+### 3 Editorial and format changes
 
-2019-02-18 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Treasury.
+### 4 Amendments incorporated in this consolidation
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 162(1)](../2023/1-natural-hazards-insurance-act-2023.md#LMS509606)
