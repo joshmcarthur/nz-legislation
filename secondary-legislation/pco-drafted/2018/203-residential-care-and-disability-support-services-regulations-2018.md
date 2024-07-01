@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2024-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2024
+**Version as at:** 1 July 2024
 
 Patsy Reddy, Governor-General
 
@@ -176,7 +176,7 @@ SR 2005/183 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) the spouse or partner of the person being means assessed:
   - (iii) the person being means assessed and that person’s spouse or partner jointly; and
 - (b) have a total value—
-  - (i) not exceeding $7,500 each year (the **gifting amount**); or
+  - (i) not exceeding $8,000 each year (the **gifting amount**); or
   - (ii) exceeding the gifting amount but which may be offset as prescribed in subclause (2).
 
 (2) If during any year of the gifting period the person being means assessed makes gifts of real or personal property that have a total value exceeding the gifting amount, then the difference in value between the total value of the gifts gifted in that year and the gifting amount may be offset against the balance of the gifting amount in each of the remaining subsequent years of the gifting period, if any.
@@ -189,7 +189,7 @@ SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1)(b)(i): amended, on 1 July 2023, by [regulation 4](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841618) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2023 (SL 2023/89).
+- Regulation 10(1)(b)(i): amended, on 1 July 2024, by [regulation 4](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961788) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2024 (SL 2024/79).
 
 </details>
 
@@ -197,7 +197,7 @@ SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 11 Gift in recognition of care
 
-(1) If all allowable gifts gifted during the gifting period have a total value less than $37,500, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
+(1) If all allowable gifts gifted during the gifting period have a total value less than $40,000, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
 
 (2) The criteria for a gift in recognition of care are that the gift—
 
@@ -211,8 +211,8 @@ SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (A) lived in the same household as the person being means assessed; and
     - (B) provided to the person being means assessed a high level of care that enabled the person being means assessed to remain in the community without receipt of home-based disability support services (as defined in [section 59](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41658) of the Act); and
   - (ii) is not the spouse, partner, or dependent child of the person being means assessed; and
-- (d) is of an amount up to $7,500 for each 12-month period of care provided; and
-- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $37,500 and the total value of all gifts allowable under regulation 10.
+- (d) is of an amount up to $8,000 for each 12-month period of care provided; and
+- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $40,000 and the total value of all gifts allowable under regulation 10.
 
 (3) If the person being means assessed and that person’s spouse or partner are both in long-term residential care, then the value of any gift in recognition of care gifted jointly by that person and that person’s spouse or partner in respect of the care they both received from the same person may be apportioned equally between the person being means assessed and that person’s spouse or partner.
 
@@ -220,9 +220,9 @@ SR 2005/183 [r 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1): amended, on 1 July 2023, by [regulation 5(1)](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841619) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2023 (SL 2023/89).
-- Regulation 11(2)(d): amended, on 1 July 2023, by [regulation 5(2)](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841619) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2023 (SL 2023/89).
-- Regulation 11(2)(e): amended, on 1 July 2023, by [regulation 5(3)](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841619) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2023 (SL 2023/89).
+- Regulation 11(1): amended, on 1 July 2024, by [regulation 5(1)](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961789) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2024 (SL 2024/79).
+- Regulation 11(2)(d): amended, on 1 July 2024, by [regulation 5(2)](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961789) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2024 (SL 2024/79).
+- Regulation 11(2)(e): amended, on 1 July 2024, by [regulation 5(3)](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961789) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2024 (SL 2024/79).
 
 </details>
 
@@ -1450,11 +1450,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Residential Care and Disability Support Services Amendment Regulations (No 2) 2024](../2024/79-residential-care-and-disability-support-services-amendment-regulations-no-2-2024.md#LMS961782) (SL 2024/79)
+
 [Residential Care and Disability Support Services Amendment Regulations 2024](../2024/13-residential-care-and-disability-support-services-amendment-regulations-2024.md#LMS937527) (SL 2024/13)
 
 [Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913196) (SL 2023/275)
-
-[Residential Care and Disability Support Services Amendment Regulations (No 2) 2023](../2023/89-residential-care-and-disability-support-services-amendment-regulations-no-2-2023.md#LMS841612) (SL 2023/89)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
