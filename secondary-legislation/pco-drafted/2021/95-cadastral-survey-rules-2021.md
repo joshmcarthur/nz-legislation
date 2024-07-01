@@ -10,9 +10,9 @@ gazetted: "2021-05-06"
 
 # Cadastral Survey Rules 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 July 2024
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -368,9 +368,17 @@ SR 2010/492 r 3.2.3
 
 #### 25 Use of class D
 
-Class D must be used for a boundary and its associated boundary points that have been accepted under [rule 15](#LMS489341).
+Class D must be used for a boundary and its associated boundary points that have been accepted under [rule 15](#LMS489341), except for—
 
-SR 2010/492 r 3.2.4
+- (a) a water boundary:
+- (b) a water centre-line boundary:
+- (c) an irregular boundary.
+
+<details><summary>Amendment history</summary>
+
+- Rule 25: replaced, on 1 July 2024, by [rule 4](../2023/287-cadastral-survey-amendment-rules-2023.md#LMS924347) of the Cadastral Survey Amendment Rules 2023 (SL 2023/287).
+
+</details>
 
 <a id="LMS489364"></a>
 
@@ -2137,26 +2145,17 @@ Landonline orders are defined in LINZS25006: Standard for tiers, classes, and or
 
 <a id="LMS489622"></a>
 
-## Schedule 5 Official vertical datums
+## Schedule 5 Official vertical datum
 
 [r 18(1)](#LMS489346)
 
-The official vertical datums are:
+<details><summary>Amendment history</summary>
 
-- New Zealand Vertical Datum 2016 (NZVD2016):
-- One Tree Point 1964:
-- Auckland 1946:
-- Moturiki 1953:
-- Gisborne 1926:
-- Napier 1962:
-- Taranaki 1970:
-- Wellington 1953:
-- Nelson 1955:
-- Lyttelton 1937:
-- Dunedin 1958:
-- Dunedin–Bluff 1960:
-- Bluff 1955:
-- Stewart Island 1977.
+- Schedule 5: replaced, on 1 July 2024, by [rule 5](../2023/287-cadastral-survey-amendment-rules-2023.md#LMS924348) of the Cadastral Survey Amendment Rules 2023 (SL 2023/287).
+
+</details>
+
+The official vertical datum is New Zealand Vertical Datum 2016 (**NZVD2016**).
 
 NZVD2016 is defined in LINZS25009: Standard for New Zealand Vertical Datum 2016.
 
@@ -2278,5 +2277,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Cadastral Survey Amendment Rules 2023](../2023/287-cadastral-survey-amendment-rules-2023.md#LMS924340) (SL 2023/287)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
