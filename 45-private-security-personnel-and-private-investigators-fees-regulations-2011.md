@@ -10,7 +10,9 @@ gazetted: "2011-03-17"
 
 # Private Security Personnel and Private Investigators (Fees) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/45/en/2011-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/45/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 14th day of March 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -60,33 +68,49 @@ The fees set out in the [Schedule](#DLM3588310) are inclusive of goods and servi
 
 [r 4](#DLM3588308)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 July 2024, by [regulation 4](../2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md#LMS961296) of the Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2024 (SL 2024/107).
+
+</details>
+
 | **Item** | **Matter in respect of which fee payable** | **Fee ($)** |
 | --- | --- | --- |
-| 1 | An application under [section 24](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594531) of the Act by an individual for a licence | 600 (or 510 if application is lodged by electronic means) |
-| 2 | An application under [section 25](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594532) of the Act by a company for a licence | 725 (or 616 if application is lodged by electronic means) |
-| 3 | An application under [section 40](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594553) of the Act by a licensee that is a company for approval of a person to act as an officer of the company | 75 (or 64 if application is lodged by electronic means) |
-| 4 | An application under [section 41](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594554) of the Act to amend a licence to add any class or classes of private security business | 75 (or 64 if application is lodged by electronic means) |
-| 5 | An application under [section 42](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594555) of the Act by an individual for renewal of a licence | 600 (or 510 if application is lodged by electronic means) |
-| 6 | An application under [section 42](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594555) of the Act by a company for renewal of a licence | 725 (or 616 if application is lodged by electronic means) |
-| 7 | Sending an annual return under [section 43](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594556) of the Act | 30 for each certificate holder employed or engaged by the licensee (if any), to a maximum of 600 (or 26 in respect of each certificate holder employed or engaged by the licensee (if any), to a maximum of 520, if return is sent by electronic means) |
-| 8 | An application under [section 46](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594565) of the Act for a certificate of approval | 200 (or 170 if application is lodged by electronic means) |
-| 9 | An application under [section 58](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840732) of the Act to amend a certificate of approval to add any class or classes of responsible employee | 75 (or 64 if application is lodged by electronic means) |
-| 10 | An application under [section 59](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594581) of the Act for renewal of a certificate of approval | 200 (or 170 if application is lodged by electronic means) |
-| 11 | An application under [section 60](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594583) of the Act for a temporary certificate of approval | 20 (or 17 if application is lodged by electronic means) |
-| 12 | The issue under [section 111](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594646) of the Act of a substitute licence or certificate of approval | 45 (or 38 if application is lodged by electronic means) |
+| 1 | An application under [section 24](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594531) of the Act by an individual for a licence | 800 (or 680 if application is lodged by electronic means) |
+| 2 | An application under [section 25](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594532) of the Act by a company for a licence | 967 (or 822 if application is lodged by electronic means) |
+| 3 | An application under [section 40](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594553) of the Act by a licensee that is a company for approval of a person to act as an officer of the company | 100 (or 85 if application is lodged by electronic means) |
+| 4 | An application under [section 41](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594554) of the Act to amend a licence to add any class or classes of private security business | 100 (or 85 if application is lodged by electronic means) |
+| 5 | An application under [section 42](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594555) of the Act by an individual for renewal of a licence | 800 (or 680 if application is lodged by electronic means) |
+| 6 | An application under [section 42](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594555) of the Act by a company for renewal of a licence | 967 (or 822 if application is lodged by electronic means) |
+| 7 | Sending an annual return under [section 43](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594556) of the Act | 40 for each certificate holder employed or engaged by the licensee (if any), to a maximum of 800 (or 35 in respect of each certificate holder employed or engaged by the licensee (if any), to a maximum of 694, if return is sent by electronic means) |
+| 8 | An application under [section 46](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594565) of the Act for a certificate of approval | 267 (or 227 if application is lodged by electronic means) |
+| 9 | An application under [section 58](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840732) of the Act to amend a certificate of approval to add any class or classes of responsible employee | 100 (or 85 if application is lodged by electronic means) |
+| 10 | An application under [section 59](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594581) of the Act for renewal of a certificate of approval | 267 (or 227 if application is lodged by electronic means) |
+| 11 | An application under [section 60](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594583) of the Act for a temporary certificate of approval | 27 (or 23 if application is lodged by electronic means) |
+| 12 | The issue under [section 111](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594646) of the Act of a substitute licence or certificate of approval | 60 (or 51 if application is lodged by electronic means) |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3588313"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2011, are made under the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400). They prescribe fees in respect of various matters under that Act.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 March 2011.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Private Security Personnel and Private Investigators (Fees) Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2024](../2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md#LMS961290) (SL 2024/107)
