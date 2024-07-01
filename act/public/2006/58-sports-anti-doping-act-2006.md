@@ -1,5 +1,5 @@
 ---
-title: "Sports Anti-Doping Act 2006"
+title: "Sports Tribunal Act 2006"
 work: "act/public/2006/58"
 number: "2006 No 58"
 assent: "2006-11-07"
@@ -7,11 +7,13 @@ assent: "2006-11-07"
 
 <a id="DLM390106"></a>
 
-# Sports Anti-Doping Act 2006
+# Sports Tribunal Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2024
+
+**Former title:** Sports Anti-Doping Act 2006
 
 **Assent:** 7 November 2006
 
@@ -21,13 +23,25 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by Sport New Zealand.
+This Act is administered by Ministry for Culture and Heritage.
+
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 1 July 2024, by [section 63](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793463) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390110"></a>
 
 #### 1 Title
 
-This Act is the Sports Anti-Doping Act 2006.
+This Act is the Sports Tribunal Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 1 July 2024, by [section 63](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793463) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390111"></a>
 
@@ -43,17 +57,18 @@ This Act is the Sports Anti-Doping Act 2006.
 
 <a id="DLM390113"></a>
 
-#### 3 Purposes of this Act
+#### 3 Purpose
 
-The purposes of this Act are to—
+The purpose of this Act is to continue the Tribunal as an independent body charged with—
 
-- (a) give effect to the Code in New Zealand in order to achieve the Code’s purposes of—
-  - (i) protecting athletes’ fundamental right to participate in doping-free sport and in this way promote health, fairness, and equality for athletes worldwide; and
-  - (ii) ensuring harmonised, co-ordinated, and effective anti-doping programmes at an international and national level with regard to detection, deterrence, and prevention of doping; and
-- (b) continue Drug Free Sport NZ as an independent body charged with implementing the Code in New Zealand; and
-- (c) continue the Tribunal as an independent body charged with—
-  - (i) implementing the Code in New Zealand; and
-  - (ii) hearing, considering, and determining other sports-related matters.
+- (a) implementing the World Anti-Doping Code in New Zealand; and
+- (b) hearing, considering, and determining other sports-related and integrity matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: replaced, on 1 July 2024, by [section 64](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793572) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390114"></a>
 
@@ -61,21 +76,23 @@ The purposes of this Act are to—
 
 In this Act, unless the context otherwise requires,—
 
-**board** means the board of Drug Free Sport NZ
+**anti-doping rules** means the rules made under [section 23](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787138) of the Integrity Sport and Recreation Act 2023
 
-**Code** means the World Anti-Doping Code 2003 adopted by the World Anti-Doping Agency on 5 March 2003 at Copenhagen; and includes any amendments to the Code adopted by the World Anti-Doping Agency from time to time
-
-**Drug Free Sport NZ** means Drug Free Sport New Zealand, a Crown entity continued by [section 6](#DLM390134) and previously known as the New Zealand Sports Drug Agency
+**integrity code** means a code made under [section 19](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787133) of the Integrity Sport and Recreation Act 2023
 
 **Minister** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **national sporting organisation** means a body that represents members involved in a particular type of sporting event or activity in New Zealand and, if a national organisation does not exist for a sport, includes a local, regional, or other sporting organisation
 
-**rules** means the rules made under [section 16](#DLM390146)
-
 **Tribunal** means the Sports Tribunal of New Zealand continued by [section 29](#DLM390163) and previously known as the Sports Disputes Tribunal of New Zealand
 
-**World Anti-Doping Agency** means the body founded by the International Olympic Committee and constituted as a foundation in Lausanne by an instrument of foundation signed on 10 November 1999, and named in that instrument as the Agence Mondiale Antidopage, World Anti-Doping Agency.
+**World Anti-Doping Code** means the World Anti-Doping Code 2003 adopted by the World Anti-Doping Agency on 5 March 2003 at Copenhagen; and includes any amendments to the Code adopted by the World Anti-Doping Agency from time to time.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 1 July 2024, by [section 64](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793572) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390131"></a>
 
@@ -87,271 +104,257 @@ This Act binds the Crown.
 
 ## Part 2 Drug Free Sport New Zealand
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
 <a id="DLM390133"></a>
 
 ### Subpart 1 Continuation and membership of Drug Free Sport NZ
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390134"></a>
 
 #### 6 Drug Free Sport New Zealand continued
 
-(1) There continues to be an organisation to be called Drug Free Sport New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Drug Free Sport NZ is the same body as the New Zealand Sports Drug Agency established under the [New Zealand Sports Drug Agency Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md).
+- Section 6: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(3) Drug Free Sport NZ continues under this Act with the functions, powers, and duties specified in this Act, but otherwise without any change in its continuity, assets, rights, liabilities, contracts, or members.
+</details>
 
-(4) [Section 51](#DLM390190) overrides subsection (3).
+*\[Repealed\]*
 
 <a id="DLM390135"></a>
 
 #### 7 Drug Free Sport NZ is Crown entity
 
-(1) Drug Free Sport NZ is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+<details><summary>Amendment history</summary>
 
-(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Drug Free Sport NZ except to the extent that this Act expressly provides otherwise.
+- Section 7: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390136"></a>
 
 #### 8 Drug Free Sport NZ must act independently
 
-Except as expressly provided otherwise in this or any other Act, Drug Free Sport NZ must act independently in performing its statutory functions and duties and in exercising its statutory powers under—
+<details><summary>Amendment history</summary>
 
-- (a) this Act; and
-- (b) any other Act that expressly provides for the functions, powers, or duties of Drug Free Sport NZ (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
+- Section 8: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390137"></a>
 
 #### 9 Membership of Drug Free Sport NZ
 
-(1) Drug Free Sport NZ consists of no more than 5 members.
+<details><summary>Amendment history</summary>
 
-(2) The members of Drug Free Sport NZ are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+- Section 9: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390138"></a>
 
 #### 10 Eligibility for appointment as member of Drug Free Sport NZ
 
-(1) When considering whether to recommend a person for appointment as a member of Drug Free Sport NZ, the Minister must have regard to the need to ensure that the membership includes a mix of knowledge and experience in matters relevant to the functions of Drug Free Sport NZ, including knowledge of and experience in 1 or more of the following:
+<details><summary>Amendment history</summary>
 
-- (a) law:
-- (b) sports medicine:
-- (c) sports participation and administration.
+- Section 10: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) This section does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390139"></a>
 
 #### 11 Superannuation fund or retiring allowances
 
-(1) For the purpose of providing a superannuation fund or retiring allowances for any of its members, Drug Free Sport NZ may pay sums of money by way of a subsidy or a contribution into any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
-
-(2) Any person who, immediately before becoming an employee of Drug Free Sport NZ, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed, for the purposes of that Act, to be employed in the Government service so long as he or she continues to be an employee of Drug Free Sport NZ.
-
-(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if that person’s service as an employee of Drug Free Sport NZ is Government service.
-
-(4) Subsection (2) does not entitle a person to become a contributor to the Government Superannuation Fund if that person has ceased to be a contributor.
-
-(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), Drug Free Sport NZ is the controlling authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 11: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390140"></a>
 
 ### Subpart 2 Functions and powers of Drug Free Sport NZ
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
 <a id="DLM390141"></a>
 
 #### 12 Functions of Drug Free Sport NZ
 
-The functions of Drug Free Sport NZ are to—
+<details><summary>Amendment history</summary>
 
-- (a) make rules in accordance with [sections 16 to 23](#DLM390146); and
-- (b) do all things necessary to comply with and implement the rules; and
-- (c) do all things necessary to comply with and implement any Article of the Code that—
-  - (i) is not required to be reflected in the rules; but
-  - (ii) requires Drug Free Sport NZ to do something; and
-- (d) ensure New Zealand complies with all international agreements and arrangements concerning doping in sport to which New Zealand is a party; and
-- (e) test athletes who are not citizens or residents of New Zealand, and notify the test results, in accordance with bilateral or multilateral agreements entered into with foreign governments, foreign anti-doping organisations, or other signatories to the Code, and enter into reciprocal testing agreements in relation to athletes who are citizens or residents of New Zealand; and
-- (f) consult with, advise, and assist—
-  - (i) government departments, local authorities, Sport and Recreation New Zealand, the New Zealand Olympic Committee Incorporated, national sporting organisations, athletes, and other bodies or persons on any matters concerned with doping in sport, and related matters; and
-  - (ii) government and non-government organisations and other persons overseas, for the purpose of promoting the adoption of uniform international testing procedures for doping in sport; and
-- (g) advise the Minister on any matters related to doping in sport, and related matters; and
-- (h) generally take all steps necessary or desirable to achieve the purposes of this Act; and
-- (i) perform any other functions that—
-  - (i) are conferred on Drug Free Sport NZ by this or any other enactment; or
-  - (ii) the Minister may direct in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+- Section 12: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390142"></a>
 
 #### 13 Powers of Drug Free Sport NZ
 
-(1) Without limiting Drug Free Sport NZ’s powers under [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004, it may—
+<details><summary>Amendment history</summary>
 
-- (a) take all steps necessary to comply with and implement the rules; and
-- (b) take all steps necessary to comply with and implement the Code in accordance with this Act; and
-- (c) subject to [section 14](#DLM390143), charge any fees, or impose any charges, that are reasonable in respect of the provision of services, information, or advice requested from Drug Free Sport NZ, other than information supplied to an athlete relating to the athlete.
+- Section 13: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) The amount or rate of a fee or charge must be reasonably related to the expenses incurred or to be incurred in relation to the provision of services, information, or advice to which the fee or charge relates.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390143"></a>
 
 #### 14 Charges for testing
 
-(1) Drug Free Sport NZ must not make any charge to a national sporting organisation for testing conducted under a testing programme established under the rules.
+<details><summary>Amendment history</summary>
 
-(2) Drug Free Sport NZ may, at the request of a national sporting organisation, conduct testing not provided for under a testing programme established under the rules, and may charge the national sporting organisation fees for that testing.
+- Section 14: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(3) If Drug Free Sport NZ conducts testing under subsection (2), athletes are entitled to the same rights to which athletes are entitled under a testing programme established under the rules.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390144"></a>
 
 #### 15 Performing Drug Free Sport NZ’s functions and exercising Drug Free Sport NZ’s powers
 
-(1) Drug Free Sport NZ’s functions may be performed, and its powers may be exercised, within and outside New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Drug Free Sport NZ may perform any of its functions in co-operation with any person, body, association, or organisation.
+- Section 15: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(3) In the performance of its functions and the exercise of its powers, Drug Free Sport NZ must establish for its use, and for the use of its committees, procedures that—
+</details>
 
-- (a) are appropriate and fair in the circumstances; and
-- (b) comply with the rules.
+*\[Repealed\]*
 
 <a id="DLM390145"></a>
 
 ### Subpart 3 Rules
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
 <a id="DLM390146"></a>
 
 #### 16 Board must make rules
 
-(1) The board must make, and from the commencement of this section always have, rules.
-
-(2) The rules must implement the Code and, in particular, to the extent that the Code requires specified Articles of the Code to be incorporated into the rules without substantive changes (allowing for necessary non-substantive editing changes in order to refer to things like sports, section numbers, and Drug Free Sport NZ’s name), must incorporate those Articles in that manner.
-
-(3) In addition, the board may also make any other rules that are necessary or desirable to govern the practice and procedure of the board’s functions under [section 12(c) to (i)](#DLM390141).
-
-(4) Before making a rule under this section, the board must give national sporting organisations, athletes, and the Privacy Commissioner a reasonable opportunity to comment on the proposed rule.
-
-(5) Rules made under this section may authorise specified procedures or matters of detail to be determined by Drug Free Sport NZ, and may not be challenged on the ground that they leave such matters to the discretion of Drug Free Sport NZ.
-
-(6) Rules under this section—
-
-- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) come into force on the later of—
-  - (i) the date that is 28 days after they are published under that Act; and
-  - (ii) the date specified in the rules.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase, and a description of any material that is incorporated into it by reference |  |
-|  | • make it available for inspection free of charge at the head office of Drug Free Sport NZ |  |
-|  | • make it available for purchase at a reasonable price |  |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 16(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390147"></a>
 
 #### 17 Incorporation of material by reference in rules
 
-(1) The following written material may be incorporated by reference in the rules:
+<details><summary>Amendment history</summary>
 
-- (a) standards, requirements, or recommended practices of the World Anti-Doping Agency:
-- (b) the World Anti-Doping Agency’s International Standards:
-- (c) the World Anti-Doping Agency’s Models of Best Practice.
+- Section 17: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) Material may be incorporated by reference in the rules—
+</details>
 
-- (a) in whole or in part; and
-- (b) with modifications, additions, or variations specified in the rules.
-
-(3) Material incorporated by reference in the rules has effect as part of the rules.
+*\[Repealed\]*
 
 <a id="DLM390148"></a>
 
 #### 18 Effect of amendments to, or replacement of, material incorporated by reference in rules
 
-An amendment to, or replacement of, material incorporated by reference in the rules (the **principal rules**) has effect as part of the principal rules only if rules made after the making of the principal rules state that the particular amendment or replacement has that effect.
+<details><summary>Amendment history</summary>
+
+- Section 18: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390149"></a>
 
 #### 19 Proof of material incorporated by reference
 
-(1) A copy of material incorporated by reference in the rules, including any amendment to, or replacement of, the material (**material**) must be—
+<details><summary>Amendment history</summary>
 
-- (a) certified as a correct copy of the material by the chief executive of Drug Free Sport NZ; and
-- (b) retained by the chief executive of Drug Free Sport NZ.
+- Section 19: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation of the material in the rules.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390150"></a>
 
 #### 20 Effect of expiry of material incorporated by reference
 
-Material incorporated by reference in the rules that expires or is revoked or ceases to have effect, ceases to have legal effect as part of the rules only if rules made under [section 16](#DLM390146) state that the material ceases to have legal effect.
+<details><summary>Amendment history</summary>
+
+- Section 20: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390151"></a>
 
 #### 21 Application of Legislation Act 2019 to material incorporated by reference
 
-[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in the rules (or any amendment to, or replacement of, that material) merely because it is incorporated.
-
 <details><summary>Amendment history</summary>
 
-- Section 21: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390153"></a>
 
 #### 22 Public access to material incorporated by reference
 
-(1) The chief executive of Drug Free Sport NZ—
-
-- (a) must make the material available for inspection during working hours, free of charge, at the head office of Drug Free Sport NZ and at any other places that the chief executive determines are appropriate; and
-- (b) must make copies of the material available for purchase at a reasonable price; and
-- (c) may make copies of the material available in any other way that the chief executive considers appropriate in the circumstances (for example, on an Internet website).
-
-(2) A failure to comply with this section does not invalidate the rules or the incorporation by reference of material in the rules.
-
-(3) In this section, **material** means—
-
-- (a) material incorporated by reference in the rules:
-- (b) any amendment to, or replacement of, that material that is incorporated in the rules or the material referred to in paragraph (a) with the amendments or replacement material incorporated:
-- (c) if the material referred to in paragraph (a) or (b) is not in an official New Zealand language, as well as the material itself, an accurate translation of the material in an official New Zealand language.
-
 <details><summary>Amendment history</summary>
 
-- Section 22 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 22(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 22(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 22(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 22(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390154"></a>
 
 #### 23 Review of rules
 
-(1) The board must review the rules from time to time for the purpose of ensuring that they comply with this Act.
+<details><summary>Amendment history</summary>
 
-(2) [Sections 16 to 22](#DLM390146) apply, with the necessary modifications, to the making of a new, amended, or revised rule.
+- Section 23: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390155"></a>
 
@@ -381,33 +384,47 @@ Material incorporated by reference in the rules that expires or is revoked or ce
 
 #### 26 Application of Standards Act 1988 not affected
 
-[Sections 16 to 25](#DLM390146) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390158"></a>
 
 ### Subpart 4 Miscellaneous matters concerning Drug Free Sport NZ
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
 <a id="DLM390159"></a>
 
 #### 27 Recognising needs and privacy of athletes
 
-In the performance of its functions and the exercise of its powers, Drug Free Sport NZ must, to the extent that there is not an inconsistency with the rules, develop appropriate procedures to—
+<details><summary>Amendment history</summary>
 
-- (a) reflect the needs of athletes who are under the age of 18 years; and
-- (b) reflect the culture, language, disabilities, and other special concerns of athletes; and
-- (c) protect athletes’ right to privacy.
+- Section 27: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390160"></a>
 
 #### 28 Sharing of evidence and information by Customs, police, and others
 
-A Police employee, a Customs officer, or any other person may provide evidence or information to Drug Free Sport NZ if that person believes that that evidence or information may assist Drug Free Sport NZ in complying with or implementing the rules.
-
 <details><summary>Amendment history</summary>
 
-- Section 28: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 28: repealed, on 1 July 2024, by [section 65](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819433) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390161"></a>
 
@@ -433,7 +450,7 @@ A Police employee, a Customs officer, or any other person may provide evidence o
 
 #### 30 Membership of Tribunal
 
-(1) The Tribunal consists of at least 5, but no more than 9, members.
+(1) The Tribunal consists of the number of members (which must be not less than 5) as may be required to ensure the efficient and expeditious exercise of the jurisdiction of the Tribunal.
 
 (2) Each member must be appointed by the Governor-General on the recommendation of the Minister made after consultation with the board of Sport and Recreation New Zealand.
 
@@ -443,6 +460,7 @@ A Police employee, a Customs officer, or any other person may provide evidence o
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1): replaced, on 1 July 2024, by [section 66](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793464) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Section 30(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -533,16 +551,29 @@ No member of the Tribunal is personally liable for any act done or omitted to be
 
 The functions of the Tribunal are to—
 
-- (a) do all things necessary to comply with and implement the rules; and
+- (a) do all things necessary to comply with and implement the anti-doping rules and integrity codes; and
+- (aa) determine disputes arising from the application of an integrity code; and
+- (ab) hear an appeal against a decision of a disciplinary panel under [subpart 4](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS789150) of Part 4 of the Integrity Sport and Recreation Act 2023; and
+- (ac) hear an appeal against a decision of a disciplinary body established by an organisation that has adopted an integrity code; and
 - (b) subject to any other enactment, determine sports-related disputes if—
   - (i) all parties to the dispute agree in writing to refer the dispute to the Tribunal; and
   - (ii) the Tribunal agrees, at its sole discretion, to hear and determine the dispute; and
 - (c) subject to any other enactment, hear an appeal against a decision of a national sporting organisation or the New Zealand Olympic Committee Incorporated if the constitution, rules, or regulations of that body specifically provide for an appeal to the Tribunal in relation to that matter; and
-- (d) consider any matter referred to it by the board of Sport and Recreation New Zealand; and
+- (d) consider any matter referred to it by the board of Sport and Recreation New Zealand or the Integrity Sport and Recreation Commission; and
 - (e) generally take all steps necessary or desirable to achieve the purposes of this Act; and
 - (f) exercise and perform any other functions, powers, and duties that—
   - (i) are conferred or imposed on the Tribunal by this or any other enactment; or
   - (ii) are conferred or imposed on the Tribunal by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(a): amended, on 1 July 2024, by [section 67(1)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793568) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Section 38(aa): inserted, on 1 July 2024, by [section 67(2)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793568) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Section 38(ab): inserted, on 1 July 2024, by [section 67(2)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793568) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Section 38(ac): inserted, on 1 July 2024, by [section 67(2)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793568) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Section 38(d): amended, on 1 July 2024, by [section 67(3)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793568) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390174"></a>
 
@@ -550,7 +581,13 @@ The functions of the Tribunal are to—
 
 (1) Except as provided in this Act, the Tribunal may determine its own practices and procedures for performing the Tribunal’s functions under [section 38(a) to (f)](#DLM390173).
 
-(2) However, in determining its own practices and procedures, the Tribunal must ensure that it complies with and implements the rules, to the extent that the rules are applicable.
+(2) However, in determining its own practices and procedures, the Tribunal must ensure that it complies with and implements the anti-doping rules, to the extent that the anti-doping rules are applicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): amended, on 1 July 2024, by [section 68](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS819434) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390175"></a>
 
@@ -562,7 +599,13 @@ The functions of the Tribunal are to—
 
 (3) The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-(4) Subject to subsections (1) to (3), the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+(4) Subject to subsections (1) to (3), the [Evidence Act 2006](69-evidence-act-2006.md#DLM393462) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(4): amended, on 1 July 2024, by [section 69](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS870861) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390176"></a>
 
@@ -700,63 +743,91 @@ All matters to which the [New Zealand Sports Drug Agency Act 1994](https://githu
 
 ### Transitional provisions for Drug Free Sport NZ
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
 <a id="DLM390187"></a>
 
 #### 49 Meaning of Agency
 
-In this Part, **Agency** means the New Zealand Sports Drug Agency established under the [New Zealand Sports Drug Agency Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md).
+<details><summary>Amendment history</summary>
+
+- Section 49: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390189"></a>
 
 #### 50 Tests, proceedings, matters, issues, or things before Agency
 
-Any test, proceeding, matter, issue, or thing before or with, or being considered or dealt with by, the Agency before 1 July 2007 must be dealt with by Drug Free Sport NZ under the [New Zealand Sports Drug Agency Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md), whether or not any action was taken in relation to the test, proceeding, matter, issue, or thing before 1 July 2007, as if this Act had not been enacted.
+<details><summary>Amendment history</summary>
+
+- Section 50: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390190"></a>
 
 #### 51 References to Agency
 
-From 30 June 2007, unless the context otherwise requires, every reference to the Agency in any contract or other instrument, document, or notice must be read as a reference to Drug Free Sport NZ.
+<details><summary>Amendment history</summary>
+
+- Section 51: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM390191"></a>
 
 #### 52 Preparation and making of rules before 1 July 2007
 
-(1) The Agency may, prior to 1 July 2007, prepare and make the rules in accordance with [sections 16 to 22](#DLM390146) as if those sections were in force.
+<details><summary>Amendment history</summary>
 
-(2) However, the rules must not take effect before 1 July 2007.
+- Section 52: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(3) Anything done by the Agency before the commencement of [sections 16 to 22](#DLM390146) is valid and effective if, had it been done after the commencement of those sections, it would have been done in accordance with those sections.
+</details>
 
-(4) This section does not limit [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+*\[Repealed\]*
 
 ### Temporary additional functions of Drug Free Sport NZ
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="DLM390193"></a>
 
 #### 53 Additional functions of Agency prior to 1 July 2007
 
-(1) From the day on which this section comes into force until 1 July 2007, the Agency’s functions are extended to include the following:
+<details><summary>Amendment history</summary>
 
-- (a) investigating potential violations of Articles 2.2, 2.4, 2.5, 2.6, 2.7, and 2.8 of the Code; and
-- (b) providing evidence of a potential violation of Articles 2.2, 2.4, 2.5, 2.6, 2.7, or 2.8 of the Code to a national sporting organisation or any anti-doping organisation if the Agency considers this to be the appropriate course of action in the circumstances.
+- Section 53: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) The Agency must perform its additional functions in accordance with the Code and the World Anti-Doping Agency’s International Standards, Models of Best Practice, and its other standards, requirements, and recommended practices.
+</details>
 
-(3) The functions set out in subsection (1) are in addition to the functions of the Agency set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/75-new-zealand-sports-drug-agency-act-1994.md) of the New Zealand Sports Drug Agency Act 1994.
+*\[Repealed\]*
 
 <a id="DLM390194"></a>
 
 #### 54 Use of information and evidence gathered under section 53(1)(a)
 
-(1) Information and evidence gathered by the Agency under [section 53(1)(a)](#DLM390193) may be used—
+<details><summary>Amendment history</summary>
 
-- (a) by the Agency before 1 July 2007 in order to prove a breach of the Code; or
-- (b) by Drug Free Sport NZ on or after 1 July 2007 in order to prove, pursuant to this Act and the rules, a breach of the Code.
+- Section 54: repealed, on 1 July 2024, by [section 70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS817209) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
-(2) However, subsection (1)(b) only applies if, had that information and evidence been gathered by Drug Free Sport NZ on or after 1 July 2007, it would have been gathered in accordance with the requirements of this Act and the rules.
+</details>
 
-(3) Subsection (1)(b) overrides [sections 48](#DLM390185) and [50](#DLM390189).
+*\[Repealed\]*
 
 ### Transitional provisions for Tribunal
 
@@ -875,16 +946,14 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): [sections 63–70](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS793463)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
