@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 July 2024
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 6th day of April 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -260,10 +260,16 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) (for a declaration whether, according to the law of New Zealand, a marriage or civil union is valid or a marriage or civil union has been validly dissolved) | 211.50 |
-| 2 | Filing an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) (for an order declaring a marriage or civil union to be void *ab initio*) | 211.50 |
-| 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 211.50 |
-| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for an order dissolving a marriage or civil union) | 211.50 |
+| 1 | Filing an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) (for a declaration whether, according to the law of New Zealand, a marriage or civil union is valid or a marriage or civil union has been validly dissolved) | 233 |
+| 2 | Filing an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) (for an order declaring a marriage or civil union to be void *ab initio*) | 233 |
+| 3 | Filing an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) (for an order declaring that the other party to a marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) | 233 |
+| 4 | Filing an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) (for an order dissolving a marriage or civil union) | 233 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table: amended, on 1 July 2024, by [regulation 4](../2024/101-family-courts-fees-amendment-regulations-2024.md#LMS961334) of the Family Courts Fees Amendment Regulations 2024 (SL 2024/101).
+
+</details>
 
 <a id="DLM4710712"></a>
 
@@ -281,8 +287,14 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (for a parenting order determining the time or times when specified persons have the role of providing day-to-day care for, or may have contact with, a child) | 220 |
-| 2 | Filing an application under [section 56(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) or (b) (for an order varying or discharging a parenting order or other order about the role of providing day-to-day care for, or about contact with, a child) | 220 |
+| 1 | Filing an application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (for a parenting order determining the time or times when specified persons have the role of providing day-to-day care for, or may have contact with, a child) | 242 |
+| 2 | Filing an application under [section 56(1)(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) or (b) (for an order varying or discharging a parenting order or other order about the role of providing day-to-day care for, or about contact with, a child) | 242 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table: amended, on 1 July 2024, by [regulation 5](../2024/101-family-courts-fees-amendment-regulations-2024.md#LMS961335) of the Family Courts Fees Amendment Regulations 2024 (SL 2024/101).
+
+</details>
 
 <a id="DLM4710714"></a>
 
@@ -300,31 +312,42 @@ Rules 421 to 423 of the [Family Courts Rules 2002](../2002/261-family-courts-rul
 |  |  |  |
 | --- | --- | --- |
 |  |  | **($)** |
-| 1 | Filing an application for an order or a declaration (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property) | 700 |
-| 2 | Filing at the same time 2 or more applications for orders or declarations (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property and an application for an order under section 27 granting a spouse or partner the right to occupy the family home for a certain period) | 700 |
-| 3 | Hearing of any application for each half-day, or part half-day | 906 |
+| 1 | Filing an application for an order or a declaration (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property) | 770 |
+| 2 | Filing at the same time 2 or more applications for orders or declarations (for example, an application for an order under [section 25(1)(a)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) determining the respective shares of each spouse or partner in relationship property and an application for an order under section 27 granting a spouse or partner the right to occupy the family home for a certain period) | 770 |
+| 3 | Hearing of any application for each half-day, or part half-day | 997 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 table: amended, on 1 July 2024, by [regulation 6(1)](../2024/101-family-courts-fees-amendment-regulations-2024.md#LMS961336) of the Family Courts Fees Amendment Regulations 2024 (SL 2024/101).
+- Schedule 3 table: amended, on 1 July 2024, by [regulation 6(2)](../2024/101-family-courts-fees-amendment-regulations-2024.md#LMS961336) of the Family Courts Fees Amendment Regulations 2024 (SL 2024/101).
+
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 April 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Family Courts Fees Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Family Courts Fees Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Family Courts Fees Amendment Regulations 2024](../2024/101-family-courts-fees-amendment-regulations-2024.md#LMS961328) (SL 2024/101)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
