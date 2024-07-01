@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2024-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 February 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 21 December 2004
 
@@ -4319,7 +4319,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Accident Compensation Corporation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Callaghan Innovation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Civil Aviation Authority of New Zealand |  |  |  |  | ✓ |
-| Earthquake Commission | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Education New Zealand |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |
@@ -4342,6 +4341,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Sport and Recreation New Zealand |  |  |  |  | ✓ |
 | Taumata Arowai–the Water Services Regulator |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |
+| Toka Tū Ake – Natural Hazards Commission | ✓ | ✓ | ✓ | ✓ | ✓ |
 | WorkSafe New Zealand |  |  |  |  | ✓ |
 
 <details><summary>Amendment history</summary>
@@ -4352,6 +4352,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 Careers New Zealand: repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 1 District Health Boards: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 1 Earthquake Commission: repealed, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -4372,6 +4373,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Schedule 1 Part 1 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399) of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
+- Schedule 1 Part 1 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule 1 Part 1 Transit New Zealand: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 1 WorkSafe New Zealand: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -4430,7 +4432,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Climate Change Commission |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |
 | Criminal Cases Review Commission |  |  |  |  |  |
-| Drug Free Sport New Zealand |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |
 | Electricity Authority |  |  |  |  | ✓ |
 | External Reporting Board |  |  |  |  |  |
@@ -4438,6 +4439,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Health and Disability Commissioner |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |
+| Integrity Sport and Recreation Commission |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
 | Mental Health and Wellbeing Commission |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |
@@ -4453,13 +4455,14 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 3 Children’s Commissioner: repealed, on 1 July 2023, by [section 41](../2022/44-children-and-young-peoples-commission-act-2022.md#LMS733241) of the Children and Young People's Commission Act 2022 (2022 No 44).
 - Schedule 1 Part 3 Climate Change Commission: inserted, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 1 Part 3 Criminal Cases Review Commission: inserted, on 3 April 2020, by [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680) of the Criminal Cases Review Commission Act 2019 (2019 No 66).
-- Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Drug Free Sport New Zealand: repealed, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 3 Electricity Authority: amended, on 1 July 2014, by [section 71](../2013/51-crown-entities-amendment-act-2013.md#DLM5327161) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Schedule 1 Part 3 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 3 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 1 Part 3 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 1 Part 3 New Zealand Productivity Commission: repealed, on 29 February 2024, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) of the New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1).
 - Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
@@ -5291,7 +5294,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md)
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154)
+
 Education and Training Amendment Act 2023 (2023 No 45): [section 41](../2023/45-education-and-training-amendment-act-2023.md#LMS823973)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 10](../2022/75-statutes-amendment-act-2022.md#LMS600079)
 
