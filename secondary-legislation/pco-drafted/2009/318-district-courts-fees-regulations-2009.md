@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2024
 
 Anand Satyanand, Governor-General
 
@@ -441,117 +441,157 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
-| *Documents initiating proceedings* |  | 1 | Filing an initiating document (as defined in [regulation 3A](#DLM5455661)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 200 |
-|  | 2 |  | Filing a claim, an objection, an application, or other proceedings under [section 21](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948 |  | 50 |
+| *Documents initiating proceedings* |  | 1 | Filing an initiating document (as defined in [regulation 3A](#DLM5455661)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 260 |
+|  | 2 |  | Filing a claim, an objection, an application, or other proceedings under [section 21](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948 |  | 65 |
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 3 | Filing an interlocutory application (including an application for summary judgment and a review of a Registrar's decision unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 19A and 19B),— |  |  |
 |  |  |  | - (a) in the case of an application made under [DCR 5.44](../2014/179-district-courts-rules-2014.md#DLM4874248) |  | no fee |
 |  |  |  | - (b) in the case of an application to vary, discharge, or suspend an attachment order made under [section 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
 |  |  |  | - (ba) in the case of an application under [rule 16](../2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500331) (review of Registrar's decision on application to register Australian judgment) of the Trans-Tasman Proceedings Regulations and Rules 2013 |  | no fee |
-|  |  |  | - (c) in any other case |  | 250 |
-|  |  | 4 | Filing an application under [DCR 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
+|  |  |  | - (c) in any other case |  | 325 |
+|  |  | 4 | Filing an application under [DCR 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 234 |
 |  |  |  |  |  |  |
 | *Statements of defence and other documents in response* |  | 5 | Filing— |  |  |
-|  |  |  | - (a) a statement of defence |  | 75 |
-|  |  |  | - (b) an amended statement of defence |  | 75 |
-|  |  |  | - (c) an amended statement of claim |  | 75 |
+|  |  |  | - (a) a statement of defence |  | 98 |
+|  |  |  | - (b) an amended statement of defence |  | 98 |
+|  |  |  | - (c) an amended statement of claim |  | 98 |
 |  |  |  | - (d) *\[Revoked\]* |  |  |
-|  |  |  | - (e) an appearance |  | 75 |
-|  |  | 6 | Filing a counterclaim (which may include in the same document, for no additional fee, a statement of defence) |  | 200 |
-|  |  | 7 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment |  | 90 |
+|  |  |  | - (e) an appearance |  | 98 |
+|  |  | 6 | Filing a counterclaim (which may include in the same document, for no additional fee, a statement of defence) |  | 260 |
+|  |  | 7 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment |  | 117 |
 |  |  |  |  |  |  |
 | *Other filing fees* |  | 8 | *\[Revoked\]* |  |  |
 |  | 9 |  | Filing an application for— |  |  |
-|  |  |  | - (a) default judgment (the fee for this item also covers sealing of the judgment) |  | 90 |
-|  |  |  | - (b) judgment as admission of facts (the fee for this item also covers sealing of the judgment) |  | 90 |
-|  |  |  | - (c) judgment for costs following a discontinuance of a statement of claim or counterclaim (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (a) default judgment (the fee for this item also covers sealing of the judgment) |  | 117 |
+|  |  |  | - (b) judgment as admission of facts (the fee for this item also covers sealing of the judgment) |  | 117 |
+|  |  |  | - (c) judgment for costs following a discontinuance of a statement of claim or counterclaim (the fee for this item also covers sealing of the judgment) |  | 117 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 10 | For scheduling the hearing date for an application or a proceeding,— |  |  |
 |  |  |  | - (a) in the case of an interlocutory application |  | no fee |
 |  |  |  | - (b) in the case of an appeal to the District Court |  | no fee |
 |  |  |  | - (c) in the case of a limited licence application under [section 103](../../../act/public/1998/110-land-transport-act-1998.md#DLM435075) of the Land Transport Act 1998 |  | no fee |
-|  |  |  | - (d) in any other case |  | 900 |
-|  |  | 10A | Judicial settlement conference |  | 900 |
+|  |  |  | - (d) in any other case |  | 1,170 |
+|  |  | 10A | Judicial settlement conference |  | 1,158 |
 |  |  |  |  |  |  |
-| *Hearings (see regulation 4A)* |  | 11 | Hearing fee for each half-day or part of a half-day after the first half-day |  | 900 |
+| *Hearings (see regulation 4A)* |  | 11 | Hearing fee for each half-day or part of a half-day after the first half-day |  | 1,170 |
 |  |  |  |  |  |  |
-| *Attendance before Registrar* |  | 12 | Attendance before a Registrar in an inquiry or a reference |  | 400 |
-|  | 13 |  | Examination of witnesses by Registrar under an order of the court |  | 400 |
+| *Attendance before Registrar* |  | 12 | Attendance before a Registrar in an inquiry or a reference |  | 520 |
+|  | 13 |  | Examination of witnesses by Registrar under an order of the court |  | 520 |
 |  |  |  |  |  |  |
-| *Enforcing judgments* |  | 13A | Filing a judgment or an order for the payment of money under [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 30 |
-|  | 13B |  | Filing a financial statement under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 65 |
-|  | 13C |  | Filing an application for a financial assessment under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 80 |
-|  | 13D |  | Filing an application for a financial assessment hearing under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 130 |
-|  | 13E |  | Requesting service by an authorised process server of a summons to attend a financial assessment hearing issued under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
-|  | 13F |  | Filing an application for an attachment order under [section 84G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
-|  | 13G |  | Filing an application for an order for contempt of enforcement proceedings under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 200 |
-|  | 13H |  | Requesting service by an authorised process server of a copy of an application and notification of the time and place for the hearing of that application that is required to be served under [section 84OA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 50 |
-|  | 13I |  | Filing an application for 1 of the following, or more than 1 if applied for at the same time and in respect of the same execution address:<br>- (a) a warrant to seize property:<br>- (b) a warrant for recovery of chattels:<br>- (c) a warrant for recovery of land (including filing a possession order under [section 106](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95929) of the Residential Tenancies Act 1986) |  | 200 |
+| *Enforcing judgments* |  | 13A | Filing a judgment or an order for the payment of money under [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 39 |
+|  | 13B |  | Filing a financial statement under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 84 |
+|  | 13C |  | Filing an application for a financial assessment under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 103 |
+|  | 13D |  | Filing an application for a financial assessment hearing under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 168 |
+|  | 13E |  | Requesting service by an authorised process server of a summons to attend a financial assessment hearing issued under [section 84E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 65 |
+|  | 13F |  | Filing an application for an attachment order under [section 84G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 65 |
+|  | 13G |  | Filing an application for an order for contempt of enforcement proceedings under [section 84O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 258 |
+|  | 13H |  | Requesting service by an authorised process server of a copy of an application and notification of the time and place for the hearing of that application that is required to be served under [section 84OA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | 65 |
+|  | 13I |  | Filing an application for 1 of the following, or more than 1 if applied for at the same time and in respect of the same execution address:<br>- (a) a warrant to seize property:<br>- (b) a warrant for recovery of chattels:<br>- (c) a warrant for recovery of land (including filing a possession order under [section 106](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95929) of the Residential Tenancies Act 1986) |  | 258 |
 |  | 13J |  | Obtaining a warrant to seize property for the value of chattels under [section 104(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
-|  | 14 |  | Filing an application under [DCR 19.3](../2014/179-district-courts-rules-2014.md#DLM6129743) for an order that any party be examined, for each party |  | 180 |
-|  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 250 |
-|  |  | 16 | Filing an affidavit in support of garnishee summons |  | 250 |
-|  |  | 16A | Filing a new address for service where service is by an authorised process server, or where execution of a warrant pursuant to [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is by a bailiff or constable (provided that a maximum of 1 fee only may be added to the judgment debt) |  | 50 |
+|  | 14 |  | Filing an application under [DCR 19.3](../2014/179-district-courts-rules-2014.md#DLM6129743) for an order that any party be examined, for each party |  | 234 |
+|  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 325 |
+|  |  | 16 | Filing an affidavit in support of garnishee summons |  | 325 |
+|  |  | 16A | Filing a new address for service where service is by an authorised process server, or where execution of a warrant pursuant to [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 is by a bailiff or constable (provided that a maximum of 1 fee only may be added to the judgment debt) |  | 65 |
 |  |  | 17 | For expenses of execution of any warrant of committal or writ of arrest<br>**Note:** For the purposes of this item, **actual expenses** means the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  | actual expenses |
 |  |  | 18 | For storage, cartage, and removal of goods, advertising goods for sale, or auctioning or otherwise disposing of goods |  | actual and reasonable disbursements |
 |  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814356) |  | fees, allowances, and expenses |
 |  |  |  |  |  |  |
-| *Applications under Trans-Tasman Proceedings Act 2010* |  | 19A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 100 |
-|  | 19B |  | Filing either of the following applications: |  | 250 |
+| *Applications under Trans-Tasman Proceedings Act 2010* |  | 19A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 130 |
+|  | 19B |  | Filing either of the following applications: |  | 325 |
 |  |  |  | - (a) an application to set aside registration of an Australian judgment (under [section 61](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576397) of the Trans-Tasman Proceedings Act 2010): |  |  |
 |  |  |  | - (b) an application for a stay of enforcement of a registered Australian judgment (under [section 65](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576401) of the Trans-Tasman Proceedings Act 2010) |  |  |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 20 | Sealing the original copy of any document |  | 50 |
-|  | 21 |  | Issuing a certificate of judgment or order |  | 50 |
+| *Administra- tive fees* |  | 20 | Sealing the original copy of any document |  | 65 |
+|  | 21 |  | Issuing a certificate of judgment or order |  | 65 |
 |  | 22 |  | Copying any document (other than a document specified in item 23)— |  |  |
 |  |  |  | - (a) for the first copy of any part or parts of the court file or any document relating to the proceeding that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply,— |  |  |
-|  |  |  |  | - (i) for each black and white page | 0.20 |
-|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (i) for each black and white page | 0.30 |
+|  |  |  |  | - (ii) for each colour page | 0.50 |
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 |  |  | 23 | Copying a judgment or order,— |  |  |
 |  |  |  | - (a) for the first copy provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 3 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 4 |
 |  |  |  |  |  |  |
 | *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court ([DCR 3.3](../2014/179-district-courts-rules-2014.md#DLM4891493))— |  |  |
-|  |  |  | - (a) for the first name or case searched |  | 30 |
-|  |  |  | - (b) for each additional name or case searched |  | 5 |
+|  |  |  | - (a) for the first name or case searched |  | 39 |
+|  |  |  | - (b) for each additional name or case searched |  | 7 |
 |  |  | 25 | Requesting access to a document under [DCR 3.5(4)](../2014/179-district-courts-rules-2014.md#DLM4891495), or applying under [DCR 3.9](../2014/179-district-courts-rules-2014.md#DLM4891501) for permission to access documents, a court file, or the formal court record,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 24 in respect of the document, court file, or formal court record |  | no fee |
-|  |  |  | - (b) in any other case |  | 30 |
+|  |  |  | - (b) in any other case |  | 39 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 item 1: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 2: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 3: amended, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule 1 item 3(a): amended, on 1 July 2014, by [regulation 9(1)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 3(ba): inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 3(c): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 4: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 4: amended, on 1 July 2014, by [regulation 9(2)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 5(a): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 5(b): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 5(c): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 5(d): revoked, on 1 July 2014, by [regulation 9(3)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 5(e): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 6: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 7: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 8: revoked, on 1 July 2014, by [regulation 9(4)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 9: replaced, on 1 July 2014, by [regulation 10](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113723) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 9(a): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 9(b): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 9(c): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 10(b): replaced, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule 1 item 10(c): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule 1 item 10(d): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule 1 item 10(d): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 10A: inserted, on 1 July 2014, by [regulation 10](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113723) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 10A: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 11: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 12: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 13: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13A: inserted, on 14 April 2014, by [regulation 11(1)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13A: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13B: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13B: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13C: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13C: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13D: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13D: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13E: inserted, on 14 April 2014, by [regulation 11(2)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13E: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13F: inserted, on 14 April 2014, by [regulation 11(3)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13F: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13G: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13G: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13H: inserted, on 14 April 2014, by [regulation 11(4)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13H: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13I: inserted, on 14 April 2014, by [regulation 11(5)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 13I: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 13J: inserted, on 14 April 2014, by [regulation 11(6)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 14: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 14: amended, on 1 July 2014, by [regulation 9(5)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 15: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 16: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 16A: inserted, on 14 April 2014, by [regulation 11(7)](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201001) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
+- Schedule 1 item 16A: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 19: amended, on 1 May 2023, by [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378) of the Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18).
 - Schedule 1 item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule 1 item 19A: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
-- Schedule 1 item 23(b): amended, on 1 August 2014, by [regulation 4](../2014/221-district-courts-fees-amendment-regulations-no-2-2014.md#DLM6150913) of the District Courts Fees Amendment Regulations (No 2) 2014 (LI 2014/221).
+- Schedule 1 item 19B: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 20: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 21: amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 22(b)(i): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 22(b)(ii): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 23(b): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 24: amended, on 1 July 2014, by [regulation 9(6)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 24(a): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
+- Schedule 1 item 24(b): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 - Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(a)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Schedule 1 item 25: amended, on 1 July 2014, by [regulation 9(7)(b)](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113753) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
+- Schedule 1 item 25(b): amended, on 1 July 2024, by [regulation 4](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961575) of the District Courts Fees Amendment Regulations 2024 (SL 2024/93).
 
 </details>
 
@@ -598,6 +638,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[District Courts Fees Amendment Regulations 2024](../2024/93-district-courts-fees-amendment-regulations-2024.md#LMS961569) (SL 2024/93)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
