@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 6 August 2020
 
@@ -2765,6 +2765,8 @@ Public Service Commission
 
 Serious Fraud Office
 
+Social Investment Agency
+
 Statistics New Zealand
 
 The Treasury
@@ -2772,6 +2774,7 @@ The Treasury
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 1 Ministry for Regulation: inserted, on 1 March 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/5-public-service-ministry-for-regulation-order-2024.md#LMS936799) of the Public Service (Ministry for Regulation) Order 2024 (SL 2024/5).
+- Schedule 2 Part 1 Social Investment Agency: inserted, on 1 July 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 - Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691610) of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
 
 </details>
@@ -2786,19 +2789,21 @@ The Treasury
 | --- | --- | --- | --- |
 | Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office | ✓ |  |
 | Cancer Control Agency | Ministry of Health |  |  |
+| Charter School Agency | Ministry of Education |  | ✓ |
 | Ministry for Disabled People | Ministry of Social Development |  |  |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |  |  |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |  |  |
-| Social Wellbeing Agency | Public Service Commission |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 2 Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/32).
+- Schedule 2 Part 2 Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md#LMS961238) of the Public Service (Charter School Agency) Order 2024 (SL 2024/71).
 - Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683290) of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
 - Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474753) of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
+- Schedule 2 Part 2 Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958932) of the Public Service (Social Investment Agency) Order 2024 (SL 2024/73).
 
 </details>
 
@@ -4127,6 +4132,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Social Investment Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/73-public-service-social-investment-agency-order-2024.md#LMS958926) (SL 2024/73)
+
+[Public Service (Charter School Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md#LMS961231) (SL 2024/71)
 
 [Public Service (Spatial Planning Board Disestablishment) Order 2024](../../../secondary-legislation/pco-drafted/2024/62-public-service-spatial-planning-board-disestablishment-order-2024.md#LMS951527) (SL 2024/62)
 
