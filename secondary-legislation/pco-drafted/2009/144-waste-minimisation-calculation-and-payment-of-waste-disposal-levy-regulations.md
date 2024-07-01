@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/144/en/2021-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/144/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2021
+**Version as at:** 1 July 2024
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 18th day of May 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry for the Environment.
+These regulations are administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 Pursuant to [sections 41](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154618) and [86](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154679) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with those sections, makes the following regulations.
 
@@ -88,6 +88,8 @@ These regulations come into force on 1 July 2009.
 - (b) does not decompose or undergo any change in its chemical properties; and
 - (c) does not alter the chemical properties of any other material
 
+**kerbside**, in relation to a waste service or collection, means a service or collection that uses kerbside receptacles, including (but not limited to) wheeled bins, crates, and bags, even if the receptacles are not collected directly from the kerbside
+
 **levy collector**, in relation to a disposal facility, means—
 
 - (a) a person appointed in accordance with [section 40(1)(a)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154616) of the Act to collect the levy from the operator of the facility; or
@@ -100,6 +102,8 @@ These regulations come into force on 1 July 2009.
 **net tonnage**, in relation to a disposal facility, means the amount calculated under [regulation 16](#DLM2055634)
 
 **operator** means the person in control of a disposal facility
+
+**residential premises** has the meaning given in [section 2](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986
 
 **waste**—
 
@@ -117,8 +121,10 @@ These regulations come into force on 1 July 2009.
 - Regulation 3(1) **household waste**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
 - Regulation 3(1) **industrial monofill facility**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
 - Regulation 3(1) **inert waste material**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **kerbside**: inserted, on 1 July 2024, by [regulation 4](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904954) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
 - Regulation 3(1) **managed or controlled fill disposal facility: classes 3 and 4**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
 - Regulation 3(1) **municipal disposal facility: class 1**: inserted, on 13 May 2021, by [regulation 4(1)](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474578) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3(1) **residential premises**: inserted, on 1 July 2024, by [regulation 4](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904954) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
 
 </details>
 
@@ -187,11 +193,20 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 **industrial monofill facility** means a facility that accepts for disposal waste that—
 
 - (a) discharges or could discharge contaminants or emissions; and
-- (b) is generated from a single industrial process (for example, steel or aluminium making, or pulp and paper making) carried out in 1 or more locations.
+- (b) is generated from a single industrial process (for example, steel or aluminium making, or pulp and paper making) carried out in 1 or more locations
+
+**resource recovery facility**—
+
+- (a) means a facility that—
+  - (i) collects, sorts, or processes material, or extracts materials or energy from material (or carries out any combination of those activities), for the purpose of recovering components for recycling or reuse; and
+  - (ii) is not a disposal facility; and
+  - (iii) does not incinerate waste (with or without energy recovery); and
+- (b) includes a facility that is focused on a single waste stream, for example, a construction and demolition resource recovery facility, or a large-scale composting operations and materials recovery facility.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3B: inserted, on 13 May 2021, by [regulation 5](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474591) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Regulation 3B(3) **resource recovery facility**: inserted, on 1 July 2024, by [regulation 5](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904957) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
 
 </details>
 
@@ -920,6 +935,25 @@ The operator of a disposal facility must pay the levy to the levy collector by�
 
 Records required by these regulations must be retained for at least 7 years after payment of the levy to which the records relate.
 
+<a id="LMS973288"></a>
+
+#### 37A Operators must keep records and report on waste in activity categories
+
+(1) An operator must—
+
+- (a) keep records of all waste or diverted material that enters the facility in each activity category as set out in [Schedule 3](#LMS973293); and
+- (b) provide reports to the Secretary on the basis of the tonnage of waste or diverted material that enters the facility in each activity category as set out in [Schedule 3](#LMS973293).
+
+(2) The records must classify all waste or diverted material that enters the facility into the most appropriate activity category as set out in [Schedule 3](#LMS973293).
+
+(3) Reporting under this regulation is due as frequently and on the same dates as returns provided for the relevant site under [regulation 6](#DLM2055650).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37A: inserted, on 1 July 2024, by [regulation 6](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904959) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
+
+</details>
+
 ### Secretary pays levy money to territorial authorities
 
 <a id="DLM2055774"></a>
@@ -1139,12 +1173,22 @@ An operator of a managed or controlled fill disposal facility: classes 3 and 4 m
 
 [r 14(4)](#DLM2055654)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 1 July 2024, by [regulation 7](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904960) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
+
+</details>
+
 | **Type of waste or diverted material** | **Description of waste or diverted material** | **Conversion factor** |
 | --- | --- | --- |
-| Waste or material in rubbish bags or carried in cars | Small loads (0.5 cubic metres or less) of uncompacted general waste or material, including bags of domestic and commercial refuse<br>*or*<br>Waste, or material, for diversion that is similar in density to loose and uncompacted recyclable containers, such as cans and plastic bottles | 0.130 tonnes (130 kg)/cubic metre |
-| Uncompacted general waste or material | Larger loads (more than 0.5 cubic metres) of uncompacted waste or material from residential, commercial, industrial, construction and demolition (excluding cleanfill), and landscaping activities<br>*or*<br>Waste, or material, for diversion that is similar in density to timber or uncompacted cardboard and paper | 0.200 tonnes (200 kg)/cubic metre |
-| Compacted waste or material | Waste or material carried in a compacted state (including in kerbside collection compactors, stationary compactors, and front-end loaders) and compacted bulk waste or material from transfer stations<br>*or*<br>Waste, or material, for diversion that is similar in density to whole glass bottles and loose light-gauge scrap metal | 0.320 tonnes (320 kg)/cubic metre |
-| High-density waste or material | Waste or material composed of materials with a specific gravity greater than 1.0 (for example, concrete and masonry rubble, clay, soil, slags, sludges (including biosolids), ash, foundry sand, pomace (fruit pulp), and abattoir waste)<br>*or*<br>Waste, or material, for diversion that is similar in density to crushed glass | 1.500 tonnes (1 500 kg)/cubic metre |
+| Mixed general material—loose | Small loads (0.5 cubic metres or less) of uncompacted general waste or material, including bags of domestic and commercial refuse or waste<br>*or*<br>Material for diversion that is similar in density to loose and uncompacted material, such as recyclable containers, cans, and plastic bottles. Includes loads received from a residential customer that is mainly household waste but includes some garden material | 0.13 tonnes (130 kg)/cubic metre |
+| Uncompacted garden material | Grass, leaves, foliage, branches, and other general bulky green waste. Does not include soil or logs, or mulched materials. Material is delivered loose and not from a collection service or otherwise compacted | 0.15 tonnes (150 kg)/cubic metre |
+| Mixed general material—bulk, uncompacted | Larger loads (more than 0.5 cubic metres) of any uncompacted waste<br>*or*<br>Material for diversion from residential, commercial, and industrial sources<br>Includes loads of construction and demolition waste of building products and materials that is dominated by packaging or light-weight insulation | 0.20 tonnes (200 kg)/cubic metre |
+| Compacted putrescible material | Compacted or mulched grass, leaves, foliage, branches, and food waste included in a food and garden waste collection. Does not include soil or logs. For example, materials collected through a kerbside service in a compactor vehicle | 0.26 tonnes (260 kg)/cubic metre |
+| Mixed general material—compacted | Waste or material for diversion carried in a compacted state (including in kerbside collection compactors, stationary compactors, and mechanical handling if this includes compaction) and compacted bulk waste<br>*or*<br>Material from refuse transfer stations in a compacted state<br>*or*<br>Waste or material for diversion that is similar in density to compacted waste, such as whole glass bottles and loose light-gauge scrap metal | 0.32 tonnes (320 kg)/cubic metre |
+| Mixed construction and demolition material | Mixed loads of construction and demolition waste. Includes a mixture of timber, glass, metals, plastics, plasterboard, or fibre cement products, fibreglass or insulation materials, masonry, bricks and small (incidental) amounts of concrete, soil, or rock. If the load is predominantly concrete, soil, or rock, this should be categorised under “Soil, sludges, and similar excavated material” or “Concrete, rock, or other high-density materials”<br>Not applicable to loads of construction and demolition material that are dominated by lighter materials such as insulation, packaging, or plastics (“Mixed general material—bulk, uncompacted” applies) | 1.20 tonnes (1,200 kg)/cubic metre |
+| Soil, sludges, and similar excavated material | Material predominantly made up of soil and excavated material including sand, silt, clay, and topsoil. May include stumps or logs and asphalt<br>Materials predominantly made up of slags, sludges (including biosolids), ash, foundry sand, pomace (fruit pulp), and abattoir waste | 1.50 tonnes (1,500 kg)/cubic metre |
+| Concrete, rock, or other high-density materials | Waste or material composed of high-density materials and predominantly made up of concrete, rock, and rubble | 2.00 tonnes (2,000 kg)/cubic metre |
 
 <a id="LMS491295"></a>
 
@@ -1154,38 +1198,66 @@ An operator of a managed or controlled fill disposal facility: classes 3 and 4 m
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 13 May 2021, by [regulation 13](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474603) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 (LI 2021/68).
+- Schedule 2: replaced, on 1 July 2024, by [section 14](../../../act/public/2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964877) of the Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21).
 
 </details>
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| **Prescribed disposal facility** | **Levy rate for period of 1 July 2021 to 30 June 2022 ($ per tonne)** | **Levy rate for period of 1 July 2022 to 30 June 2023 ($ per tonne)** | **Levy rate for period of 1 July 2023 to 30 June 2024 ($ per tonne)** | **Levy rate on and from 1 July 2024 ($ per tonne)** |
-| Construction and demolition fill disposal facility: class 2 |  | 20 | 20 | 30 |
-| Managed or controlled fill disposal facility: classes 3 and 4 |  |  | 10 | 10 |
-| Municipal disposal facility: class 1 | 20 | 30 | 50 | 60 |
+| **Prescribed disposal facility** | **Levy rate for period 1 July 2024 to 30 June 2025 ($ per tonne)** | **Levy rate for period 1 July 2025 to 30 June 2026 ($ per tonne)** | **Levy rate for period 1 July 2026 to 30 June 2027 ($ per tonne)** | **Levy rate on and from 1 July 2027 ($ per tonne)** |
+| Construction and demolition fill disposal facility: class 2 | 30 | 35 | 40 | 45 |
+| Managed or controlled fill disposal facility: classes 3 and 4 | 10 | 15 | 15 | 20 |
+| Municipal disposal facility: class 1 | 60 | 65 | 70 | 75 |
+
+<a id="LMS973293"></a>
+
+## Schedule 3 Activity categories
+
+[r 37A](#LMS973288)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 July 2024, by [regulation 8](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904961) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023 (SL 2023/261).
+
+</details>
+
+| **Activity category** | **Description** |
+| --- | --- |
+| Construction and demolition | Waste derived from the construction or demolition of buildings, structures, and infrastructure. This includes residential, industrial, and commercial structures, pipelines (above-ground and underground assets), roading, land development (including site clearance for building or subdivision construction), and regular slips or other debris not associated with a major natural hazard |
+| Mixed industrial, commercial, and institutional | General waste from activities wholly or mainly for the purposes of a trade, business, or industry, or for the purposes of sport, recreation, education, healthcare, or agriculture, and not including residential premises. This includes retail and light manufacturing or industrial activities |
+| Heavy industrial | General waste primarily derived from heavy industrial or manufacturing activities, in dedicated loads generated by the primary activity of an industry. This includes, but is not limited to, tanneries, canning factories, dairy factories, timber or pulp mills, incineration activities, fisheries, and horticulture processing |
+| Residential drop-off | Waste generated by residential premises that is dropped off to a facility and that is not entirely from construction, renovation, or demolition of the premises. Residential waste is composed of wastes from normal household activities and originating from residential premises or workplace activities that result in domestic-type waste (for example, lunch rooms, cafeterias). This does not include waste produced in the process of commercial or industrial undertakings. Loads of waste entirely from construction or demolition activities should be categorised as “Construction and demolition” |
+| Residential kerbside collections | Waste generated by residential activity that is collected at kerbside and that is composed of wastes from normal household activities and originating from residential premises or workplace activities that result in domestic-type waste (for example, lunch rooms, cafeterias). This does not include waste produced in the process of commercial or industrial undertakings |
+| Unusual activity | This category should be used as an exception to capture waste that does not fit into any of the other categories and that is from a distinct activity that occurs irregularly and significantly affects the overall composition of the waste stream<br>This includes, but is not limited to, animal disposal, waste generated by natural hazards that occur irregularly, and the clearing out of sludge from stormwater detention ponds or private lagoons used as wastewater treatment (but not sludge from industrial wastewater treatment plants) |
+| Transfer station—mixed activities | Waste or diverted material that enters the facility from a transfer station. This includes loads from a transfer station to another transfer station, and loads from a transfer station to a landfill. Waste or diverted material that enters a transfer station must be recorded under the relevant activity category associated with the activity that generated that waste |
 
 <br>Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 May 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Waste Minimisation (Waste Disposal Levy) Amendment Act 2024 (2024 No 21): [Part 2](../../../act/public/2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md#LMS964878)
+
+[Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2023](../2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS904944) (SL 2023/261)
 
 [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021](../2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md#LMS474555) (LI 2021/68)
 
