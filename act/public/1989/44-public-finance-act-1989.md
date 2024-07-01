@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2023-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 26 July 1989
 
@@ -4095,7 +4095,7 @@ Section 45DA is repealed at the close of 30 June 2021
 
 **10% limit** has the meaning set out in [section 45S](#DLM4576386)
 
-**Crown** means Her Majesty the Queen in right of New Zealand
+**Crown** means the Sovereign in right of New Zealand
 
 **excess securities** means those shares or voting securities in which a person has a relevant interest in excess of the 10% limit
 
@@ -4118,6 +4118,7 @@ Section 45DA is repealed at the close of 30 June 2021
 <details><summary>Amendment history</summary>
 
 - Section 45P: inserted, on 30 June 2012, by [section 9](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538222) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 45P(2) **Crown**: editorial change made by the PCO, on 7 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 45P(2) **relevant interest**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 45P(2) **security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -5876,7 +5877,7 @@ and may from time to time sell or convert into money any such securities.
 
 (1) Subject to subsection (2) and any other provision of any Act, where a local authority, or other organisation (other than a department, an Office of Parliament, a Crown entity, a Schedule 4 organisation, or a Schedule 4A company) that is specifically empowered to do so by any Act, or any person on behalf thereof, prosecutes a person in a court of law in respect of an offence and the prosecution results in the imposition of a fine, the amount of the fine recovered shall be paid to the local authority or other organisation.
 
-(2) There shall be deducted from every amount payable to a local authority or other organisation under subsection (1) a sum equal to 10% thereof, and this sum shall be credited to the Crown Bank Account or a Departmental Bank Account:
+(2) There shall be deducted from every amount payable to a local authority or other organisation under subsection (1) a sum equal to 14% thereof, and this sum shall be credited to the Crown Bank Account or a Departmental Bank Account:
 
 provided that, where any money awarded by a court in respect of any loss or damage is recovered as a fine, no deduction under this subsection shall be made in respect of that money.
 
@@ -5886,6 +5887,7 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 - Section 73(1): amended, on 18 July 2013, by [section 42](../2013/50-public-finance-amendment-act-2013.md#DLM5326317) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 73(1): amended, on 25 January 2005, by [section 21](../2004/113-public-finance-amendment-act-2004.md#DLM328845) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 73(2): amended, on 1 July 2024, by [section 4](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964274) of the Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024 (2024 No 20).
 - Section 73(2): amended, on 21 December 1992, by [section 37(2)](../1992/142-public-finance-amendment-act-1992.md#DLM289843) of the Public Finance Amendment Act 1992 (1992 No 142).
 
 </details>
@@ -6513,6 +6515,55 @@ This Part is repealed 4 years after the commencement date.
 
 </details>
 
+<a id="LMS975268"></a>
+
+## Part 4 Provision relating to Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 1 July 2024, by [section 5(a)](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964276) of the Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024 (2024 No 20).
+
+</details>
+
+<a id="LMS975267"></a>
+
+#### 11 Application of amendment about deductions from fines
+
+**Amendment applies only for fines imposed on or after 1 July 2024**
+
+(1) The amendment applies only to an amount of a fine recovered—
+
+- (a) on or after 1 July 2024; and
+- (b) in respect of a fine imposed on or after 1 July 2024.
+
+**Old section continues to apply for fines imposed before 1 July 2024**
+
+(2) The old section continues to apply to an amount of a fine recovered—
+
+- (a) on or after 1 July 2024; and
+- (b) in respect of a fine imposed before 1 July 2024.
+
+**Definitions**
+
+(3) In this clause,—
+
+**amendment** means the amendment made to [section 73(2)](#DLM163137) on 1 July 2024 by the amendment Act
+
+**amendment Act** means the [Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964266)
+
+**amount of a fine** includes, without limitation, an instalment—
+
+- (a) of the fine; and
+- (b) paid under a court order, or an arrangement, allowing payment to be made by instalments
+
+**old section** means [section 73(2)](#DLM163137) as in force immediately before the amendment was made on 1 July 2024 by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 July 2024, by [section 5(a)](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964276) of the Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024 (2024 No 20).
+
+</details>
+
 <a id="DLM163540"></a>
 
 ## Schedule 2 Enactments repealed
@@ -6821,6 +6872,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Finance (Fines Collection Costs—Budget Measures) Amendment Act 2024](../2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md#LMS964266) (2024 No 20)
 
 [Public Finance (Schedule 4A) Amendment Order 2023](../../../secondary-legislation/pco-drafted/2023/153-public-finance-schedule-4a-amendment-order-2023.md#LMS848956) (SL 2023/153)
 
