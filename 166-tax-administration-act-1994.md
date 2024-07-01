@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 20 December 1994
 
@@ -8565,6 +8565,47 @@ unadjusted business net × year days ÷ income year days.
 
 </details>
 
+<a id="LMS976676"></a>
+
+#### 41C Application for refund of FamilyBoost tax credit
+
+(1) This section applies to a person who is entitled to apply for a refund of a FamilyBoost tax credit for a quarter under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007.
+
+(2) The person may apply for a refund of the amount of the FamilyBoost tax credit for the quarter calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+
+(3) A person applying for a refund must complete an application—
+
+- (a) in the manner specified by the Commissioner; and
+- (b) accompanied by the information required by the Commissioner.
+
+(4) A refund paid under this section must be paid as if it were tax paid in excess.
+
+(5) If an incorrect amount is paid for a refund under this section, the refund must be treated as if it were correctly calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) and the Commissioner must not take any corrective action unless—
+
+- (a) the amount of the refund is a significant overpayment or significant underpayment of the correct amount as calculated under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046); or
+- (b) the refund has been paid as a result of the person knowingly providing altered, false, incomplete, or misleading information.
+
+(6) For the purposes of subsection (5),—
+
+- (a) the Commissioner may determine the thresholds for what is a significant overpayment or a significant underpayment of an amount of a refund; and
+- (b) any exercise of the Commissioner’s discretion under paragraph (a) must be—
+  - (i) carried out having regard to the resources available to the Commissioner; and
+  - (ii) published by the Commissioner on an internet site administered by the Commissioner.
+
+(7) If the Commissioner considers the amount of a FamilyBoost tax credit refunded to a person is a significant overpayment, the Commissioner may recover the overpayment as if it were income tax payable by the person.
+
+(8) If a person notifies the Commissioner of a change in their circumstances, the Commissioner may reconsider their refund if the Commissioner considers the person’s change in circumstances has resulted in an unduly harsh outcome with regard to the person’s refund.
+
+(9) A person who is entitled to a refund of a FamilyBoost tax credit must apply for the refund within the 4-year period that begins on the day immediately following the end of the quarter for which the person was entitled to the tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+
+(10) The Commissioner must not issue a refund if more than 4 years have passed since the end of the quarter for which a person was entitled to the FamilyBoost tax credit under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046).
+
+<details><summary>Amendment history</summary>
+
+- Section 41C: inserted, on 1 July 2024, by [section 18](../2024/19-taxation-budget-measures-act-2024.md#LMS964782) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
 <a id="DLM351328"></a>
 
 #### 42 Returns by joint venturers, partners, and partnerships
@@ -9308,10 +9349,10 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 
 #### 54C Information in relation to payment of RLWT
 
-(1) This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is either within 5 years if [section CZ 39](../2007/97-income-tax-act-2007.md#LMS478297) applies, or within 10 years or 5 years, as the case may be, if [section CB 6A](../2007/97-income-tax-act-2007.md#DLM6662300) applies, of—
+(1) This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line end date for the residential land is within 2 years of—
 
 - (a) the date on which the instrument to transfer the land to the person was registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
-- (b) the latest date on which they acquire the estate or interest in the residential land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+- (b) the latest date on which they acquire the estate or interest in the residential land, if an instrument to transfer the land to the person is not registered on or before the bright-line end date.
 
 (2) This section does not apply if the relevant date for the vendor under subsection (1)(a) or (b) is before 1 October 2015.
 
@@ -9338,8 +9379,8 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 <details><summary>Amendment history</summary>
 
 - Section 54C: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2022, by [section 193(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS585284) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2021, by [section 158](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468346) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 54C(1): amended, on 1 July 2024, by [section 161](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945183) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 54C(1)(b): amended, on 1 July 2024, by [section 161](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945183) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 54C(1)(b): amended (with effect on 27 March 2021), on 30 March 2022, by [section 193(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS585284) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
@@ -9351,7 +9392,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 (1) For the purposes of deciding if an amount of RLWT may be repaid for a person under [section RL 6](../2007/97-income-tax-act-2007.md#DLM6890131) of the Income Tax Act 2007, the Commissioner must prescribe a form that requires—
 
 - (a) a person’s income and deductions for land for the period of the part of the income year before the date that is 1 month after the relevant disposal of residential land; and
-- (b) whether or not the person, for the relevant disposal of residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) or [CZ 40](../2007/97-income-tax-act-2007.md#LMS478299); and
+- (b) whether or not the person, for the relevant disposal of residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) of that Act; and
 - (c) other relevant particulars.
 
 (2) The Commissioner may also prescribe any appropriate documents to accompany the form.
@@ -9359,6 +9400,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 <details><summary>Amendment history</summary>
 
 - Section 54D: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 54D(1)(b): amended, on 1 July 2024, by [section 161](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945183) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 54D(1)(b): amended (with effect on 27 March 2021), on 30 March 2021, by [section 159](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468427) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
@@ -9386,7 +9428,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
   - (ii) if the person is a limited partnership, a partner of the person; and
 - (c) has complied with all obligations for the 2 years before the person applies for the certificate, or the counted associate has complied with all obligations for the 2 years before the person applies for the certificate.
 
-(4) The requirements in this subsection are that the person, for the residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) or [CZ 40](../2007/97-income-tax-act-2007.md#LMS478299).
+(4) The requirements in this subsection are that the person, for the residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) of the Income Tax Act 2007.
 
 (5) The Commissioner must issue an RLWT certificate of exemption to the person.
 
@@ -9395,6 +9437,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - Section 54E: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 54E(3)(b): replaced (with effect on 1 July 2016), on 21 February 2017, by [section 109](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034429) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 54E(3)(c): replaced (with effect on 1 July 2016), on 21 February 2017, by [section 109](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034429) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 54E(4): amended, on 1 July 2024, by [section 161](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945183) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 54E(4): amended (with effect on 27 March 2021), on 30 March 2021, by [section 160](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468428) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
@@ -23398,7 +23441,8 @@ but does not include money deposited in any account that is—
 - (j) an amount payable in relation to a loan made under the small business cashflow scheme:
 - (k) an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme or another COVID-19 support payments scheme:
 - (kb) an amount payable in relation to a grant made under the cost of living payments scheme:
-- (l) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions
+- (l) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions:
+- (m) an amount of a significant overpayment of a FamilyBoost tax credit refund under [section 41C(7)](#LMS976676)
 
 **taxpayer**—
 
@@ -23458,6 +23502,7 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (k): amended, on 25 November 2021, by [section 6](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602690) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 157(10) **income tax** paragraph (kb): inserted, on 25 May 2022, by [section 6](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695016) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 157(10) **income tax** paragraph (l): inserted, on 1 April 2021, by [section 173(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352719) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 157(10) **income tax** paragraph (m): inserted, on 1 July 2024, by [section 19](../2024/19-taxation-budget-measures-act-2024.md#LMS964783) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) **taxpayer**: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by [section 161](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123574) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -23614,12 +23659,13 @@ Every person who under this Act pays any tax for or on behalf of any other perso
 
 (1) If the Commissioner is satisfied that a credit of tax allowed or credited to a person under a tax law exceeded the amount properly allowable or able to be credited to the person under that tax law, the Commissioner may recover the amount of the excess from the person in the same manner, with any necessary modifications, as if the excess were income tax payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(2) Subsection (1) is subject to [sections LA 3 to LA 5](../2007/97-income-tax-act-2007.md#DLM1517897), [LJ 7](../2007/97-income-tax-act-2007.md#DLM1518131), and [LK 4](../2007/97-income-tax-act-2007.md#DLM1518147) of the Income Tax Act 2007.
+(2) Subsection (1) is subject to [section 41C(5) to (7)](#LMS976676) of this Act and [sections LA 3 to LA 5](../2007/97-income-tax-act-2007.md#DLM1517897), [LJ 7](../2007/97-income-tax-act-2007.md#DLM1518131), and [LK 4](../2007/97-income-tax-act-2007.md#DLM1518147) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Section 165A: replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 141(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186790) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 165A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 165A(2): amended, on 1 July 2024, by [section 20](../2024/19-taxation-budget-measures-act-2024.md#LMS964784) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 165A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -24193,6 +24239,7 @@ In this Part—
 - (a) in the case of a GST refund provided by [section 19C(8)](../1985/141-goods-and-services-tax-act-1985.md#DLM83461) or [20(5)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985, the applicable date set out in subsection (2B):
 - (b) in the case of tax withheld or deducted on the taxpayer's behalf, a day after the end of the accounting year in which the amount was withheld or deducted occurred:
 - (bb) in the case of a tax credit for expenditure on research and development, a day after the end of the accounting year to which the credit relates:
+- (bc) in the case of a FamilyBoost tax credit, a day after the end of the quarter to which the credit relates:
 - (c) in any other case, a date that occurs on or after the date the excess tax is paid.
 
 (2B) For the purposes of subsection (2)(a), the applicable date is—
@@ -24217,6 +24264,7 @@ In this Part—
 - Section 173L(2)(a): amended (with effect on 5 February 2017), on 21 February 2017, by [section 125(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912667) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 173L(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 691(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401687) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173L(2)(bc): inserted, on 1 July 2024, by section [21](../2024/19-taxation-budget-measures-act-2024.md#LMS964785) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 173L(2B): inserted (applying for taxable periods ending on or after 1 April 2018), on 29 March 2018, by [section 362(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175808) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - section 173L(2B)(a)(i): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - section 173L(2B)(c): amended (with effect on 29 March 2018), on 23 March 2020, by [section 236(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) (and see [section 236(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217898) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -25588,6 +25636,7 @@ If a double tax agreement exempts from tax any income derived before the date on
 - (a) an amount defined as tax in [section 3(1)(a)](#DLM348353):
 - (ab) an amount of income tax:
 - (b) a refund allowed under [section 41A](#DLM351302):
+- (bb) a refund allowed under [section 41C](#LMS976676):
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) financial support, as defined in [section 2](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
@@ -25607,6 +25656,7 @@ If a double tax agreement exempts from tax any income derived before the date on
 - Section 184A(2): amended, on 1 April 2019, by [section 103(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55450) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 184A(5): replaced, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by [section 80(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70846) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 184A(5)(ab): inserted, on 1 April 2019, by [section 103(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55450) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 184A(5)(bb): inserted, on 1 July 2024, by [section 22](../2024/19-taxation-budget-measures-act-2024.md#LMS964786) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 184A(5)(c): repealed, on 27 March 2001 (applying on 27 March 2001), by [section 56(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86455) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 184A(5)(d): repealed, on 22 July 2014, by [section 5(4)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)(f): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -25654,6 +25704,7 @@ If a double tax agreement exempts from tax any income derived before the date on
 - (c) by way of interest under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (d) *\[Repealed\]*
 - (e) by way of credits of tax under the family scheme; or
+- (eb) by way of credits of tax under [subpart MH](../2007/97-income-tax-act-2007.md#LMS976046) of the Income Tax Act 2007; or
 - (f) in accordance with [section RM 8](../2007/97-income-tax-act-2007.md#DLM1520428) of that Act—
 - (g) *\[Repealed\]*
 
@@ -25673,6 +25724,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185(1)(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by [section 270(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392001) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)(d): repealed, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(e): amended, on 1 July 2018, by [section 40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512390) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 185(1)(eb): inserted, on 1 July 2024, by [section 23](../2024/19-taxation-budget-measures-act-2024.md#LMS964787) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section 185(1)(f): amended, on 1 April 2020, by [section 368(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175812) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 185(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(g): repealed, on 1 April 2020, by [section 368(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175812) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -29327,6 +29379,29 @@ Despite [section 18](#DLM350412), the Commissioner may supply information to an 
 
 </details>
 
+<a id="LMS976689"></a>
+
+#### 46B Department of Education: FamilyBoost tax credit
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information to a person who is an officer or employee of the department for the time being responsible for the administration of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) (the **Ministry of Education**), being information reasonably necessary for the Commissioner’s administration of the FamilyBoost tax credit, including—
+
+- (a) identification of a child enrolled in an early childhood education and care service, including their national student number:
+- (b) a child’s address:
+- (c) a child’s enrolment status:
+- (d) a child’s date of birth:
+- (e) a child’s caregivers.
+
+(2) Despite anything to the contrary in the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674), for the purpose of administering the FamilyBoost tax credit,—
+
+- (a) the chief executive of the Ministry of Education must supply to the Commissioner information, described in subclause (1), that the Ministry of Education holds and that is requested by the Commissioner:
+- (b) the Commissioner may gather, receive, use, store, and disclose information, described in subclause (1), subject to the Commissioner’s duties, powers, and functions under the [Tax Administration Act 1994](#DLM348342), including comparing that information with information held by the Commissioner that relates to an application for a refund of a FamilyBoost tax credit under [section 41C](#LMS976676).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 46B: inserted, on 1 July 2024, by [section 24](../2024/19-taxation-budget-measures-act-2024.md#LMS964789) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+
+</details>
+
 <a id="LMS185718"></a>
 
 ## Part D Disclosures for purposes of international arrangements
@@ -30477,7 +30552,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
+Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 18–24](../2024/19-taxation-budget-measures-act-2024.md#LMS964782), [41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 3](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844404)
 
