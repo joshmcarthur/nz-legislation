@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2024-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 12 November 2003
 
@@ -3081,7 +3081,7 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Subpart 3: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3089,7 +3089,7 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3097,70 +3097,31 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
 
 #### 65A Definitions
 
-In this subpart, unless the context otherwise requires,—
-
-**exempt use**, in connection with the use of fuel, is—
-
-- (a) use in the generation of electricity, or the manufacture of gas, for public use at any electric-power station or gas works; or
-- (b) use in the manufacture at a refinery of refined petroleum products; or
-- (c) use in any commercial ship within the meaning of [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994; or
-- (d) use in any vehicle that is designed to operate exclusively on rails; or
-- (e) any use that is prescribed by the regulations to be a use exempt from regional fuel tax
-
-**fuel** means specified engine fuel as defined in [section 181(1)](../1974/66-local-government-act-1974.md#DLM419247) of the Local Government Act 1974, but without regard to paragraph (b) of that definition
-
-**fuel distribution operation** means a business operation in the fuel distribution system (other than a fuel outlet) that involves the supply of fuel—
-
-- (a) to 1 or more fuel outlets; or
-- (b) to 1 or more end users (typically in bulk) without it ever having been supplied to a fuel outlet
-
-**fuel distributor** means a person carrying on a fuel distribution operation
-
-**fuel outlet** means an establishment commonly called a fuel stop or service station or any similar establishment from which a business of supplying fuel to end users is carried out
-
-**region** means a region as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
-
-**regional council** means a regional council as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002, and includes a unitary authority as defined in that section
-
-**regional fuel tax** means a regional fuel tax that is payable under an RFT scheme
-
-**RF taxpayer** means a person liable to pay regional fuel tax under [section 65P](#LMS56365)
-
-**RFT rebate** means a rebate under [section 65ZB](#LMS56384)
-
-**RFT region** means a region, or part of a region, for which an RFT scheme has been established
-
-**RFT scheme** means a regional fuel tax scheme established, replaced, or varied under [section 65K](#LMS56356).
-
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65A: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56341"></a>
 
 #### 65B Overview of subpart
 
-This subpart provides for—
-
-- (a) the establishment, replacement, variation, and termination of RFT schemes; and
-- (b) the review of RFT schemes; and
-- (c) the collection of regional fuel tax in respect of RFT schemes; and
-- (d) the application for, and payment of, RFT rebates; and
-- (e) the administration and enforcement of RFT schemes.
-
 <details><summary>Amendment history</summary>
 
-- Section 65B: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65B: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Requirements: RFT schemes
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3168,25 +3129,19 @@ This subpart provides for—
 
 #### 65C Requirements relating to RFT scheme
 
-(1) No more than 1 RFT scheme may be in force at any time in any area.
-
-(2) The maximum duration of an RFT scheme is 10 years unless extended under [section 65K(2)](#LMS56356).
-
-(3) The maximum rate of regional fuel tax under an RFT scheme is $0.10 per litre.
-
-(4) The amount of any regional fuel tax payable under this subpart must be stated exclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
-
 <details><summary>Amendment history</summary>
 
-- Section 65C: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65C: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Proposals to establish or replace RFT scheme
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3194,84 +3149,43 @@ This subpart provides for—
 
 #### 65D Preparation of proposal to establish or replace RFT scheme
 
-A regional council may prepare a proposal to establish or replace an RFT scheme for the region, or a part of the region, if the council, having regard to the views of the regional transport committee, considers that there are 1 or more capital projects that—
-
-- (a) would benefit the region or the part of it to which the proposal relates; and
-- (b) are included in the relevant regional land transport plan (including a draft plan); and
-- (c) cannot reasonably be fully funded from sources other than a regional fuel tax within the time frame desired by the council.
-
 <details><summary>Amendment history</summary>
 
-- Section 65D: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65D: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56346"></a>
 
 #### 65E Proposal for RFT scheme: content requirements
 
-A proposal to establish or replace an RFT scheme must—
-
-- (a) describe the programme of capital projects that the RFT scheme is intended to support; and
-- (b) with regard to the programme,—
-  - (i) state its objectives; and
-  - (ii) describe its expected effects (positive and negative); and
-  - (iii) explain how it is expected to contribute to achieving the objectives of any relevant regional land transport plan (including a draft plan), any relevant GPS on land transport (including a draft GPS), and any other document that sets out transport priorities for the region and that the Minister of Finance and the responsible Minister specify; and
-  - (iv) state the amount of interest expenditure expected to be required for delivery of the programme; and
-  - (v) explain why it is desirable that a regional fuel tax be among the funding sources for the programme; and
-- (c) for each project in the programme,—
-  - (i) describe the project; and
-  - (ii) describe its expected costs and benefits; and
-  - (iii) explain why the regional council believes the project provides value for money; and
-  - (iv) set out its proposed completion date; and
-  - (v) state the amount of capital expenditure expected to be required from regional fuel tax; and
-  - (vi) state the amount of operating expenditure (other than interest) expected to be required from regional fuel tax for the delivery of the project; and
-  - (vii) state the amount of debt repayment expected to be required from regional fuel tax for the project; and
-  - (viii) specify the project’s proposed duration; and
-- (d) specify the scheme's proposed duration; and
-- (e) set out the rate or rates of regional fuel tax and the period during which each rate is to apply; and
-- (f) set out the forecast revenue from the regional fuel tax and the assumptions or data on which the forecast is based; and
-- (g) set out the forecast expenses of administering the scheme, including RFT rebate processing; and
-- (h) clearly describe, if it is proposed that the RFT scheme apply to only part of a region,—
-  - (i) the part of the region that is not to be subject to the RFT scheme; and
-  - (ii) the reasons for proposing that the RFT scheme not apply to that part; and
-- (i) state to what extent the regional council expects the RFT scheme to change fuel-buying behaviour by the public, any likely consequences from such changes, and how such anticipated changes have been taken into account in the revenue forecast; and
-- (j) explain why the regional council believes it will be practicable for RF taxpayers and the Agency to implement the RFT scheme; and
-- (k) include any other information or other matter that may be prescribed by regulations made under this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 65E: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65E: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56347"></a>
 
 #### 65F Consultation on proposal
 
-(1) When preparing a proposal to establish or replace an RFT scheme, a regional council—
-
-- (a) must carry out consultation in accordance with the principles set out in [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002; and
-- (b) may use the special consultative procedure specified in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
-
-(2) A regional council must also carry out consultation in accordance with subsection (1) on any material change in a proposal that results from a reconsideration after a proposal is referred back to the council under [section 65J(b)](#LMS56354).
-
-(3) A regional council may carry out the consultation required under subsection (1) in conjunction with—
-
-- (a) the council’s consultation on its long-term plan or its annual plan under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
-- (b) any other consultation under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 65F: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65F: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Proposals to vary RFT scheme
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3279,44 +3193,31 @@ A proposal to establish or replace an RFT scheme must—
 
 #### 65G Proposal to vary RFT scheme
 
-(1) A regional council—
-
-- (a) must prepare a proposal to vary an RFT scheme in its region if it intends to change a material aspect of the programme of capital projects supported by the RFT scheme; and
-- (b) may prepare a proposal to vary an RFT scheme in its region if it considers it desirable that any of the following aspects of the RFT scheme be changed:
-  - (i) the rate or rates of regional fuel tax under the RFT scheme:
-  - (ii) the period during which any rate of regional fuel tax applies under the RFT scheme:
-  - (iii) the area that is subject to the RFT scheme:
-  - (iv) the end date of the RFT scheme (but *see* [section 65M](#LMS56359)).
-
-(2) [Section 65D](#LMS56345) applies to a proposal to vary an RFT scheme referred to in subsection (1)(a) as if the proposal were a proposal to establish or replace an RFT scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 65G: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65G: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56350"></a>
 
 #### 65H Rules applicable to proposals to vary RFT scheme
 
-A regional council, in a proposal to vary an RFT scheme,—
-
-- (a) must set out as much of the information that is required under [section 65E](#LMS56346) as is necessary or useful to understand the changes proposed to the RFT scheme; and
-- (b) must not propose an amended end date for the RFT scheme that extends it by more than 10 years; and
-- (c) must carry out consultation on the proposal in accordance with [section 65F](#LMS56347) as if it were a proposal to establish or replace an RFT scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 65H: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65H: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Submission of proposals to Minister of Finance and responsible Minister
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3324,24 +3225,19 @@ A regional council, in a proposal to vary an RFT scheme,—
 
 #### 65I Submission of proposal and accompanying report
 
-(1) After a proposal to establish, replace, or vary an RFT scheme has been consulted on, the regional council may submit it (with any changes made as a result of the consultation) to the Minister of Finance and the responsible Minister.
-
-(2) A proposal submitted to the Minister of Finance and the responsible Minister must be accompanied by—
-
-- (a) a report of the consultation carried out in accordance with [section 65F](#LMS56347), including a summary of the submissions made during the consultation and a description of any changes made as a result of the consultation; and
-- (b) any other information that the Minister of Finance and the responsible Minister reasonably require.
-
 <details><summary>Amendment history</summary>
 
-- Section 65I: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65I: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Decisions of Ministers regarding proposals
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3349,23 +3245,19 @@ A regional council, in a proposal to vary an RFT scheme,—
 
 #### 65J Decisions of Minister of Finance and responsible Minister concerning proposed RFT scheme
 
-The Minister of Finance and the responsible Minister may, in their complete discretion, after considering a proposal to establish, replace, or vary an RFT scheme,—
-
-- (a) recommend to the Governor-General that the RFT scheme be established, replaced, or varied in the manner set out in the proposal; or
-- (b) refer the proposal back to the regional council, requesting it to reconsider 1 or more of the aspects of the proposal; or
-- (c) decline to recommend the establishment, replacement, or variation of the RFT scheme in the manner set out in the proposal.
-
 <details><summary>Amendment history</summary>
 
-- Section 65J: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65J: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Orders in Council regarding RFT schemes
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3373,72 +3265,31 @@ The Minister of Finance and the responsible Minister may, in their complete disc
 
 #### 65K Orders in Council establishing, replacing, or varying RFT scheme
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Finance and the responsible Minister,—
-
-- (a) establish or replace a regional fuel tax scheme, specifying the area that is subject to the scheme; and
-- (b) prescribe the start date and end date of the scheme, the rate or rates of regional fuel tax applicable under it, and the period during which each rate applies.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister of Finance and the responsible Minister,—
-
-- (a) vary a regional fuel tax scheme; and
-- (b) accordingly amend any provisions relating to the end date of the scheme, the rate or rates of regional fuel tax applicable under the scheme, the period during which each rate applies, and the area that is subject to the scheme.
-
-(3) An order made under subsection (1) must—
-
-- (a) identify, but need not contain, the proposal; and
-- (b) include, in a schedule of the order, a list of the capital projects in the programme supported by the RFT scheme and their proposed completion dates.
-
-(4) An order made under subsection (2)—
-
-- (a) must identify, but need not contain, the proposal; and
-- (b) must, if the proposal includes any change to a material aspect of the programme of capital projects supported by the RFT scheme, amend the schedule of the relevant order to reflect the change; and
-- (c) must not amend the end date of the RFT scheme to any date that is later than the day that is 10 years after the date on which the order comes into force.
-
-(5) A regional council must make a proposal identified in an order made under this section accessible in accordance with [section 108](#DLM228062).
-
-(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 65K: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65K(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 65K: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56357"></a>
 
 #### 65L Early termination of RFT schemes
 
-(1) An order made under [section 65K](#LMS56356) may advance the end date of an RFT scheme or terminate an RFT scheme only—
-
-- (a) in accordance with—
-  - (i) a proposal prepared by the regional council under [section 65G](#LMS56349) and submitted to the Minister of Finance and the responsible Minister under [section 65I](#LMS56352); and
-  - (ii) the Ministers’ recommendation under [section 65J(a)](#LMS56354); or
-- (b) if the Minister of Finance and the responsible Minister on their own initiative recommend such an order because they are satisfied, on reasonable grounds, that the actions that the regional council has taken or intends to take in respect of concerns notified to the council under subsection (2) are not an adequate response to those concerns.
-
-(2) The Minister of Finance and the responsible Minister may, if they have reasonable concerns that a regional council is not duly carrying out, in a material way, the proposal on which the RFT scheme for their region is based, notify the council of those concerns and advise the council that it must, within 3 months, respond to each of the concerns, stating what action the council has taken, or intends to take, in respect of those concerns.
-
 <details><summary>Amendment history</summary>
 
-- Section 65L: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65L: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Review of RFT schemes
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3446,24 +3297,19 @@ The Minister of Finance and the responsible Minister may, in their complete disc
 
 #### 65M Regional council must review RFT scheme before proposing to extend or replace scheme
 
-(1) A regional council must review an RFT scheme that is in effect in its region before preparing a proposal—
-
-- (a) to replace the scheme under [section 65D](#LMS56345); or
-- (b) to vary the scheme under [section 65G](#LMS56349) to change its end date to a date later than 10 years after its original start date.
-
-(2) The review must be completed no later than 1 year before the end date of the RFT scheme.
-
 <details><summary>Amendment history</summary>
 
-- Section 65M: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65M: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Functions of Agency under this subpart
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3471,41 +3317,31 @@ The Minister of Finance and the responsible Minister may, in their complete disc
 
 #### 65N Functions of Agency under this subpart
 
-The Agency’s functions under this subpart include—
-
-- (a) providing the Minister of Finance and the responsible Minister with any advice, as requested by the Ministers, relating to this subpart or to a proposed or existing RFT scheme; and
-- (b) collecting regional fuel tax and any related penalties and, in connection with the collection of regional fuel tax, maintaining—
-  - (i) a registry of RF taxpayers; and
-  - (ii) a registry of users of fuel for an exempt use and the locations where any fuel supplied to them will be used exclusively for an exempt use; and
-- (c) administering the provision of RFT rebates; and
-- (d) transferring the net revenue from an RFT scheme to the appropriate regional council; and
-- (e) monitoring the revenues and costs of RFT schemes, and fuel prices and volumes related to the schemes.
-- (f) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 65N: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65N(f): repealed, on 1 April 2021, by [section 7](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344113) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65N: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS474458"></a>
 
 #### 65NA Functions of Director under this subpart
 
-The Director’s functions under this subpart include prosecuting offences under [section 65ZI](#LMS56400).
-
 <details><summary>Amendment history</summary>
 
-- Section 65NA: inserted, on 1 April 2021, by [section 8](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346864) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65NA: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Liability to tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3513,203 +3349,79 @@ The Director’s functions under this subpart include prosecuting offences under
 
 #### 65O Intended liability
 
-The provisions imposing liability to pay regional fuel tax are intended to ensure, and must be interpreted and applied so as to ensure—
-
-- (a) that, subject to [section 65P(2)(b)](#LMS56365), regional fuel tax is payable with respect to all fuel—
-  - (i) that is supplied to a fuel outlet located in an RFT region; or
-  - (ii) that is supplied in an RFT region to an end user, if regional fuel tax has not already been paid with respect to that fuel under subparagraph (i); or
-  - (iii) that an RF taxpayer transfers within an RFT region into the RF taxpayer’s own vehicle fuel tanks, if regional fuel tax has not already been paid with respect to that fuel under subparagraph (i) or (ii); and
-- (b) that regional fuel tax is payable only once in respect of any particular fuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 65O: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65O: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56365"></a>
 
 #### 65P Liability to pay regional fuel tax
 
-(1) A person (the **RF taxpayer**) is liable to pay regional fuel tax at the rate prescribed for an RFT region on any fuel that the RF taxpayer,—
-
-- (a) in the course of carrying on a fuel distribution operation,—
-  - (i) supplies to any person at a location in the RFT region; or
-
-    **Example**
-
-    **Examples**
-
-    A Ltd distributes petroleum products throughout New Zealand. It supplies fuel to an independent service station operator, J Ltd, in an RFT region. A Ltd is liable to pay regional fuel tax on the fuel supplied to J Ltd.
-
-    A Ltd distributes petroleum products throughout New Zealand. It supplies fuel directly to K Ltd, which operates a farm at a location in an RFT region. A Ltd is liable to pay regional fuel tax on the fuel supplied to K Ltd.
-
-  - (ii) supplies, outside the RFT region,—
-    - (A) to an operator of a fuel outlet that is located in the RFT region, if the RF taxpayer knows that the fuel will be transported to that fuel outlet for use in supplying end users; or
-    - (B) to an operator of a business enterprise conducted at a location in the RFT region, if the RF taxpayer knows that the fuel will be used in that enterprise; or
-
-    **Example**
-
-    **Examples**
-
-    A Ltd is a fuel distributor at a location outside the RFT region. L Ltd operates service stations in the RFT region. A Ltd supplies fuel to L Ltd at its location outside the RFT region. A Ltd knows that L Ltd intends to transport that fuel to its service stations in the RFT region. A Ltd is liable to pay regional fuel tax on the fuel supplied to L Ltd.
-
-    A Ltd is a fuel distributor at a location outside the RFT region. M Ltd operates a farm in the RFT region. A Ltd supplies fuel to M Ltd at its location outside the RFT region. A Ltd knows that M Ltd intends to transport that fuel to its farm in the RFT region for use in its farm trucks and equipment. A Ltd is liable to pay regional fuel tax on the fuel supplied to M Ltd.
-
-- (b) being the operator of a fuel outlet located outside the RFT region, supplies to any person at a location in the RFT region; or
-
-  **Example**
-
-  **Example**
-
-  B Ltd operates a service station outside the RFT region. It delivers fuel to N Forestry Ltd at a location inside the RFT region. B Ltd is liable to pay regional fuel tax on the fuel delivered.
-
-- (c) in the course of carrying on a fuel distribution operation in the RFT region, transfers into a fuel tank of the RF taxpayer’s own vehicles or equipment.
-
-  **Example**
-
-  **Example**
-
-  A Ltd is a fuel distributor operating in the RFT region. It fuels its own road tankers at its location in the RFT region. A Ltd is liable to pay regional fuel tax on that fuel.
-
-(2) However, a person is not liable to pay regional fuel tax on fuel that the person—
-
-- (a) supplies to a person who is a registered RF taxpayer (subject to any qualifications in that registration); or
-
-  **Example**
-
-  **Example**
-
-  A Ltd supplies fuel outside the RFT region to B Ltd, who, in turn, supplies fuel to various service stations, including some inside the RFT region. B Ltd is registered as an RF taxpayer. A Ltd is not required to pay regional fuel tax on the fuel supplied to B Ltd. B Ltd, however, is required to pay regional fuel tax on any fuel it supplies to a service station inside the RFT region.
-
-- (b) supplies to a person who is registered with the Agency as a user of fuel for an exempt use at a location registered as one where any fuel supplied will be used exclusively for an exempt use; or
-
-  **Example**
-
-  **Example**
-
-  A Ltd supplies fuel to O Ltd, which operates a fishing fleet. O Ltd has registered with NZTA as a user of exempt fuel and its location at Fisherman’s Wharf is a location registered as one where any fuel supplied to O Ltd will be used only for an exempt use. A Ltd is not required to pay regional fuel tax on the fuel it supplies to O Ltd at the Fisherman’s Wharf location.
-
-- (c) uses for an exempt use.
-
-  **Example**
-
-  **Example**
-
-  A Ltd, a fuel distributor located in an RFT region, operates both a recreational boat and a commercial ship and fuels them from its tanks in the RFT region. A Ltd is not required to pay regional fuel tax on the fuel for its commercial ship.
-
-(3) Subsection (4) applies if a person—
-
-- (a) operates a fuel outlet outside an RFT region or carries on a fuel distribution operation in or outside the RFT region; and
-- (b) in the course of any such operation, provides fuel to a fuel outlet operated by that person at a location in the RFT region, or to any other business operation of the person carried on at a location in the RFT region.
-
-(4) If this subsection applies,—
-
-- (a) the providing operation and the fuel outlet or other business operation to which fuel is provided must be treated as if they were separate persons; and
-- (b) the providing operation is to be treated as having made a supply of fuel to which subsection (1) applies; and
-- (c) subsection (2)(a) does not apply to exempt such a supply from regional fuel tax.
-
-**Example**
-
-**Examples**
-
-A Ltd distributes petroleum products throughout New Zealand and also owns its own service stations inside the RFT region. A Ltd is liable for regional fuel tax on the fuel it provides to its service stations in the RFT region.
-
-A Ltd distributes petroleum products throughout New Zealand and also operates a timber-harvesting business inside the RFT region. A Ltd is liable for regional fuel tax on the fuel it provides to its timber-harvesting business.
-
 <details><summary>Amendment history</summary>
 
-- Section 65P: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65P: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56366"></a>
 
 #### 65Q Registration as RF taxpayer
 
-(1) A person who is liable to pay regional fuel tax under [section 65P](#LMS56365) may apply to the Agency to become a registered RF taxpayer.
-
-(2) An application must—
-
-- (a) show that the person is likely to be liable to pay regional fuel tax on a regular basis; and
-- (b) describe the person’s business operations relating to supplies of fuel that are relevant to an RFT scheme; and
-- (c) provide any other information that the Agency reasonably requires.
-
-(3) The Agency may register a person as a registered RF taxpayer if it is satisfied that to do so will promote the registry’s purpose of avoiding double liability for regional fuel tax without resulting in the avoidance of regional fuel tax.
-
-(4) The Agency may qualify the registration of a registered RF taxpayer by restricting the registration to particular business operations or locations or in any other way that will promote the registry’s purpose of avoiding double liability for regional fuel tax without resulting in the avoidance of regional fuel tax.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Q: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65Q: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56368"></a>
 
 #### 65R Registration as user of fuel for exempt uses (and associated exempt-use-only locations)
 
-(1) A person may apply to the Agency to be registered as a user of fuel for exempt uses.
-
-(2) An application must—
-
-- (a) state the exempt uses for which fuel supplied to the applicant will be used; and
-- (b) describe 1 or more locations at which any fuel supplied to the applicant will be used exclusively for exempt uses (an **exempt-use-only location**); and
-- (c) for each exempt-use-only location, describe the systems, procedures, and practices of the applicant that will ensure—
-  - (i) that fuel supplied to that location will be used exclusively for exempt uses; and
-  - (ii) that adequate records will be kept that will allow the Agency to verify that fuel supplied to that location is used exclusively for exempt uses; and
-- (d) provide any other information that the Agency reasonably requires.
-
-(3) The Agency may register an applicant as a user of fuel for exempt uses, specifying 1 or more exempt-use-only locations for that person, if it is satisfied—
-
-- (a) as to any prescribed criteria for approval; and
-- (b) as to the matters set out in subsection (2)(c)(i) and (ii).
-
-(4) For the purposes of a registration under this section, the Agency may treat an operator of a fuel outlet as a user of the fuel supplied to the operator at a particular location if all of that fuel will be used for exempt uses (by the operator or by the persons to whom the operator supplies the fuel), and, in such a case, this section applies with any necessary modifications.
-
-**Example**
-
-**Example**
-
-A Ltd operates a fuel outlet located on a wharf. Fuel supplied to that wharf location is, in turn, supplied exclusively to and used exclusively in commercial ships. The Agency can treat A Ltd as a user of the fuel supplied to it at the wharf location and assess an application from it under this section.
-
-(5) The Agency may make a registration under this section subject to any conditions, including any prescribed conditions, that it reasonably considers will ensure that the matters referred to in subsection (2)(c)(i) and (ii) are satisfied.
-
 <details><summary>Amendment history</summary>
 
-- Section 65R: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65R: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56369"></a>
 
 #### 65S Registration not transferable or assignable
 
-A registration under [section 65Q](#LMS56366) or [65R](#LMS56368) is not transferable or assignable.
-
 <details><summary>Amendment history</summary>
 
-- Section 65S: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65S: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56370"></a>
 
 #### 65T Availability of information in registries
 
-The Agency must make information in the registries referred to in [sections 65Q](#LMS56366) and [65R](#LMS56368) available to RF taxpayers to whom the information is relevant.
-
 <details><summary>Amendment history</summary>
 
-- Section 65T: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65T: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Record keeping and returns
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3717,40 +3429,31 @@ The Agency must make information in the registries referred to in [sections 65Q]
 
 #### 65U Record keeping
 
-The following persons must keep records related to the acquisition or supply of fuel in accordance with the requirements of the Agency:
-
-- (a) RF taxpayers:
-- (b) operators of fuel outlets in an RFT region:
-- (c) fuel distributors who supply fuel in an RFT region exclusively for exempt uses:
-- (d) persons who are registered as users of fuel for an exempt use.
-
 <details><summary>Amendment history</summary>
 
-- Section 65U: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65U: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56373"></a>
 
 #### 65V Returns
 
-An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in respect of any supplies or transfers of fuel in a month must file with the Agency a return for that month. The return must—
-
-- (a) be filed within the first 20 days of the next month; and
-- (b) be filed in the form and manner reasonably required by the Agency; and
-- (c) contain any information and be accompanied by any other document reasonably required by the Agency.
-
 <details><summary>Amendment history</summary>
 
-- Section 65V: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65V: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Assessments
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3758,35 +3461,19 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 
 #### 65W Assessment of tax
 
-(1) The Agency must assess the regional fuel tax payable by an RF taxpayer under an RFT scheme for any month. In doing so, the Agency may rely on the information set out in the RF taxpayer’s monthly return or may make its own determination of the correct amount payable.
-
-(2) If an RF taxpayer has failed to file a return in accordance with [section 65V](#LMS56373) for any month in respect of which regional fuel tax is payable,—
-
-- (a) a filing penalty of up to 10%, as determined by the Director, of the regional fuel tax for that month is payable by the RF taxpayer and must be paid together with the regional fuel tax for that month; and
-- (b) the Director must determine what the amount, if any, of the filing penalty will be, taking into account the following principles:
-  - (i) a higher amount of penalty is more likely to be appropriate in any case of a repeated failure to file a return:
-  - (ii) a lesser amount of penalty is more likely to be appropriate in any case where the RF taxpayer neither knew nor ought to have known that they had an obligation to file a return:
-  - (iii) a lesser amount of penalty is more likely to be appropriate in any case where the failure to file a return is promptly remedied.
-
-(3) The Agency may reassess the regional fuel tax payable by an RF taxpayer under an RFT scheme for any month but may not amend the assessment so as to increase the amount of tax payable after the expiration of 4 years from the end of the month in which the original assessment was made.
-
-(4) Despite subsection (3), in any case where, in the opinion of the Agency, a return for any month was fraudulent or wilfully misleading, the Agency may amend the assessment for that month at any time so as to increase the amount of tax payable.
-
-(5) The Agency must comply with any requirement by the Auditor-General to make an assessment or a reassessment for the purpose of this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 65W: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65W(2)(a): amended, on 1 April 2021, by [section 9](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344118) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65W(2)(b): amended, on 1 April 2021, by [section 9](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344118) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65W: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Payment of tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3794,39 +3481,19 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 
 #### 65X Payment of regional fuel tax
 
-(1) An RF taxpayer must pay to the Agency—
-
-- (a) any amount of regional fuel tax that is shown as payable in the RF taxpayer’s return for a month not later than the end of the month in which the return was required to be sent to the Agency; and
-- (b) any amount of regional fuel tax that is shown as payable by the RF taxpayer in an assessment by the Agency relating to a month within 20 days after the date of the assessment, taking into account any amount already paid by the RF taxpayer for that month.
-
-(2) If an amount required to be paid under subsection (1)(a) is not paid on or before the date by which it is required to be paid, a late-payment penalty of 5% of the unpaid amount is payable by the RF taxpayer and must be paid together with the regional fuel tax.
-
-(3) If the amount of regional fuel tax that is assessed as payable by the Agency for a month exceeds the amount shown as payable on the RF taxpayer’s return for that month, an under-reporting penalty of the total of the following amounts is payable by the RF taxpayer and must be paid together with the regional fuel tax:
-
-- (a) 5% of the amount by which assessment exceeds the amount shown as payable on the return; and
-- (b) 2% of that excess for each month after the month in which the return was due, up to and including the month in which the assessment was made.
-
-(4) If an amount of regional fuel tax that is required to be paid under subsection (1)(a) or (b) remains unpaid on the day that is 1 month after the date by which it is required to be paid, a late-payment penalty of 2% of the unpaid amount is payable by the RF taxpayer and must be paid together with the regional fuel tax, and the same applies for each following month until the regional fuel tax is fully paid.
-
-(5) Despite [section 65W(2)](#LMS56375) and subsections (2), (3), and (4), the Director may, at any time, reduce or waive any filing penalty, late-payment penalty, or under-reporting penalty referred to in those provisions if the Director considers that it is just to do so, but may not reduce or waive them so as to result in total penalties of less than 1% per month on any unpaid amount of regional fuel tax.
-
-(6) The Agency must repay or credit to an RF taxpayer any overpayment by the taxpayer of regional fuel tax.
-
-(7) The amount of any unpaid regional fuel tax, filing penalty, late-payment penalty, or under-reporting penalty and any associated enforcement costs are recoverable in any court of competent jurisdiction as a debt due to the Agency.
-
 <details><summary>Amendment history</summary>
 
-- Section 65X: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65X(5): amended, on 1 April 2021, by [section 10(a)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344119) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65X(5): amended, on 1 April 2021, by [section 10(b)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344119) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65X: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Dealing with proceeds of regional fuel tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3834,98 +3501,43 @@ An RF taxpayer by whom a regional fuel tax is payable under an RFT scheme in res
 
 #### 65Y Accounting for regional fuel tax
 
-(1) In respect of each RFT scheme that the Agency administers, the Agency must account for—
-
-- (a) revenue collected, including from regional fuel tax, penalties, and interest; and
-- (b) RFT rebates; and
-- (c) funds held for future RFT rebates; and
-- (d) administration and enforcement costs.
-
-(2) The annual report of the Agency must report on each RFT scheme that the Agency administers and include—
-
-- (a) information on each of the items referred to in subsection (1) for that year:
-- (b) a comparison of actual revenues with forecast revenues:
-- (c) a comparison of actual administration costs with forecast administration costs.
-
-(3) The Agency must report to the responsible Minister, no less frequently than quarterly, information on—
-
-- (a) changes in the volume of fuel supplied inside and outside the RFT region:
-- (b) fuel prices inside and outside the RFT region:
-- (c) non-compliance with the RFT scheme:
-- (d) avoidance of regional fuel tax.
-
-(4) The Agency must make its reports under subsection (3) available on its Internet site.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Y: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65Y: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56381"></a>
 
 #### 65Z Disbursement of proceeds
 
-**Monthly payments**
-
-(1) Within 10 days after the end of each month during which an RFT scheme is in force, the Agency must pay to the appropriate regional council the greater of $0.00 and an amount calculated in accordance with the following formula:
-
-NegResultCF + Revenue − Rebates − Costs
-
-where—
-
-*NegResultCF* is any negative result from a calculation under this formula for the previous month (carried forward)
-
-*Revenue* is the revenue received in the month from regional fuel tax, penalties, and interest in relation to that scheme
-
-*Rebates* is the amount paid in RFT rebates in the month in relation to that scheme
-
-*Costs* is the amount of the Agency’s actual net costs and expenses in the month, up to any limit set by the Minister of Finance and the responsible Minister after having consulted the Agency and the appropriate regional council, arising out of the performance of the Agency’s functions and duties and the exercise of its powers under this subpart in relation to that scheme.
-
-**Rebate reserve**
-
-(2) In any 1 month, the Agency may deduct from the payment amount under subsection (1) a rebate reserve, up to any limit set by the Minister of Finance and the responsible Minister, for the purpose of funding the payment of rebates in the course of the RFT scheme.
-
-(3) The amount of the rebate reserve taken under subsection (2) may be increased or decreased in any later month, up to any limit set by the Minister of Finance and the responsible Minister, as may be required to provide sufficient funds for the payment of the rebates reasonably expected to be required to be paid out of the rebate reserve. The amount payable under subsection (1) for a month must be adjusted appropriately to reflect any increase or decrease in that month in the rebate reserve.
-
-**Final accounting and payment**
-
-(4) As soon as practicable after 2 years have elapsed after the end date of an RFT scheme, the Agency must account to the regional council for the rebate reserve and any rebates paid in relation to the scheme after its end date and pay any remaining balance of the rebate reserve to the council. If more has been paid in rebates than the amount of the rebate reserve, the regional council must pay the excess to the Agency.
-
 <details><summary>Amendment history</summary>
 
-- Section 65Z: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65Z: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56382"></a>
 
 #### 65ZA Regional fuel tax reserve fund
 
-(1) A regional council of an RFT region must, for each RFT scheme in its region,—
-
-- (a) operate a regional fuel tax reserve fund; and
-- (b) deposit into or credit to that reserve fund all funds received by the council under [section 65Z](#LMS56381); and
-- (c) ensure that all payments from that reserve fund are—
-  - (i) made in support of the programme of capital projects of the RFT scheme in force for the region; and
-  - (ii) accounted for in any manner required by the Agency.
-
-(2) A regional council may—
-
-- (a) carry forward to any later financial year any amount of the credit balance in its regional fuel tax reserve fund at the close of any financial year; and
-- (b) use that money at any time for payments in accordance with this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZA: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZA: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Rebates
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -3933,80 +3545,31 @@ where—
 
 #### 65ZB Rebate related to regional fuel tax
 
-(1) This section applies with respect to—
-
-- (a) an RF taxpayer who has paid regional fuel tax on fuel under an RFT scheme; or
-- (b) a person to whom fuel has been supplied in an RFT region in the period beginning on the start date of the RFT scheme that applies in that RFT region and ending on the end date of that RFT scheme.
-
-(2) A person to whom this section applies is entitled to a rebate related to any fuel if—
-
-- (a) the person makes an application in accordance with [section 65ZC](#LMS56390); and
-- (b) either—
-  - (i) the fuel has been used or will be used for an exempt use and no exemption in relation to that fuel has been, or will be, claimed under [section 65P(2)(b)](#LMS56365); or
-  - (ii) the person otherwise qualifies for a rebate in relation to that fuel under regulations made under [section 65ZK](#LMS56404).
-
-(3) An RFT rebate,—
-
-- (a) for a person described in subsection (1)(a), must be calculated in accordance with the rate of regional fuel tax paid by the person; and
-- (b) for a person described in subsection (1)(b), must be calculated in accordance with the rate of regional fuel tax in effect in the relevant RFT region on the date the fuel was supplied to the person.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZB: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZB: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56390"></a>
 
 #### 65ZC Process relating to RFT rebates
 
-(1) An application for an RFT rebate must—
-
-- (a) be made in the form and manner required by the Agency; and
-- (b) be made in respect of a single RFT scheme; and
-- (c) be made in accordance with any rebate application requirements of the Agency; and
-- (d) be supported by any documentary evidence and any other information—
-  - (i) that is prescribed in regulations made under this Act; or
-  - (ii) that the Agency reasonably requires; and
-- (e) claim a rebate at least equal to the minimum rebate.
-
-(2) In this section,—
-
-**minimum rebate** means the greater of—
-
-- (a) $20 or any lesser amount established by the Agency; and
-- (b) an amount prescribed by regulations
-
-**rebate application requirements** means requirements, which may vary by class (for example, according to amount of rebate claimed or by industry), established by the Agency for the purpose of administrative efficiency in the processing of rebate applications, including any related to—
-
-- (a) minimum or maximum periods for which applications for rebates may be made; or
-- (b) the end dates of periods for which applications for rebates may be made.
-
-(3) The Agency must—
-
-- (a) reduce the amount of an RFT rebate by 10% of the amount otherwise payable if the application for it is made more than 3 months after the last day of the period in respect of which the rebate is sought; or
-- (b) refuse an application for an RFT rebate if—
-  - (i) the application for it is made more than 2 years after the last day of the period in respect of which the rebate is sought; or
-  - (ii) the amount of the rebate to which the applicant would be entitled is less than the minimum rebate.
-
-(4) Despite subsections (1)(e) and (3), the Agency may, at any time, if it considers that it is just to do so,—
-
-- (a) in the circumstances described in subsection (3)(a), reduce the amount of an RFT rebate by a lesser amount or waive a reduction altogether; or
-- (b) in the circumstances described in subsection (3)(b), approve an application for an RFT rebate.
-
-(5) If a person’s application for an RFT rebate is approved by the Agency, it must pay or credit to the person the amount of the approved RFT rebate.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZC: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZC: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Internal review
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4014,43 +3577,19 @@ where—
 
 #### 65ZD Internal review
 
-(1) A person who is affected by any of the following decisions by the Agency may apply to the Agency for an internal review of the decision:
-
-- (a) an assessment of regional fuel tax:
-- (b) any decision that leaves the person liable to a filing penalty, a late payment penalty, or an under-reporting penalty:
-- (c) a refusal, or approval for a lesser amount than was applied for, of an application for an RFT rebate:
-- (d) a decision on a request to become a registered RF taxpayer:
-- (e) a decision on a request to be registered as an exempt user of fuel:
-- (f) a decision on a request to register a location as one where any fuel supplied will be used exclusively for an exempt use:
-- (g) a decision of a type that is prescribed by regulations to be a reviewable decision.
-
-(2) The application for internal review must be made within 40 working days after the date on which notice of the reviewable decision was given.
-
-(3) An internal review of the reviewable decision must be conducted in accordance with a process established from time to time by the Agency for that purpose, and must—
-
-- (a) confirm or vary the reviewable decision; or
-- (b) set aside the reviewable decision and substitute any other decision that the reviewer considers appropriate.
-
-(4) The internal review process of the Agency must require—
-
-- (a) that the internal review of a reviewable decision be conducted by a person who did not participate in the making of that decision; and
-- (b) that the internal review be conducted within a reasonable time; and
-- (c) that the applicant be notified of the decision on the internal review within 5 working days of it being made; and
-- (d) that reasons for the decision be provided to the applicant, together with notice of the decision.
-
-(5) If an internal review is conducted, the decision made on the internal review is to be treated as the Agency’s decision for the purposes of any appeal.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZD: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZD: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Appeals
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4058,21 +3597,19 @@ where—
 
 #### 65ZE Appeals
 
-(1) A person who is affected by a decision of the Agency that is reviewable under [section 65ZD(1)](#LMS56392) may appeal against that decision to the District Court within 30 days after the date on which notice of the decision was given.
-
-(2) On the hearing of the appeal, the District Court may confirm, vary, or set aside the decision or substitute for it any other decision that the Court considers appropriate.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZE: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZE: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Administration and enforcement
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4080,69 +3617,43 @@ where—
 
 #### 65ZF Agency, Director, and Auditor-General may require information
 
-(1) The Agency or the Director may require any person or regional council to provide to the Agency or the Director (as the case may be) information that the Agency or Director reasonably believes is relevant to the administration or enforcement of an RFT scheme.
-
-(2) For the purposes of this subpart, the Auditor-General has the same powers in respect of the records relevant to the administration of an RFT scheme, including the determination of regional fuel tax payable under the scheme, as the Auditor-General has under [Part 4](../2001/10-public-audit-act-2001.md#DLM88908) of the Public Audit Act 2001.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZF: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65ZF heading: amended, on 1 April 2021, by [section 11(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344120) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZF(1): replaced, on 1 April 2021, by [section 11(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344120) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZF: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56397"></a>
 
 #### 65ZG Inspection of records or other information
 
-(1) For the purpose of issuing an assessment under [section 65W](#LMS56375), or otherwise ascertaining whether the provisions of this Act have been, or are being, complied with by any person to whom this Act applies, the Agency or the Director may require that person to produce for inspection any records or other information in that person’s possession or control that are relevant to the regional fuel tax payable by the RF taxpayer.
-
-(2) The Agency or the Director may, in relation to any records or other information produced under subsection (1),—
-
-- (a) take extracts from the records or other information:
-- (b) make copies of the records or other information at the place of inspection:
-- (c) remove the records or other information if the Agency or the Director is satisfied that it is impracticable to copy the records or other information at the place of inspection.
-
-(3) If the Agency or the Director removes any records or other information under subsection (2)(c), the Agency or the Director must—
-
-- (a) issue a receipt for the records or other information to the person from whom the records or other information was taken; and
-- (b) return the records or other information as soon as practicable; and
-- (c) for as long as the records or other information is held by the Agency or the Director, allow the person from whom the records or other information was taken, at any reasonable time, to inspect, and obtain copies of, the records or other information at the premises where the records or other information is held.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZG: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65ZG(1): amended, on 1 April 2021, by [section 12(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZG(2): amended, on 1 April 2021, by [section 12(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZG(2)(c): amended, on 1 April 2021, by [section 12(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZG(3): amended, on 1 April 2021, by [section 12(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZG(3)(c): amended, on 1 April 2021, by [section 12(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344298) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZG: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS56398"></a>
 
 #### 65ZH Power to issue search warrant in respect of alleged offence
 
-(1) An issuing officer (within the meaning of [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or other thing if, on application made by an enforcement officer in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, he or she is satisfied that there are reasonable grounds—
-
-- (a) to suspect that an offence under [section 65ZI](#LMS56400) has been, is being, or will be committed; and
-- (b) to believe that the search will find evidential material in respect of the offence in the place, vehicle, or other thing.
-
-(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZH: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZH: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4150,37 +3661,19 @@ where—
 
 #### 65ZI Offences and penalties
 
-(1) A person commits an offence if the person knowingly or recklessly—
-
-- (a) refuses or fails to file a monthly return in accordance with [section 65V](#LMS56373); or
-- (b) refuses or fails to provide information relevant to the administration or enforcement of regional fuel tax that has been reasonably requested by the Agency or the Director; or
-- (c) in relation to the administration or enforcement of an RFT scheme, provides to the Agency or the Director any information that is false or misleading; or
-- (d) produces false records or information under [section 65ZG](#LMS56397); or
-- (e) refuses or fails to pay any regional fuel tax in accordance with [section 65X](#LMS56377); or
-- (f) evades the payment of any regional fuel tax payable by the person under this subpart; or
-- (g) refuses or fails to keep accounts or records required to be kept by any person for any purpose under this subpart; or
-- (h) makes a false or misleading statement in an application under [section 65ZC](#LMS56390) for an RFT rebate.
-
-(2) A person who commits an offence against subsection (1) is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $15,000:
-- (b) in the case of a person or an organisation other than an individual, to a fine not exceeding $75,000.
-
-(3) Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document in respect of an offence against subsection (1) may be filed at any time within 3 years after the date on which the offence was committed.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZI: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65ZI(1)(b): amended, on 1 April 2021, by [section 13](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344391) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 65ZI(1)(c): amended, on 1 April 2021, by [section 13](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS344391) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 65ZI: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Change to maximum rate of regional fuel tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4188,40 +3681,19 @@ where—
 
 #### 65ZJ Change to maximum rate of regional fuel tax
 
-(1) The Governor-General may from time to time, by Order in Council, amend [section 65C(3)](#LMS56343) to change the maximum rate of regional fuel tax under an RFT scheme.
-
-(2) An order made under subsection (1) that reduces the maximum rate of regional fuel tax does not have the effect of reducing any rate of regional fuel tax that has already been provided for in an order made under [section 65K](#LMS56356) before the amendment comes into force.
-
-(3) An order under this section—
-
-- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
-
-(4) *\[Repealed\]*
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZJ: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65ZJ(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 65ZJ(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 65ZJ: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### Regulations
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4229,56 +3701,19 @@ where—
 
 #### 65ZK Regulations
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations for 1 or more of the following purposes:
-
-- (a) prescribing information or any other thing that must be included in a proposal to establish, replace, or vary an RFT scheme:
-- (b) prescribing uses of fuel (other than use in a vehicle on a public road) that are exempt from regional fuel tax:
-- (c) prescribing matters in relation to registrations as a registered RF taxpayer under [section 65Q](#LMS56366) or registrations as a user of fuel for exempt uses under [section 65R](#LMS56368), including—
-  - (i) prescribing details of the registries to be maintained by the Agency:
-  - (ii) prescribing information to be provided together with, or in support of, applications for registration:
-  - (iii) prescribing evidence that may be considered by the Agency in connection with applications for registration:
-  - (iv) prescribing criteria that must be satisfied for registrations or factors to be considered by the Agency in making decisions related to registrations:
-  - (v) prescribing conditions to which registrations may be made subject by the Agency, including conditions requiring periodic reporting to the Agency by the registered persons:
-  - (vi) prescribing processes, procedures, or conditions relating to amendments to registrations, cancellations of registrations, or suspensions of registrations:
-  - (vii) imposing duties on registered persons to inform the Agency of any change in the information provided in or with an application for registration, or in relation to a registration, or to inform the Agency of any new information relevant to a registration:
-- (d) prescribing circumstances in which persons are entitled to an RFT rebate, including—
-  - (i) when an RF taxpayer has paid regional fuel tax in relation to a supply of fuel but has not been paid for that fuel:
-  - (ii) when the regional fuel tax paid by an RF taxpayer in relation to a supply of fuel resulted in a double payment of regional fuel tax with respect to that fuel:
-  - (iii) any other circumstance where it would be unjust or contrary to the policy of this subpart for regional fuel tax to be collected or kept:
-- (e) prescribing any information or other matter that must be provided to the Agency in support of an application for an RFT rebate:
-- (f) prescribing accounts or records to be kept by any person for any purpose under this subpart:
-- (g) prescribing an amount for the purposes of [section 65ZC(2)(b)](#LMS56390):
-- (h) prescribing types of decisions as reviewable decisions for the purposes of [section 65ZD(1)(g)](#LMS56392):
-- (i) providing for any other matter contemplated by this subpart, necessary for its administration, or necessary for giving it full effect.
-
-(2) The responsible Minister must consider whether to recommend the making of regulations under subsection (1)(b) and, when doing so, must have regard to the principle that regional fuel tax is intended to be borne only by those who use fuel on public roads.
-
-(3) If the responsible Minister recommends the making of regulations under subsection (1)(b), the Minister’s reasons for making the recommendation (including why the regulations are appropriate) must be set out in the explanatory note of the regulations.
-
-(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZK: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 65ZK(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 65ZK: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 ### No limitation
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Heading: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -4286,16 +3721,13 @@ where—
 
 #### 65ZL No limitation on claims by Agency to recover regional fuel tax
 
-A claim by the Agency to recover regional fuel tax, any penalty related to regional fuel tax, or any interest on any regional fuel tax or penalty, or in respect of any forfeiture proceedings, is not barred or otherwise affected by—
-
-- (a) the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100):
-- (b) any other enactment that prescribes a limitation period or other limitation defence.
-
 <details><summary>Amendment history</summary>
 
-- Section 65ZL: inserted, on 27 June 2018, by [section 5](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24685) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 65ZL: repealed, on 1 July 2024, by [section 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1472443"></a>
 
@@ -7800,6 +7232,206 @@ This Act continues to have effect, as if it had not been amended by [sections 11
 
 </details>
 
+<a id="LMS974682"></a>
+
+## Part 5 Provisions relating to Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974669"></a>
+
+#### 16 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927422)
+
+**Auckland RFT** means regional fuel tax payable under the Auckland RFT scheme
+
+**Auckland RFT order** means the [Land Transport Management (Regional Fuel Tax Scheme—Auckland) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md)
+
+**Auckland RFT reserve fund** means the regional fuel tax reserve fund operated by the Auckland Council under [section 65ZA](#LMS56382) in relation to the Auckland RFT scheme
+
+**Auckland RFT scheme** means the regional fuel tax scheme established by the Auckland RFT order
+
+**end date** means the close of 30 June 2024
+
+**RFT regulations** means the [Land Transport Management (Regional Fuel Tax) Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md).
+
+(2) Unless the context otherwise requires,—
+
+- (a) a reference in this Part, or in a provision referred to by this Part, to legislation repealed or revoked on the end date by the amendment Act is to that legislation as it was immediately before the end date; and
+- (b) any expression used in this Part, or in a provision referred to by this Part, that was defined by [section 65A](#LMS56340) or [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations immediately before the end date has the meaning given in that definition.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974670"></a>
+
+#### 17 Application
+
+[Clauses 18 to 25](#LMS974671) apply despite the repeal of [subpart 3](#LMS56407) of Part 2 of this Act, and the revocation of the Auckland RFT order and the RFT regulations, by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974671"></a>
+
+#### 18 Agency advice
+
+The Agency must, until the end of June 2025, continue to provide the Minister of Finance and the responsible Minister with the following advice on request, in accordance with [section 65N(a)](#LMS56361):
+
+- (a) advice in relation to [subpart 3](#LMS56407) of Part 2 of this Act:
+- (b) advice in relation to the Auckland RFT scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974672"></a>
+
+#### 19 Registries, record keeping, and returns
+
+(1) [Sections 65Q to 65T](#LMS56366) and [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations (which relate to the keeping of registries of RF taxpayers, users of fuel for exempt purposes, and exempt-use-only locations) continue to apply until the end of June 2025.
+
+(2) [Section 65U](#LMS56372) and [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations (which require RF taxpayers and others to keep records related to the acquisition or supply of fuel) continue to apply until the end of June 2025 in relation to any acquisition or supply to which the Auckland RFT scheme applied.
+
+(3) An RF taxpayer by whom Auckland RFT is payable in respect of any supplies or transfers of fuel in June 2024 must file a return for that month with the Agency in accordance with [section 65V](#LMS56373).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974673"></a>
+
+#### 20 Assessment and payment of tax
+
+[Sections 65O](#LMS56363), [65P](#LMS56365), [65W](#LMS56375), and [65X](#LMS56377), [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations, and [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md), and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) of the Auckland RFT order continue to apply until the end of June 2025 for the following purposes:
+
+- (a) the assessment, reassessment, payment, or recovery, under [section 65W](#LMS56375) or [65X](#LMS56377), of Auckland RFT for any period before the end date:
+- (b) the determination, payment, or recovery, under [section 65W](#LMS56375) or [65X](#LMS56377), of any filing penalty, late-payment penalty, under-reporting penalty, or enforcement costs in respect of Auckland RFT for any period before the end date:
+- (c) the repayment or credit under [section 65X](#LMS56377) of any RFT overpayment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974674"></a>
+
+#### 21 Accounting for regional fuel tax
+
+(1) The Agency must continue to account for the things referred to in [section 65Y(1)](#LMS56379) until [clause 22(2) to (4)](#LMS974678) (which relates to final accounting and payment between the Agency and the Auckland Council) has been complied with.
+
+(2) For each year until the year in which [clause 22(2) to (4)](#LMS974678) is complied with, the annual report of the Agency must continue to report on the Auckland RFT scheme and include the things referred to in [section 65Y(2)](#LMS56379).
+
+(3) The Agency must make a quarterly report to the responsible Minister under [section 65Y(3)](#LMS56379), and make the report available on its Internet site under section 65Y(4), for the quarter immediately before the end date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974678"></a>
+
+#### 22 Disbursement of proceeds
+
+**Top-up funding**
+
+(1) If, at any time between the end date and the end of June 2025, the Agency considers that the [section 65Z](#LMS56381) rebate reserve fund or other revenue that it holds from the Auckland RFT scheme is likely to be insufficient for the payment of rebates in relation to the Auckland RFT scheme or the payment of scheme administration or winding-up costs, it may require the Auckland Council to pay it an amount or amounts from the Auckland RFT reserve fund to fund those payments.
+
+**Final accounting and payment**
+
+(2) As soon as practicable after the end of June 2025, the Agency must account to the Auckland Council for the following:
+
+- (a) the [section 65Z](#LMS56381) rebate reserve fund as carried forward at the end date, any amount paid under subclause (1), and any other revenue from the Auckland RFT scheme that the Agency carried forward at the end date or received after the end date:
+- (b) any rebates that the Agency paid in relation to the Auckland RFT scheme after the end date, and any scheme administration or winding-up costs that the Agency carried forward at the end date or incurred after the end date.
+
+(3) If the amount of the things accounted for under subclause (2)(a) is greater than the amount of the agreed scheme establishment fee and the rebates and costs under subclause (2)(b), the Agency must, as soon as practicable, pay the difference to the Auckland Council.
+
+(4) If the amount of the things accounted for under subclause (2)(a) is less than the amount of the agreed scheme establishment fee and the rebates and costs under subclause (2)(b), the Auckland Council must, as soon as practicable, pay the difference to the Agency from the Auckland RFT reserve fund.
+
+(5) The obligation under [clause 4](#LMS56427) in Part 1 of this schedule for the Agency to pay the Crown $1,000,000 must be treated for all purposes as not applying and never having applied.
+
+**Interpretation**
+
+(6) In this clause,—
+
+- (a) the **agreed scheme establishment fee** is $1,000,000:
+- (b) **scheme administration or winding-up costs**—
+  - (i) means the Agency’s actual net costs and expenses, up to any limits set by the Minister of Finance and the responsible Minister after having consulted the Agency, arising (whether before or after the end date) out of the Agency’s performance of its functions and duties, and the exercise of its powers, under [subpart 3](#LMS56407) of Part 2 of this Act or this Part in relation to the Auckland RFT scheme; but
+  - (ii) excludes actual net costs and expenses relating to the establishment (rather than the ongoing operation) of the Auckland RFT scheme:
+- (c) the **section 65Z rebate reserve fund** is the fund held by the Agency that is made up of deductions under [section 65Z(2)](#LMS56381) from payments to the Auckland Council under section 65Z(1) in relation to the Auckland RFT scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974679"></a>
+
+#### 23 Regional fuel tax reserve fund
+
+(1) The Auckland Council must continue to operate the Auckland RFT reserve fund under [section 65ZA(1)(a)](#LMS56382) until it is spent.
+
+(2) During that time,—
+
+- (a) [section 65ZA(1)(b) and (c) and (2)](#LMS56382) continues to apply to deposits into, credits to, and use of the Auckland RFT reserve fund and the carrying forward and use of any credit balance; but
+- (b) in addition to being used in support of Projects 4, 6, and 12 in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) of the Auckland RFT order, the Auckland RFT reserve fund may be used to make payments in accordance with [clause 22(1) and (4)](#LMS974678).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974680"></a>
+
+#### 24 Rebates
+
+[Sections 65ZB](#LMS56384) and [65ZC](#LMS56390) and [regulations 5 to 8B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations continue to apply in relation to any application for a rebate that, before the end of October 2024 and in accordance with section 65ZC, is made by—
+
+- (a) an RF taxpayer who paid regional fuel tax on fuel under the Auckland RFT scheme; or
+- (b) a person to whom fuel was supplied, in the region for which the Auckland RFT scheme was established, in the period beginning on the start date of the Auckland RFT scheme and ending on the end date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS974681"></a>
+
+#### 25 Internal review, appeals, administration, and enforcement
+
+[Sections 65NA](#LMS474458), [65ZD to 65ZI](#LMS56392), and [65ZL](#LMS56406), and [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) of the RFT regulations, continue to apply in relation to anything done, or any omission to do anything,—
+
+- (a) before the end date; or
+- (b) at any later time as provided for by this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 1 July 2024, by [section 5(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
 <a id="DLM228068"></a>
 
 ## Schedule 1 Provisions relating to programmes
@@ -8212,6 +7844,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429), [5](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
