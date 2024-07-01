@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 13 June 1973
 
@@ -179,8 +179,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
   - (i) two-thirds of the amount by which those rates exceed $160, reduced by—
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $30,100, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $750,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $31,510, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $790,—
 
 whichever amount is smaller.
 
@@ -205,11 +205,11 @@ whichever amount is smaller.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2023, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/104-rates-rebate-specified-amounts-order-2023.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/104-rates-rebate-specified-amounts-order-2023.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2023 (SL 2023/104).
+- Section 3(1)(a)(ii): amended, on 1 July 2024, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2024 (SL 2024/43).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended, on 1 July 2023, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/104-rates-rebate-specified-amounts-order-2023.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/104-rates-rebate-specified-amounts-order-2023.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2023 (SL 2023/104).
+- Section 3(1)(b): amended, on 1 July 2024, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (and see [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) for saving provision) of the Rates Rebate (Specified Amounts) Order 2024 (SL 2024/43).
 - Section 3(1A): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -555,7 +555,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Rates Rebate (Specified Amounts) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/104-rates-rebate-specified-amounts-order-2023.md) (SL 2023/104)
+[Rates Rebate (Specified Amounts) Order 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/43-rates-rebate-specified-amounts-order-2024.md) (SL 2024/43)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [section 83](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290617)
 
