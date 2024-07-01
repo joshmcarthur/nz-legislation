@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 17 October 2002
 
@@ -395,10 +395,11 @@ All persons exercising functions in relation to the development and implementati
 
 (4) A delegation under [section 10](#DLM150593), until revoked, continues in force according to its tenor even if the Director by whom it was made has ceased to hold office.
 
-(5) No person is employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 10](#DLM150593).
+(5) No person is employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 10](#DLM150593).
 
 <details><summary>Amendment history</summary>
 
+- Section 11(5): editorial change made by the PCO, on 30 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 11(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -441,11 +442,12 @@ All persons exercising functions in relation to the development and implementati
 
 (4) A delegation under [section 11A](#DLM7053502), until revoked, continues in force according to its tenor even if the Director who made the delegation has ceased to hold office.
 
-(5) A person is not employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 11A](#DLM7053502).
+(5) A person is not employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 11A](#DLM7053502).
 
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, at 9.59 pm on 29 November 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 11B(5): editorial change made by the PCO, on 30 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 11B(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -3066,7 +3068,7 @@ A person who commits an offence against this Act is liable on conviction,—
   - (i) by the local authorities that are members of the relevant Civil Defence Emergency Management Group or Groups if the action or measure that caused the damage was undertaken by or on behalf of the Group or Groups; or
   - (ii) by the Crown if the action or measure that caused the damage was undertaken by or on behalf of the Crown.
 
-(8) Despite anything in subsection (7), if any emergency or anticipated emergency is a natural disaster within the meaning of the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) or within the meaning of any policy or contract of insurance, the loss or damage is to be treated as natural disaster damage for the purposes of that Act, policy, or contract.
+(8) Despite anything in subsection (7), if any emergency or anticipated emergency is a natural hazard within the meaning of the [Natural Hazards Insurance Act 2023](../2023/1-natural-hazards-insurance-act-2023.md#LMS509579) or within the meaning of any policy or contract of insurance, the loss or damage is to be treated as natural hazard damage for the purposes of that Act, policy, or contract.
 
 (9) Nothing in this section prevents the Crown or a Civil Defence Emergency Management Group from making any *ex gratia* payments it considers justifiable on the basis of hardship or fairness.
 
@@ -3085,6 +3087,7 @@ A person who commits an offence against this Act is liable on conviction,—
 - Section 109(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 109(3A): inserted, at 9.59 pm on 29 November 2016, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 109(3B): inserted, at 9.59 pm on 29 November 2016, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 109(8): amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 
 </details>
 
@@ -3926,6 +3929,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 Severe Weather Emergency Legislation Act 2023 (2023 No 4): [Part 1](../2023/4-severe-weather-emergency-legislation-act-2023.md#LMS822445)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
