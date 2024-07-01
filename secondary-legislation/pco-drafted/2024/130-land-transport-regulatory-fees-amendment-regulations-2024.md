@@ -10,7 +10,7 @@ gazetted: "2024-07-04"
 
 # Land Transport (Regulatory Fees) Amendment Regulations 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/130/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/130/en/2024-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -346,7 +346,7 @@ The Ministry of Transport produced a regulatory impact statement to help inform 
 
 A copy of this regulatory impact statement can be found at—
 
-- https://www.transport.govt.nz/about-us/what-we-do/regulatory-impact-assessment/
+- https://www.transport.govt.nz/documents-and-publications/results?Keyword=&TopicID=&DocumentTypeID=16&SortBy=NewestToOldest&action\_results=Search
 - https://treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
