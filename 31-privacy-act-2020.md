@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 30 June 2020
 
@@ -745,7 +745,6 @@ The information privacy principles are as follows:
 | (3) | In this IPP,— |  |  |
 |  | **prescribed binding scheme** means a binding scheme specified in regulations made under [section 213](#LMS151131) |  |  |
 |  | **prescribed country** means a country specified in regulations made under [section 214](#LMS138198). |  |  |
-|  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 13 |  |  |  |
@@ -3082,12 +3081,13 @@ In this subpart, unless the context otherwise requires,—
 - (a) the Accident Compensation Corporation:
 - (b) the Civil Aviation Authority of New Zealand:
 - (c) Health New Zealand:
-- (d) the Earthquake Commission:
+- (d) *\[Repealed\]*
 - (e) Education New Zealand:
 - (f) Fire and Emergency New Zealand:
 - (g) Housing New Zealand Corporation:
 - (h) the New Zealand Qualifications Authority:
 - (i) the Tertiary Education Commission:
+- (ia) Toka Tū Ake – Natural Hazards Commission:
 - (j) WorkSafe New Zealand.
 - (k) *\[Repealed\]*
 
@@ -3097,6 +3097,8 @@ In this subpart, unless the context otherwise requires,—
 
 - Section 138 **department**: replaced, on 7 August 2020, by [section 127](40-public-service-act-2020.md#LMS375535) of the Public Service Act 2020 (2020 No 40).
 - Section 138 **specified organisation** paragraph (c): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 138 **specified organisation** paragraph (d): repealed, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 138 **specified organisation** paragraph (ia): inserted, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Section 138 **specified organisation** paragraph (k): repealed, on 30 June 2024, by [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877) of the Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5).
 
 </details>
@@ -5224,6 +5226,8 @@ Self-contained Motor Vehicles Legislation Act 2023 (2023 No 24): [section 56](..
 Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2023 (SL 2023/80): [clause 12(2)](../../../secondary-legislation/pco-drafted/2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#LMS836506)
 
 Privacy (Information Sharing Agreement Facilitating Access to Information about Deaths) Order 2023 (SL 2023/43): [clause 18](../../../secondary-legislation/pco-drafted/2023/43-privacy-information-sharing-agreement-facilitating-access-to-information-about.md#LMS821387)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 31](../2022/75-statutes-amendment-act-2022.md#LMS600221)
 
