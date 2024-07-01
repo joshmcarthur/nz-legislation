@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Welfare (Cost Recovery) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2023-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2023
+**Version as at:** 1 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -55,6 +55,8 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)
 
+**call-out** means circumstances in which a veterinarian, having left a place or premises, has been recalled to duty for the purpose of undertaking an activity outside of the veterinarian’s normal hours of work
+
 **double time** means the rate for time worked at any of the following times on days other than public holidays:
 
 - (a) any time between 10 pm and 8 am on a weekday:
@@ -62,12 +64,36 @@ In these regulations, unless the context otherwise requires,—
 - (c) any time after midday on a Saturday:
 - (d) any time on a Sunday
 
+**Ministry holiday** means a day designated by the Director-General as a Ministry holiday and notified on a publicly accessible internet site maintained by or on behalf of the Ministry
+
+**penal time**—
+
+- (a) means time worked by a person during a 40-hour week from Monday to Sunday, or on a public holiday or Ministry holiday, for which the person is entitled by their employment agreement or any other agreement with the Ministry to penal rates; but
+- (b) excludes time worked at time and a half or double time, except as provided for in paragraph (e) of the definition of penal time worked at penal rate 1.0
+
+**penal time worked at penal rate 0.5** means either of the following:
+
+- (a) penal time worked between midnight and 2 am on a weekday (except on a public holiday or Ministry holiday) as part of a rostered period of work starting the previous day:
+- (b) the first 3 hours of penal time worked between midnight and midday on a Saturday (except on a public holiday or Ministry holiday)
+
+**penal time worked at penal rate 1.0** means any of the following:
+
+- (a) penal time worked between 2 am and 6 am on a weekday as part of a rostered period of work starting the previous day:
+- (b) penal time worked on a Saturday or Sunday, except penal time worked at penal rate 0.5:
+- (c) penal time worked on a public holiday or Ministry holiday:
+- (d) penal time, other than the first hour, worked during the 6-hour period from midnight to 6 am on a weekday as part of a rostered period of work starting during that 6-hour period:
+- (e) the first hour (or part-hour) of penal time that is worked—
+  - (i) at double time; and
+  - (ii) on a Saturday or Sunday as part of a rostered period of work starting between midnight and 6 am
+
+**penal time worked at penal rate 2.0** means the first hour (or part-hour) of penal time worked during the 6-hour period from midnight to 6 am on a weekday (except on a public holiday or Ministry holiday) as part of a rostered period of work starting during that 6-hour period
+
 **public holiday** has the meaning given by [section 5(1)](../../../act/public/2003/129-holidays-act-2003.md#DLM236395) of the Holidays Act 2003
 
 **standard working hours** means the hours between 8 am and 5 pm on any day except—
 
 - (a) a Saturday or a Sunday; or
-- (b) a public holiday
+- (b) a public holiday or Ministry holiday
 
 **time and a half** means the rate for time worked between the following times on days other than public holidays:
 
@@ -76,9 +102,16 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **call-out**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 - Regulation 3 **double time**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **Ministry holiday**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+- Regulation 3 **penal time**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+- Regulation 3 **penal time worked at penal rate 0.5**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+- Regulation 3 **penal time worked at penal rate 1.0**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+- Regulation 3 **penal time worked at penal rate 2.0**: inserted, on 1 July 2024, by [regulation 4(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 - Regulation 3 **public holiday**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 - Regulation 3 **standard working hours**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **standard working hours** paragraph (b): replaced, on 1 July 2024, by [regulation 4(2)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963261) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 - Regulation 3 **time and a half**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 - Regulation 3 **working hours**: revoked, on 1 July 2022, by [regulation 4(2)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
@@ -92,11 +125,49 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The fees and charges are exclusive of goods and services tax.
 
+<a id="LMS973751"></a>
+
+#### 4A Hourly rate charges
+
+(1) Charges specified in these regulations as payable at an hourly rate must be calculated by—
+
+- (a) adding together the total number of 15-minute units spent on the matter concerned; and
+- (b) multiplying the total number of units by 25% of the applicable hourly rate.
+
+(2) However, if the amount calculated under subclause (1) for a call-out is less than the minimum charge specified in [subpart 3](#LMS973770) of Part 2 of the Schedule, the amount payable is the minimum charge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2024, by [regulation 5](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963263) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+
+</details>
+
 <a id="DLM6465915"></a>
 
 #### 5 When fees and charges payable
 
 The fees and charges set out in the [Schedule](#DLM6465921) are payable on the making of the relevant application or on performance of the relevant service, as the case may require.
+
+<a id="LMS973754"></a>
+
+#### 5A Missed appointment charges
+
+(1) A missed appointment charge of $46.575 is payable for failing to make use of a scheduled booking with a veterinarian for a service without contacting the Ministry beforehand to cancel it.
+
+(2) The charge is payable—
+
+- (a) by the person, specified in the third column of [Part 1](#DLM6465936) of the Schedule, responsible for paying the costs of the service; and
+- (b) in addition to any other costs required to be paid under these regulations.
+
+(3) The charge becomes payable at the time the appointment is missed.
+
+(4) The charge is exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 July 2024, by [regulation 6](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963265) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+
+</details>
 
 <a id="DLM6465917"></a>
 
@@ -132,86 +203,111 @@ The [Animal Welfare Export Certificate Regulations 1999](https://github.com/josh
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Matter for which fee or charge payable** |  | **Fee or charge\*** | **Fee or charge payable by** |
-| 1 | Application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act for an animal welfare export certificate | $46.58 per application<br>Plus assessment charge—<br>- (a) on hourly basis after the first 15 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The applicant |
+| 1 | Application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act for an animal welfare export certificate, including any time worked by a veterinarian employed or engaged by the Ministry carrying out specialist functions or activities to support the application | $46.575 per application<br>Plus—<br>- (a) charge at an hourly rate after the first 15 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) charge at an hourly rate, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours (other than time worked by a veterinarian on a call-out):<br>- (c) call-out charge at an hourly rate plus any applicable daily rate, as specified in [subpart 3](#LMS973770) of Part 2, if time worked by a veterinarian on a call-out | The applicant |
 | 1A | Veterinarians employed or engaged by the Ministry being on call, outside standard working hours, (at the request of an exporter) to perform specialist functions and activities necessary for the export of live animals | $45 per on-call shift for each veterinarian (in addition to call-out charges, if any) | The exporter |
-| 1B | Veterinarians undertaking, outside standard working hours, specialist functions and activities necessary for the export of live animals | Minimum charge for 3 hours (plus any applicable daily rate), as specified in [subpart 2](#LMS719518) of Part 2 | The exporter |
-| 2 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations; and<br>- (b) not prescribed elsewhere in these regulations. | $67.50<br>Plus assessment charge—<br>- (a) on hourly basis after the first 30 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| 1B | Veterinarians undertaking specialist functions and activities necessary for the export of live animals outside of standard working hours, other than to support an application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act | All of the following—<br>- (a) charge at an hourly rate, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) charge at an hourly rate, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours (other than time worked by a veterinarian on a call-out):<br>- (c) call-out charge at an hourly rate plus any applicable daily charge, as specified in [subpart 3](#LMS973770) of Part 2, if time worked by a veterinarian on a call-out | The exporter |
+| 2 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations; and<br>- (b) not prescribed elsewhere in these regulations. | $67.50<br>Plus—<br>- (a) charge at an hourly rate after the first 30 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) charge at an hourly rate, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6465940) or [4](#DLM6465944) |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1 item 1: amended, on 1 July 2022, by [regulation 5(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 1 item 1: replaced, on 1 July 2024, by [regulation 7(1)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 - Schedule Part 1 item 1A: inserted, on 1 October 2023, by [regulation 4(1)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 1 item 1B: inserted, on 1 October 2023, by [regulation 4(1)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 1 item 1B: replaced, on 1 July 2024, by [regulation 7(2)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+- Schedule Part 1 item 2: amended, on 1 July 2024, by [regulation 7(3)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 - Schedule Part 1 item 2: amended, on 1 July 2022, by [regulation 5(2)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
 </details>
 
 <a id="LMS719519"></a>
 
-### Part 2 Assessment charges on hourly or daily basis
+### Part 2 Hourly and daily charges
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2: replaced, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 2: replaced, on 1 July 2024, by [regulation 7(4)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 
 </details>
 
 <a id="LMS719516"></a>
 
-#### Subpart 1 Assessment charges for time worked during standard working hours
+#### Subpart 1 Charges for time worked during standard working hours
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 subpart 1: inserted, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 2 subpart 1: replaced, on 1 July 2024, by [regulation 7(4)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 
 </details>
 
-Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on an hourly basis for time worked during standard working hours, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 15 minutes or 30 minutes, as the case may be, spent on assessing the matter concerned:
+The hourly rates for time worked during standard working hours are—
 
-|  |  |  |
+| **Category** |  | **Hourly rate** |
 | --- | --- | --- |
-| **Category** |  | **Fee** |
-| (a) | for each hour (excluding final part-hour) during standard working hours spent by a person employed or engaged by the Ministry under item 1 in [Part 1](#DLM6465936) of this schedule | $186.30 |
-| (b) | for each 15-minute block in final part-hour spent under paragraph (a) | $46.58 |
-| (c) | for each hour (excluding final part-hour) during standard working hours spent by a person employed or engaged by the Ministry under item 2 in [Part 1](#DLM6465936) of this schedule | $135.00 |
-| (d) | for each 15-minute block in final part-hour spent under paragraph (c) | $33.75 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule Part 2 subpart 1 item (a): amended, on 1 October 2023, by [regulation 4(2)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 1 item (c): amended, on 1 October 2023, by [regulation 4(2)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-
-</details>
+| (a) | for time worked during standard working hours by a person employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | $186.30 |
+| (b) | for time worked during standard working hours by a person employed or engaged by the Ministry under item 2 in [Part 1](#DLM6465936) of this schedule | $135.00 |
 
 <a id="LMS719518"></a>
 
-#### Subpart 2 Assessment charges for time working outside standard working hours
+#### Subpart 2 Charges for time worked outside standard working hours (other than call-outs)
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 subpart 2: inserted, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 2 subpart 2: replaced, on 1 July 2024, by [regulation 7(4)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 
 </details>
 
-Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on an hourly or daily basis for time worked outside standard working hours, that charge is to be determined as follows for the time spent on assessing the matter concerned:
+The hourly rates for time worked outside of standard working hours (other than call-outs) are—
 
-| **Category** |  | **Fee** |
+| **Category** |  | **Hourly rate** |
 | --- | --- | --- |
-| (a) | for time spent at time and a half by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $252.17 per hour or part-hour |
-| (b) | for time spent at double time by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $318.04 per hour or part-hour |
-| (c) | for time spent on a public holiday by a person employed or engaged by the Ministry under items 1, 1B, and 2 in [Part 1](#DLM6465936) of this schedule | $845.13 per day or part-day, plus $211.28 per hour or part-hour |
+| (a) | for time worked at time and a half by a person employed or engaged by the Ministry under item 1, 1B, or 2 in [Part 1](#DLM6465936) of this schedule | $198.89 |
+| (b) | for time worked at double time by a person employed or engaged by the Ministry under item 1, 1B, or 2 in [Part 1](#DLM6465936) of this schedule | $236.67 |
+| (c) | for penal time worked at penal rate 0.5 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a) or (b), plus an additional hourly rate of $39.90 |
+| (d) | for penal time worked at penal rate 1.0 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a) or (b), plus an additional hourly rate of $79.80 |
+| (e) | for penal time worked at penal rate 2.0 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a) or (b), plus an additional hourly rate of $159.60 |
+
+<a id="LMS973770"></a>
+
+#### Subpart 3 Call-out charges
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 subpart 2 item (a): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 2 item (a): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 2 item (b): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 2 item (b): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 2 item (c): amended, on 1 October 2023, by [regulation 4(3)(a)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
-- Schedule Part 2 subpart 2 item (c): amended, on 1 October 2023, by [regulation 4(3)(b)](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879436) of the Animal Welfare (Cost Recovery) Amendment Regulations 2023 (SL 2023/228).
+- Schedule Part 2 subpart 3: inserted, on 1 July 2024, by [regulation 7(4)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
 
 </details>
+
+<a id="LMS973766"></a>
+
+#### 1
+
+Call-out charges are calculated by adding together—
+
+- (a) the total hourly charge, based on time spent at the applicable hourly rates set out in [clause 3](#LMS973768); and
+- (b) any applicable daily charge set out in [clause 3](#LMS973768).
+
+<a id="LMS973767"></a>
+
+#### 2
+
+The minimum charge for a call-out is calculated by adding together—
+
+- (a) a charge for 3 hours of time at the applicable hourly rate set out in [clause 3](#LMS973768); and
+- (b) any applicable daily charge set out in [clause 3](#LMS973768).
+
+<a id="LMS973768"></a>
+
+#### 3
+
+The hourly and daily rates for call-outs are—
+
+| **Category** |  | **Hourly or daily rate** |
+| --- | --- | --- |
+| (a) | for time worked at time and a half by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | hourly rate of $198.89 |
+| (b) | for time worked at double time by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | hourly rate of $236.67 |
+| (c) | for time worked on a public holiday or Ministry holiday by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | hourly rate of $161.11<br>daily rate of $604.44 |
+| (d) | for penal time worked at penal rate 0.5 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a), (b) or (c), plus an additional hourly rate of $39.90 |
+| (e) | for penal time worked at penal rate 1.0 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a), (b) or (c), plus an additional hourly rate of $79.80 |
+| (f) | for penal time worked at penal rate 2.0 by a veterinarian employed or engaged by the Ministry under item 1 or 1B in [Part 1](#DLM6465936) of this schedule | the relevant hourly rate in item (a), (b) or (c), plus an additional hourly rate of $159.60 |
 
 <a id="DLM6465940"></a>
 
@@ -236,7 +332,13 @@ The costs in [clause 1](#DLM6465941) include, but are not limited to,—
 
 #### 3
 
-For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations made under the Act, a fee of $155 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations made under the Act, a fee at an hourly rate of $155 is payable by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3 clause 3: amended, on 1 July 2024, by [regulation 7(5)](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963269) of the Animal Welfare (Cost Recovery) Amendment Regulations 2024 (SL 2024/89).
+
+</details>
 
 <a id="DLM6465944"></a>
 
@@ -267,6 +369,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Welfare (Cost Recovery) Amendment Regulations 2024](../2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md#LMS963242) (SL 2024/89)
 
 [Animal Welfare (Cost Recovery) Amendment Regulations 2023](../2023/228-animal-welfare-cost-recovery-amendment-regulations-2023.md#LMS879429) (SL 2023/228)
 
