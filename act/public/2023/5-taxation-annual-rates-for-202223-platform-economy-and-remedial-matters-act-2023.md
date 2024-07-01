@@ -9,9 +9,9 @@ assent: "2023-03-31"
 
 # Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2024-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/5/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 31 March 2023
 
@@ -115,7 +115,7 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 
 (40) [Section 119(3)](#LMS749820) comes into force on 1 April 2026.
 
-(41) [Sections 124(1) and (2)](#LMS749832) and [158(2)](#LMS749877) come into force on 30 June 2026.
+(41) [Sections 124(1)](#LMS749832) and [158(2)](#LMS749877) come into force on 30 June 2026.
 
 (42) [Section 119(7)](#LMS749820) comes into force on 1 April 2027.
 
@@ -129,6 +129,7 @@ This Act is the Taxation (Annual Rates for 2022–23, Platform Economy, and Reme
 - Section 2(39): amended, on 31 March 2024, by [section 185(f)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by [section 185(g)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 2(39): amended, on 31 March 2024, by [section 185(h)](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS928645) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+- Section 2(41): amended, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -2239,7 +2240,7 @@ sections 121(2)-(7), 124(5) , 126(1), 130, 131, 132(1) and (4), 134, 135, 136, 1
 
 [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
-section 124(1) and (2) and 158(2) (s s2(41))
+section 124(1) and 158(2) (s s2(41))
 
 <a id="LMS749830"></a>
 
@@ -2320,9 +2321,7 @@ section 124(1) and (2) and 158(2) (s s2(41))
 
 (1) Repeal [section 5(6AA), (6AAB), (6A), (6AB), (6AC), (6B), and (7F)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877).
 
-(2) Replace [section 5(6BB)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877) with:
-
-> (6BB) For the purposes of this Act, any amount of RFT rebate paid under section 65ZC of the Land Transport Management Act 2003 to a registered person is treated as being consideration for a supply of services in the course or furtherance of the registered person’s taxable activity to the extent to which the RFT rebate relates to fuel used by the person for, or available for use by the person in, making taxable supplies.
+(2) *\[Repealed\]*
 
 (3) In [section 5(6D)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877), delete “(not being a public authority)”.
 
@@ -2413,6 +2412,12 @@ section 124(1) and (2) and 158(2) (s s2(41))
 (15) Subsection (7) applies to supplies made on or after 1 April 2011, but not to supplies for which an assessment has been made prior to 30 August 2022.
 
 (16) Subsection (9) applies to goods and services supplied on or after 1 April 2023.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(2): repealed, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
 
 <a id="LMS796909"></a>
 
@@ -4562,3 +4567,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [sections 184–201](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844424)
+
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
