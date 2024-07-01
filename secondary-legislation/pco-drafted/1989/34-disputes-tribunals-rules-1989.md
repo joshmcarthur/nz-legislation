@@ -10,9 +10,9 @@ gazetted: "1989-02-23"
 
 # Disputes Tribunal Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2023-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/34/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2023
+**Version as at:** 1 July 2024
 
 **Former title:** Disputes Tribunals Rules 1989
 
@@ -135,9 +135,9 @@ These rules apply to all proceedings under the Act.
 
 (1) The following fee is payable to the Tribunal at the time of the lodging of a claim:
 
-- (a) $45, if the total amount in respect of which an order of the Tribunal is sought under the claim is less than $2,000:
-- (b) $90, if the total amount in respect of which an order of the Tribunal is sought under the claim is $2,000 or more but less than $5,000:
-- (c) $180, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more.
+- (a) $59, if the total amount in respect of which an order of the Tribunal is sought under the claim is less than $2,000:
+- (b) $117, if the total amount in respect of which an order of the Tribunal is sought under the claim is $2,000 or more but less than $5,000:
+- (c) $234, if the total amount in respect of which an order of the Tribunal is sought under the claim is $5,000 or more.
 
 (2) No fee is payable in respect of any claim lodged under [rule 26(3)(b)](#DLM128883).
 
@@ -146,8 +146,11 @@ These rules apply to all proceedings under the Act.
 <details><summary>Amendment history</summary>
 
 - Rule 5: replaced, on 1 July 2013, by [rule 4](../2013/212-disputes-tribunals-fees-amendment-rules-2013.md#DLM5183412) of the Disputes Tribunals (Fees) Amendment Rules 2013 (SR 2013/212).
+- Rule 5(1)(a): amended, on 1 July 2024, by [rule 4(1)](../2024/104-disputes-tribunal-amendment-rules-2024.md#LMS961767) of the Disputes Tribunal Amendment Rules 2024 (SL 2024/104).
 - Rule 5(1)(a): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 5(1)(b): amended, on 1 July 2024, by [rule 4(2)](../2024/104-disputes-tribunal-amendment-rules-2024.md#LMS961767) of the Disputes Tribunal Amendment Rules 2024 (SL 2024/104).
 - Rule 5(1)(b): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
+- Rule 5(1)(c): amended, on 1 July 2024, by [rule 4(3)](../2024/104-disputes-tribunal-amendment-rules-2024.md#LMS961767) of the Disputes Tribunal Amendment Rules 2024 (SL 2024/104).
 - Rule 5(1)(c): amended, on 14 September 2018, by [rule 9](../2018/139-disputes-tribunal-amendment-rules-2018.md#LMS71547) of the Disputes Tribunal Amendment Rules 2018 (LI 2018/139).
 
 </details>
@@ -1057,6 +1060,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Disputes Tribunal Amendment Rules 2024](../2024/104-disputes-tribunal-amendment-rules-2024.md#LMS961761) (SL 2024/104)
 
 Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023 (SL 2023/18): [regulation 16(1)](../2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md#LMS814378)
 
