@@ -9,11 +9,19 @@ assent: "2022-05-13"
 
 # Protected Disclosures (Protection of Whistleblowers) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2022-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/20/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 **Assent:** 13 May 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Public Service Commission.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -144,7 +152,7 @@ This Act binds the Crown.
 
 (1) The following flowchart gives an overview of how this Act applies to a discloser:
 
-![Key concepts and what to do](20-protected-disclosures-protection-of-whistleblowers-act-2022/whistleblowerg1v20.jpg)
+![This graphic is a flow chart that is one-directional with arrows pointing to one or more options at each step. here is the flow chart described as a list. 1. Do you have a concern about behaviour in or by your organisation? Yes: 2. Are you a discloser as defined in section 8? If no 2A: This Act is not relevant to you if yes 3: Is your concern about serious wrongdoing as defined in section 10? if no 3A: This Act is not relevant to you if yes 3B: You have protections under this Act if you disclose the serious wrongdoing in accordance with sections 11 and 14 Note: a. Special rules apply to intelligence and security and international relations information b. You can seek information and guidance from an Ombudsman c. You do not have this Act's protections if you disclose in bad faith (section 9) or if you don't disclose in accordance with section 11 or 14 (for example, if you disclose straight to the media or on social media)](20-protected-disclosures-protection-of-whistleblowers-act-2022/whistleblowerflowchartg1v33.jpg)
 
 **Protections under this Act**
 
@@ -892,9 +900,16 @@ The [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislat
 | Racism | Human Rights Commission |
 | Sector regulation | Commerce Commission |
 | Social support or benefits | Ombudsman |
+| Sport and recreation | Integrity Sport and Recreation Commission |
 | State services | Public Service Commission<br>The Treasury (for State-owned enterprises, Crown companies, and organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989) |
 | Transport and transport safety issues | Ministry of Transport |
 | Whistleblowing and protected disclosures | Ombudsman |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Sport and recreation: inserted, on 1 July 2024, by [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+
+</details>
 
 <a id="LMS310194"></a>
 
@@ -966,22 +981,22 @@ In [section 26(1)(a) and (b), (3), and (4)](../1975/9-ombudsmen-act-1975.md#DLM4
 
 In [section 29](../1975/9-ombudsmen-act-1975.md#DLM431189), replace “Protected Disclosures Act 2000” with “Protected Disclosures (Protection of Whistleblowers) Act 2022”.
 
-**Legislative history**
+**Notes**
 
-2020-06-24 Introduction (Bill 294–1)
+### 1 General
 
-2020-06-30 First reading and referral to Education and Workforce Committee
+This is a consolidation of the Protected Disclosures (Protection of Whistleblowers) Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-03-29 Reported from Education and Workforce Committee
+### 2 Legal status
 
-(Bill 294–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-11-09 Second reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2022-03-08 Committee of the whole House
+### 3 Editorial and format changes
 
-2022-05-10 Third reading
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-2022-05-13 Royal assent
+### 4 Amendments incorporated in this consolidation
 
-This Act is administered by the Public Service Commission.
+Integrity Sport and Recreation Act 2023 (2023 No 48): [section 59](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS816810)
