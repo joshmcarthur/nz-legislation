@@ -10,9 +10,9 @@ gazetted: "2018-06-27"
 
 # Land Transport Management (Regional Fuel Tax Scheme—Auckland) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/103/en/2024-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/103/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2024
+**Version as at:** 1 July 2024
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Land Transport Management (Regional Fuel Tax Scheme—Auckland) Order 2018: revoked, on 1 July 2024, by [section 8(b)](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS932377) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
 
 This order is made under [section 65K(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472478) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)—
 
@@ -163,6 +169,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 7](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936806)
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 7](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936806), [8(b)](../../../act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS932377)
 
 [Land Transport Management (Regional Fuel Tax Scheme—Auckland) Amendment Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/49-land-transport-management-regional-fuel-tax-schemeauckland-amendment-order-2023.md) (SL 2023/49)
