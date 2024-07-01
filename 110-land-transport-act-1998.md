@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 8 December 1998
 
@@ -8304,7 +8304,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 98(1)(a)(i): replaced, on 1 March 2024, by [section 16(3)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(2): amended, on 1 December 2009, by [section 25(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(3): amended, on 1 March 2024, by [section 16(4)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
-- Section 98(3)(b): editorial change made by the PCO, on 21 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 98(3)(b): editorial change made by the PCO, on 22 November 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(i) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 98(3)(b): amended, on 1 March 2024, by [section 16(5)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(3A): inserted, on 1 March 2024, by [section 16(6)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS835432) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 98(4): amended, on 1 December 2009, by [section 25(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -12265,7 +12265,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
   - (i) separate targets for different classes of imported vehicles; and
   - (ii) targets adjusted for vehicle weights; and
   - (iii) formulas for calculating targets, including vehicle weight-adjusted targets; and
-  - (iv) targets in respect of any calendar year after 2027, beginning on 1 January of the relevant calendar year:
+  - (iv) targets in respect of any calendar year after 2024, beginning on 1 January of the relevant calendar year:
 - (k) requiring vehicle importers to include, among the vehicles they import in any given year, a minimum proportion of vehicles with zero carbon dioxide emissions:
 - (l) prescribing procedures and requirements for the purposes of banking and transferring carbon dioxide credits:
 - (m) prescribing procedures and requirements for deferring an obligation to meet carbon dioxide emissions targets:
@@ -12314,6 +12314,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 <details><summary>Amendment history</summary>
 
 - Section 167C: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 167C(1)(j)(iv): amended, on 1 July 2024, by [section 6](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965075) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
 - Section 167C(1)(n): amended, on 26 November 2022, by [section 4(1)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 - Section 167C(1)(o): amended, on 26 November 2022, by [section 4(2)](../2022/64-land-transport-clean-vehicles-amendment-act-no-2-2022.md#LMS788072) of the Land Transport (Clean Vehicles) Amendment Act (No 2) 2022 (2022 No 64).
 
@@ -12904,22 +12905,20 @@ For the purposes of this Part, a vehicle is **imported** into New Zealand at the
 - (b) for the calendar year beginning on 1 January 2024,—
   - (i) for Type A vehicles, 133.9 grams; and
   - (ii) for Type B vehicles, 201.9 grams; and
-- (c) for the calendar year beginning on 1 January 2025,—
-  - (i) for Type A vehicles, 112.6 grams; and
-  - (ii) for Type B vehicles, 155 grams; and
-- (d) for the calendar year beginning on 1 January 2026,—
-  - (i) for Type A vehicles, 84.5 grams; and
-  - (ii) for Type B vehicles, 116.3 grams; and
-- (e) for the calendar year beginning on 1 January 2027 and, subject to paragraph (f), any subsequent year,—
-  - (i) for Type A vehicles, 63.3 grams; and
-  - (ii) for Type B vehicles, 87.2 grams; and
-- (f) for any calendar year after 2027, any target set by regulations made under [section 167C(1)(j)(iv)](#LMS649475).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) for any calendar year after 2024, any target set by regulations made under [section 167C(1)(j)(iv)](#LMS649475).
 
 (2) Every reference to **grams** in subsection (1) must be read as a reference to grams of carbon dioxide per kilometre.
 
 <details><summary>Amendment history</summary>
 
 - Section 175: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 175(1)(c): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+- Section 175(1)(d): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+- Section 175(1)(e): repealed, on 1 July 2024, by [section 7(1)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
+- Section 175(1)(f): amended, on 1 July 2024, by [section 7(2)](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965076) of the Land Transport (Clean Vehicle Standard) Amendment Act 2024 (2024 No 26).
 
 </details>
 
@@ -16211,6 +16210,12 @@ An enforcement authority may, in relation to infringement offences against regul
 
 1986 No 6 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
+2026-01-01
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations (No 2) 2024](../../../secondary-legislation/pco-drafted/2024/211-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#LMS991656)
+
+These regulations deemed revoked on close of 31 December 2025 unless confirmed prior to that date. (See section 269(7) above. The regulations’ explanatory note states that they are a confirmable instrument, and the RIS makes it clear that the fees are being increased to collect more revenue for land transport.)
+
 **Example**
 
 |  |  |  |
@@ -17506,6 +17511,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Clean Vehicle Standard) Amendment Act 2024](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965054) (2024 No 26)
 
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
