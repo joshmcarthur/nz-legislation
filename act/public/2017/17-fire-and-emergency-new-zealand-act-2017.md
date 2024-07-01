@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 1 July 2024
 
 **Assent:** 11 May 2017
 
@@ -3282,12 +3282,20 @@ SR 2005/153 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However,—
 
-- (a) if any fire or suspected fire is a natural disaster within the meaning of the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), the damage must be treated as damage by natural disaster fire; and
-- (b) if any damage to property is natural disaster damage, the damage must be treated as damage by natural disaster.
+- (a) if any fire or suspected fire is a natural hazard within the meaning of the [Natural Hazards Insurance Act 2023](../2023/1-natural-hazards-insurance-act-2023.md#LMS509579), the damage must be treated as damage by natural hazard fire; and
+- (b) if any damage to property is natural hazard damage, the damage must be treated as damage by natural hazard.
 
-(3) In this section, **natural disaster damage** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993.
+(3) In this section, **natural hazard damage** has the same meaning as in [section 24](../2023/1-natural-hazards-insurance-act-2023.md#LMS752246) of the Natural Hazards Insurance Act 2023.
 
 1975 No 42 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(2)(a): amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 160(2)(b): amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 160(3): replaced, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+
+</details>
 
 <a id="DLM6678693"></a>
 
@@ -5606,6 +5614,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
 [Fire and Emergency New Zealand (Levy) Amendment Act 2023](../2023/15-fire-and-emergency-new-zealand-levy-amendment-act-2023.md#LMS756103) (2023 No 15)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Statutes Amendment Act 2022 (2022 No 75): [sections 44–51](../2022/75-statutes-amendment-act-2022.md#LMS600105)
 
