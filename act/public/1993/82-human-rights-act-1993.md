@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2022
+**Version as at:** 1 July 2024
 
 **Assent:** 10 August 1993
 
@@ -1902,11 +1902,18 @@ Where any conduct, practice, requirement, or condition that is not apparently in
 
 (2) Subsection (1) does not apply if B knowingly made a false allegation or otherwise acted in bad faith.
 
-(3) Any breach of [section 22(1)](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301329) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 is unlawful under this Act. The rest of this Act applies to that breach (so that, for example, [section 68](#DLM304661) of this Act applies to treat employee actions or omissions as done or omitted by their employer).
+(3) The following is unlawful under this Act:
+
+- (a) a breach of [section 22(1)](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301329) of the Protected Disclosures (Protection of Whistleblowers) Act 2022:
+- (b) a breach of [section 40(1)](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS806261) of the Integrity Sport and Recreation Act 2023 to which section 40(4) of that Act applies.
+
+(4) The rest of this Act applies to a breach referred to in subsection (3) (so that, for example, [section 68](#DLM304661) of this Act applies to treat an employee’s actions or omissions as done or omitted by their employer).
 
 <details><summary>Amendment history</summary>
 
 - Section 66: replaced, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
+- Section 66(3): replaced, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
+- Section 66(4): inserted, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 
 </details>
 
@@ -5664,7 +5671,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Remuneration Authority Legislation Act 2022 (2022 No 74): [subpart 3](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563747)
+Integrity Sport and Recreation Act 2023 (2023 No 48): [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154)
+
+Remuneration Authority Legislation Act 2022 (2022 No 74): Part 2 [subpart 3](../2022/74-remuneration-authority-legislation-act-2022.md#LMS563747)
 
 New Zealand Bill of Rights (Declarations of Inconsistency) Amendment Act 2022 (2022 No 45): [Part 2](../2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md#LMS324108)
 
