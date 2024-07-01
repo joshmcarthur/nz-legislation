@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2023-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2023
+**Version as at:** 1 July 2024
 
 Anand Satyanand, Governor-General
 
@@ -339,6 +339,11 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 43 | Performance of a function, power, or duty that is—<br>- required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices; and<br>- not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
 | 44 | Application for approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM437413) |
 | 45 | Application to renew approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
+| 46 | Application to list as a beekeeper under the Animal Products Notice: General Export Requirements for Bee Products dated 16 May 2024 or any replacement notice | $135 per application |
+| 47 | Application to renew listing as a beekeeper under the Animal Products Notice: General Export Requirements for Bee Products dated 16 May 2024 or any replacement notice | $67.50 per application |
+| 48 | Application for a bee product, sourced from a beekeeper whose listing has expired, to be assessed as fit for purpose under the Animal Products Notice: General Export Requirements for Bee Products dated 16 May 2024 or any replacement notice | $135 per application<br>plus assessment charge on hourly basis after the first 60 minutes as specified in [Part 2](#DLM437413) |
+| 49 | Application to re-establish eligibility for export with an official assurance under the Animal Products Notice: Official Assurance Requirements, dated 20 September 2023, or any replacement notice | $135 per application <br>plus assessment charge on hourly basis after the first 60 minutes as specified in [Part 2](#DLM437413) |
+| 50 | Failure to make use of a scheduled veterinarian booking without giving the Ministry prior notice of cancellation of the booking | $46.575 |
 | \*Fee or charge exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417) |  |  |
 
 <details><summary>Amendment history</summary>
@@ -364,6 +369,11 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 - Schedule 1 Part 1 item 41A: inserted, on 1 October 2023, by [regulation 4(3)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
 - Schedule 1 Part 1 item 44: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule 1 Part 1 item 45: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 46: inserted, on 1 July 2024, by [regulation 4(1)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 1 item 47: inserted, on 1 July 2024, by [regulation 4(1)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 1 item 48: inserted, on 1 July 2024, by [regulation 4(1)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 1 item 49: inserted, on 1 July 2024, by [regulation 4(1)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 1 item 50: inserted, on 1 July 2024, by [regulation 4(1)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 
 </details>
 
@@ -490,6 +500,33 @@ The charges set out in this Part apply where any verification function under the
 
 The charges set out in this Part are exclusive of goods and services tax, and goods and services tax on these charges will be added to the total invoice.
 
+<a id="LMS973067"></a>
+
+#### 2A
+
+Costs specified in this Part as an hourly charge or rate must be calculated by—
+
+- (a) adding together the total number of 15-minute units spent by an officer or employee of the Ministry on a verification function; and
+- (b) multiplying the total number of units by 25% of the applicable hourly rate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7 clause 2A: inserted, on 1 July 2024, by [regulation 4(2)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+
+</details>
+
+<a id="LMS973069"></a>
+
+#### 2B
+
+However, if the amount calculated under [clause 2A](#LMS973067) is less than a minimum charge specified in item 3 of the table, the charge payable is the minimum charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7 clause 2B: inserted, on 1 July 2024, by [regulation 4(2)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+
+</details>
+
 <a id="DLM1409005"></a>
 
 #### 3
@@ -498,7 +535,7 @@ In this Part,—
 
 **a 4 × 10 hour day roster** means designated hours of work that are identified by the employer as a 4 × 10 hour day roster
 
-**after-hours callout charges** refer to charges payable for hours where a veterinary or non-veterinary verifier performs verification functions at any place or premises outside normal agreed hours of work, and are chargeable for those hours in substitution for any establishment or circuit charges
+**after-hours call-out** means circumstances in which a veterinary or non-veterinary verifier, having left a place or premises, has been recalled to duty for the purpose of carrying out a verification function outside of that verifier’s normal hours of work
 
 **breakfast shift** refers to the situation where the verification functions carried out by a verifier in any day are commenced before 6 am
 
@@ -510,11 +547,20 @@ In this Part,—
 
 **establishment charges** refer to charges payable in respect of any place or premises where the verification functions are performed by Ministry verifiers who are permanently or semi-permanently based at the place or premises
 
+**Ministry holiday** means a day designated by the Director-General as a Ministry holiday and notified on a publicly accessible internet site maintained by or on behalf of the Ministry
+
 **non-veterinary verifier** means a verifier who is not a veterinarian registered under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858)
+
+**normal time** means time worked by a verifier, excluding time worked—
+
+- (a) at time and a half; or
+- (b) at double time; or
+- (c) at penal time; or
+- (d) on an after-hours call-out
 
 **penal rate 0.5** means—
 
-- (a) if a shift starts before midnight and continues after midnight, the rate per hour of penal time worked by an employee during the period between midnight and 2 am Monday to Friday (on a day other than a statutory holiday) if a shift starts before midnight and continues after midnight, the rate per hour of penal time worked by an employee during the period between midnight and 2 am Monday to Friday (on a day other than a statutory holiday); and
+- (a) if a shift starts before midnight and continues after midnight, the rate per hour of penal time worked by an employee during the period between midnight and 2 am Monday to Friday (on a day other than a public holiday or Ministry holiday); and
 - (b) the rate per hour of the first 3 hours of penal time worked by an employee during the period between—
   - (i) midnight at the end of Friday; and
   - (ii) midday Saturday; and
@@ -524,16 +570,18 @@ In this Part,—
 
 - (a) if a shift starts before midnight and continues after midnight, the rate for every hour of penal time worked by an employee during the period between 2 am and 6 am Monday to Friday; and
 - (b) the rate for every hour of penal time worked by an employee during the period midnight at the end of Friday to midnight at the end of Sunday other than hours to which penal rate 0.5 applies; and
-- (c) the rate for every hour of penal time worked by an employee on a statutory holiday; and
+- (c) the rate for every hour of penal time worked by an employee on a public holiday or Ministry holiday; and
 - (d) if a shift starts after midnight but before 6 am, the rate for every hour of penal time (other than the first hour) worked by an employee during the period between midnight and 6 am Monday to Friday; and
 - (e) if a shift starts after midnight but before 6 am, the rate for the first hour (or part-hour) of penal time worked by an employee during a period of double time that falls between midnight at the end of Friday and midnight at the end of Sunday
 
-**penal rate 2.0** means, if a shift starts after midnight, the rate for the first hour (or part-hour) of penal time worked by an employee during the period between midnight and 6 am Monday to Friday (other than a statutory holiday)
+**penal rate 2.0** means, if a shift starts after midnight, the rate for the first hour (or part-hour) of penal time worked by an employee during the period between midnight and 6 am Monday to Friday (other than a public holiday or Ministry holiday)
 
 **penal time** means—
 
-- (a) hours worked by a verifier for which the verifier is entitled, by his or her contract of employment, to penal rates, being hours worked within a 40-hour week from Monday to Sunday or on a statutory holiday; but
+- (a) hours worked by a verifier for which the verifier is entitled, by his or her contract of employment, to penal rates, being hours worked within a 40-hour week from Monday to Sunday or on a public holiday or Ministry holiday; but
 - (b) does not include overtime, unless expressly stated otherwise in these regulations
+
+**public holiday** has the meaning given by [section 44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003
 
 **reserve rate** refers to the rate for hours worked by a reserve verifier
 
@@ -549,13 +597,21 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 7 clause 3 **penal rate 0.5** paragraph (a): replaced, on 1 October 2023, by [regulation 4(4)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
+- Schedule 1 Part 7 clause 3 **after-hours call-out**: inserted, on 1 July 2024, by [regulation 4(4)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 clause 3 **after-hours callout charges**: revoked, on 1 July 2024, by [regulation 4(4)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 clause 3 **Ministry holiday**: inserted, on 1 July 2024, by [regulation 4(3)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 clause 3 **normal time**: inserted, on 1 July 2024, by [regulation 4(3)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 clause 3 **penal rate 0.5** paragraph (a): replaced, on 1 July 2024, by [regulation 4(5)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 - Schedule 1 Part 7 clause 3 **penal rate 0.5** paragraph (c): revoked, on 1 October 2023, by [regulation 4(5)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
 - Schedule 1 Part 7 clause 3 **penal rate 1.0** paragraph (a): replaced, on 1 October 2023, by [regulation 4(6)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
+- Schedule 1 Part 7 clause 3 **penal rate 1.0** paragraph (c): amended, on 1 July 2024, by [regulation 4(6)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 - Schedule 1 Part 7 clause 3 **penal rate 1.0** paragraph (d): replaced, on 1 October 2023, by [regulation 4(7)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
 - Schedule 1 Part 7 clause 3 **penal rate 1.0** paragraph (e): inserted, on 1 October 2023, by [regulation 4(7)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
 - Schedule 1 Part 7 clause 3 **penal rate 2.0**: replaced, on 1 October 2023, by [regulation 4(8)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
+- Schedule 1 Part 7 clause 3 **penal rate 2.0**: amended, on 1 July 2024, by [regulation 4(7)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 - Schedule 1 Part 7 clause 3 **penal time**: replaced, on 1 October 2023, by [regulation 4(9)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
+- Schedule 1 Part 7 clause 3 **penal time** paragraph (a): amended, on 1 July 2024, by [regulation 4(8)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 clause 3 **public holiday**: inserted, on 1 July 2024, by [regulation 4(3)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 
 </details>
 
@@ -563,42 +619,45 @@ In this Part,—
 | --- | --- | --- | --- |
 | **1** | **Establishment charge** |  |  |
 | A | *Basic hourly charge on export and game sectors* |  |  |
-|  | For each hour normal time (but not penal time hours or 1½ or double time hours) spent by a verifier in verification functions |  | $51.40 |
+|  | For each hour of normal time spent by a verifier in verification functions |  | $48.35 |
 | B | *Hourly charges for verifiers* |  |  |
 | (1) | Veterinary verifier— |  |  |
 |  | (a) | non-shift rates— |  |
-|  |  | per hour | $79.80 |
-|  |  | per hour at 1½ time | $119.70 |
-|  |  | per hour at double time | $159.60 |
+|  |  | per hour at normal time | the basic hourly charge specified in item A, plus an additional rate of $79.80 per verifier per hour working at normal time |
+|  |  | per hour at 1½ time | $168.05 |
+|  |  | per hour at double time | $207.95 |
 |  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $39.90 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $79.80 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $159.60 per hour per verifier for penal time worked at penal rate 2.0 |
-|  | (d) | reserve rate | $79.80 per hour for each hour worked by a reserve verifier |
+|  | (d) | reserve rate | the basic hourly charge specified in item A, plus an additional rate of $79.80 per hour per reserve verifier |
+|  | (e) | charges for after-hours call-outs (other than on public holidays or Ministry holidays) | $149.18 per hour per verifier working at 1½ time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  |  |  | $182.79 per hour per verifier working at double time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  | (f) | charges for after-hours call-outs (public holidays or Ministry holidays) | $115.57 per hour per verifier, plus $537.77 per day per verifier |
 | (2) | Supervising veterinary verifier— |  |  |
 |  | (a) | non-shift rates— |  |
-|  |  | per hour | $88.10 |
-|  |  | per hour at 1½ time | $132.10 |
-|  |  | per hour at double time | $176.20 |
+|  |  | per hour normal time | the basic hourly charge specified in item A, plus an additional rate of $88.10 per verifier per hour working at normal time |
+|  |  | per hour at 1½ time | $180.50 |
+|  |  | per hour at double time | $224.55 |
 |  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rate specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $44.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $88.10 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $176.20 per hour per verifier for penal time worked at penal rate 2.0 |
-|  | (d) | reserve rate | $88.10 per hour for each hour worked by a reserve verifier |
-| <br> |  |  |  |
+|  | (d) | reserve rate | the basic hourly charge specified in item A, plus an additional rate of $88.10 per hour per reserve verifier |
+|  | (e) | charges for after-hours call-outs (other than on public holidays or Ministry holidays) | $169.08 per hour per verifier working at 1½ time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  |  |  | $209.32 per hour per verifier working at double time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  | (f) | charges for after-hours call-outs on public holidays or Ministry holidays | $128.84 per hour per verifier, plus $643.91 per day per verifier |
 | **2** | **Circuit charge** |  |  |
-|  | *Hourly charges for verifiers* |  |  |
-|  | (for all verification activities) |  |  |
+|  | *Hourly charges for verifiers (for all verification activities)* |  |  |
 |  | Verifier— |  |  |
-|  | (a) | non-penal rates— |  |
-|  |  | per hour | $230.50 |
-|  |  | per hour at 1½ time | $264.00 |
-|  |  | per hour at double time | $352.00 |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $230.50 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
-| **3** | **After-hours callout charge** |  |  |
-| A | *Minimum charge* |  |  |
-|  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate $8.70 breakfast shift charge, if applicable) |
-| B | *Hourly charges for verifiers* |  |  |
-|  | (a) | per hour | $75.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
-|  | (b) | per hour at 1½ time | $125.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
-|  | (c) | per hour at double time | $150.00 (plus flat rate $8.70 breakfast shift charge, if applicable) |
-| <br> |  |  |  |
+|  | (a) | non–penal rates | $206.70 per hour per verifier working at normal time |
+|  |  |  | $250.62 per hour per verifier working at 1½ time |
+|  |  |  | $294.54 per hour per verifier working at double time |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $43.92 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $87.84 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $175.68 per hour per verifier for penal time worked at penal rate 2.0 |
+|  | (c) | charges for after-hours call-outs (other than on public holidays or Ministry holidays) | $217.68 per hour per verifier working at 1½ time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  |  |  | $250.62 per hour per verifier working at double time (plus flat rate of $8.70 breakfast shift charge, if applicable) |
+|  | (d) | charges for after-hours call-outs on public holidays or Ministry holidays | $184.74 per hour per verifier, plus $527.05 per day per verifier |
+| **3** | **Minimum charges for after-hours call-outs** |  |  |
+| A | *Minimum charge for after-hours call-outs (other than on public holidays or Ministry holidays)* |  |  |
+|  | If a verifier is required to attend an after-hours call-out (other than on a public holiday or Ministry holiday), the minimum charge payable is 3 hours at the applicable hourly rate under item 1B(1)(e) or (2)(e) or item 2(c), plus flat rate of $8.70 breakfast shift (if applicable) |  |  |
+| B | *Minimum charge for after-hours call-outs on public holidays or Ministry holidays* |  |  |
+|  | If a verifier is required to attend an after-hours call-out on a public holiday or Ministry holiday, the minimum charge payable is 3 hours at the applicable hourly rate under item 1B(1)(f) or (2)(f) or item 2(d), plus the applicable daily rate under those items |  |  |
 | **4** | **Disestablishment charges** |  |  |
 | A | *Where verifier employed by operator for less than 12 months* |  |  |
 |  | Either—<br>- (a) the actual cost of transfer or relocation; or<br>- (b) the actual cost of retraining; or<br>- (c) the actual cost of the matters specified in paragraphs (a) and (b), if both are applicable; or<br>- (d) the lesser of—<br>- (i) the actual cost of redundancy; or<br>- (ii) the amount derived by multiplying the total ordinary pay during the period employed by 0.04165—<br>but in no case is the charge under paragraph (a), (b), (c), or (d) to exceed $55,000. |  |  |
@@ -610,117 +669,156 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 7 table item 1A: amended, on 1 October 2023, by [regulation 4(10)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B: amended, on 1 July 2022, by [regulation 5(1)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 7 table item 1B(1)(a): replaced, on 1 October 2023, by [regulation 4(11)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B(1)(c): replaced, on 1 October 2023, by [regulation 4(12)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B(1)(d): amended, on 1 October 2023, by [regulation 4(13)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B(2)(a): replaced, on 1 October 2023, by [regulation 4(14)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B(2)(c): replaced, on 1 October 2023, by [regulation 4(15)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 table item 1B(2)(d): amended, on 1 October 2023, by [regulation 4(16)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 7 item 2 relating to circuit charge: replaced, on 1 July 2019, by [regulation 5(2)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202517) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
-- Schedule 1 Part 7 table item 2: amended, on 1 July 2022, by [regulation 5(2)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 7 table item 1: replaced, on 1 July 2024, by [regulation 4(9)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 table item 2: replaced, on 1 July 2024, by [regulation 4(9)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+- Schedule 1 Part 7 table item 3: replaced, on 1 July 2024, by [regulation 4(9)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 
 </details>
 
 <a id="DLM437459"></a>
 
-### Part 8 Unit charges, hourly rates, callout charges, and on-call charges in respect of export of live animals and animal germplasm
+### Part 8 Unit charges, hourly rates, after-hours call-out charges, and on-call charges in respect of export of live animals and animal germplasm
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 8: replaced, on 1 July 2019, by [regulation 5(3)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202517) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
-- Schedule 1 Part 8 heading: amended, on 1 July 2022, by [regulation 5(3)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: replaced, on 1 July 2024, by [regulation 4(10)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 
 </details>
 
-<a id="LMS717815"></a>
+<a id="LMS973541"></a>
 
-###### Interpretation
+###### Preliminary provisions
+
+<a id="LMS973543"></a>
+
+#### 1
+
+Costs specified in this Part as payable at an hourly rate must be calculated by—
+
+- (a) adding together the total number of 15-minute units spent by a recognised person employed or engaged by the Ministry on an activity; and
+- (b) multiplying the total number of units by 25% of the applicable hourly rate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8 clause 1: inserted, on 1 July 2024, by [regulation 4(10)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+
+</details>
+
+<a id="LMS973544"></a>
+
+#### 2
+
+However, if the amount calculated under [clause 1](#LMS973543) is less than a minimum charge specified in item 3 of the table, the charge payable is the minimum charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8 clause 2: inserted, on 1 July 2024, by [regulation 4(10)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
+
+</details>
+
+<a id="LMS973565"></a>
+
+#### 3
 
 In this Part,—
 
-**double time** means the rate for time worked at any of the following times on days other than public holidays:
+**after-hours call-out** means circumstances in which a person, having left a place or premises, has been recalled to duty for the purpose of carrying out an activity outside of that person’s normal hours of work
 
-- (a) any time between 10 pm and 8 am on a weekday:
-- (b) any time between 12 am and 8 am on a Saturday:
-- (c) any time after midday on a Saturday:
-- (d) any time on a Sunday
+**double time** refers to overtime hours worked by a person for which the person is entitled, by an employment contract or other agreement with the Ministry, to double time rates
 
-**public holiday** has the meaning given by [section 5(1)](../../../act/public/2003/129-holidays-act-2003.md#DLM236395) of the Holidays Act 2003
+**Ministry holiday** means a day designated by the Director-General as a Ministry holiday and notified on a publicly accessible internet site maintained by or on behalf of the Ministry
+
+**penal rate 0.5** means,—
+
+- (a) if a shift starts before midnight and continues after midnight, the rate per hour of penal time worked by a person during the period between midnight and 2 am Monday to Friday (on a day other than a public holiday or Ministry holiday); and
+- (b) the rate per hour of the first 3 hours of penal time worked by a person during the period between—
+  - (i) midnight at the end of Friday; and
+  - (ii) midday Saturday
+
+**penal rate 1.0** means,—
+
+- (a) if a shift starts before midnight and continues after midnight, the rate for every hour of penal time worked by a person during the period between 2 am and 6 am Monday to Friday; and
+- (b) the rate for every hour of penal time worked by a person during the period from midnight at the end of Friday to midnight at the end of Sunday other than hours to which penal rate 0.5 applies; and
+- (c) the rate for every hour of penal time worked by a person on a public holiday or Ministry holiday; and
+- (d) if a shift starts after midnight but before 6 am, the rate for every hour of penal time (other than the first hour) worked by a person during the period between midnight and 6 am Monday to Friday; and
+- (e) if a shift starts after midnight but before 6 am, the rate for the first hour (or part-hour) of penal time worked by a person during a period of double time that falls between midnight at the end of Friday and midnight at the end of Sunday
+
+**penal rate 2.0** means, if a shift starts after midnight, the rate for the first hour (or part-hour) of penal time worked by a person during the period between midnight and 6 am Monday to Friday (other than a public holiday or Ministry holiday)
+
+**penal time** means—
+
+- (a) hours worked by a person for which the person is entitled, by an employment contract or other agreement with the Ministry, to penal rates, being hours worked within a 40-hour week from Monday to Sunday or on a public holiday or Ministry holiday; but
+- (b) does not include overtime, unless expressly stated otherwise in these regulations
+
+**public holiday** has the meaning given by [section 44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the Holidays Act 2003
 
 **standard working hours** means the hours between 8 am and 5 pm on any day except—
 
 - (a) a Saturday or a Sunday; or
-- (b) a public holiday
+- (b) a public holiday or Ministry holiday
 
-**time and a half** means the rate for time worked between the following times on days other than public holidays:
-
-- (a) 5 pm and 10 pm on a weekday:
-- (b) 8 am and midday on a Saturday.
-
-| **Unit charges payable for each relevant unit to be exported** | **Charge ($)** |
-| --- | --- |
-| **Note**: If an animal is a zoo animal and comes within the description of another animal, only the unit charge for the animal as a zoo animal is payable. |  |
-| Cats and dogs (including semen) (per animal or semen consignment) | 114.44 |
-| Equine animals (per animal) | 41.22 |
-| Equine semen (per straw), per vial, or per bag | 3.09 |
-| Livestock (only bovine, caprine, cervine, ovine, and porcine) (per animal) | 10.83, with a maximum charge of $54,150 per consignment |
-| Bovine semen (per straw) | 0.08, with a maximum charge of $3,200 per consignment |
-| Caprine and ovine semen (per straw) | 7.87, with a maximum charge of $314,800 per consignment |
-| Cervine semen (per straw) | 7.90, with a maximum charge of $316,000 per consignment |
-| Embryos and ova (only bovine, caprine, cervine, and ovine) (per embryo or ovum) | 22.64, with a maximum charge of $905,600 per consignment |
-| Porcine semen (per straw) | 0.17, with a maximum charge of $6,800 per consignment |
-| Day-old chicks and hatching eggs (only poultry and ducklings) (per chick or egg) | 0.02, with a maximum charge of $600 per consignment |
-| Bumble bees | 0.32 |
-| Either per kg of honey bees (including a queen bee if applicable) or per queen bee (including a small number of attendant bees) | 0.32 |
-| Lamoids (per animal) | 257.50 |
-| Birds (excluding budgies, lovebirds, cockatiels, finches, and rosellas) (per bird) | 17.89, with a maximum charge of $536.70 per consignment |
-| Budgies, lovebirds, cockatiels, finches, and rosellas (per bird) | 0.27 |
-| Zoo animals (per animal) | 572.63 |
-| Other animals and animal germplasm not specified (per consignment) | 114.44 |
-
-| **Hourly rates** |  | **Charge**<br> **($)** |
-| --- | --- | --- |
-| - (1) Hourly rate for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) undertaking specialist functions and activities necessary for the export of live animals or germplasm: |  |  |
-|  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
-|  | - (b) for each complete hour after the first half hour | 186.30 |
-|  | - (c) for each 15-minute block after the first half hour | 46.58 |
-| - (2) Hourly rate for services undertaken by an employee of the Ministry (or a person engaged by the Ministry who is not an employee), on behalf of an exporter, to negotiate with the importing country alternative measures for meeting access requirements for overseas markets: |  |  |
-|  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
-|  | - (b) for each complete hour after the first half hour | 186.30 |
-|  | - (c) for each 15-minute block after the first half hour | 46.58 |
-| - (3) Hourly rate for services undertaken by an employee of the Ministry (or a person engaged by the Ministry who is not an employee), on behalf of an exporter, to negotiate new access requirements for overseas markets (except for exporters of cats and dogs): |  |  |
-|  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
-|  | - (b) for each complete hour after the first half hour | 186.30 |
-|  | - (c) for each 15-minute block after the first half hour | 46.58 |
-
-|  |  |  |
-| --- | --- | --- |
-|  | **Callout charges** | **Charge ($)** |
-| (1) | *Minimum charge* |  |
-|  | Minimum charge for recognised persons employed or engaged by the Ministry undertaking, outside of standard working hours and at any place or premises, specialist functions necessary for the export of live animals or germplasm | charge for 3 hours at the relevant hourly rate under item (2) (plus any daily rate, if applicable) |
-| (2) | *Charges for recognised persons* |  |
-|  | - (a) rate at time and a half | 252.17 per hour or part of an hour |
-|  | - (b) rate at double time | 318.04 per hour or part of an hour |
-|  | - (c) rate on a public holiday | 845.13 per day or part of a day, plus 211.28 for each hour or part of an hour worked |
-
-|  |  |
-| --- | --- |
-| **On-call charges** | **Charge ($)** |
-| On-call charges for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) who are on call to undertake, outside of standard working hours and at any place or premises, specialist functions and activities necessary for the export of live animals or germplasm | 45.00 per on-call shift (in addition to callout charges (if any)) |
+**time and a half** refers to overtime hours worked by a person for which the person is entitled, by an employment contract or other agreement with the Ministry, to time and a half rates.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 8: amended, on 1 October 2023, by [regulation 4(17)](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879398) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023 (SL 2023/227).
-- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(4)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(5)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(6)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(7)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(9)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
-- Schedule 1 Part 8: amended, on 1 November 2021, by [regulation 4(6)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 8 clause 3: inserted, on 1 July 2024, by [regulation 4(10)](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963145) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024 (SL 2024/86).
 
 </details>
+
+|  |  |  |
+| --- | --- | --- |
+| **1** | **Unit charges payable for each relevant unit to be exported** | **Charge** |
+|  | **Note**: If an animal is a zoo animal and comes within the description of another animal, only the unit charge for the animal as a zoo animal is payable. |  |
+|  | Cats and dogs (including semen) (per animal or semen consignment) | $114.44 |
+|  | Equine animals (per animal) | $41.22 |
+|  | Equine semen (per straw), per vial, or per bag | $3.09 |
+|  | Livestock (only bovine, caprine, cervine, ovine, and porcine) (per animal) | $10.83, with a maximum charge of $54,150 per consignment |
+|  | Bovine semen (per straw) | $0.08, with a maximum charge of $3,200 per consignment |
+|  | Caprine and ovine semen (per straw) | $7.87, with a maximum charge of $314,800 per consignment |
+|  | Cervine semen (per straw) | $7.90, with a maximum charge of $316,000 per consignment |
+|  | Embryos and ova (only bovine, caprine, cervine, and ovine) (per embryo or ovum) | $22.64, with a maximum charge of $905,600 per consignment |
+|  | Porcine semen (per straw) | $0.17, with a maximum charge of $6,800 per consignment |
+|  | Day-old chicks and hatching eggs (only poultry and ducklings) (per chick or egg) | $0.02, with a maximum charge of $600 per consignment |
+|  | Bumble bees | $0.32 |
+|  | Either per kg of honey bees (including a queen bee if applicable) or per queen bee (including a small number of attendant bees) | $0.32 |
+|  | Lamoids (per animal) | $257.50 |
+|  | Birds (excluding budgies, lovebirds, cockatiels, finches, and rosellas) (per bird) | $17.89, with a maximum charge of $536.70 per consignment |
+|  | Budgies, lovebirds, cockatiels, finches, and rosellas (per bird) | $0.27 |
+|  | Zoo animals (per animal) | $572.63 |
+|  | Other animals and animal germplasm not specified (per consignment) | $114.44 |
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **2** | **Hourly and daily rates** |  |  |  |
+| (1) | Item 2(2) sets out hourly rates for recognised persons employed or engaged by the Ministry undertaking any of the following: |  |  |  |
+|  | (a) | specialist functions and activities necessary for the export of live animals (other than cats or dogs) or germplasm: |  |  |
+|  | (b) | specialist functions and activities necessary for the export of live cats or dogs (excluding cat or dog germplasm): |  |  |
+|  | (c) | negotiating with an importing country, on behalf of an exporter, alternative measures for meeting access requirements for overseas markets: |  |  |
+|  | (d) | negotiating, on behalf of an exporter (except for exporters of cats or dogs), new access requirements for overseas markets |  |  |
+| (2) | The relevant hourly rates are— |  |  |  |
+|  | (a) | rate during standard working hours | $186.30 per hour |  |
+|  | (b) | rate at time and a half | $236.67 per hour |  |
+|  | (c) | rate at double time | $287.04 per hour |  |
+|  | (d) | penal rates | the applicable rate specified in paragraphs (a) to (c), plus an additional rate of—<br>- (i) $50.37 per hour for penal time worked at penal rate 0.5<br>- (ii) $100.74 per hour for penal time worked at penal rate 1.0<br>- (iii) $201.48 per hour for penal time worked at penal rate 2.0 |  |
+|  | (e) | after-hours call-outs (other than on public holidays or Ministry holidays)— |  |  |
+|  |  | rate at time and a half | $198.89 per hour |  |
+|  |  | rate at double time | $236.67 per hour |  |
+|  | (f) | after-hours call-outs on a public holiday or Ministry holiday | $161.11 per hour, plus $604.44 per day |  |
+| **3** | **Minimum charges** |  |  | **Charge** |
+| A | *Minimum charges (other than for after-hours call-outs)* |  |  |  |
+| (1) | Minimum charge payable for activities under item 2(1)(a) |  |  | $93.15 |
+| (2) | Minimum charge payable for activities under item 2(1)(b) |  |  | $186.30 for the first cat or dog being inspected, plus a further $46.575 for each additional cat or dog being inspected at the same time |
+| (3) | Minimum charge payable for activities under item 2(1)(c) |  |  | $93.15 |
+| (4) | Minimum charge payable for activities under item 2(1)(d) |  |  | $93.15 |
+| B | *Minimum charge for after-hours call-outs (other than on public holidays or Ministry holidays)* |  |  |  |
+|  | Minimum charge payable for persons carrying out activities under item 2(1)(a) to (d) on an after-hours call-out (other than on a public holiday or Ministry holiday) |  |  | 3 hours at the applicable hourly rate under item 2(2)(e) |
+| C | *Minimum charge for after-hours call-outs on public holidays or Ministry holidays* |  |  |  |
+|  | Minimum charge payable for persons carrying out activities under item 2(1)(a) to (d) on an after-hours call-out on a public holiday or Ministry holiday |  |  | 3 hours at the applicable hourly rate under item 2(2)(f), plus the applicable daily rate under item 2(2)(f) |
+
+|  |  |  |
+| --- | --- | --- |
+| **4** | **On-call charges** | **Charge** |
+|  | On-call charges for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) who are on call to undertake after-hours call-outs to perform specialist functions and activities necessary for the export of live animals or germplasm | $45.00 per on-call shift (in addition to after-hours call-out charges (if any)) |
 
 <a id="DLM437461"></a>
 
@@ -898,6 +996,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2024](../2024/86-animal-products-fees-charges-and-levies-amendment-regulations-2024.md#LMS963123) (SL 2024/86)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2023](../2023/227-animal-products-fees-charges-and-levies-amendment-regulations-2023.md#LMS879375) (SL 2023/227)
 
