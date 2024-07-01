@@ -9,9 +9,9 @@ assent: "2019-05-31"
 
 # Canterbury Earthquakes Insurance Tribunal Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/21/en/2022-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/21/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2022
+**Version as at:** 1 July 2024
 
 **Assent:** 31 May 2019
 
@@ -102,7 +102,9 @@ In this Act, unless the context otherwise requires,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [subpart 1 of Part 2](#LMS35735)
 
-**EQC** means the Crown entity, called the Earthquake Commission, continued under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993
+**Earthquake Commission Act 1993** means that Act as in force before its repeal by [section 162](../2023/1-natural-hazards-insurance-act-2023.md#LMS509606) of the Natural Hazards Insurance Act 2023, and [section 38(2)](58-legislation-act-2019.md#DLM7298290) of the Legislation Act 2019 does not apply
+
+**EQC** means the Crown entity continued under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 with the name Earthquake Commission, and, after the commencement of the [Natural Hazards Insurance Act 2023](../2023/1-natural-hazards-insurance-act-2023.md#LMS509579), continued under [section 125](../2023/1-natural-hazards-insurance-act-2023.md#LMS523526) of that Act with the name Toka Tū Ake – Natural Hazards Commission
 
 **expert** includes both expert advisers appointed by the tribunal (*see* [sections 24(1)(f)](#LMS38651), [27(1)(f)](#LMS37978), and [39(1)(f)](#LMS35739)) and experts retained by parties as advisers or witnesses
 
@@ -142,6 +144,13 @@ In this Act, unless the context otherwise requires,—
 **Southern Response** means Southern Response Earthquake Services Limited
 
 **tribunal** means the Canterbury Earthquakes Insurance Tribunal established under [Part 3](#LMS35777).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Earthquake Commission Act 1993**: inserted, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+- Section 5 **EQC**: replaced, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
+
+</details>
 
 <a id="LMS35699"></a>
 
@@ -1699,6 +1708,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Statutes Amendment Act 2022 (2022 No 75): [Part 6](../2022/75-statutes-amendment-act-2022.md#LMS600067)
 
