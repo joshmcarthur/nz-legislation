@@ -9,17 +9,17 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2021-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2021
+**Version as at:** 1 July 2024
 
 **Assent:** 29 October 1971
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -77,12 +77,13 @@ In this Act, unless the context otherwise requires,—
 
 **year** means a period of 12 months ending with 31 July.
 
-Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meanings so defined.
+Terms defined in [sections 12B](#DLM399031), [12M](#DLM399201), and [12S](#LMS972649) have the meanings so defined.
 
 1954 No 52 ss 2, 164, 165(5), 172(1), (1A); 1962 No 114 s 43; 1967 No 8 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 3: amended, on 1 July 2024, by [section 179](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945323) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
 - Section 3: amended, on 20 December 1991, by section 2 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 - Section 3 **Agency**: repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 3 **betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
@@ -709,6 +710,152 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 </details>
 
+<a id="LMS972656"></a>
+
+## Part 2C Offshore gambling duty
+
+<details><summary>Amendment history</summary>
+
+- Part 2C: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972649"></a>
+
+#### 12S Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**consumption charges** has the meaning set out in [section 105](../2020/28-racing-industry-act-2020.md#LMS292199) of the Racing Industry Act 2020
+
+**gambling** has the meaning set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
+
+**offshore gambling** means any gambling or prize competition that a person who is resident in New Zealand pays an amount of money to participate in through the supply of remote services that are physically performed outside New Zealand
+
+**offshore gambling operator** means—
+
+- (a) a registered person located outside New Zealand who conducts any offshore gambling; and
+- (b) for any return period and the obligations and liabilities under [sections 12U to 12W](#LMS972652) of a person who was at any time during that period an offshore gambling operator, includes that person notwithstanding that the person may have ceased, during or after the return period, to be an offshore gambling operator within the meaning of paragraph (a)
+
+**prize competition** means a scheme or competition—
+
+- (a) for which direct or indirect consideration is paid to a person for conducting the scheme or competition; and
+- (b) that distributes prizes of money or in which participants seek to win money; and
+- (c) for which the result is determined—
+  - (i) by the performance of the participant of an activity of a kind that may be performed more readily by a participant possessing or exercising some knowledge or skill; or
+  - (ii) partly by chance and partly by the performance of an activity as described in subparagraph (i), whether or not it may also be performed successfully by chance
+
+**registered person** means a person who is registered or is liable to be registered under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+
+**remote services** means a service that, at the time of the performance of the service, has no necessary connection between—
+
+- (a) the place where the service is physically performed; and
+- (b) the location of the recipient of the service
+
+**return period** means any period of 3 consecutive calendar months that ends with the last day of March, June, September, or December for which a statement of offshore gambling profits and offshore gambling duty payable is required to be delivered under [section 12V](#LMS972653).
+
+(2) For the purposes of this Part, [section 8B](../1985/141-goods-and-services-tax-act-1985.md#DLM6977053) of the Goods and Services Tax Act 1985 applies to determine whether a person is resident in New Zealand as if the offshore gambling operator were a supplier of remote services under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 12S: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972651"></a>
+
+#### 12T Offshore gambling profits
+
+(1) **Offshore gambling profits**, in relation to any offshore gambling operator and any return period, means an amount calculated using the following formula for supplies of offshore gambling for which the time of supply under [section 9](../1985/141-goods-and-services-tax-act-1985.md#DLM82419) of the Goods and Services Tax Act 1985 has occurred in that return period:
+
+amounts received from residents − prizes paid to residents − offshore betting amounts.
+
+(2) In the formula in subsection (1),—
+
+- (a) **amounts received from residents** is the total amount in money received by the offshore gambling operator from persons resident in New Zealand:
+- (b) **prizes paid to residents** is the total amount in money paid and payable by the offshore gambling operator to persons resident in New Zealand as winnings for offshore gambling:
+- (c) **offshore betting amounts** is the total amount in money on which consumption charges are payable under [section 113](../2020/28-racing-industry-act-2020.md#LMS292208) of the Racing Industry Act 2020.
+
+(3) If the amount calculated under the formula in subsection (1) for any return period is a negative amount, then that negative amount may be used to reduce a positive amount under the formula for the next return period.
+
+(4) If, after use of the negative amount described in subsection (3), an excess negative amount remains, the excess may be used to reduce a positive amount under the formula in the immediately following return period.
+
+(5) Subsection (4) continues to apply until the excess negative amount is extinguished.
+
+(6) For the purposes of determining the amount of offshore gambling profits under this section, an offshore gambling operator is treated as if they were a non-resident supplier of remote services under [section 8(3)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM82299) of the Goods and Services Tax Act 1985 to which [section 77](../1985/141-goods-and-services-tax-act-1985.md#DLM85296) of that Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 12T: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972652"></a>
+
+#### 12U Offshore gambling duty
+
+There shall be paid to the Crown a duty (in this Act referred to as **offshore gambling duty**) at the rate of 12% of the offshore gambling profits of an offshore gambling operator for offshore gambling profits arising on or after 1 July 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 12U: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972653"></a>
+
+#### 12V Quarterly returns to be furnished to Commissioner
+
+(1) Every offshore gambling operator shall deliver to the Commissioner a statement in the prescribed form of—
+
+- (a) the offshore gambling profits of the offshore gambling operator for the previous return period; and
+- (b) the offshore gambling duty payable by the offshore gambling operator for those offshore gambling profits for that previous return period.
+
+(2) A person who ceases to be an offshore gambling operator shall deliver to the Commissioner a final statement as set out in subsection (1) for the part of the last return period for which they were an offshore gambling operator.
+
+(3) A statement required by subsection (1) or (2) must be delivered on or before—
+
+- (a) 7 May if the return period ends on 31 March; or
+- (b) in any other case, the 28th of the month following the end of the return period.
+
+(4) A statement of offshore gambling profits and offshore gambling duty payable for any return period that purports to be made by or on behalf of any offshore gambling operator shall for all purposes be deemed to have been made by that offshore gambling operator, or by that offshore gambling operator’s authority, unless the contrary is proved.
+
+<details><summary>Amendment history</summary>
+
+- Section 12V: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972654"></a>
+
+#### 12W Payment of offshore gambling duty
+
+Every offshore gambling operator shall, not later than the last day allowed under [section 12V](#LMS972653) for the delivery of the statement of offshore gambling profits and offshore gambling duty payable for any return period, pay to the Commissioner the offshore gambling duty payable for that return period.
+
+<details><summary>Amendment history</summary>
+
+- Section 12W: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
+<a id="LMS972655"></a>
+
+#### 12X Assessments, challenges, and recovery of duty
+
+[Sections 12G](#DLM399070), [12H](#DLM399073), [12HA](#DLM399077), [12K](#DLM399090), and [12L](#DLM399095) (except section 12K(2)), as far as they are applicable and with any necessary modifications, shall apply for the purposes of this Part as if—
+
+- (a) every reference in those provisions to gaming machine duty were a reference to offshore gambling duty; and
+- (b) every reference in those provisions to a gaming machine operator were a reference to an offshore gambling operator; and
+- (c) every reference in those provisions to gaming machine profits were a reference to offshore gambling profits; and
+- (d) every reference in those provisions to [section 12D](#DLM399059) were a reference to [section 12V](#LMS972653); and
+- (e) every reference in those provisions to [section 12E](#DLM399062) were a reference to [section 12W](#LMS972654).
+
+<details><summary>Amendment history</summary>
+
+- Section 12X: inserted, on 1 July 2024, by [section 180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348) of the Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11).
+
+</details>
+
 <a id="DLM399258"></a>
 
 ## Part 3 Miscellaneous provisions
@@ -965,21 +1112,25 @@ the relevant provision shall, for all purposes in regard to the other provision,
 - (a) issued by the Commissioner under the principal Act before 1 October 1996; or
 - (b) referred to in section 12HA(2) of the principal Act (as inserted by section 8).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gaming Duties Act 1971 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Gaming Duties Act 1971 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): sections [179](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945323), [180](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS945348)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
