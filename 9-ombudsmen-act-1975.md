@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 26 June 1975
 
@@ -120,7 +120,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 (2) Subject to the provisions of [section 7](#DLM431110), each Ombudsman shall be appointed by the Governor-General on the recommendation of the House of Representatives.
 
-(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his appointment as an Ombudsman.
+(3) No person shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his appointment as an Ombudsman.
 
 (4) One of the Ombudsmen shall be so appointed as Chief Ombudsman, and shall be responsible for the administration of the office, and the co-ordination and allocation of the work between the Ombudsmen.
 
@@ -132,6 +132,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <details><summary>Amendment history</summary>
 
+- Section 3(3): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 3(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(3): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -249,11 +250,12 @@ provided that if the vacancy occurs less than 2 months before the close of that 
 
 (3) The Chief Ombudsman shall operate a personnel policy that complies with the principle of being a good employer.
 
-(4) No person appointed under subsection (1) shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
+(4) No person appointed under subsection (1) shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 2 September 1996, by section 2 of the Ombudsmen Amendment Act 1996 (1996 No 137).
+- Section 11(4): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 11(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -1141,6 +1143,8 @@ Public Service Commission
 
 Serious Fraud Office
 
+Social Investment Agency
+
 Statistics New Zealand
 
 Treasury
@@ -1242,6 +1246,7 @@ Treasury
 - Schedule 1 Part 1 Public Trust Office: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Part 1 Rural Banking and Finance Corporation of New Zealand: repealed, on 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Schedule 1 Part 1 Serious Fraud Office: inserted, on 21 December 1989, by [clause 2(8)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
+- Schedule 1 Part 1 Social Investment Agency: inserted, on 1 July 2024, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md#LMS958437) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
 - Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by [section 21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 1 State Services Commission: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
@@ -1265,19 +1270,21 @@ Treasury
 | --- | --- |
 | Aroturuki Tamariki—Independent Children’s Monitor | Education Review Office |
 | Cancer Control Agency | Ministry of Health |
+| Charter School Agency | Ministry of Education |
 | Ministry for Disabled People | Ministry of Social Development |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
-| Social Wellbeing Agency | Public Service Commission |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1A Aroturuki Tamariki—Independent Children’s Monitor: inserted, on 1 May 2023, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) of the Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023 (SL 2023/33).
+- Schedule 1 Part 1A Charter School Agency: inserted, on 1 July 2024, by [clause 4](../../../secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md#LMS961258) of the Ombudsmen (Charter School Agency) Order 2024 (SL 2024/72).
 - Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683260) of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
 - Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474737) of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
+- Schedule 1 Part 1A Social Wellbeing Agency: repealed, on 1 July 2024, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md#LMS958437) of the Ombudsmen (Social Investment Agency) Order 2024 (SL 2024/74).
 
 </details>
 
@@ -1391,10 +1398,6 @@ Dispute resolution panels established under [subpart 9](../2020/38-education-and
 
 DRS operator appointed under [subpart 7](../2020/38-education-and-training-act-2020.md#LMS267266) of Part 5 of the Education and Training Act 2020
 
-Drug Free Sport New Zealand
-
-Earthquake Commission
-
 Education New Zealand
 
 Electoral Commission
@@ -1436,6 +1439,8 @@ Heritage New Zealand Pouhere Taonga
 Human Rights Commission
 
 Institutions established under [subpart 3](../2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020
+
+Integrity Sport and Recreation Commission
 
 Kāinga Ora–Homes and Communities
 
@@ -1601,6 +1606,8 @@ Television New Zealand Limited
 
 Tertiary Education Commission
 
+Toka Tū Ake – Natural Hazards Commission
+
 Transitional New Zealand Fish and Game Council
 
 Transport Accident Investigation Commission
@@ -1695,11 +1702,11 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule 1 Part 2 DRS operator appointed under subpart 7 of Part 5 of the Education and Training Act 2020: inserted, on 1 August 2022, by [section 78](../2022/38-education-and-training-amendment-act-2022.md#LMS608113) of the Education and Training Amendment Act 2022 (2022 No 38).
-- Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 2 Drug Free Sport New Zealand: repealed, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 1 Part 2 Early Childhood Development Board: repealed, on 6 April 2004, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 - Schedule 1 Part 2 Early Childhood Development Unit Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Earthquake and War Damage Commission: repealed, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
-- Schedule 1 Part 2 Earthquake Commission: inserted, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
+- Schedule 1 Part 2 Earthquake Commission: repealed, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule 1 Part 2 Education and Training Support Agency: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Education Council of Aotearoa New Zealand: repealed, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Schedule 1 Part 2 Education New Zealand: inserted, on 30 August 2011, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -1754,6 +1761,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Institutions established under subpart 3 of Part 4 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Part 2 Integrity Sport and Recreation Commission: inserted, on 1 July 2024, by [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154) of the Integrity Sport and Recreation Act 2023 (2023 No 48).
 - Schedule 1 Part 2 Kāinga Ora–Homes and Communities: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
@@ -1936,6 +1944,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Tertiary Research Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
+- Schedule 1 Part 2 Toka Tū Ake – Natural Hazards Commission: inserted, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by [section 12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 - Schedule 1 Part 2 Trans Power New Zealand Limited: repealed, on 21 November 1997, by clause 3(1) of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 - Schedule 1 Part 2 Transfund New Zealand: repealed, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -2267,7 +2276,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [section 11](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS755350)
 
-Ombudsmen (Spatial Planning Board Disestablishment) Order 2024 (SL 2024/63): [clause 4](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951551)
+[Ombudsmen (Social Investment Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md#LMS958431) (SL 2024/74)
+
+[Ombudsmen (Charter School Agency) Order 2024](../../../secondary-legislation/pco-drafted/2024/72-ombudsmen-charter-school-agency-order-2024.md#LMS961251) (SL 2024/72)
+
+[Ombudsmen (Spatial Planning Board Disestablishment) Order 2024](../../../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md#LMS951545) (SL 2024/63)
 
 European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10): [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759)
 
@@ -2279,11 +2292,15 @@ New Zealand Productivity Commission Act Repeal Act 2024 (2024 No 1): [section 12
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
+Integrity Sport and Recreation Act 2023 (2023 No 48): [section 71](../2023/48-integrity-sport-and-recreation-act-2023.md#LMS787154)
+
 Education and Training Amendment Act 2023 (2023 No 45): [section 47](../2023/45-education-and-training-amendment-act-2023.md#LMS823983)
 
 [Ombudsmen (Spatial Planning Board) Order 2023](../../../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md#LMS825948) (SL 2023/73)
 
 [Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) (SL 2023/33)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 [Ombudsmen (Auckland Light Rail Limited) Order 2022](../../../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md#LMS758097) (SL 2022/272)
 
