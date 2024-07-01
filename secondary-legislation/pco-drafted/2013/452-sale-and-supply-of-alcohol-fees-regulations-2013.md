@@ -10,7 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol (Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/452/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/452/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 18th day of November 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) and [402](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3921100) of the Sale and Supply of Alcohol Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and in accordance with a recommendation of the Minister of Justice, makes the following regulations.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [sections 397](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339957) and [402](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3921100) of the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and in accordance with a recommendation of the Minister of Justice, makes the following regulations.
 
 **Regulations**
 
@@ -95,9 +103,8 @@ In these regulations, unless the context otherwise requires,—
 
 (4) The weightings relating to the latest alcohol sales time allowed for premises are as follows:
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **Type of premises** |  | **Latest trading time allowed by licence (during 24-hour period from 6 am to 6 am)** |  | **Weighting** |
+| --- | --- | --- | --- | --- |
 | Premises for which an on-licence or club licence is held or sought |  | 2 am or earlier |  | 0 |
 |  | Between 2.01 am and 3 am |  | 3 |  |
 |  | Any time after 3 am |  | 5 |  |
@@ -107,9 +114,8 @@ In these regulations, unless the context otherwise requires,—
 
 (5) The weightings relating to the number of enforcement holdings in respect of the premises in the last 18 months are as follows:
 
-|  |  |
-| --- | --- |
 | **Number of enforcement holdings in last 18 months (applies to all types of premises)** | **Weighting** |
+| --- | --- |
 | None | 0 |
 | 1 | 10 |
 | 2 or more | 20 |
@@ -196,9 +202,8 @@ In these regulations, unless the context otherwise requires,—
 
 The following amounts, taken from each application fee and each annual fee payable to a territorial authority, must be paid by the territorial authority to ARLA:
 
-|  |  |  |
-| --- | --- | --- |
 | **Fee category for premises** | **Application fee ($)** | **Annual fee ($)** |
+| --- | --- | --- |
 | Very low | 15 | 15 |
 | Low | 30 | 30 |
 | Medium | 45 | 45 |
@@ -213,9 +218,8 @@ The following amounts, taken from each application fee and each annual fee payab
 
 (1) Every special licence issued by a territorial authority must be of one of the following classes:
 
-|  |  |
-| --- | --- |
 | **Special licence class** | **Issued in respect of** |
+| --- | --- |
 | Class 1 | 1 large event: <br>more than 3 medium events: <br>more than 12 small events |
 | Class 2 | 3 to 12 small events: <br>1 to 3 medium events |
 | Class 3 | 1 or 2 small events |
@@ -234,9 +238,8 @@ The following amounts, taken from each application fee and each annual fee payab
 
 (1) The fee payable to a territorial authority for a special licence is as follows:
 
-|  |  |
-| --- | --- |
 | **Special licence class** | **Fee ($)** |
+| --- | --- |
 | Class 1 | 500 |
 | Class 2 | 180 |
 | Class 3 | 55 |
@@ -286,13 +289,21 @@ The following amounts, taken from each application fee and each annual fee payab
 
 **Appeals**
 
-(1) The fee for an appeal to ARLA under [section 154](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339636) of the Act (against a decision of a licensing committee) is $450.
+(1) The fee for an appeal to ARLA under [section 154](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339636) of the Act (against a decision of a licensing committee) is $584.35.
 
-(2) The fee for an appeal to ARLA under [section 81](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339563) of the Act (against a local alcohol policy) is $450.
+(2) *\[Revoked\]*
 
 **Extract from register**
 
-(3) The fee payable under [section 65(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339547) of the Act for an extract from a register is $50.
+(3) The fee payable under [section 65(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339547) of the Act for an extract from a register is $65.11.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 July 2024, by [regulation 4(1)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
+- Regulation 13(2): revoked, on 1 July 2024, by [regulation 4(2)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
+- Regulation 13(3): amended, on 1 July 2024, by [regulation 4(3)](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961961) of the Sale and Supply of Alcohol (Fees) Amendment Regulations 2024 (SL 2024/105).
+
+</details>
 
 <a id="DLM5708188"></a>
 
@@ -362,30 +373,26 @@ The fees prescribed in these regulations are exclusive of goods and services tax
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5708197"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 18 December 2013, set out fees payable to territorial authorities and the Alcohol Regulatory and Licensing Authority (**ARLA**) to ensure that, so far as is practicable, their costs relating to licensing and other matters under the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (the **Act**) are recovered.
-
-Application fees and annual fees are payable to territorial authorities for on-licences, off-licences, and club licences. The amount of each fee depends on the fees category of the relevant premises. The fees category for any premises is determined by reference to its cost/risk rating, which is arrived at on the basis of 3 factors: type of premises (eg, class of restaurant, class of club, hotel, or grocery store), latest alcohol sales time, and number of recent enforcement actions. There are 5 fees categories for premises: very low, low, medium, high, and very high.
-
-Application fees range from $320 to $1,050. Annual fees range from $140 to $1,250. Under the authority of the [Sale and Supply of Alcohol (Fee-setting Bylaws) Order 2013](453-sale-and-supply-of-alcohol-fee-setting-bylaws-order-2013.md#DLM5710400), territorial authorities may, by bylaw, set different annual and application fees than those prescribed by these regulations for licences for premises in the various fees categories.
-
-For special licences, the regulations prescribe a range of licence fees that reflect the number and size of the event(s) to be held at the relevant premises.
-
-The regulations prescribe a fee of $275 for manager's certificates. If territorial authorities make bylaws setting the fee for a manager's certificate, these regulations require that the fee must be the same across all territorial authorities. This is because a manager's certificate is valid in all territorial authorities and so the cost must be the same wherever the manager's certificate is issued.
-
-The regulations also prescribe a range of other miscellaneous fees payable. They include the annual fee payable for permanent club charters and the fees for lodging appeals with ARLA.
-
-Territorial authorities must pay to ARLA a specified portion of each application and annual fee paid to it for an on-licence, off-licence, or club licence, and a specified portion of each manager's certificate fee paid to it.
-
-Territorial authorities are required to report annually on their income from fees, and expenditure, relating to their functions under the Act.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 November 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Sale and Supply of Alcohol (Fees) Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Sale and Supply of Alcohol (Fees) Amendment Regulations 2024](../2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md#LMS961955) (SL 2024/105)
