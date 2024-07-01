@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -518,166 +518,242 @@ The following regulations are revoked:
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Documents initiating proceedings (including appeals)* |  | 1 | Filing an exempt application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
-|  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) of the High Court Rules applies |  | 540 |
-|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under the Judicial Review Procedure Act 2016; or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
-|  | 4 |  | Filing any other initiating document (as defined in [regulation 4](#DLM5196107)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 1,350 |
-|  | 5 |  | Filing a statement of claim between defendants |  | 110 |
-|  | 6 |  | Filing an amended statement of claim |  | 110 |
+|  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) of the High Court Rules applies |  | 702 |
+|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under the Judicial Review Procedure Act 2016; or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 702 |
+|  | 4 |  | Filing any other initiating document (as defined in [regulation 4](#DLM5196107)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 1,755 |
+|  | 5 |  | Filing a statement of claim between defendants |  | 143 |
+|  | 6 |  | Filing an amended statement of claim |  | 143 |
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 7 | Filing an exempt interlocutory application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
 |  | 8 |  | Filing an application on notice for summary judgment ([HCR 12.4](../2016/225-high-court-rules-2016.md#DLM6952073)) |  | no fee |
 |  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b), 64A, and 64B) as follows: |  |  |
-|  |  |  | - (a) application without notice |  | 200 |
-|  |  |  | - (b) application on notice relating to a proceeding to which item 2, 3, 46, or 48 applies |  | 200 |
-|  |  |  | - (c) any other application on notice |  | 500 |
+|  |  |  | - (a) application without notice |  | 260 |
+|  |  |  | - (b) application on notice relating to a proceeding to which item 2, 3, 46, or 48 applies |  | 260 |
+|  |  |  | - (c) any other application on notice |  | 650 |
 |  |  |  |  |  |  |
 | *Statements of defence and other documents in response* |  | 10 | Filing a statement of defence,— |  |  |
 |  |  |  | - (a) if included in the same document as a counterclaim, and providing that the fee for filing a counterclaim is paid (*see* item 13) |  | no fee |
-|  |  |  | - (b) in any other case |  | 110 |
-|  |  | 11 | Filing a statement of defence between defendants |  | 110 |
-|  |  | 12 | Filing an amended statement of defence |  | 110 |
+|  |  |  | - (b) in any other case |  | 143 |
+|  |  | 11 | Filing a statement of defence between defendants |  | 143 |
+|  |  | 12 | Filing an amended statement of defence |  | 143 |
 |  |  | 13 | Filing a counterclaim (which may include in the same document, for no additional fee, a statement of defence) for— |  |  |
-|  |  |  | - (a) a proceeding to which item 2 or 3 applies |  | 540 |
-|  |  |  | - (b) any other proceeding |  | 1,350 |
+|  |  |  | - (a) a proceeding to which item 2 or 3 applies |  | 702 |
+|  |  |  | - (b) any other proceeding |  | 1,755 |
 |  |  | 14 | Filing a notice of opposition,— |  |  |
 |  |  |  | - (a) in the case of a notice of opposition against an exempt application or an exempt interlocutory application |  | no fee |
-|  |  |  | - (b) in the case of a notice of opposition against an interlocutory application for summary judgment |  | 110 |
-|  |  |  | - (c) in any other case (unless a different filing fee is prescribed for that notice of opposition elsewhere in the fees table—*see* item 49) |  | 110 |
-|  |  | 15 | Filing an appearance ([HCR 5.49](../2016/225-high-court-rules-2016.md#DLM6951468), [5.50](../2016/225-high-court-rules-2016.md#DLM6951471), [5.51](../2016/225-high-court-rules-2016.md#DLM6951472)) |  | 110 |
-|  |  | 16 | Filing a third or subsequent party notice |  | 110 |
+|  |  |  | - (b) in the case of a notice of opposition against an interlocutory application for summary judgment |  | 143 |
+|  |  |  | - (c) in any other case (unless a different filing fee is prescribed for that notice of opposition elsewhere in the fees table—*see* item 49) |  | 143 |
+|  |  | 15 | Filing an appearance ([HCR 5.49](../2016/225-high-court-rules-2016.md#DLM6951468), [5.50](../2016/225-high-court-rules-2016.md#DLM6951471), [5.51](../2016/225-high-court-rules-2016.md#DLM6951472)) |  | 143 |
+|  |  | 16 | Filing a third or subsequent party notice |  | 143 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 17 | For scheduling the hearing date for an application or proceeding,— |  |  |
 |  |  |  | - (a) in the case of an exempt application |  | no fee |
 |  |  |  | - (b) in the case of an interlocutory application |  | no fee |
-|  |  |  | - (c) in the case of an application or proceeding to which item 2, 3, or 48 applies |  | 640 |
-|  |  |  | - (d) in any other case |  | 1,600 |
+|  |  |  | - (c) in the case of an application or proceeding to which item 2, 3, or 48 applies |  | 832 |
+|  |  |  | - (d) in any other case |  | 2,080 |
 |  |  |  |  |  |  |
 | *Hearings (see regulation 7)* |  | 18 | Hearing an exempt application or an exempt interlocutory application |  | no fee |
-|  | 19 |  | Hearing an application or proceeding to which item 2, 3, or 48 applies, for each half-day or part half-day after the first half-day |  | 640 |
-|  | 20 |  | Hearing any other application or proceeding, for each half-day or part half-day after the first half-day |  | 1,600 |
+|  | 19 |  | Hearing an application or proceeding to which item 2, 3, or 48 applies, for each half-day or part half-day after the first half-day |  | 832 |
+|  | 20 |  | Hearing any other application or proceeding, for each half-day or part half-day after the first half-day |  | 2,080 |
 |  |  |  |  |  |  |
-| *Judicial settlement conferences* |  | 21 | Judicial settlement conference |  | 640 |
+| *Judicial settlement conferences* |  | 21 | Judicial settlement conference |  | 832 |
 |  |  |  |  |  |  |
-| *Enforcing judgments* |  | 22 | Issuing an order for examination ([HCR 17.12](../2016/225-high-court-rules-2016.md#DLM6952265)) |  | 400 |
-|  | 23 |  | Issuing an order that money owing under a judgment be paid by instalments ([HCR 17.17](../2016/225-high-court-rules-2016.md#DLM6952270)) |  | 200 |
-|  | 24 |  | Issuing an attachment order ([HCR 17.33](../2016/225-high-court-rules-2016.md#DLM6952296)) |  | 200 |
-|  |  | 25 | Issuing a charging order with leave ([HCR 17.41](../2016/225-high-court-rules-2016.md#DLM6952312)) |  | 200 |
-|  |  | 26 | Issuing a charging order without leave ([HCR 17.42](../2016/225-high-court-rules-2016.md#DLM6952313)) |  | 200 |
-|  |  | 27 | Issuing a sale order ([HCR 17.63](../2016/225-high-court-rules-2016.md#DLM6952337)) |  | 1,500 |
-|  |  | 28 | Selling property under a sale order |  | 500 |
+| *Enforcing judgments* |  | 22 | Issuing an order for examination ([HCR 17.12](../2016/225-high-court-rules-2016.md#DLM6952265)) |  | 520 |
+|  | 23 |  | Issuing an order that money owing under a judgment be paid by instalments ([HCR 17.17](../2016/225-high-court-rules-2016.md#DLM6952270)) |  | 260 |
+|  | 24 |  | Issuing an attachment order ([HCR 17.33](../2016/225-high-court-rules-2016.md#DLM6952296)) |  | 260 |
+|  |  | 25 | Issuing a charging order with leave ([HCR 17.41](../2016/225-high-court-rules-2016.md#DLM6952312)) |  | 260 |
+|  |  | 26 | Issuing a charging order without leave ([HCR 17.42](../2016/225-high-court-rules-2016.md#DLM6952313)) |  | 260 |
+|  |  | 27 | Issuing a sale order ([HCR 17.63](../2016/225-high-court-rules-2016.md#DLM6952337)) |  | 1,950 |
+|  |  | 28 | Selling property under a sale order |  | 650 |
 |  |  | 29 | Filing an application for an order protecting a secured party's interests |  | no fee |
-|  |  | 30 | Issuing a possession order ([HCR 17.81](../2016/225-high-court-rules-2016.md#DLM6952355)) |  | 1,500 |
-|  |  | 31 | Issuing a combined sale and possession order ([HCR 17.82](../2016/225-high-court-rules-2016.md#DLM6952356)) |  | 1,500 |
-|  |  | 32 | Issuing an arrest order (where a party does not comply with an original court order) ([HCR 17.84](../2016/225-high-court-rules-2016.md#DLM6952359)) |  | 1,500 |
-|  |  | 33 | Issuing a sequestration order ([HCR 17.87](../2016/225-high-court-rules-2016.md#DLM6952363)) |  | 1,500 |
-|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Senior Courts Act 2016 ([HCR 17.88](../2016/225-high-court-rules-2016.md#DLM6952365)) |  | 1,500 |
+|  |  | 30 | Issuing a possession order ([HCR 17.81](../2016/225-high-court-rules-2016.md#DLM6952355)) |  | 1,950 |
+|  |  | 31 | Issuing a combined sale and possession order ([HCR 17.82](../2016/225-high-court-rules-2016.md#DLM6952356)) |  | 1,950 |
+|  |  | 32 | Issuing an arrest order (where a party does not comply with an original court order) ([HCR 17.84](../2016/225-high-court-rules-2016.md#DLM6952359)) |  | 1,950 |
+|  |  | 33 | Issuing a sequestration order ([HCR 17.87](../2016/225-high-court-rules-2016.md#DLM6952363)) |  | 1,950 |
+|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Senior Courts Act 2016 ([HCR 17.88](../2016/225-high-court-rules-2016.md#DLM6952365)) |  | 1,950 |
 |  |  |  |  |  |  |
-| *Probate and administration* |  | 35 | Filing any of the following:<br>- (a) an application in common form for probate or letters of administration:<br>- (b) an application relating to a deceased person’s estate made prior or subsequent to a grant of administration:<br>- (c) an application for an order that is made under [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543), or for the purpose of [section 18](../../../act/public/2007/36-wills-act-2007.md#DLM413528), of the Wills Act 2007 |  | 200 |
+| *Probate and administration* |  | 35 | Filing any of the following:<br>- (a) an application in common form for probate or letters of administration:<br>- (b) an application relating to a deceased person’s estate made prior or subsequent to a grant of administration:<br>- (c) an application for an order that is made under [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543), or for the purpose of [section 18](../../../act/public/2007/36-wills-act-2007.md#DLM413528), of the Wills Act 2007 |  | 260 |
 |  |  | 36 | Sealing a grant of administration obtained by way of an application under [HCR 27.4](../2016/225-high-court-rules-2016.md#DLM6952857) or [27.6](../2016/225-high-court-rules-2016.md#DLM6952861) |  | no fee |
-|  |  | 37 | Sealing an exemplification of administration ([HCR 27.33(1)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
-|  |  | 38 | Sealing a duplicate of a grant of administration ([HCR 27.33(2)(a)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
-|  |  | 39 | Sealing and certifying a copy or photocopy of a grant of administration ([HCR 27.33(2)(b)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
-|  |  | 40 | Issuing a certificate of administration under [section 18](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969 |  | 30 |
-|  |  | 41 | Resealing, under [section 71](../../../act/public/1969/52-administration-act-1969.md#DLM393093) of the Administration Act 1969, probate or letters of administration granted by an overseas court |  | 50 |
-|  |  | 42 | Filing an election to administer under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001, [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
-|  |  | 43 | Issuing a certified copy of an election to administer filed under Part 6 of the Public Trust Act 2001, Part 3 of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
+|  |  | 37 | Sealing an exemplification of administration ([HCR 27.33(1)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 65 |
+|  |  | 38 | Sealing a duplicate of a grant of administration ([HCR 27.33(2)(a)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 65 |
+|  |  | 39 | Sealing and certifying a copy or photocopy of a grant of administration ([HCR 27.33(2)(b)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 65 |
+|  |  | 40 | Issuing a certificate of administration under [section 18](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969 |  | 39 |
+|  |  | 41 | Resealing, under [section 71](../../../act/public/1969/52-administration-act-1969.md#DLM393093) of the Administration Act 1969, probate or letters of administration granted by an overseas court |  | 65 |
+|  |  | 42 | Filing an election to administer under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001, [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 39 |
+|  |  | 43 | Issuing a certified copy of an election to administer filed under Part 6 of the Public Trust Act 2001, Part 3 of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 39 |
 |  |  | 44 | Searching or inspecting a document or a court file that relates to an application or action for a grant of administration under the Administration Act 1969 or to a proceeding for the recall of any such grant ([HCR 3.7(2)](../2016/225-high-court-rules-2016.md#DLM6951264)),— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 55 to search or inspect the formal court record in relation to the grant |  | no fee |
-|  |  |  | - (b) in any other case |  | 30 |
+|  |  |  | - (b) in any other case |  | 39 |
 |  |  |  | **Note**: On payment of a fee for this item, no further fee is payable for obtaining 1 or more copies of the document, or any document on the court file, as the case may be (*see* item 53(b)) |  |  |
 |  |  | 45 | Supplying a copy of a will,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 44 in respect of the will |  | no fee |
-|  |  |  | - (b) in any other case |  | 20 |
-| *Bankruptcy* |  | 46 | Filing a request for issue of a bankruptcy notice ([HCR 24.8](../2016/225-high-court-rules-2016.md#DLM6952642)) |  | 200 |
+|  |  |  | - (b) in any other case |  | 26 |
+| *Bankruptcy* |  | 46 | Filing a request for issue of a bankruptcy notice ([HCR 24.8](../2016/225-high-court-rules-2016.md#DLM6952642)) |  | 260 |
 |  |  | 47 | *\[Revoked\]* |  |  |
-|  |  | 48 | Filing a creditor’s application for adjudication ([HCR 24.11](../2016/225-high-court-rules-2016.md#DLM6952650)) |  | 500 |
-|  |  | 49 | Filing a notice of opposition to application for adjudication ([HCR 24.18](../2016/225-high-court-rules-2016.md#DLM6952658)) |  | 110 |
-|  |  | 50 | Sealing an order for bankruptcy |  | 50 |
+|  |  | 48 | Filing a creditor’s application for adjudication ([HCR 24.11](../2016/225-high-court-rules-2016.md#DLM6952650)) |  | 650 |
+|  |  | 49 | Filing a notice of opposition to application for adjudication ([HCR 24.18](../2016/225-high-court-rules-2016.md#DLM6952658)) |  | 143 |
+|  |  | 50 | Sealing an order for bankruptcy |  | 65 |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 51 | Sealing the original copy of any judgment ([HCR 11.11](../2016/225-high-court-rules-2016.md#DLM6952047)), order (other than an order to which item 60 applies), or letter of request ([HCR 9.26](../2016/225-high-court-rules-2016.md#DLM6951879)) |  | 50 |
+| *Administrative fees* |  | 51 | Sealing the original copy of any judgment ([HCR 11.11](../2016/225-high-court-rules-2016.md#DLM6952047)), order (other than an order to which item 60 applies), or letter of request ([HCR 9.26](../2016/225-high-court-rules-2016.md#DLM6951879)) |  | 65 |
 |  | 52 |  | Issuing a certified copy of— |  |  |
-|  |  |  | - (a) any document that is part of the formal court record or on the court file |  | 50 |
-|  |  |  | - (b) any Registrar’s certificate |  | 50 |
+|  |  |  | - (a) any document that is part of the formal court record or on the court file |  | 65 |
+|  |  |  | - (b) any Registrar’s certificate |  | 65 |
 |  |  | 53 | Copying any document (other than a judgment),— |  |  |
 |  |  |  | - (a) for the first copy of any part or parts of the court file or any document relating to the proceeding that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) if a fee under item 44 has been paid to search or inspect the document, or the court file containing the document |  | no fee |
 |  |  |  | - (c) where paragraphs (a) and (b) do not apply,— |  |  |
-|  |  |  |  | - (i) for each black and white page | 0.20 |
-|  |  |  |  | - (ii) for each colour page | 0.40 |
+|  |  |  |  | - (i) for each black and white page | 0.30 |
+|  |  |  |  | - (ii) for each colour page | 0.50 |
 |  |  |  |  | - (iii) for documents in electronic form | actual and reasonable costs |
 |  |  | 54 | Copying a judgment,— |  |  |
 |  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
-|  |  |  | - (b) where paragraph (a) does not apply |  | 30 |
+|  |  |  | - (b) where paragraph (a) does not apply |  | 39 |
 |  |  |  |  |  |  |
 | *Searching and accessing court records* |  | 55 | Searching or inspecting the formal court record ([HCR 3.7(1)](../2016/225-high-court-rules-2016.md#DLM6951264),— |  |  |
-|  |  |  | - (a) for the first name or case searched |  | 30 |
-|  |  |  | - (b) for each additional name or case searched |  | 5 |
+|  |  |  | - (a) for the first name or case searched |  | 39 |
+|  |  |  | - (b) for each additional name or case searched |  | 7 |
 |  |  | 56 | Requesting access to a document or court file as follows: |  |  |
 |  |  |  | - (a) if the request is made by a party to a proceeding or that party's counsel ([HCR 3.8](../2016/225-high-court-rules-2016.md#DLM6951266)) in respect of a document or court file relating to the proceeding |  | no fee |
 |  |  |  | - (b) if a fee has been paid under item 55(a) in respect of the court file or the formal court record |  | no fee |
-|  |  |  | - (c) in any other case |  | 30 |
+|  |  |  | - (c) in any other case |  | 39 |
 |  |  |  |  |  |  |
-| *Matters conducted by Registrar* |  | 57 | Attendance before a Registrar in an inquiry or reference |  | 600 |
-|  | 58 |  | Examination of witnesses by a Registrar under an order of the court |  | 600 |
+| *Matters conducted by Registrar* |  | 57 | Attendance before a Registrar in an inquiry or reference |  | 780 |
+|  | 58 |  | Examination of witnesses by a Registrar under an order of the court |  | 780 |
 |  |  |  |  |  |  |
-| *Law practitioners* |  | 59 | Filing an application for admission as a barrister and solicitor under [section 57](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365777) of the Lawyers and Conveyancers Act 2006 |  | 120 |
+| *Law practitioners* |  | 59 | Filing an application for admission as a barrister and solicitor under [section 57](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365777) of the Lawyers and Conveyancers Act 2006 |  | 156 |
 |  |  | 60 | Sealing an order for admission as a barrister and solicitor |  | no fee |
-|  |  | 61 | Issuing a certified copy of an order for admission as a barrister and solicitor |  | 50 |
-|  |  | 62 | Issuing a certificate of enrolment on the roll of barristers and solicitors kept under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) |  | 50 |
-|  |  | 63 | Filing an application for registration, in respect of admission as a barrister and solicitor, under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 120 |
-|  |  | 64 | Issuing a Registrar’s certificate following notice under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 50 |
+|  |  | 61 | Issuing a certified copy of an order for admission as a barrister and solicitor |  | 65 |
+|  |  | 62 | Issuing a certificate of enrolment on the roll of barristers and solicitors kept under the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) |  | 65 |
+|  |  | 63 | Filing an application for registration, in respect of admission as a barrister and solicitor, under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 156 |
+|  |  | 64 | Issuing a Registrar’s certificate following notice under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 65 |
 |  |  |  |  |  |  |
-| *Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200)* |  | 64A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 100 |
-|  | 64B |  | Filing either of the following applications: |  | 250 |
+| *Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200)* |  | 64A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 130 |
+|  | 64B |  | Filing either of the following applications: |  | 325 |
 |  |  |  | - (a) an application to set aside registration of an Australian judgment (under[section 61](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576397) of the Trans-Tasman Proceedings Act 2010): |  |  |
 |  |  |  | - (b) an application for a stay of enforcement of a registered Australian judgment (under [section 65](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576401) of the Trans-Tasman Proceedings Act 2010) |  |  |
 |  |  |  |  |  |  |
-| *Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393)* |  | 65 | Filing an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 |  | 300 |
-|  | 66 |  | Selling or leasing a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 |  | 800 |
+| *Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393)* |  | 65 | Filing an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 |  | 390 |
+|  | 66 |  | Selling or leasing a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 |  | 1,040 |
 |  |  |  |  |  |  |
-| *Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961)* |  | 67 | Application for Registrar to conduct a sale for a vendor mortgagee under [section 187](../../../act/public/2007/91-property-law-act-2007.md#DLM969371) of the Property Law Act 2007<br>**Note**: For the minimum and maximum commission that is payable, if the land is sold, by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of that Act, *see* [regulation 8](#DLM5196148) |  | 1,500 |
+| *Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961)* |  | 67 | Application for Registrar to conduct a sale for a vendor mortgagee under [section 187](../../../act/public/2007/91-property-law-act-2007.md#DLM969371) of the Property Law Act 2007<br>**Note**: For the minimum and maximum commission that is payable, if the land is sold, by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of that Act, *see* [regulation 8](#DLM5196148) |  | 1,950 |
 |  |  |  |  |  |  |
-| *Admiralty* |  | 68 | Filing an application for the issue of a warrant of arrest (of property) ([HCR 25.34](../2016/225-high-court-rules-2016.md#DLM6952770)) |  | 1,500 |
-|  |  | 69 | Filing a request for a commission for the appraisement and sale of any property ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 2,000 |
-|  |  | 70 | Selling property under a commission for sale ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 500 |
+| *Admiralty* |  | 68 | Filing an application for the issue of a warrant of arrest (of property) ([HCR 25.34](../2016/225-high-court-rules-2016.md#DLM6952770)) |  | 1,950 |
+|  |  | 69 | Filing a request for a commission for the appraisement and sale of any property ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 2,600 |
+|  |  | 70 | Selling property under a commission for sale ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 650 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule note: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 2: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 3: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 3(a): amended, on 1 March 2017, by [section 24](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Schedule item 4: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 5: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 6: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 9: amended, on 1 July 2014, by [regulation 4(1)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 9: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 9(a): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 9(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 9(b): amended, on 1 July 2014, by [regulation 4(2)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
+- Schedule item 9(c): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 10(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 11: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 12: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 13(a): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 13(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 14(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 14(c): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 15: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 16: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 17(c): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 17(c): amended, on 16 September 2013, by [regulation 5(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 17(d): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 19: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 19: amended, on 16 September 2013, by [regulation 5(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 20: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 21: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 22: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 23: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 24: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 25: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 26: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 27: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 28: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 30: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 31: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 32: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 33: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 34: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 34: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Schedule item 35: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 37: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 38: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 39: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 40: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 41: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 42: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 43: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 44(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 45(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 46: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 47: revoked, on 1 July 2014, by [regulation 4(3)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
+- Schedule item 48: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 49: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 50: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 51: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 52(a): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 52(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 53(c)(i): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 53(c)(ii): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 54(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 55(a): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 55(b): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 56(c): amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 57: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 58: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 59: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 61: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 62: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 63: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 64: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 64A: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 64A: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 - Schedule item 64B: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 64B: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 65: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 66: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 67: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 68: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 69: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
+- Schedule item 70: amended, on 1 July 2024, by [regulation 4](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961320) of the High Court Fees Amendment Regulations 2024 (SL 2024/95).
 
 </details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the High Court Fees Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the High Court Fees Regulations 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[High Court Fees Amendment Regulations 2024](../2024/95-high-court-fees-amendment-regulations-2024.md#LMS961314) (SL 2024/95)
 
 Social Security Act 2018 (LI 2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
