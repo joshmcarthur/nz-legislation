@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Complaints and Discipline) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/280/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/280/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 July 2024
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -166,7 +166,7 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 - (a) in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson; and
 - (b) accompanied by the notice of determination of the Complaints Assessment Committee and any other document required by the form to be attached; and
-- (ba) accompanied by a fee of $30; and
+- (ba) accompanied by a fee of $36; and
 - (c) filed with the Disciplinary Tribunal.
 
 (2) The notice of appeal must state—
@@ -184,6 +184,7 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 - Regulation 9(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 9(1)(ba): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 9(1)(ba): amended, on 1 July 2024, by [regulation 4](../2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md#LMS961415) of the Real Estate Agents (Complaints and Discipline) Amendment Regulations 2024 (SL 2024/108).
 
 </details>
 
@@ -195,7 +196,7 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 - (a) in the form approved by the chief executive of the Ministry of Justice after consultation with the chairperson; and
 - (b) accompanied by any document required by the form to be attached; and
-- (ba) accompanied by a fee of $30; and
+- (ba) accompanied by a fee of $36; and
 - (c) filed with the Disciplinary Tribunal.
 
 (2) The application must state—
@@ -210,6 +211,19 @@ A charge laid under [section 91](../../../act/public/2008/66-real-estate-agents-
 
 - Regulation 10(1)(a): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Regulation 10(1)(ba): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 10(1)(ba): amended, on 1 July 2024, by [regulation 5](../2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md#LMS961416) of the Real Estate Agents (Complaints and Discipline) Amendment Regulations 2024 (SL 2024/108).
+
+</details>
+
+<a id="LMS975454"></a>
+
+#### 10A GST included
+
+The fees prescribed by these regulations are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2024, by [regulation 6](../2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md#LMS961418) of the Real Estate Agents (Complaints and Discipline) Amendment Regulations 2024 (SL 2024/108).
 
 </details>
 
@@ -312,24 +326,28 @@ The chairperson is responsible for—
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Complaints and Discipline) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Real Estate Agents (Complaints and Discipline) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Real Estate Agents (Complaints and Discipline) Amendment Regulations 2024](../2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md#LMS961409) (SL 2024/108)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
