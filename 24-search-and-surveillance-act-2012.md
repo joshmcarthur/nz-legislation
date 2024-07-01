@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 5 April 2012
 
@@ -7417,15 +7417,15 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [340(3)](../2003/51-gambling-act-2003.md#DLM210290) |  | Gambling inspector or constable may obtain and execute search warrant to search for evidence of offence against [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) or related offence involving gambling |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) |  | [43W(6) and (7)](../1992/124-gas-act-1992.md#DLM285996) |  | Authorised person may enter home of industry participant under authority of warrant (which may be issued if there are reasonable grounds to believe it is necessary to issue warrant to ascertain whether industry participant has breached, or may breach, gas governance regulations or rules) |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  |  | [50(1)](../1992/124-gas-act-1992.md#DLM286522) |  | Any power of entry conferred by [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) or regulations made under that Act may be exercised in respect of dwellinghouse if warrant is issued (note: entry without warrant allowed in exigent circumstances) |  | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
-| [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) |  | 85 |  | GI officer may require information about relevant goods |  | [Subpart 5](#DLM2136842) |
-|  | 87 |  | Other powers of GI officer |  | [Subpart 5](#DLM2136842) |  |
-|  |  | 89 |  | What GI officer and person assisting may do when exercising power of entry and inspection |  | [Sections 131 to 135](#DLM2136838) and [subparts 5](#DLM2136842) and [6](#DLM2136860) |
-|  |  | 90 |  | Application for search warrant |  | [Sections 98](#DLM2136789), [99](#DLM2136790), and [100](#DLM2136791) |
-|  |  | 91 |  | Issue of search warrant |  | [Sections 102 to 105](#DLM2136794) and [107](#DLM2136799) and [subpart 5](#DLM2136842) |
-|  |  | 92 |  | Powers under search warrant |  | [Section 110](#DLM2136804) |
-|  |  | 93 |  | Carrying out search powers |  | [Sections 106](#DLM2136798), [111 to 114](#DLM3330247), [115(1)(b) and (3)](#DLM2136807), [116 to 117](#DLM2136809), [120 to 130](#DLM2136816), [131(1) to (6)](#DLM2136838), and [132 to 135](#DLM3330253) |
-|  |  | 94 |  | Disposal of property seized under search warrant |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
-|  |  | 95 |  | Retention of documents |  | [Section 101](#DLM2136792) |
+| [Geographical Indications Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) |  | [85](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958123) |  | GI officer may require information about relevant goods |  | [Subpart 5](#DLM2136842) |
+|  | [87](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958127) |  | Other powers of GI officer |  | [Subpart 5](#DLM2136842) |  |
+|  |  | [89](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958133) |  | What GI officer and person assisting may do when exercising power of entry and inspection |  | [Sections 131 to 135](#DLM2136838) and [subparts 5](#DLM2136842) and [6](#DLM2136860) |
+|  |  | [90](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958161) |  | Application for search warrant |  | [Sections 98](#DLM2136789), [99](#DLM2136790), and [100](#DLM2136791) |
+|  |  | [91](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958165) |  | Issue of search warrant |  | [Sections 102 to 105](#DLM2136794) and [107](#DLM2136799) and [subpart 5](#DLM2136842) |
+|  |  | [92](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958176) |  | Powers under search warrant |  | [Section 110](#DLM2136804) |
+|  |  | [93](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958180) |  | Carrying out search powers |  | [Sections 106](#DLM2136798), [111 to 114](#DLM3330247), [115(1)(b) and (3)](#DLM2136807), [116 to 117](#DLM2136809), [120 to 130](#DLM2136816), [131(1) to (6)](#DLM2136838), and [132 to 135](#DLM3330253) |
+|  |  | [94](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958186) |  | Disposal of property seized under search warrant |  | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
+|  |  | [95](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#LMS958209) |  | Retention of documents |  | [Section 101](#DLM2136792) |
 | [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |  | [119(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384930) |  | Enforcement officer may obtain and execute search warrant to search for evidence of any substance or organism or related thing involved in offence against [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |  | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) |  | [169(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977153) |  | Inspector may obtain and execute search warrant to enter a home (or part of a home) and exercise [section 168](#DLM2136882) powers if satisfied that there are reasonable grounds for believing that the home is a workplace or has a workplace within it, or that the home is the only practicable means through which the inspector may enter the workplace |  | [Subpart 3](#DLM2136781) |
 |  |  | [172(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977157) |  | Inspector who has entered a workplace or a former workplace under [section 168](#DLM2136882) or [169](#DLM2136884) may take or remove sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for specified purposes |  | [Sections 154](#DLM2136866), [155](#DLM2136867), and [159](#DLM2136872) |
@@ -7486,6 +7486,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  |  | [61(6)](../1980/66-national-parks-act-1980.md#DLM38288) |  | Ranger may seize any chainsaw, firearm, trap, net, or similar item found in unlawful possession of any person in national park and any item found on any person and used in commission of offence in national park |  | All (except [subpart 3](#DLM2136781)) |
 |  |  | [65(1)](../1980/66-national-parks-act-1980.md#DLM38500) |  | Ranger may stop and search boats or vehicles, or certain animals, or aircraft, and search premises and possessions, in national park if he or she has reasonable cause to believe offence has been committed against [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or any bylaws under that Act and that evidence will be found in course of search |  | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  |  | [66(1)](../1980/66-national-parks-act-1980.md#DLM38503) |  | Authorised person may stop and search boat outside national park if he or she has reasonable cause to believe offence has been committed against [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or any bylaws under that Act and that evidence is on boat |  | All (except [subpart 3](#DLM2136781)) |
+| [Natural Hazards Insurance Act 2023](../2023/1-natural-hazards-insurance-act-2023.md#LMS509579) |  | [147](../2023/1-natural-hazards-insurance-act-2023.md#LMS744661) |  | Authorised person may obtain and execute warrant to enter dwelling or marae for purposes of obtaining information |  | [Subpart 3](#DLM2136781) |
+|  |  | [149](../2023/1-natural-hazards-insurance-act-2023.md#LMS607284) |  | Power to enter if investigating offence |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) and [subpart 8](#DLM2136883)) |
 | [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) |  | [52(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919063) |  | Appointed person may enter and search any place by consent or with warrant for purpose of investigating whether offence committed |  | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) |  | [39(1) and (3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002) |  | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
 |  |  | [40(1) and (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) |  | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child |  | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
@@ -7543,6 +7545,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 July 2024, by [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756) of the Natural Hazards Insurance Act 2023 (2023 No 1).
 - Schedule: amended, on 1 May 2024, by [section 87](../2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md#LMS922759) of the European Union Free Trade Agreement Legislation Amendment Act 2024 (2024 No 10).
 - Schedule: amended, on 1 March 2024, by [section 163(1)](../2021/13-financial-market-infrastructures-act-2021.md#LMS103180) of the Financial Market Infrastructures Act 2021 (2021 No 13).
 - Schedule: amended, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
@@ -7618,6 +7621,8 @@ Organic Products and Production Act 2023 (2023 No 14): [section 165](../2023/14-
 Construction Contracts (Retention Money) Amendment Act 2023 (2023 No 12): [section 17](../2023/12-construction-contracts-retention-money-amendment-act-2023.md#LMS697245)
 
 Criminal Activity Intervention Legislation Act 2023 (2023 No 7): Part 1 [subpart 4](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754028), [Part 3](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754077), [Part 5](../2023/7-criminal-activity-intervention-legislation-act-2023.md#LMS754111)
+
+Natural Hazards Insurance Act 2023 (2023 No 1): [section 163](../2023/1-natural-hazards-insurance-act-2023.md#LMS544756)
 
 Firearms Prohibition Orders Legislation Act 2022 (2022 No 41): [sections 18](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618398), [19](../2022/41-firearms-prohibition-orders-legislation-act-2022.md#LMS618399)
 
@@ -7703,13 +7708,13 @@ Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
-[Search and Surveillance Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md#DLM5349000) (SR 2013/302)
-
 Psychoactive Substances Act 2013 (2013 No 53): [sections 108](../2013/53-psychoactive-substances-act-2013.md#DLM5043145), [110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 164](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166179)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 104](../2013/50-public-finance-amendment-act-2013.md#DLM5328665)
+
+[Search and Surveillance Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md#DLM5349000) (SR 2013/302)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
