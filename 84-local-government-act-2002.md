@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2024-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2024
+**Version as at:** 1 July 2024
 
 **Assent:** 24 December 2002
 
@@ -4561,7 +4561,7 @@ Section 98A is repealed on 1 February 2021.
 - (g) development contributions:
 - (h) financial contributions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (i) grants and subsidies:
-- (ia) regional fuel taxes under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (ia) *\[Repealed\]*
 - (j) any other source.
 
 (3) A policy adopted under [section 102(1)](#DLM172359) must also show how the local authority has, in relation to the sources of funding identified in the policy, complied with [section 101(3)](#DLM172358).
@@ -4575,7 +4575,7 @@ Section 98A is repealed on 1 February 2021.
 - Section 103(1): amended, on 27 November 2010, by [section 20(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(2)(ba): inserted, on 28 June 2006, by [section 15(4)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 103(2)(h): replaced, on 23 December 2023, by [section 6](../2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942) of the Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68).
-- Section 103(2)(ia): inserted, on 27 June 2018, by [section 10(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 103(2)(ia): repealed, on 1 July 2024, by [section 10](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936494) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 103(3): amended, on 27 November 2010, by [section 20(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): added, on 27 November 2010, by [section 20(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): amended, on 8 August 2014, by [section 75](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6150405) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -7756,8 +7756,8 @@ A territorial authority must supply all secretarial and administrative services 
   - (ii) fees and charges:
   - (iii) interest and dividends from investments:
   - (iv) borrowings:
-  - (v) proceeds from asset sales:
-  - (vi) regional fuel tax; or
+  - (v) proceeds from asset sales; or
+  - (vi) *\[Repealed\]*
 - (b) a person required to make the development contribution is also a ratepayer in the territorial authority’s district or has paid or will pay fees or charges in respect of the facilities.
 
 (4) Despite subsection (1)(ba), a territorial authority may require another development contribution to be made for the same purpose if the further development contribution is required to reflect an increase in the scale or intensity of the development since the original contribution was required.
@@ -7787,7 +7787,7 @@ A territorial authority must supply all secretarial and administrative services 
 - Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3)(a)(v): amended, on 27 June 2018, by [section 10(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
-- Section 200(3)(a)(vi): inserted, on 27 June 2018, by [section 10(4)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 200(3)(a)(vi): repealed, on 1 July 2024, by [section 11](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936498) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Section 200(4): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(5): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 200(6): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
@@ -12336,6 +12336,70 @@ If an authority defers adopting its 2024–2034 long-term plan in accordance wit
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 54: inserted, on 17 February 2024, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md) of the Water Services Acts Repeal Act 2024 (2024 No 2).
+
+</details>
+
+<a id="LMS975054"></a>
+
+## Part 9 Provisions relating to Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 9: inserted, on 1 July 2024, by [section 12(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936499) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS975050"></a>
+
+#### 55 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927422)
+
+**Auckland RFT reserve fund** means the regional fuel tax reserve fund operated by the Auckland Council under [section 65ZA](../2003/118-land-transport-management-act-2003.md#LMS56382) of the Land Transport Management Act 2003 in relation to the Auckland RFT scheme
+
+**Auckland RFT scheme** means the regional fuel tax scheme established by the [Land Transport Management (Regional Fuel Tax Scheme—Auckland) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/103-land-transport-management-regional-fuel-tax-schemeauckland-order-2018.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 55: inserted, on 1 July 2024, by [section 12(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936499) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS975051"></a>
+
+#### 56 Transitional provision relating to revenue and financial policy
+
+[Section 103(2)(ia)](#DLM172360) continues to apply, as if it had not been repealed by the amendment Act, until the Auckland RFT reserve fund is spent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 56: inserted, on 1 July 2024, by [section 12(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936499) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS975052"></a>
+
+#### 57 Transitional provision relating to development contributions
+
+[Section 200(3)(a)(vi)](#DLM173837) continues to apply, as if it had not been repealed by the amendment Act, until the Auckland RFT reserve fund is spent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 57: inserted, on 1 July 2024, by [section 12(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936499) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+
+</details>
+
+<a id="LMS975053"></a>
+
+#### 58 Transitional provision relating to information to be included in annual reports
+
+In Schedule 10, [clause 34B](#LMS57870) continues to apply, as if it had not been repealed by the amendment Act, in relation to the annual report of the Auckland Council for any year in which the Auckland RFT reserve fund still contained revenue from the Auckland RFT scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 58: inserted, on 1 July 2024, by [section 12(a)](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936499) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
 
@@ -18101,22 +18165,13 @@ An annual report must state, as at the end of the financial year,—
 
 #### 34B Additional information: RFT schemes
 
-(1) The regional council of an RFT region, in its annual report, must report on—
-
-- (a) the revenue from an RFT scheme paid to the council by the Agency; and
-- (b) how that revenue was applied by the council, including to which projects and for what purposes (for example, capital expenditures, debt repayment, operational expenditures); and
-- (c) progress with respect to the programme of capital projects supported by the RFT scheme.
-
-(2) In this clause,—
-
-- (a) **regional council**, **RFT region**, and **RFT scheme** have the same meanings as in [section 65A](../2003/118-land-transport-management-act-2003.md#LMS56340) of the Land Transport Management Act 2003; and
-- (b) **Agency** has the same meaning as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 34B: inserted, on 27 June 2018, by [section 10(5)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Schedule 10 clause 34B: repealed, on 1 July 2024, by [section 13](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936500) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3419247"></a>
 
@@ -23399,6 +23454,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 10–13](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS936494)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
