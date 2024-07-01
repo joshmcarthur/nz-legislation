@@ -10,9 +10,9 @@ gazetted: "2005-02-24"
 
 # Secondhand Dealers and Pawnbrokers Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/24/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 July 2024
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of February 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -110,24 +110,29 @@ For the purposes of the Act, a person who acquires secondhand whiteware as a tra
 
 (1) The fees payable for applications are as follows:
 
-- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $410:
-- (b) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by a company for a licence, $230, plus $180 for each person concerned in the management of the company:
+- (a) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by an individual for a licence, $528:
+- (b) for an application under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act by a company for a licence, $296, plus $232 for each person concerned in the management of the company:
 - (c) for an application under [section 21](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305187) of the Act for a certificate—
   - (i) by a person concerned in the management of a company that is applying concurrently for a licence under [section 8](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305172) of the Act, no fee is payable:
-  - (ii) by any other person, $180.
+  - (ii) by any other person, $232.
 
 (1A) If a licence has been issued to a company under [section 10](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305174) of the Act and a Licensing Authority is subsequently required to amend the licence under [section 17](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305181) of the Act to account for a new director of the company,—
 
 - (a) the new director is to be treated as an additional director who is part of an application to which subclause (1)(b) applies; and
-- (b) the fee payable for the new director is $180.
+- (b) the fee payable for the new director is $217.
 
 (2) The fees prescribed in these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 1 August 2014, by [regulation 4](../2014/222-secondhand-dealers-and-pawnbrokers-amendment-regulations-2014.md#DLM6165816) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2014 (LI 2014/222).
+- Regulation 5(1)(a): amended, on 1 July 2024, by [regulation 4(1)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
+- Regulation 5(1)(b): amended, on 1 July 2024, by [regulation 4(2)(a)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
+- Regulation 5(1)(b): amended, on 1 July 2024, by [regulation 4(2)(b)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
 - Regulation 5(1)(c)(i): replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 5(1)(c)(ii): amended, on 1 July 2024, by [regulation 4(3)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
 - Regulation 5(1A): inserted, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 5(1A)(b): amended, on 1 July 2024, by [regulation 4(4)](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961391) of the Secondhand Dealers and Pawnbrokers Amendment Regulations 2024 (SL 2024/106).
 
 </details>
 
@@ -386,25 +391,29 @@ The annual report of the Licensing Authority must include the following matters:
 
 Rebecca Kitteridge,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 February 2005.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Secondhand Dealers and Pawnbrokers Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Secondhand Dealers and Pawnbrokers Regulations 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Secondhand Dealers and Pawnbrokers Amendment Regulations 2024](../2024/106-secondhand-dealers-and-pawnbrokers-amendment-regulations-2024.md#LMS961385) (SL 2024/106)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
