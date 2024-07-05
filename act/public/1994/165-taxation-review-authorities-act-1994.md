@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 July 2024
 
 **Assent:** 20 December 1994
 
@@ -41,9 +41,18 @@ An Act to consolidate the law relating to Taxation Review Authorities
 
 #### 2 Purpose of Act
 
-(1) The purpose of this Act is to re-enact the law contained in the Inland Revenue Department Act 1974 as it relates to Taxation Review Authorities.
+(1) The purpose of this Act is to—
+
+- (a) re-enact the law contained in the Inland Revenue Department Act 1974 as it relates to Taxation Review Authorities; and
+- (b) provide that Taxation Review Authorities are to sit as a judicial authority for hearing and determining appeals under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367).
 
 (2) The reorganisation of the provisions and the changes of style and language carried out by this Act in relation to provisions of the Inland Revenue Department Act 1974 are not intended to affect the interpretation or effect of those provisions as they are included in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): replaced, on 5 July 2024, by [section 34](../2023/34-charities-amendment-act-2023.md#LMS757516) of the Charities Amendment Act 2023 ( 2024 No 34).
+
+</details>
 
 <a id="DLM347451"></a>
 
@@ -114,12 +123,13 @@ The transitional, savings, and related provisions set out in the [Schedule](#LMS
 
 (4) Every Authority shall be appointed by the Governor-General on the recommendation of the Minister of Justice.
 
-(5) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of the person being an Authority.
+(5) No person shall be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of the person being an Authority.
 
 1974 No 133 s 23
 
 <details><summary>Amendment history</summary>
 
+- Section 5(5): editorial change made by the PCO, on 25 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
@@ -255,16 +265,19 @@ Every person (other than a person appointed as an Authority) engaged or employed
 
 #### 13 Functions of an Authority
 
-The functions of an Authority are to sit as a judicial authority for hearing and determining objections and challenges—
+(1) The functions of an Authority are to sit as a judicial authority for hearing and determining objections and challenges—
 
 - (a) to assessments of tax; and
 - (b) to other decisions or determinations of the Commissioner—
 
 authorised by the Inland Revenue Acts.
 
+(2) The functions of an Authority are also to sit as a judicial authority for hearing and determining appeals under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) (*see* [sections 58A to 58X](../2005/39-charities-act-2005.md#LMS977338) of that Act) in accordance with the provisions of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 13(2): inserted, on 5 July 2024, by [section 35](../2023/34-charities-amendment-act-2023.md#LMS757517) of the Charities Amendment Act 2023 ( 2024 No 34).
 
 </details>
 
@@ -278,11 +291,13 @@ Every Authority established under [section 5](#DLM347466) has a general jurisdic
 - (b) to hear and determine challenges—
   - (i) that this Act and the [Tax Administration Act 1994](166-tax-administration-act-1994.md#DLM348342) authorise the Authority to hear and determine; and
   - (ii) *\[Repealed\]*
+- (c) to hear and determine appeals under [sections 58A to 58X](../2005/39-charities-act-2005.md#LMS977338) of the Charities Act 2005.
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 26 July 1996 (applying on and after 1 October 1996), by section 3 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 13A(b)(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 213(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389058) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 13A(c): inserted, on 5 July 2024, by [section 36](../2023/34-charities-amendment-act-2023.md#LMS757518) of the Charities Amendment Act 2023 ( 2024 No 34).
 
 </details>
 
@@ -878,6 +893,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Charities Amendment Act 2023 (2023 No 34): [sections 34–36](../2023/34-charities-amendment-act-2023.md#LMS757516)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
