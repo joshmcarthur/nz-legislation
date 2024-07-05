@@ -10,9 +10,9 @@ gazetted: "2019-12-19"
 
 # Misuse of Drugs (Medicinal Cannabis) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 5 July 2024
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 16th day of December 2019
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
@@ -66,22 +66,28 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) delta-9-tetrahydrocannabinol and its corresponding acid:
 - (b) cannabidiol and its corresponding acid:
-- (c) any other ingredient that is derived from cannabis and whose stated content is at least 1.0% by weight or volume of the ingredient or product
+- (c) any other ingredient that is derived from cannabis and whose stated content is at least—
+  - (i) 1.0% by weight or volume of the cannabis-based ingredient; or
+  - (ii) 1.0% by weight or volume of the medicinal cannabis product
 
 **batch** means a production-scale quantity of any cannabis-based ingredient or medicinal cannabis product that—
 
 - (a) is made during a single cycle of manufacture; and
 - (b) has a uniform composition, method of manufacture, and probability of chemical or microbial contamination
 
+**British Pharmacopoeia** means the *British Pharmacopoeia* 2023
+
 **cannabis** means—
 
 - (a) any part of any plant of the genus *Cannabis*; and
 - (b) any fruit or seed of such a plant
 
-**cannabis-based ingredient** means an ingredient that—
+**cannabis-based ingredient**—
 
-- (a) is extracted from cannabis; and
-- (b) is intended to be used in, or for, a dosage product
+- (a) means an ingredient that—
+  - (i) is extracted from cannabis; and
+  - (ii) is intended to be used in, or for, a dosage product; and
+- (b) includes dried cannabis that is intended to be used in, or for, a dosage product
 
 **Director-General** means the chief executive of the responsible department
 
@@ -89,7 +95,16 @@ In these regulations, unless the context otherwise requires,—
 
 **dried product** means a medicinal cannabis product covered by paragraph (a)(i) of the definition of that term
 
-**European Pharmacopoeia** means the 10th edition of the *European Pharmacopoeia*, including supplement 10.1, as published at 1 April 2020
+**EMA Guideline on Plastic Immediate Packaging Materials** means the European Medicines Agency Guideline on Plastic Immediate Packaging Materials (reference number CPMP/QWP/4359/03)
+
+**European Pharmacopoeia** means the 11th edition, version 11.0 of the *European Pharmacopoeia*, including supplement 11.3
+
+**GMP** means good manufacturing practice as set out in the *New Zealand Code of Good Manufacturing Practice for Manufacture and Distribution of Therapeutic Goods*
+
+**GMP-certified** means having—
+
+- (a) a licence to manufacture or pack medicines issued under [section 17](../../../act/public/1981/118-medicines-act-1981.md#DLM55034) of the Medicines Act 1981; or
+- (b) evidence of GMP certification to the satisfaction of the Director-General
 
 **GST** means goods and services tax
 
@@ -105,15 +120,37 @@ In these regulations, unless the context otherwise requires,—
 
 **minimum quality standard** means the minimum quality standard imposed by [Part 1](#LMS285311)
 
+**non-therapeutic purpose** means a use for the purpose of research, testing, analysis, or product development that is not for, or does not relate to, a therapeutic purpose
+
 **responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of these regulations
 
-**starting material** means fresh or dried cannabis that is intended to be used in, or for, a medicinal cannabis product
+**starting material** means—
+
+- (a) fresh or dried cannabis that is intended to undergo further processing and be used in, or for, a medicinal cannabis product; or
+- (b) initial extracts from cannabis intended to undergo further processing or extraction and be used in, or for, a cannabis-based ingredient
 
 **stated content** means an ingredient’s quantity in, or proportion of, a cannabis-based ingredient or medicinal cannabis product that is stated by the label, packaging, or description that accompanies the ingredient or product
 
 **therapeutic** means intended to prevent, diagnose, monitor, alleviate, treat, cure, or compensate for a disease, ailment, defect, or injury in a person
 
 **type of licensed activity**, for a medicinal cannabis licence, means a type of licensed activity described by [regulation 22](#LMS285313).
+
+**United States Pharmacopeia** means the *United States Pharmacopeia*–*National Formulary* 2023 issue 1
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **active ingredient** paragraph (c): replaced, on 5 July 2024, by [regulation 4(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 ***British Pharmacopoeia***: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 **cannabis-based ingredient**: replaced, on 5 July 2024, by [regulation 4(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 ***EMA Guideline on Plastic Immediate Packaging Materials***: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 ***European Pharmacopoeia***: replaced, on 5 July 2024, by [regulation 4(3)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 **GMP**: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 **GMP-certified**: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 **non-therapeutic purpose**: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 **starting material**: replaced, on 5 July 2024, by [regulation 4(4)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 4 ***United States Pharmacopeia***: inserted, on 5 July 2024, by [regulation 4(5)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969728) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285284"></a>
 
@@ -133,7 +170,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS28
 
 (1) This Part imposes a minimum quality standard that the following must comply with:
 
-- (a) any starting material that is intended for export:
+- (a) *\[Revoked\]*
 - (b) a cannabis-based ingredient:
 - (c) a medicinal cannabis product, whether a dried product or dosage product.
 
@@ -144,7 +181,20 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS28
 - (c) it is prescribed, supplied, or administered—
   - (i) by a medical practitioner for the treatment of a particular patient currently under their care; and
   - (ii) with the approval of the Minister under [regulation 22](../1977/37-misuse-of-drugs-regulations-1977.md#DLM55371) of the Misuse of Drugs Regulations 1977; or
-- (d) it is imported by a pharmacist for a prescription to which paragraph (c) applies.
+- (d) it is imported and used by a pharmacist for a prescription to which paragraph (c) applies; or
+- (e) it is imported and used by a medical practitioner for the treatment of a particular patient currently under their care and with the approval of the Minister under [regulation 22](../1977/37-misuse-of-drugs-regulations-1977.md#DLM55371) of the Misuse of Drugs Regulations 1977; or
+- (f) it is imported and used for testing, analysis, or research for non-therapeutic purposes; or
+- (g) it is for export and is manufactured in compliance with GMP by a GMP-certified manufacturer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(a): revoked, on 5 July 2024, by [regulation 5(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969729) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 6(2)(d): replaced, on 5 July 2024, by [regulation 5(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969729) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 6(2)(e): inserted, on 5 July 2024, by [regulation 5(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969729) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 6(2)(f): inserted, on 5 July 2024, by [regulation 5(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969729) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 6(2)(g): inserted, on 5 July 2024, by [regulation 5(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969729) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285289"></a>
 
@@ -153,28 +203,46 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS28
 (1) The table in this regulation sets out—
 
 - (a) which of the following items, or categories of those items, must be tested:
-  - (i) starting material that is intended for export:
-  - (ii) cannabis-based ingredients:
-  - (iii) medicinal cannabis products, whether dried products or dosage products; and
+  - (i) cannabis-based ingredients:
+  - (ii) medicinal cannabis products, whether dried products or dosage products; and
 - (b) what the items, or categories of items, must be tested for; and
-- (c) the chapter or chapters of the *European Pharmacopoeia* that set out the testing method that must be used; and
-- (d) the maximum limit that the test result must not exceed (where any chapter reference is to the *European Pharmacopoeia*); and
+- (c) the chapter(s) of the *British Pharmacopoeia*, *European Pharmacopoeia*, or *United States Pharmacopeia* that set out the testing method(s) that must be used; and
+- (d) the maximum limit that the test result must not exceed; and
 - (e) whether the testing method must be validated under [regulation 9(2)](#LMS285293).
 
 (2) In the following table, **ppm** means parts per million:
 
 | **Items tested** | **What is tested for** | **Testing method** | **Maximum limit** | **Validation of testing method** |
 | --- | --- | --- | --- | --- |
-| All | Microbiological contamination | Chapters 2.6.12, 2.6.13, and 2.6.31 | The limits specified by chapters 5.1.4 and 5.1.8 | Yes |
-| All | Heavy metals | Chapter 2.4.27 | 3.0 ppm of arsenic<br>0.5 ppm of cadmium<br>5.0 ppm of lead<br>0.5 ppm of mercury | Yes |
-| Cannabis-based ingredient, or medicinal cannabis product, that is imported | Pesticides | Chapter 2.8.13 | The limits specified for each pesticide specified by chapter 2.8.13 | Yes |
-| Starting material for export, cannabis-based ingredient, or medicinal cannabis product, that is not imported | Pesticides | Chapter 2.8.13 | 0.020 ppm of Abamectin<br>0.020 ppm of Bifenazate<br>0.100 ppm of Bifenthrin<br>0.010 ppm of Chlormequat chloride<br>0.020 ppm of Daminozide<br>0.020 ppm of Etoxazole<br>0.020 ppm of Fenoxycarb<br>0.010 ppm of Imazalil<br>0.020 ppm of Imidacloprid<br>0.020 ppm of Myclobutanil<br>0.020 ppm of Paclobutrazol<br>0.050 ppm of Pyrethrins (I and II)<br>0.010 ppm of Spinosad (Spinosyn A and Spinosyn D)<br>3.000 ppm of Spiromesifen<br>0.020 ppm of Spirotetramat<br>0.020 ppm of Trifloxystrobin | Yes |
-| All | Absence of aflatoxins | Chapter 2.8.18 | 2 µg/kg of aflatoxin B1<br>4 µg/kg for the sum of aflatoxins B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub>, and G<sub>2</sub> | Yes |
-| All | Ochratoxin A | Chapter 2.8.22 | 20 µg/kg | Yes |
-| Starting material for export or dried product | Foreign matter | Chapter 2.8.2 | 2% | No |
-| Starting material for export or dried product | Loss on drying | Chapter 2.2.32 | 10% | No |
-| Starting material for export or dried product | Total ash | Chapter 2.4.16 | 20% | No |
-| Cannabis-based ingredient or dosage product | Residual solvents | Chapters 2.4.24 and 5.4 | The limits specified by chapter 5.4 | Yes |
+| All | Microbiological contamination | EP chapters 2.6.12, 2.6.13, and 2.6.31 | The limits specified by EP chapters 5.1.4 and 5.1.8 | Yes |
+| All | Heavy metals | EP chapter 2.4.27<br>USP \<561\> | 3.0 ppm of arsenic<br>0.5 ppm of cadmium<br>5.0 ppm of lead<br>0.5 ppm of mercury | Yes |
+| Cannabis-based ingredient, or medicinal cannabis product, that is imported | Pesticides | EP chapter 2.8.13<br>USP \<561\> | The limits specified for each pesticide specified by EP chapter 2.8.13 | Yes |
+| Cannabis-based ingredient, or medicinal cannabis product, that is not imported | Pesticides | EP chapter 2.8.13<br>USP \<561\> | 0.020 ppm of Abamectin<br>0.020 ppm of Bifenazate<br>0.100 ppm of Bifenthrin<br>0.010 ppm of Chlormequat chloride<br>0.020 ppm of Daminozide<br>0.020 ppm of Etoxazole<br>0.020 ppm of Fenoxycarb<br>0.010 ppm of Imazalil<br>0.020 ppm of Imidacloprid<br>0.020 ppm of Myclobutanil<br>0.020 ppm of Paclobutrazol<br>0.050 ppm of Pyrethrins (I and II)<br>0.010 ppm of Spinosad (Spinosyn A and Spinosyn D)<br>3.000 ppm of Spiromesifen<br>0.020 ppm of Spirotetramat<br>0.020 ppm of Trifloxystrobin | Yes |
+| All | Absence of aflatoxins | EP chapter 2.8.18<br>USP \<561\> | 2 µg/kg of aflatoxin B1<br>4 µg/kg for the sum of aflatoxins B<sub>1</sub>, B<sub>2</sub>, G<sub>1</sub>, and G<sub>2</sub> | Yes |
+| All | Ochratoxin A | EP chapter 2.8.22 | 20 µg/kg | Yes |
+| Dried cannabis as a cannabis-based ingredient or dried product | Foreign matter | EP chapter 2.8.2 | 2% | No |
+| Dried cannabis as a cannabis-based ingredient or dried product | Loss on drying | EP chapter 2.2.32<br>USP \<731\> | 12% | No |
+| Dried cannabis as a cannabis-based ingredient or dried product | Total ash | EP chapter 2.4.16<br>USP \<561\> or BP Appendix XI.J | 20% | No |
+| Cannabis-based ingredient or dosage product | Residual solvents | EP chapters 2.4.24 and 5.4<br>USP \<467\> | The limits specified by EP chapter 5.4 | Yes |
+
+(3) Tests for the following may be conducted on only a cannabis-based ingredient if it can be demonstrated that there is no risk that the final product will exceed the maximum limits:
+
+- (a) heavy metals:
+- (b) pesticides:
+- (c) absence of aflatoxins:
+- (d) ochratoxin A:
+- (e) foreign matter (for dried cannabis as cannabis-based ingredient):
+- (f) loss on drying (for dried cannabis as cannabis-based ingredient):
+- (g) total ash (for dried cannabis as cannabis-based ingredient):
+- (h) residual solvents.
+
+(4) However, the testing referred to in subclause (3) need not be conducted on a cannabis-based ingredient if the tests are completed in the final dosage product stage and the cannabis-based ingredient is not intended for further supply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 5 July 2024, by [regulation 6](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969733) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285291"></a>
 
@@ -183,7 +251,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS28
 The table in this regulation sets out—
 
 - (a) which of the following items must comply with a requirement:
-  - (i) starting material that is intended for export:
+  - (i) *\[Revoked\]*
   - (ii) cannabis-based ingredients:
   - (iii) medicinal cannabis products, whether dried products or dosage products; and
 - (b) the name of the requirement; and
@@ -193,7 +261,7 @@ The table in this regulation sets out—
 | **Items that must comply** | **Requirement** | **Regulation with requirement** | **Validation of testing method** |
 | --- | --- | --- | --- |
 | Cannabis-based ingredient or any medicinal cannabis product | Shelf life and storage conditions | [r 10](#LMS285296) | – |
-| Starting material for export or dried product | Identification of cannabis | [r 11](#LMS286095) | No |
+| Cannabis-based ingredient that is dried cannabis or dried product | Identification of cannabis | [r 11](#LMS286095) | No |
 | Cannabis-based ingredient or any medicinal cannabis product | Identification of active ingredients | [r 12](#LMS286369) | Yes |
 | Cannabis-based ingredient or any medicinal cannabis product | Assay limits for active ingredients | [r 13](#LMS285297) | Yes |
 | All | No adulteration | [r 14](#LMS285299) | – |
@@ -205,18 +273,45 @@ The table in this regulation sets out—
 | Any medicinal cannabis product | Form and dosage form | [r 20](#LMS285305) | Yes |
 | Dosage product | Excipients and other ingredients | [r 21](#LMS285306) | No |
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(a)(i): revoked, on 5 July 2024, by [regulation 7(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969734) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 8 table: amended, on 5 July 2024, by [regulation 7(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969734) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285293"></a>
 
 #### 9 Testing and validation of testing method
 
-(1) Any testing required by [regulation 7](#LMS285289), or by a requirement covered in [regulation 8](#LMS285291), must be carried out by a GMP-certified manufacturer or laboratory.
+(1) Any testing required by [regulation 7](#LMS285289), or by a requirement specified in [regulation 8](#LMS285291), must be carried out,—
 
-(2) If [regulation 7](#LMS285289) or [8](#LMS285291) requires the testing method to be validated, it must be validated by a GMP-certified manufacturer or laboratory.
+- (a) in the case of a critical test, by a GMP-certified manufacturer or laboratory:
+- (b) in any other case, by—
+  - (i) a GMP-certified manufacturer or laboratory; or
+  - (ii) an ISO/IEC 17025:2017 accredited laboratory.
 
-(3) In this regulation, **GMP-certified** means certified by the following as complying with the requirements of good manufacturing practice set out in the *New Zealand Code of Good Manufacturing Practice for Manufacture and Distribution of Therapeutic Goods*:
+(2) If [regulation 7](#LMS285289) or [8](#LMS285291) requires the testing method to be validated, it must be validated,—
 
-- (a) the Director-General; or
-- (b) an authority in another country that the Director-General recognises as a certifier of the compliance.
+- (a) for a critical test, by a GMP-certified manufacturer or laboratory; or
+- (b) in any other case, by a GMP-certified manufacturer or laboratory, or an ISO/IEC 17025:2017 accredited laboratory.
+
+(3) However, this regulation does not apply to the testing of container material.
+
+(4) In this regulation,—
+
+**critical test** means a test for—
+
+- (a) assay limits for active ingredients; or
+- (b) dosage form requirements
+
+**ISO/IEC 17025:2017 accredited laboratory** means a laboratory that is accredited as meeting ISO/IEC 17025:2017 by an accreditation body that is a signatory to the International Laboratory Accreditation Cooperation (ILAC) Mutual Recognition Agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 5 July 2024, by [regulation 8](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969740) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 ### Details of other requirements
 
@@ -244,8 +339,14 @@ The table in this regulation sets out—
 
 The following must be positively identified as cannabis by using both macroscopic and microscopic examination:
 
-- (a) any starting material that is intended for export:
-- (b) a dried product.
+- (a) any dried cannabis intended to be used as a cannabis-based ingredient before further processing:
+- (b) any other dried product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 5 July 2024, by [regulation 9](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969739) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS286369"></a>
 
@@ -269,10 +370,28 @@ The active ingredients in the following must be positively identified by using c
 - (a) no less than 80% of its stated content; and
 - (b) no more than 120% of its stated content.
 
-(4) For a cannabis-based ingredient or dosage product, each active ingredient must assay at—
+(4) For a dosage product, each active ingredient must assay at—
 
 - (a) no less than 90% of its stated content; and
 - (b) no more than 110% of its stated content.
+
+(5) Despite subclauses (3) and (4), if an active ingredient in a medicinal cannabis product is present at very low levels and difficult to control within the specified range, the active ingredient may be assayed at a less-than limit rather than within the limits specified in the relevant subclause.
+
+(6) For a cannabis-based ingredient, each active ingredient must assay at—
+
+- (a) no less than the lowest quantity specified by the manufacturer of each active ingredient; and
+- (b) no more than the highest quantity specified by the manufacturer of each active ingredient.
+
+(7) In this regulation, **less-than limit** means a limit specified by the manufacturer below which the relevant product must assay.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(4): amended, on 5 July 2024, by [regulation 10(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969744) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 13(5): inserted, on 5 July 2024, by [regulation 10(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969744) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 13(6): inserted, on 5 July 2024, by [regulation 10(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969744) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 13(7): inserted, on 5 July 2024, by [regulation 10(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969744) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285299"></a>
 
@@ -280,17 +399,32 @@ The active ingredients in the following must be positively identified by using c
 
 (1) The following must not contain any substance that adulterates it:
 
-- (a) any starting material that is intended for export:
+- (a) *\[Revoked\]*
 - (b) a cannabis-based ingredient:
 - (c) a medicinal cannabis product.
 
 (2) In this regulation, **adulterate** means to add or substitute any substance that is extraneous to the composition of the material, ingredient, or dried product, or the formulation of the dosage product, other than incidental minor excipients, whether or not the intention is to improve, fortify, or debase the material, ingredient, or product.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(a): revoked, on 5 July 2024, by [regulation 11](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969745) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285300"></a>
 
 #### 15 Container material
 
-A cannabis-based ingredient or medicinal cannabis product must be packed in a container of a material that complies with chapters 3.1 and 3.2 of the *European Pharmacopoeia*.
+(1) A cannabis-based ingredient or medicinal cannabis product must be packed in a container of a material that complies with chapters 3.1 and 3.2 of the *European Pharmacopoeia*, the *United States Pharmacopeia* Chapters \<660\>, \<661.1\>, and \<661.2\>, or the *EMA Guideline on Plastic Immediate Packaging Materials*.
+
+(2) However, subclause (1) does not apply to cannabis-based ingredients that are not being supplied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 5 July 2024, by [regulation 12(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969746) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 15(2): inserted, on 5 July 2024, by [regulation 12(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969746) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285301"></a>
 
@@ -307,19 +441,78 @@ The following ingredients contained in a medicinal cannabis product must be extr
 
 Any treatment to decontaminate any of the following must not adversely affect the quality of the material, ingredient, or product, or use or contain ethylene oxide:
 
-- (a) any starting material that is intended for export:
+- (a) *\[Revoked\]*
 - (b) a cannabis-based ingredient:
 - (c) an ingredient of a medicinal cannabis product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(a): revoked, on 5 July 2024, by [regulation 13](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969747) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285303"></a>
 
 #### 18 Pesticides
 
-The following must not have been treated with a pesticide unless the pesticide is a trade name product that is registered under the Agricultural Compounds and Veterinary Medicines Act 1997 for use on cannabis:
+(1) This regulation applies to the use of pesticides on—
 
-- (a) any starting material that is intended for export:
-- (b) cannabis from which a cannabis-based ingredient is extracted:
-- (c) an ingredient of a medicinal cannabis product.
+- (a) cannabis from which a cannabis-based ingredient is extracted:
+- (b) an ingredient of a medicinal cannabis product:
+- (c) a dried cannabis product.
+
+(2) Pesticide active ingredients specified or described in the following table may be used:
+
+| **Active ingredients permitted** | **Further details** |
+| --- | --- |
+| Fatty acids of 8 carbons or more in their chains, and their salts | Includes ammonium salt of fatty acid (fatty acids, C8-18 and C18 unsaturated, ammonium salt) and potassium salts of fatty acids (fatty acids, C8-18 and C18-unsaturated, potassium salts) |
+| Active ingredients that are foods or permitted food additives | Except where the food is deemed a novel food as defined in section 1.1.2 of the Australia New Zealand Food Standards Code and either the composition of the active ingredient deviates from the physicochemical range or has undergone refining to a level exceeding that accepted as common for the food |
+| Sulphur |  |
+| Hydrogen peroxide |  |
+| Products containing paraffin oils or mineral oils as the active ingredient | Must be a product that—<br>- (a) is approved by an overseas regulatory authority for use on medicinal cannabis; or<br>- (b) has CAS 8042-47-5, CAS 72623-86-0, or CAS 97862-82-3 as the active ingredient |
+| Extract of *Reynoutria sachalinensis* |  |
+| GS-omega/kappa-Hxtx-Hv1a |  |
+| Microbial active ingredients | *Akanthomyces lecanni* |
+|  | *Aureobasidium pullulans* (strains DSM 14940, DSM 14941, and YBCA5) |
+|  | *Autographa californica nucleopolyhedrovirus* fv11 (*baculovirus: nucleopolyhedrovirus Autographa californica* (ACMNPV)) |
+|  | *Bacillus amyloliquefaciens* (strains MBI600, D747, F272, QST 713, and BS1b) |
+|  | *Bacillus subtilis* (strain ATCC 6051, GBO3 and KTSB) |
+|  | *Bacillus thuringiensis* subspecies *kurstaki*, and *aizawai* |
+|  | *Beauveria bassiana* |
+|  | *Clonostachys rosea* (strain J1446) |
+|  | *Helicoverpa armigera nucleopolyhedrovirus* BV-0003 |
+|  | *Metarhizium brunneum* (strain F52) |
+|  | *Streptomyces lydicus* (strain WYEC 108, and ATTC55445) |
+|  | *Trichoderma asperellum* (strains T34 and ICC 012) |
+|  | *Trichoderma gamsii* strain ICC 080 |
+|  | *Trichoderma harzianum rifai* strain KRL-AG2 (also known as strain T-22) |
+|  | *Trichoderma virens* (strain G-41, LU753) |
+|  | *Ulocladium oudemansii* (strain U3) |
+
+(3) The following pesticide active ingredients may be used if, in its intended end use, the cannabis-based ingredient or medicinal cannabis product is not to be administered via inhalation:
+
+- (a) agricultural chemicals listed or described in Schedule 2 of the Food Notice: Maximum Residue Levels for Agricultural Compounds issued under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Food Act 2014 for the purposes of [section 383(8)(a)](../../../act/public/2014/32-food-act-2014.md#DLM2996525) of that Act, and used in accordance with the [Food Regulations 2015](../2015/310-food-regulations-2015.md#DLM6684210) and in accordance with use conditions:
+- (b) products that are registered under the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) with a label claim for use on a food crop if—
+  - (i) no registration condition prohibits off-label use of the product; and
+  - (ii) residues of pesticide active ingredients meet the calculated maximum limit as outlined in Chapter 2.8.13 of the *European Pharmacopoeia*:
+- (c) for imported cannabis-based ingredients or medicinal cannabis products, pesticide active ingredients in products that are registered under the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) may be used if—
+  - (i) evidence is provided to the Director-General that demonstrates that the product is authorised for use on food crops by the relevant overseas authority; and
+  - (ii) residues of pesticide active ingredients meet the calculated maximum limit as outlined in Chapter 2.8.13 of the *European Pharmacopoeia*.
+
+(4) Alternative pesticide active ingredients may be accepted if—
+
+- (a) evidence is provided to the Director-General that demonstrates that the pesticide product has been registered by the relevant overseas authority for use on medicinal cannabis; and
+- (b) the product has been used in accordance with use conditions; and
+- (c) a suitable safety assessment has been completed by the relevant overseas authority.
+
+(5) The use of pesticides must comply with all other relevant legislative requirements, including the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) and the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: replaced, on 5 July 2024, by [regulation 14](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969750) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 18(3)(c): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(l) and (iv)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS285304"></a>
 
@@ -329,7 +522,16 @@ A medicinal cannabis product that is a medicine must comply with the requirement
 
 - (a) that Part applies as if active ingredient had the same meaning as it has in these regulations:
 - (b) [regulations 23](../1984/143-medicines-regulations-1984.md#DLM96188) and [13(1)(k)(i) and (l)](../1984/143-medicines-regulations-1984.md#DLM96156) of those regulations do not apply (meaning that the rest of regulation 13, and [regulations 16(1)](../1984/143-medicines-regulations-1984.md#DLM96169) and [22](../1984/143-medicines-regulations-1984.md#DLM96186), of those regulations always apply to the product):
-- (c) [regulation 16(1)](../1984/143-medicines-regulations-1984.md#DLM96169) of those regulations applies as if it also required the principal display panel of the product’s label to contain the words “MEDICINAL CANNABIS PRODUCT”.
+- (c) [regulation 16(1)](../1984/143-medicines-regulations-1984.md#DLM96169) of those regulations applies as if it also required the principal display panel of the product’s label to contain the words “MEDICINAL CANNABIS PRODUCT”:
+- (d) a controlled drug classification statement takes precedence over a classification statement required under the [Medicines Regulations 1984](../1984/143-medicines-regulations-1984.md#DLM95667):
+- (e) if a medicinal cannabis product is a controlled drug, compliance with [regulation 25(1)(a)](../1977/37-misuse-of-drugs-regulations-1977.md#DLM55378) of the Misuse of Drugs Regulations 1977 is required rather than compliance with [regulation 13(1)(f)](../1984/143-medicines-regulations-1984.md#DLM96156) of the Medicines Regulations 1984.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(d): inserted, on 5 July 2024, by [regulation 15](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969751) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 19(e): inserted, on 5 July 2024, by [regulation 15](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969751) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285305"></a>
 
@@ -347,14 +549,21 @@ A medicinal cannabis product that is a medicine must comply with the requirement
 
 #### 21 Excipients and other ingredients
 
-(1) A dosage product must not contain an excipient for which there is no monograph in the *European Pharmacopoeia*.
+(1) A dosage product must not contain an excipient for which there is no monograph in the *British Pharmacopoeia*, the *European Pharmacopoeia*, or the *United States Pharmacopeia*.
 
-(2) The dosage product must comply with the requirements of the monograph in the *European Pharmacopoeia* for each excipient that it contains.
+(2) The dosage product must comply with the requirements of a monograph in one of those pharmacopoeia for each excipient that it contains.
 
 (3) The dosage product must not contain an ingredient that—
 
 - (a) is derived from an animal; and
 - (b) is contaminated with any transmissible spongiform encephalopathy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): replaced, on 5 July 2024, by [regulation 16](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969752) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 21(2): replaced, on 5 July 2024, by [regulation 16](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969752) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285395"></a>
 
@@ -369,10 +578,16 @@ A medicinal cannabis product that is a medicine must comply with the requirement
 A medicinal cannabis licence authorises the licence holder to carry out 1 or more of the following types of licensed activity:
 
 - (a) a cultivation activity:
-- (b) a nursery activity:
+- (b) a seed supply activity:
 - (c) a research activity:
 - (d) a possession for manufacture activity:
 - (e) a supply activity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(b): replaced, on 5 July 2024, by [regulation 17](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969753) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285315"></a>
 
@@ -393,26 +608,45 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
   - (ii) no more than 50 seeds and 20 plants from each holder of a licence issued under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) that authorises their supply:
   - (iii) no more than 50 seeds and 20 plants (from any other source) of a variety of cannabis that is established in New Zealand and that the applicant has declared under [regulation 35](#LMS285337):
 - (c) to procure cannabis by import into New Zealand under a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
-- (d) to produce starting material, including by harvesting or drying cannabis:
-- (e) to supply cannabis within New Zealand to a person who is authorised to receive it by any enactment or a medicinal cannabis licence for a cultivation, nursery, research, possession for manufacture, or supply activity:
-- (f) to possess cannabis.
+- (d) to produce starting material by harvesting or drying cannabis:
+- (e) to supply cannabis within New Zealand to a person who is authorised to receive it by any enactment or a medicinal cannabis licence for a cultivation, seed supply, research, possession for manufacture, or supply activity:
+- (f) to export starting material, produced under paragraph (d) as fresh or dried cannabis, for testing, analysis, or research for non-therapeutic purposes under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839), limited to the quantities specified in the medicinal cannabis licence:
+- (g) to export cannabis seed, cuttings, rootstock, tissue, and tissue culture, for the purpose of propagation, under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
+- (h) to possess cannabis for the purposes of carrying out any of the activities described in paragraphs (a) to (g).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2)(d): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 23(2)(e): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 23(2)(f): replaced, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 23(2)(g): inserted, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 23(2)(h): inserted, on 5 July 2024, by [regulation 18](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969754) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285317"></a>
 
-#### 24 Nursery activity
+#### 24 Seed supply activity
 
-(1) A **nursery activity** means any activity listed in subclause (2) that—
+(1) A **seed supply activity** means any activity listed in subclause (2) that—
 
 - (a) is specified in the licence; and
-- (b) is done for a purpose relating to the supply of cannabis seeds or plants for cultivation for therapeutic use.
+- (b) is done for a purpose relating to the supply of cannabis seed for cultivation for therapeutic use.
 
 (2) The activities are—
 
-- (a) to procure cannabis—
+- (a) to procure cannabis seed—
   - (i) within New Zealand from the holder of any medicinal cannabis licence that authorises its supply; or
   - (ii) by import into New Zealand under a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
-- (b) to supply cannabis seeds and plants within New Zealand to a person who is authorised to receive it by any enactment or a medicinal cannabis licence for a cultivation activity:
-- (c) to possess cannabis.
+- (b) to supply cannabis seed within New Zealand to a person who is authorised to receive it by any enactment or a medicinal cannabis licence for a cultivation activity:
+- (c) to export cannabis seed under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
+- (d) to possess cannabis seed for the purposes of carrying out any of the activities described in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 5 July 2024, by [regulation 19](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969757) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285319"></a>
 
@@ -428,9 +662,16 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 - (a) to procure any starting material, cannabis-based ingredient, or medicinal cannabis product—
   - (i) within New Zealand from the holder of any medicinal cannabis licence that authorises its supply; or
   - (ii) by import into New Zealand under a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
-- (b) to produce or manufacture a cannabis-based ingredient or medicinal cannabis product:
+- (b) *\[Revoked\]*
 - (c) to supply or administer a medicinal cannabis product to a person who is a research subject:
-- (d) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product.
+- (d) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product for the purposes of carrying out any of the activities described in paragraphs (a) and (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(2)(b): revoked, on 5 July 2024, by [regulation 20(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969758) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 25(2)(d): replaced, on 5 July 2024, by [regulation 20(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969758) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285321"></a>
 
@@ -439,7 +680,7 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 (1) A **possession for manufacture activity** means any activity listed in subclause (2) that—
 
 - (a) is specified in the licence; and
-- (b) is done for a purpose relating to production or manufacture from cannabis for therapeutic use.
+- (b) is done for a purpose relating to testing, production, or manufacture of cannabis for therapeutic use.
 
 (2) The activities are—
 
@@ -449,8 +690,18 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 - (b) any of the following manufacturing activities, but only to develop or test the related processes or products or to validate that testing:
   - (i) extracting a cannabis-based ingredient:
   - (ii) manufacturing or packing a medicinal cannabis product:
-  - (iii) testing any cannabis or medicinal cannabis product:
-- (c) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product.
+  - (iii) testing any starting material, cannabis-based ingredient, or medicinal cannabis product:
+- (c) to manufacture initial extracts for use as starting material:
+- (d) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product for the purposes of carrying out any of the activities described in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1)(b): replaced, on 5 July 2024, by [regulation 21(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969759) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 26(2)(b)(iii): amended, on 5 July 2024, by [regulation 21(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969759) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 26(2)(c): replaced, on 5 July 2024, by [regulation 21(3)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969759) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 26(2)(d): inserted, on 5 July 2024, by [regulation 21(3)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969759) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285323"></a>
 
@@ -460,21 +711,30 @@ A medicinal cannabis licence authorises the licence holder to carry out 1 or mor
 
 - (a) is specified in the licence; and
 - (b) is done for a purpose relating to the supply of—
-  - (i) any starting material not intended for export; or
-  - (ii) any starting material intended for export, cannabis-based ingredient, or medicinal cannabis product that is specified in the licence.
+  - (i) any starting material; or
+  - (ii) any cannabis-based ingredient or medicinal cannabis product that is specified in the licence.
 
 (2) The activities are—
 
 - (a) to procure any starting material, cannabis-based ingredient, or medicinal cannabis product—
   - (i) within New Zealand from the holder of any medicinal cannabis licence that authorises its supply; or
   - (ii) by import into New Zealand under a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
-- (b) to supply any starting material, cannabis-based ingredient, or medicinal cannabis product within New Zealand to a person who is authorised to receive it under 1 of the following:
+- (b) to supply any starting material, cannabis-based ingredient, or medicinal cannabis product within New Zealand to a person who is authorised to receive it under one of the following:
   - (i) any enactment:
   - (ii) a medicinal cannabis licence:
   - (iii) a licence issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
   - (iv) a licence issued under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789):
-- (c) to supply any starting material, cannabis-based ingredient, or medicinal cannabis product by export from New Zealand under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
-- (d) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product.
+- (c) to supply any starting material by export from New Zealand under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
+- (d) to supply any cannabis-based ingredient or medicinal cannabis product that has been verified to meet the minimum quality standard by export from New Zealand under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839):
+- (e) to supply cannabis-based ingredients and medicinal cannabis products that have not been tested to the requirements of the minimum quality standard, by export from New Zealand under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839), if the items have been manufactured in compliance with GMP by a GMP-certified manufacturer:
+- (f) to supply cannabis-based ingredients and medicinal cannabis products that have not been tested to the requirements of the minimum quality standard, for testing, analysis, or research for non-therapeutic purposes, by export from New Zealand under a licence to export controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839), limited to the quantities specified on the medicinal cannabis licence:
+- (g) to possess any starting material, cannabis-based ingredient, or medicinal cannabis product for the purposes of carrying out any of the activities described in paragraphs (a) to (f).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: replaced, on 5 July 2024, by [regulation 22](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969762) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285325"></a>
 
@@ -568,7 +828,7 @@ An individual is eligible to be approved under these regulations as a responsibl
   - (iii) the geographical co-ordinates:
   - (iv) a plan or map, if required to identify a location:
 - (b) the details of adequate arrangements for physical and procedural security, and the security of staff members, at the location or locations of the activity:
-- (c) the details of standard operating procedures for the activity, including for—
+- (c) the details of standard operating procedures or similar procedures for the activity, including for—
   - (i) tracking and recording any starting material, cannabis-based ingredient, or medicinal cannabis product; and
   - (ii) destroying waste material:
 - (d) the place where the records of the activities will be kept:
@@ -577,14 +837,21 @@ An individual is eligible to be approved under these regulations as a responsibl
 
 | **Type of licensed activity** | **Additional information** |
 | --- | --- |
-| Cultivation activity | Whether the cannabis to be cultivated is only approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md).<br>Whether the purpose of the activity is to cultivate cannabis for a nursery, research, possession for manufacture, or supply activity.<br>Evidence to satisfy the Director-General that the applicant—<br>- (a) holds, or has applied for, a licence for a nursery, possession for manufacture, or supply activity; or<br>- (b) has an agreement to supply cannabis to the holder of a licence for a cultivation, nursery, possession for manufacture, or supply activity. |
-| Research activity | A detailed description of the research proposal. |
-| Possession for manufacture activity | Details of the manufacturing activities described by [regulation 26(2)(b)](#LMS285321) that are to be carried out. |
-| Supply activity | Details of each consignment of starting material for export, or each cannabis-based ingredient or medicinal cannabis product, to be supplied.<br>For each consignment of starting material for export to be specified in the licence, evidence (including the results of all required testing) to satisfy the Director-General that a representative sample of the consignment complied with the minimum quality standard.<br>For each cannabis-based ingredient or medicinal cannabis product to be specified in the licence, evidence (including the results of all required testing) to satisfy the Director-General that a representative sample of at least 10% of each of 3 batches of the ingredient or product complied with the minimum quality standard.<br>The following information for each cannabis-based ingredient or medicinal cannabis product to be specified in the licence:<br>- (a) evidence (if any exists) that approval of, or consent to, its distribution in any country other than New Zealand has been given, or declined, by the appropriate authorities in that country:<br>- (b) its trade name, which—<br>- (i) must be unique (whether proprietary, non-proprietary, or a word or code); and<br>- (ii) must not be misleading about its therapeutic effects, safety, or composition; and<br>- (iii) must not cause confusion with another medicine in New Zealand:<br>- (c) a full-scale colour image, or (if requested) a physical specimen, of every label or description that will accompany it:<br>- (d) a full statement of its composition, or its formulation (meaning its ingredients and the quantity or proportion of each ingredient):<br>- (e) details of its method of manufacture (including packing and testing):<br>- (f) details of its container closure system:<br>- (g) evidence that the facilities for its manufacture (including packing and testing) are GMP-certified (as defined by [regulation 9](#LMS285293)):<br>- (h) a detailed recall plan:<br>- (i) details of the recommended method of administering, applying, or using it. |
+| Cultivation activity | Whether the cannabis to be cultivated is only approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md).<br>Whether the purpose of the activity is to cultivate cannabis for a seed supply, research, possession for manufacture, or supply activity.<br>Evidence to satisfy the Director-General that the applicant—<br>- (a) holds, or has applied for, a licence for a seed supply, possession for manufacture, or supply activity; or<br>- (b) has an agreement to supply cannabis to the holder of a licence for a cultivation, seed supply, possession for manufacture, or supply activity, or a plan to manage the cannabis securely until an agreement is made. |
+| Research activity | A research trial approval issued by the Director-General, or evidence that a research trial approval is not required. |
+| Possession for manufacture activity | Details of the activities described by [regulation 26(2)(b) and (c)](#LMS285321) that are to be carried out. |
+| Supply activity | Details of each cannabis-based ingredient or medicinal cannabis product to be supplied.<br>For each cannabis-based ingredient or medicinal cannabis product to be specified in the licence that is to be supplied in New Zealand, evidence (including the results of all required testing) to satisfy the Director-General that representative samples from each of 3 batches of the ingredient or product comply with the minimum quality standard. Each batch sampled must be at least 10% of the full production scale.<br>The following information for each cannabis-based ingredient or medicinal cannabis product to be specified in the licence:<br>- (a) evidence (if any exists) that approval of, or consent to, its distribution in any country other than New Zealand has been given, or declined, by the appropriate authorities in that country:<br>- (b) its trade name, which—<br>- (i) must be unique (whether proprietary, non-proprietary, or a word or code); and<br>- (ii) must not be misleading about its therapeutic effects, safety, or composition; and<br>- (iii) must not cause confusion with another medicine in New Zealand; and<br>- (iv) must be unique and distinct from the trade name of any cannabis-based ingredient or medicinal cannabis product that is intended for export only:<br>- (c) a full-scale colour image, or (if requested) a physical specimen, of every label or description that will accompany it:<br>- (d) a full statement of its composition, or its formulation (meaning its ingredients and the quantity or proportion of each ingredient):<br>- (e) details of its method of manufacture (including packing and testing):<br>- (f) details of its container closure system:<br>- (g) evidence that the facilities for its manufacture (including packing and testing) are GMP-certified or ISO/IEC 17025:2017 accredited for testing (as defined by [regulation 9](#LMS285293)):<br>- (h) a detailed recall plan:<br>- (i) details of the recommended method of administering, applying, or using it. |
 
 (4) Every address specified in the application must be in New Zealand.
 
 (5) The application must be signed and dated by or on behalf of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3)(c): amended, on 5 July 2024, by [regulation 23(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969764) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 32(3)(f): replaced, on 5 July 2024, by [regulation 23(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969764) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285334"></a>
 
@@ -614,7 +881,7 @@ The locations specified in an application must have the adequate security arrang
 | Anything (licence and any activities) | $300 |  |  |
 | Licence |  | $2,250 | $2,250 |
 | Cultivation activity |  | $4,750 | $2,950 |
-| Nursery activity |  | $650 | $650 |
+| Seed supply activity |  | $650 | $650 |
 | Research activity |  | – | – |
 | Possession for manufacture activity |  | $2,700 | $2,300 |
 | Supply activity |  | $5,550 | $5,150 |
@@ -645,6 +912,12 @@ All amounts exclude GST.
 - (a) will better match the fees paid with the costs of the services for which they are paid; or
 - (b) is in the public interest.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 34(2) table: amended, on 5 July 2024, by [regulation 24](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969756) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285337"></a>
 
 #### 35 Other fees: licence for cultivation (or to cultivate prohibited plant)
@@ -652,8 +925,8 @@ All amounts exclude GST.
 (1) This regulation applies when a person—
 
 - (a) is applying for a cultivation activity in relation to a medicinal cannabis licence; or
-- (b) holds a medicinal cannabis licence for a cultivation activity; or
-- (c) holds a licence to cultivate a prohibited plant, for scientific or research purposes, that was issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839) and held at the commencement of these regulations.
+- (b) holds a medicinal cannabis licence for a cultivation activity.
+- (c) *\[Revoked\]*
 
 (2) The person may declare in writing that, in accordance with the licence, they will procure no more than 50 seeds and 20 plants of a variety of cannabis that is established in New Zealand.
 
@@ -663,26 +936,36 @@ All amounts exclude GST.
 
 (5) For a licence described by subclause (1)(c), on the making of the declaration, the licence is treated as permitting the holder to possess and cultivate the declared seeds and plants, despite any condition in the licence.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1)(c): revoked, on 5 July 2024, by [regulation 25](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969766) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285338"></a>
 
 #### 36 Other fees: licence for supply activity
 
 (1) This regulation applies when an applicant is applying for a supply activity in respect of any of the following that are not already specified in their licence (or in the licence that they are renewing):
 
-- (a) a consignment of starting material for export:
-- (b) a cannabis-based ingredient:
-- (c) a medicinal cannabis product, whether a dried product or dosage product.
+- (a) a cannabis-based ingredient:
+- (b) a medicinal cannabis product, whether a dried product or dosage product.
 
-(2) The applicant must pay the fee specified in the following table (exclusive of GST) for the assessment of the consignment of starting material, or the ingredient or product, under [regulation 40(5)](#LMS285343):
+(2) The applicant must pay the fee specified in the following table (exclusive of GST) for the assessment of the ingredient or product, under [regulation 40(5)](#LMS285343):
 
 | **What is assessed** | **Fee for assessment** |
 | --- | --- |
-| Consignment of starting material for export | $5,250 |
 | Cannabis-based ingredient | $6,700 |
 | Dried product | $6,700 |
-| Dosage product | $13,400 |
+| Dosage product | $6,700 |
 
-(3) To avoid doubt, the fee for assessment of a dosage product also covers the assessment of its cannabis-based ingredients.
+(3) The fee for assessment of a dosage product does not cover the assessment of its cannabis-based ingredients.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: replaced, on 5 July 2024, by [regulation 26](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969769) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285339"></a>
 
@@ -730,10 +1013,21 @@ In order to ascertain whether an applicant, any director or partner of an applic
 
 (4) If the Director-General decides to decline an application, the Director-General must notify the applicant of the decision and the reasons for the decision.
 
-(5) The Director-General must not approve the following to be specified in a licence for a supply activity unless, after assessing the evidence in the application, the Director-General is satisfied of the matter specified:
+(5) The Director-General must not approve a cannabis-based ingredient or medicinal cannabis product to be specified in a licence for supply in New Zealand unless the Director-General—
 
-- (a) for a consignment of starting material for export, that a representative sample of the consignment complied with the minimum quality standard; or
-- (b) for a cannabis-based ingredient or medicinal cannabis product, that a representative sample of at least 10% of each of 3 batches of the ingredient or product complied with the minimum quality standard.
+- (a) has assessed the evidence in the application, of which—
+  - (i) there must be a representative sample from each of 3 batches of the ingredient or product (3 representative samples in total); and
+  - (ii) each batch must be at least 10% of the full production scale; and
+- (b) is satisfied that each of the 3 representative samples complies with the minimum quality standard.
+
+(6) The Director-General may approve a cannabis-based ingredient or medicinal cannabis product to be specified in a licence for export for a non-therapeutic purpose without requiring compliance with the minimum quality standard or in circumstances described in [regulation 6(2)(g)](#LMS285286).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(5): replaced, on 5 July 2024, by [regulation 27](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969770) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 40(6): inserted, on 5 July 2024, by [regulation 27](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969770) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS290012"></a>
 
@@ -779,11 +1073,17 @@ In order to ascertain whether an applicant, any director or partner of an applic
   - (ii) if applicable, cultivated; and
   - (iii) if applicable, produced, manufactured, or possessed for manufacture:
 - (e) for a licence for a cultivation activity, whether cultivation is restricted to approved cultivars under the [Misuse of Drugs (Industrial Hemp) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md):
-- (f) for a licence for a supply activity, each consignment of starting material for export, or cannabis-based ingredient or medicinal cannabis product, to which the licence applies:
+- (f) for a licence for a supply activity, each cannabis-based ingredient or medicinal cannabis product to which the licence applies, including whether the ingredients or products are for export only:
 - (g) the period for which the licence is in force:
 - (h) any conditions imposed by the Director-General.
 
 (2) The Director-General must sign and date the licence and give or send it to the licence holder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1)(f): replaced, on 5 July 2024, by [regulation 28](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969771) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285346"></a>
 
@@ -822,7 +1122,7 @@ A licence holder may, at any time, surrender the licence to the Director-General
 - (b) anything at the locations specified in the licence that affects a location’s security arrangements:
 - (c) the activities, or types of licensed activity, authorised by the licence:
 - (d) any responsible person:
-- (e) for a licence for a supply activity, any of the following matters relating to a consignment of starting material for export, or any cannabis-based ingredient or medicinal cannabis product, specified in the licence:
+- (e) for a licence for a supply activity, any of the following matters relating to any cannabis-based ingredient or medicinal cannabis product, specified in the licence:
   - (i) its trade name:
   - (ii) the label or description that will accompany it:
   - (iii) its composition, or its formulation (meaning its ingredients and the quantity or proportion of each ingredient):
@@ -858,8 +1158,15 @@ A licence holder may, at any time, surrender the licence to the Director-General
 
 - (a) under [regulation 35](#LMS285337) if the applicant makes a declaration under that regulation when applying; or
 - (b) under [regulation 36](#LMS285338) if the application relates to a supply activity and—
-  - (i) is an application for a change described in subclause (1)(e), in which case the consignment, ingredient, or product that is being changed must be assessed under [regulation 40(5)](#LMS285343) as if it were not already specified in the licence; or
+  - (i) is an application for a change described in subclause (1)(e), in which case the ingredient or product that is being changed must be assessed under [regulation 40(5)](#LMS285343) as if it were not already specified in the licence; or
   - (ii) that regulation otherwise applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1)(e): amended, on 5 July 2024, by [regulation 29(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969772) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 47(8)(b)(i): amended, on 5 July 2024, by [regulation 29(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969772) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285350"></a>
 
@@ -920,9 +1227,15 @@ An activity authorised under a licence may be carried out only if it is carried 
 
 <a id="LMS285357"></a>
 
-#### 54 Cannabis, ingredients, and products to be dealt with responsibly
+#### 54 Cannabis, starting material, ingredients, and products to be dealt with responsibly
 
-Every licence holder and every responsible person must deal with any cannabis, cannabis-based ingredients, and medicinal cannabis products that are in their possession or control in a way that effectively guards against the risk of misuse for unlawful purposes.
+Every licence holder and every responsible person must deal with any cannabis, starting material, cannabis-based ingredients, and medicinal cannabis products that are in their possession or control in a way that effectively guards against the risk of misuse for unlawful purposes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: replaced, on 5 July 2024, by [regulation 30](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969774) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285358"></a>
 
@@ -937,11 +1250,17 @@ Every licence holder and every responsible person must deal with any cannabis, c
 
 <a id="LMS285359"></a>
 
-#### 56 Security of cannabis, ingredients, and products
+#### 56 Security of cannabis, starting material, ingredients, and products
 
-(1) A licence holder must ensure that all cannabis, cannabis-based ingredients, and medicinal cannabis products are securely protected against access by unauthorised individuals and any animals.
+(1) A licence holder must ensure that all cannabis, starting material, cannabis-based ingredients, and medicinal cannabis products are securely protected against access by unauthorised individuals and any animals.
 
-(2) A licence holder must take all reasonable steps to ensure that cultivated cannabis does not spread outside the locations to which the licence applies.
+(2) A licence holder must take all reasonable steps to ensure that cannabis does not spread outside the locations to which the licence applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: replaced, on 5 July 2024, by [regulation 31](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969776) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285360"></a>
 
@@ -950,13 +1269,19 @@ Every licence holder and every responsible person must deal with any cannabis, c
 (1) This regulation applies if—
 
 - (a) the licence of a licence holder is removed without authority or lost; or
-- (b) any cannabis, cannabis-based ingredient, or medicinal cannabis product that is in the licence holder's possession or control is removed without authority or lost; or
+- (b) any cannabis, starting material, cannabis-based ingredient, or medicinal cannabis product that is in the licence holder's possession or control is removed without authority or lost; or
 - (c) there is any unauthorised activity at a place where cannabis is cultivated or stored.
 
 (2) After the licence holder, or any employee or agent of the licence holder, becomes aware of the removal, loss, or activity, the licence holder must report it—
 
 - (a) immediately to a member of the Police; and
 - (b) as soon as practicable, but within 3 days, to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57(1)(b): amended, on 5 July 2024, by [regulation 32](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969777) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285362"></a>
 
@@ -970,36 +1295,56 @@ Every licence holder and every responsible person must deal with any cannabis, c
 
 - (a) giving the authorised person records kept under these regulations; and
 - (b) copying those records or permitting the authorised person to remove those records for copying; and
-- (c) co-operating with the authorised person in the inspection of the premises, processes, and materials at the location, and the taking of samples of cannabis, cannabis-based ingredients, or medicinal cannabis products.
+- (c) co-operating with the authorised person in the inspection of the premises, processes, and materials at the location, and the taking of samples of cannabis, starting material, cannabis-based ingredients, or medicinal cannabis products.
 
 (4) An authorised person who carries out an inspection under this regulation must carry identification and other documentation that confirms the person's authority to inspect, and must show that identification and authorising documentation on request.
 
 (5) In this regulation, **authorised person** means a person authorised in writing by the Director-General to exercise the powers under this regulation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 58(3)(c): amended, on 5 July 2024, by [regulation 33](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969778) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285364"></a>
 
 #### 59 Samples taken for testing
 
-(1) The Director-General may, at any time, take samples of the following from a location specified in the licence holder's licence:
+(1) The Director-General may, at any time, take samples of the following from a location specified in the licence holder’s licence:
 
 - (a) any cannabis:
-- (b) a cannabis-based ingredient:
-- (c) a medicinal cannabis product:
-- (d) any label, packaging, or description relating to those things.
+- (b) any starting material:
+- (c) a cannabis-based ingredient:
+- (d) a medicinal cannabis product:
+- (e) any label, packaging, or description relating to those things.
 
 (2) The samples may be taken only for the purposes of examining or testing them.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1): replaced, on 5 July 2024, by [regulation 34](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969779) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285366"></a>
 
-#### 60 Destruction of cannabis, ingredients, and products
+#### 60 Destruction of cannabis, starting material, ingredients, and products
 
 (1) The licence holder must, at their own cost, destroy each of the following that they have and that is not required, or to be supplied, under the licence:
 
 - (a) any cannabis:
-- (b) a cannabis-based ingredient:
-- (c) a medicinal cannabis product.
+- (b) any starting material:
+- (c) a cannabis-based ingredient:
+- (d) a medicinal cannabis product.
 
 (2) The licence holder must provide evidence of the destruction to the Director-General on request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60: replaced, on 5 July 2024, by [regulation 35](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969781) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285368"></a>
 
@@ -1022,7 +1367,9 @@ Every licence holder and every responsible person must deal with any cannabis, c
 - (a) cultivates; or
 - (b) maintains for the purposes of propagation; or
 - (c) produces and stores; or
-- (d) supplies within New Zealand to the holder of a licence; or
+- (d) supplies within New Zealand to—
+  - (i) the holder of a licence, including a licence specified under [regulation 23(2)(e)](#LMS285315); or
+  - (ii) a person who is authorised to receive it by any enactment; or
 - (e) destroys or disposes of.
 
 (2) The holder must also keep records of the following for activities authorised by the licence:
@@ -1030,14 +1377,27 @@ Every licence holder and every responsible person must deal with any cannabis, c
 - (a) a failure by the holder, in any season, to sow cannabis seeds intended for sowing:
 - (b) a failure of any cannabis seeds sown by the holder to germinate, or of any crop of cannabis plants to attain maturity, for any reason.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 62(1)(d): replaced, on 5 July 2024, by [regulation 36](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969782) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="LMS285371"></a>
 
-#### 63 Records for nursery activity
+#### 63 Records for seed supply activity
 
-The holder of a licence for a nursery activity must keep records of—
+The holder of a licence for seed supply must keep records of—
 
-- (a) the amounts of cannabis seeds and cannabis plants that the holder supplies under the licence; and
-- (b) the amounts of cannabis seeds and cannabis plants that the holder possesses under the licence.
+- (a) the amounts of cannabis seed that the holder supplies under the licence; and
+- (b) the amounts of cannabis seed that the holder possesses under the licence; and
+- (c) the amounts of cannabis seed that the holder destroys or disposes of.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: replaced, on 5 July 2024, by [regulation 37](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969784) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS291687"></a>
 
@@ -1046,7 +1406,14 @@ The holder of a licence for a nursery activity must keep records of—
 The holder of a licence for a research activity must keep records of—
 
 - (a) the amounts of each medicinal cannabis product that the holder supplies or administers under the licence; and
-- (b) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder possesses under the licence.
+- (b) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder possesses under the licence; and
+- (c) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder destroys or disposes of.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64(c): inserted, on 5 July 2024, by [regulation 38](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969785) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285373"></a>
 
@@ -1055,7 +1422,14 @@ The holder of a licence for a research activity must keep records of—
 The holder of a licence for a possession for manufacture activity must keep records of the following for activities carried out under the licence:
 
 - (a) the amounts of medicinal cannabis products that the holder possesses after manufacturing them:
-- (b) the amounts of starting material and cannabis-based ingredients that the holder possesses.
+- (b) the amounts of starting material and cannabis-based ingredients that the holder possesses:
+- (c) the amounts of starting material and cannabis-based ingredients and medicinal cannabis products that the holder destroys or disposes of.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(c): inserted, on 5 July 2024, by [regulation 39](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969786) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285374"></a>
 
@@ -1064,7 +1438,14 @@ The holder of a licence for a possession for manufacture activity must keep reco
 The holder of a licence for a supply activity must keep records of—
 
 - (a) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder supplies under the licence; and
-- (b) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder possesses under the licence.
+- (b) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder possesses under the licence; and
+- (c) the amounts of starting material, cannabis-based ingredients, and medicinal cannabis products that the holder destroys or disposes of.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66(c): inserted, on 5 July 2024, by [regulation 40](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969787) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS288159"></a>
 
@@ -1073,15 +1454,23 @@ The holder of a licence for a supply activity must keep records of—
 (1) This regulation applies in respect of each of the following (a **material**) that a person possesses in accordance with a licence at the end of any year (the **time of stocktake**):
 
 - (a) any cannabis:
-- (b) a cannabis-based ingredient:
-- (c) a medicinal cannabis product.
+- (b) any starting material:
+- (c) a cannabis-based ingredient:
+- (d) a medicinal cannabis product.
 
 (2) The person must—
 
 - (a) record the actual amount of the material that they possess at the time of stocktake; and
 - (b) prepare an account that compares the recorded amounts of the material that they possess during the year with the actual amount at the time of stocktake, including an explanation of any differences between the recorded and actual amounts.
 
-(3) The records and account must be completed by 31 January after the time of stocktake.
+(3) The records and account of the stocktake must state the amount of material held on 31 December in each year and be reported to the Director-General by 31 January in the next year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(1): replaced, on 5 July 2024, by [regulation 41(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969790) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 67(3): replaced, on 5 July 2024, by [regulation 41(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969790) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285375"></a>
 
@@ -1242,11 +1631,18 @@ A person commits an offence if they knowingly provide any false information in a
 
 A person commits an offence if, acting or purporting to act under a medicinal cannabis licence, they—
 
-- (a) supply any cannabis, cannabis-based ingredient, or medicinal cannabis product within New Zealand to a person who is not authorised to procure or receive it under any of the following:
+- (a) supply any cannabis, starting material, cannabis-based ingredient, or medicinal cannabis product within New Zealand to a person who is not authorised to procure or receive it under any of the following:
   - (i) any enactment:
   - (ii) a medicinal cannabis licence:
   - (iii) a licence issued under the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) or any other regulations made under that Act; or
-- (b) export any cannabis, cannabis-based ingredient, or medicinal cannabis product from New Zealand to a person in an overseas country who is not authorised, under the law of that country, to procure it.
+- (b) export any cannabis, starting material, cannabis-based ingredient, or medicinal cannabis product from New Zealand to a person in an overseas country who is not authorised, under the law of that country, to procure it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(a): amended, on 5 July 2024, by [regulation 42(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969791) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+- Regulation 79(b): amended, on 5 July 2024, by [regulation 42(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969791) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
 
 <a id="LMS285391"></a>
 
@@ -1450,27 +1846,83 @@ After [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) If the licence holder also becomes the holder of a medicinal cannabis licence for a cultivation activity, they may retain all cannabis seeds and no more than 50 cannabis plants for the purposes of the medicinal cannabis licence, despite any condition in the licence to cultivate a prohibited plant.
 
+<a id="LMS976494"></a>
+
+## Part 2 Provisions relating to Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 5 July 2024, by [regulation 43(a)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969792) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
+<a id="LMS976492"></a>
+
+#### 4 Interpretation
+
+In this Part, **amendment regulations** means the [Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969700).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 5 July 2024, by [regulation 43(a)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969792) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
+<a id="LMS976493"></a>
+
+#### 5 Licences and activities affected by amendment regulations
+
+(1) The provisions of this clause apply on and after the commencement of the amendment regulations to—
+
+- (a) licences described in this clause and in force immediately before the commencement; and
+- (b) activities described in this clause.
+
+(2) A licence with cultivation activity allows the export of cannabis seed, cuttings, rootstock, and tissue for propagation.
+
+(3) A licence with nursery activity allows the export of seed.
+
+(4) A licence with nursery activity continues in force if an application for seed supply is made in accordance with [regulation 45](#LMS285347), as if it were a renewal of the licence.
+
+(5) A possession for manufacture activity allows—
+
+- (a) the testing of any starting material, cannabis-based ingredient, or medicinal cannabis product:
+- (b) the manufacture of initial extracts for use as starting material.
+
+(6) A licence with supply activity allows the export of starting material without meeting the minimum quality standard.
+
+(7) For the purpose of exporting, testing, manufacturing, or doing anything else allowed by this clause, a person may possess, procure, and supply the thing to be exported, tested, manufactured, or otherwise dealt with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 5 July 2024, by [regulation 43(a)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969792) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 19 December 2019.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969700) (SL 2024/129)
 
 [Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2021](../2021/43-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2021.md#LMS459229) (LI 2021/43)
 
