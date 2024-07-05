@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2024-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2024
+**Version as at:** 5 July 2024
 
 David Beattie, Governor-General
 
@@ -239,6 +239,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 (4) The minimum quality standard does not apply to any of that product of the licence holder until 1 October 2021.
 
+(4A) The minimum quality standard does not apply to a CBD product if—
+
+- (a) it is carried by a traveller when they enter or leave New Zealand; or
+- (b) it is supplied for a clinical trial under [section 30](../../../act/public/1981/118-medicines-act-1981.md#DLM55429) of the Medicines Act 1981; or
+- (c) it is used for veterinary medicine; or
+- (d) it is used for research, testing, analysis, or product development that is not for, or does not relate to, a therapeutic purpose; or
+- (e) its ingredients are not derived from a cannabis plant; or
+- (f) it has consent for distribution under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
+
 (5) In this regulation, **CBD product** has the meaning given by [section 2A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148483) of the Misuse of Drugs Act 1975.
 
 <details><summary>Amendment history</summary>
@@ -246,6 +255,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 - Regulation 4A: inserted, on 1 April 2020, by [regulation 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
 - Regulation 4A(4): amended, on 30 March 2021, by [regulation 4](../2021/44-medicines-amendment-regulations-2021.md#LMS459257) of the Medicines Amendment Regulations 2021 (LI 2021/44).
 - Regulation 4A(4): amended, on 30 September 2020, by [regulation 4](../2020/262-medicines-amendment-regulations-2020.md#LMS409247) of the Medicines Amendment Regulations 2020 (LI 2020/262).
+- Regulation 4A(4A): inserted, on 5 July 2024, by [regulation 49](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969801) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 
 </details>
 
@@ -1032,6 +1042,18 @@ tricyclic, tetracyclic, and analogous antidepressants.
 
 (4) No person shall transport or cause to be transported in New Zealand any related product that is not packed in compliance with subclause (3).
 
+<a id="LMS975790"></a>
+
+#### 38A Prohibition relating to personal importation of CBD products
+
+A person must not import into New Zealand any CBD product (regardless of whether the ingredients are made from cannabis) for their personal use by any method of import (such as overseas courier or post), except by physically carrying it on the person when entering New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38A: inserted, on 5 July 2024, by [regulation 50](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969803) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
+
+</details>
+
 <a id="DLM96518"></a>
 
 ## Part 7 Prescriptions
@@ -1564,7 +1586,15 @@ see section 44AB(5)
 
 (1) A licence to manufacture medicines, to sell medicines by wholesale, to pack medicines, or to operate a pharmacy that is issued under these regulations does not apply to a CBD product (as defined by [section 2A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148483) of the Misuse of Drugs Act 1975) unless expressly authorised by the licence.
 
-(2) The licence must not be issued, or amended, to expressly authorise its application to a CBD product unless the product has been assessed as complying with the minimum quality standard under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+(2) The licence must not be issued, or amended, to expressly authorise its application to the supply of a CBD product unless—
+
+- (a) the product has been assessed as complying with the minimum quality standard under the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242); or
+- (b) the product is being manufactured and supplied for export only and the exporter provides evidence to the Director-General that the ingredients and products are accepted by the importing country; or
+- (c) the product has consent for distribution under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789); or
+- (d) the product is not intended for therapeutic use in a human; or
+- (e) the active ingredients and cannabinoids in the product are not made from cannabis; or
+- (f) the product is being imported and supplied by a pharmacist under [regulation 4A(2)](#LMS332314); or
+- (g) the product is being supplied for a clinical trial under [section 30](../../../act/public/1981/118-medicines-act-1981.md#DLM55429) of the Medicines Act 1981.
 
 (3) A product is assessed as complying with the minimum quality standard under those regulations if—
 
@@ -1574,6 +1604,7 @@ see section 44AB(5)
 <details><summary>Amendment history</summary>
 
 - Regulation 45B: inserted, on 1 April 2020, by [regulation 85](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288168) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+- Regulation 45B(2): replaced, on 5 July 2024, by [regulation 51](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969804) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 
 </details>
 
@@ -2111,7 +2142,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 
 - (a) contravenes or fails to comply with any of the provisions of [regulations 26(1)](#DLM96197), 26(2), [27](#DLM96198), [28(3)](#DLM96199), [29](#DLM96500), [30](#DLM96501), [31(5)](#DLM96502), [32(1)](#DLM96503), 32(2), [33(1)](#DLM96504), 33(2), 33(3), [34](#DLM96505), [35(1)](#DLM96506), 35(3), 35(7), 35(9), 35(10), [36](#DLM96511), [37(1)](#DLM96512), [39](#DLM96519), [39A(1)](#DLM4189210), [40(1)](#DLM96527), [40A(2)](#DLM96532), [42(1)](#DLM96539), 42(3), 42(4), [44B(4)](#DLM96582), and [49(1)](#DLM96809); or
 - (b) fails to comply with any order made by the Director-General under [regulation 50(1)](#DLM96815); or
-- (c) contravenes or fails to comply with any of the provisions of [regulations 50(2)](#DLM96815), [52(3)](#DLM96822), [53(4)](#DLM96823), [55(1)](#DLM96828), [56(1)](#DLM96830), 56(3), 56(4), [57(1)](#DLM96831), [58](#DLM96832), [62](#DLM96851), and [63](#DLM96853).
+- (c) contravenes or fails to comply with any of the provisions of [regulations 38A](#LMS975790), [50(2)](#DLM96815), [52(3)](#DLM96822), [53(4)](#DLM96823), [55(1)](#DLM96828), [56(1)](#DLM96830), 56(3), 56(4), [57(1)](#DLM96831), [58](#DLM96832), [62](#DLM96851), and [63](#DLM96853).
 
 (2) Every person who commits an offence against these regulations is liable on conviction to a fine not exceeding $500.
 
@@ -2120,6 +2151,7 @@ No person shall sell any medical device that is claimed to operate by inducing, 
 - Regulation 64(1)(a): amended, on 1 August 2011, by [regulation 25(1)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831964) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 64(1)(a): amended, on 11 October 2001, by [regulation 16](../2001/232-medicines-amendment-regulations-2001.md#DLM69578) of the Medicines Amendment Regulations 2001 (SR 2001/232).
 - Regulation 64(1)(a): amended, on 18 September 1997, by [regulation 2(2)](../1997/165-medicines-amendment-regulations-1997.md#DLM238057) of the Medicines Amendment Regulations 1997 (SR 1997/165).
+- Regulation 64(1)(c): amended, on 5 July 2024, by [regulation 52](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969805) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 64(1)(c): amended, on 1 August 2011, by [regulation 25(2)](../2011/245-medicines-amendment-regulations-2011.md#DLM3831964) of the Medicines Amendment Regulations 2011 (SR 2011/245).
 - Regulation 64(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -5773,6 +5805,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 49–52](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969801)
 
 [Medicines (Pseudoephedrine) Amendment Regulations 2024](../2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md#LMS936865) (SL 2024/4)
 
