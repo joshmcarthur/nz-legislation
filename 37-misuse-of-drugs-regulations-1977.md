@@ -2,17 +2,17 @@
 title: "Misuse of Drugs Regulations 1977"
 work: "secondary-legislation/pco-drafted/1977/37"
 number: "SR 1977/37"
-made: "1977-03-07"
-gazetted: "1977-03-09"
+made: "1977-03-08"
+gazetted: "1977-03-10"
 ---
 
 <a id="DLM54839"></a>
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2024-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2024-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2024
+**Version as at:** 5 July 2024
 
 Denis Blundell, Governor-General
 
@@ -226,9 +226,12 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 (2) Despite subclause (1), a licence may, in accordance with [regulation 7](#DLM55337), be issued to import or export industrial hemp.
 
+(3) Despite subclause (1), a licence may, in accordance with [regulation 9](#DLM55340), be issued to possess industrial hemp.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3B: inserted, as regulation 3A, on 1 August 2006, by [regulation 5](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390354) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
+- Regulation 3B(3): inserted, on 5 July 2024, by [regulation 45](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969796) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 
 </details>
 
@@ -236,7 +239,7 @@ The fees fixed by these regulations are inclusive of goods and services tax unde
 
 #### 3C Application to medicinal cannabis products
 
-A licence to cultivate a prohibited plant, or to possess controlled drugs, must not be issued under these regulations in respect of any of the following, as defined by the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242):
+A licence to cultivate a prohibited plant must not be issued under these regulations in respect of any of the following, as defined by the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242):
 
 - (a) any starting material:
 - (b) a cannabis-based ingredient:
@@ -245,6 +248,7 @@ A licence to cultivate a prohibited plant, or to possess controlled drugs, must 
 <details><summary>Amendment history</summary>
 
 - Regulation 3C: inserted, on 1 April 2020, by [regulation 87](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+- Regulation 3C: amended, on 5 July 2024, by [regulation 46](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969797) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 
 </details>
 
@@ -969,7 +973,7 @@ provided that in cases of emergency a controlled drug may be supplied without th
 
 #### 28 Custody of controlled drugs
 
-(1) Subject to subclause (4), and to any conditions that may be imposed under [regulation 3](#DLM55322) or [regulation 19](#DLM55359), every person in possession, for the purposes of sale, or in the course of any profession, or in the course of carriage, or for the purposes of use in any ship, aircraft, or motor vehicle, of a controlled drug that is not required for immediate use shall—
+(1) Subject to subclauses (4) to (4AAA), and to any conditions that may be imposed under [regulation 3](#DLM55322) or [regulation 19](#DLM55359), every person in possession, for the purposes of sale, or in the course of any profession, or in the course of carriage, or for the purposes of use in any ship, aircraft, or motor vehicle, of a controlled drug that is not required for immediate use shall—
 
 - (a) keep it in a locked cupboard, or a locked compartment, that is constructed of metal or concrete or both, and that, in the case of any cupboard or compartment installed in a building after the commencement of these regulations, is of an approved type; and
 - (b) ensure that the cupboard or compartment is securely fixed to, or is part of, the building, ship, aircraft, or vehicle within which the controlled drug is kept for the time being; and
@@ -995,6 +999,8 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - (f) tramadol.
 - (f) *\[Revoked\]*
 
+(4AAA) This regulation does not apply to any holder of a medicinal cannabis licence when carrying out any activity specified on their licence if the Director-General is satisfied that the location of the activity has adequate security arrangements in accordance with the [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285242).
+
 (4AAA) *\[Revoked\]*
 
 (4A) This regulation does not apply in respect of the possession of a product by a person who holds a licence to operate a pharmacy under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789) if the product—
@@ -1016,6 +1022,7 @@ provided that a room shall be deemed to be attended—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(1): amended, on 5 July 2024, by [regulation 47(1)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969798) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 28(1)(c) proviso: inserted, on 3 January 1980, by regulation 4(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
 - Regulation 28(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Regulation 28(2): amended, on 3 January 1980, by regulation 4(2) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
@@ -1025,6 +1032,7 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4)(e): replaced, on 12 April 2024, by [section 9](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938429) of the Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13).
 - Regulation 28(4)(f): inserted, on 15 December 2022, by [regulation 5](../2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md#LMS643120) of the Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022 (SL 2022/36).
 - Regulation 28(4)(f): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
+- Regulation 28(4AAA): inserted, on 5 July 2024, by [regulation 47(2)](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969798) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129).
 - Regulation 28(4AAA): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
 - Regulation 28(4A): inserted, on 7 September 2017, by [regulation 7(2)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 - Regulation 28(6): revoked, on 19 May 1978, by regulation 3(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
@@ -1979,6 +1987,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2024 (SL 2024/129): [regulations 45–47](../2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md#LMS969796)
 
 Misuse of Drugs (Pseudoephedrine) Amendment Act 2024 (2024 No 13): [Part 2](../../../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md#LMS938430)
 
