@@ -10,7 +10,9 @@ gazetted: "2023-08-31"
 
 # Land Transport (Regulatory Fees) Regulations 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2023-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/212/en/2024-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 July 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 28th day of August 2023
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 167(1)(j) and (k)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) on the advice and with the consent of the Executive Council.
 
@@ -93,6 +101,108 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS88
 
 ## Part 2 Driver licensing fees
 
+### General matters relating to testing fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978168"></a>
+
+#### 4A Testing fee applies and is payable when person schedules theory test or practical driving test
+
+(1) The testing fee (if any) payable by a person required to take a theory test or practical driving test under the Act or the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) is the testing fee that applies on the day on which the person pays the testing fee.
+
+(2) The testing fees specified in [Part 7](#LMS882516) and [7A](#LMS978349) of Schedule 2 are payable at the time at which the relevant test is scheduled.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978170"></a>
+
+#### 4B Refund of testing fee if theory test or practical driving test cancelled in accordance with requirements
+
+(1) Subject to [regulation 4C(3)](#LMS978171), this regulation applies if a person schedules a theory test or practical driving test and—
+
+- (a) was required to pay a testing fee and has paid that fee; but
+- (b) cancels the test in accordance with [regulation 4E](#LMS978182).
+
+(2) The applicant is entitled to a refund of the testing fee less the refund processing fee specified in item 1AAA of [Part 9](#LMS882520) of Schedule 2.
+
+(3) However, if the applicant cancels the theory test or practical driving test online (including on an internet site or application) and in accordance with [regulation 4E](#LMS978182), they are entitled to a full refund of the testing fee paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978171"></a>
+
+#### 4C Person entitled to take theory test or practical driving test 1 or 2 times without paying additional testing fee
+
+(1) This regulation applies if—
+
+- (a) a fee covers a theory test or practical driving test being taken 1 or 2 times:
+- (b) a person is entitled to take a theory test or practical driving test 1 or 2 times without paying an additional testing fee.
+
+(2) A person who passes the test the first time is not entitled to a refund or other payment in respect of the untaken second test.
+
+(3) A person who reschedules the first or second test in accordance with [regulation 4D](#LMS978181) or cancels it in accordance with [regulation 4E](#LMS978182) is not entitled to a refund or other payment in respect of the untaken test.
+
+(4) A person must be treated as having taken and failed a first or second test if they schedule the test but do not take it, and—
+
+- (a) they did not reschedule the test in accordance with [regulation 4D](#LMS978181); or
+- (b) they reschedule the test on a day that does not leave 2 working days before the day on which the test was scheduled to occur; or
+- (c) they did not cancel the test in accordance with [regulation 4E](#LMS978182).
+
+(5) Subclauses (6) and (7) apply to a person who withdraws their application for a class 1 driver licence and reapplies for the same class 1 driver licence within a period of 12 months after the date of their original application.
+
+(6) The person must pay the appropriate fee specified in [Part 1](#LMS882504) of Schedule 2.
+
+(7) For the purpose of determining the applicable testing fee or fees, the person must not be treated as a new applicant and any theory test or practical driving test taken, or treated as taken, under the withdrawn original application must be treated as having been taken under the new application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4C: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978181"></a>
+
+#### 4D Rescheduling theory test or practical driving test
+
+(1) A person may reschedule a theory test or practical driving test by applying to reschedule the test.
+
+(2) The application must be accompanied by the fee specified in item 1AAB of [Part 9](#LMS882520) of Schedule 2.
+
+(3) However, no fee is payable if the person applies to reschedule the theory test or practical driving test online (including on an internet site or application).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4D: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978182"></a>
+
+#### 4E Cancelling theory test or practical driving test
+
+(1) Subclause (2) applies for the purposes of [regulation 4B](#LMS978170) and [4C](#LMS978171).
+
+(2) A person may cancel a theory test or practical driving test by giving notice on a day that leaves, after the day the notice is given, 2 working days before the day on which the test was scheduled to occur.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4E: inserted, on 8 July 2024, by [regulation 4](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969997) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
 ### Fees for issue, renewal, or reinstatement of certain driver licences
 
 <a id="LMS882452"></a>
@@ -110,11 +220,49 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS88
 
 (3) An applicant must pay the appropriate fee specified in [Part 1](#LMS882504) of Schedule 2.
 
-(4) If the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561), the testing fee is included in the appropriate fee specified in [Part 1](#LMS882504) of Schedule 2.
+(4) If the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) for the issue, including following disqualification, of a driver licence, the applicant must also pay the appropriate testing fee or fees (if any) in accordance with [regulation 5A](#LMS978190).
 
 (5) However, if the applicant is applying for renewal of a licence that has been expired for more than 5 years and is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561), the applicant must pay the additional fee specified in item 14 of [Part 1](#LMS882504) of Schedule 2.
 
 (6) The additional fees specified in item 14 of [Part 1](#LMS882504) of Schedule 2 are payable only once, even if the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) 2 or more times.
+
+(7) In this regulation and [regulation 5A](#LMS978190), **following disqualification**, in relation to the issue of a driver licence, means the issue of a driver licence under [section 83](../../../act/public/1998/110-land-transport-act-1998.md#DLM434889) of the Act following disqualification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(4): replaced, on 8 July 2024, by [regulation 5(1)](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969999) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+- Regulation 5(7): inserted, on 8 July 2024, by [regulation 5(2)](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969999) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978190"></a>
+
+#### 5A Testing fees for issue of certain driver licences
+
+**Class 1 driver licence**
+
+(1) Subclause (2) applies to an applicant for the issue, including following disqualification, of a driver licence in respect of which the applicant is required to take a theory test or practical driving test for a class 1 driver licence under the Act or the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(2) The applicant must pay testing fees as follows:
+
+- (a) for a theory test,—
+  - (i) no additional testing fee is payable for a theory test if the applicant is required to take the test 1 or 2 times:
+  - (ii) the testing fee specified in item 1 of [Part 7A](#LMS978349) of Schedule 2 is payable for each additional theory test the applicant is required to take after taking the test twice:
+- (b) for a practical driving test,—
+  - (i) no additional testing fee is payable for a practical driving test if the applicant is required to take the test 1 or 2 times:
+  - (ii) the appropriate testing fee specified in item 2 or 3 of [Part 7A](#LMS978349) of Schedule 2 is payable for each additional practical driving test the applicant is required to take after taking the test twice.
+
+**Other driver licence**
+
+(3) Subclause (4) applies to an applicant for the issue, including following disqualification, of a driver licence in respect of which the applicant is required to take a theory test or practical driving test for a class of driver licence other than class 1 under the Act or the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(4) No additional testing fee is payable for a theory test or practical driving test even if the applicant is required to take the test 2 or more times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 8 July 2024, by [regulation 6](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970001) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
 
 <a id="LMS882453"></a>
 
@@ -126,9 +274,48 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS88
 - (b) under [section 65AC(2)(d)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61395), [65AI(c)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61412), or [100B(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61822) of the Act that authorises a person to apply for a zero alcohol licence, the applicant must pay to the Agency the appropriate fee specified in [Part 2](#LMS882506) of Schedule 2:
 - (c) under [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Act for the issue of a limited licence, the applicant must pay to the Agency the appropriate fee specified in [Part 2](#LMS882506) of Schedule 2.
 
-(2) If the applicant has been disqualified for more than 12 months, the applicant must pay the appropriate additional fee specified in item 4 of [Part 2](#LMS882506) of Schedule 2.
+(2) If the applicant has been disqualified for more than 12 months, the applicant must also pay the appropriate testing fee or fees in accordance with [regulation 6A](#LMS978271).
 
-(3) The additional fees specified in item 4 of [Part 2](#LMS882506) of Schedule 2 are payable only once, even if the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) 2 or more times.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): replaced, on 8 July 2024, by [regulation 7](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970002) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+- Regulation 6(3): revoked, on 8 July 2024, by [regulation 7](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970002) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978271"></a>
+
+#### 6A Testing fees for issue of alcohol interlock licence or zero alcohol licence
+
+**Class 1 driver licence**
+
+(1) Subclause (2) applies to an applicant for the issue of an alcohol interlock licence or zero alcohol licence in respect of which the applicant is required to take a theory test or practical driving test for a class 1 driver licence under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(2) The applicant must pay testing fees as follows:
+
+- (a) for a theory test,—
+  - (i) the testing fee specified in item 1 of [Part 7](#LMS882516) of Schedule 2 is payable once if the applicant is required to take the test 1 or 2 times:
+  - (ii) the testing fee specified in item 1 of [Part 7A](#LMS978349) of Schedule 2 is payable for each additional theory test the applicant is required to take after taking the test twice:
+- (b) for a practical driving test,—
+  - (i) the appropriate testing fee specified in item 2 or 3 of [Part 7](#LMS882516) of Schedule 2 is payable once if the applicant is required to take a practical driving test 1 or 2 times:
+  - (ii) the appropriate testing fee specified in item 2 or 3 of [Part 7A](#LMS978349) of Schedule 2 is payable for each additional practical driving test the applicant is required to take after taking the test twice.
+
+**Other driver licence**
+
+(3) Subclause (4) applies to an applicant for the issue of an alcohol interlock licence or zero alcohol licence in respect of which the applicant is required to take a theory test or practical driving test for a class of driver licence other than class 1 under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(4) The applicant must pay testing fees as follows:
+
+- (a) for a theory test, the testing fee specified in item 1 of [Part 7](#LMS882516) of Schedule 2 is payable once even if the applicant is required to take the test 2 or more times:
+- (b) for a practical driving test, the appropriate testing fee specified in item 2 or 3 of [Part 7](#LMS882516) of Schedule 2 is payable once even if the applicant is required to take the test 2 or more times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 8 July 2024, by [regulation 8](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970004) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
 
 ### Fees for endorsement on driver licences
 
@@ -200,12 +387,44 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS88
 
 (2) The applicant must pay the fee specified in [Part 6](#LMS882514) of Schedule 2.
 
-(3) If the applicant is required under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) to take—
+(3) If the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561), the applicant must also pay the appropriate testing fee or fees in accordance with [regulation 10A](#LMS978282).
 
-- (a) a theory test, the applicant must also pay the additional fee specified in item 1 of [Part 7](#LMS882516) of Schedule 2:
-- (b) a practical driving test, and the applicant is converting a driver licence issued in a country listed in [Schedule 8](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM282614) of the Land Transport (Driver Licensing) Rule 1999, the applicant must also pay the appropriate additional fee specified in item 2 or 3 of [Part 7](#LMS882516) of Schedule 2.
+(4) *\[Revoked\]*
 
-(4) The additional fees specified in [Part 7](#LMS882516) of Schedule 2 are payable only once, even if the applicant is required to take a theory test or practical driving test under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) 2 or more times.
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): replaced, on 8 July 2024, by [regulation 9](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970005) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+- Regulation 10(4): revoked, on 8 July 2024, by [regulation 9](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970005) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978282"></a>
+
+#### 10A Testing fees for converting overseas licence
+
+**Class 1 driver licence**
+
+(1) Subclause (2) applies to an applicant for the conversion of an overseas licence to a New Zealand driver licence in respect of which the applicant is required to take a theory test or practical driving test for a class 1 driver licence under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(2) The applicant must pay testing fees as follows:
+
+- (a) for a theory test, the testing fee specified in item 1 of [Part 7](#LMS882516) of Schedule 2 is payable for each theory test the applicant is required to take:
+- (b) for a practical driving test, the appropriate testing fee specified in item 2 or 3 of [Part 7](#LMS882516) of Schedule 2 is payable for each practical driving test the applicant is required to take.
+
+**Other driver licence**
+
+(3) Subclause (4) applies to an applicant for the conversion of an overseas licence to a New Zealand driver licence in respect of which the applicant is required to take a theory test or practical driving test for a class of driver licence other than class 1 under the [Land Transport (Driver Licensing) Rule 1999](../1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+(4) The applicant must pay testing fees as follows:
+
+- (a) for a theory test, the testing fee specified in item 1 of [Part 7](#LMS882516) of Schedule 2 is payable once even if the applicant is required to take the test 2 or more times:
+- (b) for a practical driving test, the appropriate testing fee specified in item 2 or 3 of [Part 7](#LMS882516) of Schedule 2 is payable once even if the applicant is required to take the test 2 or more times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 8 July 2024, by [regulation 10](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970007) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
 
 ### Fees for taking part in accelerated licensing process
 
@@ -487,6 +706,50 @@ The following regulations are revoked:
 
 (3) The certification fees provided for in [regulation 21](#LMS882480) of these regulations do not apply to any record of certification that is issued.
 
+<a id="LMS978296"></a>
+
+## Part 2 Provisions relating to Land Transport (Regulatory Fees) Amendment Regulations 2024
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 8 July 2024, by [regulation 11(a)](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970008) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
+<a id="LMS978362"></a>
+
+#### 3 Driver testing fees paid before 8 July 2024
+
+(1) This clause applies if,—
+
+- (a) before 1 October 2023, a person paid a fee specified in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the Schedule of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999 to take a driver test; or
+- (b) during the period starting on 1 October 2023 and ending on 7 July 2024, a person paid a testing fee, or a fee specified to include a testing fee, to take a theory test or a practical driver test for—
+  - (i) the issue (including under [section 83](../../../act/public/1998/110-land-transport-act-1998.md#DLM434889) of the Act following disqualification) of a class 1 driver licence; or
+  - (ii) the conversion of an overseas licence to a New Zealand class 1 driver licence.
+
+(2) If the person arranges, on or after 8 July 2024, to take the test or tests covered by the fee 1 or more times, they are not required to—
+
+- (a) pay the fee they paid under subclause (1)(a) or (b) again; or
+- (b) pay any additional testing fee.
+
+(3) Subclause (2) applies to the person until—
+
+- (a) the close of 7 October 2024; or
+- (b) the driver licence applied for is issued, if earlier.
+
+(4) Subclause (5) applies if—
+
+- (a) subclause (3) ceases to apply; and
+- (b) the person has not been issued with the driver licence applied for and is still required to take the test or tests.
+
+(5) If this subclause applies, the person must pay the same fee or fees (if any) as would have been payable to take the test or tests had the application for the driver licence been made on or after 8 July 2024.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 8 July 2024, by [regulation 11(a)](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970008) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
+
 <a id="LMS882527"></a>
 
 ## Schedule 2 Fees for driver licensing
@@ -543,10 +806,6 @@ The following regulations are revoked:
 | 1 | [6(1)(a)](#LMS882453) | Fee for issuing alcohol interlock licence | 27.22 |
 | 2 | [6(1)(b)](#LMS882453) | Fee for issuing zero alcohol licence | 32.44 |
 | 3 | [6(1)(c)](#LMS882453) | Fee for issuing limited licence | 42.35 |
-| 4 | [6(1) and (2)](#LMS882453) | Driver testing fees for reinstating licence where driver has been disqualified for more than 12 months: |  |
-|  |  | - (a) fee for theory test (learner licence): | 39.74 |
-|  |  | - (b) fee for practical driving test (restricted licence): | 75.30 |
-|  |  | - (c) fee for practical driving test (full licence) | 52.09 |
 
 <a id="LMS882508"></a>
 
@@ -607,17 +866,17 @@ The following regulations are revoked:
 
 | **Item** | **Regulation** | **Description** | **Fee ($)** |
 | --- | --- | --- | --- |
-| 1 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 learner New Zealand licence | 43.83 |
-| 2 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 restricted New Zealand licence | 145.65 |
-| 3 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 full New Zealand licence | 86.00 |
+| 1 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 learner New Zealand licence | 45.30 |
+| 2 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 restricted New Zealand licence | 45.30 |
+| 3 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 1 full New Zealand licence | 45.30 |
 | 4 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 2, 3, 4, or 5 learner New Zealand licence | 67.39 |
 | 5 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 2, 3, 4, or 5 full New Zealand licence | 34.61 |
 | 6 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 6 learner New Zealand licence | 39.04 |
 | 7 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 6 restricted New Zealand licence | 47.13 |
 | 8 | [10(2)](#LMS882459) | Fee for converting overseas licence (non-exempt country) into class 6 full New Zealand licence | 41.22 |
-| 9 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 learner New Zealand licence | 22.96 |
-| 10 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 restricted New Zealand licence | 22.44 |
-| 11 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 full New Zealand licence | 22.96 |
+| 9 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 learner New Zealand licence | 45.30 |
+| 10 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 restricted New Zealand licence | 45.30 |
+| 11 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 1 full New Zealand licence | 45.30 |
 | 12 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 2, 3, 4, or 5 learner New Zealand licence | 23.57 |
 | 13 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 2, 3, 4, or 5 full New Zealand licence | 25.65 |
 | 14 | [10(2)](#LMS882459) | Fee for converting overseas licence (exempt country) into class 6 learner New Zealand licence | 22.96 |
@@ -626,13 +885,23 @@ The following regulations are revoked:
 
 <a id="LMS882516"></a>
 
-### Part 7 Additional fees for conversion of overseas licence
+### Part 7 Additional testing fees
 
 | **Item** | **Regulation** | **Description** | **Fee ($)** |
 | --- | --- | --- | --- |
-| 1 | [10(3)](#LMS882459) | Fee for theory test when converting overseas licence into New Zealand licence | 39.74 |
-| 2 | [10(3)](#LMS882459) | Fee for practical driving test (restricted licence) when converting overseas licence into New Zealand licence | 75.30 |
-| 3 | [10(3)](#LMS882459) | Fee for practical driving test (full licence) when converting overseas licence into New Zealand licence | 52.09 |
+| 1 | [6A(2)](#LMS978271), 6A(4), [10A(2)](#LMS978282), 10A(4) | Fee for theory test | 39.74 |
+| 2 | [6A(2)](#LMS978271), 6A(4), [10A(2)](#LMS978282), 10A(4) | Fee for practical driving test (restricted licence) | 75.30 |
+| 3 | [6A(2)](#LMS978271), 6A(4), [10A(2)](#LMS978282), 10A(4) | Fee for practical driving test (full licence) | 52.09 |
+
+<a id="LMS978349"></a>
+
+### Part 7A Additional testing fees for class 1 driver licences (payable after 2 tests)
+
+| **Item** | **Regulation** | **Description** | **Fee ($)** |
+| --- | --- | --- | --- |
+| 1 | [5A(2)](#LMS978190), [6A(2)](#LMS978271) | Fee for theory test | 47.48 |
+| 2 | [5A(2)](#LMS978190), [6A(2)](#LMS978271) | Fee for practical driving test (restricted licence) | 89.39 |
+| 3 | [5A(2)](#LMS978190), [6A(2)](#LMS978271) | Fee for practical driving test (full licence) | 62.52 |
 
 <a id="LMS882518"></a>
 
@@ -647,7 +916,7 @@ The following regulations are revoked:
 
 ### Part 9 Other fees
 
-| **Item** | **Regulation** | **Description** | **Fee ($)** |
+| **Item**<br>1AAA<br>1AAB | **Regulation**<br>[4B(2)](#LMS978170)<br>[4D(2)](#LMS978181) | **Description**<br>Fee for processing testing fee refunds<br>Fee for rescheduling driver licence test (except online) | **Fee ($)**<br>14.26<br>14.26 |
 | --- | --- | --- | --- |
 | 1 | [12](#LMS882463) | Fee for extending expiry date of driver licence | 24.00 |
 | 2 | [13(1)](#LMS882464) | Fee for replacement licence card for photographic driver licence | 22.87 |
@@ -684,6 +953,12 @@ The following regulations are revoked:
 | **Item** | **Regulation** | **Description** | **Fee ($)** |
 | 1 | [16](#LMS882469) | Fee for motor vehicle identification number approval | 34.52 |
 | 2 | [16](#LMS882469) | Additional fee payable if supplementary or non-standard documents required to provide proof of previous registration of motor vehicle | 184.28 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 8 July 2024, by [regulation 12](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS970009) of the Land Transport (Regulatory Fees) Amendment Regulations 2024 (SL 2024/130).
+
+</details>
 
 <a id="LMS882532"></a>
 
@@ -752,56 +1027,26 @@ The following regulations are revoked:
 
 Rachel Hayward,<br>Clerk of the Executive Council.
 
-<a id="LMS882538"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2023, revoke and replace the following secondary legislation:
-
-- the [Land Transport (Certification and Other Fees) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md):
-- the [Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md):
-- the [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md).
-
-These regulations consolidate into 1 set of regulations the fees payable in relation to land transport certification, driver licensing, and transport services licensing.
-
-These regulations continue existing fees including those charged—
-
-- for fit and proper person checks:
-- by an hourly rate for the specified New Zealand Transport Agency (the **Agency**) service:
-- for specified purposes under the Land Transport Rule: Frontal Impact 2001 and the Land Transport Rule: Light-vehicle Brakes 2002.
-
-These regulations amend existing fees for services including those for applications—
-
-- for issuing, renewing, or reinstating certain classes of driver licences:
-- to obtain or renew an endorsement on a driver licence:
-- to convert an overseas driver licence to a New Zealand driver licence:
-- to take part in an accelerated licensing process:
-- to obtain information from the national register of driver licences:
-- to obtain an exemption from specified land transport rules:
-- to obtain a transport service licence:
-- for annual licences for motor vehicles operated under a transport service licence:
-- to obtain an inspection or a record of certification:
-- to obtain certain motor vehicle certifications:
-- to obtain a permit to exceed dimension or mass limits (or both) under specified land transport rules.
-
-These regulations also provide for—
-
-- the Agency and the Director of Land Transport (the **Director**) to recover their actual and reasonable costs in relation to the creation, provision, or modification of an electronic connection to enable a person to obtain or access information held by the Agency or the Director through an online service:
-- no fee for persons who are required to resit specified driving tests.
-
-**Regulatory impact statement**
-
-The New Zealand Transport Agency produced a regulatory impact statement on 3 April 2023 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.transport.govt.nz/assets/Uploads/Cost-Recovery-Impact-Statement.pdf
-- https://www.treasury.govt.nz/publications/risa/stage-2-cost-recovery-impact-statement-changes-land-transport-regulatory-charges-and-fees
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 31 August 2023.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport (Regulatory Fees) Regulations 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Regulatory Fees) Amendment Regulations 2024](../2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md#LMS969985) (SL 2024/130)
