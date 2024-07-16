@@ -10,7 +10,9 @@ gazetted: "2022-06-16"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/192/en/2022-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/192-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/192/en/2024-07-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 July 2024
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 13th day of June 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [section 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)—
 
@@ -37,9 +45,15 @@ These regulations are the Agricultural Compounds and Veterinary Medicines (Exemp
 
 #### 2 Commencement
 
-(1) [Regulations 5](#LMS701215) and [6(2)](#LMS701217) come into force on 17 July 2024.
+(1) [Regulations 5](#LMS701215) and [6(2)](#LMS701217) come into force on 1 July 2026.
 
 (2) The rest of these regulations come into force on 18 July 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1): amended, on 16 July 2024, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/133-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 Amendment Regulations 2024 (SL 2024/133).
+
+</details>
 
 <a id="LMS701211"></a>
 
@@ -53,11 +67,11 @@ These regulations amend the [Agricultural Compounds and Veterinary Medicines (Ex
 
 Except rr 5 and 6(2) (see r 2(1)).
 
-2024-07-17
+2026-07-01
 
 [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982847)
 
-Regulations 5 and 6(2) (see r 2(2))
+Regulations 5 and 6(2) (see r 2(1). commencement date has now changed to 1 July 2026 by regulation 3 of SL 2024/133 (Doreen 17/7/2024)
 
 <a id="LMS701214"></a>
 
@@ -89,27 +103,26 @@ After [regulation 5(3)(c)](../2011/327-agricultural-compounds-and-veterinary-med
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS701219"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 18 July 2022 (other than *[regulations 5](#LMS701215)and [6(2)](#LMS701217)*), amend the [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM3982847). These amendment regulations permit inhibitor substances in use on the commencement date to be imported, manufactured, sold, or used as an agricultural compound without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Agricultural Compounds and Veterinary Medicines Act 1997 (the **Act**) for a transitional period of 2 years starting on the commencement date.
-
-On 18 July 2022, the [Agricultural Compounds and Veterinary Medicines (Inhibitor Substances) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/191-agricultural-compounds-and-veterinary-medicines-inhibitor-substances-order-2022.md) also comes into effect. That order declares certain substances to be agricultural compounds for the purposes of the Act. At the end of the 2-year transitional period provided by these amendment regulations, those substances may only be imported, manufactured, sold, or used if they are registered trade name products under the Act.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 15 July 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/45178/direct
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 June 2022.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 Amendment Regulations 2024](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2024/133-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) (SL 2024/133)
