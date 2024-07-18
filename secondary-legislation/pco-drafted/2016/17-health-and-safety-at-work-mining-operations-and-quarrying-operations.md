@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2023-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2024-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2023
+**Version as at:** 18 July 2024
 
 Jerry Mateparae, Governor-General
 
@@ -65,14 +65,7 @@ These regulations come into force on 4 April 2016.
 
 **A-grade alluvial mining operation** means an alluvial mining operation at which the alluvial mine manager is required by [regulation 22](#DLM6728171) to hold a certificate of competence as an A-grade alluvial mine manager
 
-**A-grade quarrying operation** means a quarrying operation that has more than 4 quarry workers who—
-
-- (a) are involved with—
-  - (i) extracting any material, other than coal or any mineral, from the earth; or
-  - (ii) processing any material, other than coal or any mineral, at the place where the material is extracted; but
-- (b) are not—
-  - (i) the quarry manager appointed under [regulation 14](#DLM6732985); and
-  - (ii) any worker at the quarrying operation who is not involved in extracting or processing any material from the earth (for example, an office worker)
+**A-grade quarrying operation** means a quarrying operation at which the quarry manager is required by [regulation 21](#DLM6732602) to hold a certificate of competence as an A-grade quarry manager
 
 **alluvial mine operator** means a person who controls an alluvial mining operation and, in relation to a particular alluvial mining operation, means the person who controls that operation
 
@@ -330,7 +323,7 @@ SR 2013/483 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **A-grade alluvial mining operation**: inserted, on 18 July 2023, by [regulation 130](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699041) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
-- Regulation 3(1) **A-grade quarrying operation**: inserted, on 18 July 2023, by [regulation 130](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699041) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 3(1) **A-grade quarrying operation**: replaced, on 18 July 2024, by [regulation 208](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699163) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 3(1) **alluvial mine worker**: amended, on 18 July 2022, by [regulation 4(2)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 3(1) **coal exploration operation**: inserted, on 18 July 2022, by [regulation 4(1)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 - Regulation 3(1) **ERZ1** paragraph (b)(vi): amended, on 18 July 2022, by [regulation 4(3)](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698871) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
@@ -749,22 +742,27 @@ SR 2013/483 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 21 Certificate of competence of manager of quarrying operation
 
-(1) Subject to subclauses (2) and (3), a manager appointed to a quarrying operation must hold a certificate of competence as an A-grade quarry manager.
+(1) A manager appointed to a quarrying operation must hold a certificate of competence as an A-grade quarry manager.
 
-(2) A manager appointed to a quarrying operation in which explosives are used and not more than 4 quarry workers ordinarily work at any one time may hold a certificate of competence as a B-grade quarry manager.
-
-(3) A manager appointed to a quarrying operation in which no explosives are used may hold—
+(2) Despite subclause (1), a manager appointed to a quarrying operation in which no more than 4 quarry workers ordinarily work at any one time may hold—
 
 - (a) a certificate of competence as a B-grade quarry manager; or
-- (b) a certificate of competence as a manager to manage that quarry, being the quarry specified in the certificate.
+- (b) if no explosives are used in the quarrying operation, a certificate of competence as a manager to manage that quarry (with the certificate specifying the quarry).
 
-(4) If additional or alternative requirements are prescribed in accordance with [regulation 34(5)](#DLM6728155) for a certificate of competence under this regulation, the manager must hold a current certificate of competence for which those additional or alternative requirements have been met.
+(3) If additional or alternative requirements are prescribed in accordance with [regulation 34(5)](#DLM6728155) for a certificate of competence under this regulation, the manager must hold a current certificate of competence for which those additional or alternative requirements have been met.
 
-SR 2013/483 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+(4) In subclause (2), **quarry worker**—
+
+- (a) means a worker at a quarrying operation who is involved with—
+  - (i) extracting any material, other than coal or any mineral, from the earth; or
+  - (ii) processing any material, other than coal or any mineral, at the place where the material is extracted; but
+- (b) excludes—
+  - (i) the quarry manager appointed under [regulation 14](#DLM6732985); and
+  - (ii) any worker at the quarrying operation who is not involved in extracting or processing any material from the earth (for example, an office worker).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21(4): inserted, on 18 July 2023, by [regulation 136](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699047) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
+- Regulation 21: replaced, on 18 July 2024, by [regulation 209](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699166) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).
 
 </details>
 
@@ -7952,7 +7950,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176): [Parts 1](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699034), [2](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS699159)
+[Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022](../2022/176-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#LMS698841) (SL 2022/176)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
