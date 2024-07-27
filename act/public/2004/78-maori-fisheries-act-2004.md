@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2024-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 27 July 2024
 
 **Assent:** 25 September 2004
 
@@ -385,6 +385,20 @@ This Act comes into force on the day after the date on which it receives the Roy
 #### 6 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="LMS980769"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+(1) The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS980773) have effect according to their terms.
+
+(2) Transitional provisions about this Act as enacted are set out in [Part 6](#DLM313076).
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 27 July 2024, by [section 9](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801270) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
 
 <a id="DLM312040"></a>
 
@@ -4409,6 +4423,50 @@ The Maori Fisheries Act 1989 (1989 No 159) is repealed on and from the appointed
 
 On and from the appointed day, the enactments specified in [Schedule 9](#DLM314241) are amended in the manner indicated in that schedule.
 
+<a id="LMS980773"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#LMS980769)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 27 July 2024, by [section 96](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801429) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS980772"></a>
+
+## Part 1 Provision relating to Māori Fisheries Amendment Act 2024 and that come into force on day after Royal assent
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 27 July 2024, by [section 96](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801429) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
+<a id="LMS980771"></a>
+
+#### 1 Aotearoa Fisheries Limited issue of income shares to Te Ohu Kai Moana Trustee Limited
+
+(1) Within 6 months starting on the date of Royal assent of the [Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210), Te Ohu Kai Moana Trustee Limited must exercise a put option to sell to Aotearoa Fisheries Limited redeemable preference shares—
+
+- (a) in Aotearoa Fisheries Limited; and
+- (b) held by Te Ohu Kai Moana Trustee Limited.
+
+(2) As soon as is reasonably practicable after, and in satisfaction of, the exercise of the put option, Aotearoa Fisheries Limited must issue income shares in Aotearoa Fisheries Limited to Te Ohu Kai Moana Trustee Limited.
+
+(3) Income shares issued to Te Ohu Kai Moana Trustee Limited under this clause are subject to the following (when in force):
+
+- (a) clause 2 (shares in Aotearoa Fisheries Limited):
+- (b) clause 3 (allocation and transfer of shares held by Te Ohu Kai Moana Trustee Limited).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 27 July 2024, by [section 96](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801429) of the Māori Fisheries Amendment Act 2024 (2024 No 27).
+
+</details>
+
 <a id="DLM313623"></a>
 
 ## Schedule 1 Quota shares
@@ -5558,7 +5616,7 @@ Before a mandated iwi organisation submits a claim under [clause 3](#DLM313674) 
 
 #### 11 Determination of entitlements other than for harbour quota
 
-(1) Before the determination of a coastline entitlement under this clause, Te Ohu Kai Moana Trustee Limited must determine the length of the relevant quota management area by applying the 2 coastal endpoints for the area as input to the computation model described in Part 2 of this schedule.
+(1) Before the determination of a coastline entitlement under this clause, Te Ohu Kai Moana Trustee Limited must determine the length of the relevant quota management area by applying the 2 coastal endpoints for the area as input to the computation model described in [Part 2](#DLM1969420) of this schedule.
 
 (2) When Te Ohu Kai Moana Trustee Limited has verified the matters set out in [clause 10(1)(a) and (b)](#DLM313684) and is satisfied of the matters set out in [clause 10(1)(c)](#DLM313684), it must determine coastline entitlements as follows:
 
@@ -6261,6 +6319,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Māori Fisheries Amendment Act 2024](../2024/27-maori-fisheries-amendment-act-2024.md#LMS801210) (2024 No 27)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
