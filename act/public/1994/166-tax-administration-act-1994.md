@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 31 July 2024
 
 **Assent:** 20 December 1994
 
@@ -27812,10 +27812,10 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 | --- | --- | --- |
 | 1 | **M** | for primary employment earnings when the employee is not entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007 |
 | 2 | **ME** | for primary employment earnings when the employee is entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007 |
-| 3 | **SB** | for secondary employment earnings for an employee whose total PAYE income payments are not more than $14,000 |
-| 4 | **S** | for secondary employment earnings for an employee whose total PAYE income payments are more than $14,000 but not more than $48,000 |
-| 5 | **SH** | for secondary employment earnings for an employee whose total PAYE income payments are more than $48,000 but not more than $70,000 |
-| 6 | **ST** | for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000 but not more than $180,000 |
+| 3 | **SB** | for secondary employment earnings for an employee whose total PAYE income payments are not more than $15,600 |
+| 4 | **S** | for secondary employment earnings for an employee whose total PAYE income payments are more than $15,600 but not more than $53,500 |
+| 5 | **SH** | for secondary employment earnings for an employee whose total PAYE income payments are more than $53,500 but not more than $78,100 |
+| 6 | **ST** | for secondary employment earnings for an employee whose total PAYE income payments are more than $78,100 but not more than $180,000 |
 | 6B | **SA** | for secondary employment earnings for an employee whose total PAYE income payments are more than $180,000 |
 | 7 | **CAE** | for salary or wages for employment as a casual agricultural employee |
 | 8 | **EDW** | for salary or wages for employment as an election day worker |
@@ -27824,10 +27824,16 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 <details><summary>Amendment history</summary>
 
 - Schedule 5 Part A clause 4: inserted, on 1 April 2019, by [section 372(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 5 Part A clause 4 table row 3: amended, on 31 July 2024, by [section 31(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 5 Part A clause 4 table row 3: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 4: amended, on 31 July 2024, by [section 31(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 5 Part A clause 4 table row 4: amended, on 31 July 2024, by [section 31(3)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 5 Part A clause 4 table row 4: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 4 table row 5: amended, on 31 July 2024, by [section 31(4)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 5 Part A clause 4 table row 5: amended, on 31 July 2024, by [section 31(5)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 5 Part A clause 4 table row 5: amended, on 1 April 2019, by [section 109(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 5 Part A clause 4 table row 6: replaced, on 1 April 2021, by [section 31](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430787) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 5 Part A clause 4 table row 6: amended, on 31 July 2024, by [section 31(6)](../2024/19-taxation-budget-measures-act-2024.md#LMS964799) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Schedule 5 Part A clause 4 table row 6B: inserted, on 1 April 2021, by [section 31](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430787) (and see [section 3](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430747) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 
 </details>
@@ -29566,16 +29572,22 @@ Subject to [clause 2](#LMS198022), the Commissioner must write off the following
 
 (4) For the purposes of subclause (3), the **correct rate** is—
 
-- (a) 0.105, if the individual’s annual gross income is $14,000 or less; or
-- (b) 0.175, if the individual’s annual gross income is more than $14,000 and not more than $48,000; or
-- (c) 0.300, if the individual’s annual gross income is more than $48,000 and not more than $70,000; or
-- (d) 0.330, if the individual’s annual gross income is more than $70,000.
+- (a) 0.105, if the individual’s annual gross income is $15,600 or less; or
+- (b) 0.175, if the individual’s annual gross income is more than $15,600 and not more than $53,500; or
+- (c) 0.300, if the individual’s annual gross income is more than $53,500 and not more than $78,100; or
+- (d) 0.330, if the individual’s annual gross income is more than $78,100.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 2: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 8 clause 2(2)(a): amended (with effect on 1 April 2020), on 30 March 2022, by [section 232(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544257) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Schedule 8 clause 2(3)(c)(i): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 231(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544256) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 8 clause 2(4)(a): amended, on 31 July 2024, by [section 32(1)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(b): amended, on 31 July 2024, by [section 32(2)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(b): amended, on 31 July 2024, by [section 32(3)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(c): amended, on 31 July 2024, by [section 32(4)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(c): amended, on 31 July 2024, by [section 32(5)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
+- Schedule 8 clause 2(4)(d): amended, on 31 July 2024, by [section 32(6)](../2024/19-taxation-budget-measures-act-2024.md#LMS964800) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -30552,7 +30564,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 18–24](../2024/19-taxation-budget-measures-act-2024.md#LMS964782), [41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
+Taxation (Budget Measures) Act 2024 (2024 No 19): [sections 18–24](../2024/19-taxation-budget-measures-act-2024.md#LMS964782), [31](../2024/19-taxation-budget-measures-act-2024.md#LMS964799), [32](../2024/19-taxation-budget-measures-act-2024.md#LMS964800), [41–43](../2024/19-taxation-budget-measures-act-2024.md#LMS964816)
 
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 3](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844404)
 
