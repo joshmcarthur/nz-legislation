@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2024
+**Version as at:** 31 July 2024
 
 **Assent:** 1 November 2007
 
@@ -22798,7 +22798,7 @@ disallowed residential property, interest, loan
 
 (1) An amount that relates to disallowed residential property and is denied under [section DH 8](#LMS675468) as a deduction that would have otherwise been allowed for a person is treated under [section DB 23](#DLM1513625) (Cost of revenue account property) as a cost for the person of the disallowed residential property in the income year of the disposal of the disallowed residential property if the amount derived from the disposal is income under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land).
 
-**Disposal not subject to section CB 6A : denied amount allocated under section EL 4 or EL 7**
+**Disposal not subject to section CB 6A: denied amount allocated under section EL 4 or EL 7**
 
 (2) An amount that relates to disallowed residential property and is denied under [section DH 8](#LMS675468) as a deduction that would have otherwise been allowed for a person is allowed under this section as a deduction in the income year of the disposal of the disallowed residential property, and is subject to allocation under [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure), if the disallowed residential property is or was residential rental property for purposes of subpart EL and the amount derived from the disposal of the disallowed residential property—
 
@@ -82108,7 +82108,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 **Full year abatement**
 
-(5) **Full year abatement** is, if the person's net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
+(5) **Full year abatement** is, if the person's net income is greater than $66,000 for the tax year, 13 cents for each complete dollar of the excess.
 
 **Credit period months**
 
@@ -82120,6 +82120,7 @@ amount, civil union partner, de facto partner, main benefit, net income, New Zea
 
 - Section LC 13: added, on 1 April 2009, by [section 31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section LC 13(1)(a): amended, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section LC 13(5): amended, on 31 July 2024, by [section 26](../2024/19-taxation-budget-measures-act-2024.md#LMS964793) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section LC 13 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section LC 13 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
@@ -87845,7 +87846,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 
 (3) In the formula,—
 
-- (a) **amount A** is $3,770:
+- (a) **amount A** is $5,070:
 - (b) **amount B** is $780:
 - (c) **children** is the greater of—
   - (i) 3; and
@@ -87866,7 +87867,7 @@ amount, child, civil union partner, de facto partner, earner, entitlement period
 
 - Section MD 10 heading: amended, on 1 April 2008, by [section 475(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(1): amended, on 1 April 2008, by [section 475(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 10(3)(a): amended, on 1 April 2016, by [section 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section MD 10(3)(a): amended, on 31 July 2024, by [section 27](../2024/19-taxation-budget-measures-act-2024.md#LMS964794) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section MD 10(3)(c)(ii): amended, on 1 April 2008, by [section 475(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)(d)(i): amended, on 1 April 2021, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section MD 10(3)(d)(i): amended, on 1 July 2020, by [section 20(1)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327198) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
@@ -88263,7 +88264,7 @@ amount, entitlement period, family credit abatement, parental entitlement period
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $35,204:
+- (a) **prescribed amount** is $35,316:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -88287,7 +88288,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2024, by [section 10(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937108) (and see [section 10(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937108) for application) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Section ME 1(3)(a): amended, on 31 July 2024, by [section 28](../2024/19-taxation-budget-measures-act-2024.md#LMS964795) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -122593,7 +122594,7 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 | 7 | The payer of the interest— |  |  |
 |  | (a) | has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |
 |  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate; and |  |
-|  | (c) | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. | 0.105 |
+|  | (c) | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $15,600 or less. | 0.105 |
 | 8 | The payer of the interest— |  |  |
 |  | (a) | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies; and |  |
 |  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate. | 0.105 |
@@ -122607,6 +122608,7 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 - Schedule 1 part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by [section 122(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by [section 50(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 1 part D table 2: replaced, on 1 October 2021, by [section 19](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430768) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Schedule 1 part D table 2 row 7: amended, on 31 July 2024, by [section 29](../2024/19-taxation-budget-measures-act-2024.md#LMS964796) of the Taxation (Budget Measures) Act 2024 (2024 No 19).
 
 </details>
 
@@ -142394,7 +142396,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728), [sections 9–16](../2024/19-taxation-budget-measures-act-2024.md#LMS964734)
+Taxation (Budget Measures) Act 2024 (2024 No 19): [Part 1](../2024/19-taxation-budget-measures-act-2024.md#LMS964728), [sections 9–16](../2024/19-taxation-budget-measures-act-2024.md#LMS964734), [26–29](../2024/19-taxation-budget-measures-act-2024.md#LMS964793)
 
 New Zealand Superannuation and Retirement Income (Controlling Interests) Amendment Act 2024 (2024 No 16): [sections 13–17](../2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md#LMS777032)
 
@@ -142403,8 +142405,6 @@ New Zealand Superannuation and Retirement Income (Controlling Interests) Amendme
 Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024 (2024 No 11): [Part 2](../2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md#LMS844378)
 
 Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024 (2024 No 5): [section 43](../2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md#LMS939877)
-
-Social Security (Benefits Adjustment) and Income Tax Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3): [Part 2](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937109)
 
 Water Services Acts Repeal Act 2024 (2024 No 2): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/2-water-services-acts-repeal-act-2024.md)
 
@@ -142533,8 +142533,6 @@ Taxation (Residential Land Withholding Tax, GST on Online Services, and Student 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [Part 3](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391614)
-
-Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): [sections 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410), [5](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411)
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567210)
 
