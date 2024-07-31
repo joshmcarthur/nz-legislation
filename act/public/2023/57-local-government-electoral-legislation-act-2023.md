@@ -9,11 +9,19 @@ assent: "2023-08-30"
 
 # Local Government Electoral Legislation Act 2023
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/57/en/2023-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2023/57-local-government-electoral-legislation-act-2023.md) · [Official version](https://www.legislation.govt.nz/act/public/2023/57/en/2024-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 July 2024
 
 **Assent:** 30 August 2023
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,10 +39,13 @@ This Act is the Local Government Electoral Legislation Act 2023.
 
 (2) [Section 49(6)](#LMS721835) (which relates to local government members attending meetings remotely counting as present) comes into force on 1 October 2024.
 
-(3) The following provisions (which relate to Māori representation in local government) come into force on 12 October 2025:
+(3) *\[Repealed\]*
 
-- (a) [sections 4(2)](#LMS867930), [5 to 10](#LMS721779), [12(2) and (5)](#LMS721789), [13(2)](#LMS868073), [19(1) and (2)](#LMS721796), [20 to 23](#LMS721797), [36(1) and (2)](#LMS721816), and [37(1), (3), (5), (6), and (8)](#LMS721817):
-- (b) [section 38](#LMS721818), but only for the purpose of giving effect to the item in [Part 1](#LMS721855) of Schedule 2 relating to the [Canterbury Regional Council (Ngāi Tahu Representation) Act 2022](../../local/2022/1-canterbury-regional-council-ngai-tahu-representation-act-2022.md#LMS578052).
+<details><summary>Amendment history</summary>
+
+- Section 2(3): repealed, on 31 July 2024, by [section 19](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962341) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="LMS721819"></a>
 
@@ -81,110 +92,85 @@ Part 1, except as provided in s 2(3)(a)
 >
 > **unitary authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-(2) In [section 5(1)](../2001/35-local-electoral-act-2001.md#DLM93310), insert in its appropriate alphabetical order:
+(2) *\[Repealed\]*
 
-> **specific Māori representation**, in relation to the representation arrangements for a territorial authority or regional council, means 1 or more members of the territorial authority (other than the mayor) or regional council elected only by electors who are parliamentary electors of a Māori electoral district
+<details><summary>Amendment history</summary>
+
+- Section 4(2): repealed, on 31 July 2024, by [section 20](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962342) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="LMS721779"></a>
 
 #### 5 Section 9 amended (Holding of referendum)
 
-Replace [section 9(7)(a)](../2001/35-local-electoral-act-2001.md#DLM93440) with:
+<details><summary>Amendment history</summary>
 
-> - (a) in the case of any matter or proposal relating to a review of representation arrangements for the territorial authority or the regional council under section 19GA, 19H, 19I, or 19J; or
+- Section 5: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721780"></a>
 
 #### 6 Section 19C amended (Basis of election of members of territorial authority)
 
-After [section 19C(5)](../2001/35-local-electoral-act-2001.md#DLM93467), insert:
+<details><summary>Amendment history</summary>
 
-> (6) If, for the purpose of a triennial general election, the district of a territorial authority is required by a resolution made under section 19H to be divided into 1 or more Māori wards, this Part (other than sections 19B, 19G, and 19J) is subject to Schedule 1A.
+- Section 6: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721781"></a>
 
 #### 7 Section 19E amended (Basis of election of members of regional council)
 
-After [section 19E(5)](../2001/35-local-electoral-act-2001.md#DLM93471), insert:
+<details><summary>Amendment history</summary>
 
-> (6) If, for the purpose of a triennial general election, the region of a regional council is required by a resolution made under section 19I to be divided into 1 or more Māori constituencies, this Part (other than sections 19B, 19G, and 19J) is subject to Schedule 1A.
+- Section 7: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721784"></a>
 
 #### 8 New sections 19GA and 19GB inserted
 
-After [section 19G](../2001/35-local-electoral-act-2001.md#DLM93475), insert:
+<details><summary>Amendment history</summary>
 
-> #### 19GA Review of specific Māori representation for elections of territorial authorities and regional councils
->
-> (1) Subsection (2) applies if, for the previous 2 triennial general elections, the district of a territorial authority or the region of a regional council was not divided into 1 or more Māori wards or Māori constituencies for electoral purposes.
->
-> (2) The territorial authority or regional council must, before making a determination under section 19H or 19I, determine by resolution whether the representation arrangements for the territorial authority or the regional council should include specific Māori representation.
->
-> (3) Subsection (4) applies if, for the previous 2 triennial general elections, the district of a territorial authority or the region of a regional council was divided into 1 or more Māori wards or Māori constituencies for electoral purposes.
->
-> (4) The territorial authority or regional council may, before making a determination under section 19H or 19I, determine by resolution whether the representation arrangements for the territorial authority or regional council should include specific Māori representation.
->
-> (5) Before making a determination under subsection (2) or (4), the territorial authority or regional council must—
->
-> - (a) engage with Māori and other communities (as the term communities is used in Part 6 of the Local Government Act 2002) in the district or region under subpart 1 of Part 6 of the Local Government Act 2002 in relation to the determination; and
-> - (b) have regard to their views on whether the representation arrangements for the territorial authority or regional council should include specific Māori representation.
->
-> (6) Any determination under subsection (2) or (4) must be made by the territorial authority or regional council no later than 20 December of the year that is 2 years before the next triennial general election.
->
-> (7) The territorial authority or regional council must, within 14 days after making a resolution under this section, give public notice of the resolution.
->
-> (8) This section does not apply to a territorial authority or a regional council if another enactment requires that the district or region be divided into 1 or more Māori wards or Māori constituencies.
->
-> #### 19GB Effect of resolution relating to specific Māori representation
->
-> (1) Subsection (2) applies if, before a territorial authority or regional council makes a determination under section 19H or 19I (a **representation arrangements determination**),—
->
-> - (a) it determines under section 19GA(2) or (4) that its representation arrangements should include specific Māori representation; or
-> - (b) it does not make a determination under section 19GA(2) or (4) but its existing representation arrangements include specific Māori representation.
->
-> (2) The representation arrangements determination must include,—
->
-> - (a) in the case of a territorial authority, a proposal to divide (or to continue to divide) the district of the authority into 1 or more Māori wards and 1 or more general wards; and
-> - (b) in the case of a regional council, a proposal to divide (or to continue to divide) the region of the council into 1 or more Māori constituencies and 1 or more general constituencies; and
-> - (c) a proposed number of members of the territorial authority or regional council that is not less than the number required to ensure that the number of Māori ward members or Māori constituency members calculated under clause 2 or 4 of Schedule 1A is 1 or more.
->
-> (3) Subsection (4) applies if, before a territorial authority or regional council makes a representation determination,—
->
-> - (a) it determines under section 19GA(2) or (4) that its representation arrangements should not include specific Māori representation; or
-> - (b) it does not make a determination under section 19GA(2) or (4) but its existing representation arrangements do not include specific Māori representation.
->
-> (4) The representation arrangements determination must not include a proposal to divide (or to continue to divide) the district or region into 1 or more Māori wards or Māori constituencies.
->
-> (5) This section is subject to any other enactment requiring a district or region to be divided into 1 or more Māori wards or Māori constituencies.
+- Section 8: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721785"></a>
 
 #### 9 Section 19H amended (Review of representation arrangements for elections of territorial authorities)
 
-(1) After [section 19H(1)](../2001/35-local-electoral-act-2001.md#DLM93477), insert:
+<details><summary>Amendment history</summary>
 
-> (1A) If a territorial authority has resolved under section 19GA that representation arrangements should include specific Māori representation, the matters described in clause 1(2)(a) to (g) of Schedule 1A must be determined instead of the matters described in subsection (1)(a) to (d).
+- Section 9: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
-(2) Replace [section 19H(2)(b)](../2001/35-local-electoral-act-2001.md#DLM93477) with:
+</details>
 
-> - (b) on subsequent occasions, by the end of the period of 6 years beginning with the 1 August immediately following the making of the previous determination.
-
-(3) In [section 19H(3)](../2001/35-local-electoral-act-2001.md#DLM93477), replace “section 19ZH” with “section 19C(6)”.
+*\[Repealed\]*
 
 <a id="LMS721786"></a>
 
 #### 10 Section 19I amended (Review of representation arrangements for elections of regional councils)
 
-(1) After [section 19I(1)](../2001/35-local-electoral-act-2001.md#DLM93479), insert:
+<details><summary>Amendment history</summary>
 
-> (1A) If a regional council has resolved under section 19GA that representation arrangements should include specific Māori representation, the matters described in clause 3(2)(a) to (f) of Schedule 1A must be determined instead of the matters described in subsection (1)(b) and (c).
+- Section 10: repealed, on 31 July 2024, by [section 21](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962343) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
-(2) Replace [section 19I(2)(b)](../2001/35-local-electoral-act-2001.md#DLM93479) with:
+</details>
 
-> - (b) on subsequent occasions, by the end of the period of 6 years beginning with the 1 August immediately following the making of the previous determination.
-
-(3) In [section 19I(3)](../2001/35-local-electoral-act-2001.md#DLM93479), replace “section 19ZH” with “section 19E(6)”.
+*\[Repealed\]*
 
 <a id="LMS721788"></a>
 
@@ -223,16 +209,7 @@ After [section 19J](../2001/35-local-electoral-act-2001.md#DLM93481), insert:
 
 > (1AA) A resolution under section 19H, 19I, 19J, or 19JAA that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed no earlier than 20 December of the year that is 2 years before the year of the election and no later than 31 July of the year that is immediately before the year of the election.
 
-(2) Replace [section 19K(1AA)](../2001/35-local-electoral-act-2001.md#DLM93483) with:
-
-> (1AA) A resolution under section 19H, 19I, 19J, or 19JAA that affects the next triennial general election of members of a territorial authority, regional council, local board, or community board must be passed—
->
-> - (a) no earlier than 20 December of the year that is 2 years before the year of the election and no later than 31 July of the year that is immediately before the year of the election if—
->   - (i) the district of the territorial authority or region of the regional council is already divided into 1 or more Māori wards or Māori constituencies and 1 or more general wards or general constituencies; or
->   - (ii) the territorial authority or regional council has resolved under section 19GA that representation arrangements should not include specific Māori representation; or
-> - (b) after public notice of the resolution under section 19GA has been given and no later than 31 July of the year that is immediately before the year of the election if—
->   - (i) the district of the territorial authority or region of the regional council is not already divided into 1 or more Māori wards or Māori constituencies and 1 or more general wards or general constituencies; and
->   - (ii) the territorial authority or regional council has resolved under section 19GA that representation arrangements should include specific Māori representation.
+(2) *\[Repealed\]*
 
 (3) In [section 19K(2)](../2001/35-local-electoral-act-2001.md#DLM93483), replace “If any resolution under section 19H or section 19I or section 19J proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries” with “If any resolution under section 19H, 19I, 19J, or 19JAA proposes any change to the basis of election, membership, or boundaries of wards, constituencies, communities, local board areas, or subdivisions of local board areas”.
 
@@ -245,10 +222,14 @@ After [section 19J](../2001/35-local-electoral-act-2001.md#DLM93481), insert:
 > - (c) section 19J(2)(a) to (e) or (h)(iii):
 > - (d) section 19JAA(1).
 
-(5) After [section 19K(3)(d)](../2001/35-local-electoral-act-2001.md#DLM93483), insert:
+(5) *\[Repealed\]*
 
-> - (e) clause 1(2)(a) to (g) of Schedule 1A:
-> - (f) clause 3(2)(a) to (f) of Schedule 1A.
+<details><summary>Amendment history</summary>
+
+- Section 12(2): repealed, on 31 July 2024, by [section 22](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962344) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 12(5): repealed, on 31 July 2024, by [section 22](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962344) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="LMS868073"></a>
 
@@ -256,7 +237,13 @@ After [section 19J](../2001/35-local-electoral-act-2001.md#DLM93481), insert:
 
 (1) In [section 19L](../2001/35-local-electoral-act-2001.md#DLM93485), replace “section 19H or section 19I or section 19J” with “section 19H, 19I, 19J, or 19JAA”.
 
-(2) In [section 19L](../2001/35-local-electoral-act-2001.md#DLM93485), replace “section 19H” with “section 19GA, 19H”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): repealed, on 31 July 2024, by [section 23](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962345) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
 
 <a id="LMS721791"></a>
 
@@ -301,39 +288,68 @@ In [section 19P(1)](../2001/35-local-electoral-act-2001.md#DLM93493), replace �
 
 #### 19 Section 19R amended (Commission to determine appeals and objections)
 
-(1) In [section 19R(1)(b)(i)](../2001/35-local-electoral-act-2001.md#DLM93497), after “the matters specified in that section”, insert “and, if applicable, clause 1(2) of Schedule 1A”.
+(1) *\[Repealed\]*
 
-(2) In [section 19R(1)(b)(ii)](../2001/35-local-electoral-act-2001.md#DLM93497), after “the matters specified in that section”, insert “and, if applicable, clause 3(2) of Schedule 1A”.
+(2) *\[Repealed\]*
 
 (3) After [section 19R(1)(b)(iii)](../2001/35-local-electoral-act-2001.md#DLM93497), insert:
 
 > - (iv) in the case of a unitary authority that has made a resolution under section 19JAA, the matters specified in that section.
 
+<details><summary>Amendment history</summary>
+
+- Section 19(1): repealed, on 31 July 2024, by [section 24](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962346) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 19(2): repealed, on 31 July 2024, by [section 24](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962346) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
 <a id="LMS721797"></a>
 
 #### 20 Section 19T amended (Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities and local boards)
 
-(1) In [section 19T(1)](../2001/35-local-electoral-act-2001.md#DLM93901), replace “paragraphs (a) to (d) of section 19H(1)” with “section 19H(1)(a) to (d) or clause 1(2)(a) to (g) of Schedule 1A”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 19T(1)(a)](../2001/35-local-electoral-act-2001.md#DLM93901), replace “subparagraphs (i) to (iii) of section 19H(1)(a)” with “section 19H(1)(a)(i) to (iii) or clause 1(2)(b)(i) and (ii) of Schedule 1A”.
+- Section 20: repealed, on 31 July 2024, by [section 25](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962347) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721798"></a>
 
 #### 21 Section 19U amended (Requirement for effective representation and other factors in determination of membership and basis of election of regional council)
 
-In [section 19U](../2001/35-local-electoral-act-2001.md#DLM93903), replace “paragraphs (a) to (c) of section 19I(1)” with “section 19I(1)(a) to (c) or clause 3(2)(a) to (f) of Schedule 1A”.
+<details><summary>Amendment history</summary>
+
+- Section 21: repealed, on 31 July 2024, by [section 25](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962347) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721799"></a>
 
 #### 22 Section 19Z and cross-heading repealed
 
-Repeal [section 19Z](../2001/35-local-electoral-act-2001.md#DLM93915) and the cross-heading above section 19Z.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 31 July 2024, by [section 25](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962347) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS721800"></a>
 
 #### 23 Section 19ZH repealed (Basis of election of territorial authority and regional council)
 
-Repeal [section 19ZH](../2001/35-local-electoral-act-2001.md#DLM93938).
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 31 July 2024, by [section 25](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962347) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS781497"></a>
 
@@ -466,43 +482,44 @@ In [section 148](../2001/35-local-electoral-act-2001.md#DLM95325), replace the c
 
 #### 36 Schedule 1 amended
 
-(1) In Schedule 1, [clause 2(3)(b)](../2001/35-local-electoral-act-2001.md#LMS457826), replace “under section 19Z takes effect” with “under section 19H or 19I relating to the division of the district or region into 1 or more Māori wards or Māori constituencies takes effect”.
+(1) *\[Repealed\]*
 
-(2) In Schedule 1, replace [clause 2(5)](../2001/35-local-electoral-act-2001.md#LMS457826) with:
-
-> (5) In this clause, **associated election** has the same meaning as in section 19Z(5) (as it was immediately before its repeal by section 22 of the Local Government Electoral Legislation Act 2023).
+(2) *\[Repealed\]*
 
 (3) In [Schedule 1](../2001/35-local-electoral-act-2001.md#LMS457833),—
 
 - (a) insert the Part set out in [Schedule 1](#LMS721849) of this Act as the last Part; and
 - (b) make all necessary consequential amendments.
 
+<details><summary>Amendment history</summary>
+
+- Section 36(1): repealed, on 31 July 2024, by [section 26](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962348) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 36(2): repealed, on 31 July 2024, by [section 26](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962348) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
 <a id="LMS721817"></a>
 
 #### 37 Schedule 1A amended
 
-(1) In the [Schedule 1A](../2001/35-local-electoral-act-2001.md#DLM95358) heading, replace “s 19ZH” with “ss 19C(6), 19E(6)”.
+(1) *\[Repealed\]*
 
 (2) In Schedule 1A, [clauses 1(1)](../2001/35-local-electoral-act-2001.md#DLM95360) and [3(1)](../2001/35-local-electoral-act-2001.md#DLM95366), replace “31 August” with “31 July”.
 
-(3) In Schedule 1A, [clause 1(2)](../2001/35-local-electoral-act-2001.md#DLM95360), replace “must be made as if the territorial authority were required by section 19H to determine by resolution, in accordance with Part 1A,” with “must include”.
+(3) *\[Repealed\]*
 
 (4) In Schedule 1A, [clauses 2(1)](../2001/35-local-electoral-act-2001.md#DLM95361) and [4(1)](../2001/35-local-electoral-act-2001.md#DLM95367), formulas,—
 
 - (a) after “Māori electoral population”, insert “or estimated Māori electoral population”; and
 - (b) after “general electoral population”, insert “or estimated general electoral population”.
 
-(5) In Schedule 1A, replace [clause 2(5)](../2001/35-local-electoral-act-2001.md#DLM95361) with:
+(5) *\[Repealed\]*
 
-> (5) Subclauses (1) and (2) are subject to section 19GB(2)(c).
-
-(6) In Schedule 1A, [clause 3(2)](../2001/35-local-electoral-act-2001.md#DLM95366), replace “must be made as if the regional council were required by section 19I to determine by resolution, in accordance with Part 1A,” with “must include”.
+(6) *\[Repealed\]*
 
 (7) In Schedule 1A, [clause 6(a)(i) and (ii)](../2001/35-local-electoral-act-2001.md#DLM95373), after “Māori electoral population”, insert “or estimated Māori electoral population”.
 
-(8) In Schedule 1A, replace [clause 4(4)](../2001/35-local-electoral-act-2001.md#DLM95367) with:
-
-> (4) Subclause (1) is subject to section 19GB(2)(c).
+(8) *\[Repealed\]*
 
 (9) In Schedule 1A, [clause 6(b)(ii)](../2001/35-local-electoral-act-2001.md#DLM95373), delete “and tribal affiliations”.
 
@@ -523,6 +540,16 @@ In [section 148](../2001/35-local-electoral-act-2001.md#DLM95325), replace the c
 
 (12) In Schedule 1A, [clause 7(2)](../2001/35-local-electoral-act-2001.md#DLM95374), replace “the certificate” with “the certificate described in subclause (1)(a)”.
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1): repealed, on 31 July 2024, by [section 27](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962349) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(3): repealed, on 31 July 2024, by [section 27](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962349) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(5): repealed, on 31 July 2024, by [section 27](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962349) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(6): repealed, on 31 July 2024, by [section 27](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962349) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+- Section 37(8): repealed, on 31 July 2024, by [section 27](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962349) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
+
+</details>
+
 <a id="LMS721818"></a>
 
 #### 38 Minor and consequential amendments related to this Part
@@ -536,6 +563,8 @@ Amend the legislation specified in [Schedule 2](#LMS721858) as set out in that s
 2025-10-12
 
 [Canterbury Regional Council (Ngāi Tahu Representation) Act 2022](../../local/2022/1-canterbury-regional-council-ngai-tahu-representation-act-2022.md#LMS578052)
+
+ED entry closed off. Amendment repealed by s 28 of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 on 31 July 2024. TJ
 
 <a id="LMS721837"></a>
 
@@ -808,11 +837,11 @@ Replace [section 9(1)](../../local/2001/1-bay-of-plenty-regional-council-maori-c
 
 In [section 9(2)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85701), replace “the certificate” with “the certificate described in subsection (1)(a)”.
 
-<a id="LMS782417"></a>
+<details><summary>Amendment history</summary>
 
-#### Canterbury Regional Council (Ngāi Tahu Representation) Act 2022 (2022 No 1 (L))
+- Schedule 2 Part 1: amended, on 31 July 2024, by [section 28](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962350) of the Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28).
 
-In [section 14](../../local/2022/1-canterbury-regional-council-ngai-tahu-representation-act-2022.md#LMS578081), replace “section 19Z(2) of the Local Electoral Act 2001 (which relates to a resolution to create one or more Māori constituencies)” with “section 19GA(2) or (4) of the Local Electoral Act 2001 (which relates to a resolution as to whether the representation arrangements for a regional council should include specific Māori representation)”.
+</details>
 
 <a id="LMS721857"></a>
 
@@ -1214,20 +1243,22 @@ After [regulation 84(1)(a)](../../../secondary-legislation/pco-drafted/2001/145-
 >
 > **local board area bylaw** means a bylaw that applies only in, or only in any part of, a local board area.
 
-**Legislative history**
+**Notes**
 
-2022-07-26 Introduction (Bill 151–1)
+### 1 General
 
-2022-08-02 First reading and referral to Governance and Administration Committee
+This is a consolidation of the Local Government Electoral Legislation Act 2023 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2022-12-20 Reported from Governance and Administration Committee
+### 2 Legal status
 
-(Bill 151–2)
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2023-04-04 Second reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2023-08-22 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2023-08-30 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Department of Internal Affairs.
+### 4 Amendments incorporated in this consolidation
+
+Local Government (Electoral Legislation and Māori Wards and Māori Constituencies) Amendment Act 2024 (2024 No 28): [Part 2](../2024/28-local-government-electoral-legislation-and-maori-wards-and-maori-constituencies.md#LMS962351)
